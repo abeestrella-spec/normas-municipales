@@ -160,7 +160,7 @@ Reglas de Access que han salido:
 
 Para **buscar** información:
 - En Windows: el cuadro de búsqueda del Explorador (ver sección 6).
-- En Word y Excel: **Buscar** y **Reemplazar** (sección 8 y 12).
+- En Word y Excel: **Buscar** y **Reemplazar** (secciones 8 y 11).
 - En Internet: los **operadores de búsqueda**, como `filetype:xlsx` para encontrar solo archivos de Excel [PO] (sección 16).
 
 ## 3. Sistemas operativos
@@ -961,3 +961,453 @@ Las fechas son números de serie (días desde el 1-1-1900).
 > **Trampa típica:** **#¡VALOR!** = "la fórmula contiene tipos de argumentos no válidos"; **#¡NULO!** = "no existe una celda de intersección"; **#¿NOMBRE?** = "nombre de función o de rango desconocido"; **#¡NUM!** = "no es un número válido" [PO: el tribunal da las cuatro definiciones juntas].
 
 **Auditoría de fórmulas** (ficha **Fórmulas**): **Rastrear precedentes** muestra con flechas **las celdas que afectan** al valor de la celda seleccionada; **Rastrear dependientes**, las celdas que dependen de ella; **Quitar flechas**; **Mostrar fórmulas** (**Ctrl + `**, acento grave [MS]); **Comprobación de errores**; **Evaluar fórmula** paso a paso [MS].
+
+## 13. Excel: gestión de datos, vistas, protección y personalización
+
+Una hoja de Excel con muchas filas (por ejemplo, la lista de espera de un hospital: paciente, servicio, prioridad, días de espera) es una pequeña **base de datos**. Cada **fila** es un **registro** y cada **columna** un **campo**. La primera fila lleva los **títulos** (encabezados). Las herramientas de esta sección están casi todas en la ficha **Datos**.
+
+### 13.1. Ordenar
+- **Orden rápido**: botones **Ordenar de A a Z** y **de Z a A** (Inicio > Edición > Ordenar y filtrar, o ficha Datos).
+- **Orden personalizado** (Datos > **Ordenar**): permite **varios niveles**. Ejemplo del examen práctico del Ayuntamiento de Salamanca (2022): ordenar por **FECHA** (de más antigua a más reciente) y, a igual fecha, por **PROVINCIA** de Z a A. Se añade el segundo criterio con **Agregar nivel**.
+- Casilla **"Mis datos tienen encabezados"**: así la fila de títulos no se mezcla con los datos.
+- Se puede ordenar por valor, por **color de celda**, color de fuente o icono, y con listas personalizadas (lunes, martes...).
+
+> **Trampa típica:** antes de hacer **subtotales** hay que **ordenar** por el campo que agrupa (por ejemplo, por Servicio). Si no, Excel crea un subtotal cada vez que cambia el valor y salen subtotales repetidos [PO, 3 veces].
+
+### 13.2. Filtros
+- **Autofiltro**: Datos > **Filtro** (o Inicio > Ordenar y filtrar > Filtro). Aparece una **flechita** en cada título. Atajo habitual: **Ctrl + Mayús + L** (no verificado).
+- Desde la flecha: marcar valores, **Filtros de texto** (contiene, comienza por), **Filtros de número** (mayor que, entre, **Diez mejores**, superior al promedio), **Filtros de fecha** (este mes, el año pasado) y **Filtrar por color**.
+- Filtrar **no borra** nada: oculta las filas que no cumplen. **Borrar** el filtro las vuelve a mostrar.
+- **Filtro avanzado** (Datos > Ordenar y filtrar > **Avanzadas**): usa un **rango de criterios** escrito en la hoja y puede **copiar el resultado a otro lugar**.
+- Ejemplo del Ayuntamiento de Salamanca: "las **15 mejores ventas** de la Comunidad Valenciana": se filtra la provincia y después **Filtros de número > Diez mejores**, cambiando 10 por **15**.
+
+### 13.3. Subtotales y esquemas
+**Datos > Esquema > Subtotal** inserta filas de total por grupos y un total general [PO, 3 veces]. Pasos:
+1. **Ordenar** por el campo que agrupa (Servicio).
+2. Datos > Esquema > **Subtotal**.
+3. **Para cada cambio en**: Servicio.
+4. **Usar función**: Suma, **Cuenta (recuento)**, Promedio, **Máx**, **Mín**...
+5. **Agregar subtotal a**: el campo que se calcula (Espera).
+
+Ejemplos oficiales: "espera **mínima** por especialidad" = función **MIN**; "espera **máxima**" = función **MAX**; "número de pacientes" = **Recuento** [PO].
+
+A la izquierda aparecen los **niveles del esquema** (botones **1, 2, 3**): 1 = solo el total general; 2 = los subtotales; 3 = todo. Con **Agrupar / Desagrupar** se crean esquemas a mano. Para quitar los subtotales: Subtotal > **Quitar todos**.
+
+### 13.4. Herramientas de datos
+| Herramienta | Para qué | Ruta |
+|---|---|---|
+| **Texto en columnas** | Separar en columnas un texto con separadores | Datos > Herramientas de datos [PO] |
+| **Relleno rápido** | Completar siguiendo un patrón | Datos > Herramientas de datos [PO] |
+| **Quitar duplicados** | Borrar filas repetidas | Datos > Herramientas de datos |
+| **Validación de datos** | Limitar lo que se puede escribir (lista desplegable, números entre, fechas, longitud) y poner mensajes | Datos > Herramientas de datos [PO] |
+| **Consolidar** | Resumir datos de varias hojas o rangos | Datos > Herramientas de datos |
+| **Análisis de hipótesis** | **Buscar objetivo** (qué valor necesito para llegar a un resultado), **Administrador de escenarios**, Tabla de datos | Datos > Previsión |
+
+**Lista desplegable** [PO]: seleccionar las celdas > **Datos > Validación de datos > Configuración > Permitir: Lista > Origen**: seleccionar las celdas con los valores (o escribirlos separados por punto y coma). En las fichas **Mensaje de entrada** y **Mensaje de error** se personalizan los avisos.
+
+> **Trampa típica:** la **Validación de datos** está en la ficha **Datos**, no en Revisar ni en Fórmulas [PO]. El Excel 2013 la llamaba también "Validar datos".
+
+### 13.5. Tablas de Excel
+Convertir un rango en **tabla**: **Insertar > Tabla** o **Inicio > Dar formato como tabla**. Ventajas:
+- Filtros automáticos en los títulos y **bandas** de color.
+- La tabla **crece sola** al añadir filas; las fórmulas se copian solas en toda la columna.
+- **Fila de totales** (ficha contextual **Diseño de tabla**), con un desplegable para elegir la función.
+- **Referencias estructuradas**: `=[@Venta]*[@Comisión]` en lugar de `=D2*E2` [PO, ver 12.2].
+- Se puede **cambiar el nombre** de la tabla y **convertir en rango** de nuevo.
+
+### 13.6. Vistas y ventanas
+- **Inmovilizar paneles** (Vista > Ventana > **Inmovilizar**): mantiene **visible un área** de la hoja mientras te desplazas por otra [PO].
+  - **Inmovilizar fila superior**: la fila 1 siempre a la vista [PO].
+  - **Inmovilizar primera columna**.
+  - **Inmovilizar paneles**: fija lo que hay **por encima y a la izquierda** de la celda activa. Para fijar las **dos primeras filas**, se selecciona la **fila 3** (o la celda A3) [PO]. Para fijar la fila 1 y la columna A a la vez, se selecciona **B2**.
+- **Dividir**: parte la ventana en 2 o 4 zonas con su propia barra de desplazamiento.
+- **Nueva ventana** y **Organizar todo** (Vista > Ventana): ver **dos libros a la vez** en mosaico, **horizontal, vertical** o cascada [PO: "Vista/Ventana/Organizar todo/Vertical"].
+- **Ver en paralelo** y **Desplazamiento sincrónico**: comparar dos libros.
+- **Ocultar / Mostrar** filas, columnas u hojas (clic derecho).
+- Vistas de libro: **Normal**, **Diseño de página** (con reglas y encabezados), **Ver saltos de página** [PO].
+
+> **Trampa típica:** "Inmovilizar" no protege nada ni impide escribir: solo deja quieta una parte de la pantalla. Para que una fila salga **en cada página impresa** se usa **Imprimir títulos**, no Inmovilizar [PO, ver 11.6].
+
+### 13.7. Proteger hojas y libros
+| Qué quiero | Cómo |
+|---|---|
+| Que no se modifiquen las celdas de una hoja | **Revisar > Proteger hoja**, con o sin contraseña, y marcar qué se permite (seleccionar celdas bloqueadas, dar formato...) [PO] |
+| Dejar algunas celdas editables | Antes de proteger: seleccionarlas > **Formato de celdas > Proteger** > desmarcar **Bloqueada**. Por defecto **todas** las celdas están bloqueadas, pero el bloqueo solo actúa al proteger la hoja |
+| Que no se añadan, borren o muevan hojas | **Revisar > Proteger libro** (protege la **estructura**) [PO] |
+| Que no se pueda **abrir** sin contraseña | **Archivo > Información > Proteger libro > Cifrar con contraseña** |
+| Permitir a ciertas personas editar un rango | Revisar > Proteger > **Permitir editar rangos** |
+
+Ejemplo oficial: proteger el rango F3:F18 → **Revisar > Proteger hoja** > marcar "Seleccionar celdas bloqueadas" > contraseña [PO].
+
+### 13.8. Comentarios y notas
+En Microsoft 365 hay dos cosas distintas (Revisar):
+- **Comentarios**: conversaciones con hilo, para trabajar en equipo; se puede **responder** y **mencionar** a alguien con **@**.
+- **Notas**: los antiguos "comentarios" de Excel 2013: un recuadro amarillo con texto. Esquina roja en la celda. En una nota o comentario, el **tabulador** se escribe con **Ctrl + Tab** [PO].
+
+### 13.9. Personalización del entorno y opciones (Excel)
+**Archivo > Opciones** abre **Opciones de Excel** (categorías similares a Word; no verificado el orden exacto):
+
+| Categoría | Qué se configura |
+|---|---|
+| **General** | Nombre de usuario, tema de Office, **fuente y tamaño predeterminados**, número de hojas de los libros nuevos (no verificado el rótulo). |
+| **Fórmulas** | **Cálculo automático o manual** (con manual, se recalcula con **F9**), **estilo de referencia F1C1**, comprobación de errores. |
+| **Datos** | Opciones de importación y tablas dinámicas. |
+| **Revisión** | Autocorrección y ortografía. |
+| **Guardar** | Formato predeterminado, **Autorrecuperación** (minutos y **ubicación del archivo de autorrecuperación**) [PO], ubicación predeterminada. |
+| **Idioma** / **Accesibilidad** | Idioma de edición y de la interfaz. |
+| **Avanzadas** | Dirección de la selección **después de presionar Entrar**, separador decimal y de miles (**Usar separadores del sistema**), mostrar fórmulas, número de documentos recientes. |
+| **Personalizar cinta de opciones** | Mostrar la ficha **Programador**, crear fichas y grupos. |
+| **Barra de herramientas de acceso rápido** | Añadir comandos [PO]. |
+| **Complementos** | **Solver**, **Herramientas para análisis**. |
+| **Centro de confianza** | Configuración de **macros**, vista protegida, ubicaciones de confianza. |
+
+- Añadir cualquier comando a la barra de acceso rápido: **clic derecho en la barra > Personalizar barra de herramientas de acceso rápido > Más comandos** [PO].
+- Cambiar la carpeta de autorrecuperación: **Archivo > Opciones > Guardar** [PO].
+
+### 13.10. Macros
+- Una **macro** es una **serie de instrucciones que se agrupan para automatizar tareas repetitivas** [PO]. No es un virus (aunque un archivo con macros de origen dudoso puede llevar código malicioso: por eso el Centro de confianza las bloquea).
+- **Grabar**: **Vista > Macros > Grabar macro** (o ficha Programador). Al grabar se puede asignar un **método abreviado** (Ctrl + letra) [la plantilla oficial da por falso que "no se pueda asignar un atajo"].
+- **Modificar**: **Vista > Macros > Ver macros > Modificar**: abre el editor de **Visual Basic para Aplicaciones (VBA)** [PO]. Las macros **no** se escriben en HTML [PO].
+- Para conservarlas, el libro se guarda como **.xlsm** (libro habilitado para macros) [PO, 2 veces]. Si se guarda como .xlsx, las macros se pierden.
+
+## 14. Excel: gráficos, minigráficos y tablas dinámicas
+
+### 14.1. Crear un gráfico
+1. Seleccionar los datos **con sus títulos** (por ejemplo, servicios y número de pacientes).
+2. **Insertar > Gráficos** > elegir el tipo, o **Gráficos recomendados**.
+3. El gráfico aparece **incrustado** en la hoja. Con **Diseño de gráfico > Mover gráfico** se lleva a una **hoja de gráfico** propia.
+
+Atajos: **Alt + F1** crea un gráfico incrustado con el tipo predeterminado; **F11** lo crea en una hoja de gráfico nueva (no verificados en esta sesión).
+
+### 14.2. Tipos de gráfico y cuándo usarlos
+| Tipo | Úsalo para | Ejemplo |
+|---|---|---|
+| **Columnas** (verticales) | Comparar cantidades entre categorías | Pacientes por servicio |
+| **Barras** (horizontales) | Lo mismo, con nombres largos | Consultas por centro de salud |
+| **Líneas** | Evolución en el **tiempo** | Lista de espera mes a mes |
+| **Circular** (y anillos) | **Partes de un todo** (porcentajes). Una sola serie | Reparto de ventas por provincia |
+| **Área** | Evolución acumulada | |
+| **Dispersión (XY)** y **burbujas** | Relación entre dos variables numéricas | Edad y días de ingreso |
+| **Cotizaciones**, **superficie**, **radial** | Usos especiales | |
+| **Histograma**, **cajas y bigotes**, **cascada**, **embudo**, **rectángulos**, **proyección solar**, **mapa** | Tipos modernos (Excel 2016 en adelante) | |
+| **Cuadro combinado** | Dos tipos a la vez, a veces con **eje secundario** | Columnas de importe + línea de porcentaje |
+
+> **Trampa típica:** el gráfico **circular** solo representa **una serie** de datos. Si te piden la evolución en el tiempo, es de **líneas**; si te piden "porcentaje de cada provincia sobre el total", **circular** con etiquetas de porcentaje.
+
+### 14.3. Partes y elementos del gráfico
+**Área del gráfico** (todo el recuadro), **área de trazado** (donde están las barras), **título**, **ejes** (horizontal de categorías y vertical de valores), **títulos de eje**, **leyenda**, **series de datos**, **etiquetas de datos**, **líneas de cuadrícula**, **tabla de datos**, **línea de tendencia**, **barras de error**.
+
+Al seleccionar un gráfico aparecen:
+- Botones a la derecha: **+ Elementos de gráfico**, **pincel Estilos de gráfico**, **embudo Filtros de gráfico**.
+- Fichas contextuales: **Diseño de gráfico** (Agregar elemento de gráfico, **Diseño rápido**, Cambiar colores, Estilos, **Cambiar entre filas y columnas**, **Seleccionar datos**, **Cambiar tipo de gráfico**, **Mover gráfico**) y **Formato** (estilos de forma, relleno, contorno, WordArt, tamaño). En Excel 2013 se llamaban "Herramientas de gráficos > Diseño / Formato".
+
+Lo que ha preguntado el tribunal:
+- **Ver los valores encima o dentro de cada columna**: añadir el elemento **Etiquetas de datos** [PO]. La **Tabla de datos** es otra cosa: pone debajo del gráfico una tablita con los valores.
+- **Incluir una tabla con los resultados** debajo del gráfico: **Diseño > Diseño rápido** y elegir un diseño que la lleve [PO] (también con Agregar elemento > Tabla de datos).
+- **Cambiar la escala** del eje: sí se puede poner **cualquier valor**, con independencia del rango de los datos [PO]: clic derecho en el eje > **Dar formato al eje > Opciones del eje > Límites** mínimo y máximo y **Unidades**.
+- Si los valores abarcan un rango muy grande, se puede usar **escala logarítmica** (misma ventana del eje) [PO].
+- **Color del borde exterior**: doble clic en el gráfico > panel **Formato del área del gráfico** > **Borde** (líneas) > Color [PO].
+- **Leyenda abajo**: + Elementos de gráfico > Leyenda > **Abajo**. **Sin título**: desmarcar Título del gráfico.
+- Mostrar **solo el porcentaje** en un circular: Etiquetas de datos > Más opciones > marcar **Porcentaje** y desmarcar Valor.
+
+### 14.4. Minigráficos
+Son **gráficos diminutos dentro de una celda**, al lado de los datos: **Insertar > Minigráficos > Línea, Columna o Ganancia o pérdida** [PO].
+
+Pasos (pregunta oficial JCyL 2026): **seleccionar la celda donde irá** (G31) > Insertar > Minigráficos > **tipo** > en "Rango de datos" seleccionar **solo los datos de esa fila** (C31:F31) > Aceptar [PO]. Error frecuente: seleccionar toda la tabla (C25:F33).
+
+### 14.5. Tablas dinámicas
+Una **tabla dinámica** **resume** una lista larga en unos segundos: cuenta, suma o promedia agrupando por los campos que elijas, y se reorganiza **arrastrando campos**.
+
+Ejemplo: de 800 filas de lista de espera (Servicio, Agenda, Prioridad, Espera) se obtiene en un momento "promedio de espera por servicio y prioridad".
+
+**Crear** [PO]: hacer clic dentro de los datos > **Insertar > Tabla dinámica** > comprobar el **rango** (o tabla) > elegir **Nueva hoja de cálculo** u Hoja existente > **Aceptar**.
+
+**Panel "Campos de tabla dinámica"**, con **cuatro áreas**:
+
+| Área | Qué hace | Ejemplo oficial [PO] |
+|---|---|---|
+| **Filtros** | Filtra toda la tabla por un campo | Filtrar por PROVINCIA (Ayto. Salamanca) |
+| **Columnas** | Valores del campo como columnas | **Prioridad** |
+| **Filas** | Valores del campo como filas | **Servicio, Agenda** |
+| **Valores** | Lo que se calcula | **Promedio** de Espera |
+
+- En Valores, un campo numérico se **suma** por defecto y uno de texto se **cuenta**. Para cambiarlo: clic en el campo > **Configuración de campo de valor** > **Resumir valores por** (Suma, Cuenta, Promedio, Máx, Mín...) y **Mostrar valores como** (% del total general, % de la columna...).
+- **Agrupar fechas** por años, trimestres y meses: clic derecho en una fecha de la tabla > **Agrupar** > Años y Meses.
+- **Actualizar**: si cambian los datos de origen, la tabla **no** se actualiza sola: **Analizar tabla dinámica > Actualizar** (o clic derecho > Actualizar). **Cambiar origen de datos** si el rango creció.
+
+Fichas contextuales: en Microsoft 365 **Análisis de tabla dinámica** y **Diseño** (en Excel 2013 "Herramientas de tabla dinámica > **Analizar** / **Diseño**"; rótulo actual no verificado).
+
+| Quiero... | Ruta |
+|---|---|
+| Un **campo calculado** (por ejemplo, "Coste día estancia" = Coste / Días) | **Analizar > Cálculos > Campos, elementos y conjuntos > Campo calculado** > nombre y fórmula [PO] |
+| Que al actualizar **no cambie el ancho** de las columnas | **Opciones de tabla dinámica** > desmarcar **Autoajustar anchos de columnas al actualizar** [PO] |
+| Mostrar un texto en lugar de los **errores** | Opciones de tabla dinámica > **Diseño y formato** > **Para valores erróneos, mostrar:** y escribir el valor [PO] |
+| **Quitar los totales generales** | Clic derecho en el encabezado del total > **Quitar total general**, o **Diseño > Totales generales > Desactivado para filas y columnas**; o en Opciones > Totales y filtros desmarcar "Mostrar totales generales" [PO: ambas vías válidas] |
+| Subtotales **en la parte inferior** de cada grupo | Clic derecho en el campo > **Configuración de campo** > **Diseño e impresión** > desmarcar "Mostrar subtotales en la parte superior de cada grupo" [PO]; o Diseño > Subtotales > Mostrar todos los subtotales en la parte inferior |
+| Filtrar con botones | **Segmentación de datos** (y **Escala de tiempo** para fechas) |
+| Gráfico de la tabla | **Gráfico dinámico** (Analizar > Gráfico dinámico) |
+
+> **Trampa típica:** la tabla dinámica **no modifica** los datos de origen; es un resumen. Y no se actualiza sola: hay que pulsar **Actualizar** [no verificado como regla absoluta: se puede marcar "Actualizar al abrir el archivo"].
+
+## 15. Sistemas ofimáticos colaborativos
+
+### 15.1. Qué son
+Un **sistema ofimático colaborativo** permite que **varias personas trabajen sobre los mismos documentos**, a la vez o por turnos, **desde cualquier lugar**, porque los archivos están **en la nube** y no en un solo ordenador. Ejemplos:
+- **Microsoft 365**: Word, Excel, PowerPoint, Outlook, **OneDrive**, **SharePoint**, **Teams**, OneNote, Forms, Planner, Loop.
+- **Google Workspace**: Docs, Sheets, Slides, Gmail, Drive, Meet.
+- Alternativas libres: Nextcloud, Collabora/LibreOffice Online.
+
+Ejemplo real: tres compañeras de una Gerencia de Atención Primaria rellenan a la vez la misma hoja de Excel de turnos guardada en SharePoint, sin enviarse copias por correo.
+
+### 15.2. Piezas de Microsoft 365
+| Servicio | Para qué |
+|---|---|
+| **OneDrive** | Tu **almacenamiento personal** en la nube; sincroniza con el Explorador de archivos [PO, sección 2.2]. |
+| **SharePoint** | Sitios y bibliotecas de documentos **de un equipo u organización** (la "unidad compartida" moderna). |
+| **Teams** | **Chat**, **equipos y canales**, **reuniones** y videollamadas, y pestaña **Archivos** (que guarda en SharePoint). |
+| **Outlook** | Correo, calendario, contactos (sección 18). |
+| **Office en la Web** | Word, Excel y PowerPoint **en el navegador**, sin instalar nada. |
+| **Forms / Planner / To Do** | Formularios y encuestas / tableros de tareas / listas personales. |
+
+### 15.3. Funciones colaborativas de Word y Excel
+- **Compartir** (botón arriba a la derecha): se envía un **vínculo** y se elige el permiso: **puede editar** o **puede ver**; y a quién vale el vínculo: **personas específicas**, **personas de la organización** o **cualquier persona con el vínculo** (rótulos no verificados en esta sesión).
+- **Coautoría**: si el archivo está en **OneDrive o SharePoint**, varias personas lo editan **a la vez**; se ve quién está dentro y por dónde escribe.
+- **Autoguardado**: en archivos de la nube, guarda solo cada pocos segundos (sección 8.6).
+- **Comentarios** con hilo y **@menciones** (al mencionar a alguien, le llega un aviso por correo).
+- **Control de cambios** (Revisar > Seguimiento): marca quién cambia qué; luego se **aceptan o rechazan**. El nombre que aparece es el de **Archivo > Opciones > General** [PO].
+- **Historial de versiones**: ver y **restaurar** versiones anteriores.
+- **Comparar** dos versiones (Word: Revisar > Comparar).
+- **Bloquear autores** / **Restringir edición** (Word).
+
+### 15.4. Ventajas y riesgos
+- Ventajas: una **única versión** del documento, acceso desde cualquier dispositivo, menos correos con adjuntos, trabajo remoto.
+- Riesgos: **permisos mal dados** (un vínculo "cualquier persona" con datos de pacientes), dependencia de Internet, borrados accidentales (se recuperan con el historial o la papelera de OneDrive/SharePoint).
+- Buenas prácticas: compartir con **personas concretas**, revisar quién tiene acceso, no subir datos de salud a servicios no autorizados por la organización.
+
+## 16. Internet: conceptos elementales, protocolos y servicios
+
+### 16.1. Qué es Internet
+**Internet** es una **red mundial de redes** de ordenadores que se comunican con un mismo "idioma": los protocolos **TCP/IP**. Nadie es su dueño; cada red se conecta a otras.
+
+Conceptos de red que salen en examen:
+| Concepto | Qué es |
+|---|---|
+| **Red de área local (LAN)** | La red de un edificio u oficina. **MAN**: de una ciudad. **WAN**: de gran extensión (Internet es la mayor WAN). |
+| **Intranet** | Red **privada** de una organización que usa la tecnología de Internet (el portal del empleado). **Extranet**: parte de la intranet abierta a usuarios externos autorizados. |
+| **Router** (encaminador) | Conecta tu red local con otras redes (con Internet) y decide por dónde va cada paquete. |
+| **Módem / ONT** | Convierte la señal de la línea (ADSL, fibra) para el equipo. |
+| **Switch** (conmutador) | Une los ordenadores de una misma red local por cable. |
+| **Puerta de enlace (gateway)** | Equipo que hace de **puerta entre redes**: por él salen los equipos de la red local hacia otras redes. El tribunal dio por buena "equipo que permite el acceso de una máquina a la red local" [PO]. |
+| **Wifi** | Red local **sin cables**. |
+| **Proxy** | Intermediario entre tus equipos e Internet (filtra, guarda caché). |
+| **Cortafuegos (firewall)** | Filtra el tráfico permitido y bloqueado. |
+| **VPN** | "Túnel" cifrado para conectarse a la red de la oficina desde fuera (teletrabajo). |
+| **Ancho de banda** | Velocidad de la conexión, en **bits por segundo** (Mbps, Gbps). |
+| **Servidor / cliente** | El servidor ofrece un servicio (una web, el correo); el cliente lo pide (tu navegador). |
+
+### 16.2. Direcciones IP y nombres de dominio
+- **Dirección IP**: número que **identifica a cada equipo conectado** a una red [PO, 2 veces]. Dos equipos de la misma red **no pueden tener la misma IP** [PO].
+- **IPv4**: **cuatro números del 0 al 255 separados por puntos**: `192.168.1.25` [PO]. **IPv6**: más larga, en hexadecimal y separada por dos puntos (`2001:db8::1`), porque las IPv4 se agotaron.
+- **IP fija (estática)** o **dinámica**: las dinámicas las asigna automáticamente el servidor **DHCP** [PO, 2 veces], **no** el SMTP.
+- **IP pública** (la que te ve Internet) y **privada** (dentro de la oficina, como 192.168.x.x).
+- **Dominio**: nombre fácil de recordar en lugar de la IP: `saludcastillayleon.es`, `aytosalamanca.gob.es`. La terminación es el **dominio de primer nivel**: `.es` (España), `.eu`, `.com`, `.org`, `.gob.es` (Administraciones públicas españolas).
+- **DNS** (sistema de nombres de dominio): **traduce los nombres de dominio en direcciones IP** [pregunta oficial JCyL Administrativo]. Es como la "guía telefónica" de Internet.
+- **URL**: dirección completa de un recurso: `https://www.aytosalamanca.gob.es/es/tramites/index.html` = **protocolo** (https) + **servidor/dominio** (www.aytosalamanca.gob.es) + **ruta** (/es/tramites/) + **archivo**.
+
+### 16.3. Protocolos
+Un **protocolo** es un conjunto de **reglas** para que dos equipos se entiendan.
+
+| Protocolo | Para qué sirve |
+|---|---|
+| **TCP/IP** | Base de Internet: IP dirige los paquetes; TCP garantiza que lleguen completos y en orden. |
+| **HTTP** | Transferir **páginas web** entre servidor y navegador. |
+| **HTTPS** | HTTP **seguro**: añade una capa de **cifrado** (TLS) [PO]. Se ve el **candado** en la barra de direcciones. |
+| **FTP** | **Transferir archivos** entre cliente y servidor [PO]. (SFTP/FTPS: versiones seguras.) |
+| **SMTP** | **Enviar** correo electrónico [PO]. |
+| **POP3** | **Descargar** el correo del servidor al equipo (normalmente lo borra del servidor). |
+| **IMAP** | **Leer el correo dejándolo en el servidor**, sincronizado en todos tus dispositivos. |
+| **DNS** | Traducir nombres de dominio a IP. |
+| **DHCP** | **Asignar IP automáticamente** a los equipos de una red. |
+| **ARP** | Averiguar la dirección física (MAC) de un equipo a partir de su IP. |
+| **SSH / Telnet** | Manejar otro equipo a distancia (SSH cifrado; Telnet sin cifrar). |
+
+> **Trampa típica:** **SMTP envía**, **POP3 e IMAP reciben**. **DHCP** reparte direcciones IP; **DNS** traduce nombres. El tribunal mezcla estos cuatro en las opciones [PO].
+
+### 16.4. Servicios de Internet
+- **World Wide Web (WWW)**: las páginas web enlazadas por hipervínculos.
+- **Correo electrónico** (sección 18).
+- **Transferencia de archivos** (FTP, servicios en la nube).
+- **Mensajería instantánea** y **videoconferencia** (Teams, WhatsApp, Meet).
+- **Almacenamiento en la nube** (OneDrive, Drive).
+- **Foros, blogs, redes sociales**, **streaming** (vídeo y audio en directo).
+- **Comercio y banca electrónica**.
+- **Administración electrónica**: **sedes electrónicas**, registro electrónico, notificaciones. Para identificarse: **certificado digital** (que el navegador presenta a la sede) [PO], DNI electrónico o Cl@ve.
+
+### 16.5. Buscadores y operadores de búsqueda
+Un **buscador** (Google, Bing, DuckDuckGo) localiza páginas por palabras clave. **No confundir** con el **navegador** (el programa).
+
+| Operador | Efecto | Ejemplo |
+|---|---|---|
+| `" "` (comillas) | Frase exacta | `"lista de espera quirúrgica"` |
+| `-` | Excluir una palabra | `oposiciones -policía` |
+| `OR` | Una u otra | `auxiliar OR administrativo` |
+| `site:` | Solo en un sitio o dominio | `site:boe.es estatuto marco` |
+| **`filetype:`** | Solo un **tipo de archivo** | `filetype:xlsx presupuesto` [PO] |
+| `*` | Comodín (cualquier palabra) | `"ley * de procedimiento"` |
+
+(Operadores de Google; su funcionamiento exacto puede cambiar: no verificado en esta sesión.)
+
+### 16.6. Términos web
+- **Cookies**: pequeños archivos que la web guarda en tu navegador (sesión, preferencias, publicidad).
+- **Caché**: copia local de páginas para que carguen antes.
+- **Hipervínculo** (enlace): texto o imagen que lleva a otra página.
+- **Página de inicio**: la que se abre al arrancar el navegador.
+- **Descarga** (bajar archivos) y **subida** (enviar archivos).
+
+## 17. Navegadores: Microsoft Edge, Google Chrome y Mozilla Firefox
+
+### 17.1. Qué es un navegador
+Un **navegador web** es el programa que **muestra las páginas web**: pide la página al servidor (HTTP/HTTPS) y la presenta en pantalla.
+
+| Navegador | Empresa | Rasgos |
+|---|---|---|
+| **Microsoft Edge** | Microsoft | **Viene con Windows 11**. Basado en Chromium (el mismo motor que Chrome). Sustituye a Internet Explorer; tiene **modo Internet Explorer** para webs antiguas de la Administración (no verificado). |
+| **Google Chrome** | Google | El más usado. Se sincroniza con la cuenta de Google. |
+| **Mozilla Firefox** | Fundación Mozilla | **Software libre**, centrado en la privacidad. |
+| Safari / Opera | Apple / Opera | Safari en Mac e iPhone. |
+
+**No son navegadores**: Windows (sistema operativo), Outlook (correo), Google (buscador/empresa) [PO, 2 veces].
+
+### 17.2. Funciones comunes
+- **Barra de direcciones**: escribir la URL **o** una búsqueda (se usa el buscador predeterminado).
+- **Pestañas**: varias páginas en la misma ventana.
+- **Favoritos** (Edge) o **marcadores** (Chrome y Firefox): guardar direcciones para volver. **Barra de favoritos/marcadores** bajo la barra de direcciones.
+- **Historial**: lista de páginas visitadas, por fecha. Se puede **borrar**.
+- **Descargas**: lista de archivos bajados y su carpeta.
+- **Navegación privada**: no guarda historial, cookies ni datos de formularios **en el equipo** al cerrar. Se llama **InPrivate** en Edge, **incógnito** en Chrome y **ventana privada** en Firefox. **No te hace anónimo** ante la web ni ante tu empresa.
+- **Borrar datos de navegación**: historial, cookies, caché, contraseñas.
+- **Imprimir**, **buscar en la página**, **zoom**, **pantalla completa**.
+- **Extensiones** o complementos: pequeños programas añadidos (bloqueador de anuncios, firma electrónica).
+- **Gestor de contraseñas** y **autorrelleno**.
+- **Sincronización** con la cuenta (Microsoft, Google, Firefox) para tener favoritos e historial en varios equipos.
+
+### 17.3. Atajos de teclado (iguales o casi en los tres)
+| Atajo | Acción |
+|---|---|
+| **Ctrl + T** | Nueva **pestaña** |
+| **Ctrl + W** (o Ctrl + F4) | **Cerrar** la pestaña |
+| **Ctrl + Mayús + T** | **Reabrir** la última pestaña cerrada |
+| **Ctrl + N** | Nueva **ventana** |
+| **Ctrl + Mayús + N** | Ventana **InPrivate / incógnito** (Edge y Chrome); en Firefox, **Ctrl + Mayús + P** |
+| **Ctrl + Tab** / **Ctrl + Mayús + Tab** | Pestaña siguiente / anterior |
+| **Ctrl + D** | Guardar la página en **favoritos / marcadores** |
+| **Ctrl + Mayús + B** | Mostrar u ocultar la barra de favoritos/marcadores |
+| **Ctrl + H** | **Historial** |
+| **Ctrl + J** | **Descargas** |
+| **Ctrl + Mayús + Supr** | **Borrar datos de navegación** |
+| **F5** o **Ctrl + R** | **Recargar** la página |
+| **Ctrl + F** | **Buscar** texto en la página |
+| **Ctrl + L**, **Alt + D** o **F6** | Ir a la **barra de direcciones** |
+| **Alt + flecha izquierda / derecha** | **Atrás / Adelante** |
+| **Alt + Inicio** | Página de inicio |
+| **Ctrl + P** | Imprimir |
+| **Ctrl + +** / **Ctrl + −** / **Ctrl + 0** | Acercar / alejar / zoom normal |
+| **F11** | Pantalla completa |
+
+(Tabla no verificada en esta sesión en las páginas de ayuda de cada navegador; son los atajos estándar de los tres.)
+
+### 17.4. Menús principales
+| | Microsoft Edge | Google Chrome | Mozilla Firefox |
+|---|---|---|---|
+| Botón del menú | **"..." Configuración y más** (arriba a la derecha) | **⋮ (tres puntos verticales)** "Personaliza y controla Google Chrome" | **≡ (tres rayas)** "Abrir menú de aplicación" |
+| Guardar páginas | **Favoritos** (icono de estrella; **Ctrl + Mayús + O** abre el panel, no verificado) | **Marcadores** y lista de lectura | **Marcadores**; la **Biblioteca** reúne marcadores, historial y descargas |
+| Opciones | **Configuración**: Perfiles, Privacidad, búsqueda y servicios, Apariencia, Inicio, Descargas, Navegador predeterminado... | **Configuración**: Tú y Google, Autocompletar, Privacidad y seguridad, Buscador, Navegador predeterminado, Al abrir... | **Ajustes**: General, Inicio, Buscar, Privacidad y seguridad, Sincronizar |
+| Funciones propias | **Colecciones**, **lector inmersivo**, **Copilot**, modo IE, pestañas verticales | Integración con la cuenta de Google, traductor | Protección contra rastreo mejorada, contenedores |
+
+(Rótulos de menús no verificados en esta sesión: cambian con cada actualización.)
+
+> **Trampa típica:** "favoritos" es el nombre en **Edge** (y en el antiguo Internet Explorer); Chrome y Firefox los llaman **marcadores**. En los tres se guardan con **Ctrl + D**.
+
+## 18. Correo electrónico: conceptos y funcionamiento. Outlook
+
+### 18.1. Cómo funciona
+El correo electrónico envía mensajes entre **buzones** a través de **servidores de correo**:
+1. Escribes el mensaje en tu **cliente** (Outlook) o en el **webmail** (en el navegador).
+2. Tu programa lo entrega a tu servidor con **SMTP**, y este lo envía al servidor del destinatario (también por SMTP) [PO].
+3. El destinatario lo **recibe** con **POP3** (lo descarga) o **IMAP** (lo deja en el servidor y sincroniza), o con Exchange en las organizaciones.
+
+**Dirección de correo**: `usuario@dominio` → `ana.garcia@saludcastillayleon.es`. El **@** ("arroba") separa el nombre del buzón del dominio. No lleva espacios ni tildes.
+
+### 18.2. Partes de un mensaje
+| Campo | Para qué |
+|---|---|
+| **De** | Remitente. |
+| **Para** | Destinatarios principales. Varias direcciones se separan con **punto y coma (;)** [PO]. |
+| **CC** (con copia) | Copia a otras personas, y **todos ven** a quién se ha enviado [PO]. |
+| **CCO** (con copia oculta) | Copia **sin que los demás destinatarios lo vean** [PO, 4 veces]. Para enviar a varias personas sin que se conozcan entre sí: todas en **CCO**, dejando Para y CC vacíos [PO]. |
+| **Asunto** | Tema del mensaje: breve y descriptivo. |
+| **Cuerpo** | El texto. |
+| **Adjuntos** | Archivos que se envían (clip). |
+| **Firma** | Datos del remitente al final (nombre, puesto, teléfono). |
+
+En Outlook, si no ves el campo CCO: en la ventana del mensaje, ficha **Opciones > Mostrar campos > CCO** (no verificado), o pulsar el botón **CC/CCO**.
+
+**Acciones con un mensaje recibido**:
+- **Responder**: solo al remitente. **No** incluye los adjuntos.
+- **Responder a todos**: al remitente y a todos los del Para y CC (nunca a los de CCO).
+- **Reenviar**: a otra persona, **con** los adjuntos.
+
+> **Trampa típica:** **CC** = todos lo ven; **CCO** = nadie más lo ve. Si pones a 40 pacientes en "Para", todos ven las direcciones de los demás: es un fallo de **protección de datos**. Se usa **CCO**.
+
+### 18.3. Normas de uso ("netiqueta")
+Reglas básicas del correo y los mensajes de texto profesionales [PO]:
+- **Asunto descriptivo** y orientado a la acción ("Solicitud de cita - Revisión de expediente 25/2026").
+- Contenido **breve y organizado**: un tema por mensaje, párrafos cortos. "Cuanto más extenso, mejor" es **falso**; "no hace falta organizar el contenido" es **falso** [PO].
+- No escribir todo en **MAYÚSCULAS** (equivale a gritar).
+- Revisar antes de enviar: destinatarios, adjuntos, ortografía.
+- Usar **Responder a todos** solo cuando todos deben enterarse.
+- No reenviar cadenas ni abrir adjuntos sospechosos (phishing, sección 4).
+
+### 18.4. Límites y seguridad
+- Los servidores limitan el **tamaño de los adjuntos**. En una cuenta personal de **Gmail** el límite es **25 MB** por mensaje; si se supera, Gmail ofrece enviar un enlace de Google Drive (dato de la ayuda de Google; no verificado en esta sesión; la pregunta oficial JCyL Administrativo 2026 no tiene plantilla en el banco). En Outlook.com, 20 MB (no verificado).
+- **Spam** (correo basura): Outlook lo manda a **Correo no deseado**.
+- **Phishing**: correos que imitan a un banco o a la Administración para robar datos.
+- Correo **cifrado** y **firmado** con certificado digital (S/MIME).
+
+### 18.5. Microsoft Outlook
+Outlook es el **cliente de correo** de Microsoft 365, con **Correo, Calendario, Contactos (Personas), Tareas y Notas**. En 2024-2025 Microsoft está pasando del **Outlook clásico** al **nuevo Outlook**, más parecido al de la web (no verificado el calendario de la transición). Los exámenes preguntan casi siempre por las rutas del Outlook clásico (2013 / 365).
+
+| Quiero... | Cómo (Outlook clásico) |
+|---|---|
+| Que los correos de un **remitente** o con una **palabra en el asunto** ("viajes") vayan solos a una carpeta | **Reglas**: ficha **Inicio > Mover > Reglas** > Crear regla [PO, 3 veces] |
+| **Programar** el envío (que salga más tarde) | En el mensaje: ficha **Opciones > Retrasar entrega** > **No entregar antes de** [PO] |
+| **Respuestas automáticas** de ausencia (fuera de la oficina) | **Archivo > Respuestas automáticas** (no verificado; la plantilla oficial JCyL Administrativo 2026 no está en el banco) |
+| Crear una **firma** | Archivo > Opciones > Correo > **Firmas** (no verificado) |
+| Pedir **confirmación de entrega o de lectura** | Mensaje > Opciones > Seguimiento > **Solicitar una confirmación de entrega / de lectura** (no verificado) |
+| Marcar un mensaje como importante | **Importancia alta** (signo de exclamación) |
+| Convocar una **reunión** | **Calendario** > **Nueva reunión** [PO]; se invita a los asistentes, que **aceptan, rechazan o proponen nueva hora**. El **Asistente para programación** muestra cuándo están libres. |
+| Gestionar **contactos** | **Personas / Contactos**: ver, crear y editar **contactos y listas (grupos) de contactos**, y enviar correos a esas listas [PO]. También se puede añadir como contacto al remitente de un mensaje. |
+| Tareas pendientes | **Tareas** (y To Do) |
+
+- Los datos de Outlook en el PC pueden guardarse en archivos **.pst** (carpetas personales) u **.ost** (copia sin conexión) (no verificado).
+- Carpetas por defecto: **Bandeja de entrada, Borradores, Elementos enviados, Elementos eliminados, Correo no deseado, Bandeja de salida, Archivo**.
+
+> **Trampa típica:** las reuniones se fijan en el **Calendario**, no en "Tareas", ni en "Diario", ni en una supuesta herramienta "Reuniones" [PO]. Y las reglas sí pueden mover correos por **palabras del asunto**, no solo por remitente [PO].
+
+## Para recordar
+
+1. **Windows + L** bloquea el equipo (la pregunta más repetida); **Windows + E** abre el Explorador; **Alt + F4** cierra la ventana; **Alt + Tab** cambia de ventana.
+2. Borrar sin pasar por la Papelera: **Mayús + Supr**. Cambiar nombre: **F2**. Seleccionar archivos sueltos: **Ctrl + clic**.
+3. **Hardware** = lo físico; **software** = los programas. La **BIOS** y los **drivers** son software. **1 byte = 8 bits**; escala K-M-G-T-P-E-Z-Y de 1.024 en 1.024.
+4. **Ransomware** cifra y pide rescate; **phishing** es un engaño para robar datos; **freeware** no es una amenaza.
+5. Word: **Marca de agua** en **Diseño**; **Columnas** y **Saltos** en **Disposición** (antes Diseño de página); **Letra capital**, **SmartArt**, **Salto de página** y **Número de página** en **Insertar**; **Nota al pie** en **Referencias**; **Contar palabras** en **Revisar**.
+6. **Ctrl + Z** deshace y **Ctrl + Y** rehace; **Mayús + F3** cambia mayúsculas/minúsculas; **Ctrl + B** abre el panel de navegación para buscar.
+7. **Marcar como final** = solo lectura sin contraseña; **Cifrar con contraseña** = pide clave para abrir. Macros: **Centro de confianza**. Nombre de usuario: **Opciones > General**.
+8. Excel: la **celda** es la intersección de fila y columna; el libro es **.xlsx** (con macros **.xlsm**); **Alt + Intro** = nueva línea en la celda.
+9. Fórmulas: empiezan por **=**, argumentos separados por **;**, texto entre **comillas dobles**; **$F$21** es absoluta (F4 alterna).
+10. **PROMEDIO** (no "MEDIA"); **CONTAR** cuenta números; **CONTAR.SI**/**SUMAR.SI** una condición; **SUMAR.SI.CONJUNTO** empieza por el rango a sumar; **BUSCARV** busca en la primera columna (FALSO = exacta).
+11. Errores: **#¡VALOR!** tipo de argumento no válido; **#¡DIV/0!** división entre cero; **#N/A** no encuentra; **#¿NOMBRE?** texto no reconocido; **#¡REF!** referencia borrada.
+12. **Subtotales**: primero **ordenar**, luego Datos > Esquema > Subtotal. **Validación de datos** en **Datos**; **Proteger hoja/libro** en **Revisar**; **Inmovilizar** y **Macros** en **Vista**.
+13. **Imprimir títulos > Repetir filas en extremo superior: $1:$1** para repetir la fila de títulos en cada página; **Insertar salto de página** para separar tabla y gráfico.
+14. Tabla dinámica: **Insertar > Tabla dinámica**; áreas **Filtros, Columnas, Filas, Valores**; **campo calculado** en Analizar > Cálculos; se **actualiza** a mano.
+15. Red y correo: **IP** identifica al equipo; **DNS** traduce nombres; **DHCP** asigna IP; **HTTPS** cifra; **FTP** transfiere archivos; **SMTP** envía; **CC** visible, **CCO** oculto; reuniones en el **Calendario**; reglas en **Inicio > Reglas**.

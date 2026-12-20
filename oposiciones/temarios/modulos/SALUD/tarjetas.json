@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "SALUD-001",
+  "pregunta": "¿Qué tres capas tiene el sistema sanitario público de CyL?",
+  "respuesta": "Política (Junta y Consejería), gestión (Gerencia Regional de Salud) y territorio (Áreas y Zonas Básicas de Salud).",
+  "cita": "Ley 8/2010, arts. 6, 7, 13-15 y 26",
+  "seccion": "1. Idea general y cómo está montado el sistema sanitario de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-002",
+  "pregunta": "¿Qué norma es hoy el reglamento de la Gerencia Regional de Salud?",
+  "respuesta": "El Decreto 42/2016, de 10 de noviembre, modificado por el Decreto 20/2026, de 29 de junio.",
+  "cita": "Decreto 42/2016 (BOCYL 11-11-2016); Decreto 20/2026 (BOCYL 30-6-2026)",
+  "seccion": "1. Idea general y cómo está montado el sistema sanitario de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-003",
+  "pregunta": "¿Qué decreto fija la estructura orgánica de la Consejería de Sanidad y Bienestar Social?",
+  "respuesta": "El Decreto 17/2026, de 29 de junio (BOCYL 30-6-2026; en vigor el 2-7-2026).",
+  "cita": "Decreto 17/2026",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-004",
+  "pregunta": "¿Sigue vigente el Decreto 12/2022 de estructura de la Consejería de Sanidad?",
+  "respuesta": "No. Lo derogó el Decreto 17/2026.",
+  "cita": "Decreto 17/2026, disposición derogatoria",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-005",
+  "pregunta": "¿Cuántos órganos directivos centrales tiene la Consejería y cuáles son?",
+  "respuesta": "Cinco: Viceconsejería de Sanidad, Viceconsejería de Bienestar Social, Secretaría General, DG de Salud Pública y DG de Planificación Sanitaria, Investigación e Innovación.",
+  "cita": "art. 2 Decreto 17/2026",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-006",
+  "pregunta": "¿A qué órgano de la Consejería está adscrita la Gerencia Regional de Salud?",
+  "respuesta": "A la Viceconsejería de Sanidad.",
+  "cita": "art. 3 Decreto 17/2026",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-007",
+  "pregunta": "¿La DG de Asistencia Sanitaria es de la Consejería?",
+  "respuesta": "No. Es de la Gerencia Regional de Salud.",
+  "cita": "art. 9 Decreto 42/2016 (red. Decreto 20/2026)",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-008",
+  "pregunta": "¿Qué DG de la Consejería acredita la formación continuada de los profesionales sanitarios?",
+  "respuesta": "La DG de Salud Pública.",
+  "cita": "art. 7 Decreto 17/2026",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-009",
+  "pregunta": "¿Quién elabora el anteproyecto del Plan de Salud?",
+  "respuesta": "La DG de Planificación Sanitaria, Investigación e Innovación.",
+  "cita": "art. 8 Decreto 17/2026",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-010",
+  "pregunta": "¿Qué unidad con rango de sección está adscrita a la Secretaría General?",
+  "respuesta": "La Unidad de Archivo Central.",
+  "cita": "art. 5 Orden SAN/1204/2026",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-011",
+  "pregunta": "¿Qué naturaleza jurídica tiene la Gerencia Regional de Salud?",
+  "respuesta": "Organismo autónomo con personalidad jurídica, patrimonio y tesorería propios.",
+  "cita": "art. 26 Ley 8/2010",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-012",
+  "pregunta": "¿Quién preside la Gerencia Regional de Salud?",
+  "respuesta": "El titular de la Consejería competente en sanidad, no el Director Gerente.",
+  "cita": "art. 31 Ley 8/2010",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-013",
+  "pregunta": "¿Quién nombra al Director Gerente de la Gerencia Regional de Salud?",
+  "respuesta": "La Junta de Castilla y León, a propuesta del Consejero.",
+  "cita": "art. 7 Decreto 42/2016",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-014",
+  "pregunta": "¿Qué rango tiene el Director Gerente?",
+  "respuesta": "Rango de Secretario General. Es el jefe superior del personal.",
+  "cita": "art. 7 Decreto 42/2016; art. 32.2.g Ley 8/2010",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-015",
+  "pregunta": "¿Quién es el Director económico, presupuestario y financiero?",
+  "respuesta": "El titular de la Secretaría General de la Consejería.",
+  "cita": "art. 32 bis Ley 8/2010",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-016",
+  "pregunta": "¿A quién corresponde tramitar los expedientes de contratación pública de la Gerencia?",
+  "respuesta": "Al Director económico, presupuestario y financiero.",
+  "cita": "art. 32 bis.2.e Ley 8/2010",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-017",
+  "pregunta": "¿Cuál es el órgano de participación de la Gerencia Regional de Salud?",
+  "respuesta": "La Comisión Permanente del Consejo Castellano y Leonés de Salud.",
+  "cita": "art. 33 Ley 8/2010",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-018",
+  "pregunta": "¿Cuántas Direcciones Generales tiene hoy la Gerencia y cuáles?",
+  "respuesta": "Cinco: Asistencia Sanitaria; Cuidados y Humanización; Salud Digital e Infraestructuras Sanitarias; Calidad, Evaluación e Inspección Sanitaria; Personal y Desarrollo Profesional.",
+  "cita": "art. 9 Decreto 42/2016 (red. Decreto 20/2026)",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-019",
+  "pregunta": "¿Qué DG gestiona la responsabilidad patrimonial y los expedientes disciplinarios?",
+  "respuesta": "La DG de Calidad, Evaluación e Inspección Sanitaria.",
+  "cita": "art. 13 Decreto 42/2016 (red. Decreto 20/2026)",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-020",
+  "pregunta": "¿Qué actos de la Gerencia ponen fin a la vía administrativa?",
+  "respuesta": "Los del Presidente y, en materia de personal, los del Director Gerente y los Directores Generales.",
+  "cita": "art. 43 Ley 8/2010; art. 20 Decreto 42/2016",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-021",
+  "pregunta": "¿Qué unidad depende directamente del Director Gerente según la Orden SAN/1204/2026?",
+  "respuesta": "La Dirección Técnica de Control de Costes.",
+  "cita": "art. 28 Orden SAN/1204/2026",
+  "seccion": "4. Los servicios centrales de la Gerencia (Orden SAN/1204/2026, Título III)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-022",
+  "pregunta": "¿Qué servicio tramita los traslados por causa de salud y coordina los Servicios de Prevención?",
+  "respuesta": "El Servicio de Seguridad y Salud en el Trabajo (DG de Personal y Desarrollo Profesional).",
+  "cita": "art. 67 Orden SAN/1204/2026",
+  "seccion": "4. Los servicios centrales de la Gerencia (Orden SAN/1204/2026, Título III)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-023",
+  "pregunta": "¿De quién depende funcionalmente la Tesorería Delegada?",
+  "respuesta": "De la Consejería de Hacienda (orgánicamente, de la Gerencia).",
+  "cita": "art. 40 Ley 8/2010; art. 22 Decreto 42/2016",
+  "seccion": "4. Los servicios centrales de la Gerencia (Orden SAN/1204/2026, Título III)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-024",
+  "pregunta": "¿Qué órgano gestiona de forma integrada primaria y especializada en un Área de Salud?",
+  "respuesta": "La Gerencia de Asistencia Sanitaria.",
+  "cita": "arts. 15-16 Decreto 42/2016",
+  "seccion": "5. La estructura periférica de la Gerencia Regional de Salud",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-025",
+  "pregunta": "¿De quién dependen orgánicamente las Gerencias de Asistencia Sanitaria?",
+  "respuesta": "Del Presidente de la Gerencia (el Consejero), no del Director Gerente.",
+  "cita": "art. 15 Decreto 42/2016",
+  "seccion": "5. La estructura periférica de la Gerencia Regional de Salud",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-026",
+  "pregunta": "¿Qué seis Gerencias de Asistencia Sanitaria creó el Decreto 42/2016?",
+  "respuesta": "Ávila, El Bierzo, Palencia, Segovia, Soria y Zamora.",
+  "cita": "Decreto 42/2016, disposición adicional primera",
+  "seccion": "5. La estructura periférica de la Gerencia Regional de Salud",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-027",
+  "pregunta": "¿A qué DG está adscrita la Gerencia de Emergencias Sanitarias?",
+  "respuesta": "A la DG de Asistencia Sanitaria.",
+  "cita": "art. 17 Decreto 42/2016",
+  "seccion": "5. La estructura periférica de la Gerencia Regional de Salud",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-028",
+  "pregunta": "¿Cómo se nombra al Gerente de Asistencia Sanitaria?",
+  "respuesta": "Por libre designación, por el Consejero.",
+  "cita": "art. 16 Decreto 42/2016",
+  "seccion": "5. La estructura periférica de la Gerencia Regional de Salud",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-029",
+  "pregunta": "¿Qué diferencia hay entre Sistema de Salud y Sistema Público de Salud?",
+  "respuesta": "El Sistema de Salud incluye recursos públicos y privados; el Sistema Público, solo los públicos (Comunidad y Corporaciones Locales).",
+  "cita": "arts. 1 y 9 Ley 8/2010",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-030",
+  "pregunta": "¿A quién se garantiza la atención de urgencia y emergencia?",
+  "respuesta": "A todas las personas, sea cual sea su situación administrativa.",
+  "cita": "art. 3.2 Ley 8/2010",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-031",
+  "pregunta": "¿Quién nombra al Defensor del Usuario del Sistema de Salud?",
+  "respuesta": "La Junta de Castilla y León, a propuesta del Consejero.",
+  "cita": "art. 5.5 Ley 8/2010",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-032",
+  "pregunta": "¿Son vinculantes las recomendaciones del Defensor del Usuario?",
+  "respuesta": "No. Sus propuestas, recomendaciones y sugerencias no son ejecutivas.",
+  "cita": "art. 5 Ley 8/2010",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-033",
+  "pregunta": "¿A qué órgano está adscrito el Defensor del Usuario?",
+  "respuesta": "A la Consejería competente en sanidad; es independiente y consultivo.",
+  "cita": "art. 5 Ley 8/2010",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-034",
+  "pregunta": "¿Quién aprueba las Zonas Básicas de Salud?",
+  "respuesta": "La Consejería competente en sanidad.",
+  "cita": "art. 7.m Ley 8/2010",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-035",
+  "pregunta": "¿Quién crea las Áreas de Salud o las modifica cuando cambian límites provinciales?",
+  "respuesta": "La Junta de Castilla y León.",
+  "cita": "art. 6 Ley 8/2010",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-036",
+  "pregunta": "¿Qué competencia sanitaria tienen los Ayuntamientos sobre los consultorios locales?",
+  "respuesta": "Construirlos, conservarlos y mantenerlos.",
+  "cita": "art. 8 Ley 8/2010",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-037",
+  "pregunta": "¿Cuántos principios rectores tiene el art. 2 de la Ley 8/2010?",
+  "respuesta": "22 (letras a-v), entre ellos humanización, universalización y financiación pública.",
+  "cita": "art. 2 Ley 8/2010",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-038",
+  "pregunta": "¿Cuál es la estructura fundamental del Sistema Público de Salud de CyL?",
+  "respuesta": "El Área de Salud.",
+  "cita": "art. 14 Ley 8/2010",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-039",
+  "pregunta": "¿Con qué se accede al Sistema Público de Salud?",
+  "respuesta": "Con la tarjeta sanitaria individual.",
+  "cita": "art. 10 Ley 8/2010",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-040",
+  "pregunta": "¿Con cuántos hospitales cuenta, como mínimo, cada Área de Salud?",
+  "respuesta": "Al menos con un hospital o complejo asistencial.",
+  "cita": "arts. 14 y 20 Ley 8/2010",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-041",
+  "pregunta": "¿Qué es la Demarcación Sanitaria?",
+  "respuesta": "El ámbito de inspección y control oficial de salud pública, con un Equipo de Salud Pública.",
+  "cita": "art. 16 Ley 8/2010",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-042",
+  "pregunta": "¿Qué población atiende, por regla general, un Área de Salud según la Ley General de Sanidad?",
+  "respuesta": "No inferior a 200.000 ni superior a 250.000 habitantes; al menos un Área por provincia.",
+  "cita": "art. 56.5 Ley 14/1986",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-043",
+  "pregunta": "¿En qué cinco bloques se ordenan funcionalmente las prestaciones?",
+  "respuesta": "Atención Primaria, Especializada, Salud Pública, Urgencia y Sociosanitaria.",
+  "cita": "art. 18 Ley 8/2010",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-044",
+  "pregunta": "¿Qué horario tiene la atención de urgencia?",
+  "respuesta": "24 horas todos los días del año, en centros o fuera de ellos.",
+  "cita": "art. 22 Ley 8/2010",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-045",
+  "pregunta": "¿Qué es la atención sociosanitaria?",
+  "respuesta": "Cuidados a enfermos, generalmente crónicos, que se benefician de la actuación simultánea de servicios sanitarios y sociales.",
+  "cita": "art. 23 Ley 8/2010",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-046",
+  "pregunta": "¿Cómo define la Ley 8/2010 la Atención Primaria?",
+  "respuesta": "Nivel básico inicial de atención que garantiza la globalidad y continuidad a lo largo de la vida del paciente, como gestor y coordinador de casos.",
+  "cita": "art. 19 Ley 8/2010",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-047",
+  "pregunta": "¿Dónde desarrolla su actividad el Equipo de Atención Primaria?",
+  "respuesta": "En la Zona Básica de Salud correspondiente, no en el Área.",
+  "cita": "art. 19.3 Ley 8/2010",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-048",
+  "pregunta": "¿Dónde se presta la atención primaria?",
+  "respuesta": "Centros de salud, consultorios, domicilio del paciente, centros de atención continuada y otros lugares que se determinen.",
+  "cita": "art. 19.4 Ley 8/2010",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-049",
+  "pregunta": "¿Qué incluye la atención primaria que no aparece en la especializada?",
+  "respuesta": "La rehabilitación física básica y el trabajo social.",
+  "cita": "arts. 19 y 20 Ley 8/2010",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-050",
+  "pregunta": "¿Puede estar el centro de salud fuera de su Zona Básica?",
+  "respuesta": "Sí, con carácter excepcional, si mejora la accesibilidad o la calidad.",
+  "cita": "art. 15.4 Ley 8/2010",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-051",
+  "pregunta": "¿Quién dirige el EAP según la Ley 8/2010?",
+  "respuesta": "Un Coordinador del Equipo.",
+  "cita": "art. 15 Ley 8/2010",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-052",
+  "pregunta": "¿Qué población fija el RD 137/1984 para la Zona de Salud?",
+  "respuesta": "Entre 5.000 y 25.000 habitantes, con excepciones.",
+  "cita": "art. 1 RD 137/1984",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-053",
+  "pregunta": "¿A qué distancia máxima debe estar el municipio-cabecera del resto?",
+  "respuesta": "30 minutos.",
+  "cita": "art. 1 RD 137/1984",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-054",
+  "pregunta": "¿Forman parte del EAP los trabajadores sociales y el personal administrativo?",
+  "respuesta": "Sí, según el RD 137/1984.",
+  "cita": "art. 3 RD 137/1984",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-055",
+  "pregunta": "Cite una función del EAP según el RD 137/1984 preguntada en 2026.",
+  "respuesta": "Participar en los programas de salud mental, laboral y ambiental.",
+  "cita": "art. 5.1.g RD 137/1984",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-056",
+  "pregunta": "¿Quién coordina el EAP según el RD 137/1984?",
+  "respuesta": "Un Coordinador Médico nombrado por tiempo definido.",
+  "cita": "art. 4 RD 137/1984",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-057",
+  "pregunta": "¿Qué criterios delimitan la Zona Básica de Salud?",
+  "respuesta": "Geográficos, socioeconómicos, demográficos, laborales, epidemiológicos, culturales, climatológicos, vías de comunicación y recursos sanitarios.",
+  "cita": "art. 15 Ley 8/2010",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-058",
+  "pregunta": "¿Cuándo actúa la atención especializada?",
+  "respuesta": "Una vez superadas las posibilidades de la atención primaria y hasta que el paciente pueda volver a ella.",
+  "cita": "art. 20 Ley 8/2010",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-059",
+  "pregunta": "¿Qué actuaciones incluye la atención especializada y no la primaria?",
+  "respuesta": "La investigación y la docencia.",
+  "cita": "art. 20.2 Ley 8/2010",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-060",
+  "pregunta": "¿En qué centros se presta la atención especializada?",
+  "respuesta": "Hospitales o complejos asistenciales, que pueden tener centros de especialidades.",
+  "cita": "art. 20 Ley 8/2010",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-061",
+  "pregunta": "¿Qué modalidades tiene la atención especializada?",
+  "respuesta": "Ambulatoria e internamiento; consultas externas y hospital de día.",
+  "cita": "art. 20 Ley 8/2010",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-062",
+  "pregunta": "¿En qué cuatro divisiones se organiza el hospital según el RD 521/1987?",
+  "respuesta": "Gerencia, División Médica, División de Enfermería y División de Gestión y Servicios Generales.",
+  "cita": "art. 6 RD 521/1987",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-063",
+  "pregunta": "¿A qué división pertenece el área de documentación y archivo clínico?",
+  "respuesta": "A la División Médica.",
+  "cita": "art. 11 RD 521/1987",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-064",
+  "pregunta": "¿A quién se adscribe el área de atención al paciente?",
+  "respuesta": "A la Gerencia del hospital.",
+  "cita": "art. 9 RD 521/1987",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-065",
+  "pregunta": "¿Qué hace el Director Médico del hospital?",
+  "respuesta": "Dirige los servicios médicos y propone, dirige, coordina y evalúa la asistencia, la docencia y la investigación.",
+  "cita": "art. 10 RD 521/1987",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-066",
+  "pregunta": "¿Quién preside la Comisión de Dirección del hospital?",
+  "respuesta": "El Director Gerente.",
+  "cita": "art. 17 RD 521/1987",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-067",
+  "pregunta": "¿Quién preside la Junta Técnico-Asistencial?",
+  "respuesta": "El Director Médico.",
+  "cita": "art. 21 RD 521/1987",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-068",
+  "pregunta": "¿Qué órganos colegiados de asesoramiento prevé el RD 521/1987?",
+  "respuesta": "Junta Técnico-Asistencial, Comisión de Bienestar Social y Comisión Central de Garantía de la Calidad.",
+  "cita": "art. 19 RD 521/1987",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-069",
+  "pregunta": "¿Por dónde se realiza todo ingreso o consulta en el hospital?",
+  "respuesta": "Siempre a través del Servicio o Unidad de Admisión; la lista de espera es única.",
+  "cita": "art. 28 RD 521/1987",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-070",
+  "pregunta": "¿Qué áreas tiene la División de Gestión y Servicios Generales?",
+  "respuesta": "Gestión económica, administrativa y de personal, suministros, hostelería, orden interno y seguridad, obras y mantenimiento.",
+  "cita": "art. 15 RD 521/1987",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-071",
+  "pregunta": "¿Quién firma la respuesta a las reclamaciones del Servicio de Atención al Paciente?",
+  "respuesta": "El Director Gerente.",
+  "cita": "art. 32 RD 521/1987",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-072",
+  "pregunta": "¿Qué es el Sistema de Referencia?",
+  "respuesta": "El cauce para atender a pacientes que superan las posibilidades de su propio hospital.",
+  "cita": "art. 20.6 Ley 8/2010",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-073",
+  "pregunta": "¿Cuál es el máximo órgano colegiado consultivo y de participación del Sistema de Salud?",
+  "respuesta": "El Consejo Castellano y Leonés de Salud, presidido por el Consejero.",
+  "cita": "art. 44 Ley 8/2010",
+  "seccion": "10. La participación en el Sistema de Salud (Ley 8/2010, Título V)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-074",
+  "pregunta": "¿Qué órganos de participación hay en el Área y en la Zona?",
+  "respuesta": "El Consejo de Salud de Área y el Consejo de Salud de Zona.",
+  "cita": "arts. 45 y 46 Ley 8/2010",
+  "seccion": "10. La participación en el Sistema de Salud (Ley 8/2010, Título V)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-075",
+  "pregunta": "¿Qué consideración tienen los profesionales de los centros sanitarios frente a agresiones?",
+  "respuesta": "Autoridad pública; sus hechos constatados por escrito tienen presunción de veracidad.",
+  "cita": "art. 34.3 Ley 8/2010",
+  "seccion": "10. La participación en el Sistema de Salud (Ley 8/2010, Título V)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-076",
+  "pregunta": "¿Quién preside el Consejo Asesor Científico-Técnico de Sanidad?",
+  "respuesta": "El Consejero.",
+  "cita": "art. 47 Ley 8/2010",
+  "seccion": "10. La participación en el Sistema de Salud (Ley 8/2010, Título V)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-077",
+  "pregunta": "¿A qué centros se aplica la Ley 8/2003?",
+  "respuesta": "A todos los centros, servicios y establecimientos sanitarios de CyL, públicos o privados.",
+  "cita": "art. 2 Ley 8/2003",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-078",
+  "pregunta": "¿Quién puede acompañar al paciente según la Ley 8/2003?",
+  "respuesta": "Al menos un familiar o persona de confianza, salvo criterio médico; en el parto, el padre u otra persona designada por la mujer.",
+  "cita": "art. 14 Ley 8/2003",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-079",
+  "pregunta": "¿Cómo se da, por regla general, la información asistencial?",
+  "respuesta": "Verbalmente, dejando constancia en la historia clínica.",
+  "cita": "art. 17.3 Ley 8/2003",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-080",
+  "pregunta": "¿Puede el paciente prohibir que se informe a sus familiares?",
+  "respuesta": "Sí, por escrito: el paciente es el titular de la información.",
+  "cita": "art. 18 Ley 8/2003",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-081",
+  "pregunta": "¿Hay que identificarse para presentar quejas y sugerencias en el Sistema de Salud de CyL?",
+  "respuesta": "No es obligatorio.",
+  "cita": "art. 26.3 Ley 8/2003",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-082",
+  "pregunta": "¿Ante quién se formalizan las instrucciones previas en CyL?",
+  "respuesta": "Ante notario, ante personal de la Administración designado por la Consejería, o ante tres testigos (dos sin parentesco hasta segundo grado ni relación patrimonial).",
+  "cita": "art. 30.2 Ley 8/2003",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-083",
+  "pregunta": "¿Cómo debe constar la negativa al tratamiento?",
+  "respuesta": "Por escrito.",
+  "cita": "art. 32 Ley 8/2003",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-084",
+  "pregunta": "Si el consentimiento no puede darse por escrito, ¿cómo se recoge?",
+  "respuesta": "De forma oral ante al menos dos testigos independientes, que lo declaran por escrito.",
+  "cita": "art. 33 Ley 8/2003",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-085",
+  "pregunta": "¿Puede revocarse el consentimiento informado?",
+  "respuesta": "Sí, en cualquier momento y sin expresar causa, por escrito.",
+  "cita": "art. 33 Ley 8/2003",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-086",
+  "pregunta": "¿Reconoce la Ley 8/2003 la segunda opinión médica?",
+  "respuesta": "Sí.",
+  "cita": "art. 37 Ley 8/2003",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-087",
+  "pregunta": "¿Qué deber tiene el paciente que rechaza el tratamiento?",
+  "respuesta": "Firmar el alta voluntaria.",
+  "cita": "art. 42 Ley 8/2003",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-088",
+  "pregunta": "Cite dos deberes del paciente en la Ley 8/2003.",
+  "respuesta": "Respetar al personal y a los demás pacientes y facilitar datos de salud de forma leal y verdadera.",
+  "cita": "arts. 46 y 47 Ley 8/2003",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-089",
+  "pregunta": "¿Quién es el interlocutor principal del paciente en CyL?",
+  "respuesta": "El médico asignado, junto con el enfermero responsable.",
+  "cita": "art. 21 Ley 8/2003",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-090",
+  "pregunta": "¿Qué carácter tiene la Ley 41/2002?",
+  "respuesta": "Ley básica estatal; se aplica en centros públicos y privados de toda España.",
+  "cita": "art. 1 y disp. adic. 1ª Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-091",
+  "pregunta": "¿Cómo define la Ley 41/2002 la documentación clínica?",
+  "respuesta": "El soporte de cualquier tipo o clase que contiene datos e informaciones de carácter asistencial.",
+  "cita": "art. 3 Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-092",
+  "pregunta": "¿Cómo define la Ley 41/2002 la historia clínica?",
+  "respuesta": "El conjunto de documentos con datos, valoraciones e informaciones sobre la situación y evolución clínica del paciente.",
+  "cita": "art. 3 Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-093",
+  "pregunta": "¿Qué es el consentimiento informado?",
+  "respuesta": "La conformidad libre, voluntaria y consciente del paciente, en pleno uso de sus facultades, tras recibir información adecuada.",
+  "cita": "art. 3 Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-094",
+  "pregunta": "¿Qué contenido mínimo tiene la información asistencial?",
+  "respuesta": "Finalidad, naturaleza, riesgos y consecuencias de cada intervención.",
+  "cita": "art. 4 Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-095",
+  "pregunta": "¿Quién es el titular del derecho a la información?",
+  "respuesta": "El paciente; las personas vinculadas, en la medida en que él lo permita expresa o tácitamente.",
+  "cita": "art. 5.1 Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-096",
+  "pregunta": "¿Qué es la necesidad terapéutica?",
+  "respuesta": "Actuar sin informar antes cuando conocer la situación pueda perjudicar gravemente la salud del paciente.",
+  "cita": "art. 5.4 Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-097",
+  "pregunta": "¿Qué dice el art. 7 sobre la intimidad?",
+  "respuesta": "Que se respete el carácter confidencial de los datos de salud y nadie acceda a ellos sin autorización amparada por la ley.",
+  "cita": "art. 7 Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-098",
+  "pregunta": "¿Cuál es la regla general del consentimiento según la Ley 41/2002?",
+  "respuesta": "Verbal; por escrito solo en cirugía, procedimientos invasores y riesgos de notoria y previsible repercusión negativa.",
+  "cita": "art. 8.2 Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-099",
+  "pregunta": "¿En cuánto tiempo se comunica al juez un internamiento obligatorio por riesgo para la salud pública?",
+  "respuesta": "En 24 horas como máximo.",
+  "cita": "art. 9.2.a Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-100",
+  "pregunta": "¿Cabe consentimiento por representación en mayores de 16 años?",
+  "respuesta": "No, salvo grave riesgo para su vida o salud: entonces consiente el representante legal, oída su opinión.",
+  "cita": "art. 9.4 Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-101",
+  "pregunta": "¿Cuándo no se aplican las instrucciones previas?",
+  "respuesta": "Si son contrarias al ordenamiento jurídico, a la lex artis o no corresponden al supuesto previsto.",
+  "cita": "art. 11.3 Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-102",
+  "pregunta": "¿Quién puede disponer el alta forzosa?",
+  "respuesta": "La dirección del centro, a propuesta del médico responsable.",
+  "cita": "art. 21 Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-103",
+  "pregunta": "¿Son gratuitos los certificados médicos?",
+  "respuesta": "Solo cuando lo establezca una norma.",
+  "cita": "art. 22 Ley 41/2002",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-104",
+  "pregunta": "¿Cuánto tiempo mínimo se conserva la documentación clínica según la Ley 41/2002?",
+  "respuesta": "Cinco años desde la fecha del alta de cada proceso asistencial.",
+  "cita": "art. 17.1 Ley 41/2002",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-105",
+  "pregunta": "¿A qué datos de la historia accede el personal de administración y gestión?",
+  "respuesta": "Solo a los relacionados con sus funciones.",
+  "cita": "art. 16.4 Ley 41/2002",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-106",
+  "pregunta": "¿Qué información incorpora la historia clínica?",
+  "respuesta": "La información trascendental para conocer de forma veraz y actualizada el estado de salud.",
+  "cita": "art. 15.1 Ley 41/2002",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-107",
+  "pregunta": "¿Puede ejercerse el acceso a la historia clínica por representación?",
+  "respuesta": "Sí, si está debidamente acreditada.",
+  "cita": "art. 18 Ley 41/2002",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-108",
+  "pregunta": "¿Qué puede oponer el profesional al acceso del paciente?",
+  "respuesta": "La reserva de sus anotaciones subjetivas.",
+  "cita": "art. 18.3 Ley 41/2002",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-109",
+  "pregunta": "¿Quién es responsable de la custodia de las historias en el centro?",
+  "respuesta": "La dirección del centro.",
+  "cita": "art. 17.4 Ley 41/2002; art. 18 Decreto 101/2005",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-110",
+  "pregunta": "¿Cada cuánto puede el paciente volver a acceder a los mismos datos de su historia en CyL?",
+  "respuesta": "Salvo causa justificada, no antes de doce meses desde el acceso anterior.",
+  "cita": "art. 14.4 Decreto 101/2005",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-111",
+  "pregunta": "¿Qué datos figuran en la carpeta de la historia clínica?",
+  "respuesta": "Datos del centro, nombre y apellidos del paciente y número de historia.",
+  "cita": "art. 8.2 Decreto 101/2005",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-112",
+  "pregunta": "¿Cuándo pasa una historia al archivo pasivo?",
+  "respuesta": "Fallecimiento o cinco años sin actividad asistencial (tres en atención especializada).",
+  "cita": "art. 19 Decreto 101/2005",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-113",
+  "pregunta": "Cite documentos que se conservan indefinidamente.",
+  "respuesta": "Consentimiento informado, informe de anestesia, de quirófano o parto, informe clínico de alta, anatomía patológica y necropsia, exploraciones complementarias.",
+  "cita": "art. 21 Decreto 101/2005",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-114",
+  "pregunta": "¿Cómo deben ser las anotaciones en la historia clínica?",
+  "respuesta": "Fechadas y firmadas, legibles, sin símbolos ni abreviaturas, con el número de historia.",
+  "cita": "art. 6 Decreto 101/2005",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-115",
+  "pregunta": "¿Qué contenido mínimo tiene la historia en atención primaria?",
+  "respuesta": "Un documento básico o principal y la hoja de evolución.",
+  "cita": "art. 9 Decreto 101/2005",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-116",
+  "pregunta": "¿Qué norma regula el CMBD (RAE-CMBD)?",
+  "respuesta": "El RD 69/2015, de 6 de febrero.",
+  "cita": "RD 69/2015",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-117",
+  "pregunta": "¿Cuál es la unidad de registro del RAE-CMBD?",
+  "respuesta": "El contacto.",
+  "cita": "art. 6 RD 69/2015",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-118",
+  "pregunta": "¿Con qué clasificación se codifican diagnósticos y procedimientos?",
+  "respuesta": "Con la CIE-10-ES.",
+  "cita": "anexo RD 69/2015",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-119",
+  "pregunta": "Según el tribunal de 2022, ¿qué consigue la codificación de la información clínica?",
+  "respuesta": "Mejora la atención al paciente.",
+  "cita": "Examen Sacyl Auxiliar 2022; RD 69/2015",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-120",
+  "pregunta": "¿Qué tareas archivísticas dio por correctas el tribunal en 2022?",
+  "respuesta": "Ordenación, indización y descripción.",
+  "cita": "Examen Sacyl Auxiliar 2022",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-121",
+  "pregunta": "¿Cómo funciona el sistema de dígito terminal?",
+  "respuesta": "Se archiva por las últimas cifras del número de historia; reparte las historias de forma uniforme.",
+  "cita": "Técnica archivística (no normativa)",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALUD-122",
+  "pregunta": "¿Qué norma fija el conjunto mínimo de datos de los informes clínicos del SNS?",
+  "respuesta": "El RD 1093/2010.",
+  "cita": "RD 1093/2010",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-123",
+  "pregunta": "¿Qué es el expurgo?",
+  "respuesta": "La selección y destrucción controlada de documentos que ya no hay que conservar.",
+  "cita": "art. 21 Decreto 101/2005",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALUD-124",
+  "pregunta": "¿Cuál NO es una característica de la historia clínica?",
+  "respuesta": "«No incorpora información trascendental»: sí debe incorporarla.",
+  "cita": "art. 15.1 Ley 41/2002",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALUD-125",
+  "pregunta": "¿Qué datos contiene el fichero índice de pacientes?",
+  "respuesta": "Nº de historia, código de identificación, afiliación, nombre, dirección, sexo, nacimiento y DNI o pasaporte.",
+  "cita": "art. 20 Decreto 101/2005",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "nivel": "basico"
+ }
+]

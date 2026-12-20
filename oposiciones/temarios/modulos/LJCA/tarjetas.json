@@ -1,0 +1,418 @@
+[
+ {
+  "id": "LJCA-001",
+  "pregunta": "Ley que regula la jurisdicción contencioso-administrativa",
+  "respuesta": "Ley 29/1998, de 13 de julio.",
+  "cita": "Ley 29/1998",
+  "seccion": "1. La jurisdicción contencioso-administrativa: concepto y fundamento",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-002",
+  "pregunta": "¿Qué artículo de la CE atribuye a los Tribunales el control de la potestad reglamentaria y de la legalidad administrativa?",
+  "respuesta": "El art. 106.1 CE.",
+  "cita": "art. 106.1 CE",
+  "seccion": "1. La jurisdicción contencioso-administrativa: concepto y fundamento",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-003",
+  "pregunta": "¿Es prorrogable la jurisdicción contencioso-administrativa?",
+  "respuesta": "No, es improrrogable; la falta de jurisdicción se aprecia de oficio.",
+  "cita": "art. 5 Ley 29/1998",
+  "seccion": "1. La jurisdicción contencioso-administrativa: concepto y fundamento",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-004",
+  "pregunta": "¿De qué conoce el orden contencioso-administrativo?",
+  "respuesta": "Actuación administrativa sujeta al Derecho Administrativo, reglamentos y decretos legislativos que excedan la delegación.",
+  "cita": "art. 1.1 Ley 29/1998",
+  "seccion": "2. Ámbito: qué asuntos conoce y cuáles no (arts. 1 a 5)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-005",
+  "pregunta": "¿Dónde se reclama la responsabilidad patrimonial de la Administración aunque tenga seguro?",
+  "respuesta": "Siempre en el contencioso; la aseguradora es codemandada.",
+  "cita": "arts. 2.e y 21.1.c Ley 29/1998",
+  "seccion": "2. Ámbito: qué asuntos conoce y cuáles no (arts. 1 a 5)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LJCA-006",
+  "pregunta": "¿Conoce el contencioso de los conflictos de atribuciones entre órganos de una misma Administración?",
+  "respuesta": "No.",
+  "cita": "art. 3.c Ley 29/1998",
+  "seccion": "2. Ámbito: qué asuntos conoce y cuáles no (arts. 1 a 5)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LJCA-007",
+  "pregunta": "¿Qué cuestiones prejudiciales no puede decidir el juez contencioso?",
+  "respuesta": "Las constitucionales y penales.",
+  "cita": "art. 4.1 Ley 29/1998",
+  "seccion": "2. Ámbito: qué asuntos conoce y cuáles no (arts. 1 a 5)",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-008",
+  "pregunta": "Órganos del orden contencioso-administrativo",
+  "respuesta": "Juzgados, Juzgados Centrales, Salas de los TSJ, Sala de la Audiencia Nacional y Sala del Tribunal Supremo.",
+  "cita": "art. 6 Ley 29/1998",
+  "seccion": "3. Los órganos y su competencia (arts. 6 a 14)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-009",
+  "pregunta": "¿Tienen las Audiencias Provinciales Sala de lo Contencioso?",
+  "respuesta": "No.",
+  "cita": "art. 6 Ley 29/1998",
+  "seccion": "3. Los órganos y su competencia (arts. 6 a 14)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LJCA-010",
+  "pregunta": "¿Quién conoce de los actos de las Entidades locales?",
+  "respuesta": "Los Juzgados de lo Contencioso-administrativo (salvo planeamiento urbanístico).",
+  "cita": "art. 8.1 Ley 29/1998",
+  "seccion": "3. Los órganos y su competencia (arts. 6 a 14)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-011",
+  "pregunta": "Multas autonómicas que conocen los Juzgados",
+  "respuesta": "Las no superiores a 60.000 euros.",
+  "cita": "art. 8.2.b Ley 29/1998",
+  "seccion": "3. Los órganos y su competencia (arts. 6 a 14)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-012",
+  "pregunta": "¿Quién conoce de las ordenanzas y reglamentos autonómicos y locales?",
+  "respuesta": "La Sala de lo Contencioso del TSJ.",
+  "cita": "art. 10.1.b Ley 29/1998",
+  "seccion": "3. Los órganos y su competencia (arts. 6 a 14)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-013",
+  "pregunta": "¿Quién autoriza la entrada en domicilio para ejecutar un acto administrativo?",
+  "respuesta": "El Juzgado de lo Contencioso-administrativo.",
+  "cita": "art. 8.6 Ley 29/1998",
+  "seccion": "3. Los órganos y su competencia (arts. 6 a 14)",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-014",
+  "pregunta": "Competencia territorial en personal, sanciones y responsabilidad patrimonial",
+  "respuesta": "A elección del demandante: su domicilio o la sede del órgano.",
+  "cita": "art. 14.1, regla 2.ª Ley 29/1998",
+  "seccion": "3. Los órganos y su competencia (arts. 6 a 14)",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-015",
+  "pregunta": "¿Quién puede ejercer la acción popular?",
+  "respuesta": "Cualquier ciudadano, solo en los casos expresamente previstos por las leyes.",
+  "cita": "art. 19.1.h Ley 29/1998",
+  "seccion": "4. Las partes: capacidad, legitimación, representación y defensa (arts. 18 a 24)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-016",
+  "pregunta": "¿Qué necesita la Administración para impugnar su propio acto?",
+  "respuesta": "Declararlo previamente lesivo.",
+  "cita": "arts. 19.2 y 43 Ley 29/1998",
+  "seccion": "4. Las partes: capacidad, legitimación, representación y defensa (arts. 18 a 24)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-017",
+  "pregunta": "Representación ante órganos unipersonales",
+  "respuesta": "Procurador potestativo; Abogado en todo caso.",
+  "cita": "art. 23.1 Ley 29/1998",
+  "seccion": "4. Las partes: capacidad, legitimación, representación y defensa (arts. 18 a 24)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-018",
+  "pregunta": "Representación ante órganos colegiados",
+  "respuesta": "Procurador y Abogado obligatorios.",
+  "cita": "art. 23.2 Ley 29/1998",
+  "seccion": "4. Las partes: capacidad, legitimación, representación y defensa (arts. 18 a 24)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LJCA-019",
+  "pregunta": "¿Pueden los funcionarios defenderse por sí mismos?",
+  "respuesta": "Sí, en cuestiones de personal que no impliquen separación de empleados inamovibles.",
+  "cita": "art. 23.3 Ley 29/1998",
+  "seccion": "4. Las partes: capacidad, legitimación, representación y defensa (arts. 18 a 24)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-020",
+  "pregunta": "¿Contra qué actos no es admisible el recurso contencioso?",
+  "respuesta": "Los que reproducen otros definitivos y firmes y los confirmatorios de actos consentidos.",
+  "cita": "art. 28 Ley 29/1998",
+  "seccion": "5. Objeto del recurso, pretensiones y cuantía (arts. 25 a 42)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-021",
+  "pregunta": "Plazo para reclamar ante la inactividad prestacional antes de recurrir",
+  "respuesta": "3 meses desde la reclamación.",
+  "cita": "art. 29.1 Ley 29/1998",
+  "seccion": "5. Objeto del recurso, pretensiones y cuantía (arts. 25 a 42)",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-022",
+  "pregunta": "Vía de hecho: plazo del requerimiento",
+  "respuesta": "10 días para atenderlo.",
+  "cita": "art. 30 Ley 29/1998",
+  "seccion": "5. Objeto del recurso, pretensiones y cuantía (arts. 25 a 42)",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-023",
+  "pregunta": "¿Quién fija la cuantía del recurso y cuándo?",
+  "respuesta": "El Secretario judicial (letrado de la Administración de Justicia) tras demanda y contestación.",
+  "cita": "art. 40.1 Ley 29/1998",
+  "seccion": "5. Objeto del recurso, pretensiones y cuantía (arts. 25 a 42)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LJCA-024",
+  "pregunta": "Cuantía con varios demandantes",
+  "respuesta": "La pretensión de cada uno, no la suma.",
+  "cita": "art. 41.2 Ley 29/1998",
+  "seccion": "5. Objeto del recurso, pretensiones y cuantía (arts. 25 a 42)",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-025",
+  "pregunta": "Plazo para recurrir un acto expreso",
+  "respuesta": "2 meses desde el día siguiente a la notificación o publicación.",
+  "cita": "art. 46.1 Ley 29/1998",
+  "seccion": "6. El procedimiento ordinario en primera o única instancia (arts. 43 a 66)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-026",
+  "pregunta": "Plazo para recurrir un acto presunto",
+  "respuesta": "6 meses.",
+  "cita": "art. 46.1 Ley 29/1998",
+  "seccion": "6. El procedimiento ordinario en primera o única instancia (arts. 43 a 66)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-027",
+  "pregunta": "Plazo del recurso de lesividad",
+  "respuesta": "2 meses desde la declaración de lesividad.",
+  "cita": "art. 46.5 Ley 29/1998",
+  "seccion": "6. El procedimiento ordinario en primera o única instancia (arts. 43 a 66)",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-028",
+  "pregunta": "¿Corre agosto en los plazos de la LJCA?",
+  "respuesta": "No, salvo en el procedimiento de derechos fundamentales.",
+  "cita": "art. 128.2 Ley 29/1998",
+  "seccion": "6. El procedimiento ordinario en primera o única instancia (arts. 43 a 66)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LJCA-029",
+  "pregunta": "Plazo para remitir el expediente al juzgado",
+  "respuesta": "20 días improrrogables desde la entrada de la comunicación en el registro general del órgano.",
+  "cita": "art. 48.3 Ley 29/1998",
+  "seccion": "6. El procedimiento ordinario en primera o única instancia (arts. 43 a 66)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-030",
+  "pregunta": "Multas por no remitir el expediente",
+  "respuesta": "De 300 a 1.200 euros, reiteradas cada 20 días.",
+  "cita": "art. 48.7 Ley 29/1998",
+  "seccion": "6. El procedimiento ordinario en primera o única instancia (arts. 43 a 66)",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-031",
+  "pregunta": "Plazo para personarse como demandado tras el emplazamiento",
+  "respuesta": "9 días.",
+  "cita": "art. 49.1 Ley 29/1998",
+  "seccion": "6. El procedimiento ordinario en primera o única instancia (arts. 43 a 66)",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-032",
+  "pregunta": "Plazo de la demanda y de la contestación",
+  "respuesta": "20 días cada una.",
+  "cita": "arts. 52.1 y 54.1 Ley 29/1998",
+  "seccion": "6. El procedimiento ordinario en primera o única instancia (arts. 43 a 66)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-033",
+  "pregunta": "Causas de inadmisibilidad en sentencia",
+  "respuesta": "Falta de jurisdicción, incapacidad o falta de legitimación, actividad no impugnable, cosa juzgada o litispendencia, fuera de plazo.",
+  "cita": "art. 69 Ley 29/1998",
+  "seccion": "7. Sentencia y otras formas de terminar el proceso (arts. 67 a 77)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-034",
+  "pregunta": "Definición legal de desviación de poder",
+  "respuesta": "Ejercicio de potestades administrativas para fines distintos de los fijados por el ordenamiento.",
+  "cita": "art. 70.2 Ley 29/1998",
+  "seccion": "7. Sentencia y otras formas de terminar el proceso (arts. 67 a 77)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-035",
+  "pregunta": "Efectos de la sentencia que anula un reglamento",
+  "respuesta": "Generales desde la publicación del fallo en el mismo diario oficial.",
+  "cita": "art. 72.2 Ley 29/1998",
+  "seccion": "7. Sentencia y otras formas de terminar el proceso (arts. 67 a 77)",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-036",
+  "pregunta": "Asuntos del procedimiento abreviado",
+  "respuesta": "Personal, extranjería, asilo, dopaje y cuantía no superior a 30.000 euros.",
+  "cita": "art. 78.1 Ley 29/1998",
+  "seccion": "8. El procedimiento abreviado (art. 78)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-037",
+  "pregunta": "¿Son apelables las sentencias de cuantía no superior a 30.000 euros?",
+  "respuesta": "No, salvo las de inadmisibilidad, derechos fundamentales, entre Administraciones, impugnación indirecta y extensión de efectos.",
+  "cita": "art. 81 Ley 29/1998",
+  "seccion": "9. Recursos contra las resoluciones judiciales (arts. 79 a 102)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LJCA-038",
+  "pregunta": "Plazo de la apelación",
+  "respuesta": "15 días ante el Juzgado que dictó la sentencia.",
+  "cita": "art. 85.1 Ley 29/1998",
+  "seccion": "9. Recursos contra las resoluciones judiciales (arts. 79 a 102)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-039",
+  "pregunta": "Plazo para preparar la casación",
+  "respuesta": "30 días.",
+  "cita": "art. 89.1 Ley 29/1998",
+  "seccion": "9. Recursos contra las resoluciones judiciales (arts. 79 a 102)",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-040",
+  "pregunta": "¿Impide la preparación de la casación la ejecución provisional?",
+  "respuesta": "No.",
+  "cita": "art. 91.1 Ley 29/1998",
+  "seccion": "9. Recursos contra las resoluciones judiciales (arts. 79 a 102)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-041",
+  "pregunta": "¿Puede suspenderse el cumplimiento de una sentencia?",
+  "respuesta": "No; ni declararse su inejecución.",
+  "cita": "art. 105.1 Ley 29/1998",
+  "seccion": "10. Ejecución de sentencias (arts. 103 a 113)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-042",
+  "pregunta": "Plazo para cumplir voluntariamente la sentencia antes de la ejecución forzosa",
+  "respuesta": "2 meses desde la comunicación.",
+  "cita": "art. 104.2 Ley 29/1998",
+  "seccion": "10. Ejecución de sentencias (arts. 103 a 113)",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-043",
+  "pregunta": "¿Cuándo pueden pedirse medidas cautelares?",
+  "respuesta": "En cualquier estado del proceso.",
+  "cita": "art. 129.1 Ley 29/1998",
+  "seccion": "11. Medidas cautelares y costas",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-044",
+  "pregunta": "Criterio para acordar una medida cautelar",
+  "respuesta": "Que la ejecución pueda hacer perder su finalidad legítima al recurso.",
+  "cita": "art. 130.1 Ley 29/1998",
+  "seccion": "11. Medidas cautelares y costas",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-045",
+  "pregunta": "Medidas cautelares de especial urgencia",
+  "respuesta": "El juez resuelve en 2 días sin oír a la parte contraria.",
+  "cita": "art. 135 Ley 29/1998",
+  "seccion": "11. Medidas cautelares y costas",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-046",
+  "pregunta": "Criterio de las costas en primera instancia",
+  "respuesta": "Vencimiento: paga quien ve rechazadas todas sus pretensiones, salvo serias dudas.",
+  "cita": "art. 139.1 Ley 29/1998",
+  "seccion": "11. Medidas cautelares y costas",
+  "nivel": "basico"
+ },
+ {
+  "id": "LJCA-047",
+  "pregunta": "Derechos protegidos por el amparo judicial ordinario",
+  "respuesta": "Art. 14 y sección 1.ª del capítulo 2.º del título I (arts. 15-29) CE.",
+  "cita": "art. 53.2 CE",
+  "seccion": "12. La protección jurisdiccional de los derechos fundamentales",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-048",
+  "pregunta": "Plazo del recurso especial de derechos fundamentales",
+  "respuesta": "10 días.",
+  "cita": "art. 115.1 Ley 29/1998",
+  "seccion": "12. La protección jurisdiccional de los derechos fundamentales",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-049",
+  "pregunta": "Plazo máximo de prueba en el procedimiento de derechos fundamentales",
+  "respuesta": "20 días comunes para proposición y práctica.",
+  "cita": "art. 120 Ley 29/1998",
+  "seccion": "12. La protección jurisdiccional de los derechos fundamentales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LJCA-050",
+  "pregunta": "Plazo para recurrir la prohibición de una reunión",
+  "respuesta": "48 horas desde la notificación.",
+  "cita": "art. 122.1 Ley 29/1998",
+  "seccion": "12. La protección jurisdiccional de los derechos fundamentales",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-051",
+  "pregunta": "Plazo del recurso de amparo frente a actos administrativos",
+  "respuesta": "20 días desde la notificación de la resolución judicial previa.",
+  "cita": "art. 43.2 Ley Orgánica 2/1979",
+  "seccion": "12. La protección jurisdiccional de los derechos fundamentales",
+  "nivel": "clave"
+ },
+ {
+  "id": "LJCA-052",
+  "pregunta": "Recurso contencioso contra un decreto de Alcaldía que pone fin a la vía administrativa",
+  "respuesta": "Reposición potestativa en 1 mes o directamente contencioso en 2 meses.",
+  "cita": "art. 123 Ley 39/2015 y art. 46 Ley 29/1998",
+  "seccion": "13. Del recurso administrativo al recurso contencioso: esquema práctico",
+  "nivel": "clave"
+ }
+]

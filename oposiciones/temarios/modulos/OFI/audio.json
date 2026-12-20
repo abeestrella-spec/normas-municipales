@@ -1,0 +1,2147 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Informática básica: hardware, software, almacenamiento y seguridad",
+   "temas": {
+    "sacyl-aux": [
+     21
+    ],
+    "jcyl-aux": [
+     25
+    ],
+    "sacyl-adm": [
+     32
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy empezamos el bloque que más puntos da en los exámenes: la informática. Y empezamos por lo más básico: qué es un ordenador y de qué está hecho."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Pues yo de informática sé lo justo: encender, escribir y poco más."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto, porque el tribunal no pide ser ingeniero. Pide conceptos claros. El primero: un ordenador tiene dos partes. El hardware y el software."
+    },
+    {
+     "p": "B",
+     "t": "El hardware es lo que se toca, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Exacto. La parte física. El tribunal lo dice así: el conjunto de componentes electrónicos de un sistema informático se llama hardware. Y el software es la parte lógica: el conjunto de instrucciones que el ordenador usa para manipular datos. Los programas."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Entonces la BIOS, que va en un chip de la placa, es hardware."
+    },
+    {
+     "p": "A",
+     "t": "Ahí está la trampa. La BIOS es software. Es un programa grabado en un chip, lo que llamamos firmware. Nada más encender, comprueba el hardware y carga el sistema operativo. Y lo mismo pasa con los drivers o controladores: son programas, no piezas."
+    },
+    {
+     "p": "B",
+     "t": "Vaya, pues habría fallado. ¿Y qué piezas tengo que conocer?"
+    },
+    {
+     "p": "A",
+     "t": "Las principales. El procesador o CPU, que es el cerebro: ejecuta las instrucciones. Su velocidad se mide en hercios, hoy en gigahercios. No en minutos, ni en segundos."
+    },
+    {
+     "p": "B",
+     "t": "Hercios. Apuntado."
+    },
+    {
+     "p": "A",
+     "t": "Luego la memoria RAM, que es la memoria de trabajo. Lo importante: es volátil. Si se va la luz y no has guardado, lo pierdes. La ROM, en cambio, no se borra. Y el almacenamiento: disco duro, disco SSD, memoria USB, la nube."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los periféricos? Siempre me lío con los de entrada y salida."
+    },
+    {
+     "p": "A",
+     "t": "Es fácil. Entrada: meten datos, como el teclado, el ratón o el escáner. Salida: sacan resultados, como el monitor o la impresora. Y mixtos, de entrada y salida, como la pantalla táctil."
+    },
+    {
+     "p": "B",
+     "t": "La pantalla táctil sería de salida, porque es una pantalla."
+    },
+    {
+     "p": "A",
+     "t": "Error típico. Muestra imagen, que es salida, pero recibe tus toques, que es entrada. Así que es de entrada y salida. Lo ha preguntado la Junta."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y las medidas? Bits, bytes..."
+    },
+    {
+     "p": "A",
+     "t": "Un byte son ocho bits. El bit es un cero o un uno. Y luego, de mil veinticuatro en mil veinticuatro: kilobyte, megabyte, gigabyte, terabyte, petabyte, exabyte, zettabyte y yottabyte. Una frase para recordarlo: K, M, G, T, P, E, Z, Y."
+    },
+    {
+     "p": "B",
+     "t": "¿Y por qué mil veinticuatro y no mil?"
+    },
+    {
+     "p": "A",
+     "t": "Porque el ordenador cuenta en potencias de dos. Dos elevado a diez es mil veinticuatro. En el examen salió cuánto es un petabyte: un millón cuarenta y ocho mil quinientos setenta y seis gigas. Que es mil veinticuatro por mil veinticuatro."
+    },
+    {
+     "p": "B",
+     "t": "Uf. Eso me lo apunto tal cual."
+    },
+    {
+     "p": "A",
+     "t": "Ahora el software. Por su función hay tres tipos: de sistema, como Windows; de aplicación, como Word o el programa de citas; y de programación, para crear otros programas. Y por la licencia: propietario, libre, freeware, que es gratis, y shareware, que se prueba y luego se paga."
+    },
+    {
+     "p": "B",
+     "t": "El freeware es peligroso, ¿no? Lo gratis suele traer virus."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado. El freeware no es una amenaza: es solo software gratuito. Amenazas son el troyano, el ransomware o el spyware. El tribunal puso el freeware como intruso en una lista de amenazas."
+    },
+    {
+     "p": "B",
+     "t": "Hablando de amenazas, ¿cuál es la que cifra los archivos?"
+    },
+    {
+     "p": "A",
+     "t": "El ransomware. Secuestra tus archivos, los cifra y pide un rescate a cambio de la clave. El phishing es otra cosa: es un engaño, un correo o una web que imita a tu banco o a la Administración para robarte datos. No es un virus, es un fraude."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo nos protegemos en la oficina?"
+    },
+    {
+     "p": "A",
+     "t": "Antivirus actualizado, que en Windows 11 es Seguridad de Windows. Cortafuegos. Actualizaciones. Contraseñas largas y doble factor. Copias de seguridad. Y algo muy práctico: bloquear el equipo cuando te levantas, con Windows más L."
+    },
+    {
+     "p": "B",
+     "t": "Windows más L. Eso ya lo había oído."
+    },
+    {
+     "p": "A",
+     "t": "Es la pregunta más repetida de todo el bloque. Salió al menos cinco veces. Y una cosa más sobre almacenamiento: el Explorador de Windows viene integrado con OneDrive, la nube de Microsoft."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo de las copias incrementales y diferenciales?"
+    },
+    {
+     "p": "A",
+     "t": "Completa: todo, cada vez. Incremental: lo que cambió desde la última copia, sea del tipo que sea. Diferencial: lo que cambió desde la última copia completa."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el sistema operativo? ¿Qué entra?"
+    },
+    {
+     "p": "A",
+     "t": "Que es el programa principal: gestiona el procesador, la memoria, los archivos y los periféricos, y te da la interfaz. Ejemplos: Windows, Linux, macOS, Android, MS-DOS. Basados en Unix: Mac OS X, Ubuntu y Debian. Windows no. Y no son sistemas operativos: Outlook, que es correo, ni Wikipedia."
+    },
+    {
+     "p": "B",
+     "t": "Y para el Administrativo del Sacyl, ¿algo de bases de datos?"
+    },
+    {
+     "p": "A",
+     "t": "Lo básico de Access. Sus objetos son tablas, consultas, formularios, informes, macros y módulos. El libro no es de Access, es de Excel. Y en una misma tabla no puede haber dos campos con el mismo nombre."
+    },
+    {
+     "p": "A",
+     "t": "Antes de resumir, te hago un minitest como el del examen. ¿Cuántos valores distintos puedes representar con tres bits?"
+    },
+    {
+     "p": "B",
+     "t": "Pues... tres por dos, seis."
+    },
+    {
+     "p": "A",
+     "t": "No. Es dos elevado a tres: dos por dos por dos, ocho. Del cero cero cero al uno uno uno. Siguiente: ¿qué unidad es menor, el zettabyte, el petabyte, el gigabyte o el megabyte?"
+    },
+    {
+     "p": "B",
+     "t": "El megabyte, que es el que va antes en la lista K, M, G..."
+    },
+    {
+     "p": "A",
+     "t": "Correcto. Y la velocidad de una red, ¿en qué se mide?"
+    },
+    {
+     "p": "B",
+     "t": "En megabytes por segundo."
+    },
+    {
+     "p": "A",
+     "t": "En bits por segundo: megabits, Mbps. Fíjate que el fabricante de la conexión habla de bits, no de bytes. Otra: ¿el sistema de archivos habitual de Windows?"
+    },
+    {
+     "p": "B",
+     "t": "Ni idea."
+    },
+    {
+     "p": "A",
+     "t": "NTFS. Admite permisos, cifrado y archivos grandes. Para memorias USB se usa a menudo exFAT, y el antiguo FAT32 no deja archivos de más de cuatro gigas, aunque ese dato no lo hemos verificado en una fuente oficial."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el certificado digital entra aquí?"
+    },
+    {
+     "p": "A",
+     "t": "Entra en seguridad y en Internet. Sirve para acreditar tu identidad en una sede electrónica desde el navegador. Salió en el Sacyl de 2023."
+    },
+    {
+     "p": "B",
+     "t": "Entendido. ¿Resumimos?"
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: hardware es lo físico y software los programas; la BIOS y los drivers son software. Dos: un byte son ocho bits y las unidades suben de mil veinticuatro en mil veinticuatro: K, M, G, T, P, E, Z, Y. Tres: ransomware cifra y pide rescate, phishing es un engaño, y para bloquear el equipo, Windows más L."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Windows 11: escritorio, ventanas, atajos y Configuración",
+   "temas": {
+    "sacyl-aux": [
+     22
+    ],
+    "jcyl-aux": [
+     25
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy toca Windows 11. En el Sacyl este tema pesa más de un cinco por ciento, y casi todo son atajos y rutas."
+    },
+    {
+     "p": "B",
+     "t": "Pues yo uso el ratón para todo. Los atajos se me olvidan."
+    },
+    {
+     "p": "A",
+     "t": "Por eso los vamos a repetir hasta que se queden. Pero primero, qué tiene de nuevo Windows 11. El botón Inicio y los iconos de la barra de tareas están centrados. El menú Inicio tiene Anclado, Recomendado y Todas las aplicaciones. Y hay widgets, diseños de ajuste y escritorios virtuales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el escritorio qué tiene?"
+    },
+    {
+     "p": "A",
+     "t": "Fondo, iconos, la Papelera de reciclaje y la barra de tareas abajo. Los accesos directos llevan una flechita: son enlaces. Si borras el acceso directo, el programa sigue ahí."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Vamos con los atajos, que es lo que cae."
+    },
+    {
+     "p": "A",
+     "t": "El rey: Windows más L. Bloquea el equipo."
+    },
+    {
+     "p": "B",
+     "t": "Ese ya me lo sé. ¿Y para cerrar una ventana?"
+    },
+    {
+     "p": "A",
+     "t": "Alt más F4. Cierra la ventana o el programa activo. Lo han preguntado así: pulsas Alt más F4 en la ventana del Explorador, ¿qué pasa? Que se cierra esa ventana."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para pasar de una ventana a otra?"
+    },
+    {
+     "p": "A",
+     "t": "Alt más Tab. Si mantienes Alt y vas pulsando Tab, saltas entre ventanas. Y con Windows más Tab abres la Vista de tareas, que enseña todas las ventanas y los escritorios."
+    },
+    {
+     "p": "B",
+     "t": "Entonces Windows más Tab es para cambiar de ventana igual."
+    },
+    {
+     "p": "A",
+     "t": "Parecido, pero no es lo mismo. La respuesta clásica de examen para moverse entre ventanas es Alt más Tab. Windows más Tab es la Vista de tareas. Y ahora una muy práctica: Windows más una flecha. Con la flecha derecha, la ventana se coloca en la mitad derecha de la pantalla. Con la izquierda, en la izquierda."
+    },
+    {
+     "p": "B",
+     "t": "Eso es Snap, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Eso es. Snap sirve para organizar y ajustar las ventanas en distintas configuraciones de la pantalla. Mitades, tercios, cuartos. También aparece si pasas el ratón por el botón de maximizar, o con Windows más Z."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo de los escritorios virtuales?"
+    },
+    {
+     "p": "A",
+     "t": "Son como tener varias mesas. En una, el correo; en otra, el expediente. Se crea uno nuevo con Windows más Control más D. Te mueves con Windows más Control y las flechas. Y lo cierras con Windows más Control más F4. Salió en la Junta en 2026."
+    },
+    {
+     "p": "B",
+     "t": "Hay muchos con la tecla Windows. ¿Me das la lista corta?"
+    },
+    {
+     "p": "A",
+     "t": "Windows más E, Explorador de archivos. Windows más I, Configuración. Windows más D, mostrar el escritorio. Windows más V, historial del portapapeles. Windows más Mayúsculas más S, recorte de una zona de pantalla. Windows más R, el cuadro Ejecutar. Y Control más Mayúsculas más Escape, el Administrador de tareas."
+    },
+    {
+     "p": "B",
+     "t": "Windows más E, de Explorador. Ese es fácil de recordar."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Ahora la Configuración. Se abre con Windows más I. Tiene secciones: Sistema, Bluetooth y dispositivos, Red e Internet, Personalización, Aplicaciones, Cuentas, Hora e idioma, Accesibilidad, Privacidad y seguridad, y Windows Update."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué preguntan de ahí?"
+    },
+    {
+     "p": "A",
+     "t": "Dos rutas. Las notificaciones se gestionan en Configuración, Sistema, Notificaciones. Y el aspecto del menú Inicio se cambia en Configuración, Personalización."
+    },
+    {
+     "p": "B",
+     "t": "Yo diría que las notificaciones están en Aplicaciones."
+    },
+    {
+     "p": "A",
+     "t": "Error típico. Están en Sistema. El tribunal puso opciones como un atajo inventado, Control más Alt más N, o el clic derecho en Inicio. La buena: Configuración, Sistema, Notificaciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el disco está lleno?"
+    },
+    {
+     "p": "A",
+     "t": "Lo más rápido: escribir Liberador de espacio en disco en la búsqueda y abrirlo. También en Configuración, Sistema, Almacenamiento."
+    },
+    {
+     "p": "B",
+     "t": "Una duda: ¿la BIOS es parte de Windows?"
+    },
+    {
+     "p": "A",
+     "t": "No. Lo preguntó el Sacyl: ¿cuál de estos no forma parte de Windows? La BIOS. Funciona antes de que arranque Windows."
+    },
+    {
+     "p": "B",
+     "t": "¿Y algo de Windows 10, que sigue saliendo?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. En Windows 10, con clic derecho en la barra de tareas elegías cómo ver las ventanas: en cascada, apiladas o en paralelo. Y el Explorador de Windows 10 tenía cinta con las fichas Archivo, Inicio, Compartir y Vista."
+    },
+    {
+     "p": "A",
+     "t": "Vamos con un minitest de atajos. Te digo la acción y tú el atajo. Abrir el Explorador."
+    },
+    {
+     "p": "B",
+     "t": "Windows más E."
+    },
+    {
+     "p": "A",
+     "t": "Bien. Mostrar el escritorio."
+    },
+    {
+     "p": "B",
+     "t": "Windows más M."
+    },
+    {
+     "p": "A",
+     "t": "Windows más M minimiza todas las ventanas, que se parece. Pero mostrar u ocultar el escritorio es Windows más D. Siguiente: hacer una captura de una zona de la pantalla."
+    },
+    {
+     "p": "B",
+     "t": "Windows más Mayúsculas más S."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Abre Recortes. Y si pulsas Windows más Impr Pant, captura toda la pantalla y la guarda en la carpeta Imágenes, Capturas de pantalla. ¿Y el panel de emojis?"
+    },
+    {
+     "p": "B",
+     "t": "Ese no lo sé."
+    },
+    {
+     "p": "A",
+     "t": "Windows más punto. Y Windows más H activa el dictado por voz. Una última: ¿qué hace F11 en una ventana?"
+    },
+    {
+     "p": "B",
+     "t": "¿Bloquea?"
+    },
+    {
+     "p": "A",
+     "t": "No. F11 pone la ventana en pantalla completa. El tribunal lo mezcla con Windows más L. Recuerda: bloquear es solo Windows más L."
+    },
+    {
+     "p": "B",
+     "t": "¿Y desde dónde se instala o desinstala una aplicación?"
+    },
+    {
+     "p": "A",
+     "t": "Configuración, Aplicaciones. Y las cuentas, el PIN y Windows Hello, en Cuentas. Las actualizaciones, en Windows Update. El fondo y los colores, en Personalización."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el menú que sale con clic derecho en el botón Inicio?"
+    },
+    {
+     "p": "A",
+     "t": "El menú de vínculo rápido, también con Windows más X. Desde ahí abres el Administrador de tareas, la Administración de discos, la Terminal o la Configuración."
+    },
+    {
+     "p": "B",
+     "t": "Bien. ¿Recapitulamos?"
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: Windows más L bloquea, Alt más F4 cierra, Alt más Tab cambia de ventana. Dos: Windows más flecha acopla la ventana a un lado, y eso es Snap; Windows más Control más D crea un escritorio virtual. Tres: Configuración se abre con Windows más I, y las notificaciones están en Sistema."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "El Explorador de archivos: carpetas, archivos, búsquedas y red",
+   "temas": {
+    "sacyl-aux": [
+     23
+    ],
+    "jcyl-aux": [
+     25
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hoy, Marcos, el Explorador de archivos. Es donde vives cuando trabajas en una oficina: carpetas, documentos, la unidad de red del servicio."
+    },
+    {
+     "p": "B",
+     "t": "Yo lo abro desde el icono de la carpeta amarilla."
+    },
+    {
+     "p": "A",
+     "t": "Bien, pero en el examen te preguntarán el atajo: Windows más E. Y fíjate en sus partes. Arriba, pestañas, como en un navegador. La barra de direcciones con la ruta. El cuadro de búsqueda a la derecha. La barra de comandos con Nuevo, Cortar, Copiar, Pegar, Cambiar nombre, Compartir, Eliminar, Ordenar y Ver. A la izquierda, el panel de navegación. Y abajo la barra de estado."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la cinta de opciones?"
+    },
+    {
+     "p": "A",
+     "t": "En Windows 11 ya no hay cinta. Había en Windows 10, con las fichas Archivo, Inicio, Compartir y Vista. Y se mostraba u ocultaba con Control más F1. Eso ha salido."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Cómo veo la fecha y el tamaño de los archivos?"
+    },
+    {
+     "p": "A",
+     "t": "Con la vista Detalles. Es la única que muestra columnas: nombre, fecha de modificación, tipo y tamaño. Y con clic derecho en los encabezados puedes añadir más columnas. El tribunal lo preguntó tal cual."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para ver el contenido de un archivo sin abrirlo?"
+    },
+    {
+     "p": "A",
+     "t": "El panel de vista previa: Alt más P. Ojo, no lo confundas con Alt más Mayúsculas más P, que es el panel de detalles."
+    },
+    {
+     "p": "B",
+     "t": "Ahora lo que más hago: copiar, mover, borrar."
+    },
+    {
+     "p": "A",
+     "t": "Copiar: Control más C y, en la carpeta de destino, Control más V. Mover: Control más X, cortar, y Control más V. Cambiar el nombre: seleccionar y pulsar F2."
+    },
+    {
+     "p": "B",
+     "t": "F2. ¿No era F4?"
+    },
+    {
+     "p": "A",
+     "t": "F2. Es pregunta de examen. F4 te lleva a la barra de direcciones; F5 actualiza. Y ahora la estrella del tema: borrar sin que pase por la Papelera."
+    },
+    {
+     "p": "B",
+     "t": "Control más Suprimir."
+    },
+    {
+     "p": "A",
+     "t": "No. Ese es el error que busca el tribunal. Es Mayúsculas más Suprimir, y Windows te pide confirmación. Con Suprimir solo, el archivo va a la Papelera y lo puedes restaurar."
+    },
+    {
+     "p": "B",
+     "t": "Mayúsculas más Suprimir. Vale, no lo vuelvo a fallar. ¿Y seleccionar varios archivos?"
+    },
+    {
+     "p": "A",
+     "t": "Si están seguidos: clic en el primero y Mayúsculas más clic en el último. Si están salteados: mantienes Control y haces clic en cada uno. Lo preguntó el Sacyl: archivos que no aparecen de forma consecutiva. Respuesta: Control y clic."
+    },
+    {
+     "p": "B",
+     "t": "¿Y arrastrar con el ratón copia o mueve?"
+    },
+    {
+     "p": "A",
+     "t": "Depende. Dentro de la misma unidad, mueve. A otra unidad, como un USB, copia. Si mantienes Control, siempre copia."
+    },
+    {
+     "p": "B",
+     "t": "Hablemos de búsquedas."
+    },
+    {
+     "p": "A",
+     "t": "El cuadro de búsqueda busca en la carpeta actual y en sus subcarpetas. Y hay comodines: el asterisco sustituye cualquier grupo de letras. Asterisco punto pdf te da todos los PDF. La interrogación sustituye un solo carácter."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo de compartir archivos y unidades de red?"
+    },
+    {
+     "p": "A",
+     "t": "Dos ideas. Compartir por OneDrive: botón Compartir, y mandas un enlace. Y conectar una unidad de red: en Este equipo, Conectar a unidad de red, eliges una letra, por ejemplo la S, y la ruta de la carpeta, que empieza por dos barras invertidas y el nombre del servidor. Desde entonces aparece como un disco más."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué son los accesorios?"
+    },
+    {
+     "p": "A",
+     "t": "Programitas que trae Windows: Bloc de notas, Paint, Recortes para capturas, Calculadora, Mapa de caracteres, Conexión a Escritorio remoto. Y las herramientas del sistema: Administrador de tareas, Liberador de espacio en disco, Desfragmentar y optimizar unidades, Visor de eventos, Restaurar sistema."
+    },
+    {
+     "p": "B",
+     "t": "El Administrador de tareas era Control más Alt más Suprimir."
+    },
+    {
+     "p": "A",
+     "t": "Con Control más Alt más Suprimir llegas a una pantalla desde la que puedes abrirlo, pero el atajo directo es Control más Mayúsculas más Escape. Sirve para cerrar un programa que no responde."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las extensiones de archivo?"
+    },
+    {
+     "p": "A",
+     "t": "Lo que va detrás del punto. Punto docx, Word. Punto xlsx, Excel. Con macros, punto docm y punto xlsm. Punto pdf, punto txt para el Bloc de notas, punto zip comprimido, y punto exe, programa: cuidado con ellos en el correo."
+    },
+    {
+     "p": "A",
+     "t": "Minitest. Quieres crear una carpeta nueva con el teclado. ¿Qué pulsas?"
+    },
+    {
+     "p": "B",
+     "t": "Control más N."
+    },
+    {
+     "p": "A",
+     "t": "Control más N abre otra ventana del Explorador. La carpeta nueva es Control más Mayúsculas más N. Siguiente: ver las propiedades de un archivo."
+    },
+    {
+     "p": "B",
+     "t": "Clic derecho, Propiedades."
+    },
+    {
+     "p": "A",
+     "t": "Bien, o Alt más Intro. ¿Y subir un nivel, a la carpeta de arriba?"
+    },
+    {
+     "p": "B",
+     "t": "La flecha de atrás."
+    },
+    {
+     "p": "A",
+     "t": "Atrás te lleva a donde estabas antes, que puede ser otra carpeta. Subir un nivel es Alt más flecha arriba. Y F5 actualiza la vista. Otra pregunta: borras con Suprimir un archivo de una memoria USB. ¿Va a la Papelera?"
+    },
+    {
+     "p": "B",
+     "t": "Sí, como siempre."
+    },
+    {
+     "p": "A",
+     "t": "Normalmente no. Lo que se borra de un USB o de una unidad de red no suele pasar por la Papelera. Cuidado con eso en la oficina, aunque es un dato que no hemos verificado en la ayuda oficial."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las extensiones no se ven?"
+    },
+    {
+     "p": "A",
+     "t": "Se activan en Ver, Mostrar, Extensiones de nombre de archivo. Y en el mismo sitio, Elementos ocultos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para comprimir varios archivos y mandarlos por correo?"
+    },
+    {
+     "p": "A",
+     "t": "Los seleccionas, clic derecho, Comprimir en archivo ZIP. Ocupan menos y van en un solo adjunto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para buscar solo los archivos modificados hoy?"
+    },
+    {
+     "p": "A",
+     "t": "En el cuadro de búsqueda puedes filtrar por fecha de modificación, tipo o tamaño, con el botón Filtrar o con las opciones de búsqueda. La sintaxis exacta, como fechademodificación dos puntos hoy, no la hemos verificado."
+    },
+    {
+     "p": "B",
+     "t": "¿Resumen?"
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: Windows más E abre el Explorador, F2 cambia el nombre y Alt más P muestra la vista previa. Dos: Mayúsculas más Suprimir borra sin pasar por la Papelera. Tres: Control más clic para archivos sueltos, Mayúsculas más clic para seguidos, y la vista Detalles para ver fecha, tamaño y añadir columnas."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "titulo": "Word I: el entorno, escribir, revisar, imprimir y guardar",
+   "temas": {
+    "sacyl-aux": [
+     24
+    ],
+    "jcyl-aux": [
+     26
+    ],
+    "sacyl-adm": [
+     32
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, empezamos con Word. Y te digo una cosa: en Word el tribunal pregunta sobre todo en qué ficha está cada botón."
+    },
+    {
+     "p": "B",
+     "t": "Las fichas son las pestañas de arriba, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Eso. En Word para Microsoft 365 son: Archivo, Inicio, Insertar, Dibujar, Diseño, Disposición, Referencias, Correspondencia, Revisar, Vista y Ayuda. Cada ficha tiene grupos de botones. Y hay fichas que solo aparecen cuando seleccionas algo, como una tabla o una imagen: son las fichas contextuales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la ficha Archivo?"
+    },
+    {
+     "p": "A",
+     "t": "Es la vista Backstage: Nuevo, Abrir, Información, Guardar como, Imprimir, Compartir, Exportar y Opciones. Arriba del todo, la barra de herramientas de acceso rápido. En Word 2013 traía por defecto Guardar, Deshacer y Rehacer. Salió en el Sacyl."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si hago clic con el botón derecho en el texto?"
+    },
+    {
+     "p": "A",
+     "t": "Sale el menú contextual. Pregunta fácil que no hay que regalar."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Qué es lo primero que más cae?"
+    },
+    {
+     "p": "A",
+     "t": "Deshacer y rehacer. Control más Z deshace. Control más Y rehace. Lo preguntaron al menos tres veces."
+    },
+    {
+     "p": "B",
+     "t": "Control más Y deshace y Control más Z rehace."
+    },
+    {
+     "p": "A",
+     "t": "Al revés, Marcos. Z deshace, Y rehace. Piensa que la Z es la última letra: vuelves atrás. El tribunal pone las dos al revés para pillarte."
+    },
+    {
+     "p": "B",
+     "t": "Uy. Z, atrás. Vale."
+    },
+    {
+     "p": "A",
+     "t": "Más atajos de escritura. Mayúsculas más F3 cambia lo seleccionado entre minúsculas, mayúsculas y tipo título. Control más B abre el panel de navegación para buscar. F7, la ortografía. Mayúsculas más F7, sinónimos. Control más Intro, salto de página. Y Mayúsculas más Intro, salto de línea sin crear párrafo nuevo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el subrayado rojo ondulado?"
+    },
+    {
+     "p": "A",
+     "t": "Posible error ortográfico. Lo han preguntado varias veces. Y si la primera letra de cada frase sale sola en mayúscula, es por la Autocorrección, que se configura en Archivo, Opciones, Revisión."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo cuento las palabras de un párrafo?"
+    },
+    {
+     "p": "A",
+     "t": "Seleccionas el párrafo y vas a Revisar, Contar palabras. También lo ves abajo, en la barra de estado."
+    },
+    {
+     "p": "B",
+     "t": "Ahora, estructurar el documento. ¿Encabezados?"
+    },
+    {
+     "p": "A",
+     "t": "Lo más rápido: doble clic en el margen de arriba de la página. Se abre el encabezado. Y doble clic abajo, el pie. Lo que pongas ahí se repite en todas las páginas. Para el número de página: Insertar, Encabezado y pie de página, Número de página."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el salto de página?"
+    },
+    {
+     "p": "A",
+     "t": "Insertar, Salto de página. O Control más Intro. Y si quieres una parte con otra orientación, por ejemplo una página horizontal en medio, necesitas un salto de sección: Disposición, Saltos, Saltos de sección."
+    },
+    {
+     "p": "B",
+     "t": "Disposición... antes se llamaba Diseño de página."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. En Word 2013, Diseño de página; en 365, Disposición. Ahí están márgenes, orientación, tamaño, columnas y saltos. No la confundas con la ficha Diseño, que es la de temas, marca de agua, color y bordes de página."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con imprimir."
+    },
+    {
+     "p": "A",
+     "t": "Archivo, Imprimir, o Control más P. A la derecha ves la vista previa. Puedes elegir impresora, páginas, a una o dos caras, intercaladas, orientación, tamaño, márgenes y páginas por hoja. En Páginas, uno guion tres punto y coma cinco imprime de la uno a la tres y la cinco."
+    },
+    {
+     "p": "B",
+     "t": "¿Y guardar?"
+    },
+    {
+     "p": "A",
+     "t": "Guardar como es F12. El formato normal es punto docx; con macros, punto docm; plantillas, punto dotx. El Autoguardado funciona cuando el archivo está en OneDrive o SharePoint. Y la autorrecuperación y la carpeta predeterminada se cambian en Archivo, Opciones, Guardar."
+    },
+    {
+     "p": "B",
+     "t": "¿Y proteger un documento?"
+    },
+    {
+     "p": "A",
+     "t": "Archivo, Información, Proteger documento. Dos opciones muy preguntadas. Marcar como final: avisa de que es definitivo y lo pone de solo lectura. Y Cifrar con contraseña: pide clave para abrirlo."
+    },
+    {
+     "p": "B",
+     "t": "Marcar como final pide contraseña, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "No. Esa es la trampa. Marcar como final no pide contraseña. La contraseña está en Cifrar con contraseña."
+    },
+    {
+     "p": "B",
+     "t": "¿Algo más de opciones?"
+    },
+    {
+     "p": "A",
+     "t": "Una pregunta curiosa que salió: la casilla 'La escritura reemplaza el texto seleccionado', en Opciones, Avanzadas. Si está activada, al escribir se borra lo seleccionado. Si la desactivas, Word escribe delante sin borrar."
+    },
+    {
+     "p": "B",
+     "t": "¿Y Word dónde funciona?"
+    },
+    {
+     "p": "A",
+     "t": "En PC, Mac, móviles y en el navegador. El tribunal puso como opción absurda 'dispositivos de entrada y salida': ahí no."
+    },
+    {
+     "p": "A",
+     "t": "Te pongo un minitest de Word. ¿En qué ficha está Contar palabras?"
+    },
+    {
+     "p": "B",
+     "t": "Revisar."
+    },
+    {
+     "p": "A",
+     "t": "Bien. ¿Y la marca de agua?"
+    },
+    {
+     "p": "B",
+     "t": "En Diseño."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. ¿Y Columnas, para poner un texto en dos columnas como un periódico?"
+    },
+    {
+     "p": "B",
+     "t": "En Diseño también."
+    },
+    {
+     "p": "A",
+     "t": "No. Columnas está en Disposición, la antigua Diseño de página. Lo preguntó la Junta: Diseño de página, Configurar página, Columnas. Otra: quieres imprimir solo la página en la que estás."
+    },
+    {
+     "p": "B",
+     "t": "Archivo, Imprimir, Imprimir página actual."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. ¿Y si quieres un PDF?"
+    },
+    {
+     "p": "B",
+     "t": "Guardar como y eliges PDF."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. O Exportar, Crear PDF, o la impresora Microsoft Print to PDF. Una más: ¿qué es una plantilla?"
+    },
+    {
+     "p": "B",
+     "t": "Un documento modelo."
+    },
+    {
+     "p": "A",
+     "t": "Eso es: un modelo que sirve de base para documentos nuevos, con extensión punto dotx. Por ejemplo, el modelo de oficio del servicio."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si se cierra Word de golpe y no había guardado?"
+    },
+    {
+     "p": "A",
+     "t": "Para eso está la Autorrecuperación: guarda una copia cada pocos minutos. Al volver a abrir Word te ofrece recuperar el documento. Se configura en Opciones, Guardar."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la vista Borrador o la de Esquema?"
+    },
+    {
+     "p": "A",
+     "t": "Están en la ficha Vista. Diseño de impresión es la normal; Modo de lectura, para leer en pantalla; Diseño web; Esquema, para ver los títulos por niveles; y Borrador, solo el texto."
+    },
+    {
+     "p": "B",
+     "t": "¿Resumen?"
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: Control más Z deshace y Control más Y rehace; Mayúsculas más F3 cambia mayúsculas y minúsculas. Dos: doble clic en el margen superior abre el encabezado, y el número de página está en Insertar. Tres: Marcar como final no pide contraseña; Cifrar con contraseña, sí."
+    }
+   ]
+  },
+  {
+   "id": "ep5",
+   "titulo": "Word II: composición, tablas, gráficos, correspondencia y opciones",
+   "temas": {
+    "sacyl-aux": [
+     25,
+     26
+    ],
+    "jcyl-aux": [
+     26
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Segunda parte de Word, Marcos. Hoy, cómo se compone un documento: formato, tablas, imágenes, notas, combinar correspondencia y las opciones de configuración."
+    },
+    {
+     "p": "B",
+     "t": "El formato es negrita, cursiva y eso, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Es el formato de carácter, en Inicio, Fuente. Negrita es Control más N. Y está el formato de párrafo: alineación, sangrías, interlineado y espaciado. Alinear a la izquierda en la versión española, Control más Q. Justificar, Control más J."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la diferencia entre interlineado y espaciado?"
+    },
+    {
+     "p": "A",
+     "t": "Interlineado es el espacio entre líneas, sencillo, uno coma cinco, doble. Espaciado es el espacio antes y después de cada párrafo, en puntos."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Vamos con lo que más cae."
+    },
+    {
+     "p": "A",
+     "t": "Ficha Insertar. Ahí están: la tabla, la letra capital, el SmartArt, las imágenes, las formas, el salto de página, el encabezado y pie, el número de página y el cuadro de texto. La letra capital, en Insertar, Texto, Letra capital."
+    },
+    {
+     "p": "B",
+     "t": "¿La letra capital es la letra grande del principio del párrafo?"
+    },
+    {
+     "p": "A",
+     "t": "Esa. Y el SmartArt sirve para diagramas: procesos, jerarquías, ciclos. Si te piden un diagrama en ciclo, es Insertar, SmartArt, Ciclo. No Formas, no WordArt."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las notas al pie?"
+    },
+    {
+     "p": "A",
+     "t": "Ficha Referencias. Referencias, Notas al pie, Insertar nota al pie. En Referencias también están la tabla de contenido, las citas, los títulos de figura y el índice."
+    },
+    {
+     "p": "B",
+     "t": "Yo pondría la nota al pie en Insertar."
+    },
+    {
+     "p": "A",
+     "t": "Es el error típico. Insertar tiene el pie de página, que se repite en todas las hojas. La nota al pie, la de la llamada con numerito, es de Referencias."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la marca de agua?"
+    },
+    {
+     "p": "A",
+     "t": "Diseño, Fondo de página, Marca de agua. Ha salido varias veces. En Diseño también están el color de página y los bordes de página."
+    },
+    {
+     "p": "B",
+     "t": "Tablas."
+    },
+    {
+     "p": "A",
+     "t": "Insertar, Tabla. Al seleccionarla salen dos fichas: Diseño de tabla, con estilos y sombreado, y Disposición, con insertar filas, combinar celdas, dirección del texto, ordenar y fórmula. En Word 2013 se llamaba Presentación."
+    },
+    {
+     "p": "B",
+     "t": "¿Se puede sumar en una tabla de Word?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, con Disposición, Fórmula. La fórmula típica es igual SUM, y entre paréntesis ABOVE, que suma lo de arriba. Y otra que cae: Word ordena tablas solo por columnas. Por filas, no se puede."
+    },
+    {
+     "p": "B",
+     "t": "Lo del rótulo vertical con siete elementos..."
+    },
+    {
+     "p": "A",
+     "t": "Un supuesto de la Junta. Una tabla de siete filas por dos columnas. Combinas las celdas de la primera columna, escribes el rótulo y cambias la dirección del texto. En la segunda columna aplicas numeración."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las imágenes?"
+    },
+    {
+     "p": "A",
+     "t": "Insertar, Imágenes. Al seleccionar la imagen sale la ficha Formato de imagen. Lo importante es el ajuste del texto: en línea con el texto, que es lo predeterminado; cuadrado; estrecho; arriba y abajo; detrás del texto; y delante del texto."
+    },
+    {
+     "p": "B",
+     "t": "Y el famoso 'COPIA FALSA' en diagonal."
+    },
+    {
+     "p": "A",
+     "t": "Se hizo con un cuadro de texto formateado. Y si es una palabra de fondo en todas las páginas, marca de agua."
+    },
+    {
+     "p": "B",
+     "t": "Combinar correspondencia. Esto me suena a mucho lío."
+    },
+    {
+     "p": "A",
+     "t": "Es sencillo si piensas en dos piezas: una carta modelo y una base de datos, por ejemplo un Excel con los pacientes. En la ficha Correspondencia: iniciar combinación, seleccionar destinatarios, insertar campos combinados, vista previa de resultados y finalizar y combinar."
+    },
+    {
+     "p": "B",
+     "t": "¿Para qué es la vista previa?"
+    },
+    {
+     "p": "A",
+     "t": "Para comprobar que los campos se rellenan bien antes de imprimir cien cartas. Lo preguntó la Junta."
+    },
+    {
+     "p": "B",
+     "t": "Ahora las opciones."
+    },
+    {
+     "p": "A",
+     "t": "Archivo, Opciones. Tres rutas que tienes que saber de memoria. Una: tu nombre e iniciales para el Control de cambios, en General, Personalizar la copia de Microsoft Office. Dos: habilitar o deshabilitar macros, en Centro de confianza, Configuración del Centro de confianza. Tres: la carpeta predeterminada y la autorrecuperación, en Guardar."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para añadir un botón a la barra de acceso rápido?"
+    },
+    {
+     "p": "A",
+     "t": "Clic derecho en la barra, Personalizar barra de herramientas de acceso rápido, Más comandos. Y para mostrar la ficha Programador, Personalizar cinta de opciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Las macros dónde se graban?"
+    },
+    {
+     "p": "A",
+     "t": "En Vista, Macros. Y un documento con macros se guarda como punto docm."
+    },
+    {
+     "p": "A",
+     "t": "Minitest de composición. ¿Cómo se crea la tabla de contenido automática?"
+    },
+    {
+     "p": "B",
+     "t": "Referencias, Tabla de contenido."
+    },
+    {
+     "p": "A",
+     "t": "Bien. ¿Y de dónde saca los títulos?"
+    },
+    {
+     "p": "B",
+     "t": "De las negritas."
+    },
+    {
+     "p": "A",
+     "t": "No. De los estilos de título: Título 1, Título 2. Si no aplicas los estilos, la tabla sale vacía. Y si cambias el texto, hay que actualizarla. Siguiente: pegas una tabla de Excel con Pegar vínculo. Si cambias el Excel, ¿qué pasa con el Word?"
+    },
+    {
+     "p": "B",
+     "t": "Se actualiza."
+    },
+    {
+     "p": "A",
+     "t": "Correcto, porque está vinculada. Si la hubieras incrustado, no cambiaría. ¿Y para ver solo los títulos y mover capítulos enteros?"
+    },
+    {
+     "p": "B",
+     "t": "La vista Esquema."
+    },
+    {
+     "p": "A",
+     "t": "Exacto, en Vista, Esquema. Con Promover y Disminuir nivel. Y si mueves un título, se mueve todo su texto. Una última: ¿qué atajo reduce el tamaño de la fuente según una plantilla del Sacyl?"
+    },
+    {
+     "p": "B",
+     "t": "Ni idea."
+    },
+    {
+     "p": "A",
+     "t": "La plantilla de 2022 dio por buena Control más Alt más menor que. La ayuda de Microsoft da Control más Mayúsculas más menor que. Si te sale, elige la que aparezca entre las opciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la sangría francesa?"
+    },
+    {
+     "p": "A",
+     "t": "Todas las líneas del párrafo entran hacia dentro menos la primera. Se usa en bibliografías. Se pone en el cuadro Párrafo, Sangría especial, Francesa."
+    },
+    {
+     "p": "B",
+     "t": "¿Resumimos?"
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: Insertar tiene letra capital, SmartArt, tabla y salto de página; Referencias, la nota al pie; Diseño, la marca de agua. Dos: en una tabla de Word se suma con Disposición, Fórmula, y solo se ordena por columnas. Tres: en Opciones, el nombre de usuario está en General, las macros en el Centro de confianza y la autorrecuperación en Guardar."
+    }
+   ]
+  },
+  {
+   "id": "ep6",
+   "titulo": "Excel I: libros, hojas, celdas, formatos e impresión",
+   "temas": {
+    "sacyl-aux": [
+     27
+    ],
+    "jcyl-aux": [
+     26
+    ],
+    "sacyl-adm": [
+     32
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, llegamos a Excel. Es el tema que más pesa: en el Sacyl, casi un quince por ciento del examen. Hoy, lo básico, los formatos y la impresión."
+    },
+    {
+     "p": "B",
+     "t": "Pues Excel me da miedo."
+    },
+    {
+     "p": "A",
+     "t": "Vamos paso a paso. Un archivo de Excel es un libro, con extensión punto xlsx. Si tiene macros, punto xlsm. Cada libro tiene hojas, las pestañas de abajo. Y cada hoja tiene celdas."
+    },
+    {
+     "p": "B",
+     "t": "La celda es el cuadradito."
+    },
+    {
+     "p": "A",
+     "t": "Sí, y la definición de examen es: la intersección de una columna y una fila. Las columnas van con letras y las filas con números. La celda B3 es la columna B, fila 3. Y un rango es un bloque de celdas que Excel trata como una unidad, como A1 dos puntos C5."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si quiero escribir dos líneas en una celda? Le doy a Intro y se me va abajo."
+    },
+    {
+     "p": "A",
+     "t": "Claro, porque Intro baja a la celda siguiente. Para una nueva línea dentro de la misma celda: Alt más Intro. Salió tres veces."
+    },
+    {
+     "p": "B",
+     "t": "Alt más Intro. ¿Y en un comentario, para meter un tabulador?"
+    },
+    {
+     "p": "A",
+     "t": "Control más Tab. Pregunta rara, pero salió."
+    },
+    {
+     "p": "B",
+     "t": "Si inserto una hoja nueva, ¿dónde aparece?"
+    },
+    {
+     "p": "A",
+     "t": "A la izquierda de la hoja activa, con Mayúsculas más F11. Y si das doble clic en el cuadradito de la esquina inferior derecha de una celda con fórmula, el controlador de relleno, Excel copia la fórmula hacia abajo ajustando las referencias."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para convertir filas en columnas?"
+    },
+    {
+     "p": "A",
+     "t": "Copias, y al pegar eliges Transponer, en Pegado especial u Opciones de pegado. Y si tienes en una celda un texto largo con espacios y quieres separarlo en columnas: Datos, Texto en columnas, Delimitados."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con los formatos."
+    },
+    {
+     "p": "A",
+     "t": "Formato de celdas: Control más uno. Tiene fichas: Número, Alineación, Fuente, Borde, Relleno y Proteger. Dentro de Número están Moneda, Porcentaje, Fecha, y Personalizada. Salió un formato personalizado: para ver dos mil veintidós barra cero cinco barra diez doce y cero cero AM, el código es aaaa barra dd barra mm, espacio, h dos puntos mm, espacio, AM barra PM."
+    },
+    {
+     "p": "B",
+     "t": "Uf. ¿Y el formato condicional?"
+    },
+    {
+     "p": "A",
+     "t": "Cambia el aspecto de la celda según su valor. Inicio, Formato condicional. Por ejemplo, sombrear si es mayor que sesenta: Resaltar reglas de celdas, Es mayor que, sesenta. También hay barras de datos, escalas de color y conjuntos de iconos. Y con una fórmula: para los números pares, igual RESIDUO de B9 punto y coma dos, cerrar paréntesis, igual a cero."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para copiar el formato de una tabla a otra?"
+    },
+    {
+     "p": "A",
+     "t": "La brocha: seleccionas el origen, Inicio, Copiar formato, y seleccionas el destino."
+    },
+    {
+     "p": "B",
+     "t": "Ahora imprimir. Me lío con tantas opciones."
+    },
+    {
+     "p": "A",
+     "t": "Tres preguntas que han salido. Primera: que la fila de títulos salga en todas las páginas. Disposición de página, Imprimir títulos, ficha Hoja, Repetir filas en extremo superior, y escribes dólar uno dos puntos dólar uno."
+    },
+    {
+     "p": "B",
+     "t": "Dólar uno punto y coma dólar uno."
+    },
+    {
+     "p": "A",
+     "t": "Dos puntos, Marcos. Un rango siempre va con dos puntos. Es una trampa típica. Segunda pregunta: imprimir las letras de columna y los números de fila. En la misma ficha Hoja, marcas Encabezados de filas y columnas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la tercera?"
+    },
+    {
+     "p": "A",
+     "t": "Que la tabla y el gráfico salgan en páginas distintas: Disposición de página, Saltos, Insertar salto de página. Y para ver cómo quedan las páginas: Vista, Ver saltos de página, con líneas azules que puedes arrastrar."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el número de página en el pie?"
+    },
+    {
+     "p": "A",
+     "t": "En Configurar página, Encabezado y pie de página, Personalizar pie de página. Hay tres secciones: izquierda, central y derecha. Con el botón de número de página se inserta el campo Página."
+    },
+    {
+     "p": "B",
+     "t": "Y si solo quiero imprimir una parte de la hoja."
+    },
+    {
+     "p": "A",
+     "t": "Seleccionas el rango y vas a Disposición de página, Área de impresión, Establecer área de impresión."
+    },
+    {
+     "p": "B",
+     "t": "Una pregunta: Diseño de página o Disposición de página?"
+    },
+    {
+     "p": "A",
+     "t": "En Excel 2013, Diseño de página. En 365 aparece como Disposición de página. Son la misma ficha. En las preguntas antiguas verás Diseño de página."
+    },
+    {
+     "p": "A",
+     "t": "Minitest de Excel básico. ¿Qué atajo abre Formato de celdas?"
+    },
+    {
+     "p": "B",
+     "t": "Control más F."
+    },
+    {
+     "p": "A",
+     "t": "Control más uno. Control más F es buscar. ¿Hacia qué lado se alinean los números al escribirlos?"
+    },
+    {
+     "p": "B",
+     "t": "A la derecha."
+    },
+    {
+     "p": "A",
+     "t": "Bien. Y el texto, a la izquierda. Es una pista: si un número se te pone a la izquierda, Excel lo está tratando como texto. ¿Cómo escribes la fecha de hoy con el teclado?"
+    },
+    {
+     "p": "B",
+     "t": "La tecleo."
+    },
+    {
+     "p": "A",
+     "t": "Vale, pero hay atajo: Control más punto y coma. Y la hora, Control más Mayúsculas más dos puntos. Otra: quieres que un título ocupe varias columnas y quede centrado."
+    },
+    {
+     "p": "B",
+     "t": "Combinar y centrar."
+    },
+    {
+     "p": "A",
+     "t": "Exacto, en Inicio, Alineación. Y si quieres el texto en vertical, a noventa grados, Formato de celdas, Alineación, Orientación. Una más: ¿qué hace Ajustar texto?"
+    },
+    {
+     "p": "B",
+     "t": "Lo hace más pequeño."
+    },
+    {
+     "p": "A",
+     "t": "No. Lo reparte en varias líneas dentro de la celda cuando no cabe. Reducir hasta ajustar es otra opción distinta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para mostrar los negativos en rojo?"
+    },
+    {
+     "p": "A",
+     "t": "El tribunal dio como respuesta el formato condicional. También se puede con un formato de número que muestre los negativos en rojo."
+    },
+    {
+     "p": "B",
+     "t": "¿Resumen?"
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: la celda es la intersección de columna y fila, el libro es punto xlsx, y Alt más Intro crea una nueva línea en la celda. Dos: el formato condicional está en Inicio y permite reglas como Es mayor que o fórmulas como RESIDUO. Tres: para repetir la fila de títulos al imprimir, Imprimir títulos y dólar uno dos puntos dólar uno; para separar tabla y gráfico, Insertar salto de página."
+    }
+   ]
+  },
+  {
+   "id": "ep7",
+   "titulo": "Excel II: fórmulas, referencias, funciones y errores",
+   "temas": {
+    "sacyl-aux": [
+     27
+    ],
+    "jcyl-aux": [
+     26
+    ],
+    "sacyl-adm": [
+     32
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy el corazón de Excel: las fórmulas. Aquí está la mayoría de preguntas del supuesto práctico."
+    },
+    {
+     "p": "B",
+     "t": "Una fórmula empieza por igual, eso lo sé."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Si no lleva el igual, Excel la trata como texto. Y dos reglas de oro de Excel en español: los argumentos se separan con punto y coma, no con coma, porque la coma es el decimal. Y los textos van entre comillas dobles."
+    },
+    {
+     "p": "B",
+     "t": "O sea, igual CONTAR punto SI, abro paréntesis, M dos puntos M, coma, PREFERENTE entre comillas."
+    },
+    {
+     "p": "A",
+     "t": "Casi. Punto y coma, no coma. Igual CONTAR punto SI, paréntesis, M dos puntos M, punto y coma, comillas, PREFERENTE, comillas. Esa fue la respuesta correcta en el Sacyl, y la opción con coma era falsa."
+    },
+    {
+     "p": "B",
+     "t": "Vale, punto y coma. ¿Y lo de los dólares?"
+    },
+    {
+     "p": "A",
+     "t": "Las referencias. Relativa: A1, cambia al copiar la fórmula. Absoluta: dólar A dólar 1, no cambia nunca. Mixta: dólar A 1 fija la columna; A dólar 1 fija la fila. Con F4 vas alternando."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuándo uso la absoluta?"
+    },
+    {
+     "p": "A",
+     "t": "Cuando todas las filas apuntan a la misma celda. Ejemplo oficial: el porcentaje de cada provincia sobre el total, que está en F21. En G12: igual F12 entre dólar F dólar 21. Al arrastrar, F12 cambia a F13, F14..., pero el total queda fijo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si me refiero a otra hoja?"
+    },
+    {
+     "p": "A",
+     "t": "El nombre de la hoja y una exclamación: igual Hoja2 exclamación B5."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con las funciones."
+    },
+    {
+     "p": "A",
+     "t": "La más preguntada: PROMEDIO, la media aritmética. Tres veces."
+    },
+    {
+     "p": "B",
+     "t": "Yo pondría MEDIA."
+    },
+    {
+     "p": "A",
+     "t": "MEDIA no existe en Excel. Te daría el error almohadilla NOMBRE. Es PROMEDIO. Siguiente: CONTAR cuenta las celdas con números. CONTARA, las que no están vacías. CONTAR punto SI, las que cumplen una condición. Y CONTAR punto SI punto CONJUNTO, varias condiciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Como cuántos pacientes tienen menos de cinco años y nacieron después de una fecha?"
+    },
+    {
+     "p": "A",
+     "t": "Exacto, ese salió: CONTAR punto SI punto CONJUNTO, con el rango de edades y menor que cinco entre comillas, y el rango de fechas y mayor que la fecha entre comillas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para sumar con condición?"
+    },
+    {
+     "p": "A",
+     "t": "SUMAR punto SI: rango donde miras, criterio y rango que sumas. Y SUMAR punto SI punto CONJUNTO, con una trampa: el rango que sumas va primero."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el criterio es menor que el promedio?"
+    },
+    {
+     "p": "A",
+     "t": "El operador va entre comillas y se une con el ampersand: comillas menor que comillas, ampersand, PROMEDIO del rango."
+    },
+    {
+     "p": "B",
+     "t": "Ahora BUSCARV, que me suena a chino."
+    },
+    {
+     "p": "A",
+     "t": "Piensa en una agenda. BUSCARV busca un valor en la primera columna de la izquierda y te devuelve el dato de otra columna de la misma fila. Ejemplo oficial: BUSCARV de OÑA, en C2 a F9, columna cuatro: busca OÑA en la columna C y devuelve la cuarta columna, la F. El último argumento, FALSO, significa coincidencia exacta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y INDICE y COINCIDIR?"
+    },
+    {
+     "p": "A",
+     "t": "COINCIDIR te dice en qué posición está un valor. INDICE te da lo que hay en una fila y columna. Juntos cruzan una fila con una columna, como buscar en una tabla de distancias entre ciudades. Ha salido en la Junta."
+    },
+    {
+     "p": "B",
+     "t": "¿Funciones de texto?"
+    },
+    {
+     "p": "A",
+     "t": "CONCATENAR, o el ampersand, une textos. IZQUIERDA, DERECHA y EXTRAE sacan caracteres. MAYUSC pasa a mayúsculas. Ejemplo oficial: un código con las dos primeras letras de la provincia en mayúsculas, un guion y un número: MAYUSC de IZQUIERDA de B29 punto y coma dos, ampersand guion ampersand A29."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la de iniciales que estaba mal?"
+    },
+    {
+     "p": "A",
+     "t": "EXTRAE de MAYUSC de B23 punto y coma uno punto y coma dos. Está mal porque MAYUSC solo admite un argumento. Y IGUAL compara dos textos y da VERDADERO si son exactamente iguales."
+    },
+    {
+     "p": "B",
+     "t": "¿Fechas?"
+    },
+    {
+     "p": "A",
+     "t": "HOY da la fecha actual. DIAS360 calcula los días entre dos fechas con un año de trescientos sesenta días. Y SIFECHA calcula la edad en años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y SI?"
+    },
+    {
+     "p": "A",
+     "t": "SI de una condición, valor si se cumple y valor si no. Y SI punto ERROR devuelve lo que tú digas si la fórmula da error."
+    },
+    {
+     "p": "B",
+     "t": "Ahora los errores, que me los confundo."
+    },
+    {
+     "p": "A",
+     "t": "Almohadilla VALOR: tipos de argumento no válidos, por ejemplo sumar un texto. Salió dos veces con igual K2 más G2. DIV barra cero: división entre cero. N barra A: la búsqueda no encuentra el valor. NOMBRE: Excel no reconoce el texto, como MEDIA. REF: referencia borrada. NUM: número no válido. NULO: no hay intersección. Y si ves almohadillas sin más, la columna es estrecha."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para ver de dónde salen los datos de una fórmula?"
+    },
+    {
+     "p": "A",
+     "t": "Fórmulas, Auditoría de fórmulas, Rastrear precedentes. Salen flechas desde las celdas que afectan a la seleccionada."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las funciones de búsqueda y referencia?"
+    },
+    {
+     "p": "A",
+     "t": "Pregunta de la Junta: BUSCAR, BUSCARV, COLUMNA, FILA, INDICE y DESREF. ESPACIOS y ENCONTRAR son de texto; BASE es matemática."
+    },
+    {
+     "p": "A",
+     "t": "Un minitest rápido de fórmulas. ¿Cuánto da igual dos más tres por cuatro?"
+    },
+    {
+     "p": "B",
+     "t": "Veinte."
+    },
+    {
+     "p": "A",
+     "t": "Catorce. Primero se multiplica: tres por cuatro, doce, más dos, catorce. Con paréntesis, dos más tres, entre paréntesis, por cuatro, sí da veinte. ¿Qué operador une textos?"
+    },
+    {
+     "p": "B",
+     "t": "El más."
+    },
+    {
+     "p": "A",
+     "t": "El ampersand, el signo y. El más suma números. ¿Qué atajo inserta la Autosuma?"
+    },
+    {
+     "p": "B",
+     "t": "Alt más igual."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Y Mayúsculas más F3 abre Insertar función. Una última: en una columna de edades tienes la fecha de nacimiento en A2. ¿Cómo calculas la edad?"
+    },
+    {
+     "p": "B",
+     "t": "HOY menos A2."
+    },
+    {
+     "p": "A",
+     "t": "Eso te da días. Para años se usa SIFECHA de A2, HOY, y entre comillas la letra Y. Salió en un supuesto."
+    },
+    {
+     "p": "B",
+     "t": "¿Resumen?"
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: punto y coma entre argumentos, comillas dobles en los textos, y dólar para fijar una celda al copiar. Dos: PROMEDIO es la media, CONTAR punto SI una condición, punto CONJUNTO varias, y en SUMAR punto SI punto CONJUNTO el rango de suma va primero. Tres: almohadilla VALOR es tipo de argumento no válido, DIV barra cero división entre cero y N barra A que no encuentra."
+    }
+   ]
+  },
+  {
+   "id": "ep8",
+   "titulo": "Excel III: ordenar, subtotales, validación, gráficos y tablas dinámicas",
+   "temas": {
+    "sacyl-aux": [
+     27
+    ],
+    "jcyl-aux": [
+     26
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Último episodio de Excel, Marcos. Hoy, la gestión de datos: ordenar, filtrar, subtotales, listas desplegables, inmovilizar, proteger, gráficos y tablas dinámicas."
+    },
+    {
+     "p": "B",
+     "t": "Lo de tablas dinámicas siempre lo dejo para el final."
+    },
+    {
+     "p": "A",
+     "t": "Pues el Sacyl le dedicó seis preguntas en un solo examen. Vamos con calma. Primero, ordenar: Datos, Ordenar. Puedes añadir niveles: por servicio y, dentro de cada servicio, por días de espera."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los filtros?"
+    },
+    {
+     "p": "A",
+     "t": "Datos, Filtro. Salen flechitas en los títulos. Puedes elegir valores, filtros de texto, de número, como los diez mejores, o de fecha. Y filtrar no borra: solo oculta."
+    },
+    {
+     "p": "B",
+     "t": "Ahora subtotales, que salieron tres veces."
+    },
+    {
+     "p": "A",
+     "t": "Datos, Esquema, Subtotal. Para cada cambio en: Servicio. Usar función: la que pidan. Agregar subtotal a: Espera. Si piden la espera mínima, función MIN; la máxima, MAX; el número de pacientes, Recuento."
+    },
+    {
+     "p": "B",
+     "t": "Pues lo hago directamente."
+    },
+    {
+     "p": "A",
+     "t": "Ahí está el fallo. Antes hay que ordenar por servicio. Si no, Excel crea un subtotal cada vez que cambia el valor y salen grupos repetidos. Las respuestas oficiales empiezan siempre por 'Ordenar por especialidades'."
+    },
+    {
+     "p": "B",
+     "t": "Ordenar primero. Vale. ¿Y la lista desplegable?"
+    },
+    {
+     "p": "A",
+     "t": "Datos, Validación de datos, Configuración, Permitir: Lista, y en Origen seleccionas las celdas con los valores. Está en la ficha Datos, no en Revisar."
+    },
+    {
+     "p": "B",
+     "t": "¿Y que la fila de títulos se quede quieta al bajar?"
+    },
+    {
+     "p": "A",
+     "t": "Vista, Inmovilizar, Inmovilizar fila superior. Y si quieres fijar las dos primeras filas, seleccionas la fila tres y eliges Inmovilizar paneles. Se fija todo lo que queda por encima."
+    },
+    {
+     "p": "B",
+     "t": "Yo seleccionaría la fila dos."
+    },
+    {
+     "p": "A",
+     "t": "Error típico. Fila tres. Excel inmoviliza lo que está por encima de la selección. Y recuerda: inmovilizar es para la pantalla. Para el papel, Imprimir títulos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y ver dos libros a la vez?"
+    },
+    {
+     "p": "A",
+     "t": "Vista, Ventana, Organizar todo, y eliges Vertical, por ejemplo."
+    },
+    {
+     "p": "B",
+     "t": "¿Proteger?"
+    },
+    {
+     "p": "A",
+     "t": "Ficha Revisar. Proteger hoja, para que no se cambien las celdas, con contraseña si quieres. Proteger libro, para que no se añadan o borren hojas. Un detalle: todas las celdas están bloqueadas por defecto, pero solo actúa al proteger la hoja. Si quieres dejar algunas libres, desbloqueas antes en Formato de celdas, Proteger."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las macros en Excel?"
+    },
+    {
+     "p": "A",
+     "t": "Una macro es una serie de instrucciones agrupadas para automatizar tareas repetitivas. Se graban y se ven en Vista, Macros. Para cambiar el código: Ver macros, Modificar. Y el libro se guarda como punto xlsm."
+    },
+    {
+     "p": "B",
+     "t": "Gráficos."
+    },
+    {
+     "p": "A",
+     "t": "Seleccionas los datos con títulos e Insertar, Gráficos. Columnas para comparar, líneas para la evolución en el tiempo, circular para partes de un todo. Cuatro preguntas oficiales. Ver el valor encima de cada columna: Etiquetas de datos. Incluir una tabla con los resultados: Diseño, Diseño rápido. ¿Se puede cambiar la escala? Sí, a cualquier valor. Y si los valores son muy dispares: escala logarítmica."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los minigráficos?"
+    },
+    {
+     "p": "A",
+     "t": "Gráficos diminutos dentro de una celda. Seleccionas la celda donde irá, Insertar, Minigráficos, eliges el tipo, y en el rango de datos solo los de esa fila."
+    },
+    {
+     "p": "B",
+     "t": "Ahora sí, tablas dinámicas."
+    },
+    {
+     "p": "A",
+     "t": "Una tabla dinámica resume una lista larga. Por ejemplo, ochocientas filas de lista de espera convertidas en el promedio de espera por servicio y prioridad. Se crea con Insertar, Tabla dinámica, comprobar el rango, Aceptar."
+    },
+    {
+     "p": "B",
+     "t": "¿Y luego?"
+    },
+    {
+     "p": "A",
+     "t": "Arrastras campos a cuatro áreas: Filtros, Columnas, Filas y Valores. En el examen: Prioridad en Columnas, Servicio y Agenda en Filas, y Promedio de espera en Valores."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si quiero un campo nuevo que divida dos campos?"
+    },
+    {
+     "p": "A",
+     "t": "Campo calculado: Analizar, Cálculos, Campos, elementos y conjuntos, Campo calculado. Más rutas de examen: para que no cambie el ancho de las columnas al actualizar, Opciones de tabla dinámica y desactivar Autoajustar. Para mostrar algo en lugar de errores, Opciones, Diseño y formato, Para valores erróneos, mostrar. Y para quitar los totales generales vale tanto el clic derecho, Quitar total general, como desactivarlo en las opciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Se actualiza sola si cambio los datos?"
+    },
+    {
+     "p": "A",
+     "t": "No. Hay que pulsar Actualizar. Y la tabla dinámica no modifica los datos de origen: es solo un resumen."
+    },
+    {
+     "p": "A",
+     "t": "Minitest de datos. ¿Dónde está Quitar duplicados?"
+    },
+    {
+     "p": "B",
+     "t": "En Datos, Herramientas de datos."
+    },
+    {
+     "p": "A",
+     "t": "Bien. ¿Y para ver solo los quince mejores importes de una lista?"
+    },
+    {
+     "p": "B",
+     "t": "Ordeno y me quedo con los quince primeros."
+    },
+    {
+     "p": "A",
+     "t": "También vale, pero lo directo es Filtro, Filtros de número, Diez mejores, y cambias el diez por quince. ¿Qué tipo de gráfico usas para la evolución de la lista de espera mes a mes?"
+    },
+    {
+     "p": "B",
+     "t": "Circular."
+    },
+    {
+     "p": "A",
+     "t": "No: el circular es para partes de un todo y solo admite una serie. Para la evolución en el tiempo, líneas. Otra: en una tabla dinámica pones un campo de texto en Valores. ¿Qué hace Excel?"
+    },
+    {
+     "p": "B",
+     "t": "Lo suma."
+    },
+    {
+     "p": "A",
+     "t": "Lo cuenta. Los números se suman por defecto y los textos se cuentan. Para cambiarlo, Configuración de campo de valor."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo de agrupar fechas en una tabla dinámica?"
+    },
+    {
+     "p": "A",
+     "t": "Clic derecho en una fecha de la tabla, Agrupar, y eliges Años y Meses. Así ves los importes por año y por mes. Excel 365 a veces lo hace solo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para filtrar con botones bonitos?"
+    },
+    {
+     "p": "A",
+     "t": "La Segmentación de datos, y para fechas, la Escala de tiempo. Y si quieres un gráfico de la tabla dinámica, Gráfico dinámico, que se mueve con ella."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la tabla de Excel normal, la de Dar formato como tabla?"
+    },
+    {
+     "p": "A",
+     "t": "Convierte un rango en tabla: filtros automáticos, bandas de color, crece sola al añadir filas y tiene fila de totales. Y en las fórmulas usa referencias estructuradas, con arroba y el nombre de la columna entre corchetes, como en el supuesto de la Junta que restaba Periodo final menos Período inicio."
+    },
+    {
+     "p": "B",
+     "t": "¿Resumen?"
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: antes de Subtotal, ordenar; la lista desplegable es Validación de datos, en Datos; proteger, en Revisar. Dos: para fijar dos filas, selecciona la fila tres e Inmovilizar paneles. Tres: tabla dinámica con Insertar, Tabla dinámica; cuatro áreas: Filtros, Columnas, Filas y Valores; y el campo calculado en Analizar, Cálculos."
+    }
+   ]
+  },
+  {
+   "id": "ep9",
+   "titulo": "Internet: redes, protocolos, búsquedas y navegadores",
+   "temas": {
+    "sacyl-aux": [
+     28,
+     29
+    ],
+    "jcyl-aux": [
+     27
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy salimos a Internet. Conceptos de red, protocolos y navegadores."
+    },
+    {
+     "p": "B",
+     "t": "Internet es la web, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "La web es solo un servicio de Internet. Internet es una red mundial de redes que hablan el mismo idioma, los protocolos TCP barra IP. Encima funcionan la web, el correo, la transferencia de archivos, las videollamadas o la nube."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Qué es una dirección IP?"
+    },
+    {
+     "p": "A",
+     "t": "El número que identifica a cada equipo conectado. Salió dos veces en el Sacyl. En la versión cuatro son cuatro números del cero al doscientos cincuenta y cinco separados por puntos. Y dos equipos de la misma red no pueden tener la misma IP."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién reparte esas direcciones?"
+    },
+    {
+     "p": "A",
+     "t": "Si son dinámicas, el servidor DHCP. Lo asigna automáticamente al conectarte."
+    },
+    {
+     "p": "B",
+     "t": "Ah, pues yo creía que era el SMTP."
+    },
+    {
+     "p": "A",
+     "t": "Esa es justo la opción falsa que puso la Junta. SMTP es para enviar correo. DHCP reparte las IP. Y DNS traduce los nombres de dominio, como saludcastillayleon punto es, a direcciones IP. Es la guía telefónica de Internet."
+    },
+    {
+     "p": "B",
+     "t": "DHCP reparte, DNS traduce. ¿Más protocolos?"
+    },
+    {
+     "p": "A",
+     "t": "HTTP transfiere páginas web. HTTPS es lo mismo pero con cifrado: verás el candado. FTP transfiere archivos entre cliente y servidor. SMTP envía correo; POP3 e IMAP lo reciben."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el gateway?"
+    },
+    {
+     "p": "A",
+     "t": "La puerta de enlace: el equipo por el que una red local sale a otras redes. El tribunal dio como buena 'equipo que permite el acceso de una máquina a la red local'. Y otros términos: router, que conecta tu red con Internet; intranet, la red privada de una organización; VPN, el túnel cifrado para teletrabajar; y cortafuegos, que filtra el tráfico."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo de las URL?"
+    },
+    {
+     "p": "A",
+     "t": "Es la dirección completa: el protocolo, https; el dominio, por ejemplo aytosalamanca punto gob punto es; y la ruta hasta la página. El punto gob punto es lo usan las Administraciones públicas españolas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para identificarme en una sede electrónica?"
+    },
+    {
+     "p": "A",
+     "t": "El certificado digital, que el navegador presenta a la sede. También el DNI electrónico o Cl@ve."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con los buscadores."
+    },
+    {
+     "p": "A",
+     "t": "Un buscador, como Google o Bing, no es un navegador. Y tiene operadores: comillas para una frase exacta; el signo menos para excluir; site dos puntos para buscar en un sitio; y filetype dos puntos para un tipo de archivo. Si buscas solo archivos de Excel, filetype dos puntos xlsx. Eso salió."
+    },
+    {
+     "p": "B",
+     "t": "Ahora los navegadores."
+    },
+    {
+     "p": "A",
+     "t": "Microsoft Edge, que viene con Windows 11; Google Chrome; y Mozilla Firefox, que es software libre. También Safari y Opera."
+    },
+    {
+     "p": "B",
+     "t": "Y Outlook."
+    },
+    {
+     "p": "A",
+     "t": "Outlook no es un navegador: es correo. Ni Windows, que es el sistema operativo. Han salido las dos como intrusas."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué funciones tienen en común?"
+    },
+    {
+     "p": "A",
+     "t": "Pestañas, favoritos o marcadores, historial, descargas, navegación privada, borrar datos y extensiones. Edge los llama favoritos; Chrome y Firefox, marcadores."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la navegación privada me hace invisible?"
+    },
+    {
+     "p": "A",
+     "t": "No. Solo evita que se guarden en el equipo el historial y las cookies de esa sesión. La web y tu empresa siguen viendo lo que haces. En Edge se llama InPrivate; en Chrome, incógnito; en Firefox, ventana privada."
+    },
+    {
+     "p": "B",
+     "t": "¿Atajos?"
+    },
+    {
+     "p": "A",
+     "t": "Casi iguales en los tres. Control más T, nueva pestaña. Control más W, cerrarla. Control más Mayúsculas más T, reabrir la que cerraste. Control más D, guardar en favoritos. Control más H, historial. Control más J, descargas. F5, recargar. Control más F, buscar en la página. Y Control más Mayúsculas más N, ventana InPrivate o incógnito; en Firefox es con la P."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los menús?"
+    },
+    {
+     "p": "A",
+     "t": "En Edge, los tres puntos, Configuración y más. En Chrome, tres puntos verticales. En Firefox, tres rayas. Desde ahí llegas a Configuración, historial, descargas, favoritos e imprimir. Los rótulos cambian con las actualizaciones, así que quédate con la idea."
+    },
+    {
+     "p": "A",
+     "t": "Minitest de Internet. ¿Qué protocolo convierte nombres de dominio en IP?"
+    },
+    {
+     "p": "B",
+     "t": "DHCP."
+    },
+    {
+     "p": "A",
+     "t": "DNS. DHCP asigna IP. ¿Y cuál transfiere archivos?"
+    },
+    {
+     "p": "B",
+     "t": "FTP."
+    },
+    {
+     "p": "A",
+     "t": "Bien. ¿Qué es una intranet?"
+    },
+    {
+     "p": "B",
+     "t": "Internet dentro de un edificio."
+    },
+    {
+     "p": "A",
+     "t": "Casi: es una red privada de una organización que usa la tecnología de Internet, como el portal del empleado. Y la extranet abre una parte a usuarios externos autorizados. Una más: ¿qué atajo abre el historial del navegador?"
+    },
+    {
+     "p": "B",
+     "t": "Control más H."
+    },
+    {
+     "p": "A",
+     "t": "Correcto. Y Control más J, las descargas. Y Control más Mayúsculas más Suprimir abre el cuadro para borrar los datos de navegación: historial, cookies y caché."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué son las cookies?"
+    },
+    {
+     "p": "A",
+     "t": "Pequeños archivos que la web guarda en tu navegador para recordar la sesión, tus preferencias o mostrarte publicidad. La caché, en cambio, es una copia de las páginas para que carguen antes."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la diferencia entre LAN y WAN?"
+    },
+    {
+     "p": "A",
+     "t": "LAN es la red local de un edificio u oficina. WAN es una red de gran extensión; Internet es la mayor. Y el ancho de banda se mide en bits por segundo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué es un proxy?"
+    },
+    {
+     "p": "A",
+     "t": "Un intermediario entre los equipos de la oficina e Internet: filtra lo que se puede visitar y guarda copias para ir más rápido. Y el cortafuegos decide qué tráfico entra y sale."
+    },
+    {
+     "p": "B",
+     "t": "¿El modo Internet Explorer de Edge sigue existiendo?"
+    },
+    {
+     "p": "A",
+     "t": "Edge lo incluye para webs antiguas de algunas Administraciones, aunque no lo hemos verificado en la ayuda oficial. Internet Explorer como programa ya no se usa."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el candado de la barra de direcciones garantiza que la web es fiable?"
+    },
+    {
+     "p": "A",
+     "t": "Garantiza que la conexión va cifrada con HTTPS, no que la web sea honrada. Una web falsa también puede tener candado."
+    },
+    {
+     "p": "B",
+     "t": "¿Resumen?"
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: la IP identifica al equipo, DHCP la asigna y DNS traduce nombres a IP. Dos: HTTPS cifra, FTP transfiere archivos y SMTP envía correo. Tres: Edge, Chrome y Firefox son navegadores; Outlook y Windows no; y Control más D guarda la página en favoritos."
+    }
+   ]
+  },
+  {
+   "id": "ep10",
+   "titulo": "Correo electrónico, Outlook y trabajo colaborativo en Microsoft 365",
+   "temas": {
+    "sacyl-aux": [
+     29
+    ],
+    "jcyl-aux": [
+     26,
+     27
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, último episodio del bloque: el correo electrónico, Outlook y cómo se trabaja en equipo con Microsoft 365."
+    },
+    {
+     "p": "B",
+     "t": "El correo lo uso todos los días."
+    },
+    {
+     "p": "A",
+     "t": "Pues verás que el tribunal pregunta cosas muy concretas. Primero, cómo funciona. Escribes en tu programa, Outlook, o en la web. Tu servidor lo envía con SMTP. El destinatario lo recibe con POP3, que lo descarga, o con IMAP, que lo deja en el servidor y lo sincroniza en todos tus dispositivos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la dirección?"
+    },
+    {
+     "p": "A",
+     "t": "Usuario, arroba, dominio. Delante de la arroba, el buzón; detrás, el dominio."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Lo que más cae."
+    },
+    {
+     "p": "A",
+     "t": "Los campos Para, CC y CCO. Para: destinatarios principales. CC, con copia: otras personas, y todos ven a quién se ha enviado. CCO, con copia oculta: nadie más lo ve."
+    },
+    {
+     "p": "B",
+     "t": "O sea, CC es la copia oculta."
+    },
+    {
+     "p": "A",
+     "t": "No, Marcos. Es la confusión típica. La O de CCO es de oculta. CC es visible. Y una pregunta de la Junta: mandar un correo a dos personas sin que ninguna sepa del otro. Las dos en CCO, separadas por punto y coma, y Para y CC vacíos."
+    },
+    {
+     "p": "B",
+     "t": "Y si mando a cuarenta pacientes en Para..."
+    },
+    {
+     "p": "A",
+     "t": "Todos verían las direcciones de los demás. Eso es un problema de protección de datos. Siempre CCO."
+    },
+    {
+     "p": "B",
+     "t": "¿Responder y reenviar?"
+    },
+    {
+     "p": "A",
+     "t": "Responder va solo al remitente y no incluye los adjuntos. Responder a todos, a todos los de Para y CC. Reenviar manda el mensaje a otra persona con los adjuntos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las normas de cortesía?"
+    },
+    {
+     "p": "A",
+     "t": "La netiqueta. Asunto descriptivo, mensaje breve y organizado, no escribir todo en mayúsculas porque equivale a gritar, revisar antes de enviar. El tribunal puso como falsas 'cuanto más extenso mejor' y 'no hace falta organizar'."
+    },
+    {
+     "p": "B",
+     "t": "Ahora Outlook."
+    },
+    {
+     "p": "A",
+     "t": "Outlook tiene Correo, Calendario, Contactos, Tareas y Notas. Tres rutas de examen. Una: que los correos de un remitente, o con una palabra en el asunto como 'viajes', vayan solos a una carpeta. Inicio, Reglas."
+    },
+    {
+     "p": "B",
+     "t": "Pero las reglas solo funcionan por remitente, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "No. También por palabras del asunto y otras condiciones. Esa era la opción trampa del Sacyl. Dos: programar un envío para más tarde. En el mensaje, Opciones, Retrasar entrega, No entregar antes de. Y tres: convocar una reunión, en el Calendario."
+    },
+    {
+     "p": "B",
+     "t": "¿No hay una herramienta que se llame Reuniones?"
+    },
+    {
+     "p": "A",
+     "t": "No. El tribunal la puso como trampa, junto a Tareas y Diario. Es el Calendario, con Nueva reunión e invitando a los asistentes."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los contactos?"
+    },
+    {
+     "p": "A",
+     "t": "Outlook permite ver, crear y editar contactos y listas de contactos, y enviar correos a esas listas. Y para las respuestas automáticas de vacaciones, en el Outlook clásico se va a Archivo, Respuestas automáticas, aunque esa ruta no la hemos podido comprobar en una plantilla oficial."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el límite de los adjuntos?"
+    },
+    {
+     "p": "A",
+     "t": "Cada servidor pone el suyo. En Gmail personal, veinticinco megas por mensaje, según la ayuda de Google; no está verificado en una plantilla. Si te pasas, mejor compartir un enlace de OneDrive o Drive."
+    },
+    {
+     "p": "B",
+     "t": "Lo de compartir enlaza con lo colaborativo, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Justo. La Junta pregunta por sistemas ofimáticos colaborativos. Son herramientas en la nube para que varias personas trabajen en los mismos documentos, incluso a la vez. En Microsoft 365: OneDrive, que es tu nube personal; SharePoint, la de un equipo u organización; y Teams, con chat, canales, reuniones y archivos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo editamos dos a la vez el mismo Excel?"
+    },
+    {
+     "p": "A",
+     "t": "Guardándolo en OneDrive o SharePoint y compartiéndolo con permiso de edición. Eso es la coautoría: ves quién está dentro y por dónde escribe. Además está el Autoguardado, los comentarios con arroba para avisar a alguien, el control de cambios y el historial de versiones para volver atrás."
+    },
+    {
+     "p": "B",
+     "t": "¿Algún riesgo?"
+    },
+    {
+     "p": "A",
+     "t": "Compartir mal. Un enlace para 'cualquier persona' con datos de pacientes es un error grave. Se comparte con personas concretas."
+    },
+    {
+     "p": "A",
+     "t": "Minitest de correo. ¿Qué campo usas para que nadie vea a los demás destinatarios?"
+    },
+    {
+     "p": "B",
+     "t": "CCO."
+    },
+    {
+     "p": "A",
+     "t": "Bien. ¿Qué protocolo deja el correo en el servidor y lo sincroniza?"
+    },
+    {
+     "p": "B",
+     "t": "POP3."
+    },
+    {
+     "p": "A",
+     "t": "IMAP. POP3 lo descarga. ¿Dónde está en Outlook la opción para que el correo salga mañana?"
+    },
+    {
+     "p": "B",
+     "t": "En Opciones, Retrasar entrega."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. ¿Y en qué carpeta acaba el correo basura?"
+    },
+    {
+     "p": "B",
+     "t": "En la Papelera."
+    },
+    {
+     "p": "A",
+     "t": "En Correo no deseado. La Papelera de Outlook se llama Elementos eliminados."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la firma al final de los correos?"
+    },
+    {
+     "p": "A",
+     "t": "En el Outlook clásico se crea en Archivo, Opciones, Correo, Firmas, aunque esta ruta no la hemos comprobado en una fuente oficial. Lleva nombre, puesto y teléfono."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si quiero saber si lo han leído?"
+    },
+    {
+     "p": "A",
+     "t": "En el mensaje, Opciones, Solicitar una confirmación de lectura o de entrega. El destinatario puede negarse a enviarla."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las carpetas de Outlook?"
+    },
+    {
+     "p": "A",
+     "t": "Bandeja de entrada, Borradores, Elementos enviados, Elementos eliminados, Correo no deseado, Bandeja de salida y Archivo. Lo que escribes y no envías se queda en Borradores."
+    },
+    {
+     "p": "B",
+     "t": "¿Y Google tiene algo parecido a Microsoft 365?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, Google Workspace: Docs, Sheets, Slides, Gmail, Drive y Meet. La idea es la misma: documentos en la nube y trabajo a la vez."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si recibo un correo sospechoso de mi banco?"
+    },
+    {
+     "p": "A",
+     "t": "No abras adjuntos ni enlaces. Puede ser phishing. Compruebas el remitente, no das contraseñas por correo y avisas al servicio de informática."
+    },
+    {
+     "p": "B",
+     "t": "¿Resumen final?"
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: CC es copia visible y CCO copia oculta; SMTP envía y POP3 o IMAP reciben. Dos: en Outlook, las reglas en Inicio, Reglas, también por palabras del asunto; retrasar la entrega en Opciones; las reuniones en el Calendario. Tres: la coautoría exige guardar el archivo en OneDrive o SharePoint y compartirlo con permiso de edición."
+    }
+   ]
+  }
+ ]
+}

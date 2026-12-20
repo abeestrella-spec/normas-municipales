@@ -12,3 +12,11 @@ Tu trabajo es solo leer y resumir fuentes, nunca inventar contenido:
 4. Trocea los textos largos en bloques de como mucho 50.000 palabras.
 5. El material de academias es de uso privado: no lo copies al repositorio ni lo publiques; cita el enlace de Drive.
 6. No modifiques ni borres nada en Drive.
+
+## NotebookLM: enrutado colección → cuaderno (regla de ABE)
+Cuando los cuadernos de NotebookLM estén conectados (o exista la skill `notebooklm`), consulta así:
+1. Clasifica la consulta en una colección: COLECCION_FORMACION_OPOSICIONES (por defecto aquí), COLECCION_NORMATIVA_BOE, COLECCION_OPERATIVA_PL (Policía Local), COLECCION_JURISPRUDENCIA_CONTRATACION, COLECCION_EDUCACION_ORIENTACION (Secundaria), COLECCION_IA_Y_OTROS.
+2. Ordena sus cuadernos por actividad reciente (last_viewed_time desc) y, como desempate, por nº de fuentes (source_count desc). Descarta los de 0 fuentes o sin título.
+3. Lee primero el mejor; si falta cobertura, pasa al siguiente o a una segunda colección declarada.
+4. Para Policía Local, ancla las competencias al art. 53 LOFCS, LBRL, TRRL, TREBEP y la coordinación autonómica.
+5. En la respuesta indica Colección y Cuadernos usados con su orden (actividad | nº fuentes), y separa hechos verificados de inferencias o lagunas.

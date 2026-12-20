@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centro de oposiciones</title>
+<meta name="claude:search" content="Aplicación de estudio para oposiciones de Auxiliar y Administrativo en Castilla y León. Se eligen convocatoria y modo, y se practican preguntas tipo test de exámenes oficiales con su corrección, penalización y explicación. Muestra el peso de cada tema y el acierto propio. Parecida a un simulador de exámenes o a una academia online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Libre+Franklin:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141012);--ink:light-dark(#1a1817,#f3eeee);--mute:light-dark(#5d5558,#b5aaae);--line:light-dark(#e6dfe1,#3a3034);--card:light-dark(#faf7f8,#1e181b);--brand:#8c1d40;--brand-ink:#fff;--acc:light-dark(#0d7680,#4fc1c6);--ok:light-dark(#1d7a3d,#5fd38a);--ko:light-dark(#b3261e,#ff8a80);--okbg:light-dark(#e7f5ec,#173322);--kobg:light-dark(#fdecea,#3a1a18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 'Atkinson Hyperlegible',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Libre Franklin',system-ui,sans-serif;line-height:1.08;margin:0}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--card);min-height:44px;padding:10px 16px}
+button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button.pri{background:var(--brand);border-color:var(--brand);color:var(--brand-ink);font-weight:700}
+button.ghost{background:transparent}
+button:disabled{opacity:.5;cursor:default}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--brand);color:var(--brand-ink);padding-bottom:0}
+header h1{font-size:clamp(30px,4.6vw,48px)}
+header p{margin:6px 0 18px;opacity:.9;max-width:62ch}
+.who{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.who span{border:1px solid #ffffff55;border-radius:99px;padding:4px 12px;font-size:14px}
+.who span.on{background:#fff;color:var(--brand);font-weight:700}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;scroll-snap-type:x mandatory}
+nav.tabs button{flex:none;scroll-snap-align:start;border:0;border-radius:10px 10px 0 0;background:#ffffff22;color:#fff;font-weight:700;padding:12px 16px}
+nav.tabs button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+.grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.6vw,30px)}
+.fmt{display:flex;flex-wrap:wrap;gap:10px 26px;margin:14px 0 20px}
+.fmt div{display:flex;flex-direction:column}
+.fmt b{font:800 30px/1 'Libre Franklin',sans-serif;color:var(--brand)}
+:root[data-theme=dark] .fmt b{color:#ff9db8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .fmt b{color:#ff9db8}}
+.fmt small{color:var(--mute);font-size:14px}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.modes button{text-align:left;display:flex;flex-direction:column;gap:2px;padding:14px 16px}
+.modes button small{color:var(--mute);font-size:14px;font-weight:400}
+.modes button.pri small{color:#ffe3ea}
+.q{font-size:clamp(18px,2.2vw,21px);font-weight:700;margin:10px 0 18px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mute);font-size:14px;align-items:center}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc)}
+.opts{display:grid;gap:10px}
+.opts button{text-align:left;display:flex;gap:12px;align-items:flex-start;padding:14px 16px;font-size:17px;background:var(--bg)}
+.opts button b{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:15px}
+.opts button.sel{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+.opts button.ok{background:var(--okbg);border-color:var(--ok)}
+.opts button.ok b{background:var(--ok);border-color:var(--ok);color:#fff}
+.opts button.ko{background:var(--kobg);border-color:var(--ko)}
+.opts button.ko b{background:var(--ko);border-color:var(--ko);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.grow{flex:1}
+.note{font-size:14px;color:var(--mute)}
+.expl{margin-top:16px;padding:14px 16px;border-left:4px solid var(--acc);background:var(--bg);border-radius:0 10px 10px 0;white-space:pre-wrap}
+.temas{display:grid;gap:4px;margin-top:12px}
+.tema{display:grid;grid-template-columns:2.2em minmax(0,1fr) 3.6em;gap:8px;align-items:center;text-align:left;background:transparent;border:0;border-radius:8px;padding:8px 6px;min-height:44px}
+.tema:hover{background:var(--card)}
+.tema .t{font-size:15px;line-height:1.3}
+.tema .w{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.tema .n{font:800 15px 'Libre Franklin',sans-serif;color:var(--mute)}
+.tema .bar{grid-column:2/4;height:6px}
+.tema .bar i.me{background:var(--ok)}
+.big{font:800 clamp(44px,8vw,72px)/1 'Libre Franklin',sans-serif}
+.kpis{display:flex;flex-wrap:wrap;gap:12px 28px;margin:12px 0}
+.kpis div{display:flex;flex-direction:column}
+.kpis b{font:800 26px/1.1 'Libre Franklin',sans-serif}
+.kpis small{color:var(--mute);font-size:14px}
+.soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.soon div{border:1px dashed var(--line);border-radius:14px;padding:16px}
+.timer{font-variant-numeric:tabular-nums;font-weight:700}
+.hide{display:none!important}
+footer{color:var(--mute);font-size:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="who"><span class="on">Auxiliar y Administrativo</span><span>Policía Local · en preparación</span><span>Secundaria Bellas Artes · en preparación</span></div>
+  <h1>Centro de oposiciones</h1>
+  <p>Preguntas de exámenes oficiales de Sacyl, Junta de Castilla y León y Ayuntamiento de Salamanca, corregidas con su plantilla oficial y con la penalización de cada convocatoria.</p>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Convocatoria"></nav>
+ </div>
+</header>
+
+<main class="band"><div class="wrap grid">
+ <section class="panel" id="stage" aria-live="polite">
+  <div id="home">
+   <h2 id="hTitle">Sacyl · Auxiliar Administrativo</h2>
+   <div class="fmt" id="hFmt"></div>
+   <div class="modes">
+    <button class="pri" id="mSim"><strong>Simulacro completo</strong><small id="mSimS">Como el día del examen</small></button>
+    <button id="mQuick"><strong>20 preguntas rápidas</strong><small>Mezcla según el peso de cada tema</small></button>
+    <button id="mFail"><strong>Repasar mis fallos</strong><small id="mFailS">Las que fallaste o dejaste en blanco</small></button>
+    <button id="mTop"><strong>Lo que más sale</strong><small>Solo los temas que más pesan</small></button>
+   </div>
+   <p class="note" id="hNote"></p>
+  </div>
+
+  <div id="quiz" class="hide">
+   <div class="meta"><span id="qPos"></span><span id="qTema"></span><span class="grow"></span><span class="timer" id="qTime"></span></div>
+   <div class="bar" style="margin-top:8px"><i id="qBar" style="width:0"></i></div>
+   <p class="q" id="qText"></p>
+   <div class="opts" id="qOpts"></div>
+   <div id="qExpl" class="expl hide"></div>
+   <div class="row">
+    <button class="ghost" id="bListen" aria-label="Escuchar la pregunta">Escuchar</button>
+    <button class="ghost hide" id="bWhy">Explícamelo</button>
+    <span class="grow"></span>
+    <button class="ghost" id="bBlank">Dejar en blanco</button>
+    <button class="pri" id="bNext">Comprobar</button>
+   </div>
+   <p class="note" id="qSrc"></p>
+   <div class="row"><button class="ghost" id="bEnd">Terminar y corregir</button></div>
+  </div>
+
+  <div id="res" class="hide">
+   <h2>Resultado</h2>
+   <div class="big" id="rScore"></div>
+   <p class="note" id="rFormula"></p>
+   <div class="kpis" id="rK"></div>
+   <h3 style="font-size:20px;margin-top:18px">Dónde has fallado</h3>
+   <div class="temas" id="rTemas"></div>
+   <div class="row"><button class="pri" id="bAgain">Otro intento</button><button id="bHome">Volver</button></div>
+  </div>
+ </section>
+
+ <aside>
+  <h2 style="font-size:24px">Peso de cada tema</h2>
+  <p class="note">Porcentaje medio de preguntas en los exámenes oficiales analizados. En verde, tu acierto. Toca un tema para practicarlo.</p>
+  <div class="temas" id="temas"></div>
+ </aside>
+</div></main>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+ <h2 style="font-size:26px;margin-bottom:14px">Lo que viene</h2>
+ <div class="soon">
+  <div><strong>Tarjetas de memoria y conceptos clave</strong><p class="note">Por tema, con la cita exacta de la ley comprobada en el BOE.</p></div>
+  <div><strong>Audios explicativos</strong><p class="note">Guiones de 5 a 8 minutos por tema para escuchar.</p></div>
+  <div><strong>Supuestos prácticos de ofimática</strong><p class="note">Word y Excel 365 paso a paso, como la segunda parte del examen de Sacyl.</p></div>
+  <div><strong>Policía Local y Secundaria</strong><p class="note">Con el mismo sistema, cuando estén sus fuentes.</p></div>
+ </div>
+ <footer style="margin-top:22px">Fuente: cuestionarios y plantillas oficiales publicados por Sacyl, la Junta de Castilla y León y el Ayuntamiento de Salamanca (2016-2026). Algunas preguntas antiguas pueden no estar al día con la ley vigente: ante la duda, pulsa Explícamelo y comprueba la cita.</footer>
+</div></section>
+
+<script>
+{
+const CONV=[
+ {id:'sacyl-aux',name:'Sacyl · Auxiliar',title:'Sacyl · Auxiliar Administrativo',n:80,parts:[[60,null],[20,[21,29]]],pen:1/4,fmtNote:'Orden SAN/1378/2026: 60 preguntas de todo el programa y 20 de supuestos prácticos de los temas 21 a 29 (informática). Inscripción hasta el 14 de enero de 2027.'},
+ {id:'jcyl-aux',name:'Junta · Auxiliar',title:'Junta de Castilla y León · Cuerpo Auxiliar',n:90,parts:[[60,[1,24]],[30,[25,28]]],pen:1/4,fmtNote:'Último examen (2026): 60 preguntas de teoría y 30 de ofimática sobre anexos Word y Excel, 110 minutos.'},
+ {id:'ayto-aux',name:'Ayto. Salamanca · Auxiliar',title:'Ayuntamiento de Salamanca · Auxiliar Administrativo',n:50,parts:[[50,null]],pen:1/3,fmtNote:'Bases: cuestionario de al menos 50 preguntas; cada error resta un tercio. Solo hay un examen fiable (2021) en el banco.'},
+ {id:'sacyl-adm',name:'Sacyl · Administrativo',title:'Sacyl · Administrativo (C1)',n:90,parts:[[90,null]],pen:1/4,fmtNote:'Orden SAN/1399/2025: 90 preguntas del programa. La Seguridad Social pesa alrededor del 23%.'}
+];
+const $=id=>document.getElementById(id);
+const cut=(s,n)=>{s=String(s).replace(/^[\s–-]+/,'');return s.length<=n?s:s.slice(0,s.lastIndexOf(' ',n))+'…'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let Q=[],M=null,conv=CONV[0],run=null,hist={},db=null,uid=null,tts=null,sample=null,timerId=null;
+const LS='opo-hist-v1';
+try{hist=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){hist={}}
+
+function saveHist(i){
+ try{localStorage.setItem(LS,JSON.stringify(hist))}catch(e){}
+ if(db&&uid){db.doc('data/users/'+uid+'/r/'+i).set(hist[i]).catch(()=>{})}
+}
+const figure=q=>/figura|anexo|tabla \d|imagen|supuesto/i.test(q.q);
+function pool(c){
+ return Q.filter(q=>q.t[c.id]>0&&!figure(q)&&(q.p===c.id||q.k[c.id]>=0.3));
+}
+function temaOf(q,c){return q.t[c.id]}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function pickWeighted(c,n,range,onlyTop){
+ const W=M.pesos[c.id]; let P=pool(c);
+ if(range)P=P.filter(q=>temaOf(q,c)>=range[0]&&temaOf(q,c)<=range[1]);
+ let temas=Object.keys(M.programas[c.id]).map(Number).filter(t=>!range||(t>=range[0]&&t<=range[1]));
+ if(onlyTop){const top=Object.entries(W).filter(([k])=>k!=='0').sort((a,b)=>b[1]-a[1]).slice(0,8).map(([k])=>+k);temas=temas.filter(t=>top.includes(t))}
+ const by={};for(const q of P){(by[temaOf(q,c)]=by[temaOf(q,c)]||[]).push(q)}
+ temas=temas.filter(t=>by[t]);
+ const tot=temas.reduce((s,t)=>s+(W[t]||1),0);
+ const out=[];
+ for(const t of temas){const k=Math.round(n*(W[t]||1)/tot);out.push(...shuffle(by[t].slice()).slice(0,k))}
+ const rest=shuffle(P.filter(q=>temas.includes(temaOf(q,c))&&!out.includes(q)));
+ while(out.length<n&&rest.length)out.push(rest.pop());
+ return shuffle(out).slice(0,n);
+}
+function start(qs,label){
+ if(!qs.length){$('hNote').textContent='No hay preguntas para este modo todavía.';return}
+ run={qs,label,i:0,ans:{},checked:false,t0:Date.now()};
+ show('quiz');renderQ();
+ clearInterval(timerId);timerId=setInterval(()=>{const s=Math.floor((Date.now()-run.t0)/1000);$('qTime').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')},1000);
+}
+function show(id){for(const s of ['home','quiz','res'])$(s).classList.toggle('hide',s!==id)}
+function renderQ(){
+ const q=run.qs[run.i],c=conv;
+ $('qPos').textContent=`Pregunta ${run.i+1} de ${run.qs.length}`;
+ const t=temaOf(q,c);$('qTema').textContent='Tema '+t+': '+cut(M.programas[c.id][t]||'',70);
+ $('qBar').style.width=(100*run.i/run.qs.length)+'%';
+ $('qText').textContent=q.q;
+ $('qOpts').innerHTML=q.o.map((o,k)=>o?`<button data-k="${k}"><b>${'abcd'[k]}</b><span>${esc(o)}</span></button>`:'').join('');
+ $('qExpl').classList.add('hide');$('qExpl').textContent='';
+ $('bWhy').classList.add('hide');
+ $('bNext').textContent='Comprobar';$('bBlank').classList.remove('hide');
+ run.checked=false;run.sel=null;
+ $('qSrc').textContent='Examen oficial: '+M.examenes[q.e]+', pregunta '+q.n+'.';
+}
+$('qOpts').addEventListener('click',e=>{
+ const b=e.target.closest('button[data-k]');if(!b||run.checked)return;
+ run.sel=+b.dataset.k;for(const x of $('qOpts').children)x.classList.toggle('sel',x===b);
+});
+function check(blank){
+ const q=run.qs[run.i];
+ if(run.checked){next();return}
+ if(!blank&&run.sel==null)return;
+ run.checked=true;const a=blank?null:run.sel;run.ans[run.i]=a;
+ [...$('qOpts').children].forEach(x=>{const k=+x.dataset.k;if(k===q.c)x.classList.add('ok');else if(k===a)x.classList.add('ko')});
+ const h=hist[q.i]||{v:0,a:0};h.v++;if(a===q.c)h.a++;h.u=a===q.c?1:0;h.d=Date.now();hist[q.i]=h;saveHist(q.i);
+ $('bNext').textContent=run.i+1<run.qs.length?'Siguiente':'Ver resultado';$('bBlank').classList.add('hide');
+ if(sample)$('bWhy').classList.remove('hide');
+ renderTemas();
+}
+function next(){if(run.i+1<run.qs.length){run.i++;renderQ()}else finish()}
+$('bNext').onclick=()=>check(false);
+$('bBlank').onclick=()=>check(true);
+$('bEnd').onclick=()=>finish();
+function finish(){
+ clearInterval(timerId);
+ const qs=run.qs.slice(0,Object.keys(run.ans).length?Math.max(...Object.keys(run.ans).map(Number))+1:0);
+ let ok=0,ko=0,bl=0;const per={};
+ qs.forEach((q,i)=>{const a=run.ans[i];const t=temaOf(q,conv);per[t]=per[t]||{ok:0,n:0};per[t].n++;if(a==null)bl++;else if(a===q.c){ok++;per[t].ok++}else ko++});
+ const n=qs.length||1,net=ok-ko*conv.pen,score=Math.max(0,10*net/n);
+ $('rScore').textContent=score.toFixed(2).replace('.',',')+' / 10';
+ $('rFormula').textContent=`Aciertos ${ok} − errores ${ko} × ${conv.pen===1/3?'1/3':'1/4'} = ${net.toFixed(2).replace('.',',')} netas sobre ${qs.length}. En blanco no resta.`;
+ const mins=Math.round((Date.now()-run.t0)/60000);
+ $('rK').innerHTML=[['Aciertos',ok],['Errores',ko],['En blanco',bl],['Minutos',mins]].map(([l,v])=>`<div><b>${v}</b><small>${l}</small></div>`).join('');
+ const rows=Object.entries(per).sort((a,b)=>(a[1].ok/a[1].n)-(b[1].ok/b[1].n));
+ $('rTemas').innerHTML=rows.map(([t,v])=>`<div class="tema"><span class="n">${esc(t)}</span><span class="t">${esc(cut(M.programas[conv.id][t]||'',80))}</span><span class="w">${v.ok}/${v.n}</span><span class="bar"><i class="me" style="width:${100*v.ok/v.n}%"></i></span></div>`).join('');
+ show('res');
+}
+$('bAgain').onclick=()=>start(pickWeighted(conv,run.qs.length),run.label);
+$('bHome').onclick=()=>{show('home');renderHome()};
+function renderTabs(){
+ $('tabs').innerHTML=CONV.map(c=>`<button role="tab" data-id="${c.id}" aria-selected="${c===conv}">${esc(c.name)}</button>`).join('');
+}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;conv=CONV.find(c=>c.id===b.dataset.id);try{localStorage.setItem('opo-conv',conv.id)}catch(e){}renderTabs();clearInterval(timerId);show('home');renderHome();renderTemas()});
+function renderHome(){
+ const P=pool(conv);
+ $('hTitle').textContent=conv.title;
+ $('hFmt').innerHTML=[[conv.n,'preguntas'],['4','respuestas'],[conv.pen===1/3?'−1/3':'−1/4','por error'],[P.length,'preguntas oficiales para practicar']].map(([b,s])=>`<div><b>${esc(b)}</b><small>${esc(s)}</small></div>`).join('');
+ $('mSimS').textContent=`${conv.n} preguntas con la estructura de la convocatoria`;
+ const fails=P.filter(q=>hist[q.i]&&hist[q.i].u===0);
+ $('mFailS').textContent=fails.length?`${fails.length} pendientes`:'Aún no tienes fallos guardados';
+ $('hNote').textContent=conv.fmtNote+' Las preguntas que dependen de una figura o anexo no se incluyen aquí todavía.';
+}
+function renderTemas(){
+ const W=M.pesos[conv.id],prog=M.programas[conv.id],P=pool(conv);
+ const max=Math.max(...Object.values(W));
+ const ks=Object.keys(prog).sort((a,b)=>(W[b]||0)-(W[a]||0)||a-b);
+ $('temas').innerHTML=ks.map(k=>{
+  const qs=P.filter(q=>temaOf(q,conv)==k);let v=0,a=0;for(const q of qs){const h=hist[q.i];if(h){v++;a+=h.u}}
+  const me=v?Math.round(100*a/v):null;
+  return `<button class="tema" data-t="${esc(k)}" ${qs.length?'':'disabled'}><span class="n">${esc(k)}</span><span class="t">${esc(cut(prog[k],90))}</span><span class="w">${W[k]!=null?String(W[k]).replace('.',',')+'%':'—'}</span><span class="bar"><i style="width:${100*(W[k]||0)/max}%"></i></span>${me!=null?`<span class="bar"><i class="me" style="width:${me}%"></i></span>`:''}</button>`}).join('');
+}
+$('temas').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(!b)return;const t=+b.dataset.t;start(shuffle(pool(conv).filter(q=>temaOf(q,conv)===t)).slice(0,20),'Tema '+t)});
+$('mSim').onclick=()=>{const qs=[];for(const [n,r] of conv.parts)qs.push(...pickWeighted(conv,n,r).filter(q=>!qs.includes(q)));start(qs,'Simulacro')};
+$('mQuick').onclick=()=>start(pickWeighted(conv,20),'Rápido');
+$('mTop').onclick=()=>start(pickWeighted(conv,20,null,true),'Lo que más sale');
+$('mFail').onclick=()=>start(shuffle(pool(conv).filter(q=>hist[q.i]&&hist[q.i].u===0)).slice(0,30),'Fallos');
+
+$('bListen').onclick=async()=>{
+ const q=run&&run.qs[run.i];if(!q)return;
+ if(!tts){$('bListen').disabled=true;return}
+ const txt=q.q+'. '+q.o.map((o,k)=>o?'Opción '+'abcd'[k]+': '+o:'').filter(Boolean).join('. ');
+ try{$('bListen').textContent='Leyendo…';await tts.speak(txt.slice(0,2000),{language:'es'})}catch(e){}finally{$('bListen').textContent='Escuchar'}
+};
+$('bWhy').onclick=async()=>{
+ const q=run.qs[run.i];if(!sample)return;
+ const box=$('qExpl');box.classList.remove('hide');box.textContent='Pensando…';$('bWhy').disabled=true;
+ const prompt=`Eres profesor de oposiciones de Auxiliar Administrativo en Castilla y León. Explica a una opositora sin formación jurídica, en español claro y en menos de 160 palabras, por qué la respuesta correcta es la ${'abcd'[q.c]}. Cita la norma y el artículo exactos. Si crees que la norma ha cambiado desde el examen y la respuesta podría no estar vigente, dilo en una frase al final. Termina con un truco para recordarlo.\n\nPregunta (${M.examenes[q.e]}): ${q.q}\n`+q.o.map((o,k)=>`${'abcd'[k]}) ${o}`).join('\n')+`\nRespuesta oficial: ${'abcd'[q.c]}`;
+ try{const r=await sample(prompt,{modelTier:'default',onText:({text})=>{box.textContent=text}});box.textContent=r.text+'\n\n(Explicación generada por Claude: compruébala con la ley vigente.)'}
+ catch(e){box.textContent=e&&e.code==='not_granted'?'Las explicaciones no están activadas en este dispositivo.':'No se ha podido generar la explicación ahora. Inténtalo en un momento.'}
+ finally{$('bWhy').disabled=false}
+};
+
+async function boot(){
+ try{
+  const [a,b]=await Promise.all([fetch('data/preguntas.json').then(r=>r.json()),fetch('data/meta.json').then(r=>r.json())]);
+  Q=a;M=b;
+ }catch(e){$('hNote').textContent='No se han podido cargar las preguntas. Recarga la página.';return}
+ try{const s=localStorage.getItem('opo-conv');if(s)conv=CONV.find(c=>c.id===s)||conv}catch(e){}
+ renderTabs();renderHome();renderTemas();
+ const cl=window.claude;if(!cl||!cl.use)return;
+ cl.use('tts').then(t=>{tts=t;if(!t)$('bListen').classList.add('hide')}).catch(()=>$('bListen').classList.add('hide'));
+ cl.use('sample').then(s=>{sample=s}).catch(()=>{});
+ try{
+  const [d,u]=await Promise.all([cl.use('db'),cl.use('user')]);
+  if(d&&u){uid=await u.id();db=d;
+   const snap=await db.collection('data/users/'+uid+'/r').get();
+   for(const doc of snap.docs){const v=doc.data(),k=doc.id;const loc=hist[k];if(!loc||(v.d||0)>(loc.d||0))hist[k]={...v}}
+   try{localStorage.setItem(LS,JSON.stringify(hist))}catch(e){}
+   renderHome();renderTemas();
+  }
+ }catch(e){}
+}
+renderTabs();boot();
+}
+</script>
+</body>
+</html>

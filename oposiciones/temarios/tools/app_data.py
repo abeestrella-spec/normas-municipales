@@ -1,0 +1,42 @@
+import json,re,os,subprocess,glob
+R='/home/user/normas-municipales/oposiciones/'; M=R+'temarios/modulos/'; A='/home/user/app/data/'
+os.makedirs(A+'temario',exist_ok=True)
+mapa=json.load(open(R+'temarios/mapa_temarios.json'))
+def md2html(s): return subprocess.run(['pandoc','-f','markdown+lists_without_preceding_blankline','-t','html'],input=s,capture_output=True,text=True).stdout
+MOD={}
+for d in sorted(glob.glob(M+'*/')):
+    k=d.rstrip('/').split('/')[-1]; j=lambda f:json.load(open(d+f)) if os.path.exists(d+f) else None
+    secs={};cur=None
+    for line in open(d+'texto.md'):
+        if line.startswith('## '): cur=line[3:].strip(); secs[cur]=''
+        if cur: secs[cur]+=line
+    MOD[k]=dict(secs=secs,temas=j('temas.json') or {},tarj=j('tarjetas.json') or [],pre=j('preguntas.json') or [],mapa=open(d+'mapa.md').read(),audio=j('audio.json') or {})
+for conv,lst in mapa['convocatorias'].items():
+    out={}
+    for x in lst:
+        t=x['tema']; body='';cards=[];mm=[];aud=[];pre=[];mods=[]
+        for mo in x['modulos']:
+            sp=MOD.get(mo,{}).get('temas',{}).get(conv,{}).get(str(t))
+            if not sp: continue
+            mods.append(mo); S=sp.get('secciones',[])
+            body+=''.join(MOD[mo]['secs'].get(s,'') for s in S)
+            cards+=[[c['pregunta'],c['respuesta'],c.get('cita','')] for c in MOD[mo]['tarj'] if c.get('seccion') in S]
+            mm.append(MOD[mo]['mapa'])
+            P=MOD[mo]['audio'].get('personajes',{})
+            for e in MOD[mo]['audio'].get('episodios',[]):
+                if e['id'] in sp.get('audio',[]): aud.append({'titulo':e['titulo'],'pers':P,'l':[[l['p'],l['t']] for l in e['lineas']]})
+            for q in MOD[mo]['pre']:
+                tv=(q.get('temas') or {}).get(conv)
+                if tv==t or str(tv)==str(t) or (isinstance(tv,list) and t in tv):
+                    o=q['opciones']; pre.append({'q':q['enunciado'],'o':[o.get(k,'') for k in 'abcd'],'c':'abcd'.index(q['correcta']),'cita':q.get('cita',''),'ex':q.get('explicacion',''),'p':bool(q.get('probable'))})
+        out[t]={'epi':x['epigrafe'],'mods':mods,'html':md2html(body),'cards':cards,'mapa':mm,'audio':aud,'pre':pre}
+    json.dump(out,open(A+f'temario/{conv}.json','w'),ensure_ascii=False,separators=(',',':'))
+BLOQ=[('Constitución, Unión Europea y Castilla y León',['CE','UE','AGE','EACYL']),('Derecho administrativo',['FUENTES','LPAC','LRJSP','LJCA','CONTR']),('Empleo público',['TREBEP','ESTAT']),('Sanidad, salud laboral y datos',['SALUD','PRL','LOPD']),('Economía y Seguridad Social',['HAC','HLOC','SS']),('Atención al ciudadano, documentos e igualdad',['DOC','ADME','TRANSP','IGUAL','CAL']),('Régimen local',['LOCAL']),('Informática y ofimática',['OFI'])]
+bl=[]
+for n,ms in BLOQ:
+    parts=[]
+    for m in ms:
+        pr=next((v for k,v in MOD[m]['secs'].items() if k.lower().startswith('para recordar')),'')
+        parts.append({'mod':m,'nombre':mapa['modulos'][m]['nombre'],'html':md2html(re.sub(r'^## .*\n','',pr))})
+    bl.append({'nombre':n,'mods':parts})
+json.dump(bl,open(A+'bloques.json','w'),ensure_ascii=False,separators=(',',':'))

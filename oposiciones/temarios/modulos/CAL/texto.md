@@ -110,7 +110,7 @@ Datos verificados que pueden caer:
 - Las quejas **no tienen en ningún caso la calificación de recurso administrativo** ni interrumpen los plazos (art. 19).
 - La evaluación de las organizaciones se articula en **dos niveles: autoevaluación y evaluación externa** (art. 20.1). La autoevaluación es el ejercicio por el que la propia organización analiza sus procesos y resultados para identificar **puntos fuertes y áreas de mejora** y elaborar planes de mejora (art. 20.2).
 
-> **Trampa típica:** "Contra la contestación a una queja cabe recurso de alzada". Falso. La queja no es un recurso y su contestación tampoco es recurrible como tal (art. 19 RD 951/2005). En la Junta de Castilla y León rige su propio Decreto 4/2021, que pertenece a otro programa; no confundas.
+> **Trampa típica:** "Contra la contestación a una queja cabe recurso de alzada". Falso. La queja no tiene la calificación de recurso administrativo ni interrumpe los plazos (art. 19 RD 951/2005). En la Administración de la Junta de Castilla y León las sugerencias, las quejas y las cartas de servicios se rigen por su propia norma, el Decreto 4/2021, de 18 de febrero (BOCYL 22-2-2021); no mezcles sus plazos con los del RD 951/2005.
 
 En el Ayuntamiento de Salamanca, la existencia concreta de cartas de servicios municipales, de un reglamento propio de quejas y sugerencias o de una certificación ISO de algún servicio **no ha podido comprobarse** en boletín oficial (no verificado).
 
@@ -170,7 +170,7 @@ Ventaja: es sencillo y gratuito; muy usado por ayuntamientos para empezar.
 
 ### 3.4. La norma ISO 9001
 
-Es una norma internacional que fija los **requisitos de un sistema de gestión de la calidad**. Se estudia con detalle en la sección 7 (tema 31). Aquí basta saber que es **certificable**, que se centra en procesos y en la satisfacción del cliente, y que la versión vigente es la de **2015** (está anunciada una revisión cuya publicación se prevé hacia 2026: no verificado).
+Es una norma internacional que fija los **requisitos de un sistema de gestión de la calidad**. Se estudia con detalle en la sección 7 (tema 31). Aquí basta saber que es **certificable**, que se centra en procesos y en la satisfacción del cliente, y que el programa de la convocatoria pide la versión **2015**. Ojo: ISO publicó el 16-9-2026 una nueva edición, **ISO 9001:2026**, y la de 2015 figura como retirada (fuente: iso.org, consultado el 21-12-2026). Si el enunciado nombra la de 2015, contesta con la de 2015.
 
 ### 3.5. Otros instrumentos de calidad
 
@@ -351,6 +351,8 @@ La **mejora continua** se organiza con el **ciclo PDCA** de Deming (en español 
 ## 7. El modelo ISO 9001:2015 para la gestión de los procesos
 
 ### 7.1. Qué es y para qué sirve
+
+> **Aviso de vigencia:** el epígrafe cita la ISO 9001:2015, pero desde el 16-9-2026 existe la ISO 9001:2026 y la de 2015 está retirada (iso.org, consultado el 21-12-2026). Este apartado explica la versión 2015; si las bases de tu convocatoria se actualizan, habrá que revisarlo.
 
 La **ISO 9001:2015** es la norma internacional que especifica los **requisitos para un sistema de gestión de la calidad (SGC)**. La publica la Organización Internacional de Normalización (ISO) y en España la adopta UNE como UNE-EN ISO 9001:2015 (no verificado). Sirve para:
 

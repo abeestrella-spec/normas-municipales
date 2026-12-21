@@ -84,7 +84,7 @@ Piensa en una pirámide. Arriba la Constitución; debajo, la ley básica del Est
 
 **Otras entidades locales (art. 3.2 LBRL):** las **Comarcas** u otras entidades que agrupen varios municipios (las crean las Comunidades Autónomas), las **Áreas Metropolitanas** y las **Mancomunidades de Municipios**.
 
-> **Trampa típica:** desde la Ley 27/2013 las entidades de ámbito inferior al municipio (pedanías, entidades locales menores) **ya no figuran** en la lista del art. 3.2 LBRL. Siguen existiendo donde ya estaban (en Castilla y León hay muchas), reguladas por la ley autonómica (art. 45 LBRL y Ley 1/1998).
+> **Trampa típica:** desde la Ley 27/2013 las entidades de ámbito inferior al municipio (pedanías, entidades locales menores) **ya no figuran** en la lista del art. 3.2 LBRL. Siguen existiendo donde ya estaban (en Castilla y León hay muchas), reguladas por la ley autonómica (Ley 1/1998 en Castilla y León). Ojo: el art. 45 LBRL quedó **sin contenido** por la Ley 27/2013.
 
 **Potestades (art. 4.1 LBRL).** Municipios, provincias e islas tienen, entre otras: reglamentaria y de autoorganización; tributaria y financiera; programación o planificación; expropiatoria y de investigación, deslinde y recuperación de oficio de sus bienes; presunción de legitimidad y ejecutividad de sus actos; ejecución forzosa y sancionadora; revisión de oficio; prelaciones de la Hacienda Pública e **inembargabilidad de sus bienes y derechos** en los términos legales.
 
@@ -100,7 +100,7 @@ Piensa en una pirámide. Arriba la Constitución; debajo, la ley básica del Est
 
 **Mancomunidades (art. 44 LBRL).** Asociación voluntaria de municipios para la **ejecución en común de obras y servicios determinados**. Tienen personalidad jurídica y se rigen por sus **Estatutos**. Para aprobarlos: los elaboran los concejales de todos los municipios promotores, constituidos en asamblea; informa la Diputación; y los aprueban los **Plenos de todos los ayuntamientos**. Pueden integrar municipios de distintas Comunidades si lo permiten sus normas.
 
-**Entidades de ámbito inferior al municipio (art. 45 LBRL).** Pedanías, aldeas, concejos, lugares anejos... Tienen un órgano unipersonal ejecutivo de elección directa y un órgano colegiado de control (entre dos miembros y un tercio de los concejales del ayuntamiento). Los acuerdos sobre disposición de bienes, operaciones de crédito y expropiación forzosa deben ser **ratificados por el Ayuntamiento**.
+**Entidades de ámbito inferior al municipio (art. 24 bis LBRL; en Castilla y León, arts. 49 y ss. de la Ley 1/1998).** Pedanías, aldeas, concejos, lugares anejos... Desde la Ley 27/2013 las de nueva creación carecen de personalidad jurídica (art. 24 bis LBRL); las que ya existían la conservan. En Castilla y León las entidades locales menores tienen como órganos el Alcalde pedáneo y la Junta Vecinal (art. 57 Ley 1/1998), y sus acuerdos sobre disposición de bienes, operaciones de crédito y expropiación forzosa deben ser **ratificados por el Ayuntamiento** para ser ejecutivos (art. 51.3 Ley 1/1998). El antiguo art. 45 LBRL está sin contenido desde 2013.
 
 ## 5. La organización territorial de Castilla y León
 
@@ -309,7 +309,7 @@ Salamanca, con más de 50.000 habitantes, debe prestar **todos** los servicios d
 
 En los casos c) y d) hace falta que lo decida la **Asamblea Legislativa** autonómica (en Castilla y León, las **Cortes**) a iniciativa del Ayuntamiento. La iniciativa la acuerda el Pleno por **mayoría absoluta** (art. 123.1.o y 123.2). Una vez en el régimen, se sigue en él aunque baje la población (art. 121.3).
 
-**Salamanca** es capital de provincia de menos de 175.000 habitantes, de modo que solo le aplicaría el Título X si lo hubieran acordado las Cortes de Castilla y León a iniciativa del Ayuntamiento (letra c). **No se ha podido verificar** si existe esa ley para Salamanca. Por eso este temario explica primero el régimen común (secciones 8 y 16), que es el que piden las bases de 2019, y aquí lo especial del Título X. Comprueba el Reglamento Orgánico vigente del Ayuntamiento.
+**Salamanca** es capital de provincia de menos de 175.000 habitantes, de modo que solo le aplicaría el Título X si lo hubieran acordado las Cortes de Castilla y León a iniciativa del Ayuntamiento (letra c). **Salamanca se rige por el régimen común**: su Reglamento Orgánico (texto con modificaciones de 2015, publicado en aytosalamanca.es; comprobado el 21-12-2026) no aplica el Título X; regula la Junta de Gobierno Local con el Alcalde y un número de **Concejales** no superior al tercio (art. 113) y la delegación del Pleno con los límites del art. 22.4 LBRL (art. 59). No consta ley de las Cortes de Castilla y León que le aplique el Título X. Por eso este temario explica primero el régimen común (secciones 8 y 16), y aquí lo especial del Título X.
 
 **Lo que cambia en el Título X:**
 - **Pleno**: lo puede presidir un concejal por delegación del Alcalde; tiene un **Secretario General del Pleno** (habilitado nacional) y **comisiones** con funciones de estudio, seguimiento y competencias delegadas (art. 122).
@@ -636,7 +636,7 @@ La periodicidad la fija el propio Pleno en una sesión extraordinaria que el Alc
 - **Absoluta**: votos afirmativos **más de la mitad del número legal** de miembros de la Corporación.
 
 **Asuntos que exigen mayoría absoluta del número legal (art. 47.2 LBRL), los más preguntados:**
-- Creación y supresión de municipios y alteración de términos; entidades del art. 45; delimitación del término.
+- Creación y supresión de municipios y alteración de términos; entidades del art. 45 (la letra b) del art. 47.2 sigue citando ese artículo, hoy sin contenido); delimitación del término.
 - Nombre y capitalidad; bandera, enseña o escudo.
 - **Reglamento orgánico** propio.
 - Mancomunidades y otras organizaciones asociativas.

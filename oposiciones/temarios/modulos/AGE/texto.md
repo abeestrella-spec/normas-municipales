@@ -93,7 +93,7 @@ Una **competencia** es la capacidad de actuar sobre una materia. Para saber qui�
 **Coerción estatal (art. 155):** si una Comunidad incumple sus obligaciones o atenta gravemente contra el interés general, el Gobierno, previo **requerimiento al Presidente autonómico** y, si no es atendido, con la **aprobación por mayoría absoluta del Senado**, puede adoptar las medidas necesarias y dar instrucciones a todas las autoridades autonómicas.
 
 **Financiación (arts. 156-158):**
-- Las CCAA tienen **autonomía financiera** con coordinación con la Hacienda estatal y solidaridad (156.1). Pueden actuar como **delegados o colaboradores del Estado** para la **recaudación, la gestión y la liquidación** de sus tributos (156.2).
+- Las CCAA tienen **autonomía financiera** con coordinación con la Hacienda estatal y solidaridad (156.1). Pueden actuar como **delegados o colaboradores del Estado** para la **recaudación, la gestión y la liquidación** de los recursos tributarios del Estado (156.2).
 - Recursos (157.1): impuestos **cedidos** total o parcialmente y recargos; **impuestos propios, tasas y contribuciones especiales**; transferencias del **Fondo de Compensación Interterritorial** y asignaciones de los Presupuestos del Estado; rendimientos de su patrimonio; operaciones de crédito. No pueden gravar bienes situados fuera de su territorio (157.2).
 - **Fondo de Compensación Interterritorial (158.2):** para corregir desequilibrios y hacer efectiva la solidaridad, con destino a **gastos de inversión**; lo distribuyen las **Cortes Generales** entre las CCAA y provincias.
 

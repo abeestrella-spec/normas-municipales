@@ -106,7 +106,7 @@ Es "el punto de acceso electrónico cuya titularidad corresponda a una Administr
 
 La Administración se entiende **identificada** respecto de la información que publica como propia en su portal (art. 40.2 LRJSP). Los portales deben cumplir las normas de reutilización, accesibilidad y transparencia y las medidas del Esquema Nacional de Seguridad (art. 5 RD 203/2021).
 
-> **Trampa típica:** "El punto de acceso electrónico que permite el acceso a través de internet a la información publicada se denomina…" **portal de internet** (JCyL 2020 y Ayto. Salamanca 2021). No es la sede electrónica ni la Carpeta Ciudadana.
+> **Trampa típica:** "El punto de acceso electrónico que permite el acceso a través de internet a la información publicada se denomina…" **portal de internet** (JCyL 2024 y Ayto. Salamanca 2021). No es la sede electrónica ni la Carpeta Ciudadana.
 
 ### Sede electrónica (art. 38 LRJSP; arts. 9 a 12 RD 203/2021)
 

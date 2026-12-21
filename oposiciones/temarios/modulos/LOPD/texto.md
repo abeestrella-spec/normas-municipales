@@ -24,7 +24,7 @@ La protección de datos aparece en las cuatro convocatorias:
 **Normas y textos consultados:**
 - **Reglamento (UE) 2016/679** (RGPD), en su publicación del DOUE recogida en la web del BOE (DOUE-L-2016-80807). Es el texto **original**; tiene correcciones de errores de 2018 y 2021 que no se han cotejado una a una.
 - **LO 3/2018**, de 5 de diciembre (BOE-A-2018-16673), consolidada a 21-12-2026.
-- **Decreto 22/2021** de Castilla y León: a través del **tema 3 oficial de la ECLAP** y de las preguntas oficiales (texto del BOCYL no consultado en esta sesión).
+- **Decreto 22/2021** de Castilla y León: BOCYL de 4-10-2021 (BOCYL-D-04102021-1), texto publicado, consultado el 21-12-2026.
 - **Decreto 101/2005** de Castilla y León: BOCYL de 28-12-2005 (sección 11).
 
 ## 2. Marco normativo y conceptos clave
@@ -182,7 +182,7 @@ La LO 3/2018 añade (art. 9):
 
 **Protección de datos desde el diseño y por defecto (art. 25 RGPD).** Pensar la privacidad desde que se diseña un sistema, y que **por defecto** solo se traten los datos necesarios.
 
-**Registro de actividades de tratamiento (art. 30 RGPD y art. 31 LO 3/2018).** Responsables y encargados deben llevarlo, **por escrito** (también electrónico), con los fines, categorías de datos e interesados, destinatarios, plazos de supresión y medidas de seguridad. Excepción del RGPD para organizaciones de **menos de 250 personas**, salvo que el tratamiento tenga riesgo, no sea ocasional o incluya categorías especiales. Las **Administraciones públicas** y demás sujetos del art. 77.1 deben **publicar un inventario** de sus actividades de tratamiento, accesible **por medios electrónicos**, con su **base legal** (art. 31.2 LO 3/2018). En Castilla y León se publica en el **Portal de Gobierno Abierto** (Decreto 22/2021, según el tema oficial de la ECLAP).
+**Registro de actividades de tratamiento (art. 30 RGPD y art. 31 LO 3/2018).** Responsables y encargados deben llevarlo, **por escrito** (también electrónico), con los fines, categorías de datos e interesados, destinatarios, plazos de supresión y medidas de seguridad. Excepción del RGPD para organizaciones de **menos de 250 personas**, salvo que el tratamiento tenga riesgo, no sea ocasional o incluya categorías especiales. Las **Administraciones públicas** y demás sujetos del art. 77.1 deben **publicar un inventario** de sus actividades de tratamiento, accesible **por medios electrónicos**, con su **base legal** (art. 31.2 LO 3/2018). En Castilla y León se publica en el **Portal de Gobierno Abierto** (Decreto 22/2021, art. 25.3).
 
 **Encargado del tratamiento (art. 28 RGPD y art. 33 LO 3/2018).**
 - El responsable solo elige encargados con **garantías suficientes**.
@@ -235,7 +235,7 @@ El responsable **documenta** todas las brechas, aunque no las notifique (art. 33
 - La dirige la **Presidencia**, auxiliada por un **Adjunto**. Ambos los propone el Gobierno, los ratifica la **Comisión de Justicia del Congreso** (tres quintos en primera votación o mayoría absoluta en segunda) y los nombra el **Consejo de Ministros por real decreto**. Mandato de **cinco años**, renovable una vez (art. 48).
 - Sus actos ponen fin a la vía administrativa y se recurren ante la **Sala de lo Contencioso-administrativo de la Audiencia Nacional** (art. 48.6).
 
-**Autoridades autonómicas (art. 57).** Pueden existir para el sector público autonómico y local de su territorio. Castilla y León **no tiene** autoridad autonómica propia de protección de datos (no verificado en norma; las preguntas y la ECLAP solo citan a la AEPD), así que la competente es la **AEPD**.
+**Autoridades autonómicas (art. 57).** Pueden existir para el sector público autonómico y local de su territorio. Castilla y León **no tiene** autoridad autonómica propia de protección de datos (dato de ausencia: no se ha localizado norma autonómica que la cree; las preguntas y la ECLAP solo citan a la AEPD), así que la competente es la **AEPD**.
 
 **Códigos de conducta (art. 38 LO 3/2018):** son **vinculantes** para quienes se adhieran (salió en Sacyl Auxiliar 2022); los aprueba la AEPD o la autoridad autonómica. **Normas corporativas vinculantes** para transferencias internacionales: las aprueban la AEPD y las autoridades autonómicas según el **art. 47 RGPD** (art. 41.2 LO 3/2018; salió en Sacyl Administrativo 2023).
 
@@ -306,20 +306,20 @@ Los que afectan al empleado público:
 
 ## 10. Protección de datos en la Administración de Castilla y León: Decreto 22/2021 y obligaciones del personal
 
-**Decreto 22/2021, de 30 de septiembre**, por el que se aprueba la **política de seguridad de la información y protección de datos** de la Administración de la Comunidad de Castilla y León (PSIPD), con su marco organizativo y de gestión. (Fuente: tema 3 oficial de la ECLAP, edición de marzo de 2025, y preguntas oficiales de la Junta 2024-2026; no se ha consultado el BOCYL en esta sesión.)
+**Decreto 22/2021, de 30 de septiembre**, por el que se aprueba la **política de seguridad de la información y protección de datos** de la Administración de la Comunidad de Castilla y León (PSIPD), con su marco organizativo y de gestión. (Publicado en el BOCYL de 4-10-2021, BOCYL-D-04102021-1.) La **Gerencia Regional de Salud** (Sacyl) debe tener **su propia política** en esta materia; hasta entonces se aplica este decreto, y su capítulo II se le aplica en todo caso (disposición adicional séptima).
 
-**Organización (según la ECLAP):**
+**Organización (arts. 11, 17 y 25):**
 - **Responsables del tratamiento** son las personas **titulares de los centros directivos** de las consejerías, organismos autónomos y entes públicos de derecho privado.
 - Habrá un **delegado de protección de datos en cada consejería** y en cada organismo autónomo y ente público; puede designarse **uno único** para una consejería y todas o algunas de sus entidades. Los designan los **titulares de las consejerías** u órganos equivalentes.
 - La Administración publica el **inventario de actividades de tratamiento** en el **Portal de Gobierno Abierto**.
 
-**Uso de medios digitales (art. 22 del Decreto, según las preguntas oficiales):**
+**Uso de medios digitales (art. 22 del Decreto):**
 - Los medios digitales que la Administración pone a disposición del personal se destinarán **exclusivamente al cumplimiento de sus obligaciones laborales o estatutarias** (art. 22; JCyL Auxiliar 2024).
 - La Administración puede acceder a los contenidos de los medios digitales **de titularidad pública**, y **en todo caso las medidas de acceso deben ser idóneas, necesarias y proporcionales**, respetando la intimidad, la protección de datos y el secreto de las comunicaciones (art. 22.2; JCyL Administrativo 2026 y 1.er ejercicio).
 
-> **Trampa típica:** las opciones falsas dicen "idóneas, necesarias y **confidenciales**", "nunca podrá acceder a comunicaciones cifradas", "podrá acceder a medios de titularidad **pública y privada**" o "deben pactarse en la negociación colectiva". La clave es **idóneas, necesarias y proporcionales** y medios **de titularidad pública**. Es la aplicación del juicio de proporcionalidad y del art. 87 LO 3/2018.
+> **Trampa típica:** las opciones falsas dicen "idóneas, necesarias y **confidenciales**", "nunca podrá acceder a comunicaciones cifradas" (el art. 22.2 las incluye expresamente), "podrá acceder a medios de titularidad **pública y privada**" o "deben pactarse en la negociación colectiva". La clave es **idóneas, necesarias y proporcionales** y medios **de titularidad pública**. Es la aplicación del juicio de proporcionalidad y del art. 87 LO 3/2018.
 
-**Obligaciones del personal (Decreto 22/2021, art. 27 según la pregunta oficial de 2026; lista de la ECLAP):**
+**Obligaciones del personal (Decreto 22/2021, art. 27 apartado 2):**
 1. **Acceder** a los datos personales **solo cuando tenga autorización** por sus funciones, y guardar el **deber de confidencialidad** sobre lo conocido (art. 27; JCyL Administrativo 2026).
 2. **Usar los datos solo para los fines** para los que se recabaron.
 3. **No divulgar las contraseñas** de acceso a sistemas con datos personales, y **custodiar con diligencia** los documentos en papel.
@@ -357,7 +357,7 @@ Esta sección cubre la parte de protección de datos de los temas sanitarios de 
 - La historia es **única por paciente** en el Sistema de Salud de Castilla y León (art. 5).
 - En la **carpeta** de la historia solo figuran el **centro**, el **nombre y apellidos** del paciente y el **número de historia** (art. 8.2): así, quien la vea en un carro o en un mostrador no conoce el diagnóstico.
 - **Acceso del personal (art. 13):** el personal **sanitario** implicado en el diagnóstico y tratamiento tiene **acceso pleno**; el **no sanitario** (el personal administrativo), **solo a los datos imprescindibles** para sus funciones. Se establecerán **niveles de acceso**.
-- **Constancia de los accesos:** los centros deben **dejar constancia de todo acceso** a cada historia clínica, de modo que se sepa **quién accede, cuándo y para qué** (Sacyl Administrativo 2023; número de artículo: no verificado).
+- **Constancia de los accesos:** los centros deben **dejar constancia de todo acceso** a cada historia clínica, de modo que se sepa **quién accede, cuándo y para qué** (art. 12.2; Sacyl Administrativo 2023).
 - **Acceso del paciente (art. 14):** solicitud **por escrito**; si pide copia, la solicitud **o** la retirada deben ser **presenciales** con identificación; no se facilitan **datos de terceros** ni **anotaciones subjetivas** de los profesionales; y, **salvo causa justificada, no puede volver a acceder a los mismos datos hasta pasados doce meses** (art. 14.4).
 - **Menores (art. 15):** con **16 años cumplidos**, la historia no se da al representante legal sin autorización del menor (salvo que deba completar su capacidad); los menores de 16 con madurez suficiente pueden **prohibir** el acceso de su representante.
 - **Gestión y custodia (art. 18):** responsabilidad de la **dirección del centro**; gestión por el **servicio de admisión y documentación clínica**.

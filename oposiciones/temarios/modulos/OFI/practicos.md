@@ -262,7 +262,7 @@ Hoja PARAMETROS: A2:B6 = Ávila 2 % · Burgos 3 % · León 2,5 % · Salamanca 4 
 6. Si cambian los datos de origen: **Análisis de tabla dinámica > Actualizar**.
 
 **Errores frecuentes.**
-- Dejar la **Suma** en lugar del **Promedio**: los números de texto se cuentan y los numéricos se suman por defecto.
+- Dejar la **Suma** en lugar del **Promedio**: los campos de texto se cuentan y los numéricos se suman por defecto.
 - Intercambiar áreas: lo que va "arriba" es **Columnas**; lo que va "a la izquierda" es **Filas** [PO].
 - Borrar las columnas del total general seleccionándolas y pulsando Supr: Excel no deja modificar una parte de la tabla dinámica.
 - Elegir **Tabla de datos** en vez de **Etiquetas de datos** para ver los valores en el gráfico [PO].

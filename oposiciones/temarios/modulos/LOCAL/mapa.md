@@ -54,7 +54,7 @@
 - Número de eventuales
 ### Gran población
 - Título X, art. 121
-- Salamanca: no verificado
+- Salamanca: régimen común
 
 ## Competencias
 ### Clases

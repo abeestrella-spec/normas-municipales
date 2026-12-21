@@ -147,10 +147,10 @@ Es una forma más de atención. Las Administraciones asisten a los **no obligado
 ### Conceptos básicos (Real Decreto Legislativo 1/2013)
 
 - **Personas con discapacidad**: las que presentan deficiencias físicas, mentales, intelectuales o sensoriales, previsiblemente permanentes, que, al interactuar con diversas barreras, pueden impedir su participación plena y efectiva en la sociedad en igualdad de condiciones (art. 4.1).
-- A todos los efectos, se considera que tienen discapacidad las personas con un **grado reconocido igual o superior al 33 %** (art. 4.2). Las personas con **grado I** de dependencia se consideran con un grado de discapacidad del **33 %**, y las de **grado II y III**, del **65 %** (art. 4.2; esta asimilación solo produce efectos en los ámbitos que la ley prevea y no en el tributario).
+- A los efectos de la ley, tienen además la consideración de personas con discapacidad las que tengan un **grado reconocido igual o superior al 33 %** (art. 4.2, redacción vigente tras la Ley 4/2026). Las personas con **grado I** de dependencia se consideran con un grado de discapacidad del **33 %**, y las de **grado II y III**, del **65 %** (art. 4.2; esta asimilación solo produce efectos en los ámbitos que la ley prevea y no en el tributario).
 - **Accesibilidad universal** (art. 2.k): condición que deben cumplir entornos, procesos, bienes, productos, servicios, objetos e instrumentos para ser comprensibles, utilizables y practicables por todas las personas en condiciones de seguridad y comodidad, de la forma más autónoma y natural posible.
-- **Diseño universal o diseño para todas las personas** (art. 2.l): concebir desde el origen entornos y productos que puedan usar todas las personas, sin adaptación posterior.
-- **Ajustes razonables** (art. 2.m): modificaciones y adaptaciones necesarias y adecuadas, que no impongan una carga desproporcionada, cuando se requieran en un caso particular.
+- **Diseño universal o diseño para todas las personas** (art. 2.l): concebir o proyectar desde el origen, y siempre que ello sea posible, entornos, procesos, bienes, productos y servicios que puedan usar todas las personas en la mayor extensión posible, sin necesidad de adaptación ni diseño especializado (no excluye los productos de apoyo).
+- **Ajustes razonables** (art. 2.m): modificaciones y adaptaciones necesarias y adecuadas del entorno físico, cognitivo, comunicativo, social y actitudinal, que no impongan una carga desproporcionada o indebida, cuando se requieran en un caso particular; no hacerlas es discriminación (redacción de la Ley 4/2026).
 - Se habla de "**persona con discapacidad**", no de "minusválido" ni de "discapacitado".
 
 > **Trampa típica:** **diseño universal** se hace **desde el principio**, para todos; **ajuste razonable** es una **adaptación concreta** para una persona en un caso particular. No son sinónimos.
@@ -225,7 +225,7 @@ Se creó por el **Decreto 193/2001** y funciona desde **abril de 2003**. Hoy se 
 | Información particular | Estado de los procedimientos que se tramitan a través del 012 |
 | **012 Rural** | Atención en el medio rural |
 | Trámites | Realización de trámites en nombre de la ciudadanía, cuando proceda |
-| **012 Sugerencias y Quejas** | Recepción telefónica de sugerencias y quejas |
+| **012 Sugerencias y Quejas** | Tramitación de sugerencias y quejas (art. 9.g) |
 | **Alertas** | Avisos por SMS o correo, por ejemplo de **convocatorias del BOCyL** |
 | **012 Postal** | Envío de documentación |
 | Redes sociales | Atención a través de redes |
@@ -350,7 +350,7 @@ Es la norma que aplican los centros de **Sacyl** y los concertados. Regula tambi
 
 ### En Castilla y León (Ley 2/2010, arts. 30 a 32)
 
-La Ley 2/2010 recoge el derecho de petición ante la Administración autonómica conforme a la LO 4/2001, y para las **peticiones colectivas** prevé la **comparecencia** de quienes las presentan.
+La Ley 2/2010 recoge el derecho de petición ante la Administración autonómica conforme a la LO 4/2001, y para las **peticiones colectivas de especial trascendencia para el interés público** prevé la **comparecencia** de los firmantes o de parte de ellos (art. 32).
 
 | Figura | Qué es | Plazo de respuesta |
 |---|---|---|
@@ -429,7 +429,7 @@ El acceso puede limitarse si supone un **perjuicio** para: a) la seguridad nacio
 
 ### En Castilla y León
 
-- **Unidades de acceso** a la información pública (art. 6 Ley 3/2015) en cada consejería: reciben y tramitan las solicitudes de acceso y de **reutilización**, llevan su **registro** y hacen los trámites internos. **No resuelven**: resuelven los órganos competentes (art. 7; titular de la consejería, entre otros). (JCyL 2016 preguntó cuál **no** es función de las unidades: **resolver** las solicitudes de reutilización.)
+- **Unidades de acceso** a la información pública (art. 6 Ley 3/2015; la ley dice que «podrán existir» y les encomienda el acceso a documentos de hasta cinco años de antigüedad): reciben y tramitan las solicitudes de acceso y de **reutilización** (art. 9.3), llevan su **registro** y hacen los trámites internos. **No resuelven**: resuelven los órganos competentes (art. 7; titular de la consejería, entre otros). (JCyL 2016 preguntó cuál **no** es función de las unidades: **resolver** las solicitudes de reutilización.)
 - **Reutilización** (art. 9): plazo de resolución de **un mes**.
 
 ### ¿Cómo se impugna? La reclamación ante el órgano de garantía

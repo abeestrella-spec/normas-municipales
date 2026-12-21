@@ -69,7 +69,7 @@ Los de **trabajadores del mar** y **funcionarios** se rigen por **leyes específ
 | Régimen especial | Un colectivo con reglas propias | Un fisioterapeuta autónomo con consulta propia (RETA) |
 | Sistema especial | Peculiaridades de afiliación o cotización dentro de un régimen | La persona que cuida a un mayor en su domicilio (empleados de hogar) |
 
-**Los funcionarios y la Seguridad Social.** Los funcionarios civiles del Estado ingresados antes de 2011 (fecha no verificada en esta revisión) están en el régimen especial de **Clases Pasivas** (pensiones) y en el mutualismo administrativo (**MUFACE**, para asistencia sanitaria y otras prestaciones). Los funcionarios de nuevo ingreso desde entonces, y los de las comunidades autónomas y entidades locales, están en el **Régimen General** salvo que una ley diga otra cosa (art. 136.2.l LGSS). El personal estatutario de Sacyl cotiza al Régimen General.
+**Los funcionarios y la Seguridad Social.** Los funcionarios civiles del Estado ingresados antes del 1 de enero de 2011 (disp. adic. 3.ª LGSS) están en el régimen especial de **Clases Pasivas** (pensiones) y en el mutualismo administrativo (**MUFACE**, para asistencia sanitaria y otras prestaciones). Los funcionarios de nuevo ingreso desde entonces, y los de las comunidades autónomas y entidades locales, están en el **Régimen General** salvo que una ley diga otra cosa (art. 136.2.l LGSS). El personal estatutario de Sacyl cotiza al Régimen General.
 
 ## 3. El Régimen General: quién entra y quién no
 
@@ -107,7 +107,7 @@ c) Los de los **profesores universitarios eméritos** y del **personal licenciad
 | **Instituto Nacional de Gestión Sanitaria (INGESA)** | La **administración y gestión de servicios sanitarios** | Asistencia sanitaria en Ceuta y Melilla (en las comunidades, la prestan sus servicios de salud, como Sacyl) |
 | **Instituto de Mayores y Servicios Sociales (IMSERSO)** | Las **pensiones no contributivas** de invalidez y jubilación y los **servicios complementarios** | En Castilla y León la gestión de las no contributivas está transferida a la Comunidad (no verificado en esta revisión) |
 
-El **Instituto Social de la Marina** gestiona el régimen de los trabajadores del mar conforme a su ley específica (no verificado en esta revisión).
+El **Instituto Social de la Marina** gestiona el régimen de los trabajadores del mar conforme a su ley específica (art. 43 de la Ley 47/2015).
 
 **Rasgos (arts. 67 y 68):**
 - Desarrollan su actividad en **régimen descentralizado**, en los distintos ámbitos territoriales (art. 67.2).
@@ -228,24 +228,26 @@ e) Las **horas extraordinarias**, salvo para la cotización por **accidentes de 
 
 **Topes (art. 19.2 y art. 148):**
 - **Tope máximo:** el que fija cada año la **Ley de Presupuestos Generales del Estado**; es **único** para todas las actividades, categorías y contingencias, y también se aplica en **pluriempleo**. Se actualiza con el mismo porcentaje que la revalorización de las pensiones (art. 19.3) y, hasta 2050, con un incremento adicional (disp. trans. 38.ª).
+- **Cuantías 2026** (art. 2 de la Orden PJC/297/2026): tope máximo **5.101,20 euros** al mes; tope mínimo para contingencias profesionales, el SMI más un sexto y nunca menos de **1.424,40 euros** (SMI 2026: 1.221 euros en 14 pagas, Real Decreto 126/2026).
 - **Tope mínimo:** el **salario mínimo interprofesional vigente, incrementado en un sexto**, salvo disposición en contrario (art. 19.2). Pregunta de Sacyl Auxiliar 2023.
 
 > **Trampa típica:** el tope mínimo es el **SMI + 1/6** (es decir, el SMI anual repartido en 12 meses con las pagas). No es "el SMI" a secas ni "el IPREM".
 
-**Cotización adicional de solidaridad (art. 19 bis, desde 2025):** la parte del salario que **supera la base máxima** cotiza con tipos crecientes por tramos (en 2025: 5,5 %, 6 % y 7 %; la escala aumenta cada año hasta 2045 según la disp. trans. 42.ª). Se reparte entre empresa y trabajador en la misma proporción que las contingencias comunes.
+**Cotización adicional de solidaridad (art. 19 bis, desde 2025):** la parte del salario que **supera la base máxima** cotiza con tipos crecientes por tramos (en **2026: 1,15 %** hasta un 10 % por encima de la base máxima, **1,25 %** del 10 al 50 % y **1,46 %** por encima del 50 %; en 2025 fueron 0,92, 1 y 1,17 %; la escala sube cada año hasta llegar a 5,5, 6 y 7 % en 2045, disp. trans. 42.ª y art. 17 de la Orden PJC/297/2026). Se reparte entre empresa y trabajador en la misma proporción que las contingencias comunes.
 
 ### 6.3 Tipos de cotización
 
 - Las **bases y tipos** son los que establece **cada año la Ley de Presupuestos Generales del Estado** (art. 19.1; pregunta de Sacyl Auxiliar 2026).
 - El tipo es **único** para todo el Régimen General, y su reparto entre empresa y trabajador lo fija la Ley de Presupuestos (art. 145.1).
-- La cotización por **accidentes de trabajo y enfermedades profesionales** se hace con la **tarifa de primas**, según la actividad económica u ocupación, y corre **solo a cargo del empresario** (art. 146). Puede reducirse o aumentarse hasta un **10 %** según la prevención de la empresa.
+- La cotización por **accidentes de trabajo y enfermedades profesionales** se hace con la **tarifa de primas**, según la actividad económica u ocupación, y corre **solo a cargo del empresario** (art. 146). Puede reducirse o aumentarse hasta un **10 %** según la prevención de la empresa (el aumento llega al **20 %** si hay incumplimiento reiterado, art. 146.3).
 
-**Tipos generales del Régimen General** (fijados por la Ley de Presupuestos; cifras de la última Ley de Presupuestos aprobada, prorrogada, **no verificadas para 2026**):
+**Tipos generales del Régimen General** para **2026** (Presupuestos prorrogados; Orden PJC/297/2026, de 30 de marzo, arts. 4, 5 y 33, comprobada en el BOE el 21-12-2026):
 
 | Contingencia | Total | Empresa | Trabajador |
 |---|---|---|---|
 | **Contingencias comunes** | **28,30 %** | **23,60 %** | **4,70 %** |
 | Desempleo (contrato indefinido) | 7,05 % | 5,50 % | 1,55 % |
+| Desempleo (contrato de duración determinada) | 8,30 % | 6,70 % | 1,60 % |
 | Fondo de Garantía Salarial (FOGASA) | 0,20 % | 0,20 % | — |
 | Formación profesional | 0,70 % | 0,60 % | 0,10 % |
 | Horas extraordinarias de fuerza mayor | 14,00 % | 12,00 % | 2,00 % |
@@ -259,7 +261,7 @@ La fila de contingencias comunes (28,30 / 23,60 / 4,70) es la que preguntó Sacy
 
 **Ejemplo sencillo:** una auxiliar con una base de 1.800 euros. Por contingencias comunes, ella aporta el 4,70 % (84,60 euros) y la empresa el 23,60 % (424,80 euros). A eso se suman desempleo, formación, MEI y la prima de accidentes.
 
-**Cotización adicional en contratos de muy corta duración (art. 151):** en contratos de duración determinada inferior a 30 días se paga una cotización adicional a cargo del empresario al darse de baja (cuantía fijada por la Ley de Presupuestos; no verificada para 2026).
+**Cotización adicional en contratos de muy corta duración (art. 151):** en contratos de duración determinada inferior a 30 días se paga una cotización adicional a cargo del empresario al darse de baja (**33,62 euros** en 2026; art. 28 de la Orden PJC/297/2026). No se aplica, entre otros, a los contratos por sustitución (art. 151.3).
 
 ## 7. Recaudación: plazos, recargos, aplazamiento y vía ejecutiva
 
@@ -437,9 +439,9 @@ b) Los **periodos de observación por enfermedad profesional** con baja: máximo
 
 ### 10.4 Cuantía y pago (arts. 171 y 173)
 
-**Base reguladora (art. 171.2):** la base de cotización del **mes anterior** a la baja dividida entre los días a que se refiere (entre **30** si el salario es mensual y estuvo todo el mes en alta). En contingencias profesionales se suman las horas extraordinarias del año anterior divididas entre 365.
+**Base reguladora (art. 171.2, redacción vigente desde el 1-12-2026):** la base de cotización del **mes inmediatamente anterior al mes previo** al del hecho causante, dividida entre los días a que se refiere (entre **30** si el salario es mensual y estuvo todo el mes en alta). En contingencias profesionales se suman las horas extraordinarias del año anterior divididas entre 365.
 
-**Porcentajes** (fijados por la normativa de desarrollo, no por la LGSS; no verificados en esta revisión): en contingencias comunes, el **60 %** de la base reguladora del día 4 al 20 y el **75 %** desde el día 21; en contingencias profesionales, el **75 %** desde el día siguiente a la baja.
+**Porcentajes** (fijados por la normativa de desarrollo: art. 2 del Decreto 3158/1966 y Real Decreto 53/1980): en contingencias comunes, el **60 %** de la base reguladora del día 4 al 20 y el **75 %** desde el día 21; en contingencias profesionales, el **75 %** desde el día siguiente a la baja.
 
 **Desde cuándo se cobra y quién paga (art. 173.1):**
 
@@ -447,7 +449,7 @@ b) Los **periodos de observación por enfermedad profesional** con baja: máximo
 |---|---|---|---|---|
 | **Enfermedad común / accidente no laboral** | Salario a cargo de la empresa (lo trabajado) | **Sin subsidio** (salvo mejora de convenio) | Subsidio **a cargo del empresario** | Subsidio a cargo del **INSS o la mutua** |
 | **Accidente de trabajo / enfermedad profesional** | **Salario íntegro a cargo del empresario** | Subsidio desde el **día siguiente** a la baja (entidad gestora o mutua) | | |
-| **Situaciones especiales** (menstruación, semana 39, menopausia, violencia de género, interrupción del embarazo) | Salario íntegro a cargo del empresario | Subsidio desde el **día siguiente** a la baja, a cargo de la entidad que cubra las contingencias comunes | | |
+| **Situaciones especiales** (menstruación, semana 39, menopausia, violencia de género, interrupción del embarazo, donación de órganos) | Salario íntegro a cargo del empresario | Subsidio desde el **día siguiente** a la baja, a cargo de la entidad que cubra las contingencias comunes | | |
 
 En la **donación de órganos**, el subsidio es del **100 %** de la base reguladora de contingencias comunes (art. 171.1).
 
@@ -470,7 +472,7 @@ El derecho se extingue por: el transcurso de **545 días naturales** desde la ba
 
 El **nacimiento**, la **adopción**, la **guarda con fines de adopción** y el **acogimiento familiar**, durante los periodos de descanso que regulan el art. 48.4 a 6 del Estatuto de los Trabajadores y el **art. 49 a) y b) del TREBEP**.
 
-**Duración del descanso** (TREBEP art. 49.a, redacción del Real Decreto-ley 42/2026, vigente desde el **26 de noviembre de 2026**; el Estatuto de los Trabajadores tiene la regla equivalente, no comprobada aquí):
+**Duración del descanso** (TREBEP art. 49.a, redacción del Real Decreto-ley 42/2026, vigente desde el **26 de noviembre de 2026**; el art. 48.4 del Estatuto de los Trabajadores tiene la regla equivalente). A 21-12-2026 ese real decreto-ley está **pendiente de convalidación** (votación prevista el 22-12); si se derogara, el total volvería a 19 semanas:
 
 | Tramo | Cada progenitor | Monoparentalidad |
 |---|---|---|
@@ -493,7 +495,7 @@ Es un **derecho individual** y no se puede transferir al otro progenitor.
 | De **21 a 25 años** | **90 días** en los **7 años** anteriores, o **180 días** en toda la vida laboral |
 | **26 años o más** | **180 días** en los **7 años** anteriores, o **360 días** en toda la vida laboral |
 
-**Cuantía (art. 179):** subsidio del **100 % de la base reguladora** (base de contingencias comunes del mes anterior dividida entre sus días). Lo gestiona y paga el **INSS**, que puede dictar una resolución provisional.
+**Cuantía (art. 179):** subsidio del **100 % de la base reguladora** (base de contingencias comunes del mes inmediatamente anterior al mes previo al del hecho causante, dividida entre sus días). Lo gestiona y paga el **INSS**, que puede dictar una resolución provisional.
 
 ### 11.3 Prestación no contributiva por nacimiento (arts. 181 y 182)
 
@@ -525,7 +527,7 @@ Igual que el riesgo durante el embarazo, pero cuando el puesto influye negativam
 
 ### 12.3 Cuidado de menores afectados por cáncer u otra enfermedad grave (arts. 190 a 192)
 
-**Situación protegida (art. 190):** la **reducción de jornada de al menos el 50 %** de los progenitores, guardadores o acogedores permanentes que trabajen, para el **cuidado directo, continuo y permanente** de un **menor de 18 años** con **cáncer u otra enfermedad grave** que requiera **hospitalización prolongada** y tratamiento continuado.
+**Situación protegida (art. 190):** la **reducción de jornada de al menos el 50 %** de los progenitores, guardadores o acogedores permanentes que trabajen, para el **cuidado directo, continuo y permanente** de un **menor de 18 años** con **cáncer u otra enfermedad grave** que requiera **ingreso hospitalario o situación asimilada**, en los términos que fije el reglamento (redacción vigente desde el 23-10-2026).
 
 - La enfermedad y la necesidad de cuidado se acreditan con **informe del facultativo** del servicio público de salud.
 - **Edad (art. 190.3, redacción de octubre de 2026):** se mantiene hasta los **23 años** si la enfermedad se diagnosticó antes de los 18; hasta los **26** si antes de los 23 se acredita discapacidad del **65 %** o más; y, excepcionalmente, más allá de los 26 si hay discapacidad del 65 % o **grado III de dependencia** y convivencia.
@@ -567,7 +569,7 @@ Hay **cuatro grados** (pregunta de Sacyl Auxiliar 2023), según el porcentaje de
 ### 13.4 Cuantía, compatibilidades y revisión
 
 - **Base reguladora por enfermedad común (art. 197):** bases de los **96 meses** anteriores divididas entre **112**, con las de los últimos 24 meses sin actualizar; se le aplica un porcentaje según años cotizados (contando como cotizados los que falten para la edad de jubilación).
-- **Porcentajes** sobre la base reguladora (normativa de desarrollo; no verificados en esta revisión): total **55 %** (75 % si es cualificada), absoluta **100 %**, gran incapacidad el 100 % más el complemento; parcial, **24 mensualidades** de la base de la incapacidad temporal.
+- **Porcentajes** sobre la base reguladora (normativa de desarrollo): total **55 %** (**75 %** si es cualificada, a partir de los 55 años), absoluta **100 %** (Orden de 15-4-1969, arts. 15 y 17; Decreto 1646/1972, art. 6), gran incapacidad la pensión más el complemento del art. 196.4 LGSS; parcial, **24 mensualidades** de la base de la incapacidad temporal (Decreto 1646/1972, art. 9).
 - **Compatibilidades (art. 198):** la **total** es compatible con un salario en la misma u otra empresa en **funciones distintas**; la **absoluta** y la **gran incapacidad**, con actividades compatibles con el estado del incapacitado que no supongan cambio de su capacidad.
 - **Calificación y revisión (art. 200):** declara la incapacidad el **INSS** (a través de los Equipos de Valoración de Incapacidades). La resolución fija el plazo a partir del cual se puede pedir la **revisión por agravación o mejoría**; por **error de diagnóstico**, en cualquier momento.
 - A los **67 años** las pensiones de incapacidad permanente pasan a llamarse **pensiones de jubilación**, sin cambiar sus condiciones (art. 200.4).
@@ -598,7 +600,7 @@ Pensión **vitalicia**, **única** para cada beneficiario, que se reconoce cuand
 
 **Base reguladora (art. 209 y disp. trans. 40.ª):** el texto definitivo (desde 2037) toma las **324 mejores bases** de un periodo de **348 meses** (29 años), divididas entre **378**. En **2026** se suman las **302 bases de mayor importe de los últimos 304 meses** y se dividen entre **352,33**. Hasta **2040** se aplica la regla antigua (últimos **25 años**: 300 bases entre 350) si resulta **más favorable** (disp. trans. 4.ª.7).
 
-**Porcentaje (art. 210.1):** los **15 primeros años**, el **50 %**; desde el año 16, se suma un **0,19 %** por cada mes adicional entre los meses 1 y 248, y un **0,18 %** por cada mes que supere el 248; máximo **100 %** (con la escala vigente se alcanza con **37 años** cotizados: 15 años más 264 meses; cálculo propio a partir del art. 210.1).
+**Porcentaje (art. 210.1 y disp. trans. 9.ª):** los **15 primeros años**, el **50 %**; desde el año 16 se suma por cada mes adicional, **hasta 2026**, un **0,21 %** (meses 1 a 49) y un **0,19 %** (los 209 siguientes), de modo que el **100 %** se alcanza en 2026 con **36 años y 6 meses**; **desde 2027**, un **0,19 %** (meses 1 a 248) y un **0,18 %** (los 16 siguientes), y el 100 % se alcanza con **37 años**.
 
 **Jubilación demorada (art. 210.2):** quien se jubila después de la edad ordinaria, con el periodo mínimo cubierto, recibe un complemento: un **4 % adicional por cada año** completo de demora, una **cantidad a tanto alzado**, o una combinación.
 
@@ -653,7 +655,7 @@ Pueden causar estas prestaciones: los afiliados en alta o asimilada; los percept
 
 **Compatibilidad y extinción de la viudedad (art. 223):** la pensión de viudedad es **compatible con cualquier renta del trabajo**; se **extingue** si el beneficiario **se casa o constituye pareja de hecho**, con las excepciones reglamentarias.
 
-**Porcentajes** (normativa de desarrollo; no verificados en esta revisión): viudedad, **52 %** de la base reguladora (70 % con cargas familiares y bajos ingresos); orfandad, **20 %** por huérfano.
+**Porcentajes** (normativa de desarrollo): viudedad, **52 %** de la base reguladora (art. 31.1 del Decreto 3158/1966); **60 %** para beneficiarios de 65 o más años que cumplan los requisitos (Real Decreto 900/2018); **70 %** con cargas familiares y bajos ingresos (art. 31.2). Orfandad, **20 %** por huérfano (art. 36).
 
 **Imprescriptibilidad (art. 230):** el derecho a las pensiones de muerte y supervivencia es imprescriptible (salvo excepciones). **No puede ser beneficiario** quien haya sido condenado por **homicidio doloso** del causante (art. 231).
 

@@ -4,7 +4,7 @@ La Unión Europea (UE) es una organización de Estados europeos que han decidido
 
 **El art. 1 del Tratado de la Unión Europea (TUE)** dice que los Estados miembros "atribuyen competencias" a la Unión "para alcanzar sus objetivos comunes", y que la Unión se fundamenta en dos Tratados: el **TUE** y el **Tratado de Funcionamiento de la Unión Europea (TFUE)**. Ambos tienen **el mismo valor jurídico**. La Unión **sustituye y sucede a la Comunidad Europea** (art. 1 TUE, según el Tratado de Lisboa). La Unión **tiene personalidad jurídica** (art. 47 TUE).
 
-**Los grandes pasos** (fechas históricas, no verificado en texto oficial salvo las marcadas):
+**Los grandes pasos** (fechas históricas):
 
 | Tratado | Qué aportó |
 |---|---|
@@ -17,9 +17,9 @@ La Unión Europea (UE) es una organización de Estados europeos que han decidido
 
 El **Tratado de Lisboa** se firmó el **13 de diciembre de 2007** y entró en vigor, de forma general y para España, el **1 de diciembre de 2009** (BOE-A-2009-18898). España autorizó su ratificación por la **Ley Orgánica 1/2008, de 30 de julio** (BOE-A-2008-13033). Lisboa **renumeró** los artículos: por eso las instituciones están hoy en los arts. 13 a 19 del TUE.
 
-**España en Europa.** El Tratado de adhesión de España y Portugal se firmó en **Lisboa y Madrid el 12 de junio de 1985**, y la **Ley Orgánica 10/1985, de 2 de agosto**, autorizó la adhesión (BOE-A-1985-16659). España es miembro desde el **1 de enero de 1986** (no verificado).
+**España en Europa.** El Tratado de adhesión de España y Portugal se firmó en **Lisboa y Madrid el 12 de junio de 1985**, y la **Ley Orgánica 10/1985, de 2 de agosto**, autorizó la adhesión (BOE-A-1985-16659). España es miembro desde el **1 de enero de 1986** (art. 2.2 del Tratado de adhesión, BOE-A-1986-1).
 
-**Cuántos Estados.** La UE tiene hoy **27 Estados miembros** (no verificado): en 2013 entró Croacia y en 2020 salió el Reino Unido. La salida está prevista en el **art. 50 TUE**: el Estado lo notifica al **Consejo Europeo**, se negocia un acuerdo de retirada y, si no hay acuerdo, los Tratados dejan de aplicarse **a los dos años** de la notificación, salvo prórroga por unanimidad. La entrada de nuevos Estados (art. 49 TUE) exige que el candidato respete los valores del art. 2 y la decide el **Consejo por unanimidad**, previa aprobación del Parlamento Europeo.
+**Cuántos Estados.** La UE tiene hoy **27 Estados miembros** (la Decisión (UE) 2023/2061 reparte los escaños entre 27): en 2013 entró Croacia y en 2020 salió el Reino Unido. La salida está prevista en el **art. 50 TUE**: el Estado lo notifica al **Consejo Europeo**, se negocia un acuerdo de retirada y, si no hay acuerdo, los Tratados dejan de aplicarse **a los dos años** de la notificación, salvo prórroga por unanimidad. La entrada de nuevos Estados (art. 49 TUE) exige que el candidato respete los valores del art. 2 y la decide el **Consejo por unanimidad**, previa aprobación del Parlamento Europeo.
 
 > **Trampa típica:** el **Consejo de Europa** (Estrasburgo, Convenio Europeo de Derechos Humanos) **no** es una institución de la UE. Tampoco lo es el Comité de las Regiones. Pregunta oficial JCyL Administrativo.
 
@@ -93,7 +93,7 @@ Cada institución actúa dentro de las atribuciones que le dan los Tratados y de
 
 **Elección (art. 14.3 TUE).** Por **sufragio universal directo, libre y secreto**, para un mandato de **cinco años**. El Parlamento **elige a su Presidente y a la Mesa** de entre sus diputados (art. 14.4).
 
-**Cifras actuales** (legislatura 2024-2029): 720 diputados, de ellos **61 elegidos en España** (no verificado; la decisión del Consejo Europeo que las fija no se ha podido consultar). Ojo con las preguntas antiguas: en 2016 la respuesta correcta era 54.
+**Cifras actuales** (legislatura 2024-2029): 720 diputados, de ellos **61 elegidos en España** (art. 3 de la Decisión (UE) 2023/2061 del Consejo Europeo, DOUE-L-2023-81338). Ojo con las preguntas antiguas: en 2016 la respuesta correcta era 54.
 
 > **Trampa típica:** 750 **más el Presidente**; mínimo **6**, máximo **96**. El tribunal juega con 5/95, 7/96 y 650/700 (preguntas oficiales JCyL 2026 y Sacyl Administrativo 2022).
 
@@ -104,7 +104,7 @@ Cada institución actúa dentro de las atribuciones que le dan los Tratados y de
 - **Elige al Defensor del Pueblo Europeo**, que recibe reclamaciones por **mala administración** de instituciones y órganos de la Unión (salvo el Tribunal de Justicia en su función judicial), las instruye e informa (art. 228 TFUE).
 - **Moción de censura contra la Comisión** (art. 234 TFUE): para aprobarla hacen falta **dos tercios de los votos emitidos** que representen, a la vez, **la mayoría de los diputados** que componen el Parlamento. Si se aprueba, **dimite toda la Comisión** colectivamente, y el Alto Representante deja su cargo en la Comisión.
 
-Sedes (no verificado): sesiones plenarias en Estrasburgo; comisiones en Bruselas; Secretaría General en Luxemburgo.
+Sedes (Protocolo n.º 6 de los Tratados): sede y sesiones plenarias mensuales en Estrasburgo; comisiones y plenos adicionales en Bruselas; Secretaría General en Luxemburgo.
 
 ## 5. El Consejo Europeo
 
@@ -166,7 +166,7 @@ La lista de las demás la aprueba el **Consejo Europeo por mayoría cualificada*
 
 **Mandato y miembros (art. 17.3 TUE).** **Cinco años.** Sus miembros se eligen por su **competencia general y compromiso europeo**, con plenas garantías de **independencia**: **no solicitan ni aceptan instrucciones** de ningún gobierno.
 
-**Composición (art. 17.4 y 17.5 TUE).** El Tratado prevé que, desde el 1 de noviembre de 2014, el número de comisarios sea **dos tercios del número de Estados**, **a menos que el Consejo Europeo decida por unanimidad modificar dicho número**. El Consejo Europeo decidió mantener **un comisario por Estado**, por lo que hoy hay **27** (no verificado). El sistema de rotación entre Estados sería **estrictamente igual** (art. 244 TFUE).
+**Composición (art. 17.4 y 17.5 TUE).** El Tratado prevé que, desde el 1 de noviembre de 2014, el número de comisarios sea **dos tercios del número de Estados**, **a menos que el Consejo Europeo decida por unanimidad modificar dicho número**. El Consejo Europeo decidió mantener **un comisario por Estado**, por lo que hoy hay **27** (Decisión 2013/272/UE del Consejo Europeo). El sistema de rotación entre Estados sería **estrictamente igual** (art. 244 TFUE).
 
 **Cómo se nombra (art. 17.7 TUE), paso a paso:**
 1. El **Consejo Europeo**, teniendo en cuenta el resultado de las **elecciones europeas**, propone por **mayoría cualificada** un candidato a **Presidente de la Comisión**.
@@ -192,7 +192,7 @@ La lista de las demás la aprueba el **Consejo Europeo por mayoría cualificada*
 - El **Tribunal General**: **al menos un juez por Estado miembro**.
 - Jueces y abogados generales, con plenas garantías de **independencia**, son nombrados **de común acuerdo por los Gobiernos de los Estados miembros** para **seis años**; pueden ser **nombrados de nuevo**.
 - Antes del nombramiento, un **comité de siete personalidades** se pronuncia sobre la idoneidad de los candidatos; una de ellas la propone el Parlamento Europeo (art. 255 TFUE).
-- Número actual de abogados generales: 11 (no verificado). Sede: Luxemburgo (no verificado).
+- Abogados generales: el art. 252 TFUE fija ocho, ampliables por el Consejo por unanimidad; hoy son **11** (Decisión del Consejo de 25-6-2013, DOUE-L-2013-81284). Sede: Luxemburgo (Protocolo n.º 6).
 
 > **Trampa típica:** el art. 19 TUE no da cifras cerradas: "**un juez por Estado miembro**" y "**asistido por abogados generales**". La opción con "veinticinco jueces y ocho abogados generales" es falsa (pregunta oficial JCyL 2026).
 
@@ -214,11 +214,11 @@ Ejemplo: un juzgado de Salamanca duda si una norma española sobre contratos tem
 
 ## 9. El Tribunal de Cuentas Europeo, el BCE y los órganos consultivos
 
-**Tribunal de Cuentas (arts. 285 a 287 TFUE).** Efectúa el **control de las cuentas de la Unión**. Está **compuesto por un nacional de cada Estado miembro**. Sus miembros ejercen sus funciones con **plena independencia**, en interés general de la Unión. Examina las cuentas de todos los ingresos y gastos de la Unión, presenta una declaración sobre la fiabilidad de las cuentas y elabora un **informe anual** (no verificado). Sus miembros son nombrados por el Consejo, previa consulta al Parlamento Europeo, por **seis años** renovables (no verificado). Sede: Luxemburgo (no verificado).
+**Tribunal de Cuentas (arts. 285 a 287 TFUE).** Efectúa el **control de las cuentas de la Unión**. Está **compuesto por un nacional de cada Estado miembro**. Sus miembros ejercen sus funciones con **plena independencia**, en interés general de la Unión. Examina las cuentas de todos los ingresos y gastos de la Unión, presenta una declaración sobre la fiabilidad de las cuentas y elabora un **informe anual** (art. 287 TFUE). Sus miembros son nombrados por el Consejo, previa consulta al Parlamento Europeo, por **seis años** renovables (art. 286.2 TFUE). Sede: Luxemburgo (Protocolo n.º 6).
 
 > **Trampa típica:** el Tribunal de Cuentas Europeo **no** es un tribunal de jueces ni lo forman ministros de Hacienda: es **un nacional de cada Estado** (pregunta oficial Sacyl Administrativo 2026, art. 285 TFUE). No lo confundas con nuestro Tribunal de Cuentas (art. 136 CE) ni con el Consejo de Cuentas de Castilla y León.
 
-**Banco Central Europeo (art. 282 TFUE).** Tiene **personalidad jurídica**, le corresponde **en exclusiva autorizar la emisión del euro** y es **independiente**. Con los bancos centrales nacionales de la zona euro forma el **Eurosistema**, que dirige la política monetaria. Los miembros de su Comité Ejecutivo los nombra el **Consejo Europeo por mayoría cualificada**. Sede: Fráncfort (no verificado).
+**Banco Central Europeo (art. 282 TFUE).** Tiene **personalidad jurídica**, le corresponde **en exclusiva autorizar la emisión del euro** y es **independiente**. Con los bancos centrales nacionales de la zona euro forma el **Eurosistema**, que dirige la política monetaria. Los miembros de su Comité Ejecutivo los nombra el **Consejo Europeo por mayoría cualificada**. Sede: Fráncfort (Protocolo n.º 6).
 
 **Órganos consultivos (art. 13.4 TUE; arts. 300 y siguientes TFUE):**
 - **Comité Económico y Social**: representantes de organizaciones de empresarios, trabajadores y otros sectores de la sociedad civil.
@@ -232,7 +232,7 @@ Ejemplo: un juzgado de Salamanca duda si una norma española sobre contratos tem
 
 | Acto | Efecto |
 |---|---|
-| **Reglamento** | Alcance general, **obligatorio en todos sus elementos y directamente aplicable** en cada Estado (no verificado en fuente accesible). Ejemplo: el Reglamento General de Protección de Datos se aplica tal cual en un hospital de Sacyl |
+| **Reglamento** | Alcance general, **obligatorio en todos sus elementos y directamente aplicable** en cada Estado. Ejemplo: el Reglamento General de Protección de Datos se aplica tal cual en un hospital de Sacyl |
 | **Directiva** | **Obliga al Estado destinatario en cuanto al resultado**, dejando a las autoridades nacionales **la elección de la forma y de los medios**. Hay que **transponerla** con una ley o reglamento nacional |
 | **Decisión** | **Obligatoria en todos sus elementos**; si designa destinatarios, solo para ellos |
 | **Recomendación y dictamen** | **No vinculantes** |
@@ -265,7 +265,7 @@ Entrar en la UE cambió cómo funciona España por dentro. Estas son las ideas q
 - **1992**: art. 13.2, para que los ciudadanos de la Unión puedan ser **elegibles** (sufragio pasivo) en las elecciones municipales (Tratado de Maastricht).
 - **2011**: art. 135, **estabilidad presupuestaria**: el Estado y las CCAA no pueden superar el déficit estructural fijado por la Unión Europea, y la deuda pública no puede superar el valor de referencia del TFUE.
 
-**3. Primacía y efecto directo.** El Derecho de la Unión **forma parte del ordenamiento** que aplican jueces y Administraciones, y **prevalece** sobre las normas nacionales que lo contradigan (principio de primacía, creación del Tribunal de Justicia; no verificado en texto legal). Una Administración española debe inaplicar una norma interna contraria a un reglamento europeo.
+**3. Primacía y efecto directo.** El Derecho de la Unión **forma parte del ordenamiento** que aplican jueces y Administraciones, y **prevalece** sobre las normas nacionales que lo contradigan (principio de primacía, creación del Tribunal de Justicia; lo recuerda la Declaración n.º 17 aneja a los Tratados). Una Administración española debe inaplicar una norma interna contraria a un reglamento europeo.
 
 **4. Las Cortes Generales: la Comisión Mixta para la Unión Europea (Ley 8/1994, de 19 de mayo, BOE-A-1994-11418).**
 - Es una comisión **mixta de diputados y senadores** para que las Cortes participen en las propuestas legislativas de la Comisión Europea y tengan información sobre la UE (art. 1). La **preside el Presidente del Congreso** o quien él delegue (art. 2).
@@ -280,7 +280,7 @@ Entrar en la UE cambió cómo funciona España por dentro. Estas son las ideas q
 
 **6. Responsabilidad por incumplimientos.** Si España incumple el Derecho europeo, responde **el Estado** ante la Unión. Internamente, la Administración que lo haya provocado **asume la parte que le sea imputable** de las responsabilidades, con audiencia previa (art. 8.1 de la Ley Orgánica 2/2012, de Estabilidad Presupuestaria y Sostenibilidad Financiera).
 
-**7. La Administración.** Las directivas las **transpone** quien tenga la competencia según el reparto interno: el Estado o la Comunidad Autónoma (no verificado en texto legal; doctrina constitucional). En la Administración General del Estado existe una Secretaría de Estado para la Unión Europea en el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación (no verificado). Y los **fondos europeos** (FEDER, Fondo Social Europeo) financian buena parte de la inversión pública, también en sanidad.
+**7. La Administración.** Las directivas las **transpone** quien tenga la competencia según el reparto interno: el Estado o la Comunidad Autónoma (doctrina constitucional; no está en un artículo concreto). En la Administración General del Estado existe una Secretaría de Estado para la Unión Europea en el Ministerio de Asuntos Exteriores, Unión Europea y Cooperación (RD 1184/2024). Y los **fondos europeos** (FEDER, Fondo Social Europeo) financian buena parte de la inversión pública, también en sanidad.
 
 > **Trampa típica:** la cesión de competencias se autoriza por **ley orgánica** (art. 93 CE), no por ley ordinaria ni por simple autorización de las Cortes del art. 94. Y la CARUE es un órgano de **cooperación** Estado-CCAA, no un órgano de la Unión.
 

@@ -218,7 +218,7 @@ Las elecciones se celebran entre los **30 y 60 días** desde que termina el mand
 
 **Funciones (art. 97):** dirige la **política interior y exterior**, la **Administración civil y militar** y la **defensa del Estado**. Ejerce la **función ejecutiva y la potestad reglamentaria**.
 
-**Composición (art. 98 CE y art. 1 de la Ley 50/1997, del Gobierno):** **Presidente, Vicepresidente o Vicepresidentes en su caso y Ministros**. Se reúnen en **Consejo de Ministros** y en **Comisiones Delegadas**. Pueden existir ministros sin cartera (art. 4.2 Ley 50/1997). Los miembros del Gobierno no pueden ejercer otras funciones representativas que las del mandato parlamentario, ni otra función pública, ni actividad profesional o mercantil (art. 98.3).
+**Composición (art. 98 CE y art. 1 de la Ley 50/1997, del Gobierno):** **Presidente, Vicepresidente o Vicepresidentes en su caso, Ministros y los demás miembros que establezca la ley** (art. 98.1 CE). Se reúnen en **Consejo de Ministros** y en **Comisiones Delegadas**. Pueden existir ministros sin cartera (art. 4.2 Ley 50/1997). Los miembros del Gobierno no pueden ejercer otras funciones representativas que las del mandato parlamentario, ni otra función pública, ni actividad profesional o mercantil (art. 98.3).
 
 **Requisitos (art. 11 Ley 50/1997):** ser **español, mayor de edad**, disfrutar del **sufragio activo y pasivo** y no estar inhabilitado por sentencia firme. Desde la LO 2/2024, en el nombramiento de vicepresidentes y ministros cada sexo debe suponer como mínimo el **40 %** (art. 12.2 bis).
 

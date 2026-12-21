@@ -48,7 +48,7 @@ Ejemplo: una auxiliar del Sacyl a la que se deniega una reducción de jornada re
 **El orden contencioso-administrativo está integrado por (art. 6):**
 - a) **Juzgados de lo Contencioso-administrativo** (uno o varios en cada provincia; en Salamanca hay Juzgados de lo Contencioso con sede en la capital).
 - b) **Juzgados Centrales de lo Contencioso-administrativo** (Madrid, para ciertos actos estatales).
-- c) **Salas de lo Contencioso-administrativo de los Tribunales Superiores de Justicia** (en Castilla y León, la del TSJ de Castilla y León, con sedes en Valladolid y Burgos, no verificado en esta redacción).
+- c) **Salas de lo Contencioso-administrativo de los Tribunales Superiores de Justicia** (en Castilla y León, la del TSJ de Castilla y León, con sedes en Valladolid y Burgos; las de Valladolid conocen de los asuntos de León, Palencia, Salamanca, Valladolid y Zamora, y las de Burgos de Ávila, Burgos, Segovia y Soria, art. 2 Ley 38/1988, de Demarcación y de Planta Judicial).
 - d) **Sala de lo Contencioso-administrativo de la Audiencia Nacional**.
 - e) **Sala de lo Contencioso-administrativo del Tribunal Supremo**.
 
@@ -150,7 +150,7 @@ La cuantía importa porque decide el **procedimiento** (abreviado hasta 30.000 e
 
 **Agosto (art. 128.2):** durante el mes de agosto **no corre** el plazo para interponer el recurso ni ningún otro de la ley, **salvo en el procedimiento de protección de los derechos fundamentales**, en el que agosto es **hábil**. Además, los plazos son **improrrogables** (art. 128.1).
 
-> **Trampa típica (STC):** el plazo de 6 meses contra el silencio está en el texto de la ley, pero el Tribunal Constitucional ha considerado que, ante el silencio negativo, el interesado puede recurrir mientras la Administración no resuelva expresamente (doctrina constitucional, no verificada en esta redacción). Para el test, la respuesta es la letra del art. 46.1: **6 meses**.
+> **Trampa típica (STC):** el plazo de 6 meses contra el silencio está en el texto de la ley, pero el Tribunal Constitucional ha interpretado que la desestimación por silencio no está sujeta a ese plazo de caducidad (STC 52/2014, de 10 de abril, BOE-A-2014-4822). Para el test, la respuesta es la letra del art. 46.1: **6 meses**.
 
 ### 6.2 Interposición, expediente y emplazamientos
 

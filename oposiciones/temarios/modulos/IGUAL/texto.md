@@ -228,7 +228,7 @@ En la búsqueda en la legislación consolidada del BOE (21-12-2026) **no consta 
 **Órganos (arts. 6, 7 y 25):**
 - **Consejería competente en igualdad (art. 6):** asesora sobre las medidas para mujeres de las demás Consejerías.
 - **Coordinación interdepartamental (art. 7):** "La **Comisión de Secretarios Generales** actuará como órgano colegiado de coordinación interdepartamental de las políticas y medidas dirigidas a conseguir la igualdad de oportunidades, a propuesta de la consejería competente en la materia". Es la redacción dada por la **Ley 5/2014** y es la vigente.
-- **Órgano colegiado asesor y de participación (art. 25):** existirá uno, adscrito a la consejería competente; su composición se regula por reglamento. Tradicionalmente ha sido el **Consejo Regional de la Mujer** (denominación actual no verificada en esta sesión).
+- **Órgano colegiado asesor y de participación (art. 25):** existirá uno, adscrito a la consejería competente; su composición se regula por reglamento. Es el **Consejo Regional de la Mujer** ("órgano colegiado específico para el asesoramiento y participación en materia de igualdad de oportunidades", según el Plan Estratégico 2022-2025, BOCYL 10-1-2022).
 - Las **Entidades Locales** pueden crear **Consejos de la Mujer** (art. 26). Salamanca tiene el Consejo Sectorial de la Mujer (sección 13).
 
 > **Trampa típica:** el art. 7 hablaba antes de una "**Comisión Interconsejerías** para la Igualdad de Oportunidades entre Mujeres y Hombres". La plantilla del examen de la Junta de 13-04-2024 dio como buena esa opción, pero el texto vigente del art. 7 (desde la Ley 5/2014) dice **Comisión de Secretarios Generales**, y el examen de Administrativo de la Junta de 2026 ya ofrecía esa opción. Si la pregunta cita el art. 7 de la Ley 1/2003, contesta **Comisión de Secretarios Generales**. Ojo: la Ley 13/2010 (art. 47) todavía nombra a la "Comisión Interconsejerías" como órgano de coordinación en violencia de género "en los términos de la legislación sobre igualdad".
@@ -261,14 +261,22 @@ Por eso en el BOCYL de la segunda mitad de 2026 las convocatorias de subvencione
 
 **Plan Estratégico de Igualdad de Género 2022-2025**, aprobado por el **Acuerdo 5/2022, de 5 de enero**, de la Junta de Castilla y León. Es un **Plan General** de los del art. 4.3.a) de la Ley 1/2003. Salió **cuatro veces** en Sacyl Administrativo 2022 y 2026 y en la Junta.
 
-No ha sido posible descargar en esta sesión el texto íntegro del Plan desde una fuente oficial; los datos siguientes proceden de las **plantillas oficiales** de los exámenes:
+Texto publicado en el BOCYL de 10-1-2022 ([BOCYL-D-10012022-19](https://bocyl.jcyl.es/boletines/2022/01/10/pdf/BOCYL-D-10012022-19.pdf), consultado el 21-12-2026):
 
-- Es un **principio operativo** del Plan el de **colaboración público-privada** (Sacyl Administrativo 2022). La transversalidad, la protección y la corresponsabilidad aparecían como distractores.
-- El **Área Estratégica 4** es **"Educación, comunicación y cultura de la igualdad"** (Sacyl Administrativo 2022, preguntada dos veces). Otras áreas citadas como distractores: "Empleo, promoción profesional y corresponsabilidad", "Promoción de la igualdad e innovación en el medio rural", "Prevención de la violencia y promoción de la convivencia en igualdad" (su número exacto: no verificado).
-- Según el diagnóstico del Plan, **la paridad de género mejora a medida que aumenta el tamaño del municipio** (Sacyl Administrativo 2026).
-- Se preguntó también cuál **no** es principio rector (opciones: transversalidad, ejemplaridad, impacto y sostenibilidad, innovación) y cuál es el órgano colegiado de asesoramiento y participación en igualdad y prevención de la violencia (opciones: Consejería, **Consejo Regional de la Mujer**, Comité Técnico, Comisión de Secretarios Generales). La plantilla oficial de esas dos preguntas no está en el banco: (no verificado).
+- **Cuatro principios rectores** (orientan objetivos y retos): **transversalidad de género**, **diversidad y universalidad**, **impacto y sostenibilidad** e **innovación**.
+- **Cinco principios operativos o de actuación** (cómo se gestiona el Plan): **coordinación**, **colaboración público-privada**, **ejemplaridad**, **transparencia y accesibilidad universal**, y **flexibilidad y apertura**.
+- **Siete áreas estratégicas**, agrupadas en tres espacios (gobernanza, sociedad y economía):
+  1. Política institucional y promoción de la participación.
+  2. Empleo, promoción profesional y corresponsabilidad.
+  3. Promoción de la igualdad e innovación en el medio rural.
+  4. **Educación, comunicación y cultura de la igualdad**.
+  5. Bienestar, salud y calidad de vida.
+  6. Prevención de la violencia y promoción de la convivencia en igualdad.
+  7. Tecnología y sociedad del conocimiento para la igualdad de oportunidades.
+- **Agentes:** la **Comisión de Secretarios Generales** (aprueba la programación anual y los informes), un **Comité Técnico** con al menos dos personas por consejería y el **Consejo Regional de la Mujer** (asesoramiento y participación).
+- Según el diagnóstico (datos de la FEMP), **la paridad de género mejora a medida que aumenta el tamaño del municipio** (Sacyl Administrativo 2026).
 
-**Vigencia.** El Plan cubría **2022-2025**. A fecha de este texto no se ha localizado en fuentes oficiales un plan sucesor aprobado (no verificado). Si el tribunal pregunta por el Plan 2022-2025, contesta con sus datos.
+> **Trampa típica:** si preguntan cuál **no** es principio **rector** y aparece la **ejemplaridad**, esa es la respuesta: la ejemplaridad es principio **operativo**. La colaboración público-privada también es operativo.
 
 **Otros instrumentos autonómicos:**
 - **Distintivo "Óptima Castilla y León"**, que reconoce a empresas y entidades por la igualdad de género en el ámbito laboral (lo concedió en 2026 la Vicepresidencia Segunda, BOCYL 3-8-2026). Es la aplicación del art. 14.6 de la Ley 1/2003 ("distinguir a las empresas que destaquen por la promoción del principio de igualdad").
@@ -412,10 +420,10 @@ Los servicios de información, atención psicosocial inmediata telefónica y en 
 **Planificación y coordinación (arts. 42-48):**
 - La planificación la aprueban la **Junta** y los órganos competentes de las **Entidades Locales** (art. 42).
 - La Consejería competente es el **punto de coordinación de las órdenes de protección** y recibe **todas** las dictadas en Castilla y León (art. 46).
-- **Órganos de coordinación (art. 47):** la Comisión Interconsejerías (en los términos de la legislación de igualdad), la **Comisión Regional contra la Violencia de Género** —que según la disposición final primera debe llamarse **Comisión Autonómica contra la Violencia de Género**— y las **Comisiones Territoriales**.
+- **Órganos de coordinación (art. 47):** la Comisión Interconsejerías (en los términos de la legislación de igualdad), la **Comisión Regional contra la Violencia de Género** (así la nombra el art. 47; la disposición final primera ordena que las referencias a la antigua "Comisión Regional contra la Violencia hacia la Mujer" se entiendan hechas a la **Comisión Autonómica contra la Violencia de Género**) y las **Comisiones Territoriales**.
 - La intervención directa se coordina a través de un **expediente único**, por el titular de la secretaría de la Comisión Territorial (art. 48).
 
-**El modelo "Objetivo Violencia Cero".** Lo regula el **Acuerdo 130/2015, de 10 de septiembre**, de la Junta, que fija las directrices de funcionamiento del modelo de atención integral a las víctimas. Según la plantilla oficial del Ayuntamiento de Salamanca (2021), sus claves distintivas son **todas** estas: integración en el **sistema de servicios sociales** de responsabilidad pública, para acercarse a la ciudadanía; atención **proactiva y personalizada** a través del **coordinador de caso**; y **colaboración institucional y trabajo en red**. (Texto del Acuerdo no consultado en esta sesión.)
+**El modelo "Objetivo Violencia Cero".** Lo regula el **Acuerdo 130/2015, de 10 de septiembre**, de la Junta, que fija las directrices de funcionamiento del modelo de atención integral a las víctimas. Según la plantilla oficial del Ayuntamiento de Salamanca (2021), sus claves distintivas son **todas** estas: integración en el **sistema de servicios sociales** de responsabilidad pública, para acercarse a la ciudadanía; atención **proactiva y personalizada** a través del **coordinador de caso**; y **colaboración institucional y trabajo en red**. El propio Acuerdo (BOCYL 14-9-2015) habla de **cinco claves distintivas**: integración en el sistema de servicios sociales de responsabilidad pública, **enfoque proactivo** de detección precoz, **atención integral centrada en la persona** ("una mujer, una respuesta"), **colaboración institucional** y **trabajo en red**. La coordinación del modelo corresponde a la **Gerencia de Servicios Sociales**.
 
 ## 11. Violencia de género y función pública
 
@@ -426,7 +434,7 @@ Es la "especial referencia respecto de la función pública" del epígrafe. Reú
 | **Faltas de asistencia justificadas** (totales o parciales), por el tiempo y en las condiciones que determinen los servicios sociales o de salud | Art. 49.d | LO 1/2004 art. 25 |
 | **Reducción de jornada** con disminución proporcional de retribuciones, o **reordenación del tiempo** de trabajo (adaptación de horario, horario flexible...) | Art. 49.d | LO 1/2004 art. 24 |
 | Retribuciones **íntegras** si reduce la jornada **en un tercio o menos** | Art. 49.d | — |
-| **Traslado** a otro puesto de su cuerpo o categoría, de análogas características, **sin que sea vacante de necesaria cobertura**; tiene la consideración de **traslado forzoso** | Art. 82.1 | Ley 2/2007 (personal Sacyl), art. 54 |
+| **Traslado** a otro puesto de su cuerpo o categoría, de análogas características, **sin que sea vacante de necesaria cobertura**; tiene la consideración de **traslado forzoso** | Art. 82.1 | Ley 2/2007 (personal Sacyl), art. 42 |
 | **Excedencia** sin tiempo mínimo de servicios previos ni plazo de permanencia | Art. 89.1.d y 89.5 | LO 1/2004 art. 24 |
 | Reserva del puesto los **6 primeros meses**, prorrogable por periodos de **3 meses** hasta un **máximo de 18** si lo exigen las actuaciones judiciales | Art. 89.5 | — |
 | Retribuciones **íntegras** (y prestaciones por hijo a cargo) los **2 primeros meses** de excedencia | Art. 89.5 | — |
@@ -441,7 +449,7 @@ Es la "especial referencia respecto de la función pública" del epígrafe. Reú
 
 > **Trampa típica:** **dos cifras distintas** en la excedencia: **6 meses** de reserva de puesto (hasta 18) y **2 meses** de sueldo íntegro. Y en la reducción de jornada, sueldo íntegro solo si se reduce **un tercio o menos**.
 
-**Ejemplo práctico.** Una auxiliar administrativa de un centro de salud de Salamanca tiene una orden de protección y necesita irse a Valladolid. Pide el **traslado del art. 82 TREBEP** (o del art. 54 de la Ley 2/2007 si es personal estatutario de Sacyl): no hace falta que exista una vacante "de necesaria cobertura", la Administración le comunica las vacantes de la localidad que pida y el traslado es **forzoso** (con sus efectos). Mientras tanto, si falta al trabajo por su situación física o psicológica, esas faltas se consideran **justificadas** cuando así lo determinen los servicios sociales o de salud.
+**Ejemplo práctico.** Una auxiliar administrativa de un centro de salud de Salamanca tiene una orden de protección y necesita irse a Valladolid. Pide el **traslado del art. 82 TREBEP** (o del art. 42 de la Ley 2/2007 si es personal estatutario de Sacyl): no hace falta que exista una vacante "de necesaria cobertura", la Administración le comunica las vacantes de la localidad que pida y el traslado es **forzoso** (con sus efectos). Mientras tanto, si falta al trabajo por su situación física o psicológica, esas faltas se consideran **justificadas** cuando así lo determinen los servicios sociales o de salud.
 
 ## 12. Prevención y recursos asistenciales
 
@@ -458,7 +466,7 @@ El tema 34 del Ayuntamiento de Salamanca pide los **recursos asistenciales**. Or
 - **Centros de crisis** de atención a víctimas de **violencias sexuales** (en 2026 la Vicepresidencia Segunda convocó su prestación mediante acción concertada, BOCYL 30-10-2026).
 - **Dispositivos de alarma** y otras prestaciones tecnológicas (art. 33).
 - Programas de **inserción laboral** de víctimas (subvenciones de la Gerencia de Servicios Sociales, BOCYL 16-2-2026).
-- Modelo **Objetivo Violencia Cero**, con el **coordinador de caso** y los **CEAS** (Centros de Acción Social) como puerta de entrada (los CEAS como puerta de entrada: no verificado en norma).
+- Modelo **Objetivo Violencia Cero**, con el **coordinador de caso** y los **CEAS** (Centros de Acción Social) como puerta de entrada (el Acuerdo 130/2015 sitúa en los CEAS el acceso unificado al sistema de servicios sociales).
 - Sanidad: protocolos de detección precoz e intervención en el Sistema de Salud de Castilla y León (art. 19 Ley 13/2010); la Ley 1/2003 obliga a capacitar al personal sanitario para detectar el maltrato y a cumplir el **Protocolo de Actuación Profesional para casos de maltrato** (art. 21.1 y 21.7).
 
 **Locales (Salamanca):**
@@ -556,13 +564,19 @@ El tema 34 del Ayuntamiento de Salamanca pide los **recursos asistenciales**. Or
 
 **El cupo de reserva en el empleo público (art. 59 TREBEP):**
 - **No inferior al 7 %** de las vacantes de la oferta de empleo público para personas con discapacidad (grado ≥ 33 %).
-- De ese 7 %, **al menos el 2 %** para personas con **discapacidad intelectual**.
+- Dentro de ese 7 %, **al menos el 2 % de las plazas ofertadas** para personas con **discapacidad intelectual**.
 - Objetivo: alcanzar progresivamente el **2 % de los efectivos totales**.
 - Adaptaciones y **ajustes razonables** de tiempos y medios en las pruebas y, después, en el puesto de trabajo.
 
-**Decreto 24/2022, de 16 de junio**, por el que se regula el acceso de las personas con discapacidad al empleo público, a la provisión de puestos de trabajo y a la formación en la Administración de Castilla y León. Lo citan las bases vigentes de la Junta (Resolución de 7-1-2026) para las adaptaciones en las pruebas. Sustituyó al **Decreto 83/2008**. No se ha podido descargar su texto en esta sesión; de las plantillas oficiales se extrae:
-- Si, adjudicado un puesto, no es adecuado para la persona con discapacidad, se hacen las **adaptaciones funcionales y ajustes razonables**, cuya tramitación corresponde a la **consejería u organismo al que esté adscrito el puesto** (art. 11; JCyL Auxiliar 2024).
-- Con el Decreto 83/2008, quien aprobaba por el turno de discapacidad podía pedir **alterar el orden de prelación** para elegir plaza, con la **alteración mínima necesaria** (Junta 2016). Si el Decreto 24/2022 mantiene esta regla: (no verificado).
+**Decreto 24/2022, de 16 de junio**, por el que se regula el acceso de las personas con discapacidad al empleo público, a la provisión de puestos de trabajo y a la formación en la Administración de Castilla y León (BOCYL 20-6-2022, texto consultado el 21-12-2026). Deroga el **Decreto 83/2008**.
+
+- **Ámbito (art. 2.2):** personal funcionario y laboral de la Administración General de la Comunidad y sus Organismos Autónomos. **No se aplica al personal estatutario de Sacyl** (Gerencia Regional de Salud), ni al docente, universitario o local.
+- **Cupo (art. 4):** **mínimo del 10 por ciento** de las plazas de la oferta y de promoción interna (más que el 7 % básico del TREBEP), hasta alcanzar el 2 % de los efectivos. Del cupo reservado, el decreto fija además un 2 % para discapacidad intelectual y un 8 % para personas con especiales dificultades de acceso (convocatorias independientes) (art. 4.2 y 4.3, redacción literal poco clara sobre la base del porcentaje).
+- **Turno (art. 5):** pruebas con el mismo contenido; en caso de empate, va primero quien participa por discapacidad. Las plazas reservadas no cubiertas se ofrecen al turno libre mientras se aplique la tasa de reposición.
+- **Exención de tasa** de examen con grado igual o superior al 33 % (art. 7).
+- **Adaptaciones de las pruebas (art. 10):** de tiempo y medios, a petición del aspirante; no son automáticas.
+- **Adaptaciones del puesto (art. 11):** adaptaciones funcionales y ajustes razonables; la valoración, realización y financiación corresponden a la **consejería u organismo al que esté adscrito el puesto** (art. 11.3; JCyL Auxiliar 2024). Si la adaptación es imposible, se asigna otro puesto vacante (art. 11.7).
+- La regla del Decreto 83/2008 de pedir la **alteración del orden de prelación** para elegir plaza (Junta 2016) **no figura** en el Decreto 24/2022.
 
 > **Trampa típica:** 7 % y 2 % son dos porcentajes que se aplican a cosas distintas: el **2 % intelectual** es **dentro** del 7 % de la oferta; el **2 % de efectivos** es el objetivo global de plantilla.
 

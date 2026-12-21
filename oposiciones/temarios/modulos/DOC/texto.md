@@ -281,7 +281,7 @@ Requisitos de la presentación de documentos en el ámbito local: los mismos de 
 
 ## 9. Las oficinas de asistencia en materia de registros de la Junta de Castilla y León
 
-Este epígrafe es el tema 21 de la Junta y sale todos los años. La norma es el **Decreto 13/2021, de 20 de mayo** (BOCYL n.º 98, de 24 de mayo de 2021). Los artículos se citan según el temario oficial ECLAP (tema 4) y una copia del decreto publicada por las Cortes de Castilla y León; el texto completo del BOCYL no se ha podido descargar para esta edición.
+Este epígrafe es el tema 21 de la Junta y sale todos los años. La norma es el **Decreto 13/2021, de 20 de mayo** (BOCYL n.º 98, de 24 de mayo de 2021). Los artículos se han cotejado con el texto publicado en el BOCYL ([BOCYL-D-24052021-1](https://bocyl.jcyl.es/boletines/2021/05/24/pdf/BOCYL-D-24052021-1.pdf), consultado el 21-12-2026).
 
 ### Objeto y naturaleza
 
@@ -296,7 +296,7 @@ Este epígrafe es el tema 21 de la Junta y sale todos los años. La norma es el 
 | Clase | Dónde están | De quién dependen |
 |---|---|---|
 | **Oficinas generales** | Una en la sede de cada una de las **9 delegaciones territoriales** | Adscritas orgánicamente a la respectiva **delegación territorial** |
-| **Oficinas departamentales** | En la **sede de las consejerías** (6 en la actualidad, según ECLAP). Si un edificio alberga varias consejerías, hay una sola oficina | Adscritas orgánicamente a la **consejería** correspondiente (a través de su secretaría general) |
+| **Oficinas departamentales** | En la **sede de las consejerías** (el decreto no fija cuántas; la cifra depende de las consejerías que haya en cada momento). Si un edificio alberga varias consejerías, hay una sola oficina | Adscritas orgánicamente a la **consejería** correspondiente (a través de su secretaría general) |
 | **Puntos** (art. 8) | En dependencias de las delegaciones territoriales situadas en **localidades distintas de la capital** de provincia (5: Miranda de Ebro, Aranda de Duero, Condado de Treviño, Ponferrada y Arenas de San Pedro) | Adscritos a la delegación territorial **a través de su oficina general** |
 | **Otras unidades y órganos** autorizados | Centrales o periféricos | Autorizados por la consejería competente en asistencia a la ciudadanía |
 
@@ -342,12 +342,12 @@ Son catorce. Apréndelas por bloques:
 
 > **Trampa típica:** "¿Cuál **no** es función de las oficinas?": "información a la persona interesada sobre el **estado del expediente** administrativo" (JCyL 2024). La función h) es informar del estado del **envío** de su asiento, no del expediente; el estado del expediente lo informa el órgano tramitador (o la oficina solo en procedimientos habilitados). En cambio, el **tablón de anuncios** sí es función (letra l).
 
-Todo el personal funcionario de las oficinas está **habilitado** para la identificación y firma electrónica de las personas interesadas y para expedir copias electrónicas auténticas (disposición adicional primera del Decreto 13/2021, según ECLAP).
+Todo el personal funcionario de las oficinas está **habilitado** para la identificación y firma electrónica de las personas interesadas y para expedir copias electrónicas auténticas (disposición adicional primera del Decreto 13/2021).
 
 ### La información administrativa (arts. 15 y 16)
 
 - Es **orientativa**: no genera derechos ni expectativas de derecho; no puede entrañar interpretación normativa ni consideración jurídica o económica; debe ser clara, sucinta y comprensible (art. 15).
-- **Por su contenido** puede ser **general o particular** (art. 15; pregunta de Sacyl 2026).
+- **Por su contenido** puede ser **general o particular** (art. 15.4; pregunta de Sacyl 2026).
 - **General:** se facilita **sin exigir acreditación** de la personalidad ni legitimación (art. 16; pregunta de JCyL 2024). Versa sobre identificación, fines, competencias, estructura y localización de órganos; requisitos jurídicos o técnicos de proyectos y solicitudes (con entrega gratuita de modelos); procedimientos y servicios; y cualquier otro dato necesario.
 - **Particular:** la relativa al **estado o contenido de los procedimientos** y a la **identificación de las autoridades y personal** bajo cuya responsabilidad se tramitan (pregunta de JCyL 2024). Solo para interesados y con los límites de protección de datos.
 
@@ -362,7 +362,7 @@ Todo el personal funcionario de las oficinas está **habilitado** para la identi
 
 ### Apoderamientos y asistencia electrónica (arts. 21 a 25)
 
-- **Apud acta presencial (arts. 21 y 22):** la persona interesada (física, no obligada) comparece, se identifica con DNI, NIE o pasaporte y firma el modelo. Se inadmite si faltan los datos de identificación, si no se identifica o no firma, si no se especifica el tipo de poder o el trámite, o si el trámite **no está disponible** en el registro electrónico de apoderamientos (art. 22.5; pregunta de JCyL Administrativo). Los poderes inscritos valen como máximo **cinco años** (art. 6.6 LPAC). La herramienta de la Junta se llama **@podera**.
+- **Apud acta presencial (arts. 21 y 22):** la persona interesada comparece, se identifica con DNI, NIE o pasaporte y firma el modelo. Se inadmite si faltan los datos de identificación, si no se identifica o no firma, si no se especifica el tipo de poder o el trámite, o si el trámite **no está disponible** en el registro electrónico de apoderamientos (art. 22.5; pregunta de JCyL Administrativo). Los poderes inscritos valen como máximo **cinco años** (art. 6.6 LPAC). La herramienta de la Junta se llama **@podera**.
 - **Asistencia en la presentación electrónica (art. 24):** un funcionario habilitado firma por la persona, que debe comparecer, identificarse y dar su **consentimiento expreso**. El funcionario no responde del contenido de la documentación.
 - **Notificación no electrónica (art. 25):** a petición de la persona no obligada que comparece espontáneamente; se entrega copia auténtica en papel con CSV.
 

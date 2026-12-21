@@ -110,7 +110,7 @@ La **Orden EHA/3565/2008** ordena los ingresos del presupuesto en **capítulos**
 | 8 | **Activos financieros** | Financieras |
 | 9 | **Pasivos financieros** (préstamos recibidos) | Financieras |
 
-La ubicación concreta de algunos conceptos (multas, contribuciones especiales en el capítulo 3; cesión de IRPF en el 1 y de IVA en el 2) sigue el anexo IV de la Orden **(detalle por conceptos no verificado línea a línea)**.
+La ubicación concreta de algunos conceptos sigue el anexo IV de la Orden: multas (art. 39) y contribuciones especiales (art. 35) en el capítulo 3; cesión de IRPF en el 1 (art. 10) y de IVA en el 2 (art. 21).
 
 ## 4. Las ordenanzas fiscales
 

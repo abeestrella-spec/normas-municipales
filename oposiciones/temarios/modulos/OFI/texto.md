@@ -299,7 +299,7 @@ Permiten tener varios escritorios con ventanas distintas (por ejemplo, uno para 
 
 | Atajo | Qué hace |
 |---|---|
-| **Windows + L** | **Bloquear** el equipo [PO][MS]. Es la pregunta más repetida del módulo (5 veces). |
+| **Windows + L** | **Bloquear** el equipo [PO][MS]. Es de las preguntas más repetidas del módulo (4 veces en el banco). |
 | **Windows + E** | Abrir el **Explorador de archivos** [PO][MS] |
 | **Windows + D** | Mostrar u ocultar el escritorio [MS] |
 | **Windows + I** | Abrir **Configuración** [MS] |
@@ -347,7 +347,7 @@ Partes en Windows 11:
 - **Pestañas** arriba (como en un navegador). Nueva pestaña: **Ctrl + T** (no verificado).
 - **Barra de direcciones** (ruta de la carpeta). Ir a ella: **F4** o **Alt + D** (F4 [MS]).
 - Botones **Atrás**, **Adelante**, **Subir un nivel** (**Alt + flecha arriba** [MS]) y **Actualizar** (**F5** [MS]).
-- **Cuadro de búsqueda** a la derecha: **Ctrl + E** o **Ctrl + F** [MS].
+- **Cuadro de búsqueda** a la derecha: **Ctrl + E** o **Ctrl + F** [MS] (ojo: en Windows en español **Ctrl + E** suele ser *Seleccionar todo*, ver 6.4; para buscar, quédate con **Ctrl + F**; no verificado).
 - **Barra de comandos**: Nuevo, Cortar, Copiar, Pegar, Cambiar nombre, Compartir, Eliminar, **Ordenar**, **Ver**, **Filtrar** y "**...**" (Ver más).
 - **Panel de navegación** a la izquierda: Inicio (antes "Acceso rápido"), Galería, OneDrive, Este equipo, Red.
 - Zona central con el contenido.
@@ -410,7 +410,7 @@ En Windows 11, el clic derecho muestra un menú contextual corto; las opciones a
 > **Trampa típica:** para borrar sin pasar por la Papelera es **Mayús + Supr**, no Ctrl + Supr ni Alt + Supr [PO, preguntado 2 veces].
 
 ### 6.5. Operaciones de búsqueda
-- Cuadro de búsqueda del Explorador (**Ctrl + E / Ctrl + F**): busca en la carpeta actual y sus subcarpetas.
+- Cuadro de búsqueda del Explorador (**Ctrl + F**; sobre Ctrl + E, ver 6.1): busca en la carpeta actual y sus subcarpetas.
 - Búsqueda de la barra de tareas o del menú Inicio (**Windows + S** [MS]): busca apps, archivos, configuración y en la web.
 - **Comodines**: `*` sustituye cualquier grupo de caracteres (`*.pdf` = todos los PDF); `?` sustituye un solo carácter.
 - **Filtros** por tipo, fecha de modificación o tamaño (botón **Filtrar** u opciones de búsqueda). Ejemplos de sintaxis: `tipo:pdf`, `fechademodificación:hoy` (no verificado).
@@ -583,7 +583,7 @@ Ficha **Inicio > Fuente** o cuadro **Fuente** (iniciador del grupo; atajo **Ctrl
 ### 9.2. Formato de párrafo
 Ficha **Inicio > Párrafo** o **Disposición > Párrafo**.
 - **Alineación**: izquierda **Ctrl + Q** [PO], centrar **Ctrl + T**, derecha **Ctrl + D**, justificar **Ctrl + J** (versión española; Ctrl + J [MS]; Ctrl + T y Ctrl + D no verificados).
-- **Sangría** izquierda, derecha, primera línea, **francesa** (todas las líneas menos la primera). Aumentar sangría **Ctrl + M** [MS].
+- **Sangría** izquierda, derecha, primera línea, **francesa** (todas las líneas menos la primera). Aumentar sangría **Ctrl + M** [MS] (ojo: en la versión española clásica Ctrl + M abre el cuadro Fuente, ver 9.1; no verificado).
 - **Interlineado**: sencillo **Ctrl + 1**, doble **Ctrl + 2**, 1,5 líneas **Ctrl + 5** [MS].
 - **Espaciado** anterior y posterior (en puntos).
 - **Viñetas, numeración y lista multinivel**.

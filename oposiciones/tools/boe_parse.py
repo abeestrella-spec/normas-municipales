@@ -4,7 +4,7 @@ def parse(path):
     for m in re.finditer(r'<bloque id="([^"]+)" tipo="([^"]+)"(?: titulo="([^"]*)")?>(.*?)</bloque>',x,re.S):
         bid,tipo,tit,body=m.groups()
         vers=re.findall(r'<version[^>]*fecha_vigencia="(\d*)"[^>]*>(.*?)</version>',body,re.S)
-        f,b=vers[-1] if vers else ('',body)
+        f,b=max(vers,key=lambda v:v[0]) if vers else ('',body)
         paras=[re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>','',p))).strip() for p in re.findall(r'<p[^>]*>(.*?)</p>',b,re.S)]
         out[bid]={'tipo':tipo,'titulo':html.unescape(tit or ''),'vig':f,'p':[p for p in paras if p]}
     return out

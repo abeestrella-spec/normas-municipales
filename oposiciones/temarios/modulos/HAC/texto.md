@@ -138,7 +138,7 @@ Es una de las partes que más cae en la Junta y en Sacyl. Conviene aprender **qu
 - **Extinción (art. 70):** pago, compensación, prescripción y demás medios del Código Civil.
 - **Prescripción (art. 71):** **4 años** el derecho a exigir el **reconocimiento** de una obligación (desde que terminó el servicio) y el derecho a exigir el **pago** de las ya reconocidas (desde la notificación). Se interrumpe según el **Código Civil**.
 
-**Entidades que no forman parte de la Hacienda (arts. 72 a 74):** los entes públicos de derecho privado aplican las mismas normas sobre derechos públicos y obligaciones; la recaudación ejecutiva de sus derechos públicos (y de universidades y consorcios cuyos presupuestos se integran) corresponde a la **Consejería de Hacienda**.
+**Entes públicos de derecho privado y demás entidades (arts. 72 a 74):** los entes públicos de derecho privado aplican las mismas normas sobre derechos públicos y obligaciones; la recaudación ejecutiva de sus derechos públicos (y de las universidades y fundaciones públicas cuyos presupuestos se integren en los generales) corresponde a la **Consejería de Hacienda**. (El art. 74 cita las letras c) y d) «del artículo 2.1», remisión que corresponde a las del art. 2.2: universidades y fundaciones.)
 
 ## 7. El presupuesto: concepto, principios y ciclo presupuestario
 

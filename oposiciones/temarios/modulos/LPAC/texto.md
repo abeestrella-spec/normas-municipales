@@ -75,7 +75,7 @@ Para entender el art. 3 LPAC hay que saber dos ideas del Derecho civil:
 - La **curatela** (medida formal, para apoyo continuado; solo excepcionalmente con funciones de representación).
 - El **defensor judicial** (apoyo ocasional, aunque sea recurrente).
 
-La **tutela** queda hoy solo para **menores** no emancipados en desamparo o no sujetos a patria potestad (art. 199 CC). La reforma la hizo la Ley 8/2021, de 2 de junio (no verificado en el BOE en esta redacción: la fecha de vigencia sí consta en el texto consolidado del Código Civil).
+La **tutela** queda hoy solo para **menores** no emancipados en desamparo o no sujetos a patria potestad (art. 199 CC). La reforma la hizo la Ley 8/2021, de 2 de junio (BOE-A-2021-9233).
 
 > **Trampa típica:** el art. 3.b de la LPAC todavía dice "se exceptúa el supuesto de los **menores incapacitados**". El texto de la ley no se ha retocado, pero en Derecho civil ya no existe la incapacitación. Si sale literal en un test, la respuesta es la letra de la ley.
 

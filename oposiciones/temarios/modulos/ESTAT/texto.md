@@ -10,7 +10,7 @@ Las normas se ordenan como una pirámide:
 | Autonómica | **Ley 2/2007, de 7 de marzo, del Estatuto Jurídico del personal estatutario del Servicio de Salud de Castilla y León** (BOE-A-2007-7033) | Desarrolla el Estatuto Marco en Castilla y León |
 | Supletoria | Normas y principios de **función pública** de la Administración correspondiente | Lo no previsto (art. 2.2 Ley 55/2003; art. 2.2 Ley 2/2007) |
 
-> **Comprobado el 20-12-2026** en el BOE consolidado. La Ley 55/2003 tiene una modificación muy reciente: el **Real Decreto-ley 42/2026, de 24 de noviembre**, ha dado nueva redacción al **art. 61.2** (permisos y licencias, incluida la licencia por riesgo durante el embarazo). Los nombramientos temporales se rigen por la redacción del **Real Decreto-ley 12/2022** (arts. 9, 9 bis, 9 ter y 9 quater). La Ley 2/2007 tiene modificaciones hasta 2024 (arts. 29, 38, 38 bis, 45, 52 y anexo).
+> **Comprobado el 20-12-2026** en el BOE consolidado. La Ley 55/2003 tiene una modificación muy reciente: el **Real Decreto-ley 42/2026, de 24 de noviembre**, ha dado nueva redacción al **art. 61.2** (permisos y licencias, incluida la licencia por riesgo durante el embarazo). A 21-12-2026 ese real decreto-ley **está pendiente de convalidación** por la Diputación Permanente del Congreso (votación prevista el 22-12-2026). Los nombramientos temporales se rigen por la redacción del **Real Decreto-ley 12/2022** (arts. 9, 9 bis, 9 ter y 9 quater). La Ley 2/2007 tiene modificaciones hasta 2024 (arts. 29, 38, 38 bis, 45, 52 y anexo).
 
 Ejemplo de la vida real: una auxiliar administrativa del Centro de Salud de Béjar es personal estatutario de la **categoría Auxiliar Administrativo** del Servicio de Salud de Castilla y León. Su nómina, sus permisos, su traslado a Salamanca capital o una posible sanción se rigen por estas dos leyes.
 
@@ -245,7 +245,7 @@ Además, las comunidades pueden crear otras situaciones (**expectativa de destin
 
 **Nombramiento (art. 32).** Adjudicación de plazas por orden de puntuación; el **Consejero competente en sanidad dicta Orden de nombramiento** y la publica en el **BOCYL** (salió en 2023). Quien no tome posesión en plazo pierde sus derechos, salvo fuerza mayor.
 
-**Promoción interna (art. 33).** Título de igual o superior nivel; oposición, concurso o concurso-oposición; requisito de **dos años** como fijo en la categoría de procedencia y servicio activo; dispensa de titulación con **cinco años** para categorías de formación profesional de gestión y servicios.
+**Promoción interna (art. 33).** Título de igual o superior nivel; oposición, concurso o concurso-oposición; requisito de **dos años** como fijo en la categoría de procedencia y servicio activo; dispensa de titulación para categorías de formación profesional de gestión y servicios con **cinco años** en la categoría de origen y la titulación del grupo inmediatamente inferior, salvo habilitación específica (art. 33.6).
 
 **Temporales (art. 34).** Selección ágil, normalmente mediante **bolsas de empleo**; mismos requisitos que los fijos.
 

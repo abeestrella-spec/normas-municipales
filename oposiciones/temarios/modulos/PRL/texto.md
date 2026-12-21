@@ -160,7 +160,7 @@ Incumplirlas es **incumplimiento laboral** o **falta disciplinaria** del funcion
 
 ## 9. Responsabilidades (capítulo VII)
 
-El incumplimiento de las obligaciones de prevención da lugar a **responsabilidades administrativas, civiles y penales** (art. 42). En las **Administraciones públicas**, las infracciones se corrigen mediante la imposición de **medidas correctoras** por el procedimiento especial que regula cada Administración (art. 45.1, en relación con la disposición adicional tercera), no con multas como en la empresa privada **(detalle de la redacción del art. 45 no reproducido aquí; consulte el texto consolidado si le sale)**.
+El incumplimiento de las obligaciones de prevención da lugar a **responsabilidades administrativas, civiles y penales** (art. 42). En las **Administraciones públicas**, las infracciones se corrigen mediante la imposición de **medidas correctoras** por el procedimiento especial que regula cada Administración (art. 45.1, en relación con la disposición adicional tercera), no con multas como en la empresa privada: para el personal civil, la autoridad competente impone por resolución la **realización de las medidas correctoras**; en la AGE regula el procedimiento el Gobierno y lo inicia la Inspección de Trabajo (art. 45.1, comprobado el 21-12-2026).
 
 ## 10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal
 

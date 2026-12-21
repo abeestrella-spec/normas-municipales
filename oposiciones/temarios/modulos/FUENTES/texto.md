@@ -271,7 +271,7 @@ Las habilitaciones para desarrollar una ley se dan, como regla general, al **Gob
 - **Los jueces de lo contencioso-administrativo:** controlan la potestad reglamentaria (art. 106.1 CE; art. 153.c CE para las Comunidades). Cabe el **recurso directo** contra el reglamento y el **recurso indirecto** contra los actos que lo aplican, fundado en que el reglamento no es conforme a Derecho (art. 26 Ley 29/1998). Si un juez anula un acto por considerar ilegal el reglamento aplicado, plantea la **cuestión de ilegalidad** ante el tribunal competente para conocer del recurso directo (art. 27 Ley 29/1998).
 - **Contra los reglamentos no cabe recurso administrativo** (art. 112.3 Ley 39/2015): se van directamente al juez.
 - **La propia Administración:** puede declarar de oficio la **nulidad** de un reglamento, en cualquier momento, con dictamen favorable del Consejo de Estado u órgano consultivo autonómico (art. 106.2 Ley 39/2015).
-- **Los jueces ordinarios** no aplican los reglamentos contrarios a la Constitución, a la ley o al principio de jerarquía (art. 6 de la Ley Orgánica del Poder Judicial, no verificado en esta redacción).
+- **Los jueces ordinarios** no aplican los reglamentos contrarios a la Constitución, a la ley o al principio de jerarquía (art. 6 de la Ley Orgánica 6/1985, del Poder Judicial).
 - **Consecuencia de la ilegalidad:** el reglamento ilegal es **nulo de pleno derecho**; en los reglamentos **no existe la anulabilidad** (art. 47.2 Ley 39/2015). Al anularse, **subsisten los actos firmes** dictados en su aplicación (art. 106.4 Ley 39/2015).
 
 ## 10. Otras fuentes: costumbre, principios generales, jurisprudencia y doctrina

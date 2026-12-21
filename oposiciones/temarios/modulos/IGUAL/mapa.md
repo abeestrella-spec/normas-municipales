@@ -121,4 +121,4 @@
 - Servicios antes que prestaciones
 ### Empleo público
 - Cupo ≥ 7 %; 2 % intelectual
-- Decreto 24/2022: adapta la consejería del puesto
+- Decreto 24/2022: adapta la consejería del puesto; cupo mínimo 10 % (no estatutarios Sacyl)

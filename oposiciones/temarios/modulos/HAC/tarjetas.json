@@ -1,0 +1,914 @@
+[
+ {
+  "id": "HAC-001",
+  "pregunta": "¿Qué ley regula la Hacienda de Castilla y León?",
+  "respuesta": "Ley 2/2006, de 3 de mayo, de la Hacienda y del Sector Público de la Comunidad de Castilla y León.",
+  "cita": "Ley 2/2006",
+  "seccion": "1. La Hacienda de Castilla y León: qué es y qué ley la regula",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-002",
+  "pregunta": "¿Antes de qué fecha presenta la Junta el proyecto de presupuestos a las Cortes?",
+  "respuesta": "Antes del 15 de octubre de cada año.",
+  "cita": "art. 89.2 Estatuto de Autonomía de CyL",
+  "seccion": "1. La Hacienda de Castilla y León: qué es y qué ley la regula",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-003",
+  "pregunta": "¿Qué regula la Ley 2/2006 (objeto)?",
+  "respuesta": "Régimen presupuestario, económico-financiero y de contabilidad del sector público autonómico y el control de la Intervención General.",
+  "cita": "art. 1 Ley 2/2006",
+  "seccion": "2. Objeto y ámbito de aplicación (arts. 1 a 5)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-004",
+  "pregunta": "¿De qué dos partes se compone el sector público autonómico?",
+  "respuesta": "Administración General de la Comunidad y Sector Público Institucional.",
+  "cita": "art. 2.1 Ley 2/2006",
+  "seccion": "2. Objeto y ámbito de aplicación (arts. 1 a 5)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-005",
+  "pregunta": "¿Forman parte del Sector Público Institucional los 'entes privados de derecho público'?",
+  "respuesta": "No: la ley habla de entes públicos de derecho privado.",
+  "cita": "art. 2.2.a Ley 2/2006",
+  "seccion": "2. Objeto y ámbito de aplicación (arts. 1 a 5)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-006",
+  "pregunta": "Definición de Hacienda de la Comunidad",
+  "respuesta": "Conjunto de derechos y obligaciones de contenido económico de la Administración General y sus organismos autónomos.",
+  "cita": "art. 3 Ley 2/2006",
+  "seccion": "2. Objeto y ámbito de aplicación (arts. 1 a 5)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-007",
+  "pregunta": "¿Se aplica la Ley 2/2006 a las Cortes de Castilla y León?",
+  "respuesta": "No: tienen autonomía presupuestaria (solo coordinación para el proyecto).",
+  "cita": "art. 5.3 Ley 2/2006",
+  "seccion": "2. Objeto y ámbito de aplicación (arts. 1 a 5)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-008",
+  "pregunta": "¿Qué materias se rigen por su normativa específica según el art. 4?",
+  "respuesta": "Tributos, patrimonio, subvenciones y contratación.",
+  "cita": "art. 4.2 Ley 2/2006",
+  "seccion": "2. Objeto y ámbito de aplicación (arts. 1 a 5)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-009",
+  "pregunta": "Principios de la programación del gasto (art. 7)",
+  "respuesta": "Estabilidad presupuestaria, plurianualidad, transparencia, eficiencia y economía.",
+  "cita": "art. 7 Ley 2/2006",
+  "seccion": "3. Principios generales (arts. 6 a 12)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-010",
+  "pregunta": "¿Quién ejerce el control interno y con qué rasgo?",
+  "respuesta": "La Intervención General, con plena autonomía.",
+  "cita": "art. 9 Ley 2/2006",
+  "seccion": "3. Principios generales (arts. 6 a 12)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-011",
+  "pregunta": "¿Ante quién rinden cuentas las entidades del sector público?",
+  "respuesta": "Consejo de Cuentas de CyL y Tribunal de Cuentas, por conducto de la Intervención General.",
+  "cita": "art. 11 Ley 2/2006",
+  "seccion": "3. Principios generales (arts. 6 a 12)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-012",
+  "pregunta": "¿Quién aprueba el proyecto de ley de presupuestos?",
+  "respuesta": "La Junta de Castilla y León.",
+  "cita": "art. 13.b Ley 2/2006",
+  "seccion": "4. Competencias (arts. 13 a 20)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-013",
+  "pregunta": "¿Quién aprueba los reglamentos de aplicación de la Ley 2/2006?",
+  "respuesta": "La Junta de Castilla y León.",
+  "cita": "art. 13.c Ley 2/2006",
+  "seccion": "4. Competencias (arts. 13 a 20)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-014",
+  "pregunta": "¿Quién elabora y somete a la Junta el anteproyecto de ley de presupuestos?",
+  "respuesta": "El titular de la Consejería de Hacienda.",
+  "cita": "art. 14.b Ley 2/2006",
+  "seccion": "4. Competencias (arts. 13 a 20)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-015",
+  "pregunta": "¿Quién vela por la ejecución de los presupuestos generales?",
+  "respuesta": "El titular de la Consejería de Hacienda.",
+  "cita": "art. 14.e Ley 2/2006",
+  "seccion": "4. Competencias (arts. 13 a 20)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-016",
+  "pregunta": "Competencias del Presidente y los Consejeros (art. 15)",
+  "respuesta": "Administrar los créditos, autorizar gastos no reservados a la Junta y contraer obligaciones en nombre de la Comunidad.",
+  "cita": "art. 15 Ley 2/2006",
+  "seccion": "4. Competencias (arts. 13 a 20)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-017",
+  "pregunta": "¿Qué elaboran las empresas y fundaciones públicas?",
+  "respuesta": "Su programa de actuación plurianual y sus presupuestos de explotación y de capital.",
+  "cita": "art. 18 Ley 2/2006",
+  "seccion": "4. Competencias (arts. 13 a 20)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-018",
+  "pregunta": "¿Qué compete a los organismos autónomos?",
+  "respuesta": "Elaborar el anteproyecto de su presupuesto, autorizar gastos y ordenar pagos.",
+  "cita": "art. 16 Ley 2/2006",
+  "seccion": "4. Competencias (arts. 13 a 20)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-019",
+  "pregunta": "Derechos de naturaleza pública",
+  "respuesta": "Tributos y demás derechos que derivan del ejercicio de potestades públicas.",
+  "cita": "art. 22 Ley 2/2006",
+  "seccion": "5. Los derechos de la Hacienda de la Comunidad (arts. 21 a 63)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-020",
+  "pregunta": "Derechos de naturaleza privada: ejemplos legales",
+  "respuesta": "Rendimientos de bienes patrimoniales, herencias, legados y donaciones, relaciones de derecho privado.",
+  "cita": "art. 23 Ley 2/2006",
+  "seccion": "5. Los derechos de la Hacienda de la Comunidad (arts. 21 a 63)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-021",
+  "pregunta": "¿Quién autoriza transigir o someter a arbitraje derechos de la Hacienda?",
+  "respuesta": "La Junta, previo dictamen del Consejo Consultivo.",
+  "cita": "art. 27.3 Ley 2/2006",
+  "seccion": "5. Los derechos de la Hacienda de la Comunidad (arts. 21 a 63)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-022",
+  "pregunta": "Si concurren un organismo autónomo y la Administración General en el cobro, ¿quién tiene preferencia?",
+  "respuesta": "La Administración General.",
+  "cita": "art. 30.2 Ley 2/2006",
+  "seccion": "5. Los derechos de la Hacienda de la Comunidad (arts. 21 a 63)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-023",
+  "pregunta": "¿Qué valor tiene la providencia de apremio notificada?",
+  "respuesta": "Título suficiente que inicia el apremio, con la misma fuerza ejecutiva que la sentencia judicial.",
+  "cita": "art. 40.1 Ley 2/2006",
+  "seccion": "5. Los derechos de la Hacienda de la Comunidad (arts. 21 a 63)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-024",
+  "pregunta": "¿Cuánto duran las medidas cautelares?",
+  "respuesta": "Cesan a los 6 meses; ampliables por acuerdo motivado hasta 6 meses más.",
+  "cita": "art. 39 Ley 2/2006",
+  "seccion": "5. Los derechos de la Hacienda de la Comunidad (arts. 21 a 63)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-025",
+  "pregunta": "¿Desde cuándo devengan intereses de demora las deudas con la Hacienda?",
+  "respuesta": "Desde el día siguiente al de su vencimiento.",
+  "cita": "art. 47.1 Ley 2/2006",
+  "seccion": "5. Los derechos de la Hacienda de la Comunidad (arts. 21 a 63)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-026",
+  "pregunta": "Plazo general de prescripción de los derechos de la Hacienda",
+  "respuesta": "4 años (salvo ley específica).",
+  "cita": "art. 49.1 Ley 2/2006",
+  "seccion": "5. Los derechos de la Hacienda de la Comunidad (arts. 21 a 63)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-027",
+  "pregunta": "¿Quién resuelve la nulidad de pleno derecho y la lesividad en materia tributaria propia?",
+  "respuesta": "El titular de la Consejería de Hacienda.",
+  "cita": "art. 55.1 Ley 2/2006",
+  "seccion": "5. Los derechos de la Hacienda de la Comunidad (arts. 21 a 63)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-028",
+  "pregunta": "Plazo del recurso de reposición y de la reclamación económico-administrativa",
+  "respuesta": "1 mes en ambos casos (la reclamación, improrrogable).",
+  "cita": "arts. 56 y 57 Ley 2/2006",
+  "seccion": "5. Los derechos de la Hacienda de la Comunidad (arts. 21 a 63)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-029",
+  "pregunta": "¿Quién resuelve las reclamaciones económico-administrativas?",
+  "respuesta": "La Comisión de Reclamaciones Económico-Administrativas, con independencia funcional.",
+  "cita": "art. 58 Ley 2/2006",
+  "seccion": "5. Los derechos de la Hacienda de la Comunidad (arts. 21 a 63)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-030",
+  "pregunta": "¿De qué nacen las obligaciones de la Hacienda?",
+  "respuesta": "De la ley, de los negocios jurídicos y de los actos o hechos que las generen.",
+  "cita": "art. 64 Ley 2/2006",
+  "seccion": "6. Las obligaciones de la Hacienda de la Comunidad (arts. 64 a 74)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-031",
+  "pregunta": "¿Cuándo es exigible el pago de una obligación?",
+  "respuesta": "Cuando resulte de la ejecución del presupuesto, de sentencia firme o de operaciones extrapresupuestarias legales.",
+  "cita": "art. 65.1 Ley 2/2006",
+  "seccion": "6. Las obligaciones de la Hacienda de la Comunidad (arts. 64 a 74)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-032",
+  "pregunta": "Plazo de la Administración para pagar antes de deber intereses por sentencia o reconocimiento",
+  "respuesta": "3 meses; luego intereses desde que el acreedor reclame por escrito.",
+  "cita": "art. 69.1 Ley 2/2006",
+  "seccion": "6. Las obligaciones de la Hacienda de la Comunidad (arts. 64 a 74)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-033",
+  "pregunta": "Prescripción de las obligaciones de la Hacienda",
+  "respuesta": "4 años; se interrumpe según el Código Civil.",
+  "cita": "art. 71 Ley 2/2006",
+  "seccion": "6. Las obligaciones de la Hacienda de la Comunidad (arts. 64 a 74)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-034",
+  "pregunta": "¿Qué contienen los presupuestos generales en cuanto a la Administración (art. 89.a)?",
+  "respuesta": "Las obligaciones que, como máximo, pueden reconocer, y los derechos que se prevea reconocer.",
+  "cita": "art. 89.a Ley 2/2006",
+  "seccion": "7. El presupuesto: concepto, principios y ciclo presupuestario",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-035",
+  "pregunta": "¿Qué fase del ciclo presupuestario inicia la autorización del gasto?",
+  "respuesta": "La ejecución.",
+  "cita": "art. 150.2 Ley 2/2006",
+  "seccion": "7. El presupuesto: concepto, principios y ciclo presupuestario",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-036",
+  "pregunta": "Fases del ciclo presupuestario",
+  "respuesta": "Elaboración, aprobación, ejecución y control.",
+  "cita": "arts. 101-107, 149 y 242 Ley 2/2006",
+  "seccion": "7. El presupuesto: concepto, principios y ciclo presupuestario",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-037",
+  "pregunta": "Principio de especialidad cualitativa",
+  "respuesta": "Los créditos se destinan solo a la finalidad para la que se autorizaron.",
+  "cita": "art. 78 Ley 2/2006",
+  "seccion": "7. El presupuesto: concepto, principios y ciclo presupuestario",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-038",
+  "pregunta": "Principio de presupuesto bruto",
+  "respuesta": "Derechos y obligaciones por su importe íntegro, sin minorar unos con otros.",
+  "cita": "art. 80.1 Ley 2/2006",
+  "seccion": "7. El presupuesto: concepto, principios y ciclo presupuestario",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-039",
+  "pregunta": "¿Cuántos ejercicios abarcan los límites de los escenarios plurianuales?",
+  "respuesta": "Los tres ejercicios siguientes.",
+  "cita": "art. 81.3 Ley 2/2006",
+  "seccion": "8. Programación plurianual y escenarios presupuestarios (arts. 75 a 87)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-040",
+  "pregunta": "¿Quién confecciona los escenarios presupuestarios plurianuales?",
+  "respuesta": "La Consejería de Hacienda, que da cuenta a la Junta.",
+  "cita": "art. 82 Ley 2/2006",
+  "seccion": "8. Programación plurianual y escenarios presupuestarios (arts. 75 a 87)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-041",
+  "pregunta": "¿Figura la 'anualidad' entre los principios de la programación presupuestaria del art. 75?",
+  "respuesta": "No: estabilidad, plurianualidad, transparencia y eficiencia.",
+  "cita": "art. 75.1 Ley 2/2006",
+  "seccion": "8. Programación plurianual y escenarios presupuestarios (arts. 75 a 87)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-042",
+  "pregunta": "Presupuestos que integran los generales",
+  "respuesta": "Administración General; organismos autónomos y entes públicos de derecho privado; otras entidades con presupuesto limitativo; explotación y capital de empresas y fundaciones.",
+  "cita": "art. 88 Ley 2/2006",
+  "seccion": "9. Contenido de los presupuestos generales (arts. 88 a 91)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-043",
+  "pregunta": "¿Coincide el ejercicio presupuestario con el año natural?",
+  "respuesta": "Sí.",
+  "cita": "art. 90 Ley 2/2006",
+  "seccion": "9. Contenido de los presupuestos generales (arts. 88 a 91)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-044",
+  "pregunta": "¿Hasta cuándo se pueden reconocer obligaciones de gastos del año e imputarlas a ese ejercicio?",
+  "respuesta": "Hasta el 20 de enero del ejercicio siguiente.",
+  "cita": "art. 90.b Ley 2/2006",
+  "seccion": "9. Contenido de los presupuestos generales (arts. 88 a 91)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-045",
+  "pregunta": "Definición de crédito presupuestario",
+  "respuesta": "Asignación individualizada de gasto para cubrir necesidades de los centros gestores.",
+  "cita": "art. 91.1 Ley 2/2006",
+  "seccion": "9. Contenido de los presupuestos generales (arts. 88 a 91)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-046",
+  "pregunta": "¿Atribuyen competencias o reconocen obligaciones los créditos?",
+  "respuesta": "No.",
+  "cita": "art. 91.3 Ley 2/2006",
+  "seccion": "9. Contenido de los presupuestos generales (arts. 88 a 91)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-047",
+  "pregunta": "¿Quién determina la estructura de los presupuestos?",
+  "respuesta": "La Consejería de Hacienda.",
+  "cita": "art. 92 Ley 2/2006",
+  "seccion": "10. Estructura del presupuesto: clasificaciones de gastos e ingresos (arts. 92 a 100)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-048",
+  "pregunta": "Clasificaciones del estado de gastos",
+  "respuesta": "Orgánica, funcional, económica y territorial.",
+  "cita": "art. 93 Ley 2/2006",
+  "seccion": "10. Estructura del presupuesto: clasificaciones de gastos e ingresos (arts. 92 a 100)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-049",
+  "pregunta": "Clasificación orgánica",
+  "respuesta": "Agrupa los créditos por secciones y servicios.",
+  "cita": "art. 94 Ley 2/2006",
+  "seccion": "10. Estructura del presupuesto: clasificaciones de gastos e ingresos (arts. 92 a 100)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-050",
+  "pregunta": "Clasificación funcional",
+  "respuesta": "Agrupa por programas (subprogramas y políticas de gasto).",
+  "cita": "art. 95 Ley 2/2006",
+  "seccion": "10. Estructura del presupuesto: clasificaciones de gastos e ingresos (arts. 92 a 100)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-051",
+  "pregunta": "Definición de programa de gasto",
+  "respuesta": "Conjunto de créditos puestos a disposición de los gestores para lograr los objetivos anuales.",
+  "cita": "art. 95.2 Ley 2/2006",
+  "seccion": "10. Estructura del presupuesto: clasificaciones de gastos e ingresos (arts. 92 a 100)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-052",
+  "pregunta": "Clasificación territorial",
+  "respuesta": "Detalla los créditos de gastos por provincias.",
+  "cita": "art. 97 Ley 2/2006",
+  "seccion": "10. Estructura del presupuesto: clasificaciones de gastos e ingresos (arts. 92 a 100)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-053",
+  "pregunta": "Operaciones corrientes de gasto",
+  "respuesta": "Personal, bienes corrientes y servicios, gastos financieros y transferencias corrientes.",
+  "cita": "art. 96.2 Ley 2/2006",
+  "seccion": "10. Estructura del presupuesto: clasificaciones de gastos e ingresos (arts. 92 a 100)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-054",
+  "pregunta": "Operaciones de capital de gasto",
+  "respuesta": "Inversiones reales y transferencias de capital.",
+  "cita": "art. 96.3 Ley 2/2006",
+  "seccion": "10. Estructura del presupuesto: clasificaciones de gastos e ingresos (arts. 92 a 100)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-055",
+  "pregunta": "Operaciones financieras de gasto",
+  "respuesta": "Activos financieros y pasivos financieros.",
+  "cita": "art. 96.4 Ley 2/2006",
+  "seccion": "10. Estructura del presupuesto: clasificaciones de gastos e ingresos (arts. 92 a 100)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-056",
+  "pregunta": "Clasificaciones del estado de ingresos",
+  "respuesta": "Orgánica y económica.",
+  "cita": "art. 98 Ley 2/2006",
+  "seccion": "10. Estructura del presupuesto: clasificaciones de gastos e ingresos (arts. 92 a 100)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-057",
+  "pregunta": "¿Los impuestos son ingresos corrientes o de capital?",
+  "respuesta": "Corrientes.",
+  "cita": "art. 100.1.a Ley 2/2006",
+  "seccion": "10. Estructura del presupuesto: clasificaciones de gastos e ingresos (arts. 92 a 100)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-058",
+  "pregunta": "Capítulo 3 de ingresos",
+  "respuesta": "Tasas, precios públicos y otros ingresos.",
+  "cita": "art. 100 Ley 2/2006 y orden de elaboración",
+  "seccion": "10. Estructura del presupuesto: clasificaciones de gastos e ingresos (arts. 92 a 100)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-059",
+  "pregunta": "Desglose de los capítulos",
+  "respuesta": "Artículos, conceptos y subconceptos.",
+  "cita": "arts. 96.5 y 100.2 Ley 2/2006",
+  "seccion": "10. Estructura del presupuesto: clasificaciones de gastos e ingresos (arts. 92 a 100)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-060",
+  "pregunta": "¿Quién fija las directrices para elaborar el anteproyecto?",
+  "respuesta": "La Junta, a propuesta de la Consejería de Hacienda.",
+  "cita": "art. 101.2 Ley 2/2006",
+  "seccion": "11. Elaboración, aprobación y prórroga de los presupuestos (arts. 101 a 107)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-061",
+  "pregunta": "¿Con qué norma se establece el procedimiento de elaboración?",
+  "respuesta": "Orden del titular de la Consejería de Hacienda.",
+  "cita": "art. 102.1 Ley 2/2006",
+  "seccion": "11. Elaboración, aprobación y prórroga de los presupuestos (arts. 101 a 107)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-062",
+  "pregunta": "¿Quién elabora los estados de gastos e ingresos y el articulado?",
+  "respuesta": "La Consejería de Hacienda.",
+  "cita": "arts. 103-105 Ley 2/2006",
+  "seccion": "11. Elaboración, aprobación y prórroga de los presupuestos (arts. 101 a 107)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-063",
+  "pregunta": "Cita 3 documentos que acompañan al proyecto de presupuestos",
+  "respuesta": "Presupuesto consolidado, memorias de programas, informe económico-financiero, anexos de inversiones, transferencias y personal, memoria de beneficios fiscales.",
+  "cita": "art. 106 Ley 2/2006",
+  "seccion": "11. Elaboración, aprobación y prórroga de los presupuestos (arts. 101 a 107)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-064",
+  "pregunta": "¿Qué ocurre si no hay ley de presupuestos el 1 de enero?",
+  "respuesta": "Prórroga automática de los presupuestos iniciales del año anterior.",
+  "cita": "art. 107.1 Ley 2/2006",
+  "seccion": "11. Elaboración, aprobación y prórroga de los presupuestos (arts. 101 a 107)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-065",
+  "pregunta": "Carácter de los créditos para gastos",
+  "respuesta": "Limitativo; superarlos = nulidad de pleno derecho.",
+  "cita": "art. 108 Ley 2/2006",
+  "seccion": "12. Régimen de los créditos (arts. 108 a 121)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-066",
+  "pregunta": "Nivel de vinculación general",
+  "respuesta": "Concepto económico (o subconcepto), con clasificación orgánica y funcional.",
+  "cita": "art. 109.1 Ley 2/2006",
+  "seccion": "12. Régimen de los créditos (arts. 108 a 121)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-067",
+  "pregunta": "Vinculación de los gastos de personal",
+  "respuesta": "Artículo y programa.",
+  "cita": "art. 109.1 Ley 2/2006",
+  "seccion": "12. Régimen de los créditos (arts. 108 a 121)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-068",
+  "pregunta": "Vinculación de gastos corrientes en bienes y servicios",
+  "respuesta": "Capítulo y programa.",
+  "cita": "art. 109.1 Ley 2/2006",
+  "seccion": "12. Régimen de los créditos (arts. 108 a 121)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-069",
+  "pregunta": "Máximo de ejercicios futuros en gastos plurianuales",
+  "respuesta": "4.",
+  "cita": "art. 111.2 Ley 2/2006",
+  "seccion": "12. Régimen de los créditos (arts. 108 a 121)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-070",
+  "pregunta": "Porcentajes de los gastos plurianuales",
+  "respuesta": "70 %, 60 %, 50 % y 50 %.",
+  "cita": "art. 111.2 Ley 2/2006",
+  "seccion": "12. Régimen de los créditos (arts. 108 a 121)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-071",
+  "pregunta": "¿Quién puede superar los límites de los gastos plurianuales?",
+  "respuesta": "La Junta, a propuesta del Consejero de Hacienda, dando cuenta a las Cortes.",
+  "cita": "art. 113 Ley 2/2006",
+  "seccion": "12. Régimen de los créditos (arts. 108 a 121)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-072",
+  "pregunta": "¿Hasta dónde llega la tramitación anticipada de un contrato?",
+  "respuesta": "Hasta la adjudicación y formalización.",
+  "cita": "art. 117 Ley 2/2006",
+  "seccion": "12. Régimen de los créditos (arts. 108 a 121)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-073",
+  "pregunta": "¿Quién acuerda la no disponibilidad de créditos?",
+  "respuesta": "La Junta, a propuesta de la Consejería de Hacienda.",
+  "cita": "art. 118 Ley 2/2006",
+  "seccion": "12. Régimen de los créditos (arts. 108 a 121)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-074",
+  "pregunta": "¿Qué pasa con los créditos no vinculados a obligaciones reconocidas al cierre?",
+  "respuesta": "Se anulan automáticamente.",
+  "cita": "art. 121 Ley 2/2006",
+  "seccion": "12. Régimen de los créditos (arts. 108 a 121)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-075",
+  "pregunta": "Clases de modificaciones presupuestarias",
+  "respuesta": "Transferencias, generaciones, minoraciones, ampliaciones, créditos extraordinarios y suplementos, incorporaciones.",
+  "cita": "art. 122.1 Ley 2/2006",
+  "seccion": "13. Las modificaciones presupuestarias (arts. 122 a 134)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-076",
+  "pregunta": "Definición de transferencia de crédito",
+  "respuesta": "Traspaso de dotaciones entre créditos presupuestarios.",
+  "cita": "art. 123.1 Ley 2/2006",
+  "seccion": "13. Las modificaciones presupuestarias (arts. 122 a 134)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-077",
+  "pregunta": "¿Qué no pueden hacer nunca las transferencias?",
+  "respuesta": "Afectar a créditos ampliables ni minorar extraordinarios o suplementos.",
+  "cita": "art. 123.1 Ley 2/2006",
+  "seccion": "13. Las modificaciones presupuestarias (arts. 122 a 134)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-078",
+  "pregunta": "¿Quién autoriza las transferencias que minoran operaciones de capital de un programa?",
+  "respuesta": "La Junta.",
+  "cita": "art. 124.1 Ley 2/2006",
+  "seccion": "13. Las modificaciones presupuestarias (arts. 122 a 134)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-079",
+  "pregunta": "¿Requieren informe las transferencias?",
+  "respuesta": "Sí, informe previo de la Intervención.",
+  "cita": "art. 125 Ley 2/2006",
+  "seccion": "13. Las modificaciones presupuestarias (arts. 122 a 134)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-080",
+  "pregunta": "Definición de generación de crédito",
+  "respuesta": "Incremento por ingresos no previstos o superiores a los estimados.",
+  "cita": "art. 126.1 Ley 2/2006",
+  "seccion": "13. Las modificaciones presupuestarias (arts. 122 a 134)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-081",
+  "pregunta": "¿Genera crédito el reintegro de pagos indebidos de ejercicios anteriores?",
+  "respuesta": "Sí (los del mismo ejercicio reponen crédito).",
+  "cita": "arts. 120 y 126.2.e Ley 2/2006",
+  "seccion": "13. Las modificaciones presupuestarias (arts. 122 a 134)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-082",
+  "pregunta": "¿Quién autoriza generaciones, minoraciones y ampliaciones?",
+  "respuesta": "El titular de la Consejería de Hacienda.",
+  "cita": "arts. 127, 128 y 130 Ley 2/2006",
+  "seccion": "13. Las modificaciones presupuestarias (arts. 122 a 134)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-083",
+  "pregunta": "Dos créditos ampliables",
+  "respuesta": "Cuotas de Seguridad Social del personal; obligaciones por sentencia firme (y otros del art. 129.2).",
+  "cita": "art. 129.2 Ley 2/2006",
+  "seccion": "13. Las modificaciones presupuestarias (arts. 122 a 134)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-084",
+  "pregunta": "Crédito extraordinario vs suplemento",
+  "respuesta": "Extraordinario: no hay crédito. Suplemento: es insuficiente y no ampliable.",
+  "cita": "art. 131 Ley 2/2006",
+  "seccion": "13. Las modificaciones presupuestarias (arts. 122 a 134)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-085",
+  "pregunta": "Extraordinarios en organismos: límites",
+  "respuesta": "Consejero de Hacienda hasta el 5 %; Junta hasta el 15 %; más, Cortes.",
+  "cita": "art. 132 Ley 2/2006",
+  "seccion": "13. Las modificaciones presupuestarias (arts. 122 a 134)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-086",
+  "pregunta": "Límite de los anticipos de tesorería",
+  "respuesta": "2 % de los créditos del presupuesto; los concede la Junta.",
+  "cita": "art. 133 Ley 2/2006",
+  "seccion": "13. Las modificaciones presupuestarias (arts. 122 a 134)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-087",
+  "pregunta": "Requisito para incorporar créditos",
+  "respuesta": "Remanente de tesorería positivo; resolución del Consejero de Hacienda.",
+  "cita": "art. 134.1 Ley 2/2006",
+  "seccion": "13. Las modificaciones presupuestarias (arts. 122 a 134)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-088",
+  "pregunta": "Definición de gestión eficiente",
+  "respuesta": "Emplear la cantidad óptima de recursos para obtener los objetivos.",
+  "cita": "art. 141.4 Ley 2/2006",
+  "seccion": "15. Principios de la gestión económico-financiera (arts. 140 a 148)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-089",
+  "pregunta": "Definición de gestión eficaz y económica",
+  "respuesta": "Eficaz: alcanza los objetivos. Económica: recursos adecuados al mínimo coste.",
+  "cita": "art. 141 Ley 2/2006",
+  "seccion": "15. Principios de la gestión económico-financiera (arts. 140 a 148)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-090",
+  "pregunta": "Fases del procedimiento de gasto",
+  "respuesta": "Autorización, compromiso, reconocimiento de la obligación, propuesta de pago, ordenación del pago y pago material.",
+  "cita": "art. 149.1 Ley 2/2006",
+  "seccion": "16. La ejecución del gasto: fases, órganos y documentos contables (arts. 149 a 158)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-091",
+  "pregunta": "¿Existe la fase 'autorización del pago'?",
+  "respuesta": "No.",
+  "cita": "art. 149.1 Ley 2/2006",
+  "seccion": "16. La ejecución del gasto: fases, órganos y documentos contables (arts. 149 a 158)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-092",
+  "pregunta": "¿Genera derechos para terceros la autorización del gasto?",
+  "respuesta": "No.",
+  "cita": "art. 150.2 Ley 2/2006",
+  "seccion": "16. La ejecución del gasto: fases, órganos y documentos contables (arts. 149 a 158)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-093",
+  "pregunta": "Definición de compromiso de gasto",
+  "respuesta": "Acto que determina la realización de un gasto autorizado por importe determinado o determinable; vincula frente a terceros.",
+  "cita": "art. 151 Ley 2/2006",
+  "seccion": "16. La ejecución del gasto: fases, órganos y documentos contables (arts. 149 a 158)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-094",
+  "pregunta": "¿Quién determina los documentos que justifican el reconocimiento de la obligación?",
+  "respuesta": "La Consejería de Hacienda, previo informe de la Intervención General.",
+  "cita": "art. 152.2 Ley 2/2006",
+  "seccion": "16. La ejecución del gasto: fases, órganos y documentos contables (arts. 149 a 158)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-095",
+  "pregunta": "¿Quién autoriza y compromete los gastos de cada Consejería?",
+  "respuesta": "Presidente, Vicepresidentes y Consejeros (salvo los reservados a la Junta).",
+  "cita": "art. 155.1 Ley 2/2006",
+  "seccion": "16. La ejecución del gasto: fases, órganos y documentos contables (arts. 149 a 158)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-096",
+  "pregunta": "Expediente que afecta a varias secciones",
+  "respuesta": "La Junta puede atribuirlo a un solo Consejero.",
+  "cita": "art. 155.3 Ley 2/2006",
+  "seccion": "16. La ejecución del gasto: fases, órganos y documentos contables (arts. 149 a 158)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-097",
+  "pregunta": "¿A favor de habilitaciones se pueden expedir órdenes de pago para...?",
+  "respuesta": "Retribuciones del personal, reposición de caja fija, pagos a justificar y autorización del centro directivo.",
+  "cita": "art. 157.1 Ley 2/2006",
+  "seccion": "16. La ejecución del gasto: fases, órganos y documentos contables (arts. 149 a 158)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-098",
+  "pregunta": "Documento contable para retribuciones fijas y periódicas",
+  "respuesta": "AD (autorización y compromiso).",
+  "cita": "Instrucción de operatoria contable (modelo estatal)",
+  "seccion": "16. La ejecución del gasto: fases, órganos y documentos contables (arts. 149 a 158)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-099",
+  "pregunta": "Definición de anticipo de caja fija",
+  "respuesta": "Provisión de fondos extrapresupuestaria y permanente para gastos periódicos o repetitivos.",
+  "cita": "art. 161.1 Ley 2/2006",
+  "seccion": "17. Pagos: embargos, pagos indebidos, anticipos de caja fija y pagos a justificar (arts. 159 a 163)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-100",
+  "pregunta": "Límite de los anticipos de caja fija",
+  "respuesta": "7 % del capítulo de gastos corrientes en bienes y servicios.",
+  "cita": "art. 161.2 Ley 2/2006",
+  "seccion": "17. Pagos: embargos, pagos indebidos, anticipos de caja fija y pagos a justificar (arts. 159 a 163)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-101",
+  "pregunta": "Plazo para justificar pagos a justificar",
+  "respuesta": "3 meses (6 en el extranjero); ampliable a 6 y 12.",
+  "cita": "art. 163.1 Ley 2/2006",
+  "seccion": "17. Pagos: embargos, pagos indebidos, anticipos de caja fija y pagos a justificar (arts. 159 a 163)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-102",
+  "pregunta": "¿Qué pone de manifiesto la liquidación?",
+  "respuesta": "Estado de ejecución, pendientes de cobro y pago, y resultado presupuestario.",
+  "cita": "art. 165.2 Ley 2/2006",
+  "seccion": "18. Gestión de los ingresos y liquidación del presupuesto (arts. 164 y 165)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-103",
+  "pregunta": "Resultado presupuestario + resultados anteriores =",
+  "respuesta": "Remanente de tesorería.",
+  "cita": "art. 165.3 Ley 2/2006",
+  "seccion": "18. Gestión de los ingresos y liquidación del presupuesto (arts. 164 y 165)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-104",
+  "pregunta": "Fecha de liquidación del presupuesto",
+  "respuesta": "31 de diciembre.",
+  "cita": "art. 165.1 Ley 2/2006",
+  "seccion": "18. Gestión de los ingresos y liquidación del presupuesto (arts. 164 y 165)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-105",
+  "pregunta": "Formas del control interno",
+  "respuesta": "Función interventora, control financiero permanente, auditoría pública y control financiero de subvenciones.",
+  "cita": "art. 244 Ley 2/2006",
+  "seccion": "19. El control de la gestión: la Intervención General (arts. 242 a 270)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-106",
+  "pregunta": "¿Qué procedimiento resuelve las diferencias en la función interventora?",
+  "respuesta": "El contradictorio.",
+  "cita": "art. 246.3 Ley 2/2006",
+  "seccion": "19. El control de la gestión: la Intervención General (arts. 242 a 270)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-107",
+  "pregunta": "¿Cabe 'intervención material de la ordenación del pago'?",
+  "respuesta": "No: la ordenación tiene intervención formal; el pago, material.",
+  "cita": "art. 257.2 Ley 2/2006",
+  "seccion": "19. El control de la gestión: la Intervención General (arts. 242 a 270)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-108",
+  "pregunta": "Si se omite la fiscalización preceptiva…",
+  "respuesta": "No se puede reconocer la obligación ni tramitar el pago hasta subsanar.",
+  "cita": "art. 266.1 Ley 2/2006",
+  "seccion": "19. El control de la gestión: la Intervención General (arts. 242 a 270)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-109",
+  "pregunta": "¿Quién propone el Plan General de Contabilidad Pública de CyL?",
+  "respuesta": "La Intervención General.",
+  "cita": "art. 224.a Ley 2/2006",
+  "seccion": "20. Ideas básicas de contabilidad pública: financiera y presupuestaria (arts. 212 a 236)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-110",
+  "pregunta": "¿Quién aprueba el Plan General de Contabilidad Pública de CyL?",
+  "respuesta": "El titular de la Consejería de Hacienda.",
+  "cita": "art. 223.a Ley 2/2006",
+  "seccion": "20. Ideas básicas de contabilidad pública: financiera y presupuestaria (arts. 212 a 236)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-111",
+  "pregunta": "¿Quién forma la Cuenta General y cuándo la remite?",
+  "respuesta": "La Intervención General, antes del 31 de octubre del año siguiente.",
+  "cita": "art. 233.1 Ley 2/2006",
+  "seccion": "20. Ideas básicas de contabilidad pública: financiera y presupuestaria (arts. 212 a 236)",
+  "nivel": "clave"
+ },
+ {
+  "id": "HAC-112",
+  "pregunta": "¿Quién aprueba la Cuenta General?",
+  "respuesta": "Las Cortes de Castilla y León.",
+  "cita": "art. 234 Ley 2/2006",
+  "seccion": "20. Ideas básicas de contabilidad pública: financiera y presupuestaria (arts. 212 a 236)",
+  "nivel": "basico"
+ },
+ {
+  "id": "HAC-113",
+  "pregunta": "Periodicidad de la publicación en la web del estado de ejecución",
+  "respuesta": "Mensual.",
+  "cita": "art. 236 Ley 2/2006",
+  "seccion": "20. Ideas básicas de contabilidad pública: financiera y presupuestaria (arts. 212 a 236)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HAC-114",
+  "pregunta": "Principios contables públicos",
+  "respuesta": "Gestión continuada, devengo, uniformidad, prudencia, no compensación, importancia relativa.",
+  "cita": "art. 215.1 Ley 2/2006",
+  "seccion": "20. Ideas básicas de contabilidad pública: financiera y presupuestaria (arts. 212 a 236)",
+  "nivel": "basico"
+ }
+]

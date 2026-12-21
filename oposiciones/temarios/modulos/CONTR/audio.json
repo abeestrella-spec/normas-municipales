@@ -1,0 +1,627 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Qué es un contrato público y sus tipos",
+   "temas": {
+    "sacyl-aux": [
+     19
+    ],
+    "sacyl-adm": [
+     21
+    ],
+    "ayto-aux": [
+     18
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy empezamos con contratos públicos. Es un tema que cae en Sacyl y en el Ayuntamiento de Salamanca."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Te confieso que me da miedo. Hay muchos números."
+    },
+    {
+     "p": "A",
+     "t": "Hay números, sí. Pero vamos a ir despacio. La ley es la Ley 9 de 2017, de Contratos del Sector Público. La llamamos LCSP."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y qué es un contrato público, en una frase?"
+    },
+    {
+     "p": "A",
+     "t": "Un contrato oneroso que celebra una entidad del sector público. Oneroso quiere decir que el contratista saca algún beneficio económico, directo o indirecto."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que si alguien regala algo al hospital, no es contrato público."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Primera idea, los principios. El artículo 1 habla de libertad de acceso a las licitaciones, publicidad y transparencia, y no discriminación e igualdad de trato."
+    },
+    {
+     "p": "B",
+     "t": "Libertad, publicidad, igualdad. Me lo apunto."
+    },
+    {
+     "p": "A",
+     "t": "Y ojo con una frase que ya cayó en examen. La ley también regula los efectos, cumplimiento y extinción de los contratos administrativos."
+    },
+    {
+     "p": "B",
+     "t": "Efectos y cumplimiento. Ya está."
+    },
+    {
+     "p": "A",
+     "t": "No, Marcos. Efectos, cumplimiento y extinción. El tribunal quitó la palabra extinción en una opción falsa. Las tres palabras."
+    },
+    {
+     "p": "B",
+     "t": "Uy. Efectos, cumplimiento y extinción. Vale."
+    },
+    {
+     "p": "A",
+     "t": "Ahora lo más preguntado: los tipos de contratos. El artículo 12 nombra cinco. Obras, concesión de obras, concesión de servicios, suministro y servicios."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el arrendamiento? Yo pensaba que también era un tipo."
+    },
+    {
+     "p": "A",
+     "t": "Esa es la trampa de Sacyl 2026. El arrendamiento no es uno de los tipos del artículo 12. El alquiler de un edificio está fuera de la ley. Y el alquiler de muebles es un suministro."
+    },
+    {
+     "p": "B",
+     "t": "Entendido. Vamos uno por uno."
+    },
+    {
+     "p": "A",
+     "t": "Obras. Construir o reparar un inmueble. Un centro de salud nuevo, por ejemplo. El artículo 232 clasifica las obras en cuatro grupos."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuáles?"
+    },
+    {
+     "p": "A",
+     "t": "Primero: primer establecimiento, reforma, restauración, rehabilitación o gran reparación. Segundo: reparación simple. Tercero: conservación y mantenimiento. Cuarto: demolición."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo distingo la reparación simple de la gran reparación?"
+    },
+    {
+     "p": "A",
+     "t": "Si el daño es por accidente y toca la estructura, gran reparación. Si no toca la estructura, reparación simple. Y si el daño viene del uso normal, del paso del tiempo, es conservación."
+    },
+    {
+     "p": "B",
+     "t": "Una tormenta que arranca tejas: reparación simple. Pintar porque está viejo: conservación."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Ahora las concesiones. En la concesión de obras, la empresa construye y cobra explotando la obra. Un aparcamiento, por ejemplo. En la concesión de servicios, gestiona un servicio y cobra a los usuarios, como una piscina municipal."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué tienen en común?"
+    },
+    {
+     "p": "A",
+     "t": "El riesgo operacional. La empresa no tiene asegurado recuperar lo que invierte. Si no viene gente, pierde."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuánto pueden durar?"
+    },
+    {
+     "p": "A",
+     "t": "Cuarenta años la concesión de obras, y la de servicios que incluye obras. Veinticinco la de servicios normal. Diez la de servicios sanitarios."
+    },
+    {
+     "p": "B",
+     "t": "Cuarenta, veinticinco, diez. ¿No eran setenta y cinco?"
+    },
+    {
+     "p": "A",
+     "t": "Setenta y cinco es el máximo de las concesiones sobre bienes de dominio público, de la Ley de Patrimonio. Otro tema. Aquí, cuarenta. Cayó en el Ayuntamiento en 2021."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y el suministro?"
+    },
+    {
+     "p": "A",
+     "t": "Comprar, alquilar o alquilar con opción de compra bienes muebles. La frase exacta: adquisición, arrendamiento financiero, o arrendamiento, con o sin opción de compra, de productos o bienes muebles."
+    },
+    {
+     "p": "B",
+     "t": "Los guantes del hospital que se van pidiendo poco a poco, ¿qué son?"
+    },
+    {
+     "p": "A",
+     "t": "Suministro. Entregas sucesivas, por precio unitario, sin saber la cantidad total. Es pregunta de examen. No digas servicios."
+    },
+    {
+     "p": "B",
+     "t": "¿Y un programa informático?"
+    },
+    {
+     "p": "A",
+     "t": "Si se compra hecho, suministro. Si se encarga a medida, servicios."
+    },
+    {
+     "p": "B",
+     "t": "Y servicios es todo lo que es hacer algo. Limpiar, vigilar, mantener."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. Con un límite: no se puede contratar el ejercicio de autoridad. Una empresa no puede poner multas por el Ayuntamiento."
+    },
+    {
+     "p": "B",
+     "t": "Ahora los números que me asustan."
+    },
+    {
+     "p": "A",
+     "t": "Empecemos por el más preguntado: el contrato menor. Obras de valor estimado inferior a cuarenta mil euros. Suministros y servicios, inferior a quince mil."
+    },
+    {
+     "p": "B",
+     "t": "Hasta quince mil, incluido."
+    },
+    {
+     "p": "A",
+     "t": "No. Inferior. Quince mil exactos ya no es menor. Lo preguntaron así en Sacyl Administrativo en 2026."
+    },
+    {
+     "p": "B",
+     "t": "Inferior. Apuntado. ¿Y cuánto dura?"
+    },
+    {
+     "p": "A",
+     "t": "Un año, sin prórroga. Esta ha salido varias veces. Es de las más probables."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué papeles hacen falta?"
+    },
+    {
+     "p": "A",
+     "t": "Un informe del órgano de contratación que justifique la necesidad y que no se parte el contrato para esquivar los límites. La aprobación del gasto. Y la factura. En obras, además, el presupuesto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el precio? ¿Puede ser aproximado?"
+    },
+    {
+     "p": "A",
+     "t": "Nunca. El artículo 102 dice que los contratos tendrán siempre un precio cierto. Cierto. No definido ni determinado."
+    },
+    {
+     "p": "B",
+     "t": "Precio cierto. ¿Siempre en euros?"
+    },
+    {
+     "p": "A",
+     "t": "Como regla, sí, pero el contrato puede prever que una parte se pague en otra moneda. Podrá preverse. No deberá."
+    },
+    {
+     "p": "B",
+     "t": "Última duda. ¿Se puede contratar de palabra?"
+    },
+    {
+     "p": "A",
+     "t": "No. El sector público no contrata verbalmente, salvo en emergencia. Una riada que tira un puente. Ahí se actúa ya."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuándo nace el contrato?"
+    },
+    {
+     "p": "A",
+     "t": "Con la formalización, cuando se firma el documento. Salvo los menores, que se perfeccionan con la adjudicación."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: cinco tipos en el artículo 12, y el arrendamiento no es uno de ellos. Dos: suministro es comprar o alquilar muebles, con o sin opción de compra, y las entregas sucesivas por precio unitario son suministro. Tres: contrato menor, obras menos de cuarenta mil, suministros y servicios menos de quince mil, un año sin prórroga."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Ya no me asusta tanto."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Adjudicación, ejecución, revisión de precios y órganos de Castilla y León",
+   "temas": {
+    "sacyl-adm": [
+     21
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Segundo episodio de contratos, Marcos. Hoy, cómo se elige al contratista, qué pasa durante el contrato, cómo termina y la revisión de precios. Es el tema 21 de Sacyl Administrativo."
+    },
+    {
+     "p": "B",
+     "t": "Empieza por cómo se elige. ¿Se elige al más barato?"
+    },
+    {
+     "p": "A",
+     "t": "No siempre. La regla es la mejor relación calidad-precio, con varios criterios. Precio, pero también calidad, plazo, criterios sociales o ambientales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué procedimientos hay?"
+    },
+    {
+     "p": "A",
+     "t": "Los ordinarios son dos: abierto y restringido. En el abierto, cualquier empresa puede presentar oferta. En el restringido, solo las que la Administración selecciona por su solvencia, como mínimo cinco."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en alguno se negocia?"
+    },
+    {
+     "p": "A",
+     "t": "En el abierto y el restringido, no. Se negocia en la licitación con negociación y en el negociado sin publicidad, que son excepcionales. También existen el diálogo competitivo y la asociación para la innovación."
+    },
+    {
+     "p": "B",
+     "t": "He oído hablar del simplificado."
+    },
+    {
+     "p": "A",
+     "t": "Es un abierto más rápido. Para obras de hasta dos millones de euros, y suministros y servicios por debajo de ciento cuarenta mil. Y hay uno todavía más corto, el sumario: obras de menos de ochenta mil, y suministros y servicios de menos de sesenta mil."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién abre los sobres?"
+    },
+    {
+     "p": "A",
+     "t": "La mesa de contratación. Califica la documentación, valora las ofertas y propone la adjudicación. Pero no adjudica. Adjudica el órgano de contratación."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el que gana firma enseguida?"
+    },
+    {
+     "p": "A",
+     "t": "Primero se le pide que presente documentación y la garantía definitiva, en diez días hábiles. La garantía definitiva es el cinco por ciento del precio ofertado, sin IVA."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si no la presenta?"
+    },
+    {
+     "p": "A",
+     "t": "Se entiende que retira su oferta, paga una penalidad del tres por ciento del presupuesto base y se pasa al siguiente."
+    },
+    {
+     "p": "B",
+     "t": "¿Y después se firma?"
+    },
+    {
+     "p": "A",
+     "t": "Si el contrato admite recurso especial, hay que esperar quince días hábiles desde la notificación de la adjudicación. Y luego se formaliza."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Ahora la ejecución. ¿Qué poderes tiene la Administración?"
+    },
+    {
+     "p": "A",
+     "t": "Las prerrogativas del artículo 190. Interpretar el contrato, resolver dudas, modificarlo por interés público, declarar la responsabilidad del contratista, suspenderlo y resolverlo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el contratista se retrasa?"
+    },
+    {
+     "p": "A",
+     "t": "Se le puede resolver el contrato o poner penalidades diarias: cero coma sesenta euros por cada mil euros de precio. Y no hace falta avisarle antes: la mora no necesita intimación."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si quien se retrasa es la Administración pagando?"
+    },
+    {
+     "p": "A",
+     "t": "Tiene treinta días para pagar. Si se retrasa más de cuatro meses, el contratista puede suspender. Más de seis meses, puede resolver."
+    },
+    {
+     "p": "B",
+     "t": "Cuatro suspender, seis resolver. ¿Y modificar el contrato?"
+    },
+    {
+     "p": "A",
+     "t": "Si la modificación está prevista en el pliego, hasta el veinte por ciento del precio inicial. Si no está prevista, hasta el cincuenta por ciento, y solo en casos tasados."
+    },
+    {
+     "p": "B",
+     "t": "Entonces la Administración puede imponer una modificación del cuarenta por ciento."
+    },
+    {
+     "p": "A",
+     "t": "Puede acordarla, pero no es obligatoria para el contratista. Solo le obliga hasta el veinte por ciento. Por encima, necesita su conformidad por escrito; si no la da, se resuelve."
+    },
+    {
+     "p": "B",
+     "t": "Ah, vale. Ahora la extinción."
+    },
+    {
+     "p": "A",
+     "t": "Los contratos se extinguen por cumplimiento o por resolución. Cumplimiento: se hace toda la prestación y la Administración la recibe en el mes siguiente. Resolución: por muerte del contratista, concurso, mutuo acuerdo, demora, incumplimiento..."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el contratista incumple por su culpa?"
+    },
+    {
+     "p": "A",
+     "t": "Pierde la garantía y paga además los daños que la superen."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con la revisión de precios. Me dijiste que es la pregunta favorita."
+    },
+    {
+     "p": "A",
+     "t": "Lo es. Ha salido en 2023 y en 2026. La revisión sirve para actualizar el precio cuando suben o bajan los costes. Pero solo con una fórmula fijada en el pliego, nunca con el IPC."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuándo se puede revisar?"
+    },
+    {
+     "p": "A",
+     "t": "Cuando se ha ejecutado al menos el veinte por ciento del contrato y ha pasado un año desde su formalización."
+    },
+    {
+     "p": "B",
+     "t": "Un año desde la adjudicación, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Desde la formalización. Esa es justo la trampa. Las opciones mezclan veinte o veinticinco por ciento, uno o dos años, adjudicación o formalización. La buena: veinte por ciento, un año, formalización."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué no se revisa nunca?"
+    },
+    {
+     "p": "A",
+     "t": "Las amortizaciones, los costes financieros, los gastos generales y el beneficio industrial."
+    },
+    {
+     "p": "B",
+     "t": "Por último, ¿quién contrata en la Junta de Castilla y León?"
+    },
+    {
+     "p": "A",
+     "t": "Los Consejeros. Lo dice el artículo 78 de la Ley 3 de 2001. La Junta solo autoriza algunos contratos y decide el órgano cuando afectan a varias Consejerías."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en Sacyl?"
+    },
+    {
+     "p": "A",
+     "t": "La Gerencia Regional de Salud es un organismo autónomo. En los organismos autónomos contrata su Presidente. Y un decreto de 2018 reparte parte de esas competencias entre otros órganos, pero el Presidente se reserva, por ejemplo, los acuerdos marco y las concesiones de obras."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la mesa de la Junta?"
+    },
+    {
+     "p": "A",
+     "t": "Presidente, al menos tres vocales y un secretario. Entre los vocales, siempre un letrado de los Servicios Jurídicos y un interventor."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: los procedimientos ordinarios son abierto y restringido, y la mesa propone pero adjudica el órgano de contratación. Dos: modificación prevista hasta el veinte por ciento, no prevista hasta el cincuenta, y obligatoria para el contratista solo hasta el veinte. Tres: revisión de precios tras el veinte por ciento ejecutado y un año desde la formalización."
+    },
+    {
+     "p": "B",
+     "t": "Me quedo con lo de la formalización. Gracias, Lucía."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "Los contratos en el Ayuntamiento",
+   "temas": {
+    "ayto-aux": [
+     18
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tercer episodio de contratos, Marcos. Este es solo para el Ayuntamiento de Salamanca: los contratos en la esfera local. Tema 18."
+    },
+    {
+     "p": "B",
+     "t": "¿Cambia mucho respecto a lo que ya vimos?"
+    },
+    {
+     "p": "A",
+     "t": "La ley es la misma. Pero tiene dos disposiciones adicionales para los ayuntamientos: la segunda, sobre quién decide, y la tercera, con normas especiales."
+    },
+    {
+     "p": "B",
+     "t": "Empecemos por quién decide. Supongo que el Alcalde."
+    },
+    {
+     "p": "A",
+     "t": "Depende del importe. El Alcalde es órgano de contratación cuando el valor estimado no supera el diez por ciento de los recursos ordinarios del presupuesto, ni seis millones de euros. Y en los plurianuales, si no duran más de cuatro años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si se pasa?"
+    },
+    {
+     "p": "A",
+     "t": "Entonces el Pleno. El Pleno también aprueba los pliegos de cláusulas administrativas generales."
+    },
+    {
+     "p": "B",
+     "t": "Diez por ciento y seis millones. ¿Y en las grandes ciudades?"
+    },
+    {
+     "p": "A",
+     "t": "En los municipios de gran población, los del Título Diez de la Ley de Bases, el órgano de contratación es la Junta de Gobierno Local, cualquiera que sea el importe."
+    },
+    {
+     "p": "B",
+     "t": "¿Salamanca es gran población?"
+    },
+    {
+     "p": "A",
+     "t": "Buena pregunta. Salamanca no llega a doscientos cincuenta mil habitantes, así que solo lo sería si lo hubieran acordado las Cortes de Castilla y León. No lo hemos podido comprobar en el BOE, así que en el examen fíjate en lo que te pregunten: régimen común, Alcalde y Pleno; gran población, Junta de Gobierno."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y para alquilar o comprar un local?"
+    },
+    {
+     "p": "A",
+     "t": "Para contratos privados y patrimoniales el límite del Alcalde es el diez por ciento de los recursos ordinarios y tres millones de euros. Ojo, tres, no seis. Y los bienes de valor histórico o artístico van siempre al Pleno."
+    },
+    {
+     "p": "B",
+     "t": "Seis para contratos administrativos y tres para patrimoniales. Ahora la mesa de contratación."
+    },
+    {
+     "p": "A",
+     "t": "En un ayuntamiento la preside un concejal o un funcionario. Son vocales obligatorios el Secretario y el Interventor. Y el total de vocales no puede ser inferior a tres."
+    },
+    {
+     "p": "B",
+     "t": "¿Y pueden estar los concejales?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, pero no más de un tercio del total de miembros. Y el secretario de la mesa es un funcionario."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el personal de confianza del Alcalde, los eventuales?"
+    },
+    {
+     "p": "A",
+     "t": "Nunca. Ni formar parte de la mesa ni valorar ofertas. Los interinos, solo si no hay funcionarios de carrera preparados y se justifica."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es una Junta de Contratación?"
+    },
+    {
+     "p": "A",
+     "t": "Un órgano que puede crear el Pleno para contratos pequeños y repetidos: reparación simple, conservación, consumibles. Cuando actúa, no hay mesa. Y en ella están siempre el Secretario y el Interventor."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién hace los informes jurídicos en un ayuntamiento?"
+    },
+    {
+     "p": "A",
+     "t": "El Secretario. Su informe es obligatorio para aprobar expedientes, modificar contratos, revisar precios, prorrogar, interpretar y resolver. En gran población, la asesoría jurídica."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la fiscalización del gasto?"
+    },
+    {
+     "p": "A",
+     "t": "El Interventor. Y en municipios de menos de cinco mil habitantes, la aprobación del gasto puede sustituirse por un certificado de existencia de crédito del secretario-interventor."
+    },
+    {
+     "p": "B",
+     "t": "Me queda lo de clases de contratos administrativos, que también está en el epígrafe."
+    },
+    {
+     "p": "A",
+     "t": "Recuerda dos clasificaciones. Por su régimen: administrativos típicos, que son los cinco del artículo 12; administrativos especiales, ligados al giro o tráfico de la Administración; y privados. Y por su importe: menores, no armonizados y sujetos a regulación armonizada."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo se rigen los administrativos? Eso salió, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Salió en 2021. Por la LCSP y sus disposiciones de desarrollo. Supletoriamente, el resto del derecho administrativo. Y en su defecto, el derecho privado."
+    },
+    {
+     "p": "B",
+     "t": "Primero administrativo, luego privado."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. Y otra pregunta de 2021: el expediente de contratación se inicia siempre de oficio, por acto motivado. Verdadero. Una empresa no puede iniciar un expediente."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo gestiona el Ayuntamiento un servicio que no presta él mismo?"
+    },
+    {
+     "p": "A",
+     "t": "Por gestión indirecta, con los contratos de la ley. Normalmente la concesión de servicios. Por ejemplo, el autobús urbano o la piscina."
+    },
+    {
+     "p": "B",
+     "t": "Con riesgo operacional para la empresa."
+    },
+    {
+     "p": "B",
+     "t": "Una duda práctica. Si el Ayuntamiento quiere licitar en noviembre una obra que empieza en enero, ¿puede?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. La disposición adicional tercera permite la tramitación anticipada de contratos que empiezan el ejercicio siguiente, o que dependen de un préstamo o una subvención. La adjudicación queda sometida a una condición suspensiva: que el dinero llegue de verdad."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién revisa los proyectos de obra en un pueblo pequeño sin arquitecto?"
+    },
+    {
+     "p": "A",
+     "t": "La supervisión la hacen las oficinas del propio Ayuntamiento y, si no las tiene, las de la Diputación provincial. Y los municipios de menos de cinco mil habitantes pueden usar centrales de contratación o encargar la gestión a la Diputación."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el Ayuntamiento compra un edificio? ¿Tiene que pagarlo todo de golpe?"
+    },
+    {
+     "p": "A",
+     "t": "No necesariamente. En la adquisición de inmuebles el pago se puede aplazar hasta cuatro años. Es una excepción a la prohibición general del pago aplazado."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien, Marcos. Y recuerda la penalización del Ayuntamiento: cada fallo resta un tercio. Si dudas entre muchas, en blanco."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: el Alcalde contrata hasta el diez por ciento de los recursos ordinarios y seis millones; por encima, el Pleno; en gran población, la Junta de Gobierno. Dos: en la mesa local están siempre el Secretario y el Interventor, al menos tres vocales, concejales como mucho un tercio y nunca eventuales. Tres: los contratos administrativos se rigen por la ley y su desarrollo, luego derecho administrativo y, en su defecto, derecho privado."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Este tema ya lo tengo ordenado."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,866 @@
+[
+ {
+  "id": "TREBEP-001",
+  "pregunta": "¿Qué norma es el TREBEP?",
+  "respuesta": "Real Decreto Legislativo 5/2015, de 30 de octubre (texto refundido del Estatuto Básico del Empleado Público).",
+  "cita": "RDLeg 5/2015",
+  "seccion": "1. El empleo público: qué normas hay y cómo encajan",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-002",
+  "pregunta": "¿Qué ley desarrolla el TREBEP en Castilla y León?",
+  "respuesta": "Ley 7/2005, de 24 de mayo, de la Función Pública de Castilla y León.",
+  "cita": "Ley 7/2005",
+  "seccion": "1. El empleo público: qué normas hay y cómo encajan",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-003",
+  "pregunta": "¿Qué naturaleza tiene el TREBEP: ley orgánica, decreto-ley o decreto legislativo?",
+  "respuesta": "Real Decreto Legislativo (texto refundido).",
+  "cita": "RDLeg 5/2015",
+  "seccion": "1. El empleo público: qué normas hay y cómo encajan",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-004",
+  "pregunta": "Objetividad, profesionalidad e imparcialidad garantizadas con la inamovilidad: ¿qué son?",
+  "respuesta": "Fundamentos de actuación.",
+  "cita": "art. 1.3 TREBEP",
+  "seccion": "2. Objeto y ámbito de aplicación del TREBEP (arts. 1 a 7)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-005",
+  "pregunta": "¿Qué puede dictarse para el personal investigador?",
+  "respuesta": "Normas singulares para adecuar el Estatuto a sus peculiaridades.",
+  "cita": "art. 2.2 TREBEP",
+  "seccion": "2. Objeto y ámbito de aplicación del TREBEP (arts. 1 a 7)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-006",
+  "pregunta": "¿Incluye 'funcionario de carrera' al personal estatutario de los Servicios de Salud?",
+  "respuesta": "Sí, cada vez que el TREBEP se refiere a él.",
+  "cita": "art. 2.4 TREBEP",
+  "seccion": "2. Objeto y ámbito de aplicación del TREBEP (arts. 1 a 7)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-007",
+  "pregunta": "¿En qué artículo está el personal de Correos?",
+  "respuesta": "En el art. 5 (no en el 4).",
+  "cita": "art. 5 TREBEP",
+  "seccion": "2. Objeto y ámbito de aplicación del TREBEP (arts. 1 a 7)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-008",
+  "pregunta": "Clases de empleados públicos (art. 8)",
+  "respuesta": "Funcionarios de carrera, interinos, personal laboral (fijo, indefinido o temporal) y eventual.",
+  "cita": "art. 8.2 TREBEP",
+  "seccion": "3. Clases de personal (arts. 8 a 13)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-009",
+  "pregunta": "¿Es el personal directivo una clase del art. 8?",
+  "respuesta": "No; es una figura del art. 13.",
+  "cita": "art. 13 TREBEP",
+  "seccion": "3. Clases de personal (arts. 8 a 13)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-010",
+  "pregunta": "Duración máxima del interino en plaza vacante",
+  "respuesta": "3 años.",
+  "cita": "art. 10.1.a TREBEP",
+  "seccion": "3. Clases de personal (arts. 8 a 13)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-011",
+  "pregunta": "Duración del interino por exceso o acumulación de tareas",
+  "respuesta": "9 meses en un periodo de 18.",
+  "cita": "art. 10.1.d TREBEP",
+  "seccion": "3. Clases de personal (arts. 8 a 13)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-012",
+  "pregunta": "Duración del interino por programas temporales",
+  "respuesta": "3 años, ampliable 12 meses por ley de función pública.",
+  "cita": "art. 10.1.c TREBEP",
+  "seccion": "3. Clases de personal (arts. 8 a 13)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-013",
+  "pregunta": "¿Qué funciones solo pueden ejercer funcionarios?",
+  "respuesta": "Las que impliquen potestades públicas o salvaguardia de intereses generales.",
+  "cita": "art. 9.2 TREBEP",
+  "seccion": "3. Clases de personal (arts. 8 a 13)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-014",
+  "pregunta": "Personal eventual: funciones y cese",
+  "respuesta": "Confianza o asesoramiento especial; cese libre y automático con la autoridad que asesora.",
+  "cita": "art. 12 TREBEP",
+  "seccion": "3. Clases de personal (arts. 8 a 13)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-015",
+  "pregunta": "¿Es mérito haber sido personal eventual?",
+  "respuesta": "No, ni para acceso ni para promoción interna.",
+  "cita": "art. 12.4 TREBEP",
+  "seccion": "3. Clases de personal (arts. 8 a 13)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-016",
+  "pregunta": "Derechos individuales ejercidos colectivamente",
+  "respuesta": "Libertad sindical, negociación colectiva, huelga, conflictos colectivos y reunión.",
+  "cita": "art. 15 TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-017",
+  "pregunta": "Carrera horizontal",
+  "respuesta": "Progresar de grado, categoría o escalón sin cambiar de puesto.",
+  "cita": "art. 16.3.a TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-018",
+  "pregunta": "Promoción interna vertical",
+  "respuesta": "Ascender de un cuerpo de un subgrupo a otro superior.",
+  "cita": "art. 16.3.c TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-019",
+  "pregunta": "Antigüedad mínima para la promoción interna",
+  "respuesta": "2 años de servicio activo en el subgrupo inferior.",
+  "cita": "art. 18.2 TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-020",
+  "pregunta": "¿Qué mide la evaluación del desempeño?",
+  "respuesta": "La conducta profesional y el rendimiento o logro de resultados.",
+  "cita": "art. 20.1 TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-021",
+  "pregunta": "Retribuciones básicas en el TREBEP",
+  "respuesta": "Sueldo del subgrupo y trienios.",
+  "cita": "art. 23 TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-022",
+  "pregunta": "Pagas extraordinarias en la Ley 7/2005",
+  "respuesta": "Son retribuciones básicas.",
+  "cita": "art. 76.2 Ley 7/2005 CyL",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-023",
+  "pregunta": "¿Se negocia la regulación concreta de los procedimientos de acceso?",
+  "respuesta": "No, está excluida de la negociación obligatoria.",
+  "cita": "art. 37.2.e TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-024",
+  "pregunta": "Vacaciones de los funcionarios",
+  "respuesta": "22 días hábiles por año natural.",
+  "cita": "art. 50 TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-025",
+  "pregunta": "Días de asuntos particulares",
+  "respuesta": "6 al año.",
+  "cita": "art. 48.k TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-026",
+  "pregunta": "Permiso por matrimonio o pareja de hecho",
+  "respuesta": "15 días.",
+  "cita": "art. 48.l TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-027",
+  "pregunta": "Permiso por fallecimiento de familiar de primer grado de consanguinidad",
+  "respuesta": "10 días hábiles.",
+  "cita": "art. 48.a bis TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-028",
+  "pregunta": "Permiso de lactancia: hasta qué edad",
+  "respuesta": "Hijo menor de 12 meses.",
+  "cita": "art. 48.f TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-029",
+  "pregunta": "Permiso por nacimiento (vigente desde 26-11-2026)",
+  "respuesta": "20 semanas por progenitor (34 monoparental): 6 obligatorias, 11 hasta 12 meses, 3 hasta 8 años.",
+  "cita": "art. 49.a TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-030",
+  "pregunta": "Permiso parental",
+  "respuesta": "Hasta 8 semanas, no retribuido, hasta que el menor cumpla 8 años.",
+  "cita": "art. 49.c TREBEP",
+  "seccion": "4. Derechos de los empleados públicos (arts. 14 a 51)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-031",
+  "pregunta": "¿Son 'parcialidad' o 'necesidades corporativas' principios del Código de Conducta?",
+  "respuesta": "No.",
+  "cita": "art. 52 TREBEP",
+  "seccion": "5. Deberes y Código de Conducta (arts. 52 a 54)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-032",
+  "pregunta": "Tres principios del art. 52",
+  "respuesta": "Objetividad, integridad, neutralidad (y responsabilidad, imparcialidad, confidencialidad, ejemplaridad, austeridad...).",
+  "cita": "art. 52 TREBEP",
+  "seccion": "5. Deberes y Código de Conducta (arts. 52 a 54)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-033",
+  "pregunta": "¿Debe obedecer el empleado cualquier orden?",
+  "respuesta": "Sí, salvo que constituya infracción manifiesta del ordenamiento.",
+  "cita": "art. 54.3 TREBEP",
+  "seccion": "5. Deberes y Código de Conducta (arts. 52 a 54)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-034",
+  "pregunta": "¿Puede aceptar regalos?",
+  "respuesta": "Solo los de usos habituales, sociales y de cortesía.",
+  "cita": "art. 54.6 TREBEP",
+  "seccion": "5. Deberes y Código de Conducta (arts. 52 a 54)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-035",
+  "pregunta": "Edad mínima de acceso según el TREBEP",
+  "respuesta": "16 años.",
+  "cita": "art. 56.1.c TREBEP",
+  "seccion": "6. Acceso al empleo público y adquisición de la condición de funcionario (arts. 55 a 62)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-036",
+  "pregunta": "¿Quién puede eximir del requisito de nacionalidad para ser funcionario?",
+  "respuesta": "Solo una ley de las Cortes Generales o de los parlamentos autonómicos.",
+  "cita": "art. 57.5 TREBEP",
+  "seccion": "6. Acceso al empleo público y adquisición de la condición de funcionario (arts. 55 a 62)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-037",
+  "pregunta": "Reserva para personas con discapacidad",
+  "respuesta": "No menos del 7 %, con al menos un 2 % para discapacidad intelectual.",
+  "cita": "art. 59.1 TREBEP",
+  "seccion": "6. Acceso al empleo público y adquisición de la condición de funcionario (arts. 55 a 62)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-038",
+  "pregunta": "¿Quién no puede formar parte de los tribunales?",
+  "respuesta": "Personal de elección o designación política, interinos y eventuales.",
+  "cita": "art. 60.2 TREBEP",
+  "seccion": "6. Acceso al empleo público y adquisición de la condición de funcionario (arts. 55 a 62)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-039",
+  "pregunta": "¿A título de qué se pertenece a un tribunal?",
+  "respuesta": "A título individual.",
+  "cita": "art. 60.3 TREBEP",
+  "seccion": "6. Acceso al empleo público y adquisición de la condición de funcionario (arts. 55 a 62)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-040",
+  "pregunta": "Sistemas selectivos de funcionarios de carrera",
+  "respuesta": "Oposición y concurso-oposición; el concurso solo excepcionalmente por ley.",
+  "cita": "art. 61.6 TREBEP",
+  "seccion": "6. Acceso al empleo público y adquisición de la condición de funcionario (arts. 55 a 62)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-041",
+  "pregunta": "Pasos para adquirir la condición de funcionario",
+  "respuesta": "Superar el proceso, nombramiento publicado, acatamiento de la Constitución y toma de posesión.",
+  "cita": "art. 62.1 TREBEP",
+  "seccion": "6. Acceso al empleo público y adquisición de la condición de funcionario (arts. 55 a 62)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-042",
+  "pregunta": "Causas de pérdida de la condición de funcionario",
+  "respuesta": "Renuncia, pérdida de nacionalidad, jubilación total, separación firme e inhabilitación firme.",
+  "cita": "art. 63 TREBEP",
+  "seccion": "7. Pérdida de la condición de funcionario (arts. 63 a 68)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-043",
+  "pregunta": "¿Cuándo no se acepta la renuncia?",
+  "respuesta": "Con expediente disciplinario abierto o auto de procesamiento o apertura de juicio oral por delito.",
+  "cita": "art. 64.2 TREBEP",
+  "seccion": "7. Pérdida de la condición de funcionario (arts. 63 a 68)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-044",
+  "pregunta": "Edad de jubilación forzosa",
+  "respuesta": "65 años (prolongable hasta 70).",
+  "cita": "art. 67.3 TREBEP",
+  "seccion": "7. Pérdida de la condición de funcionario (arts. 63 a 68)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-045",
+  "pregunta": "Rehabilitación tras inhabilitación: ¿obligatoria?",
+  "respuesta": "No: potestativa y con silencio desestimatorio.",
+  "cita": "art. 68.2 TREBEP",
+  "seccion": "7. Pérdida de la condición de funcionario (arts. 63 a 68)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-046",
+  "pregunta": "Oferta de empleo público: plazo de ejecución",
+  "respuesta": "3 años improrrogables.",
+  "cita": "art. 70.1 TREBEP",
+  "seccion": "8. Ordenación de la actividad profesional (arts. 69 a 84)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-047",
+  "pregunta": "Oferta de empleo público: plazas adicionales",
+  "respuesta": "Hasta un 10 % adicional.",
+  "cita": "art. 70.1 TREBEP",
+  "seccion": "8. Ordenación de la actividad profesional (arts. 69 a 84)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-048",
+  "pregunta": "¿Cómo se crean los cuerpos y escalas?",
+  "respuesta": "Por ley de las Cortes Generales o de los parlamentos autonómicos.",
+  "cita": "art. 75.2 TREBEP",
+  "seccion": "8. Ordenación de la actividad profesional (arts. 69 a 84)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-049",
+  "pregunta": "Subgrupo de un Auxiliar Administrativo",
+  "respuesta": "C2 (antiguo grupo D).",
+  "cita": "art. 76 y DT 3.ª TREBEP",
+  "seccion": "8. Ordenación de la actividad profesional (arts. 69 a 84)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-050",
+  "pregunta": "Procedimiento normal de provisión",
+  "respuesta": "Concurso.",
+  "cita": "art. 78.2 TREBEP",
+  "seccion": "8. Ordenación de la actividad profesional (arts. 69 a 84)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-051",
+  "pregunta": "Traslado por violencia de género: carácter",
+  "respuesta": "Traslado forzoso; sin que sea vacante de necesaria cobertura.",
+  "cita": "art. 82 TREBEP",
+  "seccion": "8. Ordenación de la actividad profesional (arts. 69 a 84)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-052",
+  "pregunta": "Situaciones administrativas del TREBEP",
+  "respuesta": "Servicio activo, servicios especiales, servicio en otras Administraciones, excedencia y suspensión.",
+  "cita": "art. 85.1 TREBEP",
+  "seccion": "9. Situaciones administrativas de los funcionarios de carrera (arts. 85 a 92)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-053",
+  "pregunta": "¿Qué cobra el funcionario en servicios especiales?",
+  "respuesta": "Las retribuciones del cargo y los trienios.",
+  "cita": "art. 87.2 TREBEP",
+  "seccion": "9. Situaciones administrativas de los funcionarios de carrera (arts. 85 a 92)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-054",
+  "pregunta": "Excedencia voluntaria por interés particular: requisito",
+  "respuesta": "5 años de servicios efectivos inmediatamente anteriores.",
+  "cita": "art. 89.2 TREBEP",
+  "seccion": "9. Situaciones administrativas de los funcionarios de carrera (arts. 85 a 92)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-055",
+  "pregunta": "Excedencia por cuidado de hijo: duración y reserva",
+  "respuesta": "Hasta 3 años; reserva del puesto 2 años.",
+  "cita": "art. 89.4 TREBEP",
+  "seccion": "9. Situaciones administrativas de los funcionarios de carrera (arts. 85 a 92)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-056",
+  "pregunta": "Excedencia por violencia de género: retribuciones y reserva",
+  "respuesta": "2 meses íntegros; reserva 6 meses prorrogables hasta 18.",
+  "cita": "art. 89.5 TREBEP",
+  "seccion": "9. Situaciones administrativas de los funcionarios de carrera (arts. 85 a 92)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-057",
+  "pregunta": "Suspensión firme: duración máxima",
+  "respuesta": "6 años.",
+  "cita": "art. 90.1 TREBEP",
+  "seccion": "9. Situaciones administrativas de los funcionarios de carrera (arts. 85 a 92)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-058",
+  "pregunta": "Prescripción de faltas en el TREBEP",
+  "respuesta": "Muy graves 3 años, graves 2 años, leves 6 meses.",
+  "cita": "art. 97 TREBEP",
+  "seccion": "10. Régimen disciplinario (arts. 93 a 98)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-059",
+  "pregunta": "Prescripción de sanciones en el TREBEP",
+  "respuesta": "Muy graves 3 años, graves 2 años, leves 1 año.",
+  "cita": "art. 97 TREBEP",
+  "seccion": "10. Régimen disciplinario (arts. 93 a 98)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-060",
+  "pregunta": "¿Es falta muy grave no atender los servicios esenciales en huelga?",
+  "respuesta": "Sí.",
+  "cita": "art. 95.2.m TREBEP",
+  "seccion": "10. Régimen disciplinario (arts. 93 a 98)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-061",
+  "pregunta": "Duración máxima de la suspensión provisional",
+  "respuesta": "6 meses, salvo paralización imputable al interesado.",
+  "cita": "art. 98.3 TREBEP",
+  "seccion": "10. Régimen disciplinario (arts. 93 a 98)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-062",
+  "pregunta": "Principios de la potestad disciplinaria",
+  "respuesta": "Legalidad y tipicidad, irretroactividad, proporcionalidad, culpabilidad y presunción de inocencia.",
+  "cita": "art. 94.2 TREBEP",
+  "seccion": "10. Régimen disciplinario (arts. 93 a 98)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-063",
+  "pregunta": "Órganos superiores de función pública en CyL",
+  "respuesta": "Junta, Consejero de Función Pública, Consejero de Hacienda, Consejo de la Función Pública y Comisión Regional.",
+  "cita": "art. 5 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-064",
+  "pregunta": "¿Es órgano superior el Director General de la Función Pública?",
+  "respuesta": "No.",
+  "cita": "art. 5 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-065",
+  "pregunta": "¿Quién aprueba los servicios mínimos en huelgas que afectan a toda la Administración autonómica?",
+  "respuesta": "La Junta.",
+  "cita": "art. 6.2.t Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-066",
+  "pregunta": "¿Quién elabora los proyectos de normas de función pública?",
+  "respuesta": "El Consejero competente en Función Pública.",
+  "cita": "art. 7 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-067",
+  "pregunta": "Representantes del personal en el Consejo de la Función Pública",
+  "respuesta": "12, designados por los sindicatos.",
+  "cita": "art. 11 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-068",
+  "pregunta": "Definición de plantilla en la Ley 7/2005",
+  "respuesta": "Instrumento de coordinación entre la estructura de la función pública y las decisiones presupuestarias.",
+  "cita": "art. 22 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-069",
+  "pregunta": "¿Quién facilita los datos al Registro General de Personal?",
+  "respuesta": "Cada Consejería.",
+  "cita": "art. 26.2 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-070",
+  "pregunta": "Cuerpos de Administración General en CyL",
+  "respuesta": "Superior, de Gestión, Administrativo y Auxiliar.",
+  "cita": "art. 31 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-071",
+  "pregunta": "¿Cómo se crean especialidades en CyL?",
+  "respuesta": "Por decreto de la Junta (los cuerpos y escalas, por ley de las Cortes de CyL).",
+  "cita": "art. 35 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-072",
+  "pregunta": "Edad mínima de acceso en la Ley 7/2005",
+  "respuesta": "18 años (el TREBEP básico dice 16).",
+  "cita": "art. 46 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-073",
+  "pregunta": "Plazo de solicitudes en concurso y libre designación",
+  "respuesta": "No inferior a 15 días hábiles.",
+  "cita": "arts. 50 y 51 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-074",
+  "pregunta": "¿Qué informe exige la libre designación en CyL?",
+  "respuesta": "Informe previo del titular del órgano superior inmediato.",
+  "cita": "art. 51 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-075",
+  "pregunta": "Vacaciones adicionales por antigüedad en CyL",
+  "respuesta": "1 día a los 15 años y otro a los 20, 25 y 30.",
+  "cita": "art. 58 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-076",
+  "pregunta": "Licencia por asuntos propios",
+  "respuesta": "3 meses cada 2 años, sin retribución.",
+  "cita": "art. 62 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-077",
+  "pregunta": "Carrera horizontal en CyL",
+  "respuesta": "4 categorías, con 5 años mínimos de permanencia en cada una.",
+  "cita": "art. 66 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-078",
+  "pregunta": "¿Consolida grado el interino?",
+  "respuesta": "No.",
+  "cita": "art. 78 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-079",
+  "pregunta": "Falta leve típica de la Ley 7/2005",
+  "respuesta": "Una falta de asistencia injustificada de un día.",
+  "cita": "art. 83 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-080",
+  "pregunta": "Expectativa de destino: retribuciones y duración",
+  "respuesta": "Básicas, complemento de destino del grado y 50 % del específico; máximo 1 año.",
+  "cita": "art. 94 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-081",
+  "pregunta": "Composición máxima de cada parte en las Mesas de negociación",
+  "respuesta": "12 miembros.",
+  "cita": "art. 103 Ley 7/2005 CyL",
+  "seccion": "11. La Ley 7/2005, de la Función Pública de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-082",
+  "pregunta": "¿Quiénes no pueden sindicarse según la LOLS?",
+  "respuesta": "Fuerzas Armadas e institutos armados de carácter militar.",
+  "cita": "art. 1.3 LO 11/1985",
+  "seccion": "12. El derecho de sindicación y el derecho de huelga",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-083",
+  "pregunta": "¿Pueden afiliarse a sindicatos jueces y fiscales en activo?",
+  "respuesta": "No.",
+  "cita": "art. 1.4 LO 11/1985; art. 127 CE",
+  "seccion": "12. El derecho de sindicación y el derecho de huelga",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-084",
+  "pregunta": "¿Cuándo adquiere personalidad un sindicato?",
+  "respuesta": "Al depositar sus estatutos en la oficina pública.",
+  "cita": "art. 4 LO 11/1985",
+  "seccion": "12. El derecho de sindicación y el derecho de huelga",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-085",
+  "pregunta": "Sindicato más representativo estatal",
+  "respuesta": "10 % o más de delegados y representantes.",
+  "cita": "art. 6 LO 11/1985",
+  "seccion": "12. El derecho de sindicación y el derecho de huelga",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-086",
+  "pregunta": "Sindicato más representativo autonómico",
+  "respuesta": "15 % con un mínimo de 1.500 representantes, no federado a uno estatal.",
+  "cita": "art. 7 LO 11/1985",
+  "seccion": "12. El derecho de sindicación y el derecho de huelga",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-087",
+  "pregunta": "Preaviso general de huelga",
+  "respuesta": "5 días naturales.",
+  "cita": "art. 3.3 RDL 17/1977",
+  "seccion": "12. El derecho de sindicación y el derecho de huelga",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-088",
+  "pregunta": "Preaviso de huelga en servicios públicos",
+  "respuesta": "10 días naturales.",
+  "cita": "art. 4 RDL 17/1977",
+  "seccion": "12. El derecho de sindicación y el derecho de huelga",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-089",
+  "pregunta": "Máximo de miembros del comité de huelga",
+  "respuesta": "12.",
+  "cita": "art. 5 RDL 17/1977",
+  "seccion": "12. El derecho de sindicación y el derecho de huelga",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-090",
+  "pregunta": "Efectos de la huelga",
+  "respuesta": "Suspende el contrato, sin salario; alta especial sin cotización.",
+  "cita": "art. 6 RDL 17/1977",
+  "seccion": "12. El derecho de sindicación y el derecho de huelga",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-091",
+  "pregunta": "Regla general de la Ley 53/1984",
+  "respuesta": "No se puede tener un segundo puesto público ni más de una remuneración pública, salvo excepciones.",
+  "cita": "art. 1 Ley 53/1984",
+  "seccion": "13. Régimen de incompatibilidades (Ley 53/1984)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-092",
+  "pregunta": "¿En qué funciones cabe un segundo puesto público?",
+  "respuesta": "Docente y sanitaria (y casos de interés público), con autorización previa.",
+  "cita": "art. 3.1 Ley 53/1984",
+  "seccion": "13. Régimen de incompatibilidades (Ley 53/1984)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-093",
+  "pregunta": "Incremento máximo por segundo puesto para un grupo C",
+  "respuesta": "40 % de la retribución principal.",
+  "cita": "art. 7.1 Ley 53/1984",
+  "seccion": "13. Régimen de incompatibilidades (Ley 53/1984)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-094",
+  "pregunta": "Si no se opta en un puesto incompatible…",
+  "respuesta": "Se entiende que se opta por el nuevo y pasa a excedencia voluntaria en el anterior.",
+  "cita": "art. 10 Ley 53/1984",
+  "seccion": "13. Régimen de incompatibilidades (Ley 53/1984)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-095",
+  "pregunta": "Plazo para resolver la compatibilidad de actividad privada",
+  "respuesta": "2 meses.",
+  "cita": "art. 14 Ley 53/1984",
+  "seccion": "13. Régimen de incompatibilidades (Ley 53/1984)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-096",
+  "pregunta": "Límite del complemento específico para compatibilidad privada",
+  "respuesta": "No superar el 30 % de la retribución básica (sin antigüedad).",
+  "cita": "art. 16.4 Ley 53/1984",
+  "seccion": "13. Régimen de incompatibilidades (Ley 53/1984)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-097",
+  "pregunta": "¿Requiere compatibilidad formar parte de tribunales de oposiciones?",
+  "respuesta": "No: es actividad exceptuada.",
+  "cita": "art. 19 Ley 53/1984",
+  "seccion": "13. Régimen de incompatibilidades (Ley 53/1984)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-098",
+  "pregunta": "Cursos exceptuados de compatibilidad: límite",
+  "respuesta": "No más de 75 horas al año.",
+  "cita": "art. 19.b Ley 53/1984",
+  "seccion": "13. Régimen de incompatibilidades (Ley 53/1984)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-099",
+  "pregunta": "Incumplir incompatibilidades con situación de incompatibilidad: falta",
+  "respuesta": "Muy grave.",
+  "cita": "art. 95.2.n TREBEP",
+  "seccion": "13. Régimen de incompatibilidades (Ley 53/1984)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TREBEP-100",
+  "pregunta": "Clases de personal local (art. 89 LBRL)",
+  "respuesta": "Funcionarios de carrera, laborales y eventuales.",
+  "cita": "art. 89 LBRL",
+  "seccion": "14. La función pública local",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-101",
+  "pregunta": "Funciones reservadas a habilitados nacionales",
+  "respuesta": "Secretaría e Intervención-Tesorería.",
+  "cita": "art. 92 bis LBRL",
+  "seccion": "14. La función pública local",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-102",
+  "pregunta": "Subescalas de Administración General local",
+  "respuesta": "Técnica, de Gestión, Administrativa, Auxiliar y Subalterna.",
+  "cita": "art. 167 TRRL",
+  "seccion": "14. La función pública local",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-103",
+  "pregunta": "Escala y subescala de un Auxiliar del Ayuntamiento",
+  "respuesta": "Administración General, Subescala Auxiliar.",
+  "cita": "art. 169 TRRL",
+  "seccion": "14. La función pública local",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-104",
+  "pregunta": "¿Cuándo se aprueba la plantilla local?",
+  "respuesta": "Anualmente, con el Presupuesto.",
+  "cita": "art. 90.1 LBRL",
+  "seccion": "14. La función pública local",
+  "nivel": "clave"
+ },
+ {
+  "id": "TREBEP-105",
+  "pregunta": "¿Quién nombra a los funcionarios y aprueba las bases en un ayuntamiento?",
+  "respuesta": "El Alcalde (Presidente de la Corporación).",
+  "cita": "art. 102 LBRL; art. 136 TRRL",
+  "seccion": "14. La función pública local",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-106",
+  "pregunta": "¿Dónde se publican bases y anuncios de convocatorias locales?",
+  "respuesta": "Bases en el BOP; anuncios en el BOE.",
+  "cita": "art. 97 LBRL",
+  "seccion": "14. La función pública local",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-107",
+  "pregunta": "¿Quién fija número y retribuciones del personal eventual local?",
+  "respuesta": "El Pleno, al comienzo del mandato.",
+  "cita": "art. 104 LBRL",
+  "seccion": "14. La función pública local",
+  "nivel": "basico"
+ },
+ {
+  "id": "TREBEP-108",
+  "pregunta": "¿Quién fija la cuantía global de las retribuciones complementarias locales?",
+  "respuesta": "El Pleno.",
+  "cita": "art. 93 LBRL",
+  "seccion": "14. La función pública local",
+  "nivel": "basico"
+ }
+]

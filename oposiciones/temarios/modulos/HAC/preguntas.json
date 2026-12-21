@@ -1,0 +1,1023 @@
+[
+ {
+  "id": "HAC-N001",
+  "enunciado": "Según el artículo 2 de la Ley 2/2006, de la Hacienda y del Sector Público de Castilla y León, el sector público autonómico está compuesto por:",
+  "opciones": {
+   "a": "La Administración General y las empresas públicas.",
+   "b": "La Administración General de la Comunidad y el Sector Público Institucional de la Comunidad.",
+   "c": "La Administración General, las Cortes y el Consejo de Cuentas.",
+   "d": "Los organismos autónomos y las universidades públicas."
+  },
+  "correcta": "b",
+  "cita": "art. 2.1 Ley 2/2006",
+  "explicacion": "El art. 2.1 distingue solo dos bloques: Administración General y Sector Público Institucional. Las empresas, organismos y universidades están dentro del segundo; las Cortes quedan fuera de la ley (art. 5.3).",
+  "temas": {
+   "sacyl-adm": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N002",
+  "enunciado": "La Hacienda de la Comunidad de Castilla y León está constituida, según el art. 3 de la Ley 2/2006, por:",
+  "opciones": {
+   "a": "El conjunto de derechos de contenido económico de todo el sector público autonómico.",
+   "b": "El conjunto de derechos y obligaciones de contenido económico de la Administración General y sus organismos autónomos.",
+   "c": "El conjunto de obligaciones de la Administración General, sus organismos y las empresas públicas.",
+   "d": "Los recursos financieros del Tesoro de la Comunidad."
+  },
+  "correcta": "b",
+  "cita": "art. 3 Ley 2/2006",
+  "explicacion": "La definición une derechos y obligaciones, y solo de la Administración General y los organismos autónomos. La a) omite las obligaciones y amplía el ámbito; la c) incluye empresas; la d) es la definición del Tesoro (art. 166).",
+  "temas": {
+   "sacyl-adm": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N003",
+  "enunciado": "Según la Ley 2/2006, corresponde a la Junta de Castilla y León:",
+  "opciones": {
+   "a": "Elaborar el anteproyecto de ley de presupuestos.",
+   "b": "Administrar los créditos para gastos del presupuesto.",
+   "c": "Aprobar los reglamentos para la aplicación de esta ley.",
+   "d": "Velar por la ejecución de los presupuestos generales."
+  },
+  "correcta": "c",
+  "cita": "art. 13.c Ley 2/2006",
+  "explicacion": "Aprobar los reglamentos es de la Junta (art. 13.c). Elaborar el anteproyecto y velar por la ejecución son del Consejero de Hacienda (art. 14.b y e); administrar los créditos, del Presidente y los Consejeros (art. 15.a).",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 23,
+   "jcyl-aux": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N004",
+  "enunciado": "¿A quién corresponde contraer obligaciones económicas en nombre y por cuenta de la Comunidad?",
+  "opciones": {
+   "a": "Solo a la Junta de Castilla y León.",
+   "b": "Al Presidente de la Junta y a los Consejeros, dentro de su competencia.",
+   "c": "Exclusivamente al titular de la Consejería de Hacienda.",
+   "d": "Al Interventor General."
+  },
+  "correcta": "b",
+  "cita": "art. 15.c Ley 2/2006",
+  "explicacion": "El art. 15 atribuye al Presidente y a los Consejeros administrar créditos, autorizar gastos no reservados a la Junta y contraer obligaciones. No es exclusivo de Hacienda ni de la Junta; el Interventor controla, no gestiona.",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 23,
+   "jcyl-aux": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N005",
+  "enunciado": "Son derechos de naturaleza privada de la Hacienda de la Comunidad:",
+  "opciones": {
+   "a": "Los tributos propios.",
+   "b": "Las sanciones pecuniarias.",
+   "c": "Los bienes adquiridos por herencia, legado o donación.",
+   "d": "Los reintegros de subvenciones."
+  },
+  "correcta": "c",
+  "cita": "art. 23 Ley 2/2006",
+  "explicacion": "El art. 23 incluye expresamente herencias, legados y donaciones y los rendimientos de bienes patrimoniales. Tributos, sanciones y reintegros derivan de potestades públicas: son de naturaleza pública (art. 22).",
+  "temas": {
+   "sacyl-adm": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N006",
+  "enunciado": "Para transigir judicial o extrajudicialmente sobre derechos de la Hacienda de la Comunidad se requiere:",
+  "opciones": {
+   "a": "Autorización del Consejero de Hacienda.",
+   "b": "Autorización de la Junta, previo dictamen del Consejo Consultivo.",
+   "c": "Autorización de las Cortes de Castilla y León.",
+   "d": "Informe favorable de la Intervención General."
+  },
+  "correcta": "b",
+  "cita": "art. 27.3 Ley 2/2006",
+  "explicacion": "La transacción y el arbitraje exigen autorización de la Junta con dictamen previo del Consejo Consultivo. El Consejero de Hacienda condona sanciones (art. 27.2); ni las Cortes ni la Intervención autorizan.",
+  "temas": {
+   "sacyl-adm": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N007",
+  "enunciado": "Las medidas cautelares adoptadas para asegurar el cobro de deudas a la Hacienda cesan, con carácter general:",
+  "opciones": {
+   "a": "A los tres meses de su adopción.",
+   "b": "A los seis meses de su adopción.",
+   "c": "Al año de su adopción.",
+   "d": "Cuando se dicte la providencia de apremio."
+  },
+  "correcta": "b",
+  "cita": "art. 39 Ley 2/2006",
+  "explicacion": "Cesan a los seis meses, salvo conversión en embargo, desaparición de las circunstancias, sustitución por garantía o ampliación motivada de hasta otros seis meses.",
+  "temas": {
+   "sacyl-adm": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N008",
+  "enunciado": "Salvo lo que dispongan sus leyes reguladoras, el derecho de la Hacienda de la Comunidad a cobrar los créditos de naturaleza pública ya liquidados prescribe:",
+  "opciones": {
+   "a": "A los tres años.",
+   "b": "A los cuatro años.",
+   "c": "A los cinco años.",
+   "d": "No prescribe."
+  },
+  "correcta": "b",
+  "cita": "art. 49.1.b Ley 2/2006",
+  "explicacion": "El plazo general es de cuatro años (Sacyl Auxiliar 2023). Cinco años es el plazo de reconocimiento de prestaciones de la Seguridad Social, no de la Hacienda autonómica.",
+  "temas": {
+   "sacyl-adm": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N009",
+  "enunciado": "Las cantidades adeudadas a la Hacienda de la Comunidad devengan intereses de demora:",
+  "opciones": {
+   "a": "Desde el día de su vencimiento.",
+   "b": "Desde el día siguiente al de su vencimiento.",
+   "c": "Desde la notificación de la providencia de apremio.",
+   "d": "Solo si lo establece la ley de presupuestos."
+  },
+  "correcta": "b",
+  "cita": "art. 47.1 Ley 2/2006",
+  "explicacion": "El art. 47.1 fija el día siguiente al vencimiento. La a) adelanta un día; la c) confunde con la regla de la Seguridad Social (15 días tras el apremio); la d) no existe.",
+  "temas": {
+   "sacyl-adm": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N010",
+  "enunciado": "El recurso de reposición contra actos dictados en materia de tributos propios de la Comunidad:",
+  "opciones": {
+   "a": "Es obligatorio y se interpone en 15 días.",
+   "b": "Es potestativo y se interpone en un mes.",
+   "c": "Es potestativo y se interpone en tres meses.",
+   "d": "Se interpone ante la Comisión de Reclamaciones Económico-Administrativas."
+  },
+  "correcta": "b",
+  "cita": "art. 56 Ley 2/2006",
+  "explicacion": "Reposición: potestativa, ante el mismo órgano, en un mes. Tres meses es el recurso extraordinario de revisión (art. 60.2); la Comisión resuelve las reclamaciones económico-administrativas.",
+  "temas": {
+   "sacyl-adm": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N011",
+  "enunciado": "Según la Ley 2/2006, las obligaciones económicas de la Hacienda de la Comunidad nacen:",
+  "opciones": {
+   "a": "Exclusivamente de la ley.",
+   "b": "De la ley, de los negocios jurídicos y de los actos o hechos que, según Derecho, las generen.",
+   "c": "De la ley y del procedimiento presupuestario.",
+   "d": "Solo de las sentencias judiciales firmes."
+  },
+  "correcta": "b",
+  "cita": "art. 64 Ley 2/2006",
+  "explicacion": "Es la redacción literal del art. 64 (Sacyl Administrativo 2025). Las demás recortan o inventan fuentes.",
+  "temas": {
+   "sacyl-adm": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N012",
+  "enunciado": "Si la Administración no paga al acreedor dentro de los tres meses siguientes al reconocimiento de la obligación, el interés de demora se devenga:",
+  "opciones": {
+   "a": "Desde el día siguiente al reconocimiento.",
+   "b": "Desde que el acreedor, transcurrido ese plazo, reclame por escrito el cumplimiento.",
+   "c": "Desde la fecha de la factura.",
+   "d": "No se devenga nunca."
+  },
+  "correcta": "b",
+  "cita": "art. 69.1 Ley 2/2006",
+  "explicacion": "El art. 69 exige que, pasados los tres meses, el acreedor reclame por escrito. En contratos públicos rige su legislación específica (art. 69.2).",
+  "temas": {
+   "sacyl-adm": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N013",
+  "enunciado": "Según el art. 93 de la Ley 2/2006, los estados de gastos de los presupuestos de la Administración General se estructuran mediante las clasificaciones:",
+  "opciones": {
+   "a": "Orgánica, funcional y económica.",
+   "b": "Orgánica, funcional, económica y territorial.",
+   "c": "Orgánica y económica.",
+   "d": "Por secciones, servicios y programas."
+  },
+  "correcta": "b",
+  "cita": "art. 93 Ley 2/2006",
+  "explicacion": "Son cuatro clasificaciones (ha salido 4 veces). Orgánica y económica son solo las del estado de ingresos (art. 98).",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 23,
+   "jcyl-aux": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N014",
+  "enunciado": "La clasificación orgánica de los créditos para gastos los agrupa:",
+  "opciones": {
+   "a": "Por programas.",
+   "b": "Por capítulos.",
+   "c": "Por secciones y servicios.",
+   "d": "Por provincias."
+  },
+  "correcta": "c",
+  "cita": "art. 94 Ley 2/2006",
+  "explicacion": "Orgánica = secciones y servicios (quién gasta). Programas = funcional; capítulos = económica; provincias = territorial.",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 23,
+   "jcyl-aux": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N015",
+  "enunciado": "De acuerdo con el art. 96 de la Ley 2/2006, ¿cuál de los siguientes gastos es una operación corriente?",
+  "opciones": {
+   "a": "Inversiones reales.",
+   "b": "Transferencias de capital.",
+   "c": "Gastos financieros.",
+   "d": "Pasivos financieros."
+  },
+  "correcta": "c",
+  "cita": "art. 96.2 Ley 2/2006",
+  "explicacion": "Los gastos financieros (intereses) son corrientes. Inversiones reales y transferencias de capital son de capital (art. 96.3); pasivos financieros, operaciones financieras (art. 96.4).",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 23,
+   "jcyl-aux": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N016",
+  "enunciado": "En la clasificación económica de los ingresos (art. 100 de la Ley 2/2006 y orden de elaboración), el capítulo 5 corresponde a:",
+  "opciones": {
+   "a": "Transferencias corrientes.",
+   "b": "Ingresos patrimoniales.",
+   "c": "Enajenación de inversiones reales.",
+   "d": "Tasas, precios públicos y otros ingresos."
+  },
+  "correcta": "b",
+  "cita": "art. 100.1.a Ley 2/2006",
+  "explicacion": "Capítulos de ingresos: 1 directos, 2 indirectos, 3 tasas y precios públicos, 4 transferencias corrientes, 5 ingresos patrimoniales, 6 enajenación de inversiones reales, 7 transferencias de capital.",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 23,
+   "jcyl-aux": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N017",
+  "enunciado": "El estado de ingresos de los presupuestos de la Administración General se estructura siguiendo las clasificaciones:",
+  "opciones": {
+   "a": "Orgánica y económica.",
+   "b": "Orgánica, funcional y económica.",
+   "c": "Económica y territorial.",
+   "d": "Orgánica, económica y territorial."
+  },
+  "correcta": "a",
+  "cita": "art. 98 Ley 2/2006",
+  "explicacion": "Solo dos clasificaciones para los ingresos. La funcional y la territorial son propias de los gastos (art. 93).",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 23,
+   "jcyl-aux": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N018",
+  "enunciado": "Según el art. 90 de la Ley 2/2006, se imputan al ejercicio presupuestario:",
+  "opciones": {
+   "a": "Los derechos liquidados en él, cualquiera que sea el periodo de que deriven.",
+   "b": "Solo los derechos que deriven de hechos del propio ejercicio.",
+   "c": "Las obligaciones reconocidas hasta el 31 de enero del ejercicio siguiente.",
+   "d": "Las obligaciones reconocidas en el año, sea cual sea el año del gasto."
+  },
+  "correcta": "a",
+  "cita": "art. 90 Ley 2/2006",
+  "explicacion": "Los derechos se imputan por la fecha de liquidación, cualquiera que sea su origen. Las obligaciones, si corresponden a gastos del ejercicio y se reconocen hasta el 20 de enero siguiente (no el 31).",
+  "temas": {
+   "sacyl-adm": 23,
+   "jcyl-aux": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N019",
+  "enunciado": "¿Quién fija anualmente las directrices para la elaboración del anteproyecto de presupuestos?",
+  "opciones": {
+   "a": "Las Cortes de Castilla y León.",
+   "b": "La Junta de Castilla y León, a propuesta de la Consejería de Hacienda.",
+   "c": "La Consejería de Hacienda, sin intervención de la Junta.",
+   "d": "El Consejo Económico y Social."
+  },
+  "correcta": "b",
+  "cita": "art. 101.2 Ley 2/2006",
+  "explicacion": "Respuesta literal del art. 101.2 (Sacyl Administrativo 2025). La Consejería propone y luego regula el procedimiento por orden (art. 102), pero las directrices las fija la Junta.",
+  "temas": {
+   "sacyl-adm": 23,
+   "jcyl-aux": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N020",
+  "enunciado": "Si las Cortes no aprueban la ley de presupuestos antes del primer día del ejercicio:",
+  "opciones": {
+   "a": "Se paraliza la ejecución del gasto hasta su aprobación.",
+   "b": "Se prorrogan automáticamente los presupuestos iniciales del ejercicio anterior.",
+   "c": "La Junta aprueba un presupuesto provisional por decreto.",
+   "d": "Se prorrogan los presupuestos del ejercicio anterior con todas sus modificaciones."
+  },
+  "correcta": "b",
+  "cita": "art. 107.1 Ley 2/2006; art. 89.2 EA",
+  "explicacion": "Prórroga automática de los presupuestos iniciales (no los modificados). No hay decreto de presupuesto provisional, aunque la Junta regula las condiciones de la prórroga (art. 107.3).",
+  "temas": {
+   "sacyl-adm": 23,
+   "jcyl-aux": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N021",
+  "enunciado": "La Junta de Castilla y León debe presentar el proyecto de presupuestos a las Cortes:",
+  "opciones": {
+   "a": "Antes del 1 de octubre.",
+   "b": "Antes del 15 de octubre.",
+   "c": "Antes del 30 de septiembre.",
+   "d": "Antes del 1 de noviembre."
+  },
+  "correcta": "b",
+  "cita": "art. 89.2 Estatuto de Autonomía de Castilla y León",
+  "explicacion": "El Estatuto fija el 15 de octubre; el art. 106 de la Ley 2/2006 remite a ese plazo.",
+  "temas": {
+   "sacyl-adm": 23,
+   "jcyl-aux": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N022",
+  "enunciado": "Los escenarios presupuestarios plurianuales determinan límites referidos a:",
+  "opciones": {
+   "a": "Los dos ejercicios siguientes.",
+   "b": "Los tres ejercicios siguientes.",
+   "c": "Los cuatro ejercicios siguientes.",
+   "d": "La legislatura."
+  },
+  "correcta": "b",
+  "cita": "art. 81.3 Ley 2/2006",
+  "explicacion": "Tres ejercicios siguientes. Cuatro es el máximo de anualidades de los gastos plurianuales (art. 111), un dato distinto.",
+  "temas": {
+   "sacyl-adm": 23,
+   "jcyl-aux": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N023",
+  "enunciado": "Según el art. 91 de la Ley 2/2006, los créditos incluidos en el estado de gastos:",
+  "opciones": {
+   "a": "Atribuyen competencias a los órganos gestores.",
+   "b": "Reconocen obligaciones a favor de terceros.",
+   "c": "No atribuyen competencias ni reconocen obligaciones.",
+   "d": "Son estimativos."
+  },
+  "correcta": "c",
+  "cita": "art. 91.3 Ley 2/2006",
+  "explicacion": "Regla literal del art. 91.3. Además, los créditos son limitativos, no estimativos (art. 108).",
+  "temas": {
+   "sacyl-adm": 23,
+   "jcyl-aux": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N024",
+  "enunciado": "El nivel de vinculación de los créditos del capítulo de gastos de personal, a efectos de imputación, es:",
+  "opciones": {
+   "a": "Concepto y programa.",
+   "b": "Artículo y programa.",
+   "c": "Capítulo y programa.",
+   "d": "Subconcepto."
+  },
+  "correcta": "b",
+  "cita": "art. 109.1 Ley 2/2006",
+  "explicacion": "Personal: artículo y programa. Capítulo y programa es para bienes corrientes y servicios; concepto es la regla general.",
+  "temas": {
+   "sacyl-adm": 24
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N025",
+  "enunciado": "En los gastos plurianuales, el gasto imputado al segundo ejercicio siguiente no puede superar, sobre el crédito inicial:",
+  "opciones": {
+   "a": "El 70 %.",
+   "b": "El 60 %.",
+   "c": "El 50 %.",
+   "d": "El 40 %."
+  },
+  "correcta": "b",
+  "cita": "art. 111.2 Ley 2/2006",
+  "explicacion": "Escala: 70 % el primero, 60 % el segundo, 50 % el tercero y el cuarto.",
+  "temas": {
+   "sacyl-adm": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N026",
+  "enunciado": "El número de ejercicios posteriores a los que pueden aplicarse los gastos plurianuales no será superior a:",
+  "opciones": {
+   "a": "Dos.",
+   "b": "Tres.",
+   "c": "Cuatro.",
+   "d": "Cinco."
+  },
+  "correcta": "c",
+  "cita": "art. 111.2 Ley 2/2006",
+  "explicacion": "Cuatro ejercicios. La Junta puede ampliarlo en casos especialmente justificados (art. 113).",
+  "temas": {
+   "sacyl-adm": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N027",
+  "enunciado": "Los créditos para gastos que al final del ejercicio no estén vinculados al cumplimiento de obligaciones reconocidas:",
+  "opciones": {
+   "a": "Se incorporan automáticamente al ejercicio siguiente.",
+   "b": "Quedan anulados automáticamente.",
+   "c": "Se transfieren al Tesoro como remanente.",
+   "d": "Se prorrogan si así lo acuerda la Junta."
+  },
+  "correcta": "b",
+  "cita": "art. 121 Ley 2/2006",
+  "explicacion": "Anulación automática. La incorporación no es automática: requiere remanente positivo y resolución del Consejero de Hacienda (art. 134).",
+  "temas": {
+   "sacyl-adm": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N028",
+  "enunciado": "Señale la afirmación FALSA sobre las transferencias de crédito (art. 123.1 de la Ley 2/2006):",
+  "opciones": {
+   "a": "No pueden afectar a los créditos ampliables.",
+   "b": "No pueden minorar los créditos extraordinarios.",
+   "c": "No pueden minorar los suplementos de crédito.",
+   "d": "No pueden minorar los anticipos de tesorería."
+  },
+  "correcta": "d",
+  "cita": "art. 123.1 Ley 2/2006",
+  "explicacion": "El art. 123.1 prohíbe afectar a ampliables y minorar extraordinarios y suplementos. No dice nada de anticipos de tesorería (JCyL Administrativo 2025).",
+  "temas": {
+   "sacyl-adm": 24
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N029",
+  "enunciado": "Corresponde a la Junta de Castilla y León autorizar las transferencias de crédito que:",
+  "opciones": {
+   "a": "No afecten a gastos de personal.",
+   "b": "Supongan minoración de los créditos para operaciones de capital y financieras de un programa.",
+   "c": "Se realicen dentro de un mismo subprograma.",
+   "d": "Afecten solo a gastos corrientes en bienes y servicios."
+  },
+  "correcta": "b",
+  "cita": "art. 124.1 Ley 2/2006",
+  "explicacion": "La Junta autoriza las de entre secciones permitidas y las que minoran capital y financieras de un programa. Las demás, el Consejero del ramo o el de Hacienda.",
+  "temas": {
+   "sacyl-adm": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N030",
+  "enunciado": "Pueden dar lugar a generación de crédito:",
+  "opciones": {
+   "a": "Los recursos finalistas cuya cuantía resulte inferior a la estimada.",
+   "b": "Los ingresos por reintegro de pagos indebidos realizados en el mismo ejercicio.",
+   "c": "Los recursos de carácter finalista cuya cuantía resulte superior a la estimada.",
+   "d": "Los excesos de recaudación, en todo caso."
+  },
+  "correcta": "c",
+  "cita": "art. 126.2.b Ley 2/2006",
+  "explicacion": "Generan los finalistas superiores a lo estimado. Los inferiores provocan minoración (art. 128); los reintegros del mismo ejercicio, reposición (art. 120); los excesos de recaudación, solo si lo dice la ley de presupuestos (art. 126.3).",
+  "temas": {
+   "sacyl-adm": 24
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N031",
+  "enunciado": "Las ampliaciones de crédito son autorizadas por:",
+  "opciones": {
+   "a": "La Junta de Castilla y León.",
+   "b": "Las Cortes de Castilla y León.",
+   "c": "El titular de la Consejería de Hacienda.",
+   "d": "El Consejero del que dependa el crédito."
+  },
+  "correcta": "c",
+  "cita": "art. 130 Ley 2/2006",
+  "explicacion": "Las ampliaciones las autoriza el titular de la Consejería de Hacienda. También autoriza generaciones (art. 127) y minoraciones (art. 128).",
+  "temas": {
+   "sacyl-adm": 24
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N032",
+  "enunciado": "Cuando haya que realizar con cargo al presupuesto de la Administración General un gasto inaplazable para el que el crédito consignado es insuficiente y no ampliable, procede tramitar:",
+  "opciones": {
+   "a": "Un crédito extraordinario.",
+   "b": "Un suplemento de crédito.",
+   "c": "Una generación de crédito.",
+   "d": "Una ampliación de crédito."
+  },
+  "correcta": "b",
+  "cita": "art. 131 Ley 2/2006",
+  "explicacion": "Suplemento = crédito insuficiente y no ampliable; crédito extraordinario = no existe crédito. En la Administración General ambos se aprueban por ley.",
+  "temas": {
+   "sacyl-adm": 24
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N033",
+  "enunciado": "En un organismo autónomo, un crédito extraordinario que supere el 5 % pero no alcance el 15 % de sus créditos iniciales lo concede:",
+  "opciones": {
+   "a": "El titular de la Consejería de Hacienda.",
+   "b": "La Junta de Castilla y León.",
+   "c": "Las Cortes de Castilla y León.",
+   "d": "El Presidente del organismo."
+  },
+  "correcta": "b",
+  "cita": "art. 132.1 Ley 2/2006",
+  "explicacion": "Hasta el 5 %, el Consejero de Hacienda; del 5 al 15 %, la Junta; por encima, las Cortes (art. 132.2).",
+  "temas": {
+   "sacyl-adm": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N034",
+  "enunciado": "Si el remanente de tesorería es positivo, podrán incorporarse al ejercicio siguiente, entre otros:",
+  "opciones": {
+   "a": "Los remanentes de créditos vinculados a un ingreso no finalista.",
+   "b": "Los remanentes de créditos para operaciones corrientes.",
+   "c": "Los remanentes de créditos para operaciones de capital.",
+   "d": "Todos los créditos no gastados."
+  },
+  "correcta": "c",
+  "cita": "art. 134.1.c Ley 2/2006",
+  "explicacion": "Se incorporan los de capital y los vinculados a ingresos finalistas, entre otros. No los corrientes en general ni todos los no gastados.",
+  "temas": {
+   "sacyl-adm": 24
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N035",
+  "enunciado": "Los anticipos de tesorería que puede conceder la Junta tienen un límite máximo de:",
+  "opciones": {
+   "a": "El 1 % de los créditos del presupuesto de que se trate.",
+   "b": "El 2 % de los créditos del presupuesto de que se trate.",
+   "c": "El 5 % de los créditos del presupuesto.",
+   "d": "El 7 % del capítulo 2."
+  },
+  "correcta": "b",
+  "cita": "art. 133.1 Ley 2/2006",
+  "explicacion": "El 2 %. El 7 % del capítulo 2 es el límite de los anticipos de caja fija (art. 161.2).",
+  "temas": {
+   "sacyl-adm": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N036",
+  "enunciado": "Según el art. 149 de la Ley 2/2006, ¿cuál de las siguientes NO es una actuación del procedimiento de gestión de los gastos?",
+  "opciones": {
+   "a": "Propuesta de pago.",
+   "b": "Autorización del pago.",
+   "c": "Ordenación del pago.",
+   "d": "Reconocimiento de la obligación."
+  },
+  "correcta": "b",
+  "cita": "art. 149.1 Ley 2/2006",
+  "explicacion": "Las fases son: autorización del gasto, compromiso, reconocimiento de la obligación, propuesta de pago, ordenación del pago y pago material. No existe la 'autorización del pago'.",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N037",
+  "enunciado": "El acto que determina, tras los trámites legales, la realización de un gasto previamente autorizado por importe determinado o determinable es:",
+  "opciones": {
+   "a": "La autorización del gasto.",
+   "b": "El compromiso de gasto.",
+   "c": "El reconocimiento de la obligación.",
+   "d": "La ordenación del pago."
+  },
+  "correcta": "b",
+  "cita": "art. 151.1 Ley 2/2006",
+  "explicacion": "Definición literal del compromiso (Sacyl Administrativo 2025). La autorización reserva crédito por cuantía cierta o aproximada; el reconocimiento declara la deuda exigible.",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N038",
+  "enunciado": "La autorización del gasto:",
+  "opciones": {
+   "a": "Genera derechos para el adjudicatario.",
+   "b": "Inicia la ejecución presupuestaria y de ella no derivan derechos para terceros.",
+   "c": "Es posterior al compromiso.",
+   "d": "Solo la puede dictar la Junta."
+  },
+  "correcta": "b",
+  "cita": "art. 150.2 Ley 2/2006",
+  "explicacion": "La autorización es la primera fase, inicia la ejecución y no genera derechos para terceros; el compromiso sí vincula frente a terceros.",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N039",
+  "enunciado": "Corresponde autorizar y comprometer los gastos propios de los servicios a su cargo, salvo los reservados a la Junta:",
+  "opciones": {
+   "a": "Solo a los Consejeros.",
+   "b": "Al Presidente, a los Vicepresidentes y a los titulares de las Consejerías.",
+   "c": "Al Consejero de Hacienda para toda la Administración.",
+   "d": "Al ordenador general de pagos."
+  },
+  "correcta": "b",
+  "cita": "art. 155.1 Ley 2/2006",
+  "explicacion": "El art. 155.1 cita a los tres. El ordenador general de pagos solo ordena pagos (art. 156).",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N040",
+  "enunciado": "Cuando un expediente de gasto afecte a varias secciones presupuestarias:",
+  "opciones": {
+   "a": "Decide el Consejero de Hacienda.",
+   "b": "La Junta podrá determinar que las atribuciones las ejerza un solo Consejero.",
+   "c": "Cada Consejero tramita su parte por separado necesariamente.",
+   "d": "Debe aprobarlo el Presidente de la Junta."
+  },
+  "correcta": "b",
+  "cita": "art. 155.3 Ley 2/2006",
+  "explicacion": "Literal del art. 155.3 (Sacyl Administrativo 2025).",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N041",
+  "enunciado": "Las órdenes de pago pueden expedirse a favor de habilitaciones o cajas pagadoras, entre otros supuestos:",
+  "opciones": {
+   "a": "Cuando se trate de inversiones reales.",
+   "b": "Cuando se trate de retribuciones del personal al servicio de la Administración General y sus organismos autónomos.",
+   "c": "Cuando el acreedor lo solicite.",
+   "d": "En todo pago superior a 3.000 euros."
+  },
+  "correcta": "b",
+  "cita": "art. 157.1.a Ley 2/2006",
+  "explicacion": "Supuestos: retribuciones del personal, reposición de caja fija, pagos a justificar y autorización del centro directivo.",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N042",
+  "enunciado": "La cuantía global de los anticipos de caja fija no podrá superar para cada Consejería u organismo:",
+  "opciones": {
+   "a": "El 5 % del capítulo de gastos de personal.",
+   "b": "El 7 % del capítulo de gastos corrientes en bienes y servicios.",
+   "c": "El 7 % del total del presupuesto de la Consejería.",
+   "d": "El 10 % del capítulo de transferencias corrientes."
+  },
+  "correcta": "b",
+  "cita": "art. 161.2 Ley 2/2006",
+  "explicacion": "El 7 % del capítulo 2 (gastos corrientes en bienes y servicios), con independencia de la naturaleza del gasto. Ha salido tres veces.",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N043",
+  "enunciado": "Los anticipos de caja fija son:",
+  "opciones": {
+   "a": "Operaciones presupuestarias de carácter provisional.",
+   "b": "Provisiones de fondos extrapresupuestarias y permanentes para gastos periódicos o repetitivos.",
+   "c": "Pagos excepcionales sin documentación justificativa.",
+   "d": "Préstamos a corto plazo del Tesoro."
+  },
+  "correcta": "b",
+  "cita": "art. 161.1 Ley 2/2006",
+  "explicacion": "Definición del art. 161.1. Los pagos sin justificantes al reconocer la obligación son los 'a justificar' (art. 162).",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N044",
+  "enunciado": "Los perceptores de órdenes de pago a justificar deben rendir cuenta justificativa, con carácter general, en el plazo de:",
+  "opciones": {
+   "a": "Un mes.",
+   "b": "Tres meses.",
+   "c": "Seis meses.",
+   "d": "Un año."
+  },
+  "correcta": "b",
+  "cita": "art. 163.1 Ley 2/2006",
+  "explicacion": "Tres meses desde la recepción; seis si son pagos en el extranjero; ampliables excepcionalmente a seis y doce.",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N045",
+  "enunciado": "Según el art. 165 de la Ley 2/2006, el resultado presupuestario del ejercicio, unido a los de ejercicios anteriores, da lugar a:",
+  "opciones": {
+   "a": "La liquidación definitiva del presupuesto.",
+   "b": "El remanente de tesorería.",
+   "c": "El estado de ejecución.",
+   "d": "La Cuenta General."
+  },
+  "correcta": "b",
+  "cita": "art. 165.3 Ley 2/2006",
+  "explicacion": "Literal del art. 165.3 (Sacyl Administrativo 2025).",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N046",
+  "enunciado": "La liquidación de los presupuestos de la Administración General se realiza:",
+  "opciones": {
+   "a": "El 31 de diciembre.",
+   "b": "El 20 de enero del año siguiente.",
+   "c": "El 31 de marzo del año siguiente.",
+   "d": "Cuando lo acuerde la Junta."
+  },
+  "correcta": "a",
+  "cita": "art. 165.1 Ley 2/2006",
+  "explicacion": "El 31 de diciembre en cuanto a recaudación de derechos y pago de obligaciones. El 20 de enero es el límite para reconocer obligaciones del ejercicio (art. 90).",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N047",
+  "enunciado": "La gestión que alcanza los resultados u objetivos previstos se considera, según el art. 141 de la Ley 2/2006:",
+  "opciones": {
+   "a": "Eficiente.",
+   "b": "Económica.",
+   "c": "Eficaz.",
+   "d": "Estable."
+  },
+  "correcta": "c",
+  "cita": "art. 141.2 Ley 2/2006",
+  "explicacion": "Eficaz = alcanza objetivos; eficiente = cantidad óptima de recursos; económica = mínimo coste.",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N048",
+  "enunciado": "La función interventora NO comprende:",
+  "opciones": {
+   "a": "La fiscalización previa de los actos que aprueben gastos.",
+   "b": "La intervención previa del reconocimiento de las obligaciones.",
+   "c": "La intervención material de la ordenación del pago.",
+   "d": "La intervención de la comprobación de la inversión."
+  },
+  "correcta": "c",
+  "cita": "art. 257.2 Ley 2/2006",
+  "explicacion": "La ordenación del pago tiene intervención formal; la material es del pago. Pregunta de JCyL Administrativo 2025.",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N049",
+  "enunciado": "Cuando la función interventora era preceptiva y se ha omitido:",
+  "opciones": {
+   "a": "Se puede reconocer la obligación pero no pagar.",
+   "b": "No se puede reconocer la obligación, ni tramitar el pago, ni intervenir favorablemente hasta subsanar.",
+   "c": "Se tramita el pago con autorización del Consejero.",
+   "d": "El acto es nulo y no puede convalidarse."
+  },
+  "correcta": "b",
+  "cita": "art. 266.1 Ley 2/2006",
+  "explicacion": "Literal del art. 266.1. La Junta puede después adoptar la resolución procedente, con informe de la Intervención (art. 266.3).",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N050",
+  "enunciado": "Están excluidos de fiscalización previa:",
+  "opciones": {
+   "a": "Los contratos menores.",
+   "b": "Los contratos de obras de cualquier cuantía.",
+   "c": "Las subvenciones de concurrencia competitiva.",
+   "d": "Los nombramientos de personal."
+  },
+  "correcta": "a",
+  "cita": "art. 260.1.a Ley 2/2006",
+  "explicacion": "Contratos menores, subvenciones nominativas y directas excepcionales, emergencias, entre otros.",
+  "temas": {
+   "sacyl-aux": 18,
+   "sacyl-adm": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N051",
+  "enunciado": "Según la Ley 2/2006, ¿quién propone la aprobación del Plan General de Contabilidad Pública de Castilla y León?",
+  "opciones": {
+   "a": "Las Cortes de Castilla y León.",
+   "b": "La Intervención General de la Administración de la Comunidad.",
+   "c": "El titular de la Consejería de Hacienda.",
+   "d": "La Junta de Castilla y León."
+  },
+  "correcta": "b",
+  "cita": "art. 224.a Ley 2/2006",
+  "explicacion": "Propone la Intervención General; aprueba el titular de la Consejería de Hacienda (art. 223.a). Sacyl Auxiliar 2023.",
+  "temas": {
+   "sacyl-aux": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N052",
+  "enunciado": "La Cuenta General de la Comunidad la forma la Intervención General y la remite al Consejo de Cuentas y al Tribunal de Cuentas:",
+  "opciones": {
+   "a": "Antes del 30 de junio del año siguiente.",
+   "b": "Antes del 31 de octubre del año siguiente.",
+   "c": "Antes del 31 de diciembre del año siguiente.",
+   "d": "En los ocho meses siguientes al cierre."
+  },
+  "correcta": "b",
+  "cita": "art. 233.1 Ley 2/2006",
+  "explicacion": "Antes del 31 de octubre. Ocho meses es el plazo de los cuentadantes para remitir sus cuentas a la Intervención (art. 232).",
+  "temas": {
+   "sacyl-aux": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N053",
+  "enunciado": "La Cuenta General de la Comunidad Autónoma debe ser aprobada por:",
+  "opciones": {
+   "a": "La Junta de Castilla y León.",
+   "b": "El Consejo de Cuentas de Castilla y León.",
+   "c": "Las Cortes de Castilla y León.",
+   "d": "El Tribunal de Cuentas."
+  },
+  "correcta": "c",
+  "cita": "art. 234 Ley 2/2006",
+  "explicacion": "Las Cortes la aprueban; el Consejo de Cuentas y el Tribunal de Cuentas la fiscalizan.",
+  "temas": {
+   "sacyl-aux": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N054",
+  "enunciado": "La Intervención General publica en la web de la Junta un resumen del estado de ejecución de los presupuestos con periodicidad:",
+  "opciones": {
+   "a": "Quincenal.",
+   "b": "Mensual.",
+   "c": "Trimestral.",
+   "d": "Semestral."
+  },
+  "correcta": "b",
+  "cita": "art. 236 Ley 2/2006",
+  "explicacion": "Mensual (Sacyl Auxiliar 2022). A las Cortes se remiten cada dos meses las modificaciones de crédito (art. 235).",
+  "temas": {
+   "sacyl-aux": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "HAC-N055",
+  "enunciado": "En contabilidad financiera, el principio que obliga a registrar gastos e ingresos según la corriente real de bienes y servicios, y no según su cobro o pago, es el de:",
+  "opciones": {
+   "a": "Prudencia.",
+   "b": "Devengo.",
+   "c": "Uniformidad.",
+   "d": "No compensación."
+  },
+  "correcta": "b",
+  "cita": "art. 215.1.b Ley 2/2006",
+  "explicacion": "Es el devengo. Prudencia evita sobrevalorar; uniformidad mantiene criterios; no compensación prohíbe compensar partidas.",
+  "temas": {
+   "sacyl-aux": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N056",
+  "enunciado": "Al comprar mobiliario a crédito, en contabilidad financiera por partida doble se anota:",
+  "opciones": {
+   "a": "Debe proveedores / haber mobiliario.",
+   "b": "Debe mobiliario / haber proveedores.",
+   "c": "Debe tesorería / haber mobiliario.",
+   "d": "Solo un apunte en el debe de mobiliario."
+  },
+  "correcta": "b",
+  "cita": "conceptos de contabilidad financiera (art. 215 Ley 2/2006)",
+  "explicacion": "Aumenta un activo (mobiliario, debe) y nace una deuda (proveedores, haber). La partida doble siempre tiene debe y haber por el mismo importe.",
+  "temas": {
+   "sacyl-aux": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N057",
+  "enunciado": "Las empresas públicas de la Comunidad aplican en su contabilidad:",
+  "opciones": {
+   "a": "El Plan General de Contabilidad Pública de Castilla y León.",
+   "b": "El Código de Comercio y el Plan General de Contabilidad de la empresa española.",
+   "c": "La adaptación para entidades sin fines lucrativos.",
+   "d": "Las normas que dicte cada Consejería."
+  },
+  "correcta": "b",
+  "cita": "art. 219 Ley 2/2006",
+  "explicacion": "Empresas: normativa mercantil. Contabilidad pública: Administración, organismos y entes (art. 218); fundaciones: entidades sin fines lucrativos (art. 220).",
+  "temas": {
+   "sacyl-aux": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "HAC-N058",
+  "enunciado": "El periodo contable del sector público de la Comunidad:",
+  "opciones": {
+   "a": "Coincide con el año natural, salvo entidades estacionales que pueden fijar otro de doce meses.",
+   "b": "Va del 1 de julio al 30 de junio.",
+   "c": "Lo fija cada año la ley de presupuestos.",
+   "d": "Coincide con la legislatura."
+  },
+  "correcta": "a",
+  "cita": "art. 213 Ley 2/2006",
+  "explicacion": "Año natural; las entidades con ciclos estacionales pueden fijar otro periodo, siempre de doce meses.",
+  "temas": {
+   "sacyl-aux": 18
+  },
+  "probable": false
+ }
+]

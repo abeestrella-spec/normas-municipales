@@ -1,0 +1,658 @@
+[
+ {
+  "id": "LOPD-001",
+  "pregunta": "¿Qué norma europea adapta y completa la LO 3/2018?",
+  "respuesta": "El Reglamento (UE) 2016/679 (RGPD), de 27-4-2016.",
+  "cita": "art. 1 LO 3/2018",
+  "seccion": "2. Marco normativo y conceptos clave",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-002",
+  "pregunta": "¿Desde cuándo es aplicable el RGPD?",
+  "respuesta": "Desde el 25 de mayo de 2018.",
+  "cita": "art. 99 RGPD",
+  "seccion": "2. Marco normativo y conceptos clave",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-003",
+  "pregunta": "¿Qué protege la Directiva (UE) 2016/680?",
+  "respuesta": "Los datos tratados por policía y justicia penal (en España, LO 7/2021). No es la que adapta la LO 3/2018.",
+  "cita": "art. 1 LO 3/2018; LO 7/2021",
+  "seccion": "2. Marco normativo y conceptos clave",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-004",
+  "pregunta": "¿Qué es un dato personal?",
+  "respuesta": "Toda información sobre una persona física identificada o identificable.",
+  "cita": "art. 4.1 RGPD",
+  "seccion": "2. Marco normativo y conceptos clave",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-005",
+  "pregunta": "Responsable y encargado del tratamiento: diferencia",
+  "respuesta": "Responsable: decide fines y medios. Encargado: trata los datos por cuenta del responsable.",
+  "cita": "art. 4.7 y 4.8 RGPD",
+  "seccion": "2. Marco normativo y conceptos clave",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-006",
+  "pregunta": "Requisitos del consentimiento según el RGPD",
+  "respuesta": "Libre, específico, informado e inequívoco, mediante declaración o clara acción afirmativa.",
+  "cita": "art. 4.11 RGPD",
+  "seccion": "2. Marco normativo y conceptos clave",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-007",
+  "pregunta": "¿Son datos personales los de una empresa (persona jurídica)?",
+  "respuesta": "No. El RGPD protege a personas físicas; los datos de sus empleados sí lo son.",
+  "cita": "art. 1 y 4.1 RGPD",
+  "seccion": "2. Marco normativo y conceptos clave",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-008",
+  "pregunta": "¿Un dato seudonimizado sigue siendo dato personal?",
+  "respuesta": "Sí; solo deja de serlo el dato anonimizado de forma irreversible.",
+  "cita": "art. 4.5 RGPD",
+  "seccion": "2. Marco normativo y conceptos clave",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-009",
+  "pregunta": "Principios del art. 5 RGPD",
+  "respuesta": "Licitud, lealtad y transparencia; limitación de la finalidad; minimización; exactitud; limitación del plazo de conservación; integridad y confidencialidad; responsabilidad proactiva.",
+  "cita": "art. 5 RGPD",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-010",
+  "pregunta": "¿El derecho de acceso es un principio del art. 5 RGPD?",
+  "respuesta": "No. Es un derecho (art. 15 RGPD), no un principio.",
+  "cita": "art. 5 RGPD (JCyL Aux. 2024)",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-011",
+  "pregunta": "¿Qué es la responsabilidad proactiva?",
+  "respuesta": "El responsable cumple los principios y es capaz de demostrarlo.",
+  "cita": "art. 5.2 RGPD",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-012",
+  "pregunta": "Principio de minimización",
+  "respuesta": "Datos adecuados, pertinentes y limitados a lo necesario para los fines.",
+  "cita": "art. 5.1.c RGPD",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-013",
+  "pregunta": "¿Cuántas bases de licitud hay en el art. 6.1 RGPD?",
+  "respuesta": "Seis: consentimiento, contrato, obligación legal, intereses vitales, interés público o poderes públicos, interés legítimo.",
+  "cita": "art. 6.1 RGPD",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-014",
+  "pregunta": "¿Puede la Administración usar el interés legítimo en el ejercicio de sus funciones?",
+  "respuesta": "No. Las autoridades públicas no pueden basarse en él en el ejercicio de sus funciones.",
+  "cita": "art. 6.1, párrafo final, RGPD",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-015",
+  "pregunta": "¿Necesita la Administración siempre el consentimiento para tratar datos?",
+  "respuesta": "No. Suele basarse en una obligación legal o en una misión de interés público previstas en norma con rango de ley.",
+  "cita": "art. 6.1.c y e RGPD; art. 8 LO 3/2018",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-016",
+  "pregunta": "Deber de confidencialidad del art. 5 LO 3/2018: ¿quién está obligado?",
+  "respuesta": "Responsables, encargados y todas las personas que intervengan en cualquier fase del tratamiento.",
+  "cita": "art. 5.1 LO 3/2018",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-017",
+  "pregunta": "¿Se mantiene el deber de confidencialidad al dejar el puesto?",
+  "respuesta": "Sí, aunque haya terminado la relación con el responsable o encargado.",
+  "cita": "art. 5.3 LO 3/2018",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-018",
+  "pregunta": "¿Qué relación hay entre deber de confidencialidad y secreto profesional?",
+  "respuesta": "El deber de confidencialidad es complementario del secreto profesional.",
+  "cita": "art. 5.2 LO 3/2018",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-019",
+  "pregunta": "¿Qué es la información por capas?",
+  "respuesta": "Una información básica en el formulario (responsable, finalidad, derechos) y un enlace o medio para el resto.",
+  "cita": "art. 11 LO 3/2018",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-020",
+  "pregunta": "¿Desde qué edad puede un menor consentir el tratamiento de sus datos?",
+  "respuesta": "Desde que es mayor de 14 años.",
+  "cita": "art. 7.1 LO 3/2018",
+  "seccion": "4. Consentimiento, menores, fallecidos y categorías especiales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-021",
+  "pregunta": "¿En nombre de quién pueden ejercer los padres, en cualquier caso, los derechos de protección de datos?",
+  "respuesta": "De los menores de catorce años.",
+  "cita": "art. 12.6 LO 3/2018",
+  "seccion": "4. Consentimiento, menores, fallecidos y categorías especiales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-022",
+  "pregunta": "¿Cómo se retira el consentimiento?",
+  "respuesta": "En cualquier momento y de forma tan fácil como se dio; no invalida lo hecho antes.",
+  "cita": "art. 7.3 RGPD",
+  "seccion": "4. Consentimiento, menores, fallecidos y categorías especiales",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-023",
+  "pregunta": "Datos de fallecidos: ¿quién puede pedir acceso, rectificación o supresión?",
+  "respuesta": "Las personas vinculadas por razones familiares o de hecho y los herederos (y las designadas por el fallecido).",
+  "cita": "art. 3 LO 3/2018",
+  "seccion": "4. Consentimiento, menores, fallecidos y categorías especiales",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-024",
+  "pregunta": "¿Cuándo no pueden los familiares acceder a los datos del fallecido?",
+  "respuesta": "Si el fallecido lo prohibió expresamente o lo establece una ley (no un reglamento).",
+  "cita": "art. 3.1 LO 3/2018",
+  "seccion": "4. Consentimiento, menores, fallecidos y categorías especiales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-025",
+  "pregunta": "Aunque el fallecido lo prohíba, ¿qué pueden seguir viendo los herederos?",
+  "respuesta": "Los datos de carácter patrimonial del causante.",
+  "cita": "art. 3.1 LO 3/2018",
+  "seccion": "4. Consentimiento, menores, fallecidos y categorías especiales",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-026",
+  "pregunta": "¿Los datos de salud son categoría especial?",
+  "respuesta": "Sí, junto con origen étnico, opiniones políticas, religión, afiliación sindical, genéticos, biométricos y vida u orientación sexual.",
+  "cita": "art. 9.1 RGPD",
+  "seccion": "4. Consentimiento, menores, fallecidos y categorías especiales",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-027",
+  "pregunta": "¿Basta el consentimiento para tratar datos cuya finalidad principal sea identificar la ideología o la orientación sexual?",
+  "respuesta": "No. El solo consentimiento no basta.",
+  "cita": "art. 9.1 LO 3/2018",
+  "seccion": "4. Consentimiento, menores, fallecidos y categorías especiales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-028",
+  "pregunta": "Derechos de los interesados",
+  "respuesta": "Acceso, rectificación, supresión, limitación, portabilidad, oposición y no ser objeto de decisiones automatizadas.",
+  "cita": "arts. 15-22 RGPD; arts. 12-18 LO 3/2018",
+  "seccion": "5. Derechos de las personas interesadas",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-029",
+  "pregunta": "¿Existen los derechos de 'suspensión' o 'ratificación'?",
+  "respuesta": "No. Son opciones inventadas de examen.",
+  "cita": "arts. 12-18 LO 3/2018 (JCyL Adm. 2025)",
+  "seccion": "5. Derechos de las personas interesadas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-030",
+  "pregunta": "¿En qué artículo de la LO 3/2018 está la portabilidad?",
+  "respuesta": "En el art. 17 (en el RGPD, art. 20).",
+  "cita": "art. 17 LO 3/2018",
+  "seccion": "5. Derechos de las personas interesadas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-031",
+  "pregunta": "¿Sobre quién recae la prueba de haber respondido a una solicitud de derechos?",
+  "respuesta": "Sobre el responsable.",
+  "cita": "art. 12.4 LO 3/2018",
+  "seccion": "5. Derechos de las personas interesadas",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-032",
+  "pregunta": "Plazo para responder al ejercicio de un derecho",
+  "respuesta": "Un mes, prorrogable otros dos meses si es necesario, informando de la prórroga en el primer mes.",
+  "cita": "art. 12.3 RGPD",
+  "seccion": "5. Derechos de las personas interesadas",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-033",
+  "pregunta": "¿Se paga por ejercer los derechos?",
+  "respuesta": "No, son gratuitos; salvo solicitudes manifiestamente infundadas o excesivas.",
+  "cita": "art. 12.5 RGPD; art. 12.7 LO 3/2018",
+  "seccion": "5. Derechos de las personas interesadas",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-034",
+  "pregunta": "¿Cuándo puede considerarse repetitivo el derecho de acceso?",
+  "respuesta": "Si se ejerce más de una vez en seis meses, salvo causa legítima.",
+  "cita": "art. 13.3 LO 3/2018",
+  "seccion": "5. Derechos de las personas interesadas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-035",
+  "pregunta": "¿Cómo se entiende atendido el acceso sin enviar copia?",
+  "respuesta": "Si se facilita un sistema de acceso remoto, directo y seguro que garantice el acceso permanente a todos los datos.",
+  "cita": "art. 13.2 LO 3/2018",
+  "seccion": "5. Derechos de las personas interesadas",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-036",
+  "pregunta": "Portabilidad: ¿cuándo no se aplica?",
+  "respuesta": "A tratamientos necesarios para una misión de interés público o el ejercicio de poderes públicos.",
+  "cita": "art. 20.3 RGPD",
+  "seccion": "5. Derechos de las personas interesadas",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-037",
+  "pregunta": "¿Cómo se computan los días en la LO 3/2018 y el RGPD?",
+  "respuesta": "Hábiles, excluidos sábados, domingos y festivos; los meses, de fecha a fecha.",
+  "cita": "DA 3.ª LO 3/2018",
+  "seccion": "5. Derechos de las personas interesadas",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-038",
+  "pregunta": "¿Qué es el bloqueo de datos?",
+  "respuesta": "Identificar y reservar los datos rectificados o suprimidos para impedir su tratamiento, salvo para jueces, Fiscal o Administraciones, mientras prescriben las responsabilidades.",
+  "cita": "art. 32 LO 3/2018",
+  "seccion": "5. Derechos de las personas interesadas",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-039",
+  "pregunta": "¿Qué deben publicar las Administraciones sobre sus tratamientos?",
+  "respuesta": "Un inventario de actividades de tratamiento, accesible por medios electrónicos, con su base legal.",
+  "cita": "art. 31.2 LO 3/2018",
+  "seccion": "6. Obligaciones del responsable y del encargado; seguridad y brechas",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-040",
+  "pregunta": "Que el encargado acceda a los datos, ¿es una comunicación de datos?",
+  "respuesta": "No.",
+  "cita": "art. 33.1 LO 3/2018",
+  "seccion": "6. Obligaciones del responsable y del encargado; seguridad y brechas",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-041",
+  "pregunta": "¿Qué pasa si el encargado usa los datos para sus propios fines?",
+  "respuesta": "Pasa a ser considerado responsable del tratamiento.",
+  "cita": "art. 28.10 RGPD; art. 33.2 LO 3/2018 (quien actúa en su propio nombre)",
+  "seccion": "6. Obligaciones del responsable y del encargado; seguridad y brechas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-042",
+  "pregunta": "Brecha de seguridad: ¿en qué plazo se notifica a la autoridad de control?",
+  "respuesta": "Sin dilación indebida y, si es posible, antes de 72 horas desde que se tenga constancia.",
+  "cita": "art. 33 RGPD",
+  "seccion": "6. Obligaciones del responsable y del encargado; seguridad y brechas",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-043",
+  "pregunta": "¿Cuándo hay que comunicar la brecha a los afectados?",
+  "respuesta": "Cuando sea probable un alto riesgo para sus derechos.",
+  "cita": "art. 34 RGPD",
+  "seccion": "6. Obligaciones del responsable y del encargado; seguridad y brechas",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-044",
+  "pregunta": "¿Cuándo es obligatoria la evaluación de impacto (EIPD)?",
+  "respuesta": "Antes del tratamiento, si es probable un alto riesgo (p. ej., categorías especiales a gran escala).",
+  "cita": "art. 35 RGPD",
+  "seccion": "6. Obligaciones del responsable y del encargado; seguridad y brechas",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-045",
+  "pregunta": "¿Qué medidas de seguridad se aplican en el sector público?",
+  "respuesta": "Las del Esquema Nacional de Seguridad.",
+  "cita": "DA 1.ª LO 3/2018",
+  "seccion": "6. Obligaciones del responsable y del encargado; seguridad y brechas",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-046",
+  "pregunta": "¿Necesita DPD toda Administración pública?",
+  "respuesta": "Sí: todo tratamiento de una autoridad u organismo público (salvo tribunales en función judicial).",
+  "cita": "art. 37.1.a RGPD",
+  "seccion": "7. El delegado de protección de datos (DPD)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-047",
+  "pregunta": "¿Qué centros sanitarios deben tener DPD?",
+  "respuesta": "Los obligados a mantener historias clínicas, salvo profesionales que ejerzan a título individual.",
+  "cita": "art. 34.1.l LO 3/2018",
+  "seccion": "7. El delegado de protección de datos (DPD)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-048",
+  "pregunta": "¿Puede ser sancionado o removido el DPD por ejercer sus funciones?",
+  "respuesta": "No, salvo dolo o negligencia grave.",
+  "cita": "art. 36.2 LO 3/2018",
+  "seccion": "7. El delegado de protección de datos (DPD)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-049",
+  "pregunta": "¿A quién no se aplica el régimen sancionador de la LO 3/2018?",
+  "respuesta": "Al delegado de protección de datos.",
+  "cita": "art. 70.2 LO 3/2018",
+  "seccion": "7. El delegado de protección de datos (DPD)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-050",
+  "pregunta": "Reclamación ante el DPD: plazo para contestar",
+  "respuesta": "Dos meses (si la remite la AEPD, un mes).",
+  "cita": "art. 37 LO 3/2018",
+  "seccion": "7. El delegado de protección de datos (DPD)",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-051",
+  "pregunta": "Plazo para comunicar a la AEPD el nombramiento o cese del DPD",
+  "respuesta": "Diez días.",
+  "cita": "art. 34.3 LO 3/2018",
+  "seccion": "7. El delegado de protección de datos (DPD)",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-052",
+  "pregunta": "Naturaleza de la AEPD",
+  "respuesta": "Autoridad administrativa independiente de ámbito estatal, con personalidad jurídica propia; se relaciona con el Gobierno a través del Ministerio de Justicia.",
+  "cita": "art. 44 LO 3/2018",
+  "seccion": "8. Autoridades de control, infracciones, sanciones y régimen de las Administraciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-053",
+  "pregunta": "Mandato de la Presidencia de la AEPD",
+  "respuesta": "Cinco años, renovable una vez.",
+  "cita": "art. 48 LO 3/2018",
+  "seccion": "8. Autoridades de control, infracciones, sanciones y régimen de las Administraciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-054",
+  "pregunta": "¿Ante quién se recurren los actos de la AEPD?",
+  "respuesta": "Sala de lo Contencioso-administrativo de la Audiencia Nacional.",
+  "cita": "art. 48.6 LO 3/2018",
+  "seccion": "8. Autoridades de control, infracciones, sanciones y régimen de las Administraciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-055",
+  "pregunta": "Códigos de conducta: ¿a quién vinculan?",
+  "respuesta": "A quienes se adhieran a ellos.",
+  "cita": "art. 38 LO 3/2018 (Sacyl Aux. 2022)",
+  "seccion": "8. Autoridades de control, infracciones, sanciones y régimen de las Administraciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-056",
+  "pregunta": "Prescripción de las infracciones",
+  "respuesta": "Muy graves 3 años; graves 2 años; leves 1 año.",
+  "cita": "arts. 72-74 LO 3/2018",
+  "seccion": "8. Autoridades de control, infracciones, sanciones y régimen de las Administraciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-057",
+  "pregunta": "Prescripción de las sanciones según su importe",
+  "respuesta": "Hasta 40.000 €: 1 año; de 40.001 a 300.000 €: 2 años; más de 300.000 €: 3 años.",
+  "cita": "art. 78 LO 3/2018",
+  "seccion": "8. Autoridades de control, infracciones, sanciones y régimen de las Administraciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-058",
+  "pregunta": "¿Multa la AEPD a un Ayuntamiento infractor?",
+  "respuesta": "No. Declara la infracción, ordena corregirla y puede proponer actuaciones disciplinarias.",
+  "cita": "art. 77 LO 3/2018",
+  "seccion": "8. Autoridades de control, infracciones, sanciones y régimen de las Administraciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-059",
+  "pregunta": "Vulnerar el deber de confidencialidad, ¿qué infracción es?",
+  "respuesta": "Muy grave.",
+  "cita": "art. 72 LO 3/2018",
+  "seccion": "8. Autoridades de control, infracciones, sanciones y régimen de las Administraciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-060",
+  "pregunta": "Procedimiento ante la AEPD por no atender un derecho: plazo",
+  "respuesta": "Seis meses desde la admisión; si no se resuelve, puede entenderse estimada la reclamación.",
+  "cita": "art. 64.1 LO 3/2018",
+  "seccion": "8. Autoridades de control, infracciones, sanciones y régimen de las Administraciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-061",
+  "pregunta": "Videovigilancia: plazo máximo de conservación de las imágenes",
+  "respuesta": "Un mes desde su captación, salvo que acrediten actos contra personas, bienes o instalaciones.",
+  "cita": "art. 22.3 LO 3/2018",
+  "seccion": "9. Supuestos específicos: videovigilancia, publicación de actos y derechos digitales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-062",
+  "pregunta": "Videovigilancia: plazo para entregar imágenes de un delito a la autoridad",
+  "respuesta": "72 horas desde que se conozca la grabación.",
+  "cita": "art. 22.3 LO 3/2018",
+  "seccion": "9. Supuestos específicos: videovigilancia, publicación de actos y derechos digitales",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-063",
+  "pregunta": "¿Dónde nunca se puede grabar en el trabajo?",
+  "respuesta": "En lugares de descanso o esparcimiento: vestuarios, aseos, comedores y análogos.",
+  "cita": "art. 89 LO 3/2018",
+  "seccion": "9. Supuestos específicos: videovigilancia, publicación de actos y derechos digitales",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-064",
+  "pregunta": "¿Cómo se identifica a una persona al publicar un acto administrativo?",
+  "respuesta": "Nombre y apellidos + cuatro cifras numéricas aleatorias del DNI, NIE o pasaporte.",
+  "cita": "DA 7.ª.1 LO 3/2018",
+  "seccion": "9. Supuestos específicos: videovigilancia, publicación de actos y derechos digitales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-065",
+  "pregunta": "¿Cómo se identifica al afectado en una notificación por anuncio?",
+  "respuesta": "Exclusivamente con el número completo del documento de identidad.",
+  "cita": "DA 7.ª.1 LO 3/2018",
+  "seccion": "9. Supuestos específicos: videovigilancia, publicación de actos y derechos digitales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-066",
+  "pregunta": "Derecho a la desconexión digital: ¿en qué artículo?",
+  "respuesta": "Art. 88 LO 3/2018; el empleador elabora una política interna, previa audiencia de los representantes.",
+  "cita": "art. 88 LO 3/2018",
+  "seccion": "9. Supuestos específicos: videovigilancia, publicación de actos y derechos digitales",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-067",
+  "pregunta": "¿Para qué puede el empleador acceder a los dispositivos digitales del empleado?",
+  "respuesta": "Solo para controlar el cumplimiento de obligaciones laborales o estatutarias y garantizar la integridad de los dispositivos.",
+  "cita": "art. 87.2 LO 3/2018",
+  "seccion": "9. Supuestos específicos: videovigilancia, publicación de actos y derechos digitales",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-068",
+  "pregunta": "Decreto 22/2021 CyL: ¿a qué se destinan los medios digitales del personal?",
+  "respuesta": "Exclusivamente al cumplimiento de sus obligaciones laborales o estatutarias.",
+  "cita": "art. 22 Decreto 22/2021 CyL (JCyL Aux. 2024)",
+  "seccion": "10. Protección de datos en la Administración de Castilla y León: Decreto 22/2021 y obligaciones del personal",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-069",
+  "pregunta": "Decreto 22/2021: ¿cómo deben ser las medidas de acceso de la Administración a los medios digitales?",
+  "respuesta": "Idóneas, necesarias y proporcionales; y solo sobre medios de titularidad pública.",
+  "cita": "art. 22.2 Decreto 22/2021 CyL",
+  "seccion": "10. Protección de datos en la Administración de Castilla y León: Decreto 22/2021 y obligaciones del personal",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-070",
+  "pregunta": "Decreto 22/2021: obligación básica del personal respecto de los datos",
+  "respuesta": "Acceder solo con autorización por sus funciones y guardar el deber de confidencialidad.",
+  "cita": "art. 27 Decreto 22/2021 CyL (JCyL Adm. 2026)",
+  "seccion": "10. Protección de datos en la Administración de Castilla y León: Decreto 22/2021 y obligaciones del personal",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-071",
+  "pregunta": "¿Quiénes son responsables del tratamiento en la Junta de CyL?",
+  "respuesta": "Los titulares de los centros directivos de consejerías, organismos autónomos y entes públicos.",
+  "cita": "Decreto 22/2021 (según tema 3 ECLAP)",
+  "seccion": "10. Protección de datos en la Administración de Castilla y León: Decreto 22/2021 y obligaciones del personal",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-072",
+  "pregunta": "¿Dónde publica la Junta su inventario de actividades de tratamiento?",
+  "respuesta": "En el Portal de Gobierno Abierto.",
+  "cita": "Decreto 22/2021 (según tema 3 ECLAP); art. 31.2 LO 3/2018",
+  "seccion": "10. Protección de datos en la Administración de Castilla y León: Decreto 22/2021 y obligaciones del personal",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-073",
+  "pregunta": "Llevarse a casa un pendrive con datos de solicitantes: ¿qué hace falta?",
+  "respuesta": "Autorización previa: tratar datos en dispositivos portátiles o fuera de las dependencias requiere permiso.",
+  "cita": "Decreto 22/2021 (obligaciones del personal, ECLAP)",
+  "seccion": "10. Protección de datos en la Administración de Castilla y León: Decreto 22/2021 y obligaciones del personal",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-074",
+  "pregunta": "¿Qué personal accede a la historia clínica solo a los datos imprescindibles?",
+  "respuesta": "El personal no sanitario (administrativo y de gestión).",
+  "cita": "art. 13 Decreto 101/2005; art. 16.4 Ley 41/2002",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-075",
+  "pregunta": "¿Qué figura en la carpeta de la historia clínica?",
+  "respuesta": "Solo el centro, el nombre y apellidos del paciente y el número de historia.",
+  "cita": "art. 8.2 Decreto 101/2005",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "nivel": "basico"
+ },
+ {
+  "id": "LOPD-076",
+  "pregunta": "¿Cuánto tiempo debe pasar para volver a acceder a los mismos datos de la historia clínica?",
+  "respuesta": "Doce meses desde el acceso anterior, salvo causa justificada.",
+  "cita": "art. 14.4 Decreto 101/2005",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-077",
+  "pregunta": "¿Desde qué edad decide el menor si su representante accede a su historia clínica?",
+  "respuesta": "Desde los 16 años cumplidos.",
+  "cita": "art. 15 Decreto 101/2005",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-078",
+  "pregunta": "¿Qué es documentación pasiva según el Decreto 101/2005?",
+  "respuesta": "La de fallecidos o pacientes sin actividad asistencial en 5 años (3 en atención especializada).",
+  "cita": "art. 19 Decreto 101/2005",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-079",
+  "pregunta": "Plazo mínimo general de conservación de la documentación clínica",
+  "respuesta": "Cinco años desde el alta de cada proceso o desde el fallecimiento.",
+  "cita": "art. 21 Decreto 101/2005; art. 17 Ley 41/2002",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-080",
+  "pregunta": "¿El informe clínico de alta se puede destruir a los cinco años?",
+  "respuesta": "No: se conserva indefinidamente, como el consentimiento informado o los informes de quirófano.",
+  "cita": "art. 21 Decreto 101/2005",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "nivel": "trampa"
+ },
+ {
+  "id": "LOPD-081",
+  "pregunta": "¿Qué deben registrar los centros sobre cada acceso a la historia clínica?",
+  "respuesta": "Constancia de todo acceso: quién, cuándo y para qué.",
+  "cita": "Decreto 101/2005 (Sacyl Adm. 2023; artículo no verificado)",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "nivel": "clave"
+ },
+ {
+  "id": "LOPD-082",
+  "pregunta": "Acceso del paciente a su historia: ¿qué no se le facilita?",
+  "respuesta": "Datos de terceros ni anotaciones subjetivas de los profesionales.",
+  "cita": "art. 14 Decreto 101/2005; art. 18 Ley 41/2002",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "nivel": "basico"
+ }
+]

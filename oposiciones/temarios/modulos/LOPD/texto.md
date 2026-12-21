@@ -387,7 +387,7 @@ Esta sección cubre la parte de protección de datos de los temas sanitarios de 
 6. **Derechos:** acceso, rectificación, supresión, limitación, **portabilidad (art. 17 LO 3/2018)**, oposición y no ser objeto de decisiones automatizadas. No existen "suspensión" ni "ratificación".
 7. **Respuesta en un mes**, prorrogable **dos meses** más; gratuita; la **prueba** de haber respondido recae en el **responsable** (art. 12.4 LO 3/2018).
 8. **Brecha de seguridad:** notificar a la autoridad en **72 horas**; a los afectados si hay **alto riesgo**.
-9. **DPD** obligatorio en toda Administración y en los centros sanitarios con historias clínicas; no puede ser sancionado por sus funciones salvo dolo o negligencia grave; **no le se aplica el régimen sancionador** (art. 70.2).
+9. **DPD** obligatorio en toda Administración y en los centros sanitarios con historias clínicas; no puede ser sancionado por sus funciones salvo dolo o negligencia grave; **no se le aplica el régimen sancionador** (art. 70.2).
 10. **Infracciones:** muy graves prescriben a los **3 años**, graves a los **2**, leves a **1**; **sanciones**: hasta 40.000 € en 1 año, de 40.001 a 300.000 € en **2 años**, más de 300.000 € en 3 años (art. 78).
 11. A las **Administraciones** no se les multa: se **declara la infracción** y se proponen **actuaciones disciplinarias** (art. 77).
 12. **Videovigilancia:** supresión en **un mes**, entrega a la autoridad en **72 horas**, cartel informativo; nunca en vestuarios, aseos o comedores (arts. 22 y 89).

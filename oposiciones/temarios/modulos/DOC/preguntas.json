@@ -1,0 +1,827 @@
+[
+ {
+  "id": "DOC-N001",
+  "enunciado": "Según el artículo 49.1 de la Ley 16/1985, del Patrimonio Histórico Español, se entiende por documento toda expresión en lenguaje natural o convencional y cualquier otra expresión gráfica, sonora o en imagen, recogidas en cualquier tipo de soporte material:",
+  "opciones": {
+   "a": "incluso los soportes informáticos, excluyéndose los ejemplares no originales de ediciones.",
+   "b": "excepto los soportes informáticos, que se rigen por su normativa propia.",
+   "c": "incluso los soportes informáticos y los ejemplares de ediciones.",
+   "d": "siempre que tenga más de cuarenta años de antigüedad."
+  },
+  "correcta": "a",
+  "cita": "art. 49.1 Ley 16/1985",
+  "explicacion": "Literal del art. 49.1 (salió en Sacyl 2026). b) invierte la regla; c) incluye lo que la ley excluye; d) confunde con la antigüedad del documento histórico.",
+  "temas": {
+   "sacyl-aux": 15,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N002",
+  "enunciado": "Conforme al artículo 26.3 de la Ley 39/2015, NO requieren firma electrónica:",
+  "opciones": {
+   "a": "Las resoluciones que ponen fin al procedimiento.",
+   "b": "Los documentos electrónicos publicados con carácter meramente informativo y los que no formen parte de un expediente administrativo.",
+   "c": "Las copias auténticas de documentos privados.",
+   "d": "Los certificados expedidos por el secretario de un órgano colegiado."
+  },
+  "correcta": "b",
+  "cita": "art. 26.3 LPAC",
+  "explicacion": "El art. 26.3 exime de firma a los meramente informativos y a los que no forman parte de un expediente (siempre identificando su origen). Las demás opciones son documentos que producen efectos y deben firmarse.",
+  "temas": {
+   "sacyl-aux": 15,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N003",
+  "enunciado": "Entre los requisitos de validez de los documentos electrónicos administrativos del artículo 26.2 de la Ley 39/2015 NO figura:",
+  "opciones": {
+   "a": "Incorporar una referencia temporal del momento en que han sido emitidos.",
+   "b": "Incorporar los metadatos mínimos exigidos.",
+   "c": "Contener información archivada en un soporte físico, preferentemente papel.",
+   "d": "Incorporar las firmas electrónicas que correspondan."
+  },
+  "correcta": "c",
+  "cita": "art. 26.2 LPAC",
+  "explicacion": "El art. 26.2.a habla de soporte electrónico, no físico (trampa usada en JCyL Administrativo). Las otras tres son requisitos literales.",
+  "temas": {
+   "sacyl-aux": 15,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N004",
+  "enunciado": "Según la clasificación de los documentos administrativos por su función, un certificado es un documento:",
+  "opciones": {
+   "a": "De decisión.",
+   "b": "De transmisión.",
+   "c": "De juicio.",
+   "d": "De constancia."
+  },
+  "correcta": "d",
+  "cita": "Clasificación doctrinal (pregunta JCyL 2024)",
+  "explicacion": "El certificado acredita hechos o actos que constan en archivos o registros: constancia. Decisión es la resolución; transmisión, el oficio o la notificación; juicio, el informe.",
+  "temas": {
+   "sacyl-aux": 15,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N005",
+  "enunciado": "¿Qué documento administrativo se utiliza para comunicar la existencia de hechos o actos a otras personas, órganos o entidades?",
+  "opciones": {
+   "a": "El acta.",
+   "b": "El oficio.",
+   "c": "La diligencia.",
+   "d": "El informe."
+  },
+  "correcta": "b",
+  "cita": "Clasificación doctrinal (pregunta Sacyl 2022)",
+  "explicacion": "El oficio es documento de transmisión. Acta y diligencia son de constancia; el informe es de juicio.",
+  "temas": {
+   "sacyl-aux": 15,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N006",
+  "enunciado": "De acuerdo con el artículo 70.4 de la Ley 39/2015, forman parte del expediente administrativo:",
+  "opciones": {
+   "a": "Las notas y borradores elaborados por el personal tramitador.",
+   "b": "Los juicios de valor emitidos por las Administraciones Públicas.",
+   "c": "Los informes, preceptivos y facultativos, solicitados antes de la resolución que ponga fin al procedimiento.",
+   "d": "Los resúmenes y comunicaciones internas entre órganos."
+  },
+  "correcta": "c",
+  "cita": "art. 70.4 LPAC",
+  "explicacion": "El art. 70.4 excluye la información auxiliar o de apoyo (a, b y d), salvo los informes solicitados antes de resolver, que sí se incorporan.",
+  "temas": {
+   "sacyl-aux": 15,
+   "ayto-aux": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N007",
+  "enunciado": "Según el artículo 14.11 de la Ley Orgánica 3/2007, es criterio general de actuación de los poderes públicos:",
+  "opciones": {
+   "a": "La implantación de un lenguaje no sexista en el ámbito administrativo y su fomento en la totalidad de las relaciones sociales, culturales y artísticas.",
+   "b": "La prohibición del uso del masculino genérico en todas las normas.",
+   "c": "La obligación de desdoblar siempre el género en los documentos administrativos.",
+   "d": "La traducción de los documentos a lectura fácil."
+  },
+  "correcta": "a",
+  "cita": "art. 14.11 LO 3/2007",
+  "explicacion": "Literal del art. 14.11. La ley no prohíbe el masculino genérico ni impone el desdoblamiento sistemático (b, c); la lectura fácil (d) es materia de accesibilidad.",
+  "temas": {
+   "sacyl-aux": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N008",
+  "enunciado": "Para comprobar si un texto incurre en sexismo lingüístico se aplica:",
+  "opciones": {
+   "a": "La regla de la concordancia.",
+   "b": "La regla de inversión.",
+   "c": "La regla de la economía del lenguaje.",
+   "d": "La regla del genérico colectivo."
+  },
+  "correcta": "b",
+  "cita": "Guías de lenguaje no sexista (pregunta Sacyl 2022)",
+  "explicacion": "Se invierte el género: si la frase resultante es inaceptable, había sexismo. Las otras no son pruebas de detección; el genérico colectivo es una técnica para corregir.",
+  "temas": {
+   "sacyl-aux": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N009",
+  "enunciado": "¿Cuál de las siguientes expresiones es la alternativa no sexista recomendada para 'los usuarios firmarán la solicitud'?",
+  "opciones": {
+   "a": "Los/as usuarios/as firmarán la solicitud.",
+   "b": "Las personas usuarias firmarán la solicitud.",
+   "c": "Los usuarios (ambos sexos) firmarán la solicitud.",
+   "d": "Las usuarias firmarán la solicitud."
+  },
+  "correcta": "b",
+  "cita": "Guías de lenguaje no sexista",
+  "explicacion": "Se recomiendan genéricos o perífrasis ('personas usuarias'). La barra dificulta la lectura (a), la aclaración entre paréntesis no resuelve el problema (c) y el femenino excluye a los hombres (d).",
+  "temas": {
+   "sacyl-aux": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N010",
+  "enunciado": "Según el artículo 27.1 de la Ley 39/2015, las copias auténticas de documentos privados:",
+  "opciones": {
+   "a": "Tienen validez a todos los efectos.",
+   "b": "Surten únicamente efectos administrativos.",
+   "c": "No pueden expedirse por la Administración.",
+   "d": "Solo valen en la Administración que las expidió."
+  },
+  "correcta": "b",
+  "cita": "art. 27.1 LPAC",
+  "explicacion": "Literal: 'únicamente efectos administrativos'. Las copias auténticas de una Administración valen en las restantes, por eso d) es falsa; a) y c) contradicen la norma.",
+  "temas": {
+   "sacyl-aux": 15,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N011",
+  "enunciado": "El plazo para expedir las copias auténticas de documentos públicos administrativos solicitadas por el interesado es (art. 27.4 LPAC):",
+  "opciones": {
+   "a": "10 días.",
+   "b": "15 días.",
+   "c": "Un mes.",
+   "d": "Tres meses."
+  },
+  "correcta": "b",
+  "cita": "art. 27.4 LPAC",
+  "explicacion": "El art. 27.4 fija 15 días desde la recepción de la solicitud en el registro electrónico del órgano competente. Las otras cifras son plazos de otros trámites.",
+  "temas": {
+   "sacyl-aux": 15,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N012",
+  "enunciado": "Las copias en soporte papel de documentos electrónicos requerirán (art. 27.3.c LPAC):",
+  "opciones": {
+   "a": "Su compulsa con sello de tinta.",
+   "b": "Que figure la condición de copia y un código generado electrónicamente u otro sistema de verificación que permita contrastar su autenticidad en la sede electrónica.",
+   "c": "La firma manuscrita del jefe de servicio.",
+   "d": "Su legalización notarial."
+  },
+  "correcta": "b",
+  "cita": "art. 27.3.c LPAC",
+  "explicacion": "La copia en papel de un documento electrónico lleva la condición de copia y el CSV. La compulsa en papel ya no existe; la firma manuscrita o la legalización notarial no se exigen.",
+  "temas": {
+   "sacyl-aux": 15,
+   "ayto-aux": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N013",
+  "enunciado": "Según el artículo 70.2 de la Ley 39/2015, cuando se remita un expediente se acompañará:",
+  "opciones": {
+   "a": "Un índice no numerado de los documentos.",
+   "b": "Un índice numerado de todos los documentos que contenga.",
+   "c": "Únicamente la resolución final.",
+   "d": "Un resumen redactado por el instructor."
+  },
+  "correcta": "b",
+  "cita": "art. 70.2 LPAC",
+  "explicacion": "Literal: índice numerado. La opción a) es la trampa usada por el tribunal de la Junta; c) y d) no responden a la ley.",
+  "temas": {
+   "sacyl-aux": 15,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N014",
+  "enunciado": "El expediente electrónico que deba remitirse se enviará, según el artículo 70.3 LPAC:",
+  "opciones": {
+   "a": "Completo, foliado, autentificado y acompañado de un índice, asimismo autentificado.",
+   "b": "Únicamente con los documentos favorables al interesado.",
+   "c": "En papel, firmado por el secretario.",
+   "d": "Sin índice, porque el sistema lo genera solo."
+  },
+  "correcta": "a",
+  "cita": "art. 70.3 LPAC",
+  "explicacion": "Literal del art. 70.3. Las demás opciones contradicen el formato electrónico y la exigencia de índice autentificado.",
+  "temas": {
+   "sacyl-aux": 15,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N015",
+  "enunciado": "Las disposiciones de creación de los registros electrónicos se publicarán, según el artículo 16.1 LPAC, en:",
+  "opciones": {
+   "a": "El Boletín Oficial del Estado en todo caso.",
+   "b": "El Diario Oficial correspondiente.",
+   "c": "El tablón de anuncios del órgano.",
+   "d": "La sede electrónica del Ministerio de Hacienda."
+  },
+  "correcta": "b",
+  "cita": "art. 16.1 LPAC",
+  "explicacion": "La ley dice 'diario oficial correspondiente' (pregunta Ayto. Salamanca 2021): BOE, boletín autonómico o provincial según la Administración.",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21,
+   "ayto-aux": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N016",
+  "enunciado": "En la sede electrónica de acceso a cada registro figurará la relación actualizada de trámites que pueden:",
+  "opciones": {
+   "a": "Finalizarse en el mismo.",
+   "b": "Iniciarse en el mismo.",
+   "c": "Recurrirse en el mismo.",
+   "d": "Archivarse en el mismo."
+  },
+  "correcta": "b",
+  "cita": "art. 16.1 LPAC",
+  "explicacion": "El art. 16.1 dice 'iniciarse'. 'Finalizarse' fue la afirmación incorrecta del examen de la Junta de 2024.",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21,
+   "ayto-aux": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N017",
+  "enunciado": "¿En cuál de los siguientes lugares NO se pueden presentar documentos dirigidos a las Administraciones, según el artículo 16.4 LPAC?",
+  "opciones": {
+   "a": "En las oficinas de Correos.",
+   "b": "En las representaciones diplomáticas u oficinas consulares de España en el extranjero.",
+   "c": "En las oficinas de asistencia en materia de registros.",
+   "d": "En cualquier sucursal bancaria colaboradora."
+  },
+  "correcta": "d",
+  "cita": "art. 16.4 LPAC",
+  "explicacion": "El art. 16.4 recoge registros electrónicos, Correos, consulados y oficinas de asistencia. Las entidades bancarias solo intervienen para pagos (art. 16.6), no como lugar de presentación.",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21,
+   "ayto-aux": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N018",
+  "enunciado": "Como regla general, los documentos presentados de manera presencial ante las Administraciones Públicas:",
+  "opciones": {
+   "a": "Se archivan en papel en el expediente.",
+   "b": "Se digitalizan y se devuelven los originales al interesado.",
+   "c": "Se remiten en papel por valija al órgano destinatario.",
+   "d": "Se destruyen tras su digitalización."
+  },
+  "correcta": "b",
+  "cita": "art. 16.5 LPAC",
+  "explicacion": "Literal del art. 16.5 (pregunta Ayto. Salamanca 2021). Solo se custodian si una norma lo exige o no son digitalizables.",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21,
+   "ayto-aux": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N019",
+  "enunciado": "Los documentos presentados en papel que no puedan devolverse en el momento quedan a disposición del interesado durante:",
+  "opciones": {
+   "a": "Diez días.",
+   "b": "Un mes.",
+   "c": "Tres meses.",
+   "d": "Seis meses."
+  },
+  "correcta": "d",
+  "cita": "art. 53.1 RD 203/2021",
+  "explicacion": "El RD 203/2021 fija seis meses, salvo plazo mayor establecido reglamentariamente.",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21,
+   "ayto-aux": 19
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N020",
+  "enunciado": "Según el artículo 31.2 LPAC, la presentación en un día inhábil en el registro electrónico se entenderá realizada:",
+  "opciones": {
+   "a": "En el momento exacto de la presentación.",
+   "b": "En la primera hora del primer día hábil siguiente, salvo que una norma permita la recepción en día inhábil.",
+   "c": "A las 14.00 horas del primer día hábil siguiente.",
+   "d": "El último día hábil anterior."
+  },
+  "correcta": "b",
+  "cita": "art. 31.2.b LPAC",
+  "explicacion": "Literal del art. 31.2.b. El registro está abierto 24 horas, pero el cómputo arranca en la primera hora del siguiente hábil.",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21,
+   "ayto-aux": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N021",
+  "enunciado": "Según el artículo 5 del Decreto 13/2021, ¿cuál de las siguientes NO es una oficina de asistencia en materia de registros de la Administración de la Comunidad de Castilla y León?",
+  "opciones": {
+   "a": "Las oficinas generales.",
+   "b": "Las oficinas provinciales.",
+   "c": "Las oficinas departamentales.",
+   "d": "Los puntos de asistencia."
+  },
+  "correcta": "b",
+  "cita": "art. 5 Decreto 13/2021",
+  "explicacion": "Pregunta de Sacyl 2023. Existen oficinas generales, departamentales, puntos y otras unidades autorizadas; no existen oficinas provinciales.",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N022",
+  "enunciado": "Las oficinas departamentales de asistencia en materia de registros de la Junta:",
+  "opciones": {
+   "a": "Están en la sede de cada delegación territorial.",
+   "b": "Están en la sede de las consejerías y adscritas orgánicamente a la consejería correspondiente.",
+   "c": "Están en localidades distintas de la capital de provincia.",
+   "d": "Dependen del Ministerio de Hacienda."
+  },
+  "correcta": "b",
+  "cita": "arts. 5 y 7 Decreto 13/2021",
+  "explicacion": "Pregunta de JCyL 2024. Las generales están en las delegaciones (a); los puntos, fuera de la capital (c).",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N023",
+  "enunciado": "El horario de asistencia en materia de registros de las oficinas departamentales de la Junta es:",
+  "opciones": {
+   "a": "De 8.30 a 14.30 y de 16.30 a 18.30.",
+   "b": "De 9 a 14 horas.",
+   "c": "De 8 a 15 horas.",
+   "d": "Las 24 horas del día."
+  },
+  "correcta": "b",
+  "cita": "art. 10 Decreto 13/2021",
+  "explicacion": "Departamentales: 9 a 14. El horario con tarde es el de las oficinas generales; 24 horas solo el registro electrónico.",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N024",
+  "enunciado": "Las oficinas de asistencia en materia de registros de la Administración de la Comunidad de Castilla y León tienen la naturaleza de:",
+  "opciones": {
+   "a": "Unidad administrativa sin rango.",
+   "b": "Órgano administrativo.",
+   "c": "Organismo autónomo.",
+   "d": "Ente público de derecho privado."
+  },
+  "correcta": "b",
+  "cita": "art. 5.3 Decreto 13/2021",
+  "explicacion": "El decreto las califica de órgano administrativo (pregunta JCyL Administrativo). No tienen personalidad jurídica propia (c, d).",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N025",
+  "enunciado": "¿Cuál de las siguientes NO es una función de las oficinas de asistencia en materia de registros de la Junta (art. 12 Decreto 13/2021)?",
+  "opciones": {
+   "a": "Expedición de copias electrónicas auténticas de los documentos en papel.",
+   "b": "Información a la persona interesada sobre el estado del expediente administrativo.",
+   "c": "Exposición pública en el tablón de anuncios de actos remitidos por los órganos de gestión.",
+   "d": "Información sobre el estado del envío electrónico de su asiento."
+  },
+  "correcta": "b",
+  "cita": "art. 12 Decreto 13/2021",
+  "explicacion": "Pregunta JCyL 2024: la oficina informa del estado del envío del asiento, no del expediente, que corresponde al órgano tramitador.",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N026",
+  "enunciado": "Según el Decreto 13/2021, la información administrativa general:",
+  "opciones": {
+   "a": "Solo se facilita a quienes acrediten la condición de interesado.",
+   "b": "Se facilitará obligatoriamente a las personas sin exigir la acreditación de su personalidad ni legitimación.",
+   "c": "Requiere solicitud por escrito.",
+   "d": "Tiene carácter vinculante para la Administración."
+  },
+  "correcta": "b",
+  "cita": "art. 16 Decreto 13/2021",
+  "explicacion": "Pregunta JCyL 2024. La exigencia de ser interesado es de la información particular; la información es orientativa y no vinculante.",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21,
+   "ayto-aux": 24
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N027",
+  "enunciado": "La información relativa al estado o contenido de los procedimientos y a la identificación del personal responsable de su tramitación es, según el Decreto 13/2021:",
+  "opciones": {
+   "a": "Información general.",
+   "b": "Información particular.",
+   "c": "Información especializada.",
+   "d": "Publicidad activa."
+  },
+  "correcta": "b",
+  "cita": "art. 15 Decreto 13/2021",
+  "explicacion": "Es información particular (JCyL 2024) y solo se da a interesados o representantes.",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N028",
+  "enunciado": "Según el Decreto 13/2021, NO es objeto de registro:",
+  "opciones": {
+   "a": "Una solicitud de subvención en papel de una persona física.",
+   "b": "Un escrito de felicitación o invitación a un acto.",
+   "c": "Un recurso de alzada presentado presencialmente.",
+   "d": "Una solicitud dirigida al Ayuntamiento de Zamora."
+  },
+  "correcta": "b",
+  "cita": "art. 19 Decreto 13/2021",
+  "explicacion": "No se registran saludas, felicitaciones, invitaciones o publicidad. Los demás son escritos registrables, incluidos los dirigidos a otras Administraciones (art. 16.4 LPAC).",
+  "temas": {
+   "sacyl-aux": 16,
+   "jcyl-aux": 21
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N029",
+  "enunciado": "Según el artículo 151 del ROF, en todas las entidades locales habrá un Registro General:",
+  "opciones": {
+   "a": "Solo para la entrada de documentos.",
+   "b": "Para que conste la entrada de los documentos que se reciban y la salida de los que se despachen definitivamente.",
+   "c": "Que solo puede existir en municipios de gran población.",
+   "d": "Gestionado por la Diputación provincial."
+  },
+  "correcta": "b",
+  "cita": "art. 151.1 ROF",
+  "explicacion": "Literal del art. 151.1. El registro anota entradas y salidas y puede desconcentrarse (151.3).",
+  "temas": {
+   "ayto-aux": 19
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N030",
+  "enunciado": "En el registro de una entidad local, si el documento presentado no reúne los datos exigidos, se requerirá al firmante para que subsane en el plazo de:",
+  "opciones": {
+   "a": "Cinco días.",
+   "b": "Diez días.",
+   "c": "Quince días.",
+   "d": "Un mes."
+  },
+  "correcta": "b",
+  "cita": "art. 156.2 ROF",
+  "explicacion": "El ROF fija diez días con apercibimiento de archivo, igual que la subsanación general del art. 68 LPAC.",
+  "temas": {
+   "ayto-aux": 19
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N031",
+  "enunciado": "Según el artículo 192 del ROF, las comunicaciones de las entidades locales que se dirijan a las autoridades serán firmadas por:",
+  "opciones": {
+   "a": "El responsable de la Secretaría.",
+   "b": "Los Presidentes de las Corporaciones.",
+   "c": "El Interventor.",
+   "d": "El concejal delegado del área."
+  },
+  "correcta": "b",
+  "cita": "art. 192 ROF",
+  "explicacion": "Pregunta literal Ayto. Salamanca 2021. Las que dan traslado de acuerdos o resoluciones las firma el responsable de la Secretaría.",
+  "temas": {
+   "ayto-aux": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N032",
+  "enunciado": "Las certificaciones de los asientos del Registro General de una entidad local las autoriza:",
+  "opciones": {
+   "a": "El Alcalde.",
+   "b": "El Secretario.",
+   "c": "El jefe del Registro.",
+   "d": "El Pleno."
+  },
+  "correcta": "b",
+  "cita": "art. 162 ROF",
+  "explicacion": "El ROF atribuye al Secretario la autorización de las certificaciones de los asientos.",
+  "temas": {
+   "ayto-aux": 19
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N033",
+  "enunciado": "Según el artículo 3.1 de la Ley 6/1991, de Archivos y Patrimonio Documental de Castilla y León, el conjunto orgánico de documentos reunidos y conservados como garantía de derechos y fuente de información se denomina:",
+  "opciones": {
+   "a": "Expediente.",
+   "b": "Archivo.",
+   "c": "Patrimonio documental.",
+   "d": "Colección."
+  },
+  "correcta": "b",
+  "cita": "art. 3.1 Ley 6/1991",
+  "explicacion": "Es la definición de archivo (JCyL Administrativo). El expediente es el conjunto ordenado de un procedimiento (art. 70 LPAC); la colección no tiene carácter orgánico.",
+  "temas": {
+   "sacyl-aux": 20,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N034",
+  "enunciado": "Conforme a la normativa de archivos de Castilla y León, la documentación se divide según su uso en:",
+  "opciones": {
+   "a": "Pública, privada y mixta.",
+   "b": "Activa, semiactiva e inactiva.",
+   "c": "Original, copia y duplicado.",
+   "d": "Administrativa, judicial e histórica."
+  },
+  "correcta": "b",
+  "cita": "Normativa de archivos CyL (pregunta JCyL 2016)",
+  "explicacion": "Las tres edades del documento: activa (oficina), semiactiva (central/intermedio) e inactiva (histórico).",
+  "temas": {
+   "sacyl-aux": 20,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N035",
+  "enunciado": "La documentación de los centros integrantes del Sistema de Archivos de Castilla y León podrá eliminarse:",
+  "opciones": {
+   "a": "A criterio del jefe de la unidad productora.",
+   "b": "Únicamente conforme a los criterios establecidos en los calendarios de conservación.",
+   "c": "Transcurridos cinco años desde su producción.",
+   "d": "Cuando se haya digitalizado."
+  },
+  "correcta": "b",
+  "cita": "art. 37 Ley 6/1991 (pregunta JCyL 2016)",
+  "explicacion": "Solo se elimina según los calendarios de conservación; no por decisión individual ni por el mero paso del tiempo o la digitalización.",
+  "temas": {
+   "sacyl-aux": 20,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N036",
+  "enunciado": "Son tareas archivísticas:",
+  "opciones": {
+   "a": "Segregación, transcripción y mecanización.",
+   "b": "Ordenación, indización y descripción.",
+   "c": "Compulsa, registro y notificación.",
+   "d": "Foliado, firma y sellado."
+  },
+  "correcta": "b",
+  "cita": "Técnica archivística (pregunta Sacyl 2022)",
+  "explicacion": "Ordenación, indización y descripción (además de clasificación e instalación). Las otras son tareas de registro o tramitación.",
+  "temas": {
+   "sacyl-aux": 20,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N037",
+  "enunciado": "Indique el encabezamiento alfabético onomástico correcto:",
+  "opciones": {
+   "a": "Claudia La Fuente López.",
+   "b": "LA FUENTE LÓPEZ, Claudia.",
+   "c": "López, Claudia La Fuente.",
+   "d": "CLAUDIA, La Fuente López."
+  },
+  "correcta": "b",
+  "cita": "Técnica archivística (pregunta JCyL 2016)",
+  "explicacion": "Primero apellidos (en mayúscula), coma y nombre.",
+  "temas": {
+   "sacyl-aux": 20,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N038",
+  "enunciado": "Según el artículo 17.1 LPAC, cada Administración mantendrá un archivo electrónico único de los documentos electrónicos que correspondan a:",
+  "opciones": {
+   "a": "Todos los procedimientos, en trámite o finalizados.",
+   "b": "Procedimientos finalizados.",
+   "c": "Procedimientos sancionadores exclusivamente.",
+   "d": "Procedimientos iniciados a solicitud del interesado."
+  },
+  "correcta": "b",
+  "cita": "art. 17.1 LPAC",
+  "explicacion": "El archivo electrónico único recoge los documentos de procedimientos finalizados.",
+  "temas": {
+   "sacyl-aux": 20,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N039",
+  "enunciado": "De acuerdo con el artículo 46.1 de la Ley 40/2015, todos los documentos utilizados en las actuaciones administrativas se almacenarán por medios electrónicos:",
+  "opciones": {
+   "a": "En todo caso.",
+   "b": "Salvo cuando no sea posible.",
+   "c": "Solo si el interesado lo solicita.",
+   "d": "Solo los posteriores a 2016."
+  },
+  "correcta": "b",
+  "cita": "art. 46.1 LRJSP",
+  "explicacion": "Literal: 'salvo cuando no sea posible' (pregunta JCyL Administrativo).",
+  "temas": {
+   "sacyl-aux": 20,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N040",
+  "enunciado": "Según la Ley 6/1991 de Castilla y León, se considerarán documentos históricos los documentos públicos con una antigüedad superior a:",
+  "opciones": {
+   "a": "Veinticinco años.",
+   "b": "Cuarenta años.",
+   "c": "Cincuenta años.",
+   "d": "Cien años."
+  },
+  "correcta": "b",
+  "cita": "art. 4.3 Ley 6/1991",
+  "explicacion": "Cuarenta años para los públicos; cien años para los de particulares (art. 5.2).",
+  "temas": {
+   "sacyl-aux": 20,
+   "jcyl-aux": 24,
+   "ayto-aux": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N041",
+  "enunciado": "En Castilla y León, los documentos con información que pueda afectar a la intimidad de las personas no podrán ser consultados sin consentimiento expreso de los afectados hasta que transcurra un plazo de:",
+  "opciones": {
+   "a": "10 años desde su producción.",
+   "b": "25 años desde su fallecimiento, si se conoce la fecha, o 50 años desde la fecha de los documentos.",
+   "c": "50 años desde su fallecimiento.",
+   "d": "100 años desde la fecha del documento."
+  },
+  "correcta": "b",
+  "cita": "art. 21 Ley 6/1991 (redacción Ley 5/2016)",
+  "explicacion": "Regla del art. 21 de la Ley 6/1991 en la redacción de la Ley 5/2016 (JCyL 2026), coincidente con el art. 57 de la Ley 16/1985.",
+  "temas": {
+   "sacyl-aux": 15,
+   "jcyl-aux": 24
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N042",
+  "enunciado": "El acceso de quien tiene la condición de interesado a los documentos de un procedimiento en curso se rige:",
+  "opciones": {
+   "a": "Por la Ley 19/2013 de transparencia.",
+   "b": "Por la normativa reguladora del procedimiento administrativo.",
+   "c": "Por la Ley 6/1991 de archivos.",
+   "d": "Por el Reglamento General de Protección de Datos."
+  },
+  "correcta": "b",
+  "cita": "DA 1.ª.1 Ley 19/2013; art. 53.1.a LPAC",
+  "explicacion": "La DA 1.ª de la Ley 19/2013 remite al interesado a la normativa del procedimiento. La transparencia es para cualquier persona; la ley de archivos, para fondos archivados.",
+  "temas": {
+   "sacyl-aux": 15,
+   "jcyl-aux": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N043",
+  "enunciado": "La disposición transitoria primera de la Ley 39/2015 establece, sobre el archivo de documentos de procedimientos ya iniciados antes de su entrada en vigor, que:",
+  "opciones": {
+   "a": "Se rige por lo dispuesto en la normativa anterior.",
+   "b": "Debe adaptarse inmediatamente a la nueva ley.",
+   "c": "Se destruye una vez digitalizado.",
+   "d": "Se transfiere al Archivo General del Estado."
+  },
+  "correcta": "a",
+  "cita": "DT 1.ª LPAC",
+  "explicacion": "Pregunta JCyL 2026 y JCyL Administrativo: rige la normativa anterior; los documentos en papel de procedimientos ya finalizados se digitalizan siempre que sea posible.",
+  "temas": {
+   "sacyl-aux": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "DOC-N044",
+  "enunciado": "En las técnicas de archivo de historias clínicas, el sistema de dígito terminal consiste en:",
+  "opciones": {
+   "a": "Ordenar alfabéticamente por el apellido del paciente.",
+   "b": "Archivar las historias según las últimas cifras de su número, repartiéndolas de forma uniforme.",
+   "c": "Ordenar por fecha de alta.",
+   "d": "Asignar un código CIE-10 a cada historia."
+  },
+  "correcta": "b",
+  "cita": "Técnica archivística (módulo SALUD para la Ley 41/2002)",
+  "explicacion": "El dígito terminal es una ordenación numérica por las cifras finales. CIE-10 es un sistema de codificación de diagnósticos, no de ordenación física.",
+  "temas": {
+   "sacyl-aux": 20
+  },
+  "probable": false
+ },
+ {
+  "id": "DOC-N045",
+  "enunciado": "La transferencia de documentos en un sistema de archivos consiste en:",
+  "opciones": {
+   "a": "La destrucción controlada de documentos sin valor.",
+   "b": "El traslado ordenado de documentos de un archivo a otro según su edad, acompañado de una relación de entrega.",
+   "c": "La copia de un documento en otro soporte.",
+   "d": "El préstamo de un expediente a la oficina que lo solicita."
+  },
+  "correcta": "b",
+  "cita": "Técnica archivística; art. 37 Ley 6/1991 (calendarios)",
+  "explicacion": "Transferencia es el paso de oficina a central, intermedio o histórico. La destrucción es eliminación o expurgo; la copia y el préstamo son servicios distintos.",
+  "temas": {
+   "sacyl-aux": 20,
+   "ayto-aux": 26
+  },
+  "probable": false
+ }
+]

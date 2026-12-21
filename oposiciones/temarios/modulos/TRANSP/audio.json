@@ -1,0 +1,529 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Información y atención al público. Personas con discapacidad",
+   "temas": {
+    "sacyl-aux": [
+     16
+    ],
+    "jcyl-aux": [
+     20
+    ],
+    "ayto-aux": [
+     23,
+     24
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy hablamos de algo que harás todos los días: informar y atender al público. Y también de cómo atender a personas con discapacidad."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Informar es fácil: la gente pregunta y yo contesto lo que sé."
+    },
+    {
+     "p": "A",
+     "t": "Ojalá fuera tan fácil. Hay reglas. La primera: la información administrativa puede ser general o particular. Esa clasificación es por su contenido, y la pregunta salió así en Sacyl en 2026."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuál es la diferencia?"
+    },
+    {
+     "p": "A",
+     "t": "La general explica cómo funciona la Administración: qué órgano hace qué, qué requisitos tiene un trámite, dónde está una oficina, qué impreso hay que usar. La particular se refiere al estado o al contenido de un expediente concreto y a quién lo tramita."
+    },
+    {
+     "p": "B",
+     "t": "Entonces, si una señora me pregunta qué papeles hacen falta para una ayuda, le pido el DNI y compruebo que es vecina."
+    },
+    {
+     "p": "A",
+     "t": "Ese es justo el error que buscó el Ayuntamiento de Salamanca. La información general se da obligatoriamente a todas las personas y sin exigir ninguna acreditación de legitimación. Ni vecina, ni interesada, ni nada. Lo dicen el Real Decreto 208 de 1996 y el Decreto 13 de 2021 de Castilla y León."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la particular?"
+    },
+    {
+     "p": "A",
+     "t": "Esa solo a los interesados o a sus representantes. Si un señor pregunta cómo va el expediente de su vecino, no se le puede contestar."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y puedo decirle a la señora si le van a dar la ayuda?"
+    },
+    {
+     "p": "A",
+     "t": "No. La información es orientativa. No genera derechos ni expectativas, y no puede suponer una interpretación de la norma ni una opinión jurídica o económica. Tu papel es explicar conceptos, opciones y ayudar a rellenar impresos."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué funciones tiene una oficina de información?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 4 del Real Decreto 208 cita seis: recepción y acogida; orientación e información; gestión, que incluye recibir documentación inicial y resolver cuestiones urgentes y sencillas; recepción de sugerencias; recepción de quejas y reclamaciones; y asistencia en el derecho de petición. En Salamanca preguntaron cuáles eran y la respuesta era todas las anteriores."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo tiene que ser la atención?"
+    },
+    {
+     "p": "A",
+     "t": "La Ley 2 de 2010 de Castilla y León dice respetuosa, confidencial y adaptada a cada persona. Y la Ley 39, en su artículo 13, reconoce el derecho de todas las personas a ser tratadas con respeto y deferencia."
+    },
+    {
+     "p": "B",
+     "t": "Eso del respeto y deferencia está en el artículo 53, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "No, en el 13. El 53 es para los interesados en un procedimiento. El 13 es para todas las personas. Es una trampa habitual."
+    },
+    {
+     "p": "B",
+     "t": "En la práctica, ¿cómo atiendo bien?"
+    },
+    {
+     "p": "A",
+     "t": "Piensa en cinco momentos. Acogida: saludar, mirar a la persona, no seguir tecleando. Escucha: dejar hablar y luego concretar con preguntas. Información: lenguaje claro, frases cortas, comprobar que se ha entendido y dar por escrito lo importante. Derivación: si no es tuyo, decir exactamente adónde ir. Y cierre: preguntar si queda alguna duda."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si viene alguien muy enfadado?"
+    },
+    {
+     "p": "A",
+     "t": "Dejar que se exprese, no subir el tono, reconocer el problema y ofrecer algo concreto. Por ejemplo, mirar el estado de su expediente o explicarle cómo presentar una queja."
+    },
+    {
+     "p": "B",
+     "t": "Pasemos a discapacidad. ¿Cuándo se considera que alguien tiene discapacidad?"
+    },
+    {
+     "p": "A",
+     "t": "A efectos legales, con un grado reconocido igual o superior al treinta y tres por ciento. Lo dice el artículo 4 del texto refundido de 2013. Y quien tiene reconocida dependencia de grado uno se asimila al treinta y tres por ciento; grados dos y tres, al sesenta y cinco."
+    },
+    {
+     "p": "B",
+     "t": "¿Y se dice discapacitado?"
+    },
+    {
+     "p": "A",
+     "t": "La ley obliga a las Administraciones a decir persona con discapacidad. Primero la persona."
+    },
+    {
+     "p": "B",
+     "t": "Me suenan diseño universal y ajustes razonables. ¿Es lo mismo?"
+    },
+    {
+     "p": "A",
+     "t": "No. Diseño universal es pensar desde el principio un edificio, una web o un impreso para que lo pueda usar todo el mundo. Ajuste razonable es una adaptación concreta para una persona en un caso particular, sin una carga desproporcionada. Por ejemplo, una rampa en el diseño del edificio frente a imprimir un documento en letra grande para una persona concreta."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué tiene que tener una oficina accesible?"
+    },
+    {
+     "p": "A",
+     "t": "El Real Decreto 366 de 2007 da la pauta. Mostrador con una parte a la altura de una mesa, para quien va en silla de ruedas. Bucle de inducción magnética para las personas con audífono. Información en al menos dos de las tres modalidades sensoriales: visual, acústica y táctil. Y telefonía de texto en la atención telefónica."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los perros guía pueden entrar?"
+    },
+    {
+     "p": "A",
+     "t": "Los perros de asistencia pueden entrar, sí. Lo garantiza el Real Decreto 193 de 2023. Ese mismo real decreto pide atención preferente cuando haga falta y alternativas a la atención telefónica para quien no puede usar la voz."
+    },
+    {
+     "p": "B",
+     "t": "¿Algún consejo práctico?"
+    },
+    {
+     "p": "A",
+     "t": "Con una persona ciega, preséntate y avisa cuando te vayas. Con una persona sorda, háblale de frente y sin taparte la boca, o escribe. Con una persona en silla de ruedas, ponte a su altura. Con una persona con discapacidad intelectual, frases cortas y lectura fácil. Y en todos los casos, dirígete a la persona, no a su acompañante."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en Castilla y León hay ley propia?"
+    },
+    {
+     "p": "A",
+     "t": "La Ley 2 de 2013, de igualdad de oportunidades. Promueve la lengua de signos, el braille y la lectura fácil, y en las relaciones con la Administración remite a los niveles de accesibilidad del Real Decreto 366. Y las webs públicas tienen que publicar una declaración de accesibilidad y contestar las consultas sobre accesibilidad en veinte días hábiles."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse."
+    },
+    {
+     "p": "B",
+     "t": "Venga."
+    },
+    {
+     "p": "A",
+     "t": "Una: la información general se da a todas las personas, obligatoriamente y sin pedir legitimación; la particular, solo a interesados; y siempre es orientativa. Dos: atención respetuosa, confidencial y adaptada, con acogida, escucha, información clara y derivación precisa. Tres: discapacidad desde el treinta y tres por ciento; diseño universal desde el origen y ajuste razonable para el caso concreto; mostrador bajo, bucle magnético y dos de tres modalidades sensoriales."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "El 012, sugerencias, quejas, reclamaciones sanitarias y derecho de petición",
+   "temas": {
+    "sacyl-aux": [
+     16
+    ],
+    "jcyl-aux": [
+     22
+    ],
+    "ayto-aux": [
+     24
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy toca el 012, las sugerencias y quejas, las reclamaciones sanitarias y el derecho de petición."
+    },
+    {
+     "p": "B",
+     "t": "El 012 es el teléfono de información de la Junta. Lo regula el Decreto 193 de 2001."
+    },
+    {
+     "p": "A",
+     "t": "Lo creó ese decreto, pero ahora está derogado. Hoy rige el Decreto 12 de 2024, de 27 de junio. Y el 012 ya no es solo un teléfono: es un servicio de atención omnicanal."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué canales tiene?"
+    },
+    {
+     "p": "A",
+     "t": "El teléfono 012 desde Castilla y León y el 983 327 850 desde fuera. Correo electrónico, alertas por SMS o correo, correo postal, la sede electrónica y redes sociales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué hace, además de informar?"
+    },
+    {
+     "p": "A",
+     "t": "Mucho. Información general y especializada, con líneas como 012 Mujer, 012 Tributos, 012 Empresa o 012 Social. Asistencia en administración electrónica: certificados, DNI electrónico, firma, la sede. Recibe sugerencias y quejas por teléfono. Manda alertas, por ejemplo de convocatorias del BOCyL. Y gestiona la sede electrónica de la Junta."
+    },
+    {
+     "p": "B",
+     "t": "¿La sede la gestiona el 012? Pensaba que era cosa de informáticos."
+    },
+    {
+     "p": "A",
+     "t": "La gestión de contenidos, la publicación y la actualización diaria de procedimientos, sí, la hace el 012. Y la dirección y coordinación es de la consejería competente en información y atención al ciudadano."
+    },
+    {
+     "p": "B",
+     "t": "¿Lo que me diga el 012 me da derecho a algo?"
+    },
+    {
+     "p": "A",
+     "t": "No. Su información es clara y orientativa, no genera derechos ni efectos jurídicos y no interpreta normas. Igual que la de las oficinas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el portal web de la Junta?"
+    },
+    {
+     "p": "A",
+     "t": "La web corporativa es jcyl.es. Es un portal de internet: información publicada. Dentro está integrado el Portal de Gobierno Abierto, que sirve para la transparencia y la participación. La sede es otra dirección: tramitacastillayleon."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con las quejas. Si alguien protesta en Twitter por una cola en una oficina, ¿es una queja?"
+    },
+    {
+     "p": "A",
+     "t": "No. El Decreto 4 de 2021 dice que no son quejas los comentarios en redes sociales que expresan disconformidad general. Tampoco las denuncias por irregularidades disciplinarias del personal ni las peticiones de la Ley Orgánica 4 de 2001."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si me quejo ante la Junta de un servicio que presta otra Administración?"
+    },
+    {
+     "p": "A",
+     "t": "Se admite, si a esa Administración se le ha encomendado la prestación del servicio. Esa pregunta salió en la Junta en 2026."
+    },
+    {
+     "p": "B",
+     "t": "Yo tenía apuntado el libro de sugerencias y quejas, custodiado por un funcionario."
+    },
+    {
+     "p": "A",
+     "t": "Eso era la Orden PAT 1452 de 2004, que derogó el Decreto 4 de 2021. Hoy se presentan por la sede electrónica, por teléfono en el 012, que graba la llamada, la lee para validarla y envía acuse de recibo, o presencialmente en los lugares del artículo 16.4 de la Ley 39."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los plazos?"
+    },
+    {
+     "p": "A",
+     "t": "Si falta algo, diez días para subsanar. El órgano competente hace un informe en un mes como máximo. Y la unidad responsable contesta en tres meses como máximo. La contestación no admite recurso."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si no contestan?"
+    },
+    {
+     "p": "A",
+     "t": "Se puede acudir a la Inspección General de Servicios. Y recuerda: una queja no es un recurso y no paraliza los plazos para recurrir."
+    },
+    {
+     "p": "B",
+     "t": "¿En el Estado es igual?"
+    },
+    {
+     "p": "A",
+     "t": "Parecido, pero con otros plazos. El Real Decreto 951 de 2005 da veinte días hábiles para informar de las actuaciones, y diez días hábiles para que el ciudadano aclare. Sin respuesta, también Inspección General de Servicios."
+    },
+    {
+     "p": "B",
+     "t": "Y en los hospitales, la hoja de reclamaciones. Tres meses también."
+    },
+    {
+     "p": "A",
+     "t": "No. En sanidad rige el Decreto 40 de 2003, y el plazo es de treinta días naturales. Lo preguntó Sacyl en 2022. Las hojas son un juego autocalcable: original blanco para el órgano que resuelve, copia rosa para el servicio reclamado y amarilla para el usuario."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los principios? Me suena uno sobre el pie de recurso."
+    },
+    {
+     "p": "A",
+     "t": "Trampa doble que ha salido en Sacyl en 2023 y en 2026. Los principios del artículo 9 son celeridad y sencillez, confidencialidad, carácter contradictorio de la tramitación, adecuación del mensaje a los usuarios, transparencia y buena fe y confianza legítima. No hay pie de recurso, porque contra la contestación no cabe recurso. Y es carácter contradictorio, no 'no contradictorio'."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si la persona no puede escribir?"
+    },
+    {
+     "p": "A",
+     "t": "El personal transcribe la reclamación verbal, se la lee y se la da a firmar. Y la contestación debe incluir el motivo, las actuaciones y una decisión motivada."
+    },
+    {
+     "p": "B",
+     "t": "Última parte: el derecho de petición. Es solo para españoles, lo dice la Constitución."
+    },
+    {
+     "p": "A",
+     "t": "El artículo 29 de la Constitución habla de los españoles, pero la Ley Orgánica 4 de 2001 lo reconoce a toda persona natural o jurídica, sea cual sea su nacionalidad, de forma individual o colectiva."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se pide?"
+    },
+    {
+     "p": "A",
+     "t": "Por escrito, con identidad, lugar de notificaciones, objeto y destinatario. Las colectivas las firman todos. Y no sirve si existe un procedimiento específico: si quieres anular una multa, eso es un recurso, no una petición."
+    },
+    {
+     "p": "B",
+     "t": "¿Plazos?"
+    },
+    {
+     "p": "A",
+     "t": "Acuse de recibo en diez días. Si falta algo, quince días para subsanar. Si se inadmite, resolución motivada en cuarenta y cinco días hábiles; si no, se entiende admitida. Y contestación en tres meses desde la presentación."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en la Ley 2 de 2010 de Castilla y León también hay quejas y sugerencias?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. Las quejas se contestan por escrito en tres meses como máximo y no paralizan los recursos. Y las sugerencias, también en tres meses, y pueden recibir un reconocimiento público. Esa cifra, tres meses, la preguntó Sacyl en 2023."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse."
+    },
+    {
+     "p": "B",
+     "t": "Dime."
+    },
+    {
+     "p": "A",
+     "t": "Una: el 012 del Decreto 12 de 2024 es omnicanal, informa, asiste en administración electrónica, recoge quejas y gestiona la sede. Dos: quejas en Castilla y León, respuesta en tres meses y sin recurso; en el Estado, veinte días hábiles; en sanidad, treinta días naturales con carácter contradictorio. Tres: petición, toda persona, por escrito, sin procedimiento propio, contestación en tres meses."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "Transparencia: publicidad activa, derecho de acceso y participación",
+   "temas": {
+    "jcyl-aux": [
+     23
+    ],
+    "ayto-aux": [
+     24
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Último episodio del módulo: transparencia. Publicidad activa, derecho de acceso y participación."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Transparencia es dar información a quien la pida."
+    },
+    {
+     "p": "A",
+     "t": "Eso es solo la mitad. La publicidad activa es lo que la Administración publica por iniciativa propia, sin que nadie lo pida. El derecho de acceso es lo que se entrega a petición de una persona."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué se publica por iniciativa propia?"
+    },
+    {
+     "p": "A",
+     "t": "La Ley 19 de 2013 lo agrupa en tres bloques. Información institucional y organizativa, con el organigrama y los planes. Información de relevancia jurídica, como instrucciones o anteproyectos. Y la económica: contratos, convenios, subvenciones, presupuestos, cuentas, sueldos de altos cargos, compatibilidades de empleados públicos y declaraciones de bienes de los concejales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y Castilla y León añade algo?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. La Ley 3 de 2015 añade, por ejemplo, las relaciones de puestos de trabajo, el personal eventual, las convocatorias, los convenios colectivos, el gasto en publicidad institucional, la deuda, los inmuebles y los vehículos oficiales. Todo en el Portal de Gobierno Abierto. Y si se incumple de forma reiterada, es infracción grave. Eso cayó en 2025."
+    },
+    {
+     "p": "B",
+     "t": "¿Y una asociación privada tiene que publicar algo?"
+    },
+    {
+     "p": "A",
+     "t": "Si recibe más de cien mil euros al año en ayudas, o si al menos el cuarenta por ciento de sus ingresos son ayudas públicas con un mínimo de cinco mil euros, sí. También partidos, sindicatos y organizaciones empresariales."
+    },
+    {
+     "p": "B",
+     "t": "Vamos al acceso. Para pedir información tengo que explicar para qué la quiero."
+    },
+    {
+     "p": "A",
+     "t": "No. Es un derecho de todas las personas y no hace falta motivar. La ley dice que la falta de motivación no es por sí sola causa de rechazo. Salió en la Junta en 2024."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué pongo en la solicitud?"
+    },
+    {
+     "p": "A",
+     "t": "Tu identidad, la información que pides, una dirección de contacto, preferentemente electrónica, y la modalidad de acceso que prefieres. En la Junta pusieron como falsa 'teléfono de contacto y dirección de correo'. La ley no pide teléfono."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuánto tardan en contestar?"
+    },
+    {
+     "p": "A",
+     "t": "Un mes, ampliable otro mes si es muy voluminosa o compleja. Si no contestan, el silencio es desestimatorio."
+    },
+    {
+     "p": "B",
+     "t": "¿Estimatorio no?"
+    },
+    {
+     "p": "A",
+     "t": "Desestimatorio. Es de las trampas más repetidas."
+    },
+    {
+     "p": "B",
+     "t": "¿Pueden negarme la información?"
+    },
+    {
+     "p": "A",
+     "t": "Pueden inadmitirla o limitarla. Se inadmite si está en elaboración, si es auxiliar o de apoyo, como notas o borradores, si exige reelaboración, si el órgano no la tiene y no sabe quién la tiene, o si es repetitiva o abusiva. Y se puede limitar por doce motivos del artículo 14: seguridad nacional, defensa, relaciones exteriores, investigación de delitos, igualdad de las partes en los procesos judiciales, intereses económicos, medio ambiente…"
+    },
+    {
+     "p": "B",
+     "t": "O sea, que si hay un límite, se deniega automáticamente."
+    },
+    {
+     "p": "A",
+     "t": "No. El límite se aplica de forma justificada y proporcionada, mirando el caso y si hay un interés superior. Si afecta solo a una parte, se da el resto. Y las resoluciones que aplican límites se publican una vez notificadas y quitando los datos personales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si me dan la información, cómo me la dan?"
+    },
+    {
+     "p": "A",
+     "t": "Preferentemente por vía electrónica, salvo que no sea posible o pidas otro medio. Y el acceso es gratuito, aunque las copias pueden tener un coste."
+    },
+    {
+     "p": "B",
+     "t": "Si me la deniegan, recurso de alzada."
+    },
+    {
+     "p": "A",
+     "t": "No. Las resoluciones de acceso se pueden llevar directamente al juzgado de lo contencioso. Y antes, de forma potestativa, cabe una reclamación que sustituye a los recursos administrativos. En el Estado, ante el Consejo de Transparencia y Buen Gobierno. En Castilla y León, ante la Comisión de Transparencia."
+    },
+    {
+     "p": "B",
+     "t": "¿Comisión o Comisionado? Siempre los confundo."
+    },
+    {
+     "p": "A",
+     "t": "El Comisionado de Transparencia es el Procurador del Común: vela por la publicidad activa y presenta una memoria anual ante las Cortes. La Comisión de Transparencia es un órgano colegiado adscrito al Procurador, que preside el Comisionado, y es la que resuelve las reclamaciones. Ojo: una plantilla de la Junta de 2016 dio como correcta 'Comisionado', pero el texto de la ley dice Comisión."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el que me deniega es el Ayuntamiento de Salamanca?"
+    },
+    {
+     "p": "A",
+     "t": "Las entidades locales de Castilla y León también van a la Comisión de Transparencia autonómica, por el artículo 8 de la Ley 3 de 2015. En el examen de Salamanca de 2021 la plantilla dio el Consejo estatal; si te dan las dos opciones, elige la autonómica."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la participación ciudadana?"
+    },
+    {
+     "p": "A",
+     "t": "Por el Portal de Gobierno Abierto se someten obligatoriamente los anteproyectos de ley, los proyectos de decreto y las estrategias, planes y programas. Quedan fuera los decretos-leyes, los decretos legislativos, la ley de presupuestos y la de medidas, y lo que afecte a órganos o estructuras orgánicas. El plazo mínimo es de diez días naturales, y participar no te convierte en interesado."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en el Ayuntamiento?"
+    },
+    {
+     "p": "A",
+     "t": "La Ley de Bases reconoce a todos los ciudadanos el derecho a obtener copias y certificaciones de los acuerdos y a consultar archivos y registros, con denegación motivada. Y los vecinos pueden presentar iniciativas populares, con el veinte, quince o diez por ciento de firmas según la población."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién tramita las solicitudes dentro de la Junta?"
+    },
+    {
+     "p": "A",
+     "t": "Las unidades de acceso a la información pública de cada consejería. Reciben y tramitan las solicitudes de acceso y de reutilización y llevan su registro. Pero no resuelven: resuelve el órgano competente. En 2016 preguntaron cuál no era función de las unidades, y la respuesta era resolver las solicitudes de reutilización."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse."
+    },
+    {
+     "p": "B",
+     "t": "Adelante."
+    },
+    {
+     "p": "A",
+     "t": "Una: publicidad activa es por iniciativa propia; acceso es a petición, de todas las personas y sin motivar. Dos: un mes más otro, silencio desestimatorio, acceso preferentemente electrónico y gratuito, límites justificados y proporcionados. Tres: en Castilla y León reclama ante la Comisión de Transparencia, también frente a los ayuntamientos; el Comisionado es el Procurador del Común."
+    }
+   ]
+  }
+ ]
+}

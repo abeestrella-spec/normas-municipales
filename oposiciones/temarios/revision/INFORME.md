@@ -12,7 +12,7 @@ Fuente que manda: texto consolidado del BOE (API de datos abiertos) y BOCYL. Apo
 ## Cambios de fondo que conviene conocer
 - Salamanca **no** es municipio de gran población (Título X LBRL); el texto lo dice ya así.
 - Art. 45 LBRL: vacío desde la Ley 27/2013; retirado de los anexos.
-- Ley Orgánica 3/2007 de igualdad: la cita del art. 54 era el art. 42.
+- Traslado por violencia de género: la cita correcta es el art. 42 de la Ley 2/2007 del Estatuto del Empleado Público de CyL (se citaba el art. 54, que trata de retribuciones).
 - Seguridad Social: cifras de 2026 (100 % con 36 años y 6 meses; complemento de solidaridad).
 - ISO 9001: la edición 2026 se publicó el 16-9-2026; se mantiene el contenido de 2015 con aviso, porque es lo que piden las bases.
 - RDL 42/2026 (permiso por nacimiento de 20 semanas): pendiente de convalidación (votación prevista el 22-12-2026). Si se deroga, hay que volver a 19 semanas en TREBEP, ESTAT y SS.

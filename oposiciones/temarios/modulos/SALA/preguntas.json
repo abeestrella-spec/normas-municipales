@@ -95,7 +95,7 @@
   "enunciado": "Los puestos de atención telefónica a Parques (ATPx):",
   "opciones": {
    "a": "Atienden llamadas del 112 en situación intensa.",
-   "b": "Atienden llamadas del 112 si no hay despachos libres.",
+   "b": "Atienden llamadas del 112 cuando no quedan puestos de despacho libres.",
    "c": "Se cubren siempre, durante toda la guardia.",
    "d": "En ningún caso atienden llamadas de emergencias procedentes del 112."
   },
@@ -185,7 +185,7 @@
   "enunciado": "Si la activación de un recurso se hace por teléfono, la realizará preferentemente:",
   "opciones": {
    "a": "El puesto de despacho o coordinación de la misma zona.",
-   "b": "El puesto de radio de la zona, en todo caso.",
+   "b": "El puesto de radio de la zona en todo caso, nunca otro puesto.",
    "c": "La Jefatura de Sala.",
    "d": "El puesto de atención a Parques."
   },
@@ -203,7 +203,7 @@
   "enunciado": "En situación intensa, el puesto de prevención forestal (PF):",
   "opciones": {
    "a": "Se refuerza con un segundo operador.",
-   "b": "Se traslada a la ECAF.",
+   "b": "Se traslada a la ECAF y mantiene allí sus funciones habituales.",
    "c": "Suspende sus funciones y pasa a realizar funciones de despacho.",
    "d": "Asume los canales de coordinación."
   },
@@ -238,7 +238,7 @@
   "oficial": false,
   "enunciado": "En condiciones meteorológicas favorables, el puesto V2 puede suprimirse:",
   "opciones": {
-   "a": "Traspasando su canal a R4.",
+   "a": "Traspasando su canal al puesto R4, que pasa a encargarse de los dos canales de vigilancia.",
    "b": "Traspasando su canal a la ECAF.",
    "c": "Solo en horario nocturno.",
    "d": "Uniendo los dos canales de vigilancia mediante el integrador, a cargo de V1."

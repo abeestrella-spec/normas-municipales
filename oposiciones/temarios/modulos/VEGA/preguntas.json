@@ -94,7 +94,7 @@
   "oficial": false,
   "enunciado": "¿Qué indica el aviso a la maquinaria pesada en un incendio de vegetación?",
   "opciones": {
-   "a": "Que el buldócer debe acudir de inmediato al incendio.",
+   "a": "Que el buldócer debe acudir de inmediato al incendio por sus propios medios, sin esperar a la plataforma.",
    "b": "Que el buldócer queda fuera de servicio.",
    "c": "Que debe sustituir a los medios aéreos.",
    "d": "Que debe cargarse en la plataforma, acercarse a una vía rodada y esperar su movilización."
@@ -150,7 +150,7 @@
   "opciones": {
    "a": "Apague los faros para no gastar batería.",
    "b": "Atraviese el humo lo más rápido posible.",
-   "c": "Abandone el vehículo y corra ladera arriba.",
+   "c": "Abandone el vehículo y corra ladera arriba, con las ventanillas y las puertas abiertas.",
    "d": "Se detenga en un sitio protegido, cierre puertas y ventanillas y encienda los faros."
   },
   "correcta": "d",
@@ -221,7 +221,7 @@
   "enunciado": "En la red de vigilancia, la ubicación de una columna de humo se verifica:",
   "opciones": {
    "a": "Preguntando al alertante.",
-   "b": "Enviando un dron.",
+   "b": "Enviando un dron desde la torre que ha visto primero la columna de humo.",
    "c": "Con la llegada del primer recurso.",
    "d": "Mediante triangulación de varias torres con cuenca visual sobre la zona."
   },

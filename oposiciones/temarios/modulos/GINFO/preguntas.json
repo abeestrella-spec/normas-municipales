@@ -97,7 +97,7 @@
    "a": "Está permitida para almorzar, comer o cenar, previo aviso a CECOP.",
    "b": "Está prohibida en todo caso.",
    "c": "Está permitida sin necesidad de aviso.",
-   "d": "Solo está permitida con autorización de J1."
+   "d": "Solo está permitida con autorización de J1 y fuera de la jornada."
   },
   "correcta": "a",
   "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.5.18",
@@ -112,7 +112,7 @@
   "oficial": false,
   "enunciado": "En una jornada sin PIF conformado se activan a la vez XY.21 y XY.25 con 7 personas entre ambos. ¿Cómo actúan, con carácter general?",
   "opciones": {
-   "a": "Como recursos independientes.",
+   "a": "Como recursos independientes, cada uno con su mando.",
    "b": "Solo sale el XY.21.",
    "c": "Se fusionan en un único vehículo.",
    "d": "Como una unidad de extinción indisoluble."
@@ -151,7 +151,7 @@
    "a": "No están operativas ni por aire ni por tierra.",
    "b": "Están plenamente operativas.",
    "c": "Están operativas por tierra, pero no por aire hasta completar entrenamientos y briefings.",
-   "d": "Están operativas por aire, pero no por tierra."
+   "d": "Están operativas por aire desde primera hora, pero no por tierra hasta terminar el briefing."
   },
   "correcta": "c",
   "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.10",
@@ -186,7 +186,7 @@
   "opciones": {
    "a": "El PIF no se conforma ese día.",
    "b": "Se solicita un vehículo a la CODIF.",
-   "c": "El XY.25 se sustituye por el XY.11.",
+   "c": "El XY.25 se sustituye por el XY.11, que cambia de código de radio.",
    "d": "El XY.21 lo sustituye y mantiene el código de radio XY.25."
   },
   "correcta": "d",

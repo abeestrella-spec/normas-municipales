@@ -40,7 +40,7 @@
   "oficial": false,
   "enunciado": "Si la Jefatura de Sala detecta que un fichero de gestión de emergencias no está actualizado, debe:",
   "opciones": {
-   "a": "Corregirlo siempre por iniciativa propia.",
+   "a": "Corregirlo siempre por iniciativa propia, sin informar a nadie.",
    "b": "Informar a JCECOP, quien podrá delegarle los cambios.",
    "c": "Informar a J1.",
    "d": "Ordenar su corrección al Técnico Forestal de Sala."
@@ -95,7 +95,7 @@
   "enunciado": "¿Qué recursos dependen del Centro de Coordinación de Bomberos según su documento de organización?",
   "opciones": {
    "a": "Los recursos móviles de apoyo al seguimiento, coordinación, dirección, control y mando de emergencias.",
-   "b": "Todos los vehículos de los parques de bomberos.",
+   "b": "Todos los vehículos de los parques de bomberos, sea cual sea la emergencia, y el personal que forma su dotación.",
    "c": "Los medios aéreos de la Comunidad de Madrid.",
    "d": "Los recursos sanitarios movilizados a la emergencia."
   },
@@ -112,7 +112,7 @@
   "oficial": false,
   "enunciado": "Los anexos del Documento de Organización del CECOP:",
   "opciones": {
-   "a": "Tienen carácter meramente informativo.",
+   "a": "Tienen carácter meramente informativo y no forman parte del documento.",
    "b": "Se unen al cuerpo principal como parte integral a medida que se aprueban.",
    "c": "Sustituyen al cuerpo principal.",
    "d": "Se aprueban una vez al año."
@@ -148,7 +148,7 @@
   "oficial": false,
   "enunciado": "Con carácter general, la Sala de Operaciones de CECOP se ubica en:",
   "opciones": {
-   "a": "Las Rozas, en la sede de la DGE.",
+   "a": "Las Rozas, en la sede de la Dirección General de Emergencias.",
    "b": "Alcobendas.",
    "c": "Pozuelo de Alarcón, en el edificio de emergencias 112.",
    "d": "Coslada."
@@ -169,7 +169,7 @@
    "a": "Podrá cursar la solicitud de recursos ajenos al Cuerpo de Bomberos, de acuerdo con convenios, protocolos, planes o instrucciones.",
    "b": "No puede solicitar en ningún caso recursos ajenos.",
    "c": "Asume el mando del Centro de Coordinación.",
-   "d": "Solo puede corregir la tipificación con autorización de J1."
+   "d": "Solo puede corregir la tipificación del incendio y proponer recursos ajenos si antes lo autoriza J1 y lo confirma la Jefatura de Sala."
   },
   "correcta": "a",
   "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.4.m",

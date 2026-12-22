@@ -216,7 +216,7 @@ Actúa por **sofocación** y **refrigeración**.
 | **Media** | De **20:1 a 200:1** | 3 a 4 bar. Ligera, la mueve el viento |
 | **Alta** | De **200:1 a 2.000:1** | |
 
-> **Ojo con la norma citada:** en 2023 preguntaron la baja expansión según la **UNE 23603** y la respuesta fue "entre 3 y 30". El temario de 2026 dice hasta 20:1.
+> **Ojo con la norma citada:** en 2023, en la Comunidad de Madrid, preguntaron la baja expansión según la **UNE 23603** y la respuesta fue "entre 3 y 30". El temario de 2026 dice hasta 20:1.
 
 ## 13. Otros datos que ya cayeron
 

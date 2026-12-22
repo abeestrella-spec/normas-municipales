@@ -64,7 +64,7 @@
   "oficial": false,
   "enunciado": "En modo directo, dos equipos portátiles:",
   "opciones": {
-   "a": "Transmiten en una frecuencia y reciben en otra.",
+   "a": "Transmiten en una frecuencia y reciben en otra distinta, a través de un repetidor.",
    "b": "Transmiten y reciben en la misma frecuencia, sin elementos intermedios.",
    "c": "Necesitan una estación base cercana.",
    "d": "Tienen un alcance superior al modo repetidor."
@@ -224,7 +224,7 @@
   "oficial": false,
   "enunciado": "Respecto de los satélites geoestacionarios (GEO), señale la respuesta correcta:",
   "opciones": {
-   "a": "Orbitan a menor altitud que los LEO.",
+   "a": "Orbitan a menor altitud que los LEO y su latencia es menor.",
    "b": "Permanecen fijos sobre un punto de la Tierra y su latencia es mayor.",
    "c": "Son los de menor latencia.",
    "d": "No permiten la transmisión de voz."

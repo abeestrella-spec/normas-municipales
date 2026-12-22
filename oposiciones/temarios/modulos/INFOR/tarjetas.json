@@ -1,0 +1,242 @@
+[
+ {
+  "id": "INFOR-001",
+  "pregunta": "¿De qué palabras sale \"informática\"?",
+  "respuesta": "De información y automática",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 1",
+  "seccion": "1. El ordenador por dentro",
+  "nivel": "basico"
+ },
+ {
+  "id": "INFOR-002",
+  "pregunta": "¿Cómo llamó el examen de 2018 al software?",
+  "respuesta": "Componente lógico",
+  "cita": "Examen Operador 2018",
+  "seccion": "1. El ordenador por dentro",
+  "nivel": "trampa"
+ },
+ {
+  "id": "INFOR-003",
+  "pregunta": "¿Qué partes tiene la CPU?",
+  "respuesta": "Unidad de control, unidad aritmético lógica y registros",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 2",
+  "seccion": "1. El ordenador por dentro",
+  "nivel": "clave"
+ },
+ {
+  "id": "INFOR-004",
+  "pregunta": "¿Qué quiere decir que la RAM es volátil?",
+  "respuesta": "Que pierde los datos al apagar",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 2 y 5",
+  "seccion": "1. El ordenador por dentro",
+  "nivel": "basico"
+ },
+ {
+  "id": "INFOR-005",
+  "pregunta": "¿Qué RAM necesita refresco periódico?",
+  "respuesta": "La DRAM",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 2",
+  "seccion": "1. El ordenador por dentro",
+  "nivel": "trampa"
+ },
+ {
+  "id": "INFOR-006",
+  "pregunta": "¿Qué hace el chipset?",
+  "respuesta": "Gestiona la comunicación entre CPU, memoria, buses y periféricos",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 2",
+  "seccion": "1. El ordenador por dentro",
+  "nivel": "clave"
+ },
+ {
+  "id": "INFOR-007",
+  "pregunta": "¿Qué software es un controlador de dispositivo?",
+  "respuesta": "De sistema",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 3",
+  "seccion": "2. Programas y sistemas operativos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "INFOR-008",
+  "pregunta": "¿Cuáles son las seis etapas del desarrollo de software?",
+  "respuesta": "Análisis de requisitos, diseño, implementación, pruebas, despliegue y mantenimiento",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 3",
+  "seccion": "2. Programas y sistemas operativos",
+  "nivel": "clave"
+ },
+ {
+  "id": "INFOR-009",
+  "pregunta": "¿En qué núcleo se basa Ubuntu?",
+  "respuesta": "En Linux",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 4",
+  "seccion": "2. Programas y sistemas operativos",
+  "nivel": "basico"
+ },
+ {
+  "id": "INFOR-010",
+  "pregunta": "¿Qué es almacenamiento primario?",
+  "respuesta": "La RAM y la caché",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 5",
+  "seccion": "3. Dónde se guardan los datos",
+  "nivel": "clave"
+ },
+ {
+  "id": "INFOR-011",
+  "pregunta": "¿Dónde clasifica el temario la nube?",
+  "respuesta": "En el almacenamiento terciario, con las cintas",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 5",
+  "seccion": "3. Dónde se guardan los datos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "INFOR-012",
+  "pregunta": "¿Qué memoria usa un SSD?",
+  "respuesta": "Memoria flash, sin partes móviles",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 2 y 5",
+  "seccion": "3. Dónde se guardan los datos",
+  "nivel": "basico"
+ },
+ {
+  "id": "INFOR-013",
+  "pregunta": "¿Qué red cubre una ciudad?",
+  "respuesta": "La MAN",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 6",
+  "seccion": "4. Redes",
+  "nivel": "basico"
+ },
+ {
+  "id": "INFOR-014",
+  "pregunta": "¿En qué topología hay un nodo central?",
+  "respuesta": "En estrella",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 6",
+  "seccion": "4. Redes",
+  "nivel": "basico"
+ },
+ {
+  "id": "INFOR-015",
+  "pregunta": "¿Qué aparato conecta redes diferentes?",
+  "respuesta": "El router",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 6",
+  "seccion": "4. Redes",
+  "nivel": "trampa"
+ },
+ {
+  "id": "INFOR-016",
+  "pregunta": "¿Qué hace el DNS?",
+  "respuesta": "Traduce nombres de dominio en direcciones IP",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 6",
+  "seccion": "4. Redes",
+  "nivel": "clave"
+ },
+ {
+  "id": "INFOR-017",
+  "pregunta": "¿Qué es una extranet?",
+  "respuesta": "La parte de una intranet abierta a externos autorizados",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 6",
+  "seccion": "4. Redes",
+  "nivel": "clave"
+ },
+ {
+  "id": "INFOR-018",
+  "pregunta": "¿De qué año es ARPANET?",
+  "respuesta": "De 1969",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 7",
+  "seccion": "5. Internet",
+  "nivel": "basico"
+ },
+ {
+  "id": "INFOR-019",
+  "pregunta": "¿Quién desarrolló la Web?",
+  "respuesta": "Tim Berners-Lee, en 1989",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 7",
+  "seccion": "5. Internet",
+  "nivel": "basico"
+ },
+ {
+  "id": "INFOR-020",
+  "pregunta": "¿Quién introdujo la @ en el correo?",
+  "respuesta": "Ray Tomlinson, en 1971",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 8",
+  "seccion": "5. Internet",
+  "nivel": "clave"
+ },
+ {
+  "id": "INFOR-021",
+  "pregunta": "¿Qué protocolo envía el correo?",
+  "respuesta": "SMTP",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 8",
+  "seccion": "6. Correo electrónico",
+  "nivel": "basico"
+ },
+ {
+  "id": "INFOR-022",
+  "pregunta": "¿En qué se diferencian POP3 e IMAP?",
+  "respuesta": "POP3 descarga y suele borrar del servidor; IMAP lo gestiona en el servidor y sincroniza",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 8",
+  "seccion": "6. Correo electrónico",
+  "nivel": "clave"
+ },
+ {
+  "id": "INFOR-023",
+  "pregunta": "¿Qué es la tríada CIA?",
+  "respuesta": "Confidencialidad, integridad y disponibilidad",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 9",
+  "seccion": "7. Seguridad informática",
+  "nivel": "basico"
+ },
+ {
+  "id": "INFOR-024",
+  "pregunta": "¿Qué es la irrefutabilidad?",
+  "respuesta": "Que no se puede negar la autoría",
+  "cita": "Examen Operador 2018",
+  "seccion": "7. Seguridad informática",
+  "nivel": "trampa"
+ },
+ {
+  "id": "INFOR-025",
+  "pregunta": "¿Qué malware se disfraza de programa legítimo?",
+  "respuesta": "El troyano",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 9",
+  "seccion": "7. Seguridad informática",
+  "nivel": "clave"
+ },
+ {
+  "id": "INFOR-026",
+  "pregunta": "¿Qué malware se replica solo por la red?",
+  "respuesta": "El gusano",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 9",
+  "seccion": "7. Seguridad informática",
+  "nivel": "clave"
+ },
+ {
+  "id": "INFOR-027",
+  "pregunta": "¿Qué hace el ransomware?",
+  "respuesta": "Cifra los archivos y pide un rescate",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 9",
+  "seccion": "7. Seguridad informática",
+  "nivel": "basico"
+ },
+ {
+  "id": "INFOR-028",
+  "pregunta": "¿Qué gestores de bases de datos cita el temario?",
+  "respuesta": "Access, MySQL y PostgreSQL",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 10",
+  "seccion": "8. Ofimática y bases de datos",
+  "nivel": "clave"
+ },
+ {
+  "id": "INFOR-029",
+  "pregunta": "¿Qué discos se desfragmentan?",
+  "respuesta": "Los HDD, no los SSD",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 11",
+  "seccion": "9. Averías y mantenimiento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "INFOR-030",
+  "pregunta": "¿Qué guarda una copia incremental?",
+  "respuesta": "Solo lo que ha cambiado",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 11",
+  "seccion": "9. Averías y mantenimiento",
+  "nivel": "clave"
+ }
+]

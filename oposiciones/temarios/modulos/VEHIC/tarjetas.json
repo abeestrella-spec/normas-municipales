@@ -1,0 +1,242 @@
+[
+ {
+  "id": "VEHIC-001",
+  "pregunta": "¿Qué norma trata los nombres y la designación de los vehículos?",
+  "respuesta": "UNE-EN 1846-1",
+  "cita": "UNE-EN 1846-1",
+  "seccion": "1. Las normas de los vehículos",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-002",
+  "pregunta": "¿Qué norma dio la plantilla para las autobombas?",
+  "respuesta": "UNE-EN 1846-2 (cayó en 2025)",
+  "cita": "Examen de 2025",
+  "seccion": "1. Las normas de los vehículos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VEHIC-003",
+  "pregunta": "¿Qué trata la UNE-EN 1846-3?",
+  "respuesta": "Los equipos instalados de forma fija",
+  "cita": "UNE-EN 1846-3",
+  "seccion": "1. Las normas de los vehículos",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-004",
+  "pregunta": "¿Hasta qué masa es un vehículo de clase L?",
+  "respuesta": "7,5 toneladas",
+  "cita": "UNE-EN 1846-1",
+  "seccion": "2. Clase: cuánto pesa",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-005",
+  "pregunta": "¿Desde qué masa es de clase S?",
+  "respuesta": "Más de 16 toneladas; en la edición antigua, 14",
+  "cita": "UNE-EN 1846-1",
+  "seccion": "2. Clase: cuánto pesa",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VEHIC-006",
+  "pregunta": "¿Qué categoría es la urbana?",
+  "respuesta": "La 1",
+  "cita": "UNE-EN 1846-1",
+  "seccion": "3. Categoría: por dónde pasa",
+  "nivel": "basico"
+ },
+ {
+  "id": "VEHIC-007",
+  "pregunta": "¿Qué categoría es la rural?",
+  "respuesta": "La 2",
+  "cita": "UNE-EN 1846-1",
+  "seccion": "3. Categoría: por dónde pasa",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-008",
+  "pregunta": "¿Por dónde puede ir un vehículo de categoría 3?",
+  "respuesta": "Todas las carreteras y campo a través (cayó en 2023)",
+  "cita": "UNE-EN 1846-1",
+  "seccion": "3. Categoría: por dónde pasa",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VEHIC-009",
+  "pregunta": "¿Qué es una BUP?",
+  "respuesta": "Bomba urbana pesada",
+  "cita": "Siglas habituales",
+  "seccion": "4. Los vehículos del parque",
+  "nivel": "basico"
+ },
+ {
+  "id": "VEHIC-010",
+  "pregunta": "¿Qué es una BRP?",
+  "respuesta": "Bomba rural pesada",
+  "cita": "Siglas habituales",
+  "seccion": "4. Los vehículos del parque",
+  "nivel": "basico"
+ },
+ {
+  "id": "VEHIC-011",
+  "pregunta": "¿Para qué sirve una nodriza?",
+  "respuesta": "Para llevar mucha agua",
+  "cita": "Siglas habituales",
+  "seccion": "4. Los vehículos del parque",
+  "nivel": "basico"
+ },
+ {
+  "id": "VEHIC-012",
+  "pregunta": "¿Qué es un FSV?",
+  "respuesta": "Furgón de salvamentos varios",
+  "cita": "Siglas habituales",
+  "seccion": "4. Los vehículos del parque",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-013",
+  "pregunta": "¿Para qué sirve el rompeolas?",
+  "respuesta": "Para que el agua no se mueva en la cisterna",
+  "cita": "Técnica de vehículos",
+  "seccion": "5. Partes de una autobomba",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-014",
+  "pregunta": "¿Qué hace la toma de fuerza?",
+  "respuesta": "Lleva el giro del motor a la bomba",
+  "cita": "Técnica de vehículos",
+  "seccion": "5. Partes de una autobomba",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-015",
+  "pregunta": "¿Qué cisterna es más inestable, llena o a medias?",
+  "respuesta": "A medias",
+  "cita": "Técnica de vehículos",
+  "seccion": "5. Partes de una autobomba",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VEHIC-016",
+  "pregunta": "Humo azul por el escape",
+  "respuesta": "El motor quema aceite",
+  "cita": "Técnica de vehículos",
+  "seccion": "6. Mantenimiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-017",
+  "pregunta": "Humo negro por el escape",
+  "respuesta": "Sobra combustible o falta aire",
+  "cita": "Técnica de vehículos",
+  "seccion": "6. Mantenimiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-018",
+  "pregunta": "Ángulo mínimo del chorro de pulverización ancha",
+  "respuesta": "100 grados (cayó en 2025)",
+  "cita": "UNE-EN 15182-2",
+  "seccion": "7. Lanzas y mangueras",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VEHIC-019",
+  "pregunta": "¿Para qué sirve una bifurcación?",
+  "respuesta": "Para sacar dos líneas de una",
+  "cita": "Material de extinción",
+  "seccion": "7. Lanzas y mangueras",
+  "nivel": "basico"
+ },
+ {
+  "id": "VEHIC-020",
+  "pregunta": "¿Qué hace la válvula de pie?",
+  "respuesta": "Evita que se vacíe el mangote al aspirar",
+  "cita": "Material de extinción",
+  "seccion": "7. Lanzas y mangueras",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-021",
+  "pregunta": "¿Qué equipo de achique va dentro del agua?",
+  "respuesta": "La electrobomba sumergible",
+  "cita": "Material de achique",
+  "seccion": "8. Achique",
+  "nivel": "basico"
+ },
+ {
+  "id": "VEHIC-022",
+  "pregunta": "¿Qué mueve una turbobomba?",
+  "respuesta": "El agua que envía la autobomba",
+  "cita": "Material de achique",
+  "seccion": "8. Achique",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-023",
+  "pregunta": "¿Por qué efecto aspira un eyector?",
+  "respuesta": "Por efecto Venturi",
+  "cita": "Material de achique",
+  "seccion": "8. Achique",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-024",
+  "pregunta": "¿Desde qué profundidad aspira en la práctica una motobomba?",
+  "respuesta": "Unos 7 u 8 metros",
+  "cita": "Material de achique",
+  "seccion": "8. Achique",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VEHIC-025",
+  "pregunta": "¿Qué ángulo de apoyo lleva una escalera manual?",
+  "respuesta": "Unos 75 grados",
+  "cita": "Escaleras manuales",
+  "seccion": "9. Escaleras manuales",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-026",
+  "pregunta": "¿Cuánto sobresale la escalera por encima de la llegada?",
+  "respuesta": "1 metro",
+  "cita": "Escaleras manuales",
+  "seccion": "9. Escaleras manuales",
+  "nivel": "clave"
+ },
+ {
+  "id": "VEHIC-027",
+  "pregunta": "¿Qué capta la cámara térmica?",
+  "respuesta": "La radiación infrarroja de las superficies",
+  "cita": "Cámara térmica",
+  "seccion": "10. Cámara térmica",
+  "nivel": "basico"
+ },
+ {
+  "id": "VEHIC-028",
+  "pregunta": "¿Ve la cámara térmica a través de un cristal?",
+  "respuesta": "No",
+  "cita": "Cámara térmica",
+  "seccion": "10. Cámara térmica",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VEHIC-029",
+  "pregunta": "¿Qué porcentaje de oxígeno tiene el aire normal?",
+  "respuesta": "20,9 %",
+  "cita": "Detector de gases",
+  "seccion": "11. Detector de gases",
+  "nivel": "basico"
+ },
+ {
+  "id": "VEHIC-030",
+  "pregunta": "¿Dónde se enciende el detector de gases?",
+  "respuesta": "En aire limpio",
+  "cita": "Detector de gases",
+  "seccion": "11. Detector de gases",
+  "nivel": "clave"
+ }
+]

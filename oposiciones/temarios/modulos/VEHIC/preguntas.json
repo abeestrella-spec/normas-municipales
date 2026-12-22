@@ -1,0 +1,218 @@
+[
+ {
+  "id": "VEHIC-N001",
+  "oficial": false,
+  "enunciado": "Un vehículo contra incendios de 12 toneladas de masa total es, según la UNE-EN 1846-1, de clase:",
+  "opciones": {
+   "a": "L.",
+   "b": "S.",
+   "c": "M.",
+   "d": "P."
+  },
+  "correcta": "c",
+  "cita": "UNE-EN 1846-1",
+  "explicacion": "La clase M va de más de 7,5 hasta 16 toneladas. La P no existe en la norma.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "VEHIC-N002",
+  "oficial": false,
+  "enunciado": "El vehículo capaz de circular por cualquier tipo de carretera y por terrenos poco accidentados es de categoría:",
+  "opciones": {
+   "a": "2.",
+   "b": "1.",
+   "c": "3.",
+   "d": "4."
+  },
+  "correcta": "a",
+  "cita": "UNE-EN 1846-1",
+  "explicacion": "Es la rural. La 3 permite ir campo a través y la 4 no existe.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "VEHIC-N003",
+  "oficial": false,
+  "enunciado": "El elemento de la cisterna que reduce el movimiento del agua al frenar o girar es:",
+  "opciones": {
+   "a": "El cebador.",
+   "b": "La toma de fuerza.",
+   "c": "La válvula de pie.",
+   "d": "El rompeolas."
+  },
+  "correcta": "d",
+  "cita": "Técnica de vehículos",
+  "explicacion": "El cebador saca el aire para que la bomba pueda aspirar.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "VEHIC-N004",
+  "oficial": false,
+  "enunciado": "¿Qué equipo de achique funciona gracias al agua a presión que recibe de la autobomba?",
+  "opciones": {
+   "a": "La motobomba.",
+   "b": "La turbobomba.",
+   "c": "La electrobomba.",
+   "d": "El grupo electrógeno."
+  },
+  "correcta": "b",
+  "cita": "Material de achique",
+  "explicacion": "Por eso es útil donde no se puede usar electricidad ni un motor de gasolina.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "VEHIC-N005",
+  "oficial": false,
+  "enunciado": "Una cámara térmica muestra directamente:",
+  "opciones": {
+   "a": "La temperatura de los gases que hay en la habitación.",
+   "b": "La radiación infrarroja que emiten las superficies.",
+   "c": "Las víctimas que están detrás de una pared de ladrillo.",
+   "d": "La concentración de humo que hay entre la cámara y el fuego."
+  },
+  "correcta": "b",
+  "cita": "Cámara térmica",
+  "explicacion": "No mide la temperatura del gas ni atraviesa las paredes.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "VEHIC-N006",
+  "oficial": false,
+  "enunciado": "¿Qué significan las siglas BFP?",
+  "opciones": {
+   "a": "Bomba de furgón pequeño.",
+   "b": "Brazo fijo de plataforma.",
+   "c": "Bomba federal portátil.",
+   "d": "Bomba forestal pesada."
+  },
+  "correcta": "d",
+  "cita": "Siglas habituales",
+  "explicacion": "B de bomba, F de forestal y P de pesada.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "VEHIC-N007",
+  "oficial": false,
+  "enunciado": "Al usar una escalera de mano para subir a un tejado, la escalera debe sobresalir por encima del punto de llegada, al menos:",
+  "opciones": {
+   "a": "1 metro.",
+   "b": "25 centímetros.",
+   "c": "50 centímetros.",
+   "d": "2 metros."
+  },
+  "correcta": "a",
+  "cita": "Escaleras manuales",
+  "explicacion": "Ese tramo sirve para agarrarse al salir y al volver.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "VEHIC-N008",
+  "oficial": false,
+  "enunciado": "El detector marca un 17 % de oxígeno en una arqueta. ¿Qué hay que hacer?",
+  "opciones": {
+   "a": "Entrar con mascarilla de filtro de partículas.",
+   "b": "Entrar deprisa, porque el valor está cerca del normal.",
+   "c": "No entrar sin equipo de respiración autónomo.",
+   "d": "Esperar a que el valor suba por encima del 23,5 %."
+  },
+  "correcta": "c",
+  "cita": "Detector de gases",
+  "explicacion": "Por debajo del 19,5 % falta oxígeno. Un filtro no lo aporta.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "VEHIC-N009",
+  "oficial": false,
+  "enunciado": "¿Qué evita que el mangote de aspiración se vacíe cuando se para la bomba?",
+  "opciones": {
+   "a": "La válvula de pie.",
+   "b": "La bifurcación.",
+   "c": "La reducción.",
+   "d": "El proporcionador."
+  },
+  "correcta": "a",
+  "cita": "Material de extinción",
+  "explicacion": "Va en el extremo del mangote que está dentro del agua.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "VEHIC-N010",
+  "oficial": false,
+  "enunciado": "El humo azulado y continuo en el escape de una autobomba suele indicar que:",
+  "opciones": {
+   "a": "Falta combustible.",
+   "b": "Entra agua en el depósito.",
+   "c": "El filtro de aire está limpio.",
+   "d": "El motor quema aceite."
+  },
+  "correcta": "d",
+  "cita": "Técnica de vehículos",
+  "explicacion": "El humo negro apunta a exceso de combustible o falta de aire.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "VEHIC-N011",
+  "oficial": false,
+  "enunciado": "La UNE-EN 15182-2 se aplica a:",
+  "opciones": {
+   "a": "Escaleras manuales de bomberos.",
+   "b": "Hidrantes de columna seca.",
+   "c": "Lanzas de manguera manuales.",
+   "d": "Cascos para fuego estructural."
+  },
+  "correcta": "c",
+  "cita": "UNE-EN 15182-2",
+  "explicacion": "De ella cayó el ángulo de 100 grados.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": true
+ },
+ {
+  "id": "VEHIC-N012",
+  "oficial": false,
+  "enunciado": "El eyector o hidroeyector aspira el agua gracias a:",
+  "opciones": {
+   "a": "El efecto chimenea.",
+   "b": "El efecto Venturi.",
+   "c": "La fuerza centrífuga.",
+   "d": "Un motor eléctrico sumergido."
+  },
+  "correcta": "b",
+  "cita": "Material de achique",
+  "explicacion": "No tiene piezas que giren, así que aguanta agua sucia.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": true
+ }
+]

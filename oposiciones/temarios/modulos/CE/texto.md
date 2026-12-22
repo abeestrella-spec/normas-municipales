@@ -323,6 +323,106 @@ Los demás miembros los nombra y separa el **Rey a propuesta del Presidente** (a
 
 > **Trampa típica:** el Tribunal de Cuentas depende de las **Cortes Generales**, no del Gobierno ni del Congreso solo (JCyL 2026). En Castilla y León su equivalente autonómico es el **Consejo de Cuentas**, que depende de las Cortes de Castilla y León.
 
+## 17. El Estado social y democrático de Derecho
+
+El art. 1.1 CE dice que España se constituye en un **Estado social y democrático de Derecho**. Son tres ideas en una sola frase:
+
+| Rasgo | Qué significa | Dónde se ve en la CE |
+|---|---|---|
+| **Estado de Derecho** | Todos, también los poderes públicos, están sometidos a la ley; hay división de poderes, control judicial y derechos garantizados | Arts. 9.1 y 9.3, 103.1, 106.1, 117 |
+| **Estado democrático** | El poder viene del pueblo: **soberanía nacional**, elecciones, pluralismo y participación | Arts. 1.2, 6, 23, 66 |
+| **Estado social** | Los poderes públicos intervienen para que la libertad y la igualdad sean **reales y efectivas** | Arts. 9.2, Título I Capítulo III (arts. 39-52), 128 |
+
+Ejemplo de patrulla: el agente puede multar o detener porque la ley se lo permite y solo como la ley dice (Estado de Derecho); quien manda al Ayuntamiento ha salido de unas elecciones (democrático); y cuando acompaña a una persona sin hogar a los servicios sociales, cumple el mandato de protección social (social).
+
+> **Trampa típica:** la **soberanía** es "nacional" y reside en el **pueblo español** (art. 1.2), no en las Cortes. La **forma política** es la **Monarquía parlamentaria** (art. 1.3), no la "forma de Estado social".
+
+## 18. La organización territorial del Estado: el Título VIII
+
+**Regla de partida (art. 137).** El Estado se organiza territorialmente en **municipios, provincias y Comunidades Autónomas**. Todos gozan de **autonomía** para la gestión de sus respectivos intereses. El art. 2 añade la unidad de la Nación, el derecho a la autonomía de nacionalidades y regiones y la solidaridad entre ellas.
+
+**Las entidades locales.**
+
+- **Municipio (art. 140):** autonomía garantizada y personalidad jurídica plena. Gobierna el **Ayuntamiento**, integrado por **Alcalde y Concejales**. Los Concejales los eligen los vecinos (sufragio universal, igual, libre, directo y secreto); el Alcalde, los Concejales o los vecinos. La ley regula el concejo abierto.
+- **Provincia (art. 141):** entidad local con personalidad jurídica propia, agrupación de municipios y división territorial para las actividades del Estado. Alterar sus límites exige **ley orgánica** de las Cortes. La gobiernan las **Diputaciones** u otras corporaciones representativas.
+- **Haciendas locales (art. 142):** medios suficientes, sobre todo **tributos propios** y participación en los del Estado y las CCAA.
+
+**El acceso a la autonomía.**
+
+- Pueden constituirse en Comunidad las **provincias limítrofes** con características comunes, los territorios insulares y las provincias con entidad regional histórica (art. 143.1).
+- **Vía común (art. 143.2):** iniciativa de las Diputaciones y de **dos tercios de los municipios** que representen la mayoría del censo de cada provincia, en **6 meses**.
+- **Vía reforzada (art. 151):** **tres cuartas partes de los municipios** y **referéndum** con mayoría absoluta de los electores de cada provincia.
+- El **art. 144** permite a las Cortes, por ley orgánica y por interés nacional, autorizar o sustituir la iniciativa.
+
+**Estatutos (art. 147).** Son la **norma institucional básica**. Deben contener: denominación, territorio, instituciones propias (denominación, organización y sede) y competencias. Su reforma exige aprobación de las Cortes por **ley orgánica**.
+
+**Competencias.** El art. **148** lista las que las CCAA **pueden asumir**; pasados **cinco años** pueden ampliarlas. El art. **149** lista las **exclusivas del Estado** (por ejemplo, legislación penal y procesal, Administración de Justicia, seguridad pública sin perjuicio de las policías autonómicas, tráfico y circulación de vehículos a motor).
+
+**El art. 150** permite tres cosas: **leyes marco** (150.1), **transferencia o delegación** por ley orgánica (150.2) y **leyes de armonización**, cuya necesidad aprecian las Cortes por **mayoría absoluta de cada Cámara** (150.3).
+
+**Organización de las CCAA de vía 151 (art. 152):** Asamblea Legislativa, Consejo de Gobierno y Presidente elegido por la Asamblea y nombrado por el Rey; un **Tribunal Superior de Justicia** culmina la organización judicial en su territorio.
+
+**Control (art. 153):** Tribunal Constitucional (normas con rango de ley); Gobierno, previo dictamen del Consejo de Estado (funciones delegadas del 150.2); jurisdicción contencioso-administrativa (Administración autonómica y reglamentos); Tribunal de Cuentas (economía y presupuesto).
+
+**Delegado del Gobierno (art. 154):** dirige la Administración del Estado en la Comunidad.
+
+**Art. 155:** si una Comunidad incumple sus obligaciones o atenta gravemente contra el interés general de España, el Gobierno, **previo requerimiento al Presidente** autonómico y con la **aprobación por mayoría absoluta del Senado**, puede adoptar las medidas necesarias.
+
+**Límites:** **no se admite la federación** de CCAA (art. 145.1). Las diferencias entre Estatutos no pueden implicar privilegios económicos o sociales (art. 138.2).
+
+> **Trampa típica:** **leyes de armonización:** mayoría absoluta de **cada Cámara**. **Art. 155:** lo autoriza solo el **Senado**. **Límites de provincias:** ley orgánica. El tribunal cambia una Cámara por otra.
+
+## 19. La organización judicial española (Ley Orgánica del Poder Judicial)
+
+La **Ley Orgánica 6/1985, del Poder Judicial (LOPJ)** concreta el art. 117 CE. La **LO 1/2025** cambió la base: los antiguos Juzgados unipersonales se han agrupado en **Tribunales de Instancia**. Si estudias con material antiguo que habla de "Juzgados de Primera Instancia e Instrucción", está desfasado.
+
+**Órdenes jurisdiccionales (art. 9 LOPJ):** **civil** (conoce además de lo no atribuido a otro orden), **penal**, **contencioso-administrativo** y **social**, además de la jurisdicción militar en su ámbito.
+
+**Órganos (art. 26 LOPJ):**
+
+1. **Jueces y juezas de paz.**
+2. **Tribunales de Instancia.**
+3. **Audiencias Provinciales.**
+4. **Tribunales Superiores de Justicia.**
+5. **Tribunal Central de Instancia.**
+6. **Audiencia Nacional.**
+7. **Tribunal Supremo.**
+
+**Organización territorial (arts. 30-34):** municipio, **partido judicial**, provincia y Comunidad Autónoma. El **partido** es uno o varios municipios limítrofes de una misma provincia.
+
+| Órgano | Ámbito | Datos que se preguntan |
+|---|---|---|
+| **Juez de paz** | Municipio sin Tribunal de Instancia (art. 99) | Civil en primera instancia y **delitos leves** que la ley le atribuya (art. 100). Elegido por el **Pleno del Ayuntamiento** por mayoría absoluta y nombrado por la Sala de Gobierno del TSJ por **4 años** (art. 101) |
+| **Tribunal de Instancia** | **Uno por partido judicial**, con sede en su capital (art. 84.1) | Sección Única de Civil y de Instrucción (o una Civil y otra de Instrucción). Puede tener además Secciones de Familia, Mercantil, **Violencia sobre la Mujer**, Violencia contra la Infancia y la Adolescencia, Penal, Menores, Vigilancia Penitenciaria, Contencioso-Administrativo y Social |
+| **Audiencia Provincial** | Provincia; sede en la capital (art. 80) | En penal, causas por delito que no sean de las Secciones de lo Penal u otros órganos, y recursos contra Secciones de Instrucción y Penal (art. 82) |
+| **TSJ** | Comunidad Autónoma; **culmina** su organización judicial (art. 70) | Salas de lo **Civil y Penal**, **Contencioso-Administrativo** y **Social** (art. 72) |
+| **Tribunal Central de Instancia** | Toda España, sede en Madrid (art. 95) | Sección de Instrucción de las causas de la Audiencia Nacional, entre otras |
+| **Audiencia Nacional** | Toda España, sede en Madrid (art. 62) | Salas de **Apelación, Penal, Contencioso-Administrativo y Social** (art. 64) |
+| **Tribunal Supremo** | Toda España; órgano superior salvo en garantías constitucionales (art. 53) | **Cinco Salas**: Civil, Penal, Contencioso, Social y Militar (art. 55) |
+
+Ejemplo: denuncias un robo con fuerza en un bar de Salamanca. **Instruye** la Sección de Instrucción (o Civil y de Instrucción) del Tribunal de Instancia del partido; **juzga**, según la pena, la Sección de lo Penal o la Audiencia Provincial.
+
+> **Trampa típica:** el juez **de instrucción** investiga, no juzga los delitos que instruye. La **Audiencia Nacional** no es superior a los TSJ ni sustituye al Supremo: es un órgano especializado para determinadas materias.
+
+## 20. El Ministerio Fiscal: funciones y organización
+
+La misión y los principios están en la sección 15. Aquí va lo que añade su **Estatuto Orgánico (Ley 50/1981, EOMF)**.
+
+**Funciones que más tocan a la policía (art. 3):** ejercitar las acciones penales y civiles derivadas de delitos; intervenir en el proceso penal pidiendo **medidas cautelares** y diligencias; e **instruir** el procedimiento en la responsabilidad penal de **menores**, pudiendo ordenar diligencias a la **Policía Judicial**.
+
+**Facultades (art. 4):** puede **visitar en cualquier momento los centros de detención**, requerir el **auxilio** de autoridades y agentes y **dar órdenes e instrucciones a la Policía Judicial**.
+
+**Órganos (art. 12):** Fiscal General del Estado; Consejo Fiscal; Junta de Fiscales de Sala; Junta de Fiscales Superiores de las CCAA; Fiscalías del Tribunal Supremo, ante el Tribunal Constitucional, de la Audiencia Nacional, del Tribunal de Cuentas, Especiales, Jurídico Militar, de las **Comunidades Autónomas**, **Provinciales** y de **Área**; y la Unidad de Protección de Datos.
+
+- **Fiscalías Especiales:** **Antidroga** y contra la **Corrupción y la Criminalidad Organizada** (art. 19.2).
+- **Consejo Fiscal (art. 14):** preside el Fiscal General; lo forman además el Teniente Fiscal del Supremo, el Fiscal Jefe Inspector y **nueve** fiscales elegidos por **4 años**.
+- **Sedes (art. 21):** la Fiscalía de la Comunidad, donde el TSJ; la Provincial, donde la Audiencia Provincial.
+
+**Funcionamiento:** el Ministerio Fiscal es **único para todo el Estado** (art. 22.1) y el Fiscal General tiene su jefatura superior (art. 22.2). Sus miembros son **autoridad a todos los efectos** (art. 23). El fiscal que recibe una orden que considere ilegal o improcedente lo comunica con **informe razonado** a su Fiscal Jefe (art. 27).
+
+> **Trampa típica:** el Ministerio Fiscal **no es juez** ni depende del Ministro del Interior. Actúa con **unidad de actuación y dependencia jerárquica**, siempre bajo **legalidad e imparcialidad**.
+
+
 ## Para recordar
 
 - La CE se ratificó en referéndum el **6-12-1978** y entró en vigor el **29-12-1978**; **169 artículos**, Título Preliminar + 10 títulos. Cuatro reformas: **1992 (13.2), 2011 (135), 2024 (49) y 2026 (69.3)**.

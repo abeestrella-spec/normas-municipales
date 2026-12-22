@@ -564,6 +564,60 @@ Ejemplo práctico: una vecina presenta en la oficina de registro del Ayuntamient
 
 > **Trampa típica:** El **ENI** se define como "criterios y recomendaciones en materia de seguridad, conservación y normalización de la información, de los formatos y de las aplicaciones". El **ENS** como "principios básicos y requisitos mínimos" de seguridad. El tribunal intercambia las definiciones. Y **ORVE** usa el **SIR**: no son lo mismo (ORVE es la aplicación de registro; SIR es la red que interconecta los registros).
 
+## 15. La responsabilidad de la Administración: fundamentos y clases. La responsabilidad de los funcionarios
+
+Esta sección completa la 9.
+
+### 15.1 Fundamentos
+
+| Norma | Qué dice |
+|---|---|
+| **Art. 9.3 CE** | Garantiza la **responsabilidad** de los poderes públicos |
+| **Art. 106.2 CE** | Indemnización por toda lesión en bienes y derechos causada por el funcionamiento de los **servicios públicos**, salvo **fuerza mayor** |
+| **Art. 121 CE** | Los daños por **error judicial** o funcionamiento anormal de la Justicia dan derecho a indemnización a cargo del Estado |
+| **Arts. 32-37 Ley 40/2015** | Régimen general |
+| **Art. 54 LBRL** | Las entidades locales responden **directamente** de los daños causados por sus servicios o por sus autoridades, funcionarios o agentes |
+
+La responsabilidad se suele describir como **directa** (se reclama a la Administración) y **objetiva** (no hay que probar culpa: basta el funcionamiento **normal o anormal**). Son términos de la doctrina; la ley habla de "funcionamiento normal o anormal".
+
+### 15.2 Clases
+
+- **Contractual** (nace de un contrato y se rige por él) y **extracontractual o patrimonial** (arts. 32 y ss.). Es una clasificación doctrinal.
+- Por la actividad que causa el daño: **servicios públicos** (art. 32.1), **actos legislativos** (art. 32.3 a 32.5), **Administración de Justicia** (art. 121 CE; arts. 292 y ss. LOPJ) y actuación en **Derecho privado** (art. 35).
+- Con varias Administraciones: **concurrente**, solidaria en las fórmulas conjuntas (art. 33).
+
+En Justicia: la reclamación por **error judicial** necesita antes una **decisión judicial que lo reconozca** (art. 293.1 LOPJ), y la simple revocación de una resolución no da por sí sola derecho a indemnización (art. 292.3).
+
+### 15.3 La responsabilidad de los funcionarios
+
+Un mismo hecho puede generar tres responsabilidades distintas.
+
+| Responsabilidad | Quién la exige | Claves |
+|---|---|---|
+| **Civil o patrimonial** | La Administración, al funcionario (**acción de regreso**) | El particular reclama a la Administración (art. 36.1 Ley 40/2015). Ella repite **de oficio** si hubo **dolo, culpa o negligencia graves** (art. 36.2) y también por daños a sus propios bienes (art. 36.3) |
+| **Penal** | Jueces y tribunales | Según el Código Penal; no suspende el procedimiento patrimonial salvo que haga falta fijar los hechos (art. 37) |
+| **Disciplinaria** | La propia Administración | Faltas **muy graves, graves y leves** (art. 95 TREBEP); es compatible con la patrimonial y la penal (art. 94.1) |
+
+**Concepto penal (art. 24 CP).** Es **funcionario público** todo el que, por disposición de la ley, elección o nombramiento de autoridad competente, participa en el ejercicio de funciones públicas. Es **autoridad** quien, solo o como miembro de un órgano colegiado, tiene mando o ejerce jurisdicción propia.
+
+**Responsabilidad civil derivada del delito (art. 121 CP).** El municipio y los demás entes responden **subsidiariamente** de los daños de sus autoridades, agentes y funcionarios penalmente responsables, cuando la lesión sea consecuencia directa de los servicios públicos que tenían confiados. Si en el proceso penal se pide la responsabilidad civil al agente, la pretensión se dirige **a la vez** contra la Administración. Nunca hay **doble indemnización**.
+
+**Disciplinaria (TREBEP).**
+
+- También responden quien **induce** y quien **encubre** faltas muy graves o graves con daño grave (art. 93.2 y 93.3).
+- Principios: legalidad y tipicidad, irretroactividad, proporcionalidad, culpabilidad y presunción de inocencia (art. 94.2).
+- Si aparecen **indicios fundados de delito**, se **suspende** el expediente y se comunica al **Ministerio Fiscal**; los hechos declarados probados por sentencia firme **vinculan** a la Administración (art. 94.3).
+- Prescripción de faltas: **3 años** (muy graves), **2 años** (graves), **6 meses** (leves) (art. 97).
+
+**Policías.** Los miembros de las Fuerzas y Cuerpos de Seguridad **responden personal y directamente** de los actos que en su actuación profesional infrinjan las normas o los principios básicos, sin perjuicio de la responsabilidad patrimonial de la Administración (art. 5.6 LO 2/1986). El régimen disciplinario de la Policía Local se estudia en el tema 20.
+
+**Miembros de las Corporaciones locales (art. 78 LBRL):** responden civil y penalmente; de los acuerdos responden quienes los **votaron a favor**.
+
+Ejemplo: en una intervención un agente golpea sin necesidad a un detenido. Puede haber **delito** (penal), el detenido puede ser indemnizado por el Ayuntamiento (patrimonial o civil subsidiaria), el Ayuntamiento **repite** contra el agente si hubo dolo o culpa grave, y además cabe **expediente disciplinario**, suspendido mientras el juez investiga.
+
+> **Trampa típica:** el particular **no** elige demandar al funcionario en vía patrimonial: se dirige a la Administración. La culpa **leve** no permite repetir contra el funcionario.
+
+
 ## Para recordar
 
 1. La Ley 40/2015 mira **hacia dentro** de la Administración; la 39/2015, hacia el ciudadano.

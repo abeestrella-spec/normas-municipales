@@ -706,6 +706,146 @@ Los temas 18 (contratos en la esfera local), 21 (haciendas locales) y 22 (presup
 | Formación del presupuesto y aprobación de la liquidación | **Alcalde** (Presidente) | Arts. 168.1 y 191.3 TRLRHL |
 | Disposición de gastos y ordenación de pagos | **Alcalde**, dentro de su competencia | Art. 21.1.f LBRL |
 
+## 18. Los concejales y la constitución del Ayuntamiento (Policía Local, temas 5 y 15)
+
+Comprobado en el BOE el 22-12-2026.
+
+**Cuántos concejales (art. 179.1 LOREG).** Cada término municipal es una circunscripción. La escala es:
+
+| Residentes | Concejales |
+|---|---|
+| 101 a 250 | 5 |
+| 251 a 1.000 | 7 |
+| 1.001 a 2.000 | 9 |
+| 2.001 a 5.000 | 11 |
+| 5.001 a 10.000 | 13 |
+| 10.001 a 20.000 | 17 |
+| 20.001 a 50.000 | 21 |
+| 50.001 a 100.000 | 25 |
+| De 100.001 en adelante | Uno más por cada 100.000 residentes o fracción, y otro si el resultado es par |
+
+Salamanca, con algo más de 140.000 habitantes, sale así: 25 + 1 = 26, que es par, y se añade otro: **27 concejales** (cálculo con la escala; la cifra de población no se ha verificado en esta sesión).
+
+**Mandato y constitución.**
+- El mandato es de **cuatro años**. Los cesantes siguen solo para la **administración ordinaria** hasta que tomen posesión los sucesores; no pueden adoptar acuerdos que exijan mayoría cualificada (art. 194 LOREG).
+- La Corporación se constituye en sesión pública el **vigésimo día** después de las elecciones (**cuadragésimo** si hay recurso contencioso-electoral). Se forma una **Mesa de Edad** con los electos de mayor y menor edad. Se necesita la **mayoría absoluta** de los concejales electos; si no, se celebra sesión dos días después con los que asistan (art. 195).
+- **Elección de Alcalde (art. 196):** pueden ser candidatos los concejales que **encabecen sus listas**. Sale el que obtenga **mayoría absoluta**; si ninguno, el cabeza de la lista **más votada** (empate: sorteo).
+- **Moción de censura (art. 197):** la propone al menos la **mayoría absoluta** del número legal y debe incluir un **candidato** a la Alcaldía.
+
+**Quién no puede ser concejal (arts. 177.2 y 178 LOREG).** Son inelegibles, entre otros, los **deudores apremiados** de la propia corporación. Son incompatibles los abogados y procuradores que lleven pleitos contra ella, el **personal en activo del propio Ayuntamiento** y los contratistas cuyos contratos pague la corporación. Si un policía municipal de Salamanca sale concejal de Salamanca y opta por el cargo, pasa a **servicios especiales** (art. 178.4).
+
+**Derechos y deberes (LBRL y ROF).**
+- Asistir con voz y voto a los órganos de que formen parte. Las ausencias del término de **más de ocho días** se comunican por escrito al Presidente (art. 12 ROF).
+- **Información** (art. 77 LBRL): derecho a obtener los datos necesarios para su función. La solicitud se resuelve **motivadamente en cinco días naturales**; el ROF (art. 14.2) la entiende concedida por silencio si no se deniega en ese plazo. Los expedientes **no salen** de la Casa Consistorial (art. 16.1.b ROF).
+- **Retribuciones (art. 75 LBRL):** con **dedicación exclusiva o parcial**, sueldo y alta en la Seguridad Social; **sin dedicación**, solo **asistencias**. Todos, indemnizaciones por gastos efectivos. Declaran sus **bienes y actividades**.
+- **Grupos políticos** (art. 73.3): quien no se integre en el grupo de la formación por la que fue elegido, o lo abandone, es **concejal no adscrito**, sin más derechos que los que tendría en el grupo.
+- **Responsabilidad** civil y penal; de los acuerdos responden quienes los **votaron a favor** (art. 78 LBRL).
+
+**Se pierde la condición** (art. 9 ROF) por sentencia firme que anule la elección, fallecimiento o incapacitación judicial, fin del mandato, **renuncia por escrito ante el Pleno**, incompatibilidad o pérdida de la nacionalidad española.
+
+**La «Comisión de Gobierno» del epígrafe** es la actual **Junta de Gobierno Local** (nombre desde la Ley 57/2003): sección 8.
+
+> **Trampa típica:** el Alcalde lo eligen **los concejales**, no los vecinos directamente (salvo concejo abierto). Y el concejal con dedicación exclusiva **no** cobra además asistencias.
+
+## 19. Formas de actividad local, intervención en la actividad privada, licencias y bandos (Policía Local, tema 16)
+
+**Las tres formas clásicas de actividad administrativa** (clasificación doctrinal, no verificada en norma):
+
+| Forma | Qué hace | Ejemplo en Salamanca |
+|---|---|---|
+| **Policía** (intervención o limitación) | Limita la actividad privada para proteger el interés general | Licencia de terraza, denuncia por ruidos |
+| **Fomento** | Estimula actividades privadas de interés público sin imponerlas | Subvención a una asociación vecinal |
+| **Servicio público** | La Administración presta ella misma (o a través de otro) una prestación | Autobús urbano, limpieza, bomberos |
+
+Las formas de gestión de los servicios (directa e indirecta, art. 85 LBRL) están en la sección 9.
+
+**Medios de intervención (art. 84.1 LBRL).** Cinco, y se preguntan literales:
+1. **Ordenanzas y bandos**.
+2. **Licencia** y otros actos de control preventivo.
+3. **Comunicación previa o declaración responsable**.
+4. **Control posterior** al inicio de la actividad.
+5. **Órdenes individuales** de mandato (hacer algo) o prohibición.
+
+La intervención respeta los principios de **igualdad de trato, necesidad y proporcionalidad** (art. 84.2). Las licencias de otras Administraciones **no eximen** de la municipal (art. 84.3).
+
+**Actividades económicas (art. 84 bis).** Regla general: **no** se exige licencia. Solo cabe si lo justifican el orden público, la seguridad o salud públicas o el medio ambiente en el lugar concreto (y no basta una declaración o comunicación), o si el número de operadores es limitado (recursos escasos, dominio público, impedimentos técnicos o tarifas reguladas). Cuando no hace falta autorización previa, la entidad local organiza la **comunicación y la verificación posterior** (art. 84 ter).
+
+**Reglamento de Servicios (Decreto de 17 de junio de 1955, RSCL).** Sigue vigente en parte.
+- Intervención de **policía** ante perturbación o peligro de perturbación grave de la **tranquilidad, seguridad, salubridad o moralidad** ciudadanas (art. 1.1.º).
+- Sujeta a la **igualdad** ante la ley (art. 2), **congruente** con sus motivos y, si hay varios medios, el **menos restrictivo** de la libertad (art. 6).
+- Las licencias se otorgan **salvo el derecho de propiedad y sin perjuicio de tercero**; no sirven para excluir la responsabilidad civil o penal del titular (art. 12).
+- Las licencias sobre obras, instalaciones o servicios son **transmisibles** (comunicándolo por escrito); no lo son si su número es limitado (art. 13).
+- **Art. 16:** quedan **sin efecto** si se incumplen sus condiciones; se **revocan** si desaparecen las circunstancias o sobrevienen otras que habrían justificado denegarlas; pueden revocarse por **nuevos criterios** (con indemnización) y anularse si se otorgaron por **error** (también con indemnización).
+- Los plazos de su art. 9 (un mes para actividades, obras menores y pequeños establecimientos; dos para obras nuevas y grandes establecimientos) deben leerse junto con la legislación posterior de procedimiento, urbanismo y actividades, que es la que hoy manda.
+
+**Declaración responsable y comunicación (art. 69 LPAC).** La **declaración responsable** es el documento en que el interesado manifiesta que **cumple los requisitos**, que tiene la documentación y que mantendrá el cumplimiento. La **comunicación** pone en conocimiento de la Administración los datos para iniciar una actividad. Ambas permiten empezar **desde el día de su presentación**, sin perjuicio de la comprobación posterior.
+
+**Silencio en las licencias.** Regla general, **positivo** (art. 24.1 LPAC). Es **negativo**, entre otros casos, si se transfieren facultades sobre el **dominio público o el servicio público** (una licencia para ocupar la calle) o en actividades que puedan **dañar el medio ambiente**. En urbanismo, las **obras de nueva planta** requieren resolución expresa y el silencio es negativo (art. 11.4 TR de la Ley de Suelo, RDLeg 7/2015). Las ordenanzas fijan reglas concretas (la de terrazas de Salamanca: silencio negativo, módulo ORDSAL).
+
+**Bandos.** Los dicta el **Alcalde** (art. 21.1.e LBRL) y no puede delegarlo (art. 21.3). La doctrina distingue bandos **ordinarios** (recuerdan normas vigentes o anuncian plazos: limpieza de solares, uso de petardos) y **extraordinarios o de urgencia** (catástrofe o emergencia, en conexión con el art. 21.1.m LBRL). Esta clasificación es doctrinal (no verificada en norma). Un bando **no puede contradecir** la ley ni las ordenanzas. El procedimiento de las ordenanzas (art. 49) está en la sección 11; el bando no lo sigue.
+
+> **Trampa típica:** «la licencia municipal no hace falta si ya hay autorización autonómica». **Falso** (art. 84.3 LBRL).
+
+## 20. Recursos y revisión de oficio en la Administración local (Policía Local, tema 10)
+
+El detalle general de revisión y recursos está en el módulo **LPAC**. Aquí, lo propio de los ayuntamientos.
+
+**Qué pone fin a la vía administrativa (art. 52.2 LBRL):** las resoluciones del **Pleno, el Alcalde y la Junta de Gobierno** (salvo que una ley sectorial exija aprobación posterior o quepa recurso ante el Estado o la Comunidad), las de órganos inferiores **por delegación** de ellos y las de otros órganos cuando lo diga una ley.
+
+**Recursos (art. 52.1 LBRL y arts. 123 y 124 LPAC).** Contra lo que agota la vía cabe **reposición potestativa** ante el mismo órgano o ir directamente al contencioso-administrativo. Reposición: **un mes** para interponerla si el acto es expreso (en cualquier momento si es presunto) y **un mes** para resolver. No cabe reposición contra la resolución de una reposición.
+- **Delegación:** el acto se entiende dictado por el órgano **delegante**, que resuelve la reposición salvo que la delegación diga otra cosa (art. 115.c ROF).
+- **Tributos locales:** la reposición tiene su propia regulación en el art. 14.2 del TR de la Ley de Haciendas Locales (módulo HLOC).
+
+**Revisión de oficio (art. 53 LBRL; art. 218 ROF):** las entidades locales revisan sus actos en los términos de la legislación estatal de procedimiento común.
+
+| Vía | Contra qué | Regla clave |
+|---|---|---|
+| Nulidad (art. 106 LPAC) | Actos nulos (art. 47.1) | En cualquier momento, con dictamen favorable del órgano consultivo |
+| Lesividad (art. 107 LPAC) | Actos favorables **anulables** | En los **4 años** desde el acto, con audiencia; la declara el **Pleno** (art. 107.5); caduca a los **6 meses** desde el inicio |
+| Revocación (art. 109.1) | Actos de gravamen o desfavorables | Mientras no prescriban |
+| Rectificación (art. 109.2) | Errores materiales, de hecho o aritméticos | En cualquier momento |
+
+En gestión tributaria, la nulidad y revisión corresponde al **Pleno** (art. 110.1 LBRL).
+
+**Impugnación por otras Administraciones y por concejales.**
+- Pueden impugnar los **miembros de la corporación que votaron en contra** (art. 63.1.b LBRL).
+- El Estado o la Comunidad pueden **requerir** la anulación: el requerimiento se formula en **quince días hábiles** desde que reciben el acuerdo y el Ayuntamiento tiene como máximo **un mes** para anular (art. 65). También pueden impugnar directamente.
+- Si el acto atenta **gravemente al interés general de España**, el **Delegado del Gobierno** puede suspenderlo, previo requerimiento, y debe impugnarlo en **diez días** (art. 67).
+
+> **Trampa típica:** la lesividad en un Ayuntamiento la declara el **Pleno**, no el Alcalde (que solo puede proponerla en materias de su competencia, art. 21.1.l LBRL).
+
+## 21. Grupos, escalas y subescalas: Administración General y Especial (Policía Local, tema 12)
+
+**Grupos de titulación (art. 76 TREBEP).**
+
+| Grupo | Titulación |
+|---|---|
+| **A** (subgrupos A1 y A2) | Grado universitario (u otro título universitario si la ley lo exige) |
+| **B** | Técnico Superior |
+| **C1** | Bachiller o Técnico |
+| **C2** | Graduado en ESO |
+
+Además, la disposición adicional sexta del TREBEP permite crear **otras agrupaciones profesionales sin requisito de titulación**.
+
+**Dos escalas (art. 167 TRRL).**
+- **Administración General:** funciones comunes de la actividad administrativa; los puestos burocráticos son suyos (art. 169). Subescalas: **Técnica, de Gestión, Administrativa, Auxiliar y Subalterna**.
+- **Administración Especial:** quienes ejercen una **carrera, profesión, arte u oficio** concretos (art. 170). Subescalas: **Técnica** y de **Servicios Especiales**.
+
+**Subescala Técnica de Administración Especial (art. 171):** tareas propias de una carrera que exige título; técnicos **superiores, medios y auxiliares** (un arquitecto, un ingeniero técnico, un delineante).
+
+**Subescala de Servicios Especiales (art. 172):** tareas que piden una aptitud específica y, en general, no un título determinado. Clases:
+1. **Policía Local y sus auxiliares.**
+2. **Servicio de Extinción de Incendios.**
+3. Plazas de **Cometidos Especiales**.
+4. **Personal de Oficios**.
+5. **Agentes forestales y medioambientales** (añadida por la Ley 4/2024).
+
+El ingreso es por **oposición, concurso o concurso-oposición libre**, sin perjuicio de las normas propias de Policía Local y bomberos. Por eso un Agente de la Policía Local de Salamanca es funcionario de carrera de **Administración Especial, Subescala de Servicios Especiales, clase Policía Local**, y ejerce autoridad (art. 92 LBRL reserva esas funciones a funcionarios).
+
+La creación y clasificación de escalas, subescalas y clases la hace **cada Corporación** según la ley (art. 167.4).
+
+> **Trampa típica:** la Policía Local **no** es Administración General, ni «Subescala Técnica»: es **Servicios Especiales** de la Administración **Especial**.
+
 ## Para recordar
 
 1. **Art. 137 CE**: municipios, provincias y CCAA tienen **autonomía para la gestión de sus intereses**, no soberanía. Los municipios no hacen leyes.

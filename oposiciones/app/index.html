@@ -115,7 +115,7 @@ footer{color:var(--mute);font-size:14px}
 <body>
 <header class="band">
  <div class="wrap">
-  <div class="who"><span class="on">Auxiliar y Administrativo</span><span>Policía Local · en preparación</span><span>Secundaria Bellas Artes · en preparación</span></div>
+  <div class="who"><span class="on">Auxiliar y Administrativo</span><span class="on">Policía Local</span><span>Secundaria Bellas Artes · en preparación</span></div>
   <h1>Centro de oposiciones</h1>
   <p>El temario completo de cada convocatoria para leer, escuchar y repasar con tarjetas, y los exámenes oficiales de Sacyl, Junta de Castilla y León y Ayuntamiento de Salamanca corregidos con su plantilla y su penalización.</p>
   <nav class="tabs" id="tabs" role="tablist" aria-label="Convocatoria"></nav>
@@ -179,7 +179,7 @@ footer{color:var(--mute);font-size:14px}
 </div></main>
 
 <section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
- <footer style="margin-top:22px">Fuente: cuestionarios y plantillas oficiales publicados por Sacyl, la Junta de Castilla y León y el Ayuntamiento de Salamanca (2016-2026). Algunas preguntas antiguas pueden no estar al día con la ley vigente: ante la duda, pulsa Explícamelo y comprueba la cita.</footer>
+ <footer style="margin-top:22px">Fuente: cuestionarios y plantillas oficiales publicados por Sacyl, la Junta de Castilla y León y el Ayuntamiento de Salamanca (2016-2026), incluidos los de Policía Local de 2025. Algunas preguntas antiguas pueden no estar al día con la ley vigente: ante la duda, pulsa Explícamelo y comprueba la cita.</footer>
 </div></section>
 
 <script>
@@ -188,6 +188,7 @@ const CONV=[
  {id:'sacyl-aux',name:'Sacyl · Auxiliar',title:'Sacyl · Auxiliar Administrativo',n:80,parts:[[60,null],[20,[21,29]]],pen:1/4,fmtNote:'Orden SAN/1378/2026: 60 preguntas de todo el programa y 20 de supuestos prácticos de los temas 21 a 29 (informática). Inscripción hasta el 14 de enero de 2027.'},
  {id:'jcyl-aux',name:'Junta · Auxiliar',title:'Junta de Castilla y León · Cuerpo Auxiliar',n:90,parts:[[60,[1,24]],[30,[25,28]]],pen:1/4,fmtNote:'Último examen (2026): 60 preguntas de teoría y 30 de ofimática sobre anexos Word y Excel, 110 minutos.'},
  {id:'ayto-aux',name:'Ayto. Salamanca · Auxiliar',title:'Ayuntamiento de Salamanca · Auxiliar Administrativo',n:50,parts:[[50,null]],pen:1/3,fmtNote:'Bases: cuestionario de al menos 50 preguntas; cada error resta un tercio. Solo hay un examen fiable (2021) en el banco.'},
+ {id:'pl-ayto',name:'Ayto. Salamanca · Policía Local',title:'Ayuntamiento de Salamanca · Agente de Policía Local',n:50,parts:[[50,null]],pen:1/3,fmtNote:'Bases 2024: test de 50 preguntas (más 10 de reserva) en 60 minutos; cada error resta un tercio. El banco tiene los exámenes oficiales de 2025 (turno libre y movilidad). El tema 0 es la guía de la oposición: pruebas físicas, marcas mínimas y fases.'},
  {id:'sacyl-adm',name:'Sacyl · Administrativo',title:'Sacyl · Administrativo (C1)',n:90,parts:[[90,null]],pen:1/4,fmtNote:'Orden SAN/1399/2025: 90 preguntas del programa. La Seguridad Social pesa alrededor del 23%.'}
 ];
 const $=id=>document.getElementById(id);

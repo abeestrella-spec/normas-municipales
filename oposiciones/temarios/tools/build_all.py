@@ -2,7 +2,7 @@ import json,re,os,subprocess,html,sys,glob
 sys.path.insert(0,'/home/user/normas-municipales/oposiciones/tools'); import boe_parse
 R='/home/user/normas-municipales/oposiciones/'; M=R+'temarios/modulos/'; OUT='/home/user/temarios/out2/'; os.makedirs(OUT,exist_ok=True); os.makedirs('/tmp/boe',exist_ok=True)
 mapa=json.load(open(R+'temarios/mapa_temarios.json'))
-bank=json.load(open(R+'datos/banco/preguntas_oficiales.json'))
+bank=json.load(open(R+'datos/banco/preguntas_oficiales.json'))+json.load(open(R+'datos/banco/preguntas_pl.json'))
 MOD={}
 for d in sorted(glob.glob(M+'*/')):
     k=d.rstrip('/').split('/')[-1]; j=lambda f:json.load(open(d+f)) if os.path.exists(d+f) else {}
@@ -11,7 +11,7 @@ for d in sorted(glob.glob(M+'*/')):
     for line in txt.splitlines(True):
         if line.startswith('## '): cur=line[3:].strip(); secs[cur]=''
         if cur: secs[cur]+=line
-    MOD[k]=dict(secs=secs,temas=j('temas.json'),tarj=j('tarjetas.json') or [],pre=j('preguntas.json') or [],mapa=open(d+'mapa.md').read() if os.path.exists(d+'mapa.md') else '')
+    MOD[k]=dict(secs=secs,temas=j('temas.json'),tarj=j('tarjetas.json') or [],pre=j('preguntas.json') or [],mapa=open(d+'mapa.md').read() if os.path.exists(d+'mapa.md') else '',prac=open(d+'practicos.md').read() if os.path.exists(d+'practicos.md') else '')
 LAW={}
 def law(bid):
     if bid in LAW: return LAW[bid]
@@ -38,7 +38,7 @@ def mm2html(s):
         if m: o.append(f'<div class="mm l{len(m[1])}">{html.escape(m[2])}</div>')
         elif l.strip().startswith('- '): ind=(len(l)-len(l.lstrip()))//2; o.append(f'<div class="mm leaf" style="margin-left:{6+ind*4}mm">• {html.escape(l.strip()[2:])}</div>')
     return ''.join(o)
-NAMES={'sacyl-aux':'Sacyl · Auxiliar Administrativo · Orden SAN/1378/2026','sacyl-adm':'Sacyl · Administrativo · Orden SAN/1399/2025','jcyl-aux':'Junta de Castilla y León · Auxiliar Administrativo · programa 2024/25','ayto-aux':'Ayuntamiento de Salamanca · Auxiliar Administrativo · bases 2019'}
+NAMES={'sacyl-aux':'Sacyl · Auxiliar Administrativo · Orden SAN/1378/2026','sacyl-adm':'Sacyl · Administrativo · Orden SAN/1399/2025','jcyl-aux':'Junta de Castilla y León · Auxiliar Administrativo · programa 2024/25','ayto-aux':'Ayuntamiento de Salamanca · Auxiliar Administrativo · bases 2019','pl-ayto':'Ayuntamiento de Salamanca · Agente de Policía Local · bases 2024'}
 css=open('/tmp/scripts/tema.css').read()
 only=sys.argv[1:]
 index=[]
@@ -59,6 +59,11 @@ for conv,lst in mapa['convocatorias'].items():
             S=set(spec.get('secciones',[]))
             cards+=[c for c in MOD[mo]['tarj'] if c.get('seccion') in S]
             mm+=mm2html(MOD[mo]['mapa'])
+        prac=''
+        for mo in used:
+            if conv=='pl-ayto' and MOD[mo]['prac']:
+                last=max(int(k) for k in MOD[mo]['temas'].get(conv,{}) if k.isdigit())
+                if t==last: prac+=MOD[mo]['prac']+'\n'
         if not body: print('SIN TEXTO',conv,t,x['modulos']); continue
         oq=[q for q in bank if q['tema'].get(conv)==t and q.get('correcta') and not re.search(r'figura|imagen|anexo',q['enunciado'],re.I)]
         nq=[q for mo in used for q in MOD[mo]['pre'] if str((q.get('temas') or {}).get(conv,'')) == str(t) or (isinstance((q.get('temas') or {}).get(conv),list) and t in q['temas'][conv])]
@@ -90,6 +95,7 @@ for conv,lst in mapa['convocatorias'].items():
 {'<div class="sec"><h2>Tarjetas de repaso</h2><table class="cards"><tr><th>Pregunta</th><th>Respuesta</th></tr>'+ctab+'</table></div>' if cards else ''}
 {'<div class="sec"><h2>Preguntas oficiales de examen</h2><p class="small">Se responden con la ley vigente en la fecha del examen; si no cuadra con el anexo, manda el anexo.</p><ol class="qs">'+qhtml(oq,'')+'</ol><h3>Soluciones</h3><p class="small">'+key1+'</p></div>' if oq else ''}
 {'<div class="sec"><h2>Preguntas de práctica (no oficiales)</h2><ol class="qs">'+qhtml(nq,'práctica')+'</ol><h3>Soluciones explicadas</h3><ol class="small">'+key2+'</ol></div>' if nq else ''}
+{'<div class="sec"><h2>Supuestos prácticos del bloque</h2>'+md2html(re.sub(r'^# .*\n','',prac))+'</div>' if prac else ''}
 {'<div class="sec"><h2>Anexo: texto literal vigente (BOE)</h2>'+anx+'</div>' if anx else ''}
 </body></html>'''
         f=f'{OUT}{conv}-tema{t:02d}.html'; open(f,'w').write(H); index.append((conv,t,f))

@@ -7,7 +7,7 @@ Opositor de 20-23 años a Agente de Policía Local del Ayto. de Salamanca. Estud
 
 ## Convocatoria
 `pl-ayto` en `temarios/mapa_temarios.json` (bases BOP Salamanca 8-10-2024, rectificadas 28 y 31-10-2024; 52 temas: grupo A temas 1-21, grupo B 22-44, grupo C 45-52). En `temas.json` usa la clave `"pl-ayto"` y el número de tema 1-52 (no A1/B1).
-Examen: primer ejercicio 50 preguntas tipo test + 10 de reserva, 60 min, 4 opciones, error resta 1/4; segundo ejercicio: supuesto práctico (35-60 min) con preguntas y redacción. Pruebas físicas y psicotécnicas aparte.
+Examen: primer ejercicio 50 preguntas tipo test + 10 de reserva, 60 min, 4 opciones, error resta 1/3 (en el test del supuesto práctico, 1/4); segundo ejercicio: supuesto práctico (35-60 min) con preguntas y redacción. Pruebas físicas y psicotécnicas aparte.
 
 ## Material
 - Banco oficial PL: `datos/banco/preguntas_pl.json` (exámenes 2025, turno libre y movilidad, 110 preguntas con plantilla). Mira cómo pregunta este tribunal: mucho artículo literal, plazos, cifras y casos de calle.

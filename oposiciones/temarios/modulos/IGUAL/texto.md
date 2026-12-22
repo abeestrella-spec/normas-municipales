@@ -580,6 +580,103 @@ El tema 34 del Ayuntamiento de Salamanca pide los **recursos asistenciales**. Or
 
 > **Trampa típica:** 7 % y 2 % son dos porcentajes que se aplican a cosas distintas: el **2 % intelectual** es **dentro** del 7 % de la oferta; el **2 % de efectivos** es el objetivo global de plantilla.
 
+## 15. Normativa y conceptos clave que completan el programa de Policía Local (tema 50)
+
+Comprobado en el BOE el 22-12-2026. Completa las secciones 2 a 4 y 6.
+
+**Conceptos clave que usa el temario municipal.** El CIAM y Recursos Humanos del Ayuntamiento publican un «Temario en materia de igualdad» para subgrupos C1, C2 y ayudantes (2024, www.aytosalamanca.es). Sus ideas:
+
+| Concepto | Definición |
+|---|---|
+| Igualdad de género | Igualdad de **derechos, responsabilidades y oportunidades** de mujeres y hombres, niñas y niños (cita de la oficina de Naciones Unidas OSAGI) |
+| Igualdad formal / material | La que está en los **textos legales** frente a la que se da **en la sociedad** |
+| Igualdad de oportunidades | Cada persona tiene el **mismo acceso potencial** a un bien social o económico |
+| Igualdad de resultados | Cada persona **recibe efectivamente** la misma cantidad de ese bien |
+| Equidad de género | Componente de **ética y justicia**: distribuir recursos y poder según las necesidades de mujeres y hombres |
+| Perspectiva de género | **Herramienta de análisis** de la realidad que tiene en cuenta las relaciones de poder entre mujeres y hombres |
+| Transversalidad (mainstreaming) | **Estrategia**: incorporar la dimensión de género en **todas** las actuaciones públicas |
+
+La pregunta oficial de 2025 sobre igualdad de oportunidades daba por buena la opción que sumaba **igualdad de acceso a los recursos, medidas compensatorias, igualdad de resultados, igualdad de trato y trato diferente según las necesidades**. La idea de fondo: tratar igual no basta si el punto de partida es desigual.
+
+**Normativa: mapa rápido.**
+- ONU: Convención sobre la eliminación de todas las formas de discriminación contra la mujer (**CEDAW**, 1979, ratificada por España en 1983, según la exposición de motivos de la LO 3/2007).
+- Constitución: arts. **1.1, 9.2 y 14**.
+- **LO 3/2007**; **LO 1/2004** (violencia); en Castilla y León, **Ley 1/2003** y **Ley 13/2010**.
+- En el municipio: **III Plan** (sección 13) e **I Plan interno** (sección 16).
+
+**LO 3/2007: medios, empresa y bienes y servicios.**
+
+| Artículo | Regla |
+|---|---|
+| 36 | Los medios **públicos** velan por una imagen igualitaria, plural y **no estereotipada** |
+| 39 | Los medios **privados** respetan la igualdad; las Administraciones promueven la **autorregulación** |
+| 41 | La publicidad discriminatoria según esta Ley es **publicidad ilícita** |
+| 44 | Derechos de **conciliación** que fomenten el reparto equilibrado, sin discriminar por ejercerlos |
+| 69 | Igualdad de trato en el acceso a **bienes y servicios** |
+| 70 | Ningún contratante puede **indagar sobre el embarazo**, salvo para proteger la salud de la mujer |
+| 71.1 | **Se prohíben** los seguros o servicios financieros que, usando el sexo como factor de cálculo, generen **diferencias de primas y prestaciones** |
+| 72 | El perjudicado puede reclamar **indemnización** y, en seguros, la asimilación al **sexo más beneficiado** |
+| 74 | Publicidad engañosa sobre acciones de responsabilidad social en igualdad: puede ejercer la **acción de cesación** el **Instituto de la Mujer** u órgano autonómico equivalente |
+| 76 | **Comisión Interministerial de Igualdad**: coordina las políticas de los ministerios |
+| 78 | **Consejo de Participación de la Mujer**: órgano de consulta y asesoramiento |
+
+> **Trampa típica:** en 2025 preguntaron el art. 74: la respuesta es el **Instituto de la Mujer**. No confundir con la publicidad ilícita por **imagen vejatoria** de la mujer (art. 6.2 de la Ley 34/1988, General de Publicidad), donde además están legitimados la Delegación del Gobierno para la Violencia de Género (así la nombra el artículo), las asociaciones de defensa de la mujer y el **Ministerio Fiscal**.
+
+## 16. Planes de igualdad y III Plan: objetivos, evaluación y plan interno (Policía Local, tema 51)
+
+**Qué es un plan de igualdad.** Según el temario municipal, es el instrumento clave de la intervención pública en igualdad: marco de actuación y estrategias que combina **medidas de acción positiva** con **medidas generales** y facilita la coordinación. Se distingue:
+- **Plan municipal** (para la ciudad): el III Plan de Igualdad de Oportunidades.
+- **Plan interno** (para la plantilla): el **I Plan de Igualdad del Ayuntamiento de Salamanca**, con principios de compromiso, transparencia, globalidad, participación, transversalidad, mejora continua y calidad, e interseccionalidad, y **10 líneas de intervención** (entre ellas acceso al empleo, promoción y carrera, retribuciones, formación, salud laboral y conciliación). Incluye un protocolo de acoso.
+- **Plan de empresa** (art. 46 LO 3/2007): medidas tras un **diagnóstico**, con objetivos, estrategias y seguimiento; obligatorio con **50 o más** personas trabajadoras (art. 45.2).
+
+**El III Plan por dentro (documento oficial 2018-2022).** Cada línea tiene objetivos; cada objetivo, **actuaciones**; y cada actuación, su **indicador** y su **área responsable**. La pregunta de 2025: las líneas se concretan en **objetivos, actuaciones e indicador**.
+
+| Línea | Objetivos (resumen) |
+|---|---|
+| 1. Política institucional y transversalidad | Perspectiva de género en las políticas municipales; aplicarla en los departamentos; cooperación |
+| 2. Coeducación, educación y cultura | Cambio de valores; valores igualitarios en la educación; aportaciones de las mujeres; visibilizar la igualdad en la cultura |
+| 3. Formación, empleo y economía | Género en formación y empleo; empleabilidad; igualdad en las empresas; emprendimiento femenino |
+| 4. Corresponsabilidad y conciliación | Medidas de conciliación; corresponsabilidad; implicar a las empresas |
+| 5. Participación social y empoderamiento | Participación; autonomía y empoderamiento |
+| 6. Medios, imagen e innovación tecnológica | Imagen no estereotipada; comunicación entre mujeres mediante las TIC |
+| 7. Diversidad sexual y de género | Sensibilizar sobre la realidad LGTBI y apoyarla |
+| 8. Violencia de género | 8.1 sensibilizar; 8.2 prevenir; 8.3 coordinar; 8.4 **atención integral** a las víctimas |
+
+Algunas actuaciones con sabor a examen: los temarios de oposición municipal deben tener al menos **dos temas de igualdad** (tres en Bienestar Social); **comisión técnica interáreas** (al menos una reunión al año); **Comisión Municipal de Violencia de Género** (al menos una reunión **trimestral**); eliminar **espacios públicos inseguros**.
+
+**Gestión y evaluación del Plan (capítulo 6).**
+
+| Fase | Cuándo y qué |
+|---|---|
+| **Previa (ex ante)** | Diagnóstico antes de aplicar el Plan: estudio sociodemográfico y grupos de discusión |
+| **Intermedia** | Mide los resultados **cada año** durante la ejecución, indicador por indicador, para reajustar. Es **interna** |
+| **Final (ex post)** | Grado de cumplimiento; **Informe de Resultados** de una **empresa externa** que audita los informes anuales e incorpora la evaluación de impacto |
+
+La evaluación intermedia la hace una **Ponencia Técnica** nombrada por **Resolución de Alcaldía**: la Dirección del Área de Bienestar Social (o quien delegue) y personal técnico del área, **no más de 8**. Difunde el Plan, colabora en el seguimiento y elabora los **informes anuales** para el **Consejo Sectorial de la Mujer** y la **Comisión de Bienestar Social**.
+
+> **Trampa típica:** intermedia **anual** (no semestral ni trimestral); final a cargo de **empresa externa**.
+
+## 17. Violencia de género: lo que añade el temario municipal (Policía Local, tema 52)
+
+El concepto, la prevención (primaria, secundaria y terciaria), la LO 1/2004, la orden de protección y los recursos están en las secciones 9, 10 y 12 y en el módulo **VIOGEN**. El temario municipal de igualdad (2024) añade:
+
+**El círculo de la violencia (Leonore Walker, 1989).** Tres fases que se repiten:
+1. **Acumulación de tensión:** hostilidad creciente, reproches, control.
+2. **Explosión o agresión:** estalla la violencia física, verbal o sexual.
+3. **Arrepentimiento o «luna de miel»:** perdón y promesas; la víctima espera que cambie.
+
+Para el policía explica por qué una víctima puede **retirarse o no querer denunciar** después de llamar: no hay que juzgarla, y la actuación (atestado, protección, información de derechos) sigue las reglas del módulo VIOGEN.
+
+**Mitos frente a realidad.**
+- «Las víctimas tienen un perfil concreto»: no existe.
+- «Hay muchas denuncias falsas»: su número es anecdótico, según el temario municipal.
+- «Solo pasa en familias con pocos recursos»: afecta a cualquier clase social.
+- «Por los hijos es mejor aguantar»: un entorno de violencia nunca es bueno para crecer.
+
+**Violencia machista** (según el mismo temario): acciones que menoscaban sistemáticamente la dignidad y la integridad física y mental de mujeres, niñas y personas que no se ajustan a las normas de género. No confundir con las definiciones **legales** de la LO 1/2004 (pareja o expareja) y de la Ley 13/2010 (cualquier violencia contra las mujeres por serlo).
+
+**En el III Plan**, la línea **8** fija sensibilizar, prevenir, coordinar y **atender integralmente** a las víctimas (sección 16).
+
 ## Para recordar
 
 1. **LO 3/2007** se aplica a toda persona física o jurídica que **esté o actúe en España** (art. 2.2); discriminación **directa** = trato menos favorable por sexo; **indirecta** = criterio aparentemente neutro que perjudica a un sexo (art. 6).

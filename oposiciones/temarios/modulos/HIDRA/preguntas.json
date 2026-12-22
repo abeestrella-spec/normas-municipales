@@ -1,0 +1,218 @@
+[
+ {
+  "id": "HIDRA-N001",
+  "oficial": false,
+  "enunciado": "Lanza con PL de 7 bar, situada 20 m por encima de la bomba, con pérdidas de carga de 1,5 bar. La presión en bomba será de:",
+  "opciones": {
+   "a": "8,5 bar.",
+   "b": "10,5 bar.",
+   "c": "9,5 bar.",
+   "d": "28,5 bar."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 15, ap. 7",
+  "explicacion": "7 + 2 + 1,5. Veinte metros son dos bar.",
+  "temas": {
+   "cam-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "HIDRA-N002",
+  "oficial": false,
+  "enunciado": "Dos tramos de 20 m de manguera de 25 mm, con un caudal de 150 l/min, producen una pérdida de carga de:",
+  "opciones": {
+   "a": "0,2 bar.",
+   "b": "1,5 bar.",
+   "c": "3 bar.",
+   "d": "7,6 bar."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 15, ap. 7, figura 26",
+  "explicacion": "1,5 bar por cada tramo.",
+  "temas": {
+   "cam-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "HIDRA-N003",
+  "oficial": false,
+  "enunciado": "Una bomba rotodinámica en la que el fluido sale paralelo al eje de giro del rotor es:",
+  "opciones": {
+   "a": "Axial.",
+   "b": "Centrífuga.",
+   "c": "Heliocentrífuga.",
+   "d": "De engranajes."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 15, ap. 3.1.2",
+  "explicacion": "En la centrífuga sale perpendicular.",
+  "temas": {
+   "cam-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "HIDRA-N004",
+  "oficial": false,
+  "enunciado": "¿Cuál de los siguientes factores favorece la aspiración?",
+  "opciones": {
+   "a": "Una mayor temperatura del agua.",
+   "b": "Una mayor diferencia de cota.",
+   "c": "Un mayor caudal demandado.",
+   "d": "Una mayor presión atmosférica."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 15, ap. 3.8.2",
+  "explicacion": "Es la que empuja el agua hacia la bomba.",
+  "temas": {
+   "cam-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "HIDRA-N005",
+  "oficial": false,
+  "enunciado": "El valor general de lectura del manovacuómetro recomendado desde el CBCM es de:",
+  "opciones": {
+   "a": "−0,2 bar.",
+   "b": "−0,8 bar.",
+   "c": "−0,7 bar.",
+   "d": "−1 bar."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 15, ap. 3.8.3",
+  "explicacion": "−0,8 es la norma general.",
+  "temas": {
+   "cam-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "HIDRA-N006",
+  "oficial": false,
+  "enunciado": "En la cavitación, el colapso de las burbujas se produce sobre todo:",
+  "opciones": {
+   "a": "A la salida del rodete.",
+   "b": "En la válvula de pie.",
+   "c": "En el filtro de la lanza.",
+   "d": "A la entrada del rodete."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 15, ap. 3.6",
+  "explicacion": "A la entrada se forman; a la salida colapsan.",
+  "temas": {
+   "cam-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "HIDRA-N007",
+  "oficial": false,
+  "enunciado": "Una lanza de tipo 3, según la norma UNE-EN 15182, es de:",
+  "opciones": {
+   "a": "Caudal variable según el chorro.",
+   "b": "Caudal constante seleccionable.",
+   "c": "Presión constante y caudal no regulable.",
+   "d": "Chorro pleno en ángulo fijo."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 15, ap. 9.2, figura 31",
+  "explicacion": "El caudal no cambia con el tipo de chorro.",
+  "temas": {
+   "cam-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "HIDRA-N008",
+  "oficial": false,
+  "enunciado": "La relación entre la velocidad del agua en manguera de 25 mm y en la de 70 mm, a igual caudal, es de:",
+  "opciones": {
+   "a": "2,4 veces.",
+   "b": "3,2 veces.",
+   "c": "5 veces.",
+   "d": "7,8 veces."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 15, ap. 2.1",
+  "explicacion": "3,2 compara 25 con 45 y 2,4 compara 45 con 70.",
+  "temas": {
+   "cam-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "HIDRA-N009",
+  "oficial": false,
+  "enunciado": "Si la curva característica de una instalación tiene una pendiente que crece muy rápido:",
+  "opciones": {
+   "a": "Requiere más presión para el mismo caudal.",
+   "b": "Requiere menos presión para el mismo caudal.",
+   "c": "No tiene pérdidas de carga.",
+   "d": "La lanza está más baja que la bomba."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 15, ap. 4",
+  "explicacion": "Es una instalación más exigente.",
+  "temas": {
+   "cam-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "HIDRA-N010",
+  "oficial": false,
+  "enunciado": "Los espumógenos AFFF están indicados para:",
+  "opciones": {
+   "a": "Metales en polvo.",
+   "b": "Líquidos polares, como el alcohol.",
+   "c": "Líquidos no polares, como los hidrocarburos.",
+   "d": "Fuegos con riesgo de electrocución."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 15, ap. 10.2.2",
+  "explicacion": "Para los polares, el AR.",
+  "temas": {
+   "cam-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "HIDRA-N011",
+  "oficial": false,
+  "enunciado": "Una espuma con una relación de expansión de 500:1 es de:",
+  "opciones": {
+   "a": "Baja expansión.",
+   "b": "Alta expansión.",
+   "c": "Media expansión.",
+   "d": "Expansión nula."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 15, ap. 10.3.1",
+  "explicacion": "Alta: de 200:1 a 2.000:1.",
+  "temas": {
+   "cam-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "HIDRA-N012",
+  "oficial": false,
+  "enunciado": "Según la norma UNE-EN 15182, el chorro pulverizado ancho deberá abrirse un mínimo de:",
+  "opciones": {
+   "a": "30°.",
+   "b": "60°.",
+   "c": "90°.",
+   "d": "100°."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 15, ap. 9.2",
+  "explicacion": "30° es el mínimo del estrecho.",
+  "temas": {
+   "cam-bombero": 15
+  },
+  "probable": true
+ }
+]

@@ -1,0 +1,218 @@
+[
+ {
+  "id": "CERO-001",
+  "pregunta": "¿Cuál es el criterio general de activación?",
+  "respuesta": "La proximidad, medida con isócronas.",
+  "cita": "Tema 11, PT.0137, ap. 2",
+  "seccion": "1. Qué es el Procedimiento CERO",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-002",
+  "pregunta": "¿En qué se diferencian activar y avisar?",
+  "respuesta": "Activar es movilizar recursos. Avisar es informar de un servicio.",
+  "cita": "Tema 11, PT.0137, ap. 4",
+  "seccion": "2. Vocabulario que decide preguntas",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-003",
+  "pregunta": "¿Quién es alertante cualificado?",
+  "respuesta": "Bomberos, puestos de vigilancia, CAF, FCS, sanitarios y similares presentes en el lugar o testigos directos.",
+  "cita": "Tema 11, PT.0137, ap. 4",
+  "seccion": "2. Vocabulario que decide preguntas",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-004",
+  "pregunta": "Composición de un G1",
+  "respuesta": "XY.11, .12, .13 o .15 con 5 personas: mando intermedio y 4 más, uno al menos BC.",
+  "cita": "Tema 11, PT.0137, ap. 4",
+  "seccion": "2. Vocabulario que decide preguntas",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-005",
+  "pregunta": "¿Qué dos datos bastan para activar?",
+  "respuesta": "Dónde (localización) y qué ocurre (tipificación).",
+  "cita": "Tema 11, PT.0137, ap. 5",
+  "seccion": "3. Las fases y el interrogatorio",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-006",
+  "pregunta": "¿De cuántos alertantes no cualificados se intenta recabar información?",
+  "respuesta": "De al menos dos.",
+  "cita": "Tema 11, PT.0137, ap. 5.2.1.1",
+  "seccion": "3. Las fases y el interrogatorio",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-007",
+  "pregunta": "¿Quién activa la 1ª alarma? ¿Y la 2ª y 3ª?",
+  "respuesta": "La 1ª, el operador. La 2ª y la 3ª las decide J2.",
+  "cita": "Tema 11, PT.0137, ap. 5.4.2 y 5.4.3",
+  "seccion": "4. Quién activa cada alarma",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-008",
+  "pregunta": "El primer parque tarda más de 20 minutos en un incendio estructural con posibles afectados",
+  "respuesta": "Se activa directamente la 2ª alarma.",
+  "cita": "Tema 11, PT.0137, ap. 5.4.4",
+  "seccion": "4. Quién activa cada alarma",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CERO-009",
+  "pregunta": "El Jefe de intervención pide más medios sin concretar",
+  "respuesta": "Se activa automáticamente el grado de alarma siguiente.",
+  "cita": "Tema 11, PT.0137, ap. 5.4.3.4",
+  "seccion": "4. Quién activa cada alarma",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-010",
+  "pregunta": "Parque con 2 o 3 funcionarios: ¿quién decide el vehículo?",
+  "respuesta": "J2.",
+  "cita": "Tema 11, PT.0137, ap. 5.4.2.5",
+  "seccion": "4. Quién activa cada alarma",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-011",
+  "pregunta": "Llega a un parque una solicitud no urgente. ¿Qué se hace?",
+  "respuesta": "Indicar al alertante que la comunique a M-112.",
+  "cita": "Tema 11, PT.0137, ap. 6",
+  "seccion": "5. Casos especiales",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-012",
+  "pregunta": "¿Con qué se atienden por defecto las Revisiones?",
+  "respuesta": "Con un G1.",
+  "cita": "Tema 11, PT.0137, ap. 5.9",
+  "seccion": "5. Casos especiales",
+  "nivel": "basico"
+ },
+ {
+  "id": "CERO-013",
+  "pregunta": "¿Qué vehículo lleva botellas ERA?",
+  "respuesta": "El FRA, XY.35.",
+  "cita": "Tema 11, PT.0137, ap. 5.8.3",
+  "seccion": "6. Recursos adicionales",
+  "nivel": "basico"
+ },
+ {
+  "id": "CERO-014",
+  "pregunta": "¿Qué se activa si hay riesgo RBQ?",
+  "respuesta": "La unidad RBQ (XY.36) y una BRP de su parque base o del más cercano que disponga de RBQ.",
+  "cita": "Tema 11, PT.0137, ap. 5.8.4",
+  "seccion": "6. Recursos adicionales",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-015",
+  "pregunta": "Elementos en exterior: ¿cuándo es 2ª alarma?",
+  "respuesta": "Con más de 8 m³ de combustible. Se añade BNP.",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Elementos en exterior",
+  "seccion": "7. Fichas: incendios en exterior",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-016",
+  "pregunta": "Arde un coche eléctrico. ¿Qué alarma?",
+  "respuesta": "2ª. También híbrido, GLP o hidrógeno.",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Incendio de vehículo",
+  "seccion": "7. Fichas: incendios en exterior",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CERO-017",
+  "pregunta": "Incendio en vivienda en bloque R+3 con viento intenso",
+  "respuesta": "2ª alarma, por el viento. La altura R+3 sola es 1ª.",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Incendio en vivienda",
+  "seccion": "8. Fichas: incendios en interior",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CERO-018",
+  "pregunta": "Hospital de 60 camas, de noche",
+  "respuesta": "3ª alarma: entre 40 y 100 camas en horario nocturno.",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Hospitalario",
+  "seccion": "8. Fichas: incendios en interior",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-019",
+  "pregunta": "¿Qué horario es nocturno en las fichas?",
+  "respuesta": "De 23:00 a 07:00.",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Incendio en vivienda",
+  "seccion": "8. Fichas: incendios en interior",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-020",
+  "pregunta": "Galería: ¿qué longitud pasa a 2ª?",
+  "respuesta": "Más de 25 metros, o bifurcaciones, o más de un acceso.",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Incendio en galería",
+  "seccion": "8. Fichas: incendios en interior",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-021",
+  "pregunta": "Garaje: grados según la planta",
+  "respuesta": "R-1: 1ª. R-2: 2ª. R-3 o inferior: 3ª.",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Garaje",
+  "seccion": "8. Fichas: incendios en interior",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-022",
+  "pregunta": "Animales grandes atrapados",
+  "respuesta": "3ª alarma: GERA, con HD.1.",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Rescate de animales",
+  "seccion": "9. Fichas: salvamento",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-023",
+  "pregunta": "Accidente ferroviario: ¿cuándo es 2ª y cuándo 3ª?",
+  "respuesta": "2ª: tren de viajeros o más de un atrapado en otro vehículo. 3ª: atrapados en el tren de viajeros.",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Accidente ferroviario",
+  "seccion": "9. Fichas: salvamento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CERO-024",
+  "pregunta": "Los cuatro factores de riesgo en una búsqueda en montaña",
+  "respuesta": "Nocturnidad, condiciones invernales, vulnerabilidad y que el alertante no sea la persona perdida.",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Búsqueda en montaña",
+  "seccion": "9. Fichas: salvamento",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-025",
+  "pregunta": "Fuga de gas en interior",
+  "respuesta": "3ª alarma. En exterior es 2ª.",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Fuga de gas",
+  "seccion": "10. Fichas: asistencia técnica y otros",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CERO-026",
+  "pregunta": "Derrame de MMPP: cifras",
+  "respuesta": "Menos de 200 litros: 1ª. Bidones, GRC o cisterna, menos de 1.000: 2ª. Más de 1.000: 3ª.",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Fuga/Derrame de MMPP",
+  "seccion": "10. Fichas: asistencia técnica y otros",
+  "nivel": "clave"
+ },
+ {
+  "id": "CERO-027",
+  "pregunta": "¿En qué incendios de uso público se avisa a J1 ya en 1ª?",
+  "respuesta": "Residencial, hospitalario, comercial y penitenciario.",
+  "cita": "Tema 11, PT.0137, anexo 2",
+  "seccion": "11. A quién se avisa",
+  "nivel": "trampa"
+ }
+]

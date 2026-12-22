@@ -1,0 +1,218 @@
+[
+ {
+  "id": "SUIC-N001",
+  "oficial": false,
+  "enunciado": "El procedimiento de activación en tentativa de suicidio del CBCM se aplica a las tentativas:",
+  "opciones": {
+   "a": "Por precipitación, desde cualquier entorno construido o posición elevada.",
+   "b": "Por cualquier medio, siempre que haya una víctima consciente.",
+   "c": "Por precipitación, solo desde edificios de viviendas.",
+   "d": "Por ingesta de tóxicos en el interior de una vivienda."
+  },
+  "correcta": "a",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 2",
+  "explicacion": "El alcance es la precipitación desde cualquier entorno construido o posición elevada, no solo desde viviendas.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": true
+ },
+ {
+  "id": "SUIC-N002",
+  "oficial": false,
+  "enunciado": "Según el procedimiento de activación en tentativa de suicidio, ¿a qué distancia de la víctima debe mantenerse el llamante?",
+  "opciones": {
+   "a": "A 3 metros como mínimo.",
+   "b": "A 5 metros como máximo.",
+   "c": "A 5 metros como mínimo.",
+   "d": "A 10 metros como mínimo."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.2",
+  "explicacion": "Son 5 metros como mínimo. La opción b cambia mínimo por máximo.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": true
+ },
+ {
+  "id": "SUIC-N003",
+  "oficial": false,
+  "enunciado": "En una tentativa de suicidio por precipitación, ¿qué circunstancia corresponde a una 2ª alarma?",
+  "opciones": {
+   "a": "Que la víctima esté en el exterior del edificio.",
+   "b": "Que la víctima tenga movilidad activa y diferentes puntos de precipitación a su alcance.",
+   "c": "Que la víctima tenga intentos previos.",
+   "d": "Que haya familiares en el lugar."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.3",
+  "explicacion": "El exterior ya está en la primera alarma. Los antecedentes y los familiares se preguntan, pero no fijan el grado.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": true
+ },
+ {
+  "id": "SUIC-N004",
+  "oficial": false,
+  "enunciado": "¿Cuál de los siguientes recursos se activa en 1ª alarma en una tentativa de suicidio por precipitación?",
+  "opciones": {
+   "a": "J2.1.",
+   "b": "J1.",
+   "c": "El puesto de mando (PC).",
+   "d": "La autoescala (AEA)."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, cuadro resumen",
+  "explicacion": "La primera alarma activa BRP, AEA, VAT y J3.X. J2.1 va en segunda y a J1 solo se le avisa en segunda.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": true
+ },
+ {
+  "id": "SUIC-N005",
+  "oficial": false,
+  "enunciado": "En una 2ª alarma por tentativa de suicidio, ¿a quién se AVISA según el cuadro resumen del procedimiento?",
+  "opciones": {
+   "a": "A J1.",
+   "b": "A J2.",
+   "c": "A J0.",
+   "d": "A J3.X."
+  },
+  "correcta": "a",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, cuadro resumen",
+  "explicacion": "A J2 se le avisa en primera. J3.X se activa en primera. J0 no figura en el cuadro.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": true
+ },
+ {
+  "id": "SUIC-N006",
+  "oficial": false,
+  "enunciado": "¿Qué organismo debe contactar el operador para disponer de un psicólogo en el lugar de la intervención?",
+  "opciones": {
+   "a": "Protección Civil.",
+   "b": "La Policía Local del municipio.",
+   "c": "SUMMA.",
+   "d": "Cruz Roja."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.3",
+  "explicacion": "El procedimiento lo atribuye a SUMMA.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": true
+ },
+ {
+  "id": "SUIC-N007",
+  "oficial": false,
+  "enunciado": "Las fases de actuación de CECOP ante una tentativa de suicidio son:",
+  "opciones": {
+   "a": "Recepción, tipificación y cierre.",
+   "b": "Interrogatorio inicial, instrucciones al llamante y activación de la alarma.",
+   "c": "Localización, contención y rescate.",
+   "d": "Interrogatorio inicial, activación de la alarma y evacuación."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4",
+  "explicacion": "Son las tres fases literales del apartado 4.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": true
+ },
+ {
+  "id": "SUIC-N008",
+  "oficial": false,
+  "enunciado": "¿Cuál de los siguientes riesgos NO figura entre los que se identifican en el interrogatorio por tentativa de suicidio?",
+  "opciones": {
+   "a": "Atropello por tráfico rodado.",
+   "b": "Riesgo eléctrico por torretas o tendidos próximos.",
+   "c": "Arrojamiento de objetos o utilización de armas.",
+   "d": "Contaminación radiológica del entorno."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.1",
+  "explicacion": "Los cuatro riesgos son atropello, incendio o explosión por gas, eléctrico y objetos o armas.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": true
+ },
+ {
+  "id": "SUIC-N009",
+  "oficial": false,
+  "enunciado": "En la 1ª alarma por tentativa de suicidio, el VAT que se activa es:",
+  "opciones": {
+   "a": "El del parque más cercano en configuración TS.",
+   "b": "Siempre el del Parque de Las Rozas.",
+   "c": "El que designe J1.",
+   "d": "El del parque de zona, en cualquier configuración."
+  },
+  "correcta": "a",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, cuadro resumen, nota 1",
+  "explicacion": "La nota 1 dice: del parque más cercano en configuración TS.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": true
+ },
+ {
+  "id": "SUIC-N010",
+  "oficial": false,
+  "enunciado": "Se recibe un aviso por tentativa de suicidio por precipitación en Alcobendas. ¿Qué Jefe Supervisor correspondería por cercanía en 1ª alarma, si está disponible?",
+  "opciones": {
+   "a": "J3.2.",
+   "b": "J3.3.",
+   "c": "J3.1.",
+   "d": "J3.4."
+  },
+  "correcta": "c",
+  "cita": "Tema 7, ap. 2.2.3",
+  "explicacion": "J3.1 tiene base en Alcobendas, J3.2 en Coslada, J3.3 en Parla y J3.4 en Las Rozas.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": true
+ },
+ {
+  "id": "SUIC-N011",
+  "oficial": false,
+  "enunciado": "Las preguntas del interrogatorio inicial en una tentativa de suicidio deben ser:",
+  "opciones": {
+   "a": "Cerradas, de sí o no.",
+   "b": "Abiertas.",
+   "c": "Las que decida el alertante.",
+   "d": "Leídas de un formulario, en orden obligatorio."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.1",
+  "explicacion": "El apartado 4.1 dice \"a través de preguntas abiertas\".",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": true
+ },
+ {
+  "id": "SUIC-N012",
+  "oficial": false,
+  "enunciado": "Activada una 2ª alarma por tentativa de suicidio, ¿cuántas BRP corresponden en total según el cuadro resumen?",
+  "opciones": {
+   "a": "Ninguna.",
+   "b": "1.",
+   "c": "3.",
+   "d": "2."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, cuadro resumen; PT.0137, ap. 5.4.3.2",
+  "explicacion": "Una de la primera alarma y otra de la segunda: los recursos se suman.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": true
+ }
+]

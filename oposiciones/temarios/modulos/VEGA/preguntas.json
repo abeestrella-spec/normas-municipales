@@ -1,0 +1,290 @@
+[
+ {
+  "id": "VEGA-N001",
+  "oficial": false,
+  "enunciado": "Según el PT.0117, la época de peligro alto (EPA) comprende:",
+  "opciones": {
+   "a": "Del 1 de junio al 30 de septiembre.",
+   "b": "Del 15 de junio al 30 de septiembre.",
+   "c": "Del 16 de mayo al 31 de octubre.",
+   "d": "Del 15 de junio al 15 de octubre."
+  },
+  "correcta": "b",
+  "cita": "Tema 14, PT.0117, ap. 5.5.3",
+  "explicacion": "Va del 15 de junio al 30 de septiembre. La c junta época media y alta.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N002",
+  "oficial": false,
+  "enunciado": "Un incendio de vegetación el 10 de enero que afecta a media hectárea, sin riesgo potencial de propagación ni viviendas cercanas, corresponde a:",
+  "opciones": {
+   "a": "2ª alarma.",
+   "b": "3ª alarma.",
+   "c": "2ª alarma ampliada.",
+   "d": "1ª alarma."
+  },
+  "correcta": "d",
+  "cita": "Tema 14, PT.0117, ap. 5.4.1",
+  "explicacion": "Es peligro bajo y afecta a menos de 1 hectárea.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N003",
+  "oficial": false,
+  "enunciado": "En época de peligro bajo, un incendio de vegetación con varios focos corresponde a:",
+  "opciones": {
+   "a": "3ª alarma.",
+   "b": "1ª alarma.",
+   "c": "2ª alarma ordinaria.",
+   "d": "2ª alarma ampliada."
+  },
+  "correcta": "a",
+  "cita": "Tema 14, PT.0117, ap. 5.4.1",
+  "explicacion": "Varios focos, o urbanizaciones o asentamientos afectados, son tercera en peligro bajo.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N004",
+  "oficial": false,
+  "enunciado": "El 20 de octubre se recibe un aviso de humo en zona confirmada como superficie forestal. Corresponde:",
+  "opciones": {
+   "a": "1ª alarma en época de peligro bajo.",
+   "b": "2ª alarma ampliada en época de peligro alto.",
+   "c": "2ª alarma en época de peligro medio.",
+   "d": "1ª alarma en época de peligro medio."
+  },
+  "correcta": "c",
+  "cita": "Tema 14, PT.0117, ap. 5.4.2 y 5.5.2",
+  "explicacion": "Todo octubre es peligro medio y la zona está confirmada como forestal.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N005",
+  "oficial": false,
+  "enunciado": "Según el PT.0117, ¿a quién corresponde la activación de la 3ª alarma en un incendio de vegetación?",
+  "opciones": {
+   "a": "A J1, a propuesta de J2.",
+   "b": "A J2, a propuesta del operador de radio.",
+   "c": "Al ITF de sala.",
+   "d": "A J3.X."
+  },
+  "correcta": "a",
+  "cita": "Tema 14, PT.0117, ap. 5.6.0.4",
+  "explicacion": "J2 activa la segunda y la ampliada. La tercera es de J1.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N006",
+  "oficial": false,
+  "enunciado": "¿Qué indica el aviso a la maquinaria pesada en un incendio de vegetación?",
+  "opciones": {
+   "a": "Que el buldócer debe acudir de inmediato al incendio.",
+   "b": "Que el buldócer queda fuera de servicio.",
+   "c": "Que debe sustituir a los medios aéreos.",
+   "d": "Que debe cargarse en la plataforma, acercarse a una vía rodada y esperar su movilización."
+  },
+  "correcta": "d",
+  "cita": "Tema 14, PT.0117, ap. 5.5.2, nota 5",
+  "explicacion": "Avisar es dejarlo preparado, no movilizarlo al incendio.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N007",
+  "oficial": false,
+  "enunciado": "En la ficha de peligro medio, la 1ª alarma activa como medio aéreo:",
+  "opciones": {
+   "a": "1 HBRIF y 1 HBOMB.",
+   "b": "HBRIF o HBOMB.",
+   "c": "HD.2 y CMA.",
+   "d": "Medios aéreos del Estado."
+  },
+  "correcta": "b",
+  "cita": "Tema 14, PT.0117, ap. 5.5.2",
+  "explicacion": "La opción a es la primera de peligro alto de día.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N008",
+  "oficial": false,
+  "enunciado": "Una vez georreferenciada la columna de humo, SITREM presenta por orden de proximidad:",
+  "opciones": {
+   "a": "4 medios terrestres, 8 helicópteros y J2.X.",
+   "b": "8 medios terrestres, 2 helicópteros y J1.",
+   "c": "8 medios terrestres, 4 helicópteros y J3.X.",
+   "d": "10 medios terrestres y 4 helicópteros."
+  },
+  "correcta": "c",
+  "cita": "Tema 14, PT.0117, ap. 5.6.1.5",
+  "explicacion": "Son 8 terrestres, 4 helicópteros y J3.X.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N009",
+  "oficial": false,
+  "enunciado": "Si un incendio de vegetación sorprende a una persona dentro de su vehículo, se le indicará que:",
+  "opciones": {
+   "a": "Apague los faros para no gastar batería.",
+   "b": "Atraviese el humo lo más rápido posible.",
+   "c": "Abandone el vehículo y corra ladera arriba.",
+   "d": "Se detenga en un sitio protegido, cierre puertas y ventanillas y encienda los faros."
+  },
+  "correcta": "d",
+  "cita": "Tema 14, PT.0117, ap. 5.2.2",
+  "explicacion": "Los faros facilitan que lo localicen y no debe atravesar zonas con humo.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N010",
+  "oficial": false,
+  "enunciado": "Cuando por climatología no se pueden activar los medios aéreos previstos en la ficha:",
+  "opciones": {
+   "a": "Se sustituyen, si es posible, por medios terrestres.",
+   "b": "Se baja un grado de alarma.",
+   "c": "Se espera a que mejore el tiempo.",
+   "d": "Se activa directamente la 3ª alarma."
+  },
+  "correcta": "a",
+  "cita": "Tema 14, PT.0117, ap. 5.6.1.2",
+  "explicacion": "Lo dice de forma literal el apartado de orden de activación.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N011",
+  "oficial": false,
+  "enunciado": "En la ficha de peligro alto de noche, ¿qué recurso aéreo figura en la 2ª alarma?",
+  "opciones": {
+   "a": "1 HBOMB.",
+   "b": "HD.0.",
+   "c": "Drones.",
+   "d": "1 HBRIF."
+  },
+  "correcta": "c",
+  "cita": "Tema 14, PT.0117, ap. 5.5.4",
+  "explicacion": "De noche la segunda activa 2 G2, BNP, J3.X y drones.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N012",
+  "oficial": false,
+  "enunciado": "En la ficha de peligro alto de día, ¿a quién se AVISA en la 2ª alarma ampliada?",
+  "opciones": {
+   "a": "A J2 y ECAF.",
+   "b": "A J0, buldócer y UMAP.",
+   "c": "A J1 y F1, sanitarios y FCS.",
+   "d": "A nadie."
+  },
+  "correcta": "b",
+  "cita": "Tema 14, PT.0117, ap. 5.5.3",
+  "explicacion": "La a es la primera alarma y la c la segunda.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N013",
+  "oficial": false,
+  "enunciado": "En la red de vigilancia, la ubicación de una columna de humo se verifica:",
+  "opciones": {
+   "a": "Preguntando al alertante.",
+   "b": "Enviando un dron.",
+   "c": "Con la llegada del primer recurso.",
+   "d": "Mediante triangulación de varias torres con cuenca visual sobre la zona."
+  },
+  "correcta": "d",
+  "cita": "Tema 14, PT.0117, ap. 5.3.0.2",
+  "explicacion": "Es función del operador de vigilancia o TEII.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N014",
+  "oficial": false,
+  "enunciado": "En peligro alto de día, no se activará J3.X en 1ª alarma si:",
+  "opciones": {
+   "a": "El aviso procede de M112.",
+   "b": "El incendio es de noche.",
+   "c": "La superficie es inferior a 1 hectárea y no hay riesgo potencial de propagación.",
+   "d": "Hay medios de empresa movilizados."
+  },
+  "correcta": "c",
+  "cita": "Tema 14, PT.0117, ap. 5.5.3, nota 2",
+  "explicacion": "La nota 2 exige las dos condiciones.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N015",
+  "oficial": false,
+  "enunciado": "¿Qué información mínima traslada el operador de vigilancia al operador de radio?",
+  "opciones": {
+   "a": "Posible ubicación, tipo de columna y condiciones meteorológicas.",
+   "b": "Nombre del alertante, edad y teléfono.",
+   "c": "Recursos disponibles en cada parque.",
+   "d": "Solo las coordenadas UTM."
+  },
+  "correcta": "a",
+  "cita": "Tema 14, PT.0117, ap. 5.3.0.2",
+  "explicacion": "Son los tres datos que cita el procedimiento.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "VEGA-N016",
+  "oficial": false,
+  "enunciado": "En época de peligro medio, ¿quién puede decidir que se aplique la ficha de peligro alto?",
+  "opciones": {
+   "a": "El operador de radio.",
+   "b": "J1.",
+   "c": "F2.",
+   "d": "El alertante cualificado."
+  },
+  "correcta": "b",
+  "cita": "Tema 14, PT.0117, ap. 5.5.2, nota 3 al pie",
+  "explicacion": "Es una decisión del Jefe de guardia, según meteorología y medios.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": true
+ }
+]

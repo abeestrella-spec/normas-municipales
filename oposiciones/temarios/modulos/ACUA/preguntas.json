@@ -1,0 +1,218 @@
+[
+ {
+  "id": "ACUA-N001",
+  "oficial": false,
+  "enunciado": "Según el procedimiento de activación en entorno acuático, el tiempo de supervivencia bajo la lámina de agua en invierno, en tramos altos de la sierra de Guadarrama, se toma como:",
+  "opciones": {
+   "a": "30 minutos.",
+   "b": "90 minutos.",
+   "c": "60 minutos.",
+   "d": "120 minutos."
+  },
+  "correcta": "b",
+  "cita": "Tema 13, Procedimiento de activación en entorno acuático V1, nota 1",
+  "explicacion": "Son 90 minutos en invierno en cabeceras y tramos altos, y 30 en el resto.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "ACUA-N002",
+  "oficial": false,
+  "enunciado": "En el procedimiento de activación en entorno acuático se considera \"lugar seguro\":",
+  "opciones": {
+   "a": "La cota más baja donde el agua no supere la cadera.",
+   "b": "Cualquier punto a más de 5 metros de la orilla.",
+   "c": "La orilla más próxima al llamante.",
+   "d": "La cota más alta donde se estima que el agua no llegará y, si llega, no superará la altura de la rodilla."
+  },
+  "correcta": "d",
+  "cita": "Tema 13, Procedimiento de activación en entorno acuático V1, nota 3",
+  "explicacion": "Es la cota más alta, con el límite en la rodilla.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "ACUA-N003",
+  "oficial": false,
+  "enunciado": "Una víctima inconsciente en el centro de un embalse, inaccesible desde la orilla, corresponde a:",
+  "opciones": {
+   "a": "2ª alarma, con autorización de J2.",
+   "b": "1ª alarma, por estar localizada.",
+   "c": "3ª alarma, con autorización de J1.",
+   "d": "2ª alarma, con autorización de J1."
+  },
+  "correcta": "a",
+  "cita": "Tema 13, Procedimiento de activación en entorno acuático V1, ap. 3.3",
+  "explicacion": "Inaccesible o inconsciente es segunda, y la autoriza J2.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "ACUA-N004",
+  "oficial": false,
+  "enunciado": "¿Con quién contacta el operador para coordinar la apertura o clausura de presas de generación eléctrica?",
+  "opciones": {
+   "a": "Con el Canal de Isabel II.",
+   "b": "Con SUMMA.",
+   "c": "Con la CHT, a través del centro de control del SAIH.",
+   "d": "Con el Ayuntamiento afectado."
+  },
+  "correcta": "c",
+  "cita": "Tema 13, Procedimiento de activación en entorno acuático V1, ap. 3.3",
+  "explicacion": "La CHT lleva las de generación eléctrica. El Canal, las de abastecimiento.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "ACUA-N005",
+  "oficial": false,
+  "enunciado": "En un salvamento en entorno acuático, a J1:",
+  "opciones": {
+   "a": "Se le activa en 1ª alarma.",
+   "b": "Se le avisa en 2ª alarma y se le activa en 3ª.",
+   "c": "Se le activa en 2ª alarma.",
+   "d": "Solo se le avisa, nunca se le activa."
+  },
+  "correcta": "b",
+  "cita": "Tema 13, Procedimiento de activación en entorno acuático V1, cuadro resumen",
+  "explicacion": "En el cuadro figura entre los avisos de la segunda y entre los recursos activados de la tercera.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "ACUA-N006",
+  "oficial": false,
+  "enunciado": "¿Qué recurso se activa en 1ª alarma en un salvamento en entorno acuático?",
+  "opciones": {
+   "a": "Drones.",
+   "b": "HD.1.",
+   "c": "PC.",
+   "d": "J3.X."
+  },
+  "correcta": "d",
+  "cita": "Tema 13, Procedimiento de activación en entorno acuático V1, cuadro resumen",
+  "explicacion": "La primera lleva BRP, VAT o VRA y J3.X. Drones y HD.1 van en segunda y el PC en tercera.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "ACUA-N007",
+  "oficial": false,
+  "enunciado": "Un accidente de tráfico con un vehículo en una zona inundada se gestiona:",
+  "opciones": {
+   "a": "Según el procedimiento de accidente de tráfico, complementado por las pautas del entorno acuático.",
+   "b": "Solo según el procedimiento de entorno acuático.",
+   "c": "Siempre como 3ª alarma acuática.",
+   "d": "Como recuperación de cadáver."
+  },
+  "correcta": "a",
+  "cita": "Tema 13, Procedimiento de activación en entorno acuático V1, ap. 2",
+  "explicacion": "El alcance remite cada tipificación a su procedimiento, aunque estas pautas pueden complementarlo.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "ACUA-N008",
+  "oficial": false,
+  "enunciado": "Si el llamante tiene que desplazarse a un lugar seguro y hay corriente, debe hacerlo:",
+  "opciones": {
+   "a": "Por la zona más profunda, para evitar piedras.",
+   "b": "A nado, a favor de la corriente.",
+   "c": "Por donde menos cubra, sin que el agua supere la rodilla.",
+   "d": "Por donde menos cubra, sin que el agua supere la cadera."
+  },
+  "correcta": "c",
+  "cita": "Tema 13, Procedimiento de activación en entorno acuático V1, ap. 3.2",
+  "explicacion": "El límite es la altura de la rodilla.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "ACUA-N009",
+  "oficial": false,
+  "enunciado": "¿En cuál de los siguientes parques hay un vehículo de rescate acuático (VRA)?",
+  "opciones": {
+   "a": "P21, Coslada.",
+   "b": "P33, Aranjuez.",
+   "c": "P46, Navacerrada.",
+   "d": "P11, Alcobendas."
+  },
+  "correcta": "b",
+  "cita": "Tema 7, ap. 2.2.4",
+  "explicacion": "Los VRA están en P23, P33 y P35.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "ACUA-N010",
+  "oficial": false,
+  "enunciado": "En la 3ª alarma por salvamento en entorno acuático, los avisos se hacen:",
+  "opciones": {
+   "a": "Según INFOMA y sus niveles.",
+   "b": "A J2, sanitarios y prensa.",
+   "c": "A J1, GEAS y Grupo Jefatura.",
+   "d": "Según INUNCAM y sus niveles."
+  },
+  "correcta": "d",
+  "cita": "Tema 13, Procedimiento de activación en entorno acuático V1, cuadro resumen",
+  "explicacion": "La b es la primera alarma y la c la segunda. INFOMA es para incendios forestales.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "ACUA-N011",
+  "oficial": false,
+  "enunciado": "¿Qué procede valorar en la 2ª alarma acuática durante el periodo alto INFOMA?",
+  "opciones": {
+   "a": "Activar a J2.2.",
+   "b": "No activar a ningún oficial.",
+   "c": "Activar a J0.",
+   "d": "Sustituir el VRA por una bomba forestal."
+  },
+  "correcta": "a",
+  "cita": "Tema 13, Procedimiento de activación en entorno acuático V1, cuadro resumen, nota 2",
+  "explicacion": "La nota 2 indica valorar J2.2, manteniendo su operatividad para otra intervención.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "ACUA-N012",
+  "oficial": false,
+  "enunciado": "La información obtenida de organismos externos que pueda repercutir en terceros debe:",
+  "opciones": {
+   "a": "Guardarse hasta el final del servicio.",
+   "b": "Comunicarse solo a J3.X.",
+   "c": "Compartirse en la plataforma con M112.",
+   "d": "Publicarse en redes sociales."
+  },
+  "correcta": "c",
+  "cita": "Tema 13, Procedimiento de activación en entorno acuático V1, ap. 3.3",
+  "explicacion": "Es la regla con la que cierra el apartado de contactos.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": true
+ }
+]

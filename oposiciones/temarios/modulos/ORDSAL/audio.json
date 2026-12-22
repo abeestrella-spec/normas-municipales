@@ -1,0 +1,700 @@
+{
+  "personajes": {
+    "A": "Lucía, preparadora",
+    "B": "Marcos, opositor a Policía Local"
+  },
+  "episodios": [
+    {
+      "id": "ep1",
+      "titulo": "ROF, tráfico, ruidos y alcohol: las normas municipales del tema 46",
+      "temas": {
+        "pl-ayto": [
+          46
+        ]
+      },
+      "lineas": [
+        {
+          "p": "A",
+          "t": "Hola, Marcos. Hoy empezamos las normas municipales de Salamanca. Tema 46: el Reglamento Orgánico, la ordenanza de tráfico, la de ruidos y la del alcohol y el tabaco."
+        },
+        {
+          "p": "B",
+          "t": "Las ordenanzas siempre me han parecido lo menos importante. Al final son normas de un solo ayuntamiento."
+        },
+        {
+          "p": "A",
+          "t": "Error. En 2025 cayeron treinta y una preguntas de ordenanzas entre los dos turnos. Y varias se repitieron casi palabra por palabra. Es de lo más rentable del temario."
+        },
+        {
+          "p": "B",
+          "t": "Vale, me has convencido. ¿Por dónde empiezo?"
+        },
+        {
+          "p": "A",
+          "t": "Por un esquema que se repite en casi todas. Multas: leves hasta 750 euros, graves hasta 1.500 y muy graves hasta 3.000. Prescripción: seis meses, dos años y tres años. Y pronto pago con el cincuenta por ciento de rebaja."
+        },
+        {
+          "p": "B",
+          "t": "Entonces si me preguntan la multa de una leve, contesto 750 y listo."
+        },
+        {
+          "p": "A",
+          "t": "Cuidado con eso. La ordenanza dice «hasta 750». Si la opción dice «multa de 750 euros», así, fija, desconfía. Y hay excepciones: el alcohol tiene leves de 30 a 600 y graves de 601 a 10.000. Residuos tiene graves de 751 a 1.500. Y animales e higiene sanitaria van todavía en pesetas."
+        },
+        {
+          "p": "B",
+          "t": "Apuntado. Vamos con el Reglamento Orgánico."
+        },
+        {
+          "p": "A",
+          "t": "El ROF regula los órganos del Ayuntamiento. Tiene 174 artículos. Los órganos básicos son el Alcalde, los Tenientes de Alcalde, el Pleno y la Junta de Gobierno Local."
+        },
+        {
+          "p": "B",
+          "t": "¿Y qué se pregunta del Pleno?"
+        },
+        {
+          "p": "A",
+          "t": "Números. Sesión ordinaria, como mínimo una vez al mes. Extraordinaria, a petición del Alcalde o de un cuarto de los concejales, y nadie puede pedir más de tres al año. El quórum para constituirse es un tercio del número legal."
+        },
+        {
+          "p": "B",
+          "t": "Un tercio... Yo habría dicho la mitad más uno."
+        },
+        {
+          "p": "A",
+          "t": "Esa es la trampa típica. La mayoría absoluta sirve para aprobar ciertos acuerdos, no para constituir la sesión. Para abrir el Pleno basta un tercio. Si hay empate, se repite la votación y, si sigue, decide el voto de calidad del Alcalde."
+        },
+        {
+          "p": "B",
+          "t": "¿Y la Junta de Gobierno?"
+        },
+        {
+          "p": "A",
+          "t": "El Alcalde y concejales hasta un tercio del número legal. Sus sesiones no son públicas. Los Tenientes de Alcalde se nombran entre los miembros de la Junta de Gobierno, también hasta un tercio."
+        },
+        {
+          "p": "B",
+          "t": "Pasamos a tráfico. Esta me interesa, que es lo que más voy a usar."
+        },
+        {
+          "p": "A",
+          "t": "La ordenanza de tráfico es de 2001, BOP 125. Tiene 159 artículos. En el examen preguntaron qué regula el Título Tres. Respuesta: las limitaciones a la circulación y los usos de la vía. Ahí están la carga y descarga, los vados, los vehículos abandonados y las zonas peatonales."
+        },
+        {
+          "p": "B",
+          "t": "Y el Título Cuatro es parada y estacionamiento, con la ORA."
+        },
+        {
+          "p": "A",
+          "t": "Muy bien. Otra pregunta que cayó: ¿puede un taxi entrar en zona peatonal? Sí, cuando las personas transportadas tengan dificultades de movilidad o lleven equipaje. Artículo 114.5."
+        },
+        {
+          "p": "B",
+          "t": "O sea, si lleva a un vecino de la zona, también."
+        },
+        {
+          "p": "A",
+          "t": "No. Solo esos dos supuestos: movilidad reducida o equipaje. Ser residente no basta. Más datos de calle: la calle residencial va a 20 kilómetros por hora. Se presume abandonado el vehículo que lleva más de dos meses en el depósito, o más de un mes en el mismo sitio con desperfectos o sin placas."
+        },
+        {
+          "p": "B",
+          "t": "¿Y la grúa?"
+        },
+        {
+          "p": "A",
+          "t": "Entre otros casos, cuando se rebasa el doble del tiempo pagado en la ORA, cuando lleva 24 horas denunciado sin moverse o por una alarma que suena sin motivo. Y recuerda: las multas de hoy son las de la ley estatal, 100, 200 y 500 euros, con pronto pago del cincuenta por ciento en veinte días naturales."
+        },
+        {
+          "p": "B",
+          "t": "Ruidos. Aquí me lío con los horarios."
+        },
+        {
+          "p": "A",
+          "t": "Pregunta repetida dos veces. Horario nocturno: de las 23:01 a las 8:00. Diurno: de las 8:01 a las 23:00. Artículo 7."
+        },
+        {
+          "p": "B",
+          "t": "Veintitrés cero uno. Lo tengo."
+        },
+        {
+          "p": "A",
+          "t": "Y la otra repetida: en zona sanitaria, en el ambiente exterior, el máximo de noche es de 35 decibelios A. De día, 45. No confundas con los niveles interiores, que son más bajos."
+        },
+        {
+          "p": "B",
+          "t": "¿Cómo se clasifican las infracciones?"
+        },
+        {
+          "p": "A",
+          "t": "Por el exceso sobre el límite. Hasta 4 decibelios, leve. De 5 a 7, grave. De 8 en adelante, muy grave. Tener las puertas o ventanas del bar abiertas con música es leve. Y si un vehículo supera el límite en más de 5 decibelios, se inmoviliza en el acto."
+        },
+        {
+          "p": "B",
+          "t": "Y hay unas zonas especiales en el centro, ¿no?"
+        },
+        {
+          "p": "A",
+          "t": "Las Zonas de Protección Acústica Especial. Son doce. Ahí no se dan nuevas licencias de discotecas ni pubs. Afectan a calles como Gran Vía, Prior, Rúa Mayor o San Justo."
+        },
+        {
+          "p": "B",
+          "t": "Último bloque: alcohol y tabaco."
+        },
+        {
+          "p": "A",
+          "t": "Dato que salió dos veces: la ordenanza tiene 26 artículos. Exactamente veintiséis. El cartel de «Prohibida la venta de bebidas alcohólicas a los menores de 18 años» es obligatorio en todos los establecimientos donde se vendan, dispensen o consuman bebidas alcohólicas."
+        },
+        {
+          "p": "B",
+          "t": "¿Y las tiendas? Las de chuches que venden latas por la noche."
+        },
+        {
+          "p": "A",
+          "t": "Los comercios minoristas que no son para consumo inmediato no pueden vender alcohol desde las 22:00 hasta las 7:00 del día siguiente. Artículo 13. Venderlo en ese horario es grave. Beber en la calle es leve, pero acumular tres infracciones por consumo en la vía pública en seis meses se convierte en grave."
+        },
+        {
+          "p": "B",
+          "t": "Así que en el alcohol no hay muy graves."
+        },
+        {
+          "p": "A",
+          "t": "Correcto, solo leves y graves. Y la Policía Local tiene la consideración de autoridad en la inspección."
+        },
+        {
+          "p": "B",
+          "t": "Vamos con las tres ideas."
+        },
+        {
+          "p": "A",
+          "t": "Una: el horario nocturno de ruidos es de 23:01 a 8:00, y la zona sanitaria de noche admite 35 decibelios. Dos: la ordenanza del alcohol tiene 26 artículos y los minoristas no venden de 22:00 a 7:00. Tres: el taxi entra en zona peatonal por movilidad reducida o equipaje, y el Título Tres de tráfico son las limitaciones y usos de la vía."
+        }
+      ]
+    },
+    {
+      "id": "ep2",
+      "titulo": "Terrazas, venta ambulante, animales y convivencia ciudadana",
+      "temas": {
+        "pl-ayto": [
+          47
+        ]
+      },
+      "lineas": [
+        {
+          "p": "A",
+          "t": "Seguimos con el tema 47: terrazas, venta fuera de establecimiento, animales de compañía y convivencia ciudadana. Cuatro ordenanzas muy de patrulla."
+        },
+        {
+          "p": "B",
+          "t": "Empiezo yo: terrazas. Sé que hay una pregunta sobre los veladores."
+        },
+        {
+          "p": "A",
+          "t": "Exacto. La ordenanza llama velador al conjunto formado, como máximo, por una mesa y cuatro sillas. Así salió en 2025."
+        },
+        {
+          "p": "B",
+          "t": "¿Y cuánto sitio tiene que quedar para los peatones?"
+        },
+        {
+          "p": "A",
+          "t": "Un metro ochenta de paso libre. En calles peatonales con paso de emergencias, un corredor de cuatro metros. La licencia se resuelve en un mes y, si no contestan, el silencio es negativo. Y la licencia tiene que estar visible desde fuera."
+        },
+        {
+          "p": "B",
+          "t": "Ahora la tuna, que es la pregunta del caso práctico."
+        },
+        {
+          "p": "A",
+          "t": "Venga, te la planteo. Un jueves a las 23:15 los vecinos de la calle Prior llaman porque una tuna está cantando en una terraza. ¿Hay infracción?"
+        },
+        {
+          "p": "B",
+          "t": "No, porque la tuna puede cantar hasta las doce y media."
+        },
+        {
+          "p": "A",
+          "t": "Ese es justo el error que busca el tribunal. Hasta las 00:30 solo los viernes, sábados y vísperas de festivo. El jueves es laborable: de 20:00 a 23:00. A las 23:15 ya está fuera de horario, así que sí hay infracción. Y actuar fuera de los términos autorizados es muy grave. Además, máximo dos horas diarias."
+        },
+        {
+          "p": "B",
+          "t": "Vale, el jueves es laborable salvo que sea víspera. Hecho."
+        },
+        {
+          "p": "A",
+          "t": "Otros datos de terrazas: se puede montar desde las 8:00. Pasarse menos de una hora del horario de recogida es leve; más de una hora, grave. Desobedecer a la Policía Local es muy grave, y la Policía puede retirar el mobiliario como medida cautelar."
+        },
+        {
+          "p": "B",
+          "t": "Venta ambulante."
+        },
+        {
+          "p": "A",
+          "t": "La autorización la concede el Alcalde. Artículo 10.2: es discrecional, se puede revocar, no da derecho a indemnización y se otorga sin perjuicio de las sanciones. Esto ya salió. Es personal e intransferible, dura como máximo un año y hay que exhibirla."
+        },
+        {
+          "p": "B",
+          "t": "¿Y qué es grave y qué es muy grave?"
+        },
+        {
+          "p": "A",
+          "t": "Graves: instalarse en un lugar distinto, aparcar el vehículo dentro del perímetro del mercado en horario de venta, vender artículos distintos. Muy graves: vender sin autorización, que vendan personas distintas de las autorizadas, resistirse a la autoridad o vender productos falsificados."
+        },
+        {
+          "p": "B",
+          "t": "Entonces lo de que venda otra persona era grave, ¿no?"
+        },
+        {
+          "p": "A",
+          "t": "No, es muy grave. En 2025 preguntaron cuál no era grave, y la respuesta era precisamente esa. Y si la mercancía va sin autorización o no se acredita su procedencia, la Policía Local la retira de inmediato y levanta acta."
+        },
+        {
+          "p": "B",
+          "t": "Animales. Esta es antigua, ¿verdad?"
+        },
+        {
+          "p": "A",
+          "t": "De 1999, y con multas en pesetas. Pero en el examen se pregunta su texto literal. La pregunta repetida: los animales presuntamente abandonados se retienen al menos veinte días para localizar al dueño. Si están identificados, se avisa al propietario, que tiene cinco días para recogerlo pagando los gastos."
+        },
+        {
+          "p": "B",
+          "t": "Veinte de retención, cinco para recogerlo."
+        },
+        {
+          "p": "A",
+          "t": "Eso es. Más: los perros van con correa. Los peligrosos, con correa de un metro como máximo y bozal, y no los pueden llevar menores. No entran en parques infantiles ni zonas ajardinadas. La desaparición se denuncia en cinco días. Y abandonar un animal es muy grave."
+        },
+        {
+          "p": "B",
+          "t": "Y la última: convivencia ciudadana. Esta es la de calle de verdad."
+        },
+        {
+          "p": "A",
+          "t": "Veinticinco artículos. Las infracciones están en el artículo 22. Leves: escupir o hacer las necesidades en la calle, subirse a los árboles, usar el equipo de música del coche con las ventanillas bajadas, ir en bici por la acera."
+        },
+        {
+          "p": "B",
+          "t": "¿Escupir cuánto cuesta?"
+        },
+        {
+          "p": "A",
+          "t": "Es leve, multa de hasta 750 euros. Graves: pintadas, manipular fuentes, hogueras, acampar y lanzar petardos o cohetes sin autorización. Muy graves: talar o arrancar árboles y plantas, impedir el tránsito, obstaculizar servicios públicos."
+        },
+        {
+          "p": "B",
+          "t": "Arrancar plantas me suena a grave."
+        },
+        {
+          "p": "A",
+          "t": "Es la trampa: arrancar plantas es muy grave. Salió en 2025, en una pregunta de «cuál no es grave». Y un aviso: hay una pregunta oficial discutible sobre las leves, porque usar el mobiliario para otros fines también es leve. Si vuelve a salir, busca la opción literal del artículo 22.1.h: la música del coche con las ventanillas abiertas."
+        },
+        {
+          "p": "B",
+          "t": "¿Qué puede hacer la Policía en esta ordenanza?"
+        },
+        {
+          "p": "A",
+          "t": "Intervenir cautelarmente los materiales de las pintadas, retirar la publicidad no autorizada y pedir las imágenes de las cámaras de los establecimientos. Las sanciones llegan a 750, 1.500 y 3.000 euros, con clausura de uno, tres y seis meses."
+        },
+        {
+          "p": "B",
+          "t": "Antes de cerrar, ¿qué horarios de recogida tienen las terrazas? Me lo preguntarán seguro en la calle."
+        },
+        {
+          "p": "A",
+          "t": "Depende del mes y del día. De enero a mayo y en noviembre y diciembre, recogida a las doce los laborables y a la una y media los viernes, sábados y vísperas. De junio a octubre, a la una y media los laborables y a las dos y media los viernes, sábados y vísperas. La hora es la de terraza ya recogida, no la de empezar a recoger."
+        },
+        {
+          "p": "B",
+          "t": "¿Y si el dueño apila las sillas en la acera al cerrar?"
+        },
+        {
+          "p": "A",
+          "t": "Apilar el mobiliario en la vía pública al cierre es grave. Y en el Centro Histórico, el mobiliario de plástico está prohibido: tiene que ser de lona, metal, madera o mimbre, sin colores primarios y sin publicidad, solo el nombre comercial."
+        },
+        {
+          "p": "B",
+          "t": "Una duda de animales: ¿hay un límite de perros en casa?"
+        },
+        {
+          "p": "A",
+          "t": "Sí. Como máximo tres perros o tres gatos adultos, o diez aves, en una vivienda. Para más hace falta licencia. Y en las zonas para perros pueden ir sueltos en el horario que fija la ordenanza: en verano de diez de la noche a ocho de la mañana; en invierno, desde las ocho de la tarde."
+        },
+        {
+          "p": "B",
+          "t": "¿Y si un perro muerde a alguien en el parque?"
+        },
+        {
+          "p": "A",
+          "t": "El propietario tiene que presentar la cartilla del animal a la Policía Local. Tú identificas al dueño, recoges los datos del herido y del animal, y das cuenta para el control sanitario. Si es un perro potencialmente peligroso sin bozal, además hay infracción grave."
+        },
+        {
+          "p": "B",
+          "t": "Y en venta ambulante, ¿qué hago si veo un puesto sin papeles en el mercadillo?"
+        },
+        {
+          "p": "A",
+          "t": "Pides la autorización, que debe estar expuesta. Si no la tiene, es venta sin autorización, muy grave. Retiras la mercancía de inmediato y levantas acta de intervención. Si son alimentos en el suelo, además incumple el artículo 19: los alimentos nunca van en el suelo."
+        },
+        {
+          "p": "B",
+          "t": "Tres ideas, por favor."
+        },
+        {
+          "p": "A",
+          "t": "Una: velador es una mesa y cuatro sillas como máximo, y la tuna en día laborable solo canta de 20:00 a 23:00. Dos: en venta ambulante, la autorización es discrecional y revocable, y que venda otra persona es muy grave. Tres: los animales abandonados se retienen veinte días; en convivencia, escupir es leve, los petardos graves y arrancar plantas muy grave."
+        }
+      ]
+    },
+    {
+      "id": "ep3",
+      "titulo": "Bares, establecimientos públicos, residuos y prevención ambiental",
+      "temas": {
+        "pl-ayto": [
+          48
+        ]
+      },
+      "lineas": [
+        {
+          "p": "A",
+          "t": "Tema 48: cuatro ordenanzas de establecimientos y medio ambiente. Higiene de bares y restaurantes, establecimientos públicos, limpieza y residuos, y prevención ambiental."
+        },
+        {
+          "p": "B",
+          "t": "Empezamos por la higiénico-sanitaria. ¿Qué cae?"
+        },
+        {
+          "p": "A",
+          "t": "Es de 1995, con 81 artículos. Distingue bar, cafetería y restaurante. La pregunta de examen fue la disposición transitoria: los establecimientos que ya existían debían adaptarse en el plazo de seis meses desde su entrada en vigor."
+        },
+        {
+          "p": "B",
+          "t": "Seis meses desde la publicación."
+        },
+        {
+          "p": "A",
+          "t": "Desde la entrada en vigor, no desde la publicación. Fíjate en eso. Otros datos: los restaurantes ofrecen un menú de la casa con pan, vino y postre a precio global; los precios incluyen el servicio; y no hay que pagar el pan que no se ha pedido si se rechaza en el momento. Prescripción, cinco años."
+        },
+        {
+          "p": "B",
+          "t": "Establecimientos públicos. Aquí van las categorías."
+        },
+        {
+          "p": "A",
+          "t": "Esta sale seguro. Categoría A: alcohol con espectáculo, directo o baile. Discotecas, salas de fiesta, café-teatro, café-concierto, café-cantante. Categoría B: alcohol con música ambiental. B-1, pubs y karaokes."
+        },
+        {
+          "p": "B",
+          "t": "Yo pondría el karaoke en la A, porque hay gente cantando."
+        },
+        {
+          "p": "A",
+          "t": "Es el error que buscan. El karaoke está en la B-1, con los pubs. En la C van cafeterías y bares; en la D, restaurantes y salones de banquetes; en la E, comida rápida."
+        },
+        {
+          "p": "B",
+          "t": "¿Distancias?"
+        },
+        {
+          "p": "A",
+          "t": "Cinco metros como mínimo entre establecimientos de las categorías A, B o D-2. Ejercer sin licencia ambiental o sin comunicación de inicio es muy grave. Y la Policía Local precinta los equipos sin licencia; el acuerdo de iniciación se dicta en quince días. En ruidos ese plazo es de un mes."
+        },
+        {
+          "p": "B",
+          "t": "Residuos. Me suena que cayeron muchas."
+        },
+        {
+          "p": "A",
+          "t": "Cinco preguntas en 2025. Es la ordenanza más rentable del tema. Primera: no existe contenedor de fracción orgánica para los ciudadanos. Hay resto, envases, vidrio, papel y cartón, pilas, textil y aceite."
+        },
+        {
+          "p": "B",
+          "t": "¿Y horarios?"
+        },
+        {
+          "p": "A",
+          "t": "La fracción resto en contenedor de ubicación fija se deposita de 19:30 a 22:30. El vidrio, de 10:00 a 22:00. Papel y envases, a cualquier hora."
+        },
+        {
+          "p": "B",
+          "t": "¿Qué pasaba con los escombros?"
+        },
+        {
+          "p": "A",
+          "t": "Los inertes de obras menores domiciliarias, en cantidades inferiores a cincuenta kilos, se llevan a los Puntos Limpios fijos. Por encima, al Centro de Transferencia pagando. Y otra pregunta curiosa: entregar residuos a un barrendero o al personal del punto limpio sin su consentimiento se considera abandono."
+        },
+        {
+          "p": "B",
+          "t": "¿De verdad? ¿Darle la bolsa al barrendero es infracción?"
+        },
+        {
+          "p": "A",
+          "t": "Sin su consentimiento, sí: se trata como abandono a efectos sancionadores. Artículo 33.2. Ahora las sanciones. Aquí la escala es cerrada: graves de 751 a 1.500 euros y muy graves de 1.501 a 3.000."
+        },
+        {
+          "p": "B",
+          "t": "¿Y las pintadas?"
+        },
+        {
+          "p": "A",
+          "t": "Graves, de 751 a 1.500 euros. Si se hacen sobre un Bien de Interés Cultural o un edificio catalogado, muy graves. Y la reincidencia: tres faltas leves de la misma naturaleza en un periodo no superior a tres años se convierten en grave."
+        },
+        {
+          "p": "B",
+          "t": "Tres en dos años, como en venta."
+        },
+        {
+          "p": "A",
+          "t": "No, aquí son tres años. En venta ambulante y en establecimientos se habla de dos años. Por eso conviene estudiarlas comparando."
+        },
+        {
+          "p": "B",
+          "t": "Y la última, prevención ambiental."
+        },
+        {
+          "p": "A",
+          "t": "Quince artículos. La pregunta que cayó: ¿qué crea el artículo 11? El Registro Ambiental Municipal. La inscripción y la cancelación se hacen de oficio. Exige licencia ambiental a las actividades con molestias o riesgos, y después comunicación de inicio y acta de comprobación."
+        },
+        {
+          "p": "B",
+          "t": "Registro Ambiental Municipal. No Registro de Licencias."
+        },
+        {
+          "p": "A",
+          "t": "Ese es el detalle. Las opciones falsas cambian una palabra del nombre. Y recuerda que esta ordenanza no se aplica a las viviendas de uso turístico, que tienen la suya."
+        },
+        {
+          "p": "B",
+          "t": "Hazme un caso de calle para fijarlo."
+        },
+        {
+          "p": "A",
+          "t": "A las 21:00 ves a alguien dejando una bolsa de basura junto al contenedor gris y luego pintando con spray la persiana de una tienda de la calle Zamora. Lo de la bolsa: depositar fuera de horario o fuera del contenedor, leve. La pintada en la persiana: grave, de 751 a 1.500 euros. Si fuera en la fachada de la Clerecía, que es Bien de Interés Cultural, muy grave."
+        },
+        {
+          "p": "B",
+          "t": "Y le intervengo el spray."
+        },
+        {
+          "p": "A",
+          "t": "Correcto, como medida cautelar. Tres ideas para llevarse."
+        },
+        {
+          "p": "B",
+          "t": "Una más de residuos: ¿qué pasa con los muebles viejos? Siempre aparecen sofás junto a los contenedores."
+        },
+        {
+          "p": "A",
+          "t": "Los voluminosos se recogen con un servicio a petición o se llevan al Punto Limpio. Nunca al contenedor. Dejar un voluminoso sin pedir el servicio es grave. Los restos vegetales de menos de treinta litros pueden ir al contenedor de resto; hasta trescientos litros, al Punto Limpio."
+        },
+        {
+          "p": "B",
+          "t": "¿Y si alguien quema un contenedor?"
+        },
+        {
+          "p": "A",
+          "t": "Incendiar contenedores es muy grave en la ordenanza, de 1.501 a 3.000 euros. Pero ojo: además puede ser delito de daños o incluso de incendio, según el peligro. En ese caso haces atestado y el expediente administrativo espera a lo penal."
+        },
+        {
+          "p": "B",
+          "t": "Del bar, ¿qué miro en una inspección?"
+        },
+        {
+          "p": "A",
+          "t": "En la higiénico-sanitaria: la lista de precios visible, dentro y fuera en restaurantes y cafeterías; las condiciones del derecho de admisión en carteles visibles en español; las hojas de reclamaciones; que no haya animales en la cocina. En establecimientos públicos: la licencia, la inscripción en el censo y el cartel con la categoría detrás de la barra. No tener ese cartel es leve."
+        },
+        {
+          "p": "B",
+          "t": "¿Y si el bar organiza una fiesta sexista con publicidad en redes?"
+        },
+        {
+          "p": "A",
+          "t": "El artículo 22 bis prohíbe los eventos vejatorios, degradantes, discriminatorios o sexistas, y también su publicidad. Es infracción muy grave. Lo documentas y das cuenta al servicio municipal competente."
+        },
+        {
+          "p": "B",
+          "t": "¿Cuánto puede durar la clausura en establecimientos?"
+        },
+        {
+          "p": "A",
+          "t": "Hasta quince días por leve, dos meses por grave y seis meses por muy grave. Y las sanciones prescriben a los tres años las muy graves, dos las graves y seis meses las leves."
+        },
+        {
+          "p": "B",
+          "t": "Dímelas."
+        },
+        {
+          "p": "A",
+          "t": "Una: el café-teatro y la discoteca son A; pubs y karaokes son B-1. Dos: en residuos no hay contenedor de orgánica, el resto se tira de 19:30 a 22:30 y las pintadas son graves de 751 a 1.500 euros. Tres: el artículo 11 de prevención ambiental crea el Registro Ambiental Municipal, y la higiénico-sanitaria daba seis meses para adaptarse."
+        }
+      ]
+    },
+    {
+      "id": "ep4",
+      "titulo": "El Plan de Calidad del Ayuntamiento, misión, visión y cartas de servicios",
+      "temas": {
+        "pl-ayto": [
+          49
+        ]
+      },
+      "lineas": [
+        {
+          "p": "A",
+          "t": "Último episodio del bloque municipal: el tema 49. El Plan de Calidad del Ayuntamiento, su misión, su visión y las cartas de servicios."
+        },
+        {
+          "p": "B",
+          "t": "Calidad... Esto es más de administrativo que de policía."
+        },
+        {
+          "p": "A",
+          "t": "Puede ser, pero en 2025 cayeron quince preguntas de este tema. Más que de cualquier ordenanza. La parte general está en el módulo de calidad. Hoy nos centramos en lo de Salamanca."
+        },
+        {
+          "p": "B",
+          "t": "Vale. ¿Qué es lo primero?"
+        },
+        {
+          "p": "A",
+          "t": "Las líneas estratégicas del Plan de Calidad. Salió en los dos turnos. Son cinco: los ciudadanos, los procesos, la innovación, las personas y las alianzas."
+        },
+        {
+          "p": "B",
+          "t": "Ciudadanos, procesos, innovación, personas y alianzas. ¿Y las cartas de servicio no?"
+        },
+        {
+          "p": "A",
+          "t": "No. Es justo la trampa. En el turno de movilidad preguntaron cuál no era línea estratégica, y la respuesta era «las cartas de servicio». Tampoco lo son la imagen institucional, la formación o la gestión del conocimiento. Truco: C, P, I, P, A."
+        },
+        {
+          "p": "B",
+          "t": "Cipipa. Me vale."
+        },
+        {
+          "p": "A",
+          "t": "Un poco de contexto. El Pleno aprobó el 7 de febrero de 2008 el Proceso de Calidad-Mejora. Y el sistema está certificado con la norma ISO 9001:2015. Lo verás en el pie de cualquier documento municipal, incluido tu examen."
+        },
+        {
+          "p": "B",
+          "t": "Ahora misión y visión. Siempre las confundo."
+        },
+        {
+          "p": "A",
+          "t": "Regla sencilla: la misión es el presente, lo que hago hoy. La visión es el futuro, lo que quiero llegar a ser. La misión de Salamanca empieza así: «El Ayuntamiento de Salamanca trabaja para la mejora de la calidad de vida de los ciudadanos y ciudadanas»."
+        },
+        {
+          "p": "B",
+          "t": "Trabaja: presente. Misión."
+        },
+        {
+          "p": "A",
+          "t": "Eso es. Sigue: dando respuesta a sus necesidades y expectativas, mediante servicios cercanos y accesibles, procurando su integración en un proyecto común. La visión es: «la vocación de convertirse en el referente de una gestión y un desarrollo de actuaciones hechas a la medida de los ciudadanos»."
+        },
+        {
+          "p": "B",
+          "t": "Convertirse en: futuro. Visión."
+        },
+        {
+          "p": "A",
+          "t": "Perfecto. En la pregunta de la visión, las opciones falsas eran frases de seguridad de la información: cumplir requisitos legales de protección de datos, difundir las políticas de seguridad. Si ves eso, descártalo."
+        },
+        {
+          "p": "B",
+          "t": "¿Y los valores?"
+        },
+        {
+          "p": "A",
+          "t": "Los que se usan para evaluar el desempeño de los empleados municipales son: vocación y compromiso, responsabilidad y ética, objetividad y transparencia, y creatividad e innovación. Que sea la lista oficial completa no lo hemos podido confirmar, así que estúdialo como apoyo."
+        },
+        {
+          "p": "B",
+          "t": "Vamos con las cartas de servicios. ¿Qué son?"
+        },
+        {
+          "p": "A",
+          "t": "Un documento público en el que un servicio explica lo que hace y se compromete a unos niveles de calidad medibles, con indicadores. Por ejemplo, contestar quejas en veinte días hábiles o que la espera en ventanilla no pase de cinco minutos."
+        },
+        {
+          "p": "B",
+          "t": "¿Y cuáles tiene el Ayuntamiento?"
+        },
+        {
+          "p": "A",
+          "t": "En la web están, entre otras: Atención al Ciudadano, la Administración Tributaria Electrónica Municipal, la OMIC, los Puntos Limpios, Bibliotecas, Escuelas Infantiles, la Escuela de Música, Participación Social y el Servicio de Policía y Actividades Clasificadas."
+        },
+        {
+          "p": "B",
+          "t": "¡Ahí está! La Policía sí tiene carta."
+        },
+        {
+          "p": "A",
+          "t": "No, y es la trampa más fina del tema. La pregunta oficial dijo que la Policía Local no tiene carta de servicios. El Servicio de Policía y Actividades Clasificadas es otra cosa: policía administrativa. Tramita licencias de apertura, terrazas, ocupación de la vía pública y taxis. No es el Cuerpo de Policía Local."
+        },
+        {
+          "p": "B",
+          "t": "Vale, policía administrativa no es Policía Local. ¿Qué compromisos tiene esa carta?"
+        },
+        {
+          "p": "A",
+          "t": "Por ejemplo: licencias de apertura de actividades clasificadas en veinte días hábiles, terrazas en quince, sustitución de taxis en diez, y quejas en veinte días hábiles. Y la carta que salió como correcta en 2025 fue la de la Administración Tributaria Electrónica Municipal. Las falsas eran Bomberos, Ayuda a Domicilio y un supuesto Servicio de Calidad y Evaluación."
+        },
+        {
+          "p": "B",
+          "t": "¿Y de la parte general qué me puede caer?"
+        },
+        {
+          "p": "A",
+          "t": "Lo que ya salió: los elementos principales de la planificación estratégica son misión, visión y estrategia. La planificación estratégica es el proceso que define la razón de ser, el estado futuro y los objetivos. La etapa del control de calidad se basaba en la estadística y el producto. El poder legítimo es el que el subordinado reconoce dentro de unos límites. Y el líder transformacional es el que inspira de forma permanente."
+        },
+        {
+          "p": "B",
+          "t": "¿Y la dirección por objetivos en Salamanca?"
+        },
+        {
+          "p": "A",
+          "t": "Empezó en 2008, primero ligada a parte de la retribución variable y hoy integrada en la evaluación del desempeño. Los objetivos los aprueba el Comité de Calidad."
+        },
+        {
+          "p": "B",
+          "t": "¿Qué partes tiene una carta de servicios de Salamanca? Por si me piden reconocerlas."
+        },
+        {
+          "p": "A",
+          "t": "Siempre el mismo esquema: datos identificativos y fin de la unidad, que es como su misión; el catálogo de servicios; los compromisos de calidad; los indicadores para medirlos; los derechos de los usuarios; y las formas de participar, como quejas y sugerencias o encuestas de satisfacción."
+        },
+        {
+          "p": "B",
+          "t": "¿Qué diferencia hay entre compromiso e indicador?"
+        },
+        {
+          "p": "A",
+          "t": "El compromiso es la promesa: contestar los correos en dos días hábiles. El indicador es cómo se mide: porcentaje de correos contestados en dos días o menos. Sin indicador, la carta sería solo publicidad."
+        },
+        {
+          "p": "B",
+          "t": "Y del Servicio de Atención al Ciudadano, ¿hay algo que caiga?"
+        },
+        {
+          "p": "A",
+          "t": "Su carta dice que atiende por tres canales: presencial, telefónico y telemático. Lleva el Padrón, el Registro General y la información municipal. Es un buen ejemplo si te preguntan qué es una misión de una unidad concreta."
+        },
+        {
+          "p": "B",
+          "t": "¿Y los modelos de calidad? EFQM, ISO... me suenan todos iguales."
+        },
+        {
+          "p": "A",
+          "t": "En dos frases. La ISO 9001 es una norma certificable: una empresa externa audita y te da el certificado. El EFQM y el CAF son modelos de autoevaluación y excelencia; el CAF es la versión pensada para el sector público. El detalle está en el módulo de calidad."
+        },
+        {
+          "p": "B",
+          "t": "Tres ideas para cerrar el bloque municipal."
+        },
+        {
+          "p": "A",
+          "t": "Una: las líneas estratégicas son ciudadanos, procesos, innovación, personas y alianzas; las cartas de servicio no. Dos: la misión «trabaja» por la calidad de vida; la visión quiere «convertirse en el referente». Tres: la Policía Local no tiene carta de servicios; la tiene el Servicio de Policía y Actividades Clasificadas, que es policía administrativa."
+        }
+      ]
+    }
+  ]
+}

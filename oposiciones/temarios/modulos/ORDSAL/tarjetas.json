@@ -1,0 +1,794 @@
+[
+  {
+    "id": "ORDSAL-001",
+    "pregunta": "Límite de multa por infracción leve, grave y muy grave en la mayoría de ordenanzas de Salamanca",
+    "respuesta": "Hasta 750, 1.500 y 3.000 €",
+    "cita": "art. 141 LBRL; p. ej. art. 23 Ord. convivencia",
+    "seccion": "1. Cómo estudiar las ordenanzas de Salamanca: ficha de las doce normas",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-002",
+    "pregunta": "Prescripción habitual de infracciones en las ordenanzas de Salamanca",
+    "respuesta": "Leves 6 meses, graves 2 años, muy graves 3 años",
+    "cita": "p. ej. art. 25 Ord. convivencia; art. 33 Ord. terrazas",
+    "seccion": "1. Cómo estudiar las ordenanzas de Salamanca: ficha de las doce normas",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-003",
+    "pregunta": "Pronto pago en las ordenanzas municipales",
+    "respuesta": "Reducción del 50 %",
+    "cita": "p. ej. art. 23 Ord. convivencia; art. 24 Ord. alcohol",
+    "seccion": "1. Cómo estudiar las ordenanzas de Salamanca: ficha de las doce normas",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-004",
+    "pregunta": "Color de la bandera de Salamanca",
+    "respuesta": "Rojo carmesí, con el escudo del municipio",
+    "cita": "art. 5.3 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-005",
+    "pregunta": "Órganos básicos del Ayuntamiento de Salamanca",
+    "respuesta": "Alcalde, Tenientes de Alcalde, Pleno y Junta de Gobierno Local",
+    "cita": "art. 4.2 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-006",
+    "pregunta": "Máximo de concejales con dedicación parcial",
+    "respuesta": "9",
+    "cita": "art. 9.3 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-007",
+    "pregunta": "Máximo de concejales con dedicación exclusiva",
+    "respuesta": "Un tercio del número legal, además del Alcalde",
+    "cita": "art. 9.1 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-008",
+    "pregunta": "Mínimo de concejales para formar grupo municipal",
+    "respuesta": "2",
+    "cita": "art. 34.1 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-009",
+    "pregunta": "Concejal que abandona su grupo",
+    "respuesta": "Pasa a ser concejal no adscrito",
+    "cita": "art. 36 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-010",
+    "pregunta": "Antelación de convocatoria de la Junta de Portavoces",
+    "respuesta": "24 horas (menos si hay urgencia)",
+    "cita": "art. 38 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-011",
+    "pregunta": "¿De entre quiénes se nombran los Tenientes de Alcalde?",
+    "respuesta": "De entre los miembros de la Junta de Gobierno Local",
+    "cita": "art. 43 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-012",
+    "pregunta": "Sustitución del Alcalde ausente sin delegar",
+    "respuesta": "Si se ausenta del término más de 24 h, le sustituye el Teniente de Alcalde que corresponda",
+    "cita": "art. 50 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-013",
+    "pregunta": "Quórum de constitución del Pleno",
+    "respuesta": "Un tercio del número legal de miembros",
+    "cita": "art. 75 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-014",
+    "pregunta": "Pleno extraordinario no convocado a tiempo",
+    "respuesta": "Queda convocado el décimo día hábil siguiente, a las 12 horas",
+    "cita": "art. 67 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-015",
+    "pregunta": "Empate en una votación del Pleno",
+    "respuesta": "Se repite; si persiste, decide el voto de calidad del Alcalde",
+    "cita": "art. 90.3 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-016",
+    "pregunta": "¿Puede salir el Libro de Actas de la Casa Consistorial?",
+    "respuesta": "No, bajo ningún pretexto",
+    "cita": "art. 112 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-017",
+    "pregunta": "Firmas para la iniciativa popular",
+    "respuesta": "Al menos el 10 % de los vecinos",
+    "cita": "art. 145 ROF",
+    "seccion": "2. El Reglamento Orgánico del Ayuntamiento de Salamanca (ROF)",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-018",
+    "pregunta": "Qué regula el Título III de la Ordenanza de Tráfico",
+    "respuesta": "Limitaciones a la circulación y usos de la vía",
+    "cita": "Título III (arts. 62-118) Ord. Tráfico",
+    "seccion": "3. Ordenanza de Tráfico y Seguridad Vial",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-019",
+    "pregunta": "Taxis en zona peatonal",
+    "respuesta": "Sí, si los viajeros tienen dificultades de movilidad o llevan equipaje",
+    "cita": "art. 114.5 Ord. Tráfico",
+    "seccion": "3. Ordenanza de Tráfico y Seguridad Vial",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-020",
+    "pregunta": "Velocidad máxima en calle residencial",
+    "respuesta": "20 km/h",
+    "cita": "art. 111 Ord. Tráfico",
+    "seccion": "3. Ordenanza de Tráfico y Seguridad Vial",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-021",
+    "pregunta": "Presunción de abandono de vehículo estacionado",
+    "respuesta": "Más de 1 mes en el mismo lugar con desperfectos o sin placas",
+    "cita": "art. 107.2 Ord. Tráfico",
+    "seccion": "3. Ordenanza de Tráfico y Seguridad Vial",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-022",
+    "pregunta": "Grúa en zona ORA",
+    "respuesta": "Cuando se rebasa el doble del tiempo del tique o no hay distintivo",
+    "cita": "art. 144 Ord. Tráfico",
+    "seccion": "3. Ordenanza de Tráfico y Seguridad Vial",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-023",
+    "pregunta": "Pronto pago hoy en multas de tráfico",
+    "respuesta": "50 % en 20 días naturales",
+    "cita": "art. 94 TRLSV (BOE-A-2015-11722)",
+    "seccion": "3. Ordenanza de Tráfico y Seguridad Vial",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-024",
+    "pregunta": "Órgano que sanciona las infracciones de la Ordenanza de Tráfico",
+    "respuesta": "El Alcalde (delegable)",
+    "cita": "art. 148 Ord. Tráfico",
+    "seccion": "3. Ordenanza de Tráfico y Seguridad Vial",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-025",
+    "pregunta": "Horario nocturno en la ordenanza de ruidos",
+    "respuesta": "De 23:01 a 08:00 h",
+    "cita": "art. 7 Ord. ruidos",
+    "seccion": "4. Ordenanza contra la emisión de ruidos y vibraciones",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-026",
+    "pregunta": "Nivel máximo exterior de noche en zona sanitaria",
+    "respuesta": "35 dB(A)",
+    "cita": "Anexo I Ord. ruidos",
+    "seccion": "4. Ordenanza contra la emisión de ruidos y vibraciones",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-027",
+    "pregunta": "Nivel máximo exterior de día en zona de viviendas",
+    "respuesta": "55 dB(A)",
+    "cita": "Anexo I Ord. ruidos",
+    "seccion": "4. Ordenanza contra la emisión de ruidos y vibraciones",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-028",
+    "pregunta": "Plazo para inspeccionar un vehículo ruidoso en el Centro Municipal de Acústica",
+    "respuesta": "Máximo 15 días",
+    "cita": "art. 12 Ord. ruidos",
+    "seccion": "4. Ordenanza contra la emisión de ruidos y vibraciones",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-029",
+    "pregunta": "Exceso de ruido que es infracción muy grave",
+    "respuesta": "8 dB(A) o más sobre el límite",
+    "cita": "art. 36 Ord. ruidos",
+    "seccion": "4. Ordenanza contra la emisión de ruidos y vibraciones",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-030",
+    "pregunta": "Número de Zonas de Protección Acústica Especial",
+    "respuesta": "12",
+    "cita": "art. 31 y Anexo VII Ord. ruidos",
+    "seccion": "4. Ordenanza contra la emisión de ruidos y vibraciones",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-031",
+    "pregunta": "Límite de ruido en el interior de los establecimientos",
+    "respuesta": "90 dB(A)",
+    "cita": "art. 23 Ord. ruidos",
+    "seccion": "4. Ordenanza contra la emisión de ruidos y vibraciones",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-032",
+    "pregunta": "Número de artículos de la ordenanza de alcoholismo y tabaquismo",
+    "respuesta": "26",
+    "cita": "Ord. alcoholismo y tabaquismo (BOP 10/2009)",
+    "seccion": "5. Ordenanza para la prevención del alcoholismo y tabaquismo",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-033",
+    "pregunta": "Horario en que los minoristas no pueden vender alcohol",
+    "respuesta": "De 22:00 a 07:00",
+    "cita": "art. 13 Ord. alcohol",
+    "seccion": "5. Ordenanza para la prevención del alcoholismo y tabaquismo",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-034",
+    "pregunta": "¿Dónde es obligatorio el cartel de prohibición de venta a menores?",
+    "respuesta": "En todo establecimiento en que se venda, dispense o consuma alcohol",
+    "cita": "art. 9 Ord. alcohol",
+    "seccion": "5. Ordenanza para la prevención del alcoholismo y tabaquismo",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-035",
+    "pregunta": "Clases de infracción en la ordenanza de alcohol",
+    "respuesta": "Solo leves y graves",
+    "cita": "art. 22 Ord. alcohol",
+    "seccion": "5. Ordenanza para la prevención del alcoholismo y tabaquismo",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-036",
+    "pregunta": "Multa por infracción grave en la ordenanza de alcohol",
+    "respuesta": "601 a 10.000 €",
+    "cita": "art. 24 Ord. alcohol",
+    "seccion": "5. Ordenanza para la prevención del alcoholismo y tabaquismo",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-037",
+    "pregunta": "Tres consumos en vía pública en 6 meses",
+    "respuesta": "Infracción grave",
+    "cita": "art. 23 Ord. alcohol",
+    "seccion": "5. Ordenanza para la prevención del alcoholismo y tabaquismo",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-038",
+    "pregunta": "Qué es un velador",
+    "respuesta": "Conjunto de, como máximo, una mesa y cuatro sillas",
+    "cita": "art. 3 Ord. terrazas",
+    "seccion": "6. Ordenanza de terrazas",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-039",
+    "pregunta": "Paso libre peatonal mínimo junto a una terraza",
+    "respuesta": "1,80 m",
+    "cita": "art. 12 Ord. terrazas",
+    "seccion": "6. Ordenanza de terrazas",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-040",
+    "pregunta": "Horario de la tuna en día laborable",
+    "respuesta": "De 20:00 a 23:00 h, máximo 2 horas",
+    "cita": "art. 23 Ord. terrazas",
+    "seccion": "6. Ordenanza de terrazas",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-041",
+    "pregunta": "Horario de la tuna en viernes, sábado y víspera",
+    "respuesta": "De 20:00 a 00:30 h, máximo 2 horas",
+    "cita": "art. 23 Ord. terrazas",
+    "seccion": "6. Ordenanza de terrazas",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-042",
+    "pregunta": "Tuna fuera de horario",
+    "respuesta": "Infracción muy grave",
+    "cita": "art. 30 Ord. terrazas",
+    "seccion": "6. Ordenanza de terrazas",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-043",
+    "pregunta": "Silencio en la licencia de terraza",
+    "respuesta": "Negativo, en 1 mes",
+    "cita": "art. 9 Ord. terrazas",
+    "seccion": "6. Ordenanza de terrazas",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-044",
+    "pregunta": "Hora de recogida de terraza un sábado de julio",
+    "respuesta": "02:30 h",
+    "cita": "art. 21 Ord. terrazas",
+    "seccion": "6. Ordenanza de terrazas",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-045",
+    "pregunta": "Naturaleza de la autorización de venta ambulante",
+    "respuesta": "Discrecional, revocable, sin indemnización y sin perjuicio de sanciones",
+    "cita": "art. 10.2 Ord. venta",
+    "seccion": "7. Ordenanza de venta fuera de establecimiento comercial permanente",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-046",
+    "pregunta": "Comercio por personas distintas de las autorizadas",
+    "respuesta": "Infracción muy grave",
+    "cita": "art. 36 Ord. venta",
+    "seccion": "7. Ordenanza de venta fuera de establecimiento comercial permanente",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-047",
+    "pregunta": "Estacionar el vehículo en el perímetro del mercadillo en horario de venta",
+    "respuesta": "Infracción grave",
+    "cita": "art. 36 Ord. venta",
+    "seccion": "7. Ordenanza de venta fuera de establecimiento comercial permanente",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-048",
+    "pregunta": "Duración máxima de la autorización de venta",
+    "respuesta": "1 año, prorrogable",
+    "cita": "art. 11 Ord. venta",
+    "seccion": "7. Ordenanza de venta fuera de establecimiento comercial permanente",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-049",
+    "pregunta": "Prohibición de vender en una infracción muy grave",
+    "respuesta": "Mínimo 20 días y/o revocación",
+    "cita": "art. 37 Ord. venta",
+    "seccion": "7. Ordenanza de venta fuera de establecimiento comercial permanente",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-050",
+    "pregunta": "Retención de un animal presuntamente abandonado",
+    "respuesta": "Al menos 20 días",
+    "cita": "art. 46 Ord. animales",
+    "seccion": "8. Ordenanza sobre animales de compañía",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-051",
+    "pregunta": "Plazo para recoger un animal identificado tras el aviso",
+    "respuesta": "5 días",
+    "cita": "art. 46 Ord. animales",
+    "seccion": "8. Ordenanza sobre animales de compañía",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-052",
+    "pregunta": "Perro peligroso en la vía pública",
+    "respuesta": "Correa de 1 m como máximo y bozal; nunca conducido por menores",
+    "cita": "arts. 22-23 Ord. animales",
+    "seccion": "8. Ordenanza sobre animales de compañía",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-053",
+    "pregunta": "Máximo de perros en una vivienda sin licencia",
+    "respuesta": "3 perros (o 3 gatos adultos o 10 aves)",
+    "cita": "art. 13 Ord. animales",
+    "seccion": "8. Ordenanza sobre animales de compañía",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-054",
+    "pregunta": "Abandonar un animal",
+    "respuesta": "Infracción muy grave",
+    "cita": "art. 67 Ord. animales",
+    "seccion": "8. Ordenanza sobre animales de compañía",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-055",
+    "pregunta": "Escupir en la vía pública (convivencia)",
+    "respuesta": "Infracción leve, hasta 750 €",
+    "cita": "arts. 22.1.d y 23 Ord. convivencia",
+    "seccion": "9. Ordenanza de protección de la convivencia ciudadana",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-056",
+    "pregunta": "Música del coche con las ventanillas bajadas",
+    "respuesta": "Infracción leve",
+    "cita": "art. 22.1.h Ord. convivencia",
+    "seccion": "9. Ordenanza de protección de la convivencia ciudadana",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-057",
+    "pregunta": "Petardos sin autorización",
+    "respuesta": "Infracción grave",
+    "cita": "art. 22.2.e Ord. convivencia",
+    "seccion": "9. Ordenanza de protección de la convivencia ciudadana",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-058",
+    "pregunta": "Arrancar plantas o árboles",
+    "respuesta": "Infracción muy grave",
+    "cita": "art. 22.3.c Ord. convivencia",
+    "seccion": "9. Ordenanza de protección de la convivencia ciudadana",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-059",
+    "pregunta": "Hogueras y manipular fuentes",
+    "respuesta": "Infracciones graves",
+    "cita": "art. 22.2 d y h Ord. convivencia",
+    "seccion": "9. Ordenanza de protección de la convivencia ciudadana",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-060",
+    "pregunta": "Clausura máxima por infracción leve de convivencia",
+    "respuesta": "1 mes",
+    "cita": "art. 23 Ord. convivencia",
+    "seccion": "9. Ordenanza de protección de la convivencia ciudadana",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-061",
+    "pregunta": "Plazo de adaptación de establecimientos a la ordenanza higiénico-sanitaria",
+    "respuesta": "6 meses desde su entrada en vigor",
+    "cita": "Disposición transitoria Ord. higiénico-sanitaria",
+    "seccion": "10. Ordenanza de condiciones higiénico-sanitarias de establecimientos de comidas y bebidas",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-062",
+    "pregunta": "Prescripción en la ordenanza higiénico-sanitaria",
+    "respuesta": "5 años",
+    "cita": "art. 81 Ord. higiénico-sanitaria",
+    "seccion": "10. Ordenanza de condiciones higiénico-sanitarias de establecimientos de comidas y bebidas",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-063",
+    "pregunta": "Derecho de admisión sin carteles",
+    "respuesta": "El acceso es libre",
+    "cita": "art. 70 Ord. higiénico-sanitaria",
+    "seccion": "10. Ordenanza de condiciones higiénico-sanitarias de establecimientos de comidas y bebidas",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-064",
+    "pregunta": "Categoría B-1",
+    "respuesta": "Pubs y karaokes",
+    "cita": "art. 2 Ord. establecimientos",
+    "seccion": "11. Ordenanza de establecimientos públicos y actividades recreativas",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-065",
+    "pregunta": "Categoría de discotecas, café-teatro y café-cantante",
+    "respuesta": "Categoría A",
+    "cita": "art. 2 Ord. establecimientos",
+    "seccion": "11. Ordenanza de establecimientos públicos y actividades recreativas",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-066",
+    "pregunta": "Distancia mínima entre establecimientos A, B y D-2",
+    "respuesta": "5 metros",
+    "cita": "art. 19 Ord. establecimientos",
+    "seccion": "11. Ordenanza de establecimientos públicos y actividades recreativas",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-067",
+    "pregunta": "Acuerdo de iniciación tras precinto de equipos (establecimientos)",
+    "respuesta": "15 días",
+    "cita": "art. 28 Ord. establecimientos",
+    "seccion": "11. Ordenanza de establecimientos públicos y actividades recreativas",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-068",
+    "pregunta": "Silencio en la licencia ambiental de establecimientos",
+    "respuesta": "Positivo, en 4 meses",
+    "cita": "Ord. establecimientos, cap. I título II",
+    "seccion": "11. Ordenanza de establecimientos públicos y actividades recreativas",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-069",
+    "pregunta": "Contenedor que no existe en la ordenanza de residuos",
+    "respuesta": "Fracción orgánica (para la ciudadanía)",
+    "cita": "art. 22 Ord. residuos",
+    "seccion": "12. Ordenanza de limpieza urbana y gestión de residuos",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-070",
+    "pregunta": "Horario de la fracción resto en contenedor fijo",
+    "respuesta": "De 19:30 a 22:30 h",
+    "cita": "art. 24 Ord. residuos",
+    "seccion": "12. Ordenanza de limpieza urbana y gestión de residuos",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-071",
+    "pregunta": "Horario del vidrio",
+    "respuesta": "De 10:00 a 22:00 h",
+    "cita": "art. 24 Ord. residuos",
+    "seccion": "12. Ordenanza de limpieza urbana y gestión de residuos",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-072",
+    "pregunta": "Inertes que admiten los Puntos Limpios fijos",
+    "respuesta": "Menos de 50 kg",
+    "cita": "art. 42 Ord. residuos",
+    "seccion": "12. Ordenanza de limpieza urbana y gestión de residuos",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-073",
+    "pregunta": "Entregar residuos a un barrendero sin su consentimiento",
+    "respuesta": "Es abandono a efectos sancionadores",
+    "cita": "art. 33.2 Ord. residuos",
+    "seccion": "12. Ordenanza de limpieza urbana y gestión de residuos",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-074",
+    "pregunta": "Pintadas en mobiliario urbano (residuos)",
+    "respuesta": "Grave, de 751 a 1.500 €",
+    "cita": "arts. 59 y 61 Ord. residuos",
+    "seccion": "12. Ordenanza de limpieza urbana y gestión de residuos",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-075",
+    "pregunta": "Pintadas en un Bien de Interés Cultural",
+    "respuesta": "Muy grave",
+    "cita": "art. 60 Ord. residuos",
+    "seccion": "12. Ordenanza de limpieza urbana y gestión de residuos",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-076",
+    "pregunta": "Reincidencia que convierte la leve en grave (residuos)",
+    "respuesta": "3 leves de la misma naturaleza en 3 años o menos",
+    "cita": "art. 59 Ord. residuos",
+    "seccion": "12. Ordenanza de limpieza urbana y gestión de residuos",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-077",
+    "pregunta": "Incendiar un contenedor",
+    "respuesta": "Infracción muy grave",
+    "cita": "art. 60 Ord. residuos",
+    "seccion": "12. Ordenanza de limpieza urbana y gestión de residuos",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-078",
+    "pregunta": "Qué crea el art. 11 de la ordenanza de prevención ambiental",
+    "respuesta": "El Registro Ambiental Municipal",
+    "cita": "art. 11 Ord. prevención ambiental",
+    "seccion": "13. Ordenanza de prevención ambiental",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-079",
+    "pregunta": "Norma autonómica que desarrolla la ordenanza de prevención ambiental",
+    "respuesta": "Decreto Legislativo 1/2015 de Castilla y León",
+    "cita": "Ord. prevención ambiental, preámbulo y art. 11",
+    "seccion": "13. Ordenanza de prevención ambiental",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-080",
+    "pregunta": "¿Cuáles son las cinco líneas estratégicas del Plan de Calidad del Ayuntamiento de Salamanca?",
+    "respuesta": "Ciudadanos, procesos, innovación, personas y alianzas (C-P-I-P-A)",
+    "cita": "Plan de Calidad Ayto. Salamanca; preg. oficial 2025",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-081",
+    "pregunta": "¿Son las cartas de servicios una línea estratégica del Plan de Calidad?",
+    "respuesta": "No. Son una herramienta; la opción trampa de 2025",
+    "cita": "Plan de Calidad Ayto. Salamanca; preg. oficial 2025 (movilidad)",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-082",
+    "pregunta": "¿Cuándo aprobó el Pleno el «Proceso de Calidad-Mejora» del Ayuntamiento?",
+    "respuesta": "7 de febrero de 2008",
+    "cita": "artículo INAP «El caso de Salamanca» (Documentación Administrativa)",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-083",
+    "pregunta": "Norma ISO por la que está certificado el sistema de gestión del Ayuntamiento",
+    "respuesta": "ISO 9001:2015 (antes ISO 9001:2008)",
+    "cita": "artículo INAP «El caso de Salamanca» (Documentación Administrativa); pie de documentos municipales",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-084",
+    "pregunta": "Misión del Ayuntamiento: verbo y núcleo",
+    "respuesta": "«Trabaja para la mejora de la calidad de vida» de los ciudadanos con servicios cercanos y accesibles, en un proyecto común",
+    "cita": "Misión Ayto. Salamanca; preg. oficial 2025",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-085",
+    "pregunta": "Visión del Ayuntamiento: núcleo",
+    "respuesta": "«Vocación de convertirse en el referente» de una gestión hecha a la medida de los ciudadanos",
+    "cita": "Visión Ayto. Salamanca; preg. oficial 2025",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-086",
+    "pregunta": "Truco para no confundir misión y visión",
+    "respuesta": "Misión = presente («trabaja»); visión = futuro («convertirse en»)",
+    "cita": "Módulo CAL, planificación estratégica",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-087",
+    "pregunta": "Opciones que hablan de seguridad de la información o protección de datos, ¿son la visión?",
+    "respuesta": "No: son frases de la política de seguridad de la información",
+    "cita": "Preg. oficial 2025 (visión)",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-088",
+    "pregunta": "Elementos principales de la planificación estratégica de calidad",
+    "respuesta": "Misión, visión y estrategia",
+    "cita": "Preg. oficial 2025 (turno libre)",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-089",
+    "pregunta": "Proceso por el que se define la razón de ser, el estado futuro deseado y los objetivos y acciones",
+    "respuesta": "La planificación estratégica",
+    "cita": "Preg. oficial 2025 (movilidad)",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-090",
+    "pregunta": "Valores municipales usados en la evaluación del desempeño",
+    "respuesta": "Vocación y compromiso; responsabilidad y ética; objetividad y transparencia; creatividad e innovación",
+    "cita": "artículo INAP «El caso de Salamanca» (Documentación Administrativa)",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-091",
+    "pregunta": "¿Tiene la Policía Local de Salamanca carta de servicios?",
+    "respuesta": "No (pregunta oficial 2025)",
+    "cita": "Preg. oficial 2025 (movilidad)",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-092",
+    "pregunta": "¿Qué es el «Servicio de Policía y Actividades Clasificadas» que tiene carta de servicios?",
+    "respuesta": "Un servicio de policía administrativa: licencias de apertura, terrazas, ocupación de vía, taxis. No es la Policía Local",
+    "cita": "Carta de servicios del Servicio de Policía y Actividades Clasificadas",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "trampa"
+  },
+  {
+    "id": "ORDSAL-093",
+    "pregunta": "Carta de servicios que salió como correcta en 2025",
+    "respuesta": "Administración Tributaria Electrónica Municipal",
+    "cita": "Carta de servicios OAGER; preg. oficial 2025",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "clave"
+  },
+  {
+    "id": "ORDSAL-094",
+    "pregunta": "Plazo de la carta de Policía y Actividades Clasificadas para resolver terrazas",
+    "respuesta": "15 días hábiles (licencias de apertura: 20)",
+    "cita": "Carta de servicios del Servicio de Policía y Actividades Clasificadas",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-095",
+    "pregunta": "Partes de una carta de servicios municipal",
+    "respuesta": "Fin de la unidad, catálogo de servicios, compromisos de calidad, indicadores, derechos y participación",
+    "cita": "Cartas de servicios Ayto. Salamanca",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-096",
+    "pregunta": "Tres canales del Servicio de Atención al Ciudadano (SAC)",
+    "respuesta": "Presencial, telefónico y telemático",
+    "cita": "Carta de servicios del SAC",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-097",
+    "pregunta": "Órgano que aprueba los objetivos anuales de las áreas en la dirección por objetivos",
+    "respuesta": "El Comité de Calidad",
+    "cita": "artículo INAP «El caso de Salamanca» (Documentación Administrativa)",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-098",
+    "pregunta": "Etapa histórica de la calidad basada en la estadística y el producto",
+    "respuesta": "Control de calidad",
+    "cita": "Módulo CAL; preg. oficial 2025",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "basico"
+  },
+  {
+    "id": "ORDSAL-099",
+    "pregunta": "Poder que el subordinado reconoce como derecho a influir dentro de ciertos límites",
+    "respuesta": "Poder legítimo",
+    "cita": "Módulo CAL; preg. oficial 2025",
+    "seccion": "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios",
+    "nivel": "basico"
+  }
+]

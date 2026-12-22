@@ -1,0 +1,842 @@
+[
+ {
+  "id": "TRAF-001",
+  "pregunta": "¿Qué norma es la Ley de Tráfico vigente?",
+  "respuesta": "Real Decreto Legislativo 6/2015, de 30 de octubre (texto refundido LTSV).",
+  "cita": "RDL 6/2015",
+  "seccion": "1. Idea general: el tráfico en la oposición de Policía Local",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-002",
+  "pregunta": "¿Qué regula la LTSV según su art. 1.1?",
+  "respuesta": "El tráfico, la circulación de todos los vehículos y la seguridad vial.",
+  "cita": "art. 1.1 LTSV",
+  "seccion": "2. Objeto, ámbito y conceptos básicos (arts. 1 a 3 y anexo I LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-003",
+  "pregunta": "¿Se aplica la LTSV a un aparcamiento privado de un centro comercial abierto al público?",
+  "respuesta": "Sí, en defecto de otras normas: vías privadas usadas por una colectividad indeterminada de usuarios.",
+  "cita": "art. 2 LTSV",
+  "seccion": "2. Objeto, ámbito y conceptos básicos (arts. 1 a 3 y anexo I LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-004",
+  "pregunta": "Parada: definición.",
+  "respuesta": "Inmovilización inferior a dos minutos sin que el conductor pueda abandonar el vehículo.",
+  "cita": "anexo I.81 LTSV",
+  "seccion": "2. Objeto, ámbito y conceptos básicos (arts. 1 a 3 y anexo I LTSV)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-005",
+  "pregunta": "Detención: definición.",
+  "respuesta": "Inmovilización por emergencia, necesidades de la circulación o para cumplir un precepto reglamentario.",
+  "cita": "anexo I.80 LTSV",
+  "seccion": "2. Objeto, ámbito y conceptos básicos (arts. 1 a 3 y anexo I LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-006",
+  "pregunta": "¿Es peatón quien lleva a pie su bicicleta?",
+  "respuesta": "Sí, quien conduce a pie un ciclo o ciclomotor de dos ruedas es peatón.",
+  "cita": "anexo I.4 LTSV",
+  "seccion": "2. Objeto, ámbito y conceptos básicos (arts. 1 a 3 y anexo I LTSV)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-007",
+  "pregunta": "¿El ciclomotor es 'vehículo de motor'?",
+  "respuesta": "No. El anexo I excluye ciclomotores, tranvías y vehículos para personas de movilidad reducida.",
+  "cita": "anexo I.12 LTSV",
+  "seccion": "2. Objeto, ámbito y conceptos básicos (arts. 1 a 3 y anexo I LTSV)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-008",
+  "pregunta": "Ciclomotor de dos ruedas: límites técnicos.",
+  "respuesta": "Máximo 45 km/h por construcción y hasta 50 cm³ o 4 kW.",
+  "cita": "anexo I.9 LTSV",
+  "seccion": "2. Objeto, ámbito y conceptos básicos (arts. 1 a 3 y anexo I LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-009",
+  "pregunta": "¿La travesía es vía urbana?",
+  "respuesta": "No. Vía urbana es la de dentro de poblado excepto las travesías.",
+  "cita": "anexo I.73 LTSV",
+  "seccion": "2. Objeto, ámbito y conceptos básicos (arts. 1 a 3 y anexo I LTSV)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-010",
+  "pregunta": "Turismo: plazas máximas.",
+  "respuesta": "Ocho plazas además del asiento del conductor.",
+  "cita": "anexo I.15 LTSV",
+  "seccion": "2. Objeto, ámbito y conceptos básicos (arts. 1 a 3 y anexo I LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-011",
+  "pregunta": "Remolque ligero: MMA.",
+  "respuesta": "No superior a 750 kg.",
+  "cita": "anexo I.21 LTSV",
+  "seccion": "2. Objeto, ámbito y conceptos básicos (arts. 1 a 3 y anexo I LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-012",
+  "pregunta": "¿Quiénes son usuarios vulnerables?",
+  "respuesta": "Peatones (discapacidad, menores, mayores, movilidad reducida), ciclistas, conductores de VMP y conductores y pasajeros de motos y ciclomotores.",
+  "cita": "anexo I.86 LTSV (RD 518/2026)",
+  "seccion": "2. Objeto, ámbito y conceptos básicos (arts. 1 a 3 y anexo I LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-013",
+  "pregunta": "¿Qué artículo de la CE da al Estado la competencia sobre tráfico?",
+  "respuesta": "Art. 149.1.21.ª: tráfico y circulación de vehículos a motor.",
+  "cita": "art. 149.1.21.ª CE",
+  "seccion": "3. Competencias del Estado y de los municipios (arts. 4 a 9 LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-014",
+  "pregunta": "Función de tráfico de la Policía Local según la LOFCS.",
+  "respuesta": "Ordenar, señalizar y dirigir el tráfico en el casco urbano e instruir atestados por accidentes dentro del casco urbano.",
+  "cita": "art. 53.1.b y c LO 2/1986",
+  "seccion": "3. Competencias del Estado y de los municipios (arts. 4 a 9 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-015",
+  "pregunta": "¿A quién corresponden las autorizaciones temporales y provisionales para circular?",
+  "respuesta": "Al Ministerio del Interior.",
+  "cita": "art. 5.e LTSV",
+  "seccion": "3. Competencias del Estado y de los municipios (arts. 4 a 9 LTSV)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-016",
+  "pregunta": "¿Qué pruebas deportivas autoriza el municipio?",
+  "respuesta": "Las que discurran íntegra y exclusivamente por el casco urbano, exceptuadas las travesías.",
+  "cita": "art. 7.d LTSV",
+  "seccion": "3. Competencias del Estado y de los municipios (arts. 4 a 9 LTSV)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-017",
+  "pregunta": "¿Puede el municipio restringir vehículos por motivos medioambientales?",
+  "respuesta": "Sí, en vías urbanas.",
+  "cita": "art. 7.g LTSV",
+  "seccion": "3. Competencias del Estado y de los municipios (arts. 4 a 9 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-018",
+  "pregunta": "¿Cuándo pueden retirarse bicicletas al depósito?",
+  "respuesta": "Si están abandonadas o, amarradas, dificultan la circulación de vehículos o personas o dañan el mobiliario urbano.",
+  "cita": "art. 7.c LTSV",
+  "seccion": "3. Competencias del Estado y de los municipios (arts. 4 a 9 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-019",
+  "pregunta": "¿Quién preside el Consejo Superior de Tráfico y Seguridad Vial?",
+  "respuesta": "El Ministro del Interior.",
+  "cita": "art. 8.2 LTSV",
+  "seccion": "3. Competencias del Estado y de los municipios (arts. 4 a 9 LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-020",
+  "pregunta": "¿Qué es la Conferencia Sectorial de Tráfico y Seguridad Vial?",
+  "respuesta": "Órgano de cooperación AGE-CCAA con traspaso en tráfico, creado por la Ley 9/2025.",
+  "cita": "art. 9 LTSV",
+  "seccion": "3. Competencias del Estado y de los municipios (arts. 4 a 9 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-021",
+  "pregunta": "¿Quién vigila el tráfico en travesías sin policía local?",
+  "respuesta": "El Ministerio del Interior (Guardia Civil de Tráfico).",
+  "cita": "art. 5.i y 6.2 LTSV",
+  "seccion": "3. Competencias del Estado y de los municipios (arts. 4 a 9 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-022",
+  "pregunta": "Tasa de alcohol general en aire espirado.",
+  "respuesta": "0,25 mg/l (0,5 g/l en sangre). También para ciclistas.",
+  "cita": "art. 20 RGC",
+  "seccion": "4. Normas generales de comportamiento, alcohol y drogas (arts. 10 a 14 LTSV; arts. 2, 3, 18 y 20 a 28 RGC)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-023",
+  "pregunta": "Tasa para conductores con menos de 2 años de permiso.",
+  "respuesta": "0,15 mg/l en aire (0,3 g/l en sangre).",
+  "cita": "art. 20 RGC",
+  "seccion": "4. Normas generales de comportamiento, alcohol y drogas (arts. 10 a 14 LTSV; arts. 2, 3, 18 y 20 a 28 RGC)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-024",
+  "pregunta": "Tasa para conductores menores de edad.",
+  "respuesta": "0 g/l en sangre y 0 mg/l en aire.",
+  "cita": "art. 14.1 LTSV",
+  "seccion": "4. Normas generales de comportamiento, alcohol y drogas (arts. 10 a 14 LTSV; arts. 2, 3, 18 y 20 a 28 RGC)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-025",
+  "pregunta": "Intervalo mínimo entre las dos pruebas de alcoholemia.",
+  "respuesta": "10 minutos.",
+  "cita": "art. 23.2 RGC",
+  "seccion": "4. Normas generales de comportamiento, alcohol y drogas (arts. 10 a 14 LTSV; arts. 2, 3, 18 y 20 a 28 RGC)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-026",
+  "pregunta": "¿Quién paga la prueba de contraste?",
+  "respuesta": "El interesado si sale positiva.",
+  "cita": "art. 14.5 LTSV",
+  "seccion": "4. Normas generales de comportamiento, alcohol y drogas (arts. 10 a 14 LTSV; arts. 2, 3, 18 y 20 a 28 RGC)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-027",
+  "pregunta": "¿Debe un peatón implicado en un accidente someterse a las pruebas?",
+  "respuesta": "Sí, los usuarios implicados en un accidente también están obligados.",
+  "cita": "art. 14.2 LTSV",
+  "seccion": "4. Normas generales de comportamiento, alcohol y drogas (arts. 10 a 14 LTSV; arts. 2, 3, 18 y 20 a 28 RGC)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-028",
+  "pregunta": "Edad mínima de un pasajero de moto con su padre conduciendo.",
+  "respuesta": "7 años (regla general, 12).",
+  "cita": "art. 13.5 LTSV",
+  "seccion": "4. Normas generales de comportamiento, alcohol y drogas (arts. 10 a 14 LTSV; arts. 2, 3, 18 y 20 a 28 RGC)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-029",
+  "pregunta": "Límite en vía urbana de plataforma única.",
+  "respuesta": "20 km/h.",
+  "cita": "art. 50.1.a RGC",
+  "seccion": "5. Lugar en la vía y velocidad (arts. 15 a 22 LTSV; arts. 45 a 54 RGC)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-030",
+  "pregunta": "Límite en vía urbana de un carril por sentido.",
+  "respuesta": "30 km/h.",
+  "cita": "art. 50.1.b RGC",
+  "seccion": "5. Lugar en la vía y velocidad (arts. 15 a 22 LTSV; arts. 45 a 54 RGC)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-031",
+  "pregunta": "Límite en travesías.",
+  "respuesta": "50 km/h para todo vehículo.",
+  "cita": "art. 50.5 RGC",
+  "seccion": "5. Lugar en la vía y velocidad (arts. 15 a 22 LTSV; arts. 45 a 54 RGC)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-032",
+  "pregunta": "Límite de un turismo en carretera convencional.",
+  "respuesta": "90 km/h.",
+  "cita": "art. 48.1.a RGC",
+  "seccion": "5. Lugar en la vía y velocidad (arts. 15 a 22 LTSV; arts. 45 a 54 RGC)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-033",
+  "pregunta": "Autobús con pasajeros de pie fuera de poblado.",
+  "respuesta": "80 km/h en cualquier vía (desde 1-10-2026).",
+  "cita": "art. 48.1.b RGC",
+  "seccion": "5. Lugar en la vía y velocidad (arts. 15 a 22 LTSV; arts. 45 a 54 RGC)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-034",
+  "pregunta": "Velocidad mínima en autopista.",
+  "respuesta": "60 km/h.",
+  "cita": "art. 49.1 RGC",
+  "seccion": "5. Lugar en la vía y velocidad (arts. 15 a 22 LTSV; arts. 45 a 54 RGC)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-035",
+  "pregunta": "Sin señal, ¿a quién se cede el paso?",
+  "respuesta": "A los que vienen por la derecha, salvo pavimentada, raíles, glorieta y autopista/autovía.",
+  "cita": "art. 23.2 LTSV; art. 57 RGC",
+  "seccion": "6. Prioridad de paso (arts. 23 a 27 LTSV; arts. 56 a 70 RGC)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-036",
+  "pregunta": "Orden de preferencia de las señales.",
+  "respuesta": "Agentes, circunstancial, semáforos, verticales, marcas viales.",
+  "cita": "art. 54 LTSV",
+  "seccion": "6. Prioridad de paso (arts. 23 a 27 LTSV; arts. 56 a 70 RGC)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-037",
+  "pregunta": "Gran pendiente: ¿quién pasa primero?",
+  "respuesta": "El que sube, salvo que pueda llegar antes a un apartadero. Gran pendiente: 7 %.",
+  "cita": "art. 63 RGC",
+  "seccion": "6. Prioridad de paso (arts. 23 a 27 LTSV; arts. 56 a 70 RGC)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-038",
+  "pregunta": "Señales que hacen prioritario a un vehículo de policía.",
+  "respuesta": "Señal luminosa y acústica especial simultáneas (solo luminosa si no hay peligro).",
+  "cita": "art. 68.2 RGC",
+  "seccion": "6. Prioridad de paso (arts. 23 a 27 LTSV; arts. 56 a 70 RGC)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-039",
+  "pregunta": "Marcha atrás complementaria: recorrido máximo.",
+  "respuesta": "15 metros, sin invadir un cruce.",
+  "cita": "art. 80.2 RGC",
+  "seccion": "7. Incorporación, cambio de dirección, cambio de sentido y marcha atrás (arts. 28 a 32 LTSV; arts. 72 a 81 RGC)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-040",
+  "pregunta": "¿Dónde está prohibido el cambio de sentido?",
+  "respuesta": "Sin visibilidad, pasos a nivel, túneles, autopistas y autovías (salvo habilitado) y donde esté prohibido adelantar.",
+  "cita": "art. 31.2 LTSV",
+  "seccion": "7. Incorporación, cambio de dirección, cambio de sentido y marcha atrás (arts. 28 a 32 LTSV; arts. 72 a 81 RGC)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-041",
+  "pregunta": "Separación lateral al adelantar a un ciclista.",
+  "respuesta": "Al menos 1,5 m; cambio completo de carril si hay más de uno por sentido.",
+  "cita": "art. 35.4 LTSV",
+  "seccion": "8. Adelantamiento (arts. 33 a 38 LTSV; arts. 82 a 89 RGC)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-042",
+  "pregunta": "Velocidad al adelantar a un ciclista fuera de poblado.",
+  "respuesta": "Al menos 20 km/h por debajo del límite de la vía (desde 1-10-2026).",
+  "cita": "art. 85.4 RGC",
+  "seccion": "8. Adelantamiento (arts. 33 a 38 LTSV; arts. 82 a 89 RGC)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-043",
+  "pregunta": "¿Se puede adelantar en una intersección a una moto?",
+  "respuesta": "Sí, el adelantamiento a vehículos de dos ruedas es una excepción.",
+  "cita": "art. 37.c LTSV",
+  "seccion": "8. Adelantamiento (arts. 33 a 38 LTSV; arts. 82 a 89 RGC)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-044",
+  "pregunta": "¿Dónde se para en vía interurbana?",
+  "respuesta": "Fuera de la calzada, a la derecha, dejando libre la parte transitable del arcén.",
+  "cita": "art. 39.1 LTSV",
+  "seccion": "9. Parada y estacionamiento (arts. 39 y 40 LTSV; arts. 90 a 94 y 156 RGC)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-045",
+  "pregunta": "Distancia que convierte el estacionamiento en peligroso.",
+  "respuesta": "Menos de 3 metros hasta el borde opuesto o una línea continua.",
+  "cita": "art. 91.2.a RGC",
+  "seccion": "9. Parada y estacionamiento (arts. 39 y 40 LTSV; arts. 90 a 94 y 156 RGC)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-046",
+  "pregunta": "¿Está prohibido parar en zona de carga y descarga?",
+  "respuesta": "La ley prohíbe estacionar, no parar (salvo ordenanza).",
+  "cita": "art. 40.2.c LTSV",
+  "seccion": "9. Parada y estacionamiento (arts. 39 y 40 LTSV; arts. 90 a 94 y 156 RGC)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-047",
+  "pregunta": "Barrera de paso a nivel en movimiento: ¿qué haces?",
+  "respuesta": "Detenerte en tu carril, uno detrás de otro, hasta tener paso libre.",
+  "cita": "art. 41.2 LTSV; art. 95.2 RGC",
+  "seccion": "10. Pasos a nivel, puentes levadizos y túneles (arts. 41 y 42 LTSV; arts. 95 a 97 RGC)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-048",
+  "pregunta": "¿Cuándo llevan alumbrado de día las motos?",
+  "respuesta": "Siempre: luz de corto alcance en cualquier vía.",
+  "cita": "art. 104 RGC",
+  "seccion": "11. Alumbrado y advertencias de los conductores (arts. 43 y 44 LTSV; arts. 98 a 113 RGC)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-049",
+  "pregunta": "Ancho a partir del cual son obligatorias las luces de gálibo.",
+  "respuesta": "Más de 2,10 m.",
+  "cita": "art. 99.1 RGC",
+  "seccion": "11. Alumbrado y advertencias de los conductores (arts. 43 y 44 LTSV; arts. 98 a 113 RGC)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-050",
+  "pregunta": "¿Cuándo se usa el claxon?",
+  "respuesta": "Para evitar un accidente, para avisar fuera de poblado que adelantas o en servicio de urgencia de un no prioritario.",
+  "cita": "art. 110 RGC",
+  "seccion": "11. Alumbrado y advertencias de los conductores (arts. 43 y 44 LTSV; arts. 98 a 113 RGC)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-051",
+  "pregunta": "Edad mínima para conducir un VMP.",
+  "respuesta": "15 años.",
+  "cita": "art. 155.3 RGC",
+  "seccion": "12. Circulación urbana: el nuevo título VI del RGC (arts. 151 a 158, desde el 1-10-2026)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-052",
+  "pregunta": "Distancia detrás de una bicicleta en ciudad.",
+  "respuesta": "5 metros.",
+  "cita": "art. 153.4 RGC",
+  "seccion": "12. Circulación urbana: el nuevo título VI del RGC (arts. 151 a 158, desde el 1-10-2026)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-053",
+  "pregunta": "¿Pueden ir niños en bici por la acera?",
+  "respuesta": "Si la ordenanza lo permite, hasta 12 años y acompañados de un adulto a pie.",
+  "cita": "art. 152.1 RGC",
+  "seccion": "12. Circulación urbana: el nuevo título VI del RGC (arts. 151 a 158, desde el 1-10-2026)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-054",
+  "pregunta": "Documentos que debe llevar el conductor.",
+  "respuesta": "Permiso o licencia de conducción, permiso de circulación y tarjeta ITV.",
+  "cita": "art. 59.2 LTSV",
+  "seccion": "13. Autorizaciones administrativas: régimen general (arts. 59 y 60 LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-055",
+  "pregunta": "¿Cuántos titulares tiene un permiso de circulación?",
+  "respuesta": "Uno solo.",
+  "cita": "art. 59.3 LTSV",
+  "seccion": "13. Autorizaciones administrativas: régimen general (arts. 59 y 60 LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-056",
+  "pregunta": "¿Se asigna DEV obligatoria a una persona física?",
+  "respuesta": "No, solo si la solicita voluntariamente.",
+  "cita": "art. 60.5 LTSV",
+  "seccion": "13. Autorizaciones administrativas: régimen general (arts. 59 y 60 LTSV)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-057",
+  "pregunta": "Edad para el permiso AM.",
+  "respuesta": "15 años.",
+  "cita": "art. 4.2 RGCond",
+  "seccion": "14. Autorizaciones para conducir: permisos y licencias (arts. 61 y 62 LTSV; RGCond)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-058",
+  "pregunta": "Edad para el permiso A.",
+  "respuesta": "20 años, con A2 de 2 años de antigüedad.",
+  "cita": "arts. 4.2 y 5.1.a RGCond",
+  "seccion": "14. Autorizaciones para conducir: permisos y licencias (arts. 61 y 62 LTSV; RGCond)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-059",
+  "pregunta": "Edad para el permiso D.",
+  "respuesta": "24 años (21 o 23 con CAP según modalidad).",
+  "cita": "art. 4.2 RGCond",
+  "seccion": "14. Autorizaciones para conducir: permisos y licencias (arts. 61 y 62 LTSV; RGCond)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-060",
+  "pregunta": "Pasajeros máximos con D1.",
+  "respuesta": "16 además del conductor, y longitud hasta 8 m.",
+  "cita": "art. 4.2 RGCond",
+  "seccion": "14. Autorizaciones para conducir: permisos y licencias (arts. 61 y 62 LTSV; RGCond)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-061",
+  "pregunta": "¿Qué moto puedes llevar con el B de más de 3 años?",
+  "respuesta": "Las del A1, en España.",
+  "cita": "art. 4.2 RGCond",
+  "seccion": "14. Autorizaciones para conducir: permisos y licencias (arts. 61 y 62 LTSV; RGCond)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-062",
+  "pregunta": "Vigencia del permiso B.",
+  "respuesta": "10 años; 5 desde los 65.",
+  "cita": "art. 12.2 RGCond",
+  "seccion": "14. Autorizaciones para conducir: permisos y licencias (arts. 61 y 62 LTSV; RGCond)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-063",
+  "pregunta": "Vigencia de los permisos C y D.",
+  "respuesta": "5 años; 3 desde los 65.",
+  "cita": "art. 12.1 RGCond",
+  "seccion": "14. Autorizaciones para conducir: permisos y licencias (arts. 61 y 62 LTSV; RGCond)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-064",
+  "pregunta": "Con qué antelación se pide la prórroga.",
+  "respuesta": "Hasta 3 meses antes de caducar.",
+  "cita": "art. 13.1 RGCond",
+  "seccion": "14. Autorizaciones para conducir: permisos y licencias (arts. 61 y 62 LTSV; RGCond)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-065",
+  "pregunta": "Licencia para vehículos de movilidad reducida: edad.",
+  "respuesta": "14 años (sin pasajeros hasta los 16).",
+  "cita": "art. 6.1.a RGCond",
+  "seccion": "14. Autorizaciones para conducir: permisos y licencias (arts. 61 y 62 LTSV; RGCond)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-066",
+  "pregunta": "Puntos iniciales de un conductor novel.",
+  "respuesta": "8 puntos (antigüedad de 3 años o menos).",
+  "cita": "art. 63.2 LTSV",
+  "seccion": "15. El permiso por puntos (arts. 63 a 65 y 71 LTSV; anexos II y IV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-067",
+  "pregunta": "Máximo de puntos acumulables.",
+  "respuesta": "15.",
+  "cita": "art. 63.4 LTSV",
+  "seccion": "15. El permiso por puntos (arts. 63 a 65 y 71 LTSV; anexos II y IV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-068",
+  "pregunta": "Máximo de puntos perdidos en un día.",
+  "respuesta": "8, salvo muy graves del art. 77 a), c), d), e), f), g), h) e i).",
+  "cita": "art. 64.4 LTSV",
+  "seccion": "15. El permiso por puntos (arts. 63 a 65 y 71 LTSV; anexos II y IV)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-069",
+  "pregunta": "Plazo para recuperar los 12 puntos.",
+  "respuesta": "2 años sin sanciones firmes con pérdida de puntos.",
+  "cita": "art. 65.1 LTSV",
+  "seccion": "15. El permiso por puntos (arts. 63 a 65 y 71 LTSV; anexos II y IV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-070",
+  "pregunta": "Curso de recuperación parcial.",
+  "respuesta": "Hasta 6 puntos, cada 2 años (profesionales, cada año), máximo 15 horas.",
+  "cita": "art. 65.4 LTSV",
+  "seccion": "15. El permiso por puntos (arts. 63 a 65 y 71 LTSV; anexos II y IV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-071",
+  "pregunta": "Plazo sin permiso tras perder todos los puntos.",
+  "respuesta": "6 meses (3 profesionales); 12 (6) si reincide en 3 años.",
+  "cita": "art. 71.1 LTSV",
+  "seccion": "15. El permiso por puntos (arts. 63 a 65 y 71 LTSV; anexos II y IV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-072",
+  "pregunta": "¿Qué remolques se matriculan?",
+  "respuesta": "Los de MMA superior a 750 kg.",
+  "cita": "art. 25.1 RGV",
+  "seccion": "16. Autorizaciones relativas a los vehículos (arts. 66 a 68 LTSV; RGV; RD 920/2017)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-073",
+  "pregunta": "Plazo del comprador para el cambio de titularidad.",
+  "respuesta": "30 días; si no, inmovilización.",
+  "cita": "art. 32.3 RGV",
+  "seccion": "16. Autorizaciones relativas a los vehículos (arts. 66 a 68 LTSV; RGV; RD 920/2017)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-074",
+  "pregunta": "Plazo del vendedor para notificar la venta.",
+  "respuesta": "10 días.",
+  "cita": "art. 32.1 RGV",
+  "seccion": "16. Autorizaciones relativas a los vehículos (arts. 66 a 68 LTSV; RGV; RD 920/2017)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-075",
+  "pregunta": "ITV de un turismo.",
+  "respuesta": "Exento 4 años, bienal hasta 10, anual después.",
+  "cita": "art. 6 RD 920/2017",
+  "seccion": "16. Autorizaciones relativas a los vehículos (arts. 66 a 68 LTSV; RGV; RD 920/2017)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-076",
+  "pregunta": "ITV desfavorable: ¿puede circular?",
+  "respuesta": "Solo al taller y volver a la ITV en 2 meses.",
+  "cita": "art. 11.2 RD 920/2017",
+  "seccion": "16. Autorizaciones relativas a los vehículos (arts. 66 a 68 LTSV; RGV; RD 920/2017)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-077",
+  "pregunta": "Multa por circular sin seguro.",
+  "respuesta": "De 601 a 3.005 €, más depósito o precinto de 1 mes.",
+  "cita": "art. 3 RDL 8/2004",
+  "seccion": "16. Autorizaciones relativas a los vehículos (arts. 66 a 68 LTSV; RGV; RD 920/2017)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-078",
+  "pregunta": "¿Quién autoriza un tren turístico en vías urbanas?",
+  "respuesta": "El Ayuntamiento, con informe vinculante del titular de la vía.",
+  "cita": "art. 28.6 RGV",
+  "seccion": "16. Autorizaciones relativas a los vehículos (arts. 66 a 68 LTSV; RGV; RD 920/2017)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-079",
+  "pregunta": "¿Cuándo se suspende cautelarmente una autorización?",
+  "respuesta": "Si su mantenimiento entraña grave peligro para la seguridad del tráfico.",
+  "cita": "art. 72 LTSV",
+  "seccion": "17. Nulidad, lesividad y pérdida de vigencia de las autorizaciones (arts. 69 a 73 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-080",
+  "pregunta": "Conducir sin haber obtenido nunca permiso.",
+  "respuesta": "Muy grave, 500 € (y delito art. 384 CP).",
+  "cita": "art. 77.k y 80.1 LTSV",
+  "seccion": "18. Infracciones (arts. 74 a 79 LTSV)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-081",
+  "pregunta": "Móvil sujeto con la mano: calificación y puntos.",
+  "respuesta": "Grave (200 €) y 6 puntos.",
+  "cita": "art. 76.g y anexo II LTSV",
+  "seccion": "18. Infracciones (arts. 74 a 79 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-082",
+  "pregunta": "No identificar verazmente al conductor.",
+  "respuesta": "Muy grave; multa doble (leve) o triple (grave o muy grave).",
+  "cita": "arts. 77.j y 80.2.b LTSV",
+  "seccion": "18. Infracciones (arts. 74 a 79 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-083",
+  "pregunta": "Ocupación excesiva que es grave.",
+  "respuesta": "Un 50 % más de plazas, sin contar la del conductor.",
+  "cita": "art. 76.u LTSV",
+  "seccion": "18. Infracciones (arts. 74 a 79 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-084",
+  "pregunta": "Multas tipo de leve, grave y muy grave.",
+  "respuesta": "Hasta 100 €, 200 € y 500 €.",
+  "cita": "art. 80.1 LTSV",
+  "seccion": "19. Sanciones y cuantías (arts. 80 y 81 y anexo IV LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-085",
+  "pregunta": "Multa por alcohol de más del doble de la tasa.",
+  "respuesta": "1.000 €.",
+  "cita": "art. 80.2.a LTSV",
+  "seccion": "19. Sanciones y cuantías (arts. 80 y 81 y anexo IV LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-086",
+  "pregunta": "Multa por inhibidor de radar.",
+  "respuesta": "6.000 €.",
+  "cita": "art. 80.2.c LTSV",
+  "seccion": "19. Sanciones y cuantías (arts. 80 y 81 y anexo IV LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-087",
+  "pregunta": "Incremento máximo por graduación.",
+  "respuesta": "30 %.",
+  "cita": "art. 81 LTSV",
+  "seccion": "19. Sanciones y cuantías (arts. 80 y 81 y anexo IV LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-088",
+  "pregunta": "78 km/h en vía de 30.",
+  "respuesta": "Grave, 500 € y 6 puntos.",
+  "cita": "anexo IV LTSV",
+  "seccion": "19. Sanciones y cuantías (arts. 80 y 81 y anexo IV LTSV)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-089",
+  "pregunta": "¿Quién responde de la multa de un menor?",
+  "respuesta": "Solidariamente padres, tutores, acogedores y guardadores, por este orden.",
+  "cita": "art. 82.b LTSV",
+  "seccion": "20. Responsables (art. 82 LTSV) y responsable subsidiario (art. 111)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-090",
+  "pregunta": "¿Quién decide la inmovilización del art. 104?",
+  "respuesta": "Los agentes de la autoridad.",
+  "cita": "art. 104.1 LTSV",
+  "seccion": "21. Medidas provisionales y cautelares (arts. 103 a 107 LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-091",
+  "pregunta": "¿Se inmoviliza la bici de un ciclista sin casco?",
+  "respuesta": "No, la inmovilización por casco no se aplica a ciclistas.",
+  "cita": "art. 104.1.c LTSV",
+  "seccion": "21. Medidas provisionales y cautelares (arts. 103 a 107 LTSV)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-092",
+  "pregunta": "Plazo para comunicar la retirada de un vehículo.",
+  "respuesta": "24 horas.",
+  "cita": "art. 105.3 LTSV",
+  "seccion": "21. Medidas provisionales y cautelares (arts. 103 a 107 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-093",
+  "pregunta": "Retirada en zona ORA.",
+  "respuesta": "Sin distintivo o rebasando el triple del tiempo abonado.",
+  "cita": "art. 105.1.g LTSV",
+  "seccion": "21. Medidas provisionales y cautelares (arts. 103 a 107 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-094",
+  "pregunta": "Tratamiento residual de un abandonado en la calle.",
+  "respuesta": "Más de 1 mes en el mismo lugar con desperfectos o sin placas.",
+  "cita": "art. 106.1.b LTSV",
+  "seccion": "21. Medidas provisionales y cautelares (arts. 103 a 107 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-095",
+  "pregunta": "Plazo para pagar con reducción o alegar.",
+  "respuesta": "20 días naturales.",
+  "cita": "art. 93.1 LTSV",
+  "seccion": "22. Procedimiento sancionador (arts. 83 a 96 LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-096",
+  "pregunta": "Reducción por pronto pago.",
+  "respuesta": "50 %.",
+  "cita": "art. 94.a LTSV",
+  "seccion": "22. Procedimiento sancionador (arts. 83 a 96 LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-097",
+  "pregunta": "¿Quién sanciona en vía urbana?",
+  "respuesta": "El Alcalde, salvo infracciones del título IV.",
+  "cita": "art. 84.4 LTSV",
+  "seccion": "22. Procedimiento sancionador (arts. 83 a 96 LTSV)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TRAF-098",
+  "pregunta": "Valor de la denuncia del agente.",
+  "respuesta": "Valor probatorio, salvo prueba en contrario.",
+  "cita": "art. 88 LTSV",
+  "seccion": "22. Procedimiento sancionador (arts. 83 a 96 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-099",
+  "pregunta": "DEV sin abrir: ¿cuándo se entiende rechazada?",
+  "respuesta": "A los 10 días naturales.",
+  "cita": "art. 90.2 LTSV",
+  "seccion": "22. Procedimiento sancionador (arts. 83 a 96 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-100",
+  "pregunta": "Plazo del recurso de reposición.",
+  "respuesta": "1 mes, potestativo.",
+  "cita": "art. 96.2 LTSV",
+  "seccion": "22. Procedimiento sancionador (arts. 83 a 96 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-101",
+  "pregunta": "Prescripción de infracciones leves y graves.",
+  "respuesta": "3 meses y 6 meses.",
+  "cita": "art. 112.1 LTSV",
+  "seccion": "23. Ejecución, prescripción, caducidad y cancelación (arts. 108 a 113 LTSV)",
+  "nivel": "basico"
+ },
+ {
+  "id": "TRAF-102",
+  "pregunta": "Caducidad del procedimiento sancionador.",
+  "respuesta": "1 año.",
+  "cita": "art. 112.3 LTSV",
+  "seccion": "23. Ejecución, prescripción, caducidad y cancelación (arts. 108 a 113 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-103",
+  "pregunta": "Prescripción de la multa.",
+  "respuesta": "4 años desde la firmeza.",
+  "cita": "art. 112.4 LTSV",
+  "seccion": "23. Ejecución, prescripción, caducidad y cancelación (arts. 108 a 113 LTSV)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-104",
+  "pregunta": "Exceso de velocidad delictivo en vía urbana.",
+  "respuesta": "Más de 60 km/h por encima del límite.",
+  "cita": "art. 379.1 CP",
+  "seccion": "24. Cuándo la infracción de tráfico es delito (Código Penal, arts. 379 a 385 ter)",
+  "nivel": "clave"
+ },
+ {
+  "id": "TRAF-105",
+  "pregunta": "Tasa penal objetiva en aire.",
+  "respuesta": "Más de 0,60 mg/l.",
+  "cita": "art. 379.2 CP",
+  "seccion": "24. Cuándo la infracción de tráfico es delito (Código Penal, arts. 379 a 385 ter)",
+  "nivel": "clave"
+ }
+]

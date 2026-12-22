@@ -1,0 +1,549 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor a Policía Local"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Seguridad ciudadana I: principios, DNI, identificación y registros",
+   "temas": {
+    "pl-ayto": [
+     35
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy empezamos el tema 35: la Ley Orgánica 4/2015, de protección de la seguridad ciudadana. Es la ley que vas a usar en cada turno de patrulla."
+    },
+    {
+     "p": "B",
+     "t": "La famosa ley mordaza, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Así la llaman en la calle. En el examen di siempre su nombre completo: Ley Orgánica 4/2015, de 30 de marzo, de protección de la seguridad ciudadana. Entró en vigor el uno de julio de 2015."
+    },
+    {
+     "p": "B",
+     "t": "Y sustituyó a la ley Corcuera, la de 1992."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Derogó la Ley Orgánica 1/1992. Primera idea: para qué sirve. La ley dice que la seguridad ciudadana es un requisito indispensable para ejercer los derechos fundamentales. Es un bien jurídico colectivo y protegerla es función del Estado."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los principios? Me suena legalidad y proporcionalidad."
+    },
+    {
+     "p": "A",
+     "t": "Son siete. Legalidad, igualdad de trato y no discriminación, oportunidad, proporcionalidad, eficacia, eficiencia y responsabilidad. Y todo sometido a control administrativo y judicial. Además, a vosotros os aplica el artículo 5 de la Ley de Fuerzas y Cuerpos de Seguridad."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y cuándo puedo intervenir? ¿Basta con que alguien me parezca sospechoso?"
+    },
+    {
+     "p": "A",
+     "t": "No. El artículo 4.3 exige una amenaza concreta o un comportamiento objetivamente peligroso que pueda causar un perjuicio real. Una mala pinta no es suficiente."
+    },
+    {
+     "p": "B",
+     "t": "Entendido. ¿Quiénes son las autoridades?"
+    },
+    {
+     "p": "A",
+     "t": "En el Estado: el Ministro del Interior, el Secretario de Estado de Seguridad, los Delegados del Gobierno y los Subdelegados en las provincias. En Salamanca, el Subdelegado. Los alcaldes ejercen lo que les dan la Ley de Fuerzas y Cuerpos y la legislación local."
+    },
+    {
+     "p": "B",
+     "t": "Y supongo que toda la ley es orgánica, por algo se llama así."
+    },
+    {
+     "p": "A",
+     "t": "Error típico. No toda. El capítulo primero es orgánico, menos el artículo 5, el de las autoridades. Es orgánico todo el capítulo tercero, el de las actuaciones policiales. Y del régimen sancionador, solo algunos números sueltos."
+    },
+    {
+     "p": "B",
+     "t": "Ah, pues eso lo apunto. Pasamos al DNI."
+    },
+    {
+     "p": "A",
+     "t": "El DNI es obligatorio desde los catorce años. Es el único documento que por sí solo acredita la identidad. Es personal e intransferible y nadie puede quitártelo, ni un rato, salvo para cambiarlo por otro."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el extranjero que no lleva el pasaporte encima?"
+    },
+    {
+     "p": "A",
+     "t": "Tiene el derecho y la obligación de llevar su documentación. Pero puede demostrar su identidad por cualquier otro medio. Y no se le puede privar de su documentación de origen salvo en una investigación judicial penal."
+    },
+    {
+     "p": "B",
+     "t": "Ahora lo importante: identificar a la gente."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 16, el más preguntado. Puedes pedir la identificación en dos casos. Uno: hay indicios de que ha participado en una infracción. Dos: es razonablemente necesario para prevenir un delito. Siempre sin discriminar a nadie por su origen, su religión, su sexo o cualquier otra circunstancia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si no lleva nada y no quiere decir quién es?"
+    },
+    {
+     "p": "A",
+     "t": "Primero intentas identificarle por cualquier medio, también por teléfono o por vía telemática. Si no es posible, o se niega, le requieres para que te acompañe a las dependencias más cercanas. Solo para identificarle. Y por el tiempo estrictamente necesario."
+    },
+    {
+     "p": "B",
+     "t": "Que como mucho son veinticuatro horas, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "No, Marcos. Seis horas. Nunca más de seis horas. Veinticuatro o setenta y dos son plazos de la detención, y esto no es una detención. Por eso no le lees los derechos del artículo 520."
+    },
+    {
+     "p": "B",
+     "t": "Seis horas. ¿Y qué papeles hay que hacer?"
+    },
+    {
+     "p": "A",
+     "t": "En comisaría hay un libro-registro solo con asuntos de seguridad ciudadana. Se apunta el motivo, las circunstancias y la duración. Esos datos solo se dan al juez y al fiscal. Cada mes se manda al fiscal un extracto. Y los asientos se cancelan de oficio a los tres años."
+    },
+    {
+     "p": "B",
+     "t": "Tres años de oficio. Eso salió en 2025."
+    },
+    {
+     "p": "A",
+     "t": "Salió tal cual. Y no olvides el volante: cuando la persona se va, le das un papel con el tiempo que ha estado, la causa y la identidad de los agentes."
+    },
+    {
+     "p": "B",
+     "t": "Ahora los cacheos."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 20, registro corporal externo y superficial. Hace falta que haya indicios racionales de que vas a encontrar algo. Lo hace un agente del mismo sexo. Y si hay que dejar a la vista partes del cuerpo normalmente tapadas, en un sitio reservado, fuera de la vista de terceros, y lo dejas por escrito."
+    },
+    {
+     "p": "B",
+     "t": "¿Siempre del mismo sexo?"
+    },
+    {
+     "p": "A",
+     "t": "Salvo urgencia por riesgo grave e inminente para los agentes. Si crees que lleva un cuchillo y va a sacarlo, no esperas a una compañera. Y el registro se puede hacer contra su voluntad, con la fuerza indispensable y proporcionada."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si encuentro droga?"
+    },
+    {
+     "p": "A",
+     "t": "Acta de aprehensión, que firma el interesado. Si no quiere firmar, se hace constar. Ese acta tiene presunción de veracidad salvo prueba en contrario. Y ojo: estas diligencias no tienen las formalidades de una detención."
+    },
+    {
+     "p": "B",
+     "t": "Me queda lo de entrar en un domicilio."
+    },
+    {
+     "p": "A",
+     "t": "Solo en los casos que permite la Constitución. Pero la ley añade uno muy práctico: evitar daños inminentes y graves a personas o cosas, en catástrofe, calamidad o ruina inminente. Un incendio, una fuga de gas. Después mandas el acta al juzgado sin dilación."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las manifestaciones?"
+    },
+    {
+     "p": "A",
+     "t": "Se protegen. Se pueden disolver en los casos del artículo 5 de la Ley de reunión: si son ilícitas penalmente, si hay alteración del orden con peligro, o si van con uniformes paramilitares. Las medidas son graduales, la disolución es el último recurso y hay que avisar antes."
+    },
+    {
+     "p": "B",
+     "t": "¿Siempre hay que avisar?"
+    },
+    {
+     "p": "A",
+     "t": "Salvo que haya armas, explosivos u objetos contundentes o peligrosos. Entonces se puede disolver sin aviso previo."
+    },
+    {
+     "p": "B",
+     "t": "Perfecto. Y lo de cerrar un bar por una amenaza de bomba, ¿también va aquí?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 21, medidas de seguridad extraordinarias: cierre o desalojo de locales, prohibir el paso, evacuar. En una emergencia, y si la urgencia lo exige, los propios agentes pueden adoptarlas, incluso con órdenes verbales."
+    },
+    {
+     "p": "B",
+     "t": "Muy bien. ¿Tres ideas para llevarme?"
+    },
+    {
+     "p": "A",
+     "t": "Una: la identificación en comisaría es solo para identificar y nunca pasa de seis horas, con volante a la salida. Dos: el libro-registro se cancela de oficio a los tres años y se informa al fiscal cada mes. Tres: el registro corporal lo hace un agente del mismo sexo, salvo urgencia, y la disolución de manifestaciones necesita aviso previo, salvo que haya armas u objetos peligrosos."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Seguridad ciudadana II: infracciones, multas y procedimiento",
+   "temas": {
+    "pl-ayto": [
+     35
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Segundo episodio del tema 35: el régimen sancionador de la ley de seguridad ciudadana. Aquí el tribunal pregunta cifras y casos de calle."
+    },
+    {
+     "p": "B",
+     "t": "Lo que más me cuesta: qué es grave y qué es leve."
+    },
+    {
+     "p": "A",
+     "t": "Vamos con casos. Paras a un chico, le pides el DNI y se niega a identificarse. ¿Qué es?"
+    },
+    {
+     "p": "B",
+     "t": "Leve, porque no ha hecho nada más."
+    },
+    {
+     "p": "A",
+     "t": "No. La negativa a identificarse es grave, artículo 36.6. En el mismo número van la desobediencia y la resistencia a los agentes cuando no son delito, y dar datos falsos al identificarse."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si me insulta?"
+    },
+    {
+     "p": "A",
+     "t": "Las faltas de respeto y consideración a un agente, si no son delito, son leves: artículo 37.4. Fíjate en el contraste: desobedecer es grave, faltar al respeto es leve."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuándo la desobediencia pasa a ser delito?"
+    },
+    {
+     "p": "A",
+     "t": "Cuando es grave: artículo 556.1 del Código Penal, prisión de tres meses a un año o multa de seis a dieciocho meses. Y si la falta de respeto es a la autoridad, no al agente, es delito leve del 556.2."
+    },
+    {
+     "p": "B",
+     "t": "Otro caso: un grupo fumando porros en un banco del parque de los Jesuitas."
+    },
+    {
+     "p": "A",
+     "t": "Consumo o tenencia de drogas en la vía pública: grave, artículo 36.16, aunque no sean para vender. Y también es grave tirar allí las jeringuillas o los útiles."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si están bebiendo litronas?"
+    },
+    {
+     "p": "A",
+     "t": "Aquí está la trampa. El alcohol en la calle solo es infracción de esta ley cuando perturba gravemente la tranquilidad ciudadana. Y entonces es leve, artículo 37.17. Si no molestan, mira la ordenanza municipal."
+    },
+    {
+     "p": "B",
+     "t": "Drogas grave, alcohol leve y solo si perturba. Vale."
+    },
+    {
+     "p": "A",
+     "t": "Más casos. Alguien apunta con un láser a un helicóptero o a un conductor de autobús."
+    },
+    {
+     "p": "B",
+     "t": "Grave."
+    },
+    {
+     "p": "A",
+     "t": "Muy grave: artículo 35.4. Si apunta a los agentes para molestarlos, es leve, 37.6. Y las muy graves son solo cuatro: protestas o intrusiones en infraestructuras de servicios básicos con riesgo para la vida, armas y explosivos con perjuicios muy graves, espectáculos que desobedecen una prohibición, y el láser a pilotos o conductores."
+    },
+    {
+     "p": "B",
+     "t": "¿Las pintadas?"
+    },
+    {
+     "p": "A",
+     "t": "Daños o deslucimiento de bienes en la vía pública sin ser delito: leve, 37.13. También es leve quitar el cordón policial, escalar un monumento con riesgo, la venta ambulante no autorizada o dejar suelto un perro peligroso."
+    },
+    {
+     "p": "B",
+     "t": "Y portar una navaja automática."
+    },
+    {
+     "p": "A",
+     "t": "Portar, exhibir o usar armas prohibidas: grave, 36.10. Pero si exhibe un objeto peligroso, por ejemplo una botella rota, para intimidar, sin llegar a delito, es leve, 37.2."
+    },
+    {
+     "p": "B",
+     "t": "Ahora las cifras, que es lo que me baila."
+    },
+    {
+     "p": "A",
+     "t": "Leves, de cien a seiscientos euros. Graves, de seiscientos uno a treinta mil. Muy graves, de treinta mil uno a seiscientos mil."
+    },
+    {
+     "p": "B",
+     "t": "Cien, seiscientos, treinta mil, seiscientos mil."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. En graves y muy graves la multa se divide en tres grados iguales. Cometer la infracción supone el grado mínimo. Se sube al medio si hay reincidencia en dos años, violencia o intimidación, cara tapada o se utiliza a menores o personas vulnerables."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la prescripción?"
+    },
+    {
+     "p": "A",
+     "t": "Dos tablas. Las infracciones prescriben a los seis meses las leves, al año las graves y a los dos años las muy graves. Las sanciones, una vez firmes, al año, a los dos y a los tres años."
+    },
+    {
+     "p": "B",
+     "t": "Entonces una infracción leve prescribe al año."
+    },
+    {
+     "p": "A",
+     "t": "No mezcles. La infracción leve prescribe a los seis meses. Lo que prescribe al año es la sanción leve ya impuesta. Y el Registro Central de Infracciones cancela los asientos a uno, dos y tres años, igual que las sanciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Para qué sirve ese registro?"
+    },
+    {
+     "p": "A",
+     "t": "Solo para apreciar la reincidencia. Está en el Ministerio del Interior."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién pone las multas?"
+    },
+    {
+     "p": "A",
+     "t": "Las muy graves en grado máximo, el Ministro del Interior. En grado medio y mínimo, el Secretario de Estado de Seguridad. Las graves y leves, los Delegados del Gobierno. Y los alcaldes, cuando la infracción es en espacios públicos municipales o afecta a bienes locales y tienen competencia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y mi denuncia vale como prueba?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 52. Si presenciaste los hechos, tu denuncia, acta o atestado es base suficiente para resolver. Si el denunciado lo niega, tienes que ratificarte. Y siempre salvo prueba en contrario."
+    },
+    {
+     "p": "B",
+     "t": "¿Hay pronto pago, como en tráfico?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, artículo 54. Notificada la incoación de una grave o leve, hay quince días. Si paga, rebaja del cincuenta por ciento, renuncia a alegar y el procedimiento termina ese día. Solo cabe recurso contencioso. Y no se aplica a las muy graves."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si los hechos también son delito?"
+    },
+    {
+     "p": "A",
+     "t": "Manda la vía penal. Se pasa el tanto de culpa al juez o al fiscal y la Administración espera. Nadie puede ser castigado dos veces por el mismo hecho, con el mismo sujeto y el mismo fundamento. Y la Administración queda vinculada por los hechos probados del juez."
+    },
+    {
+     "p": "B",
+     "t": "Último: ¿puedo quedarme el objeto con el que se cometió la infracción?"
+    },
+    {
+     "p": "A",
+     "t": "Puedes aprehenderlo cautelarmente: artículo 47. El instrumento, el dinero, los productos. Se custodian mientras dura el procedimiento. Y el procedimiento caduca al año si no se notifica la resolución."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el que fuma porros es un menor de dieciséis años?"
+    },
+    {
+     "p": "A",
+     "t": "Si tiene catorce o más, responde. Pero la ley permite suspender la multa si, con sus padres, pide someterse a tratamiento, rehabilitación o actividades de reeducación. Si lo abandona, se ejecuta la multa. Por debajo de catorce años está exento y se avisa al fiscal."
+    },
+    {
+     "p": "B",
+     "t": "¿Tres ideas?"
+    },
+    {
+     "p": "A",
+     "t": "Una: desobedecer o negarse a identificarse es grave; faltar al respeto es leve. Dos: drogas en la vía pública, grave; alcohol, solo si perturba gravemente y es leve. Tres: multas de cien a seiscientos, de seiscientos uno a treinta mil y de treinta mil uno a seiscientos mil, con pronto pago del cincuenta por ciento en quince días, salvo en las muy graves."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "El Reglamento de Armas: categorías, prohibidas, licencias y guías",
+   "temas": {
+    "pl-ayto": [
+     37
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema 37: el Reglamento de Armas. El programa pide cuatro cosas: tipos de armas, armas prohibidas, tipos de licencias y guías. Y hay novedad de este mes de diciembre."
+    },
+    {
+     "p": "B",
+     "t": "Primero, ¿qué reglamento está en vigor? He oído que hay uno nuevo."
+    },
+    {
+     "p": "A",
+     "t": "Lo he comprobado hoy en el BOE: sigue vigente el Reglamento aprobado por el Real Decreto 137 de 1993. No hay uno nuevo. Lo han reformado varias veces. La grande fue el Real Decreto 726 de 2020. Y la última, el Real Decreto 1099 de 2026, publicado el 18 de diciembre, en vigor el 19."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué cambia esa última reforma?"
+    },
+    {
+     "p": "A",
+     "t": "Lo que te interesa: el artículo 146. Ahora dice que es ilícito llevar armas en establecimientos públicos y lugares de reunión o recreo, y siempre para quien haya sido condenado o sancionado por la ley de seguridad ciudadana en materia de armas. Y permite poner carteles de advertencia en esos locales."
+    },
+    {
+     "p": "B",
+     "t": "Apuntado. ¿Este reglamento se aplica a mi pistola de servicio?"
+    },
+    {
+     "p": "A",
+     "t": "No. Las armas de las Fuerzas Armadas, de las Fuerzas y Cuerpos de Seguridad y del CNI están excluidas. Sí se aplica a tus armas particulares."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con las categorías."
+    },
+    {
+     "p": "A",
+     "t": "Son nueve. Primera, armas cortas: pistolas y revólveres. Segunda, armas largas rayadas de caza mayor y las de vigilancia. Tercera, escopetas, los rifles del 22 deportivos y el aire comprimido de más de 24,2 julios. Cuarta, carabinas y pistolas de aire comprimido. Quinta, armas blancas no prohibidas."
+    },
+    {
+     "p": "B",
+     "t": "Sexta, las antiguas."
+    },
+    {
+     "p": "A",
+     "t": "Sexta, antiguas e históricas, anteriores a 1890, y las de avancarga. Séptima, un cajón de sastre: ballestas, arcos, fusiles de pesca submarina, armas Flobert, lanzacabos, anestésicas, y armas de alarma y señales. Octava, armas acústicas y de salvas. Novena, armas inutilizadas."
+    },
+    {
+     "p": "B",
+     "t": "Y un arma corta es la que mide menos de 30 centímetros."
+    },
+    {
+     "p": "A",
+     "t": "Casi. Es la que tiene cañón de no más de 30 centímetros o longitud total de no más de 60. Y una automática, que dispara ráfagas, es siempre arma de guerra."
+    },
+    {
+     "p": "B",
+     "t": "Ahora las prohibidas, que es lo que cayó."
+    },
+    {
+     "p": "A",
+     "t": "Hay dos listas. Artículo 4, prohibición total: armas camufladas en bastones u otros objetos, pistolas con culatín, bastones-estoque, puñales, navajas automáticas, puños americanos, munchacos, estrellas de lanzar, tiragomas perfeccionados."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es exactamente un puñal?"
+    },
+    {
+     "p": "A",
+     "t": "Arma blanca de hoja menor de once centímetros, de dos filos y puntiaguda. Las tres cosas."
+    },
+    {
+     "p": "B",
+     "t": "Y la navaja normal de más de once centímetros también es del artículo 4."
+    },
+    {
+     "p": "A",
+     "t": "No, es del artículo 5.3. Prohibida, salvo que la tengas solo en casa como adorno o colección. La navaja no automática de once centímetros o menos es de quinta categoría y está permitida. Eso fue justo la respuesta correcta en el examen de 2025."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la segunda lista?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 5.1: prohibidas salvo para funcionarios especialmente habilitados. Sprays de defensa, salvo los aprobados por Sanidad, defensas eléctricas, defensas extensibles, tonfas, silenciadores, munición dum-dum, perforante o explosiva, armas largas que se reducen a menos de 60 centímetros con culata plegable, y cargadores de más de veinte cartuchos en cortas o de más de diez en largas."
+    },
+    {
+     "p": "B",
+     "t": "Licencias. La A es la de los policías."
+    },
+    {
+     "p": "A",
+     "t": "Sí. A ti, como policía local en activo, tu carné profesional te vale como licencia A para tus armas particulares. Puedes tener un arma corta además de la de dotación. Y la guía de esa arma te la expide la Dirección General de la Guardia Civil, con las letras PL."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las demás?"
+    },
+    {
+     "p": "A",
+     "t": "B, armas cortas de particulares. La da la Dirección General de la Guardia Civil, es muy restrictiva: querer defenderse no basta. Cinco años y un solo arma. C, vigilantes de seguridad, y solo vale en servicio. D, rifles de caza mayor, hasta cinco armas. E, escopetas: hasta seis escopetas o seis rifles del 22, y doce en total. F, tiro deportivo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las carabinas de balines?"
+    },
+    {
+     "p": "A",
+     "t": "Cuarta categoría. No llevan licencia sino tarjeta de armas, y la concede el Alcalde. Vale solo en el término municipal. Tarjeta A, hasta seis armas, cinco años y a partir de catorce años cumplidos. Tarjeta B, ilimitada y permanente."
+    },
+    {
+     "p": "B",
+     "t": "Me falta lo de las guías."
+    },
+    {
+     "p": "A",
+     "t": "La guía de pertenencia es como el DNI del arma. Cada arma tiene la suya, y la acompaña siempre en el uso, el depósito y el transporte. Las armas con guía pasan revista cada cinco años."
+    },
+    {
+     "p": "B",
+     "t": "¿Cada año no?"
+    },
+    {
+     "p": "A",
+     "t": "Cada cinco, al renovar la licencia. Y si no pasas dos revistas seguidas, te anulan la guía. La guía de circulación es otra cosa: ampara traslados comerciales, por ejemplo de fábrica a armería. Tiene tres cuerpos en territorio nacional y cuatro en importación y exportación."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si fallece el dueño de una escopeta?"
+    },
+    {
+     "p": "A",
+     "t": "Los herederos la depositan en la Intervención de Armas en seis meses. Allí queda un año a su disposición."
+    },
+    {
+     "p": "B",
+     "t": "En la calle, ¿qué hago si veo a alguien con una navaja en un bar?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 146 prohíbe portar fuera de casa armas cortas y blancas, sobre todo puntiagudas, y considera ilícito llevar armas en establecimientos públicos. Puedes ocupar el arma, aunque tenga licencia. Levantas acta, denuncias y la depositas en la Intervención de Armas de la Guardia Civil."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si es un arma de fuego sin licencia?"
+    },
+    {
+     "p": "A",
+     "t": "Entonces piensa en el Código Penal. Tenencia de armas prohibidas, artículo 563, de uno a tres años. Tenencia de armas de fuego sin licencia, artículo 564: cortas, uno a dos años; largas, seis meses a un año."
+    },
+    {
+     "p": "B",
+     "t": "¿Tres ideas?"
+    },
+    {
+     "p": "A",
+     "t": "Una: el reglamento vigente es el de 1993, reformado en 2020 y en diciembre de 2026. Dos: navaja automática y puñal, prohibidos siempre; navaja no automática de más de once centímetros, solo en casa; tonfas y extensibles, solo funcionarios habilitados. Tres: tu carné es tu licencia A, la tarjeta de aire comprimido la da el Alcalde y la guía de pertenencia va siempre con el arma, con revista cada cinco años."
+    }
+   ]
+  }
+ ]
+}

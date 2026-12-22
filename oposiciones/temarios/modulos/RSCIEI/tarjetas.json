@@ -1,0 +1,242 @@
+[
+ {
+  "id": "RSCIEI-001",
+  "pregunta": "¿Qué reglamento industrial citan las bases de 2024?",
+  "respuesta": "El del RD 2267/2004",
+  "cita": "Bases, tema 16",
+  "seccion": "1. Qué norma se aplica",
+  "nivel": "basico"
+ },
+ {
+  "id": "RSCIEI-002",
+  "pregunta": "¿Qué norma lo derogó?",
+  "respuesta": "El RD 164/2025",
+  "cita": "RD 164/2025, disposición derogatoria",
+  "seccion": "1. Qué norma se aplica",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-003",
+  "pregunta": "¿Desde cuándo se aplica el reglamento nuevo?",
+  "respuesta": "10 de mayo de 2025",
+  "cita": "RD 164/2025",
+  "seccion": "1. Qué norma se aplica",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-004",
+  "pregunta": "¿Un taller de reparación de coches está incluido?",
+  "respuesta": "Sí",
+  "cita": "RSCIEI, art. 2",
+  "seccion": "2. A qué se aplica",
+  "nivel": "basico"
+ },
+ {
+  "id": "RSCIEI-005",
+  "pregunta": "¿Una granja está incluida?",
+  "respuesta": "No, las actividades agrarias y ganaderas quedan fuera",
+  "cita": "RSCIEI, art. 2",
+  "seccion": "2. A qué se aplica",
+  "nivel": "basico"
+ },
+ {
+  "id": "RSCIEI-006",
+  "pregunta": "¿Qué es un edificio de tipo A?",
+  "respuesta": "El que se comparte con otros establecimientos",
+  "cita": "RSCIEI, anexo I",
+  "seccion": "3. Tipos de edificio",
+  "nivel": "basico"
+ },
+ {
+  "id": "RSCIEI-007",
+  "pregunta": "¿Qué distancia separa el tipo B del tipo C?",
+  "respuesta": "3 metros",
+  "cita": "RSCIEI, anexo I",
+  "seccion": "3. Tipos de edificio",
+  "nivel": "trampa"
+ },
+ {
+  "id": "RSCIEI-008",
+  "pregunta": "¿Qué es una configuración de tipo D?",
+  "respuesta": "Un espacio abierto",
+  "cita": "RSCIEI, anexo I",
+  "seccion": "3. Tipos de edificio",
+  "nivel": "basico"
+ },
+ {
+  "id": "RSCIEI-009",
+  "pregunta": "¿Qué tipo desapareció con la norma nueva?",
+  "respuesta": "El tipo E",
+  "cita": "RD 2267/2004, anexo I",
+  "seccion": "3. Tipos de edificio",
+  "nivel": "trampa"
+ },
+ {
+  "id": "RSCIEI-010",
+  "pregunta": "¿Cuántos niveles de riesgo intrínseco hay?",
+  "respuesta": "Ocho",
+  "cita": "RSCIEI, anexo I",
+  "seccion": "4. El riesgo intrínseco",
+  "nivel": "basico"
+ },
+ {
+  "id": "RSCIEI-011",
+  "pregunta": "¿Qué niveles son de riesgo medio?",
+  "respuesta": "3, 4 y 5",
+  "cita": "RSCIEI, anexo I",
+  "seccion": "4. El riesgo intrínseco",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-012",
+  "pregunta": "¿Desde qué carga de fuego el riesgo es alto?",
+  "respuesta": "Más de 3.400 MJ/m²",
+  "cita": "RSCIEI, anexo I",
+  "seccion": "4. El riesgo intrínseco",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-013",
+  "pregunta": "¿Hasta qué carga de fuego el riesgo es bajo?",
+  "respuesta": "850 MJ/m²",
+  "cita": "RSCIEI, anexo I",
+  "seccion": "4. El riesgo intrínseco",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-014",
+  "pregunta": "¿Se permite industria en el segundo sótano?",
+  "respuesta": "No, con ningún riesgo",
+  "cita": "RSCIEI, anexo II",
+  "seccion": "5. Dónde no se permite",
+  "nivel": "trampa"
+ },
+ {
+  "id": "RSCIEI-015",
+  "pregunta": "Gálibo mínimo de los viales",
+  "respuesta": "4,5 metros",
+  "cita": "RSCIEI, anexo II",
+  "seccion": "6. Cómo llega el camión",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-016",
+  "pregunta": "Anchura mínima del vial en tramo recto",
+  "respuesta": "5 metros",
+  "cita": "RSCIEI, anexo II",
+  "seccion": "6. Cómo llega el camión",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-017",
+  "pregunta": "Anchura mínima del espacio de maniobra",
+  "respuesta": "6 metros",
+  "cita": "RSCIEI, anexo II",
+  "seccion": "6. Cómo llega el camión",
+  "nivel": "trampa"
+ },
+ {
+  "id": "RSCIEI-018",
+  "pregunta": "Pendiente máxima del espacio de maniobra",
+  "respuesta": "10 %",
+  "cita": "RSCIEI, anexo II",
+  "seccion": "6. Cómo llega el camión",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-019",
+  "pregunta": "Medidas mínimas de un hueco de fachada accesible",
+  "respuesta": "0,80 m de ancho y 1,20 m de alto (cayó en 2023)",
+  "cita": "RSCIEI, anexo II",
+  "seccion": "7. La fachada accesible",
+  "nivel": "trampa"
+ },
+ {
+  "id": "RSCIEI-020",
+  "pregunta": "Distancia máxima entre dos huecos seguidos",
+  "respuesta": "25 metros",
+  "cita": "RSCIEI, anexo II",
+  "seccion": "7. La fachada accesible",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-021",
+  "pregunta": "Altura máxima del alféizar",
+  "respuesta": "1,20 metros",
+  "cita": "RSCIEI, anexo II",
+  "seccion": "7. La fachada accesible",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-022",
+  "pregunta": "Recorrido máximo con una salida y riesgo alto",
+  "respuesta": "20 metros",
+  "cita": "RSCIEI, anexo II",
+  "seccion": "8. Evacuación",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-023",
+  "pregunta": "¿En qué sectores hacen falta extintores?",
+  "respuesta": "En todos",
+  "cita": "RSCIEI, anexo III",
+  "seccion": "9. Instalaciones obligatorias",
+  "nivel": "basico"
+ },
+ {
+  "id": "RSCIEI-024",
+  "pregunta": "¿Cuándo se pone columna seca según la norma nueva?",
+  "respuesta": "Con altura de evacuación de 15 metros o más",
+  "cita": "RSCIEI, anexo III",
+  "seccion": "9. Instalaciones obligatorias",
+  "nivel": "trampa"
+ },
+ {
+  "id": "RSCIEI-025",
+  "pregunta": "¿Cuándo se ponía columna seca según la norma antigua?",
+  "respuesta": "Riesgo medio o alto y 15 metros o más (cayó en 2023 y 2025)",
+  "cita": "RD 2267/2004, anexo III",
+  "seccion": "9. Instalaciones obligatorias",
+  "nivel": "trampa"
+ },
+ {
+  "id": "RSCIEI-026",
+  "pregunta": "¿Qué BIE lleva un sector de riesgo alto?",
+  "respuesta": "De 45 mm",
+  "cita": "RSCIEI, anexo III",
+  "seccion": "9. Instalaciones obligatorias",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-027",
+  "pregunta": "¿Cada cuánto es la inspección periódica?",
+  "respuesta": "Al menos cada 5 años",
+  "cita": "RSCIEI, art. 13",
+  "seccion": "10. Inspecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-028",
+  "pregunta": "¿Cada cuánto se inspeccionaba el riesgo alto con la norma antigua?",
+  "respuesta": "Cada 2 años",
+  "cita": "RD 2267/2004, art. 7",
+  "seccion": "10. Inspecciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "RSCIEI-029",
+  "pregunta": "¿Qué plazo hay para comunicar un incendio?",
+  "respuesta": "15 días hábiles",
+  "cita": "RSCIEI, art. 16",
+  "seccion": "11. Si hay un incendio",
+  "nivel": "clave"
+ },
+ {
+  "id": "RSCIEI-030",
+  "pregunta": "¿Desde qué daños materiales hay que comunicarlo?",
+  "respuesta": "Más de 30.000 euros",
+  "cita": "RSCIEI, art. 16",
+  "seccion": "11. Si hay un incendio",
+  "nivel": "clave"
+ }
+]

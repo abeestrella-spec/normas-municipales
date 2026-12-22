@@ -1,0 +1,218 @@
+[
+ {
+  "id": "MECA-N001",
+  "oficial": false,
+  "enunciado": "¿Qué parte de la biela se une al pistón mediante el bulón?",
+  "opciones": {
+   "a": "La cabeza",
+   "b": "El sombrerete",
+   "c": "El pie",
+   "d": "El cuerpo"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 10, ap. 3.1.2",
+  "explicacion": "La cabeza abraza la muñequilla del cigüeñal.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "MECA-N002",
+  "oficial": false,
+  "enunciado": "¿Qué elemento contiene el aceite de lubricación del motor?",
+  "opciones": {
+   "a": "El cárter",
+   "b": "La culata",
+   "c": "El colector de admisión",
+   "d": "La tapa de balancines"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 10, ap. 3.1.1",
+  "explicacion": "La tapa de balancines lleva el tapón de llenado.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "MECA-N003",
+  "oficial": false,
+  "enunciado": "En la inyección indirecta, el carburante se inyecta en:",
+  "opciones": {
+   "a": "El colector de admisión",
+   "b": "Una cámara secundaria",
+   "c": "La cámara de compresión, sobre el pistón",
+   "d": "El cárter"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 10, ap. 4.1.2",
+  "explicacion": "Desde ahí se expande hacia la cámara principal.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "MECA-N004",
+  "oficial": false,
+  "enunciado": "Dos baterías de 12 V y 150 Ah conectadas en serie proporcionan:",
+  "opciones": {
+   "a": "12 V y 300 Ah",
+   "b": "12 V y 150 Ah",
+   "c": "24 V y 300 Ah",
+   "d": "24 V y 150 Ah"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 10, ap. 7.1",
+  "explicacion": "En serie se suman los voltios y la capacidad no cambia.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "MECA-N005",
+  "oficial": false,
+  "enunciado": "Una batería de 12 voltios está formada por:",
+  "opciones": {
+   "a": "4 vasos",
+   "b": "6 vasos",
+   "c": "8 vasos",
+   "d": "12 vasos"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 10, ap. 7.1",
+  "explicacion": "Cada vaso da 2 voltios.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "MECA-N006",
+  "oficial": false,
+  "enunciado": "El puente rectificador del alternador proporciona:",
+  "opciones": {
+   "a": "Corriente continua",
+   "b": "Corriente alterna de mayor tensión",
+   "c": "Tensión estabilizada",
+   "d": "Energía mecánica"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 10, ap. 7.2.2",
+  "explicacion": "Estabilizar la tensión es función del regulador.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "MECA-N007",
+  "oficial": false,
+  "enunciado": "En una curva, el diferencial permite que:",
+  "opciones": {
+   "a": "Las dos ruedas motrices giren a la misma velocidad",
+   "b": "La rueda interior gire más deprisa",
+   "c": "Se desacople el motor de la transmisión",
+   "d": "La rueda exterior gire más deprisa"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 10, ap. 8.4",
+  "explicacion": "La exterior recorre más camino.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "MECA-N008",
+  "oficial": false,
+  "enunciado": "En la cubierta 295/80 R 22.5, la cifra 22.5 indica:",
+  "opciones": {
+   "a": "La anchura en centímetros",
+   "b": "La presión de inflado recomendada por el fabricante",
+   "c": "El diámetro interior en pulgadas",
+   "d": "El índice de carga"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 10, ap. 9.2",
+  "explicacion": "295 es la anchura en milímetros.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "MECA-N009",
+  "oficial": false,
+  "enunciado": "El sistema que evita que las ruedas patinen al acelerar es el:",
+  "opciones": {
+   "a": "ABS",
+   "b": "ASR",
+   "c": "BAS",
+   "d": "EBV"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 10, ap. 8.6",
+  "explicacion": "El ABS evita el bloqueo al frenar.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "MECA-N010",
+  "oficial": false,
+  "enunciado": "En un freno de tambor, el elemento que no gira y roza es:",
+  "opciones": {
+   "a": "La pastilla",
+   "b": "El disco",
+   "c": "La mordaza en forma de U",
+   "d": "La zapata"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 10, ap. 11.1",
+  "explicacion": "La pastilla es del freno de disco.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "MECA-N011",
+  "oficial": false,
+  "enunciado": "El amortiguador transforma la energía mecánica en:",
+  "opciones": {
+   "a": "Energía calorífica",
+   "b": "Energía eléctrica",
+   "c": "Energía química",
+   "d": "Presión de aire en el calderín"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 10, ap. 10.2",
+  "explicacion": "El calor pasa al fluido de su interior.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "MECA-N012",
+  "oficial": false,
+  "enunciado": "Las siglas M+S en un neumático indican:",
+  "opciones": {
+   "a": "Montaje sencillo",
+   "b": "Velocidad máxima de 130 km/h",
+   "c": "Uso en barro y nieve",
+   "d": "Flanco reforzado con alvéolos"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 10, ap. 9.2",
+  "explicacion": "Vienen de mud y snow. La M sola sí es una velocidad: 130 km/h.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": true
+ }
+]

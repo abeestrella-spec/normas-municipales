@@ -1,0 +1,242 @@
+[
+ {
+  "id": "GAS-001",
+  "pregunta": "¿Cuál es el componente principal del gas natural?",
+  "respuesta": "El metano, entre el 79 y el 97 %.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "1. Los tres gases que tienes que conocer",
+  "nivel": "basico"
+ },
+ {
+  "id": "GAS-002",
+  "pregunta": "Densidad del gas natural respecto al aire",
+  "respuesta": "0,62. Pesa menos y sube.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "1. Los tres gases que tienes que conocer",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-003",
+  "pregunta": "Densidad del propano respecto al aire",
+  "respuesta": "1,62. Pesa más y baja.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "1. Los tres gases que tienes que conocer",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GAS-004",
+  "pregunta": "Densidad del butano respecto al aire",
+  "respuesta": "2,03. Pesa más y baja.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "1. Los tres gases que tienes que conocer",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-005",
+  "pregunta": "Rango de inflamabilidad del gas natural",
+  "respuesta": "Del 5 al 15 %.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "1. Los tres gases que tienes que conocer",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-006",
+  "pregunta": "Rango de inflamabilidad del propano",
+  "respuesta": "Del 2,2 al 9,5 %.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "1. Los tres gases que tienes que conocer",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-007",
+  "pregunta": "Rango de inflamabilidad del butano",
+  "respuesta": "Del 1,8 al 8,5 %.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "1. Los tres gases que tienes que conocer",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-008",
+  "pregunta": "Presión de consumo del butano",
+  "respuesta": "28 mbar.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "1. Los tres gases que tienes que conocer",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GAS-009",
+  "pregunta": "Presiones de consumo del propano",
+  "respuesta": "37 y 50 mbar.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "1. Los tres gases que tienes que conocer",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-010",
+  "pregunta": "¿A qué temperatura hierve el propano? ¿Y el butano?",
+  "respuesta": "Propano, −42 °C. Butano, −0,5 °C.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "1. Los tres gases que tienes que conocer",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-011",
+  "pregunta": "¿El gas natural es tóxico?",
+  "respuesta": "No, pero puede asfixiar porque desplaza el oxígeno.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "2. Cómo se comportan",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GAS-012",
+  "pregunta": "Si huele a gas, ¿estamos seguro en rango de inflamabilidad?",
+  "respuesta": "No necesariamente. El olor viene de un odorizante.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "2. Cómo se comportan",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GAS-013",
+  "pregunta": "Una fuga de propano en un garaje, ¿dónde se acumula?",
+  "respuesta": "En las zonas bajas.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "2. Cómo se comportan",
+  "nivel": "basico"
+ },
+ {
+  "id": "GAS-014",
+  "pregunta": "¿Qué pasa si echas agua sobre GLP líquido derramado?",
+  "respuesta": "Se calienta y se evapora más.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "2. Cómo se comportan",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GAS-015",
+  "pregunta": "Diferencia entre gas y vapor",
+  "respuesta": "A 25 °C y 1 atmósfera, el gas es gaseoso. El vapor viene de un sólido o un líquido.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "2. Cómo se comportan",
+  "nivel": "basico"
+ },
+ {
+  "id": "GAS-016",
+  "pregunta": "¿De qué valor en adelante es muy alta presión?",
+  "respuesta": "Más de 16 bar. El material es acero.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "3. La red de gas natural",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-017",
+  "pregunta": "Material en alta presión por encima de 10 bar",
+  "respuesta": "Acero.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "3. La red de gas natural",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GAS-018",
+  "pregunta": "Material de la red de media presión",
+  "respuesta": "Polietileno.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "3. La red de gas natural",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-019",
+  "pregunta": "Red mallada",
+  "respuesta": "La que forma anillos: el gas llega por varios caminos.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "3. La red de gas natural",
+  "nivel": "basico"
+ },
+ {
+  "id": "GAS-020",
+  "pregunta": "¿Pueden los bomberos cerrar por su cuenta una válvula de la red?",
+  "respuesta": "No. Hace falta autorización de la compañía.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "4. Elementos donde NO actuamos solos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GAS-021",
+  "pregunta": "¿Qué es una ERM?",
+  "respuesta": "La estación de regulación y medida. Tiene dos líneas: servicio y reserva.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "4. Elementos donde NO actuamos solos",
+  "nivel": "basico"
+ },
+ {
+  "id": "GAS-022",
+  "pregunta": "¿Con qué se abre el armario de regulación?",
+  "respuesta": "Con llave de triángulo.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "5. Del edificio a la cocina",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-023",
+  "pregunta": "¿Con qué se cierra la llave en arqueta?",
+  "respuesta": "Con llave en T.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "5. Del edificio a la cocina",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-024",
+  "pregunta": "¿Qué elemento provoca muchas salidas por pequeñas fugas en las juntas?",
+  "respuesta": "El armario de regulación.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "5. Del edificio a la cocina",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GAS-025",
+  "pregunta": "¿Hasta qué peso es doméstica una botella de GLP?",
+  "respuesta": "Hasta 15 kg.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "6. Botellas de GLP",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-026",
+  "pregunta": "Botellas en serie, ¿cuántos reguladores?",
+  "respuesta": "Uno en cada botella. En paralelo hay uno común.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "6. Botellas de GLP",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GAS-027",
+  "pregunta": "Llenado máximo de un depósito fijo de GLP",
+  "respuesta": "El 85 %. El resto queda para la dilatación.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "7. Depósitos fijos de GLP",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-028",
+  "pregunta": "¿Qué indica la nube blanca que sale del tubo buzo?",
+  "respuesta": "Que se ha llegado al nivel del líquido.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "7. Depósitos fijos de GLP",
+  "nivel": "clave"
+ },
+ {
+  "id": "GAS-029",
+  "pregunta": "Regulador de acción directa con el diafragma roto",
+  "respuesta": "Queda abierto. El de acción indirecta queda cerrado.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "8. Vaporizador, regulador y llaves",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GAS-030",
+  "pregunta": "Diferencia entre estanca y hermética",
+  "respuesta": "Estanca: sin fuga al exterior. Hermética: no deja pasar gas cerrada.",
+  "cita": "Temario oficial 2026, tema 29",
+  "seccion": "8. Vaporizador, regulador y llaves",
+  "nivel": "trampa"
+ }
+]

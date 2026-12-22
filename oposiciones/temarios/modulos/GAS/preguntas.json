@@ -1,0 +1,218 @@
+[
+ {
+  "id": "GAS-N001",
+  "oficial": false,
+  "enunciado": "En una fuga de gas natural dentro de una vivienda, el gas tenderá a acumularse:",
+  "opciones": {
+   "a": "En las zonas altas",
+   "b": "En las zonas bajas, por ser más denso que el aire",
+   "c": "A media altura, por tener la densidad del aire",
+   "d": "Junto al suelo y los sumideros"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 29",
+  "explicacion": "Su densidad relativa es 0,62, así que sube.",
+  "temas": {
+   "cam-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "GAS-N002",
+  "oficial": false,
+  "enunciado": "¿Cuál es el rango de inflamabilidad del gas natural?",
+  "opciones": {
+   "a": "Del 1,8 al 8,5 %",
+   "b": "Del 2,2 al 9,5 %",
+   "c": "Del 5 al 15 %",
+   "d": "Del 12 al 25 %"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 29",
+  "explicacion": "1,8 a 8,5 es el butano y 2,2 a 9,5, el propano.",
+  "temas": {
+   "cam-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "GAS-N003",
+  "oficial": false,
+  "enunciado": "¿A qué gas corresponde una densidad relativa al aire de 2,03?",
+  "opciones": {
+   "a": "Propano",
+   "b": "Butano",
+   "c": "Gas natural",
+   "d": "Metano"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 29",
+  "explicacion": "El propano tiene 1,62 y el gas natural, 0,62.",
+  "temas": {
+   "cam-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "GAS-N004",
+  "oficial": false,
+  "enunciado": "Las presiones de consumo del propano son:",
+  "opciones": {
+   "a": "18 y 28 mbar",
+   "b": "20 y 28 mbar",
+   "c": "28 y 37 mbar",
+   "d": "37 y 50 mbar"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 29",
+  "explicacion": "28 mbar es la del butano.",
+  "temas": {
+   "cam-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "GAS-N005",
+  "oficial": false,
+  "enunciado": "Una red de distribución a 20 bar se considera de:",
+  "opciones": {
+   "a": "Muy alta presión",
+   "b": "Alta presión",
+   "c": "Media presión",
+   "d": "Baja presión"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 29",
+  "explicacion": "Muy alta presión empieza por encima de 16 bar.",
+  "temas": {
+   "cam-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "GAS-N006",
+  "oficial": false,
+  "enunciado": "Respecto a las válvulas de la red de distribución de gas natural, los bomberos:",
+  "opciones": {
+   "a": "Las cierran siempre al llegar, para aislar la zona afectada",
+   "b": "Las cierran solo si hay víctimas",
+   "c": "No las accionan sin autorización de la compañía",
+   "d": "Las accionan con la llave de triángulo"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 29",
+  "explicacion": "Cerrar una válvula de red puede afectar a muchos usuarios y causar otros riesgos.",
+  "temas": {
+   "cam-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "GAS-N007",
+  "oficial": false,
+  "enunciado": "La llave de acometida alojada en una arqueta se acciona con:",
+  "opciones": {
+   "a": "Llave de triángulo",
+   "b": "Llave en T",
+   "c": "Llave de volante",
+   "d": "Llave inglesa de seguridad"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 29",
+  "explicacion": "La de triángulo abre el armario de regulación.",
+  "temas": {
+   "cam-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "GAS-N008",
+  "oficial": false,
+  "enunciado": "¿Cuál es el grado máximo de llenado de un depósito fijo de GLP?",
+  "opciones": {
+   "a": "75 %",
+   "b": "80 %",
+   "c": "90 %",
+   "d": "85 %"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 29",
+  "explicacion": "El 15 % restante permite que el líquido se dilate.",
+  "temas": {
+   "cam-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "GAS-N009",
+  "oficial": false,
+  "enunciado": "En una instalación de botellas de GLP conectadas en paralelo:",
+  "opciones": {
+   "a": "Hay un regulador común",
+   "b": "Cada botella lleva su propio regulador incorporado",
+   "c": "No se necesita regulador",
+   "d": "Hay un regulador por cada dos botellas"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 29",
+  "explicacion": "Un regulador por botella es la conexión en serie.",
+  "temas": {
+   "cam-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "GAS-N010",
+  "oficial": false,
+  "enunciado": "Si se rompe el diafragma de un regulador de acción directa, el regulador queda:",
+  "opciones": {
+   "a": "Cerrado",
+   "b": "Bloqueado a mitad de recorrido",
+   "c": "Abierto",
+   "d": "En posición de venteo al exterior"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 29",
+  "explicacion": "El pilotado o de acción indirecta queda cerrado.",
+  "temas": {
+   "cam-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "GAS-N011",
+  "oficial": false,
+  "enunciado": "Sobre un derrame de GLP en fase líquida, aplicar agua directamente:",
+  "opciones": {
+   "a": "Enfría el líquido y frena la evaporación",
+   "b": "Aumenta la evaporación",
+   "c": "No tiene ningún efecto sobre el producto",
+   "d": "Hunde el GLP bajo el agua"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 29",
+  "explicacion": "El agua está más caliente que el GLP y le da calor. Además, el GLP flota.",
+  "temas": {
+   "cam-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "GAS-N012",
+  "oficial": false,
+  "enunciado": "Una llave de gas que no permite el paso cuando está cerrada es:",
+  "opciones": {
+   "a": "Estanca",
+   "b": "Selectiva",
+   "c": "Pilotada",
+   "d": "Hermética"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 29",
+  "explicacion": "Estanca se refiere a la ausencia de fugas al exterior.",
+  "temas": {
+   "cam-bombero": 29
+  },
+  "probable": true
+ }
+]

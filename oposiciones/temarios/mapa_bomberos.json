@@ -20,6 +20,10 @@
    "nombre": "Conductas autolíticas",
    "proyecto": 2
   },
+  "AUTON": {
+   "nombre": "Estado de las Autonomías",
+   "proyecto": 2
+  },
   "AUTOP": {
    "nombre": "Norma Básica de Autoprotección",
    "proyecto": 2
@@ -27,6 +31,10 @@
   "CAL": {
    "nombre": "Calidad, procesos y dirección por objetivos",
    "proyecto": 1
+  },
+  "CALOR": {
+   "nombre": "Calor, temperatura y clases de fuego",
+   "proyecto": 2
   },
   "CBCM": {
    "nombre": "Organización del Cuerpo de Bomberos de la Comunidad de Madrid",
@@ -54,6 +62,10 @@
   },
   "COND": {
    "nombre": "Conducción segura en emergencias",
+   "proyecto": 2
+  },
+  "CONFI": {
+   "nombre": "Espacios confinados y rescate vertical",
    "proyecto": 2
   },
   "CONS1": {
@@ -88,6 +100,14 @@
    "nombre": "Riesgo eléctrico",
    "proyecto": 2
   },
+  "EPIB": {
+   "nombre": "Equipos de protección para bomberos",
+   "proyecto": 2
+  },
+  "ESPUM": {
+   "nombre": "Espumas y otros agentes",
+   "proyecto": 2
+  },
   "FPMAD": {
    "nombre": "Función pública: TREBEP y Ley 1/1986 de la Comunidad de Madrid",
    "proyecto": 2
@@ -102,6 +122,10 @@
   },
   "GINFO": {
    "nombre": "Gestión de la guardia INFOMA",
+   "proyecto": 2
+  },
+  "GPSB": {
+   "nombre": "GPS y comunicaciones",
    "proyecto": 2
   },
   "HIDRA": {
@@ -140,8 +164,20 @@
    "nombre": "Mecánica básica",
    "proyecto": 2
   },
+  "MMPPB": {
+   "nombre": "Mercancías peligrosas: actuación y explosiones",
+   "proyecto": 2
+  },
   "MOTIV": {
    "nombre": "Dirección por objetivos y motivación",
+   "proyecto": 2
+  },
+  "NORMB": {
+   "nombre": "Norma Básica de Protección Civil",
+   "proyecto": 2
+  },
+  "PATOL": {
+   "nombre": "Daños en edificios y apeos",
    "proyecto": 2
   },
   "PATRI": {
@@ -208,6 +244,10 @@
    "nombre": "Seguridad Social",
    "proyecto": 1
   },
+  "SUA": {
+   "nombre": "Código Técnico: caídas e iluminación",
+   "proyecto": 2
+  },
   "SUIC": {
    "nombre": "Activación en tentativa de suicidio",
    "proyecto": 2
@@ -236,9 +276,17 @@
    "nombre": "Tipificación de servicios",
    "proyecto": 2
   },
+  "TRAUM": {
+   "nombre": "Heridas, quemaduras y traumatismos",
+   "proyecto": 2
+  },
   "TREBEP": {
    "nombre": "Empleo público: TREBEP, Función Pública CyL, incompatibilidades",
    "proyecto": 1
+  },
+  "URBAN": {
+   "nombre": "Incendios urbanos e investigación",
+   "proyecto": 2
   },
   "VARIAS": {
    "nombre": "Emergencias varias",
@@ -665,29 +713,34 @@
     "epigrafe": "La Constitución Española de 1.978: Antecedentes, estructura y contenido. Derechos y deberes fundamentales de los españoles. La organización territorial del Estado: el Estado de las Autonomías: su significado. El Estatuto de Autonomía de Castilla y León.",
     "modulos": [
      "CE",
+     "AUTON",
      "EACYL"
-    ]
+    ],
+    "titulo": "Constitución y Estatuto de Autonomía"
    },
    {
     "tema": 2,
     "epigrafe": "La Administración Local. Concepto. Entidades que comprende. Principios constitucionales del Régimen Local Español. Órganos de gobierno municipales. El Alcalde: elección y competencias. El Ayuntamiento Pleno: atribuciones. La Comisión de Gobierno: Composición y competencias. Otros órganos.",
     "modulos": [
      "LOCAL"
-    ]
+    ],
+    "titulo": "La Administración local"
    },
    {
     "tema": 3,
     "epigrafe": "El acto administrativo: concepto, elementos y clases. Términos y plazos. Requisitos. Eficacia. Nulidad y anulabilidad.",
     "modulos": [
      "LPAC"
-    ]
+    ],
+    "titulo": "El acto administrativo"
    },
    {
     "tema": 4,
     "epigrafe": "Fases del procedimiento administrativo común: iniciación, ordenación, instrucción, finalización y ejecución.",
     "modulos": [
      "LPAC"
-    ]
+    ],
+    "titulo": "El procedimiento administrativo"
    },
    {
     "tema": 5,
@@ -695,7 +748,8 @@
     "modulos": [
      "TREBEP",
      "LOCAL"
-    ]
+    ],
+    "titulo": "El personal de la Administración local"
    },
    {
     "tema": 6,
@@ -703,126 +757,148 @@
     "modulos": [
      "TREBEP",
      "SS"
-    ]
+    ],
+    "titulo": "Derechos, deberes y Seguridad Social de los funcionarios"
    },
    {
     "tema": 7,
     "epigrafe": "Ordenanza Fiscal nº12, reguladora de la Tasa por la prestación del Servicio de Extinción de Incendios del Ayto. de Salamanca.",
     "modulos": [
      "TASA"
-    ]
+    ],
+    "titulo": "Tasa del servicio de incendios"
    },
    {
     "tema": 8,
     "epigrafe": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales y su incidencia en los Servicios de Emergencias.",
     "modulos": [
      "LOPD"
-    ]
+    ],
+    "titulo": "Protección de datos"
    },
    {
     "tema": 9,
     "epigrafe": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.",
     "modulos": [
      "PRL"
-    ]
+    ],
+    "titulo": "Prevención de riesgos laborales"
    },
    {
     "tema": 10,
     "epigrafe": "Ley 17/2015, de 9 de Julio, del Sistema Nacional de Protección Civil. Real Decreto 524/2023, de 20 de junio, por el que se aprueba la Norma Básica de Protección Civil.",
     "modulos": [
-     "SNPC"
-    ]
+     "SNPC",
+     "NORMB"
+    ],
+    "titulo": "Sistema Nacional y Norma Básica de Protección Civil"
    },
    {
     "tema": 11,
     "epigrafe": "Real Decreto 393/2007, de 23 de marzo, por el que se aprueba la Norma Básica de Autoprotección de los centros, establecimientos y dependencias dedicados a actividades que puedan dar origen a situaciones de emergencia, y revisiones.",
     "modulos": [
      "AUTOP"
-    ]
+    ],
+    "titulo": "Autoprotección"
    },
    {
     "tema": 12,
     "epigrafe": "Ley 4/2007, de 28 de marzo, de Protección Ciudadana de Castilla y León.",
     "modulos": [
      "PCCYL"
-    ]
+    ],
+    "titulo": "Ley de Protección Ciudadana de Castilla y León"
    },
    {
     "tema": 13,
     "epigrafe": "Plan Territorial de Protección Civil de Castilla y León: PLANCAL. Planes de Protección Civil ante riesgos específicos: INUNcyl y MPcyl.",
     "modulos": [
      "PCCYL"
-    ]
+    ],
+    "titulo": "PLANCAL, INUNcyl y MPcyl"
    },
    {
     "tema": 14,
     "epigrafe": "Real Decreto 314/2006, de 17 de marzo, Código Técnico de la Edificación. «Documento (SI) de Seguridad en caso de Incendio». Anejo SI A «Terminología». «Documento (SUA) de Seguridad de Utilización y Accesibilidad» Sección SUA 1, Seguridad frente al riesgo de caídas y Sección SUA 4, Seguridad frente al riesgo causado por iluminación inadecuada.",
     "modulos": [
-     "CTESI"
-    ]
+     "CTESI",
+     "SUA"
+    ],
+    "titulo": "Código Técnico: incendios, caídas e iluminación"
    },
    {
     "tema": 15,
     "epigrafe": "Real Decreto 513/2017, de 22 de mayo, Reglamento de instalaciones de protección contra incendios. sistemas de abastecimiento de agua contra incendios, hidrantes, bocas de incendios, columnas secas, extintores, instalaciones de detección de incendios, sistemas de alarma de incendio, sistemas de extinción automática de incendios, ascensores de emergencia, luces de emergencia y señalización.",
     "modulos": [
      "RIPCI"
-    ]
+    ],
+    "titulo": "Instalaciones de protección contra incendios"
    },
    {
     "tema": 16,
     "epigrafe": "Real Decreto 2267/2004, de 3 de diciembre, Reglamento de Seguridad contra Incendios en los Establecimientos Industriales. Objeto y ámbito de aplicación. Condiciones y requisitos que deben satisfacer los establecimientos industriales en relación con su seguridad contra incendios.",
     "modulos": [
      "RSCIEI"
-    ]
+    ],
+    "titulo": "Incendios en establecimientos industriales: reglamento"
    },
    {
     "tema": 17,
     "epigrafe": "Vocabulario contra incendios según UNE-EN ISO 13943.",
     "modulos": [
      "VOCAB"
-    ]
+    ],
+    "titulo": "Vocabulario contra incendios"
    },
    {
     "tema": 18,
     "epigrafe": "El calor y la temperatura. La propagación del calor, formas. Los efectos del calor en sólidos, líquidos y gases. Conceptos generales. Características.",
     "modulos": [
-     "FUEGO"
-    ]
+     "CALOR"
+    ],
+    "titulo": "Calor y temperatura"
    },
    {
     "tema": 19,
     "epigrafe": "Teoría del fuego. Condiciones para que se produzca y se propague un fuego. Productos de la combustión. Condiciones de extinción. Clasificación de los fuegos según su naturaleza, la del combustible, velocidad de propagación, dimensiones, forma y lugar de desarrollo.",
     "modulos": [
-     "FUEGO"
-    ]
+     "FUEGO",
+     "CALOR"
+    ],
+    "titulo": "Teoría del fuego"
    },
    {
     "tema": 20,
     "epigrafe": "Hidráulica para bomberos. Concepto de fluido, densidad, caudal, presión estática y presión dinámica. Hidrostática. Hidrodinámica. Ecuación de continuidad. Ecuación de Bernoulli. Ecuación de descarga. Instalaciones hidráulicas de extinción con agua. Principios de funcionamiento de la lanza. Pérdidas de carga. Características de las bombas centrífugas. Curva característica de una bomba. Punto de funcionamiento de una instalación. Acoplamiento de bombas. Instalaciones y sus características. El agua. Características térmicas del agua. Procedimientos de actuación con agua.",
     "modulos": [
      "HIDRA"
-    ]
+    ],
+    "titulo": "Hidráulica"
    },
    {
     "tema": 21,
     "epigrafe": "Instalaciones de espuma. Instalaciones de extinción con espuma. Clases de espumógenos. Espumógeno, espumante y espuma. Proporcionadores o dosificadores de espuma. Características técnicas de los proporcionadores. Las lanzas de espuma. Instalaciones básicas de espumas. Cálculo de presiones. Cálculo del consumo de espumógeno. Tasas y tiempo de aplicación de espumas. Otros agentes extintores y su empleo.",
     "modulos": [
-     "HIDRA"
-    ]
+     "ESPUM"
+    ],
+    "titulo": "Espumas y otros agentes extintores"
    },
    {
     "tema": 22,
     "epigrafe": "Equipos, vehículos y materiales. Clases y características de los vehículos de los servicios de bomberos, partes, mantenimiento, revisiones y averías. Materiales de extinción y achique, escaleras manuales, cámaras térmicas, detectores de gases.",
     "modulos": [
      "VEHIC"
-    ]
+    ],
+    "titulo": "Equipos, vehículos y materiales"
    },
    {
     "tema": 23,
     "epigrafe": "Equipos de Protección Individual para bomberos: Objetivos. La seguridad y los bomberos. Los equipos de protección individual (EPI). La protección de la cabeza. La protección del cuerpo. La protección de manos y pies. Clasificación de los equipos de protección personal para bomberos.",
     "modulos": [
+     "EPIB",
      "PRLB"
-    ]
+    ],
+    "titulo": "Equipos de protección individual"
    },
    {
     "tema": 24,
@@ -830,36 +906,43 @@
     "modulos": [
      "RAT1",
      "RAT2"
-    ]
+    ],
+    "titulo": "Desencarcelación"
    },
    {
     "tema": 25,
     "epigrafe": "Trabajos de rescate en altura y en espacios confinados. Materiales: Cuerdas, cintas, placas de reparto, arneses, descensores, bloqueadores, anticaídas, anclajes, disipadores o absorbedores de energía, poleas, trípodes, tornos, camillas y triángulos de evacuación. Técnicas: Anclajes, nudos básicos (ocho, ocho doble seno, nueve, as de guía, gaza simple, ballestrinque), nudos de unión (ocho, pescador doble, nudo de cinta). Desviadores y poleas. Conceptos físicos de las poleas: Polea fija, polea móvil. Líneas de vida. El factor de caída.",
     "modulos": [
+     "CONFI",
      "VERT"
-    ]
+    ],
+    "titulo": "Rescate en altura y espacios confinados"
    },
    {
     "tema": 26,
     "epigrafe": "Intervenciones de rescate en el medio acuático. Elementos de riesgos en ríos, tipología y curso de los ríos. Material, EPI y embarcaciones para intervenciones en el medio acuático. Técnicas de rescate acuático y de cruce de ríos. Técnicas de control de aguas.",
     "modulos": [
      "RACU"
-    ]
+    ],
+    "titulo": "Rescate acuático"
    },
    {
     "tema": 27,
     "epigrafe": "Incendios en entornos urbanos. Factores. Incidentes. Objetivos, técnicas y procedimientos de intervención. Incendios en vivienda, edificios de gran altura, aparcamientos subterráneos. Precauciones y medidas a adoptar como criterios generales en la extinción y ventilación de incendios. Conceptos básicos de investigación de incendios.",
     "modulos": [
+     "URBAN",
      "EDIF1",
      "EDIF2"
-    ]
+    ],
+    "titulo": "Incendios urbanos"
    },
    {
     "tema": 28,
     "epigrafe": "Incendios industriales. Características y tipología de incendios industriales. Riesgos en los diferentes sectores de la madera, papel, fibras y productos textiles, industria química, líquidos inflamables, plásticos y gomas, metal, congelados y similares, alimentación y otros. Estrategia, táctica y operativa en la extinción de incendios industriales.",
     "modulos": [
      "INDUS"
-    ]
+    ],
+    "titulo": "Incendios industriales"
    },
    {
     "tema": 29,
@@ -867,15 +950,18 @@
     "modulos": [
      "VEG1",
      "VEG2"
-    ]
+    ],
+    "titulo": "Incendios de vegetación"
    },
    {
     "tema": 30,
     "epigrafe": "Mercancías peligrosas. Conceptos básicos. Su transporte y distribución. Reglamentos y normativas sobre el transporte de mercancías peligrosas. Características de peligrosidad. Clasificación, identificación y señalización. Código de identificación de riesgos. Etiquetas de peligro. Normas de actuación y medidas a adoptar en caso de siniestro. Explosiones físicas, bleve y boil-over.",
     "modulos": [
+     "MMPPB",
      "RBQ1",
      "RBQ2"
-    ]
+    ],
+    "titulo": "Mercancías peligrosas"
    },
    {
     "tema": 31,
@@ -886,44 +972,53 @@
      "GAS",
      "ASCEN",
      "ABEJ"
-    ]
+    ],
+    "titulo": "Emergencias varias"
    },
    {
     "tema": 32,
     "epigrafe": "Comunicaciones. Fundamentos de las comunicaciones. Tipos de redes y equipos de comunicación. Modalidades de comunicación. Recomendaciones y normas para el uso de las transmisiones. Características de las comunicaciones en actuaciones de bomberos. Localización y mediciones mediante el empleo del GPS.",
     "modulos": [
+     "GPSB",
      "COMB"
-    ]
+    ],
+    "titulo": "Comunicaciones y GPS"
    },
    {
     "tema": 33,
     "epigrafe": "Socorrismo: Definición. Normas generales de actuación ante un accidente. Anatomía y fisiología humana: Sistemas respiratorios, cardiocirculatorio y locomotor. Reanimación cardio pulmonar. Heridas y hemorragias: Clasificación y comportamiento. Quemaduras: Clasificación, manejo y complicaciones. Fracturas y luxaciones: Clasificación, manejo. Especial mención a: Traumatismo craneal, traumatismo de columna, politraumatizado. Definición, manejo y complicaciones.",
     "modulos": [
+     "TRAUM",
      "SVB1",
      "SVB2"
-    ]
+    ],
+    "titulo": "Socorrismo"
    },
    {
     "tema": 34,
     "epigrafe": "Conocimientos básicos sobre edificios y construcciones. Lesiones de los edificios. Tipos de esfuerzos, materiales y tipos de construcción, propiedades de los materiales de construcción, elementos estructurales, de compartimentación y de comunicación vertical. Conceptos generales sobre la patología de la edificación. Acción del fuego sobre las estructuras y actuaciones preventivas. Apeos, apuntalamientos y entibaciones. Elementos, condiciones constructivas, precauciones y normas generales para disponer un apeo de urgencia.",
     "modulos": [
+     "PATOL",
      "CONS1",
      "CONS2"
-    ]
+    ],
+    "titulo": "Edificios, daños y apeos"
    },
    {
     "tema": 35,
     "epigrafe": "Las ciudades Patrimonio de la Humanidad de España. Los cascos históricos como patrimonio a proteger. Riesgos y medidas de autoprotección en los cascos históricos. Intervenciones en emergencias en Patrimonio Históricos. Museos, Pinacotecas, Archivos y Bibliotecas.",
     "modulos": [
      "PATRI"
-    ]
+    ],
+    "titulo": "Ciudades Patrimonio y cascos históricos"
    },
    {
     "tema": 36,
     "epigrafe": "Nociones básicas de calidad: modelos. Procesos y gestión por procesos: Definición, clasificación, mapa de procesos y fichas de descripción de procesos. Modelo ISO 9001:2015 para la gestión de los procesos.",
     "modulos": [
      "CAL"
-    ]
+    ],
+    "titulo": "Calidad y procesos"
    },
    {
     "tema": 37,
@@ -931,63 +1026,72 @@
     "modulos": [
      "MOTIV",
      "CAL"
-    ]
+    ],
+    "titulo": "Dirección por objetivos y evaluación"
    },
    {
     "tema": 38,
     "epigrafe": "La motivación como satisfacción de necesidades: Teorías y técnicas de motivación. Herramientas de motivación. La comunicación: Componentes, tipos de comunicación en la organización, obstáculos y técnicas para vencerlos.",
     "modulos": [
      "MOTIV"
-    ]
+    ],
+    "titulo": "Motivación y comunicación"
    },
    {
     "tema": 39,
     "epigrafe": "Igualdad de Género: conceptos generales. III Plan de Igualdad de Oportunidades entre Mujeres y Hombres de la ciudad de Salamanca.",
     "modulos": [
      "IGUAL"
-    ]
+    ],
+    "titulo": "Igualdad de género"
    },
    {
     "tema": 40,
     "epigrafe": "Violencia de Género: marco conceptual. Prevención. Normativa. Recursos asistenciales.",
     "modulos": [
      "IGUAL"
-    ]
+    ],
+    "titulo": "Violencia de género"
    },
    {
     "tema": 101,
     "epigrafe": "El municipio de Salamanca: Principales características geográficas y económicas.",
     "modulos": [
      "TERSAL"
-    ]
+    ],
+    "titulo": "El municipio de Salamanca"
    },
    {
     "tema": 102,
     "epigrafe": "Localización y características de las zonas industriales del municipio de Salamanca en relación con las actuaciones del Servicio de Prevención y Extinción de Incendios.",
     "modulos": [
      "TERSAL"
-    ]
+    ],
+    "titulo": "Zonas industriales"
    },
    {
     "tema": 103,
     "epigrafe": "Principales infraestructuras culturales del municipio de Salamanca, uso, localización y acceso.",
     "modulos": [
      "TERSAL"
-    ]
+    ],
+    "titulo": "Infraestructuras culturales"
    },
    {
     "tema": 104,
     "epigrafe": "Viario público del término municipal, los barrios y edificios más relevantes. Sentido de circulación para vehículos de motor de las vías públicas del término municipal en relación con las actuaciones del Servicio de Prevención y Extinción de Incendios.",
     "modulos": [
      "TERSAL"
-    ]
+    ],
+    "titulo": "Calles, barrios y edificios"
    },
    {
     "tema": 105,
     "epigrafe": "Vías y accesos a la ciudad de salamanca en relación con los municipios del alfoz. Para la elaboración del cuestionario de la prueba del conocimiento del territorio y entorno urbano se tomará como principal referencia para su elaboración los contenidos recogidos en los mapas de la base de datos de Catastro y de OpenStreetMaps.",
     "modulos": [
      "TERSAL"
-    ]
+    ],
+    "titulo": "Vías y accesos"
    }
   ]
  }

@@ -15,10 +15,21 @@
     "Para recordar"
    ],
    "anexo": [
-    {"boe": "BOE-A-2018-16673", "articulos": "1-3,5,7,9,11-18,22,28,31,32,34,36-38,41,70,72-74,77,78,87,88,DA7"},
-    {"boe": "BOCYL 28-12-2005 (Decreto 101/2005, sin CVE en el formato actual)", "articulos": "8,13-15,19,21"}
+    {
+     "boe": "BOE-A-2018-16673",
+     "articulos": "1-3,5,7,9,11-18,22,28,31,32,34,36-38,41,70,72-74,77,78,87,88,DA7"
+    },
+    {
+     "boe": "BOCYL 28-12-2005 (Decreto 101/2005, sin CVE en el formato actual)",
+     "articulos": "8,13-15,19,21"
+    }
    ],
-   "audio": ["ep1", "ep2", "ep3", "ep5"]
+   "audio": [
+    "ep1",
+    "ep2",
+    "ep3",
+    "ep5"
+   ]
   },
   "10": {
    "secciones": [
@@ -30,11 +41,24 @@
     "Para recordar"
    ],
    "anexo": [
-    {"boe": "BOE-A-2018-16673", "articulos": "3,5,7,9,12,13,17,34,DA17"},
-    {"boe": "BOE-A-2002-22188", "articulos": "7,16"},
-    {"boe": "BOCYL 28-12-2005 (Decreto 101/2005, sin CVE en el formato actual)", "articulos": "13-15"}
+    {
+     "boe": "BOE-A-2018-16673",
+     "articulos": "3,5,7,9,12,13,17,34,DA17"
+    },
+    {
+     "boe": "BOE-A-2002-22188",
+     "articulos": "7,16"
+    },
+    {
+     "boe": "BOCYL 28-12-2005 (Decreto 101/2005, sin CVE en el formato actual)",
+     "articulos": "13-15"
+    }
    ],
-   "audio": ["ep1", "ep2", "ep5"]
+   "audio": [
+    "ep1",
+    "ep2",
+    "ep5"
+   ]
   }
  },
  "sacyl-adm": {
@@ -47,10 +71,19 @@
     "Para recordar"
    ],
    "anexo": [
-    {"boe": "BOE-A-2018-16673", "articulos": "3,5,7,9,12,13,DA17"},
-    {"boe": "BOE-A-2002-22188", "articulos": "7,16"}
+    {
+     "boe": "BOE-A-2018-16673",
+     "articulos": "3,5,7,9,12,13,DA17"
+    },
+    {
+     "boe": "BOE-A-2002-22188",
+     "articulos": "7,16"
+    }
    ],
-   "audio": ["ep2", "ep5"]
+   "audio": [
+    "ep2",
+    "ep5"
+   ]
   },
   "12": {
    "secciones": [
@@ -67,10 +100,22 @@
     "Para recordar"
    ],
    "anexo": [
-    {"boe": "BOE-A-2018-16673", "articulos": "1-3,5,7,9,12-18,22,31-34,36-38,41,44,64,70,72-74,77,78,DA3,DA7"},
-    {"boe": "BOCYL 28-12-2005 (Decreto 101/2005, sin CVE en el formato actual)", "articulos": "5,8,13-15,18-21"}
+    {
+     "boe": "BOE-A-2018-16673",
+     "articulos": "1-3,5,7,9,12-18,22,31-34,36-38,41,44,64,70,72-74,77,78,DA3,DA7"
+    },
+    {
+     "boe": "BOCYL 28-12-2005 (Decreto 101/2005, sin CVE en el formato actual)",
+     "articulos": "5,8,13-15,18-21"
+    }
    ],
-   "audio": ["ep1", "ep2", "ep3", "ep4", "ep5"]
+   "audio": [
+    "ep1",
+    "ep2",
+    "ep3",
+    "ep4",
+    "ep5"
+   ]
   }
  },
  "jcyl-aux": {
@@ -89,11 +134,25 @@
     "Para recordar"
    ],
    "anexo": [
-    {"boe": "DOUE-L-2016-80807", "articulos": "4-6,12,15-22,32-34"},
-    {"boe": "BOE-A-2018-16673", "articulos": "5,7,12-18,22,77,87,88,DA7"},
-    {"boe": "BOCYL Decreto 22/2021, de 30 de septiembre (texto no consultado en esta sesión)", "articulos": "22,27"}
+    {
+     "boe": "DOUE-L-2016-80807",
+     "articulos": "4-6,12,15-22,32-34"
+    },
+    {
+     "boe": "BOE-A-2018-16673",
+     "articulos": "5,7,12-18,22,77,87,88,DA7"
+    },
+    {
+     "boe": "BOCYL Decreto 22/2021, de 30 de septiembre (texto no consultado en esta sesión)",
+     "articulos": "22,27"
+    }
    ],
-   "audio": ["ep1", "ep2", "ep3", "ep4"]
+   "audio": [
+    "ep1",
+    "ep2",
+    "ep3",
+    "ep4"
+   ]
   }
  },
  "ayto-aux": {
@@ -111,10 +170,44 @@
     "Para recordar"
    ],
    "anexo": [
-    {"boe": "DOUE-L-2016-80807", "articulos": "4-6,15-22,33"},
-    {"boe": "BOE-A-2018-16673", "articulos": "3,5,7,12-18,22,34,70,77,78,87,88,DA7"}
+    {
+     "boe": "DOUE-L-2016-80807",
+     "articulos": "4-6,15-22,33"
+    },
+    {
+     "boe": "BOE-A-2018-16673",
+     "articulos": "3,5,7,12-18,22,34,70,77,78,87,88,DA7"
+    }
    ],
-   "audio": ["ep1", "ep2", "ep3", "ep4"]
+   "audio": [
+    "ep1",
+    "ep2",
+    "ep3",
+    "ep4"
+   ]
+  }
+ },
+ "ayto-salamanca-bombero": {
+  "8": {
+   "secciones": [
+    "2. Marco normativo y conceptos clave",
+    "3. Principios y licitud del tratamiento",
+    "4. Consentimiento, menores, fallecidos y categorías especiales",
+    "5. Derechos de las personas interesadas",
+    "6. Obligaciones del responsable y del encargado; seguridad y brechas",
+    "7. El delegado de protección de datos (DPD)",
+    "8. Autoridades de control, infracciones, sanciones y régimen de las Administraciones",
+    "9. Supuestos específicos: videovigilancia, publicación de actos y derechos digitales",
+    "Para recordar"
+   ],
+   "anexo": [],
+   "audio": [
+    "ep1",
+    "ep2",
+    "ep3",
+    "ep4",
+    "ep5"
+   ]
   }
  }
 }

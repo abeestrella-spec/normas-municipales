@@ -1,0 +1,130 @@
+[
+ {
+  "id": "GPSB-001",
+  "pregunta": "¿Tu receptor GPS envía señal al satélite?",
+  "respuesta": "No, solo la recibe",
+  "cita": "Fundamentos de GPS",
+  "seccion": "1. Qué es el GPS",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GPSB-002",
+  "pregunta": "¿Cuántos satélites hacen falta para saber también la altura?",
+  "respuesta": "Cuatro",
+  "cita": "Fundamentos de GPS",
+  "seccion": "1. Qué es el GPS",
+  "nivel": "clave"
+ },
+ {
+  "id": "GPSB-003",
+  "pregunta": "¿Qué mide el receptor?",
+  "respuesta": "Cuánto tarda en llegar la señal",
+  "cita": "Fundamentos de GPS",
+  "seccion": "1. Qué es el GPS",
+  "nivel": "clave"
+ },
+ {
+  "id": "GPSB-004",
+  "pregunta": "¿Cómo se llama el sistema europeo?",
+  "respuesta": "Galileo",
+  "cita": "Fundamentos de GPS",
+  "seccion": "1. Qué es el GPS",
+  "nivel": "basico"
+ },
+ {
+  "id": "GPSB-005",
+  "pregunta": "¿En qué unidad van las coordenadas UTM?",
+  "respuesta": "En metros",
+  "cita": "Cartografía básica",
+  "seccion": "2. Decir dónde estás",
+  "nivel": "clave"
+ },
+ {
+  "id": "GPSB-006",
+  "pregunta": "¿En qué zona UTM está Salamanca?",
+  "respuesta": "En la 30 T",
+  "cita": "Cartografía básica",
+  "seccion": "2. Decir dónde estás",
+  "nivel": "clave"
+ },
+ {
+  "id": "GPSB-007",
+  "pregunta": "¿Cuál es el sistema de referencia oficial en España?",
+  "respuesta": "ETRS89",
+  "cita": "Real Decreto 1071/2007",
+  "seccion": "2. Decir dónde estás",
+  "nivel": "clave"
+ },
+ {
+  "id": "GPSB-008",
+  "pregunta": "¿Cuánto es 41 grados y 30 minutos en decimal?",
+  "respuesta": "41,5 grados",
+  "cita": "Cartografía básica",
+  "seccion": "2. Decir dónde estás",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GPSB-009",
+  "pregunta": "¿Cómo mides la superficie quemada?",
+  "respuesta": "Rodeándola y cerrando la línea",
+  "cita": "Uso del GPS",
+  "seccion": "3. Medir con el GPS",
+  "nivel": "basico"
+ },
+ {
+  "id": "GPSB-010",
+  "pregunta": "Di dos sitios donde falla el GPS",
+  "respuesta": "Túneles y edificios",
+  "cita": "Uso del GPS",
+  "seccion": "4. Cuándo falla",
+  "nivel": "basico"
+ },
+ {
+  "id": "GPSB-011",
+  "pregunta": "¿Cómo calculas la longitud de onda?",
+  "respuesta": "300 entre los megahercios",
+  "cita": "Fundamentos de radio",
+  "seccion": "5. Ondas: las cuentas que cayeron",
+  "nivel": "clave"
+ },
+ {
+  "id": "GPSB-012",
+  "pregunta": "¿Qué longitud de onda tienen 300 MHz?",
+  "respuesta": "1 metro (cayó en 2025)",
+  "cita": "Examen de 2025",
+  "seccion": "5. Ondas: las cuentas que cayeron",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GPSB-013",
+  "pregunta": "¿Qué frecuencias tiene la banda HF?",
+  "respuesta": "De 3 a 30 MHz (cayó en 2023)",
+  "cita": "Examen de 2023",
+  "seccion": "5. Ondas: las cuentas que cayeron",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GPSB-014",
+  "pregunta": "¿Qué bandas usa DMR?",
+  "respuesta": "VHF y UHF (cayó en 2025)",
+  "cita": "Examen de 2025",
+  "seccion": "5. Ondas: las cuentas que cayeron",
+  "nivel": "clave"
+ },
+ {
+  "id": "GPSB-015",
+  "pregunta": "¿En qué modo hablan los dos a la vez?",
+  "respuesta": "En dúplex",
+  "cita": "Fundamentos de radio",
+  "seccion": "6. Modos de hablar",
+  "nivel": "clave"
+ },
+ {
+  "id": "GPSB-016",
+  "pregunta": "¿Cómo se dice ALOS en el alfabeto internacional?",
+  "respuesta": "Alfa, Lima, Oscar, Sierra (cayó en 2023)",
+  "cita": "Examen de 2023",
+  "seccion": "7. El alfabeto internacional",
+  "nivel": "trampa"
+ }
+]

@@ -1,0 +1,83 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "El mapa de España",
+   "temas": {
+    "ayto-salamanca-bombero": [
+     1
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, ¿en qué se organiza el Estado?"
+    },
+    {
+     "p": "B",
+     "t": "En municipios, provincias y comunidades autónomas."
+    },
+    {
+     "p": "A",
+     "t": "¿Una comunidad es soberana?"
+    },
+    {
+     "p": "B",
+     "t": "No. Es autónoma. La soberanía es del pueblo español."
+    },
+    {
+     "p": "A",
+     "t": "¿Cuál es su norma básica?"
+    },
+    {
+     "p": "B",
+     "t": "El Estatuto, aprobado por ley orgánica."
+    },
+    {
+     "p": "A",
+     "t": "La defensa, ¿de quién es?"
+    },
+    {
+     "p": "B",
+     "t": "Del Estado. Artículo ciento cuarenta y nueve."
+    },
+    {
+     "p": "A",
+     "t": "Nadie ha asumido una materia. ¿De quién es?"
+    },
+    {
+     "p": "B",
+     "t": "Del Estado."
+    },
+    {
+     "p": "A",
+     "t": "Una comunidad no cumple la ley."
+    },
+    {
+     "p": "B",
+     "t": "Artículo ciento cincuenta y cinco. El Gobierno la requiere antes."
+    },
+    {
+     "p": "A",
+     "t": "¿Y si sigue igual?"
+    },
+    {
+     "p": "B",
+     "t": "Hace falta la mayoría absoluta del Senado."
+    },
+    {
+     "p": "A",
+     "t": "¿Pueden unirse dos comunidades en una federación?"
+    },
+    {
+     "p": "B",
+     "t": "Nunca."
+    }
+   ]
+  }
+ ]
+}

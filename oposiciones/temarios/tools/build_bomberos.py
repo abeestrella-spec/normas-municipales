@@ -15,6 +15,8 @@ R = os.path.join(T, '..', '..')
 NOMBRES = {'cam-operador': 'Comunidad de Madrid · Operador de sala · Orden 1083/2025',
            'cam-bombero': 'Comunidad de Madrid · Bombero · Orden 877/2026',
            'ayto-salamanca-bombero': 'Ayuntamiento de Salamanca · Bombero · bases de 2024'}
+AVISO = {'ayto-salamanca-bombero': 'Las bases de 2024 no dan temario oficial, solo epígrafes. Si una norma cambia, vale el texto vigente.'}
+AVISO.update(dict.fromkeys(('cam-operador', 'cam-bombero'), 'En la Comunidad de Madrid las preguntas salen del temario oficial: si algo no cuadra, vale el documento oficial.'))
 E = html.escape
 
 
@@ -84,11 +86,12 @@ def main(salida, solo):
             tabla = ''.join(f'<tr><td>{E(c["pregunta"])}</td><td>{E(c["respuesta"])}<br><span class="src">{E(c["cita"])}</span></td></tr>' for c in cards)
             sol = ''.join(f'<li><b>{q["correcta"]}</b>. {E(q["explicacion"])} <span class="src">{E(q["cita"])}</span></li>' for q in nuevas)
             clave = ' · '.join(f'{i}-{q["correcta"]}' for i, q in enumerate(caidas, 1))
-            doc = f'''<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>Tema {t}</title><style>{css}</style><body>
-<div class="cover"><div class="k">{NOMBRES[conv]}</div><h1>Tema {t}. {E(mapa["modulos"][x["modulos"][0]]["nombre"])}</h1>
+            rotulo = f'Territorio, tema {t - 100}' if t > 100 else f'Tema {t}'
+            doc = f'''<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>{rotulo}</title><style>{css}</style><body>
+<div class="cover"><div class="k">{NOMBRES[conv]}</div><h1>{rotulo}. {E(x.get("titulo") or mapa["modulos"][x["modulos"][0]]["nombre"])}</h1>
 <div class="box"><b>Epígrafe de las bases:</b><br>{E(x["epigrafe"])}</div>
 <p>Preguntas que ya cayeron en examen: <b>{len(caidas)}</b>. Preguntas nuevas: <b>{len(nuevas)}</b>. Tarjetas: <b>{len(cards)}</b>.</p>
-<p class="small">Material de estudio de uso familiar. En la Comunidad de Madrid las preguntas salen del temario oficial: si algo no cuadra, vale el documento oficial.</p></div>
+<p class="small">Material de estudio de uso familiar. {AVISO[conv]}</p></div>
 <div class="sec">{md(cuerpo)}</div>
 <div class="sec"><h2>Mapa mental</h2>{mm}</div>
 <div class="sec"><h2>Tarjetas de repaso</h2><table class="cards"><tr><th>Pregunta</th><th>Respuesta</th></tr>{tabla}</table></div>
@@ -97,7 +100,7 @@ def main(salida, solo):
 </body></html>'''
             f = os.path.abspath(f'{salida}/{conv}-tema{t:02d}.html')
             open(f, 'w', encoding='utf-8').write(doc)
-            hechos.append({'html': f, 'pie': f'Tema {t} · {NOMBRES[conv].rsplit(" · ", 1)[0]}'})
+            hechos.append({'html': f, 'pie': f'{rotulo} · {NOMBRES[conv].rsplit(" · ", 1)[0]}'})
     subprocess.run(['node', f'{T}/pdf_bomberos.js'], input=json.dumps(hechos), text=True, check=True)
     print(len(hechos), 'temas')
 

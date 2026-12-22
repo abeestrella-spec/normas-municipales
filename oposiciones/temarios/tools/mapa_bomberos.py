@@ -22,14 +22,29 @@ NUEVOS = {
     'TASA': 'Ordenanza fiscal nº 12 de Salamanca', 'AUTOP': 'Norma Básica de Autoprotección', 'PCCYL': 'Protección Ciudadana de CyL, PLANCAL, INUNcyl y MPcyl',
     'RIPCI': 'Instalaciones de protección contra incendios', 'RSCIEI': 'Seguridad contra incendios en establecimientos industriales', 'VOCAB': 'Vocabulario UNE-EN ISO 13943',
     'VEHIC': 'Vehículos, equipos y materiales', 'INDUS': 'Incendios industriales', 'VARIAS': 'Emergencias varias',
+    'NORMB': 'Norma Básica de Protección Civil', 'SUA': 'Código Técnico: caídas e iluminación',
+    'AUTON': 'Estado de las Autonomías', 'CALOR': 'Calor, temperatura y clases de fuego', 'ESPUM': 'Espumas y otros agentes', 'EPIB': 'Equipos de protección para bomberos',
+    'CONFI': 'Espacios confinados y rescate vertical', 'URBAN': 'Incendios urbanos e investigación', 'MMPPB': 'Mercancías peligrosas: actuación y explosiones',
+    'GPSB': 'GPS y comunicaciones', 'TRAUM': 'Heridas, quemaduras y traumatismos', 'PATOL': 'Daños en edificios y apeos',
     'PATRI': 'Ciudades Patrimonio y cascos históricos', 'MOTIV': 'Dirección por objetivos y motivación', 'TERSAL': 'Territorio y entorno urbano de Salamanca',
 }
 OPERADOR = 'FPMAD IGMAD PRLB DL106 SNPC TERMAD CBCM CECOP SALA TIPIF CERO SUIC ACUA VEGA GINFO COMEM COMB INFOR SVB1 SVB2'.split()
 BOMBERO = ('FPMAD IGMAD PRLB DL106 SNPC PLATER CTESI TERMAD CBCM MECA COMB SVB1 SVB2 PSICO HIDRA FUEGO EDIF1 EDIF2 VEG1 VEG2 RBQ1 RBQ2 '
            'CONS1 CONS2 RAT1 RAT2 VERT ELEC GAS ABEJ ASCEN ARBOL AUTOL RACU COND').split()
-SALAMANCA = ('CE+EACYL LOCAL LPAC LPAC TREBEP+LOCAL TREBEP+SS TASA LOPD PRL SNPC AUTOP PCCYL PCCYL CTESI RIPCI RSCIEI VOCAB FUEGO FUEGO HIDRA HIDRA '
-             'VEHIC PRLB RAT1+RAT2 VERT RACU EDIF1+EDIF2 INDUS VEG1+VEG2 RBQ1+RBQ2 VARIAS+ELEC+GAS+ASCEN+ABEJ COMB SVB1+SVB2 CONS1+CONS2 PATRI CAL MOTIV+CAL '
-             'MOTIV IGUAL IGUAL').split()
+SALAMANCA = ('CE+AUTON+EACYL LOCAL LPAC LPAC TREBEP+LOCAL TREBEP+SS TASA LOPD PRL SNPC+NORMB AUTOP PCCYL PCCYL CTESI+SUA RIPCI RSCIEI VOCAB CALOR FUEGO+CALOR HIDRA ESPUM '
+             'VEHIC EPIB+PRLB RAT1+RAT2 CONFI+VERT RACU URBAN+EDIF1+EDIF2 INDUS VEG1+VEG2 MMPPB+RBQ1+RBQ2 VARIAS+ELEC+GAS+ASCEN+ABEJ GPSB+COMB '
+             'TRAUM+SVB1+SVB2 PATOL+CONS1+CONS2 PATRI CAL MOTIV+CAL MOTIV IGUAL IGUAL').split()
+
+# Título de portada de cada tema de Salamanca (varios temas comparten módulo)
+TITULOS_SAL = ('Constitución y Estatuto de Autonomía|La Administración local|El acto administrativo|El procedimiento administrativo|'
+               'El personal de la Administración local|Derechos, deberes y Seguridad Social de los funcionarios|Tasa del servicio de incendios|Protección de datos|'
+               'Prevención de riesgos laborales|Sistema Nacional y Norma Básica de Protección Civil|Autoprotección|Ley de Protección Ciudadana de Castilla y León|'
+               'PLANCAL, INUNcyl y MPcyl|Código Técnico: incendios, caídas e iluminación|Instalaciones de protección contra incendios|'
+               'Incendios en establecimientos industriales: reglamento|Vocabulario contra incendios|Calor y temperatura|Teoría del fuego|Hidráulica|'
+               'Espumas y otros agentes extintores|Equipos, vehículos y materiales|Equipos de protección individual|Desencarcelación|Rescate en altura y espacios confinados|'
+               'Rescate acuático|Incendios urbanos|Incendios industriales|Incendios de vegetación|Mercancías peligrosas|Emergencias varias|Comunicaciones y GPS|Socorrismo|'
+               'Edificios, daños y apeos|Ciudades Patrimonio y cascos históricos|Calidad y procesos|Dirección por objetivos y evaluación|Motivación y comunicación|'
+               'Igualdad de género|Violencia de género|El municipio de Salamanca|Zonas industriales|Infraestructuras culturales|Calles, barrios y edificios|Vías y accesos').split('|')
 
 
 def main():
@@ -39,6 +54,9 @@ def main():
         prog = json.load(open(f'{R}/datos/programas/{nombre}.json', encoding='utf-8'))
         assert len(prog) == len(lista), (nombre, len(prog), len(lista))
         conv[nombre] = [{'tema': int(t), 'epigrafe': e, 'modulos': m.split('+')} for (t, e), m in zip(prog.items(), lista)]
+    assert len(TITULOS_SAL) == len(conv['ayto-salamanca-bombero'])
+    for x, titulo in zip(conv['ayto-salamanca-bombero'], TITULOS_SAL):
+        x['titulo'] = titulo
     usados = {m for c in conv.values() for x in c for m in x['modulos']}
     mods = {m: {'nombre': NUEVOS.get(m) or viejos[m]['nombre'], 'proyecto': 2 if m in NUEVOS else 1} for m in sorted(usados)}
     json.dump({'modulos': mods, 'convocatorias': conv}, open(f'{R}/temarios/mapa_bomberos.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

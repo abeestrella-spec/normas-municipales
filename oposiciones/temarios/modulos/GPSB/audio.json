@@ -1,0 +1,79 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "¿Dónde estás?",
+   "temas": {
+    "ayto-salamanca-bombero": [
+     32
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, estás en el campo. Dame tu posición."
+    },
+    {
+     "p": "B",
+     "t": "Mi GPS ve cuatro satélites. Tengo posición y altura."
+    },
+    {
+     "p": "A",
+     "t": "¿El aparato envía algo al satélite?"
+    },
+    {
+     "p": "B",
+     "t": "No. Solo recibe."
+    },
+    {
+     "p": "A",
+     "t": "Dímela en UTM."
+    },
+    {
+     "p": "B",
+     "t": "Va en metros. Y estamos en la zona treinta T."
+    },
+    {
+     "p": "A",
+     "t": "Entras en un túnel."
+    },
+    {
+     "p": "B",
+     "t": "Pierdo la señal. Llevo un mapa."
+    },
+    {
+     "p": "A",
+     "t": "Cuenta rápida. Trescientos megahercios."
+    },
+    {
+     "p": "B",
+     "t": "Un metro de longitud de onda. Cayó en 2025."
+    },
+    {
+     "p": "A",
+     "t": "¿La banda HF?"
+    },
+    {
+     "p": "B",
+     "t": "De tres a treinta megahercios."
+    },
+    {
+     "p": "A",
+     "t": "Deletrea ALOS."
+    },
+    {
+     "p": "B",
+     "t": "Alfa, Lima, Oscar, Sierra."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto."
+    }
+   ]
+  }
+ ]
+}

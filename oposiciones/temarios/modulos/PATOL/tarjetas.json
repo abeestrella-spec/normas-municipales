@@ -1,0 +1,130 @@
+[
+ {
+  "id": "PATOL-001",
+  "pregunta": "¿Qué indica una grieta inclinada a 45° en un muro?",
+  "respuesta": "Que el suelo cede más en un lado",
+  "cita": "Patología de la edificación",
+  "seccion": "1. Leer una grieta",
+  "nivel": "clave"
+ },
+ {
+  "id": "PATOL-002",
+  "pregunta": "¿Qué indica una grieta inclinada junto al apoyo de una viga?",
+  "respuesta": "Un fallo por cortante",
+  "cita": "Patología de la edificación",
+  "seccion": "1. Leer una grieta",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PATOL-003",
+  "pregunta": "¿Para qué sirve un testigo de yeso?",
+  "respuesta": "Para saber si la grieta se mueve",
+  "cita": "Patología de la edificación",
+  "seccion": "1. Leer una grieta",
+  "nivel": "clave"
+ },
+ {
+  "id": "PATOL-004",
+  "pregunta": "¿Qué hace la armadura al oxidarse?",
+  "respuesta": "Se hincha y rompe el hormigón",
+  "cita": "Patología de la edificación",
+  "seccion": "2. Causas de los daños",
+  "nivel": "clave"
+ },
+ {
+  "id": "PATOL-005",
+  "pregunta": "¿Qué esfuerzo aguanta bien el hormigón?",
+  "respuesta": "La compresión",
+  "cita": "Construcción básica",
+  "seccion": "3. Esfuerzos",
+  "nivel": "basico"
+ },
+ {
+  "id": "PATOL-006",
+  "pregunta": "¿Qué es el pandeo?",
+  "respuesta": "Que se doble una pieza esbelta comprimida",
+  "cita": "Construcción básica",
+  "seccion": "3. Esfuerzos",
+  "nivel": "clave"
+ },
+ {
+  "id": "PATOL-007",
+  "pregunta": "¿Cuánta fuerza pierde el acero hacia 550 °C?",
+  "respuesta": "Cerca de la mitad",
+  "cita": "Comportamiento ante el fuego",
+  "seccion": "4. El fuego y cada material",
+  "nivel": "clave"
+ },
+ {
+  "id": "PATOL-008",
+  "pregunta": "¿A qué ritmo se quema la madera?",
+  "respuesta": "Unos 0,7 mm por minuto",
+  "cita": "Comportamiento ante el fuego",
+  "seccion": "4. El fuego y cada material",
+  "nivel": "clave"
+ },
+ {
+  "id": "PATOL-009",
+  "pregunta": "¿Qué cae sin avisar, el acero sin proteger o una viga gruesa de madera?",
+  "respuesta": "El acero",
+  "cita": "Comportamiento ante el fuego",
+  "seccion": "4. El fuego y cada material",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PATOL-010",
+  "pregunta": "¿Qué distancia de seguridad dejas ante una fachada?",
+  "respuesta": "Una vez y media su altura",
+  "cita": "Técnica de intervención",
+  "seccion": "5. Señales de que se va a caer",
+  "nivel": "clave"
+ },
+ {
+  "id": "PATOL-011",
+  "pregunta": "Di tres señales de derrumbe",
+  "respuesta": "Crujidos, puertas que no cierran y grietas que crecen",
+  "cita": "Técnica de intervención",
+  "seccion": "5. Señales de que se va a caer",
+  "nivel": "basico"
+ },
+ {
+  "id": "PATOL-012",
+  "pregunta": "¿Qué pieza recoge la carga de lo horizontal?",
+  "respuesta": "La sopanda (cayó en 2023)",
+  "cita": "Examen de 2023",
+  "seccion": "7. Apeo de urgencia",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PATOL-013",
+  "pregunta": "¿Qué pieza trabaja a tracción y evita que se separen las tornapuntas?",
+  "respuesta": "La mangueta (cayó en 2025)",
+  "cita": "Examen de 2025",
+  "seccion": "7. Apeo de urgencia",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PATOL-014",
+  "pregunta": "¿Qué pieza reparte el peso en el suelo?",
+  "respuesta": "El durmiente",
+  "cita": "Técnica de apeos",
+  "seccion": "7. Apeo de urgencia",
+  "nivel": "clave"
+ },
+ {
+  "id": "PATOL-015",
+  "pregunta": "¿Se endereza el edificio con el apeo?",
+  "respuesta": "No. Se aprieta sin levantar",
+  "cita": "Técnica de apeos",
+  "seccion": "7. Apeo de urgencia",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PATOL-016",
+  "pregunta": "1 metro mide 4 cm en el plano. ¿Qué escala es?",
+  "respuesta": "1/25 (cayó en 2025)",
+  "cita": "Examen de 2025",
+  "seccion": "8. Escalas",
+  "nivel": "trampa"
+ }
+]

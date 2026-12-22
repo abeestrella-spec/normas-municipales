@@ -1,0 +1,83 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "El accidente de moto",
+   "temas": {
+    "ayto-salamanca-bombero": [
+     33
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, un motorista en el suelo. ¿Qué haces primero?"
+    },
+    {
+     "p": "B",
+     "t": "Protejo la zona. Después aviso y socorro."
+    },
+    {
+     "p": "A",
+     "t": "Respira y te habla. ¿Le quitas el casco?"
+    },
+    {
+     "p": "B",
+     "t": "No. Sujeto la cabeza en línea."
+    },
+    {
+     "p": "A",
+     "t": "Le sangra mucho la pierna, a golpes."
+    },
+    {
+     "p": "B",
+     "t": "Es arterial. Presión directa."
+    },
+    {
+     "p": "A",
+     "t": "No para."
+    },
+    {
+     "p": "B",
+     "t": "Torniquete por encima, y apunto la hora."
+    },
+    {
+     "p": "A",
+     "t": "¿Lo aflojas a ratos?"
+    },
+    {
+     "p": "B",
+     "t": "Nunca."
+    },
+    {
+     "p": "A",
+     "t": "Se ha quemado con el tubo. Tiene una zona blanca que no duele."
+    },
+    {
+     "p": "B",
+     "t": "Es de tercer grado. La lesión se llama escara."
+    },
+    {
+     "p": "A",
+     "t": "¿Y si solo tuviera una ampolla?"
+    },
+    {
+     "p": "B",
+     "t": "Segundo grado. Agua fresca, veinte minutos y sin hielo."
+    },
+    {
+     "p": "A",
+     "t": "Ahora se confunde y vomita."
+    },
+    {
+     "p": "B",
+     "t": "Puede ser la cabeza. Aviso ya."
+    }
+   ]
+  }
+ ]
+}

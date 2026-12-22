@@ -1,0 +1,83 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Un hombre en el pozo",
+   "temas": {
+    "ayto-salamanca-bombero": [
+     25
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hay un hombre inconsciente en un pozo. ¿Bajas?"
+    },
+    {
+     "p": "B",
+     "t": "No. Primero mido el aire."
+    },
+    {
+     "p": "A",
+     "t": "Marca diecisiete por ciento de oxígeno."
+    },
+    {
+     "p": "B",
+     "t": "Falta oxígeno. Ventilo y bajo con equipo autónomo."
+    },
+    {
+     "p": "A",
+     "t": "¿Ventilas con oxígeno puro?"
+    },
+    {
+     "p": "B",
+     "t": "Nunca. Podría arder."
+    },
+    {
+     "p": "A",
+     "t": "¿Quién se queda fuera?"
+    },
+    {
+     "p": "B",
+     "t": "Un compañero, siempre. Con el torno y el trípode."
+    },
+    {
+     "p": "A",
+     "t": "¿Qué cuerda llevas?"
+    },
+    {
+     "p": "B",
+     "t": "La semiestática. Cayó en 2023."
+    },
+    {
+     "p": "A",
+     "t": "Haces un nudo. ¿La cuerda aguanta igual?"
+    },
+    {
+     "p": "B",
+     "t": "Menos, por la cizalladura."
+    },
+    {
+     "p": "A",
+     "t": "Alguien cae cuatro metros con veinte de cuerda."
+    },
+    {
+     "p": "B",
+     "t": "Factor cero coma dos."
+    },
+    {
+     "p": "A",
+     "t": "¿Y si pesa más?"
+    },
+    {
+     "p": "B",
+     "t": "Da igual. El peso no cuenta."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+[
+ {
+  "id": "GPSB-N001",
+  "oficial": false,
+  "enunciado": "El GPS muestra tu posición pero no la altura. Seguramente recibe:",
+  "opciones": {
+   "a": "Ocho satélites.",
+   "b": "Seis satélites.",
+   "c": "Tres satélites.",
+   "d": "Ningún satélite."
+  },
+  "correcta": "c",
+  "cita": "Fundamentos de GPS",
+  "explicacion": "Con cuatro ya calcula también la altura.",
+  "temas": {
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "GPSB-N002",
+  "oficial": false,
+  "enunciado": "¿Qué longitud de onda corresponde a 150 MHz?",
+  "opciones": {
+   "a": "2 metros.",
+   "b": "15 metros.",
+   "c": "1 metro.",
+   "d": "0,5 metros."
+  },
+  "correcta": "a",
+  "cita": "Fundamentos de radio",
+  "explicacion": "300 entre 150.",
+  "temas": {
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "GPSB-N003",
+  "oficial": false,
+  "enunciado": "Una emisora trabaja a 160 MHz. ¿En qué banda está?",
+  "opciones": {
+   "a": "HF.",
+   "b": "UHF.",
+   "c": "LF.",
+   "d": "VHF."
+  },
+  "correcta": "d",
+  "cita": "Fundamentos de radio",
+  "explicacion": "VHF va de 30 a 300 MHz.",
+  "temas": {
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "GPSB-N004",
+  "oficial": false,
+  "enunciado": "Te dictan 40 grados y 15 minutos norte. En decimal es:",
+  "opciones": {
+   "a": "40,15.",
+   "b": "40,25.",
+   "c": "40,50.",
+   "d": "41,50."
+  },
+  "correcta": "b",
+  "cita": "Cartografía básica",
+  "explicacion": "15 minutos son un cuarto de grado.",
+  "temas": {
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "GPSB-N005",
+  "oficial": false,
+  "enunciado": "Las coordenadas UTM se expresan en:",
+  "opciones": {
+   "a": "Grados.",
+   "b": "Metros.",
+   "c": "Millas.",
+   "d": "Minutos."
+  },
+  "correcta": "b",
+  "cita": "Cartografía básica",
+  "explicacion": "Por eso es fácil medir distancias con ellas.",
+  "temas": {
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "GPSB-N006",
+  "oficial": false,
+  "enunciado": "La latitud mide la distancia angular respecto a:",
+  "opciones": {
+   "a": "Greenwich.",
+   "b": "El polo sur.",
+   "c": "El norte magnético.",
+   "d": "El ecuador."
+  },
+  "correcta": "d",
+  "cita": "Cartografía básica",
+  "explicacion": "La longitud se mide desde Greenwich.",
+  "temas": {
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "GPSB-N007",
+  "oficial": false,
+  "enunciado": "¿En cuál de estos lugares funcionará mejor el GPS?",
+  "opciones": {
+   "a": "Un campo abierto.",
+   "b": "Un túnel de carretera.",
+   "c": "Un garaje subterráneo.",
+   "d": "Una calle muy estrecha."
+  },
+  "correcta": "a",
+  "cita": "Uso del GPS",
+  "explicacion": "Necesita ver el cielo.",
+  "temas": {
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "GPSB-N008",
+  "oficial": false,
+  "enunciado": "Dos bomberos con walkies hablan por el mismo canal, uno cada vez y sin repetidor. Es el modo:",
+  "opciones": {
+   "a": "Dúplex.",
+   "b": "Semidúplex.",
+   "c": "Símplex.",
+   "d": "Satélite."
+  },
+  "correcta": "c",
+  "cita": "Fundamentos de radio",
+  "explicacion": "El semidúplex usa dos frecuencias y repetidor.",
+  "temas": {
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "GPSB-N009",
+  "oficial": false,
+  "enunciado": "En el alfabeto internacional, la letra M se dice:",
+  "opciones": {
+   "a": "Mike.",
+   "b": "Madrid.",
+   "c": "María.",
+   "d": "Metro."
+  },
+  "correcta": "a",
+  "cita": "Alfabeto de la OACI",
+  "explicacion": "Las otras no son de ese alfabeto.",
+  "temas": {
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "GPSB-N010",
+  "oficial": false,
+  "enunciado": "¿Qué palabra forman Bravo, Oscar, Charlie y Alfa?",
+  "opciones": {
+   "a": "ROCA.",
+   "b": "BOLA.",
+   "c": "BODA.",
+   "d": "BOCA."
+  },
+  "correcta": "d",
+  "cita": "Alfabeto de la OACI",
+  "explicacion": "La C es Charlie. La D sería Delta.",
+  "temas": {
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "GPSB-N011",
+  "oficial": false,
+  "enunciado": "Si sube la frecuencia de una onda, su longitud:",
+  "opciones": {
+   "a": "Sube.",
+   "b": "No cambia.",
+   "c": "Baja.",
+   "d": "Se hace cero."
+  },
+  "correcta": "c",
+  "cita": "Fundamentos de radio",
+  "explicacion": "Se divide 300 entre un número mayor.",
+  "temas": {
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "GPSB-N012",
+  "oficial": false,
+  "enunciado": "El conjunto de GPS, Galileo, GLONASS y BeiDou se llama:",
+  "opciones": {
+   "a": "DMR.",
+   "b": "GNSS.",
+   "c": "TETRA.",
+   "d": "UTM."
+  },
+  "correcta": "b",
+  "cita": "Fundamentos de GPS",
+  "explicacion": "DMR y TETRA son sistemas de radio.",
+  "temas": {
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ }
+]

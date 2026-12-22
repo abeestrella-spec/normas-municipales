@@ -1,0 +1,218 @@
+[
+ {
+  "id": "MMPPB-N001",
+  "oficial": false,
+  "enunciado": "Un camión cisterna pierde un líquido desconocido. ¿Qué haces primero?",
+  "opciones": {
+   "a": "Acercarte para tocar el charco.",
+   "b": "Echar agua sobre el líquido.",
+   "c": "Parar lejos, con el viento a la espalda.",
+   "d": "Abrir la cisterna para mirar."
+  },
+  "correcta": "c",
+  "cita": "Técnica de intervención",
+  "explicacion": "Antes de actuar hay que saber qué es.",
+  "temas": {
+   "ayto-salamanca-bombero": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "MMPPB-N002",
+  "oficial": false,
+  "enunciado": "¿Quién puede estar en la zona fría?",
+  "opciones": {
+   "a": "Los sanitarios y los mandos.",
+   "b": "Solo quien lleva traje tipo 1.",
+   "c": "Nadie, está prohibido el paso.",
+   "d": "Solo quien se está descontaminando."
+  },
+  "correcta": "a",
+  "cita": "Técnica de intervención",
+  "explicacion": "Es la zona limpia.",
+  "temas": {
+   "ayto-salamanca-bombero": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "MMPPB-N003",
+  "oficial": false,
+  "enunciado": "Una botella de propano arde por la válvula y no puedes cerrarla. Lo mejor es:",
+  "opciones": {
+   "a": "Apagar la llama con polvo y esperar.",
+   "b": "Moverla rodando hasta la calle.",
+   "c": "Taparla con una manta mojada.",
+   "d": "Enfriarla y dejar que arda controlada."
+  },
+  "correcta": "d",
+  "cita": "Técnica de intervención",
+  "explicacion": "Si apagas la llama, el gas sigue saliendo y puede explotar.",
+  "temas": {
+   "ayto-salamanca-bombero": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "MMPPB-N004",
+  "oficial": false,
+  "enunciado": "Para que haya BLEVE hace falta que el recipiente:",
+  "opciones": {
+   "a": "Esté abierto por arriba.",
+   "b": "Se rompa y pierda presión de golpe.",
+   "c": "Contenga solo sólidos.",
+   "d": "Esté vacío y frío."
+  },
+  "correcta": "b",
+  "cita": "INSST, NTP 293",
+  "explicacion": "La caída brusca de presión hace hervir todo el líquido.",
+  "temas": {
+   "ayto-salamanca-bombero": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "MMPPB-N005",
+  "oficial": false,
+  "enunciado": "¿Qué producto puede causar una BLEVE sin bola de fuego?",
+  "opciones": {
+   "a": "Propano.",
+   "b": "Dióxido de carbono.",
+   "c": "Butano.",
+   "d": "Propileno."
+  },
+  "correcta": "b",
+  "cita": "INSST, NTP 293",
+  "explicacion": "Los otros tres son inflamables.",
+  "temas": {
+   "ayto-salamanca-bombero": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "MMPPB-N006",
+  "oficial": false,
+  "enunciado": "La válvula de un depósito que arde suena cada vez más fuerte. Eso indica:",
+  "opciones": {
+   "a": "Que se está vaciando y ya no hay peligro.",
+   "b": "Que la válvula se ha cerrado bien.",
+   "c": "Que el gas se ha congelado.",
+   "d": "Que sube la presión dentro."
+  },
+  "correcta": "d",
+  "cita": "Técnica de intervención",
+  "explicacion": "Puede venir una BLEVE. Hay que valorar la retirada.",
+  "temas": {
+   "ayto-salamanca-bombero": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "MMPPB-N007",
+  "oficial": false,
+  "enunciado": "Tras horas de incendio, un tanque de crudo expulsa líquido ardiendo. Es un:",
+  "opciones": {
+   "a": "Boil-over.",
+   "b": "Backdraft.",
+   "c": "Flashover.",
+   "d": "Froth-over."
+  },
+  "correcta": "a",
+  "cita": "Técnica de intervención",
+  "explicacion": "El calor ha llegado al agua del fondo. El froth-over ocurre sin fuego.",
+  "temas": {
+   "ayto-salamanca-bombero": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "MMPPB-N008",
+  "oficial": false,
+  "enunciado": "Tiras agua sobre aceite muy caliente en un tanque y salpica. Es un:",
+  "opciones": {
+   "a": "Boil-over.",
+   "b": "Rollover.",
+   "c": "Slop-over.",
+   "d": "Froth-over."
+  },
+  "correcta": "c",
+  "cita": "Técnica de intervención",
+  "explicacion": "El agua viene de arriba, no del fondo.",
+  "temas": {
+   "ayto-salamanca-bombero": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "MMPPB-N009",
+  "oficial": false,
+  "enunciado": "En la descontaminación, lo último que se quita es:",
+  "opciones": {
+   "a": "La máscara.",
+   "b": "Los guantes de fuera.",
+   "c": "Las botas.",
+   "d": "El traje."
+  },
+  "correcta": "a",
+  "cita": "Técnica de intervención",
+  "explicacion": "Así no respiras lo que queda en el traje.",
+  "temas": {
+   "ayto-salamanca-bombero": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "MMPPB-N010",
+  "oficial": false,
+  "enunciado": "Un derrame corre hacia una alcantarilla. Lo más urgente es:",
+  "opciones": {
+   "a": "Empujar el líquido con agua.",
+   "b": "Esperar a que se seque.",
+   "c": "Abrir más alcantarillas.",
+   "d": "Taparla y hacer un dique."
+  },
+  "correcta": "d",
+  "cita": "Técnica de intervención",
+  "explicacion": "En la red puede extenderse y explotar lejos.",
+  "temas": {
+   "ayto-salamanca-bombero": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "MMPPB-N011",
+  "oficial": false,
+  "enunciado": "El panel lleva X338. La X indica que:",
+  "opciones": {
+   "a": "El producto es radiactivo.",
+   "b": "La cisterna está vacía.",
+   "c": "No se debe usar agua.",
+   "d": "El peligro es muy bajo."
+  },
+  "correcta": "c",
+  "cita": "ADR",
+  "explicacion": "Reacciona de forma peligrosa con el agua.",
+  "temas": {
+   "ayto-salamanca-bombero": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "MMPPB-N012",
+  "oficial": false,
+  "enunciado": "En el panel naranja, el número de abajo identifica:",
+  "opciones": {
+   "a": "El peligro principal del producto.",
+   "b": "La materia, con su número ONU.",
+   "c": "La matrícula del camión.",
+   "d": "Los litros que transporta."
+  },
+  "correcta": "b",
+  "cita": "ADR",
+  "explicacion": "El de arriba es el del peligro.",
+  "temas": {
+   "ayto-salamanca-bombero": 30
+  },
+  "probable": true
+ }
+]

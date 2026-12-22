@@ -1,0 +1,218 @@
+[
+ {
+  "id": "PATOL-N001",
+  "oficial": false,
+  "enunciado": "Un testigo de yeso colocado ayer ha aparecido roto. Significa que:",
+  "opciones": {
+   "a": "El yeso era de mala calidad seguro.",
+   "b": "La grieta ya se ha cerrado sola.",
+   "c": "La grieta sigue abriéndose.",
+   "d": "El muro no soporta ningún peso."
+  },
+  "correcta": "c",
+  "cita": "Patología de la edificación",
+  "explicacion": "Hay que avisar al técnico y revisar la seguridad.",
+  "temas": {
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": true
+ },
+ {
+  "id": "PATOL-N002",
+  "oficial": false,
+  "enunciado": "Una viga tiene grietas finas abajo, en el centro. El esfuerzo que las causa es la:",
+  "opciones": {
+   "a": "Flexión.",
+   "b": "Torsión.",
+   "c": "Compresión.",
+   "d": "Dilatación."
+  },
+  "correcta": "a",
+  "cita": "Patología de la edificación",
+  "explicacion": "Al doblarse, la parte de abajo se estira.",
+  "temas": {
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": true
+ },
+ {
+  "id": "PATOL-N003",
+  "oficial": false,
+  "enunciado": "Un pilar muy delgado y cargado se dobla hacia un lado. Eso es:",
+  "opciones": {
+   "a": "Cortante.",
+   "b": "Tracción.",
+   "c": "Torsión.",
+   "d": "Pandeo."
+  },
+  "correcta": "d",
+  "cita": "Construcción básica",
+  "explicacion": "Le pasa a piezas largas y finas con compresión.",
+  "temas": {
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": true
+ },
+ {
+  "id": "PATOL-N004",
+  "oficial": false,
+  "enunciado": "¿Qué ocurre con una viga de acero sin proteger a 600 °C?",
+  "opciones": {
+   "a": "Se vuelve más dura que en frío.",
+   "b": "Pierde más de la mitad de su resistencia.",
+   "c": "Arde con llama y se consume.",
+   "d": "Mantiene intacta su resistencia."
+  },
+  "correcta": "b",
+  "cita": "Comportamiento ante el fuego",
+  "explicacion": "Ya hacia los 550 °C le queda cerca de la mitad.",
+  "temas": {
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": true
+ },
+ {
+  "id": "PATOL-N005",
+  "oficial": false,
+  "enunciado": "Una viga de madera arde 30 minutos por una cara. ¿Cuánto se ha quemado, más o menos?",
+  "opciones": {
+   "a": "7 mm.",
+   "b": "21 mm.",
+   "c": "70 mm.",
+   "d": "210 mm."
+  },
+  "correcta": "b",
+  "cita": "Comportamiento ante el fuego",
+  "explicacion": "0,7 × 30 = 21.",
+  "temas": {
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": true
+ },
+ {
+  "id": "PATOL-N006",
+  "oficial": false,
+  "enunciado": "Una fachada dañada mide 10 metros. La zona de seguridad debe tener, al menos:",
+  "opciones": {
+   "a": "10 metros.",
+   "b": "5 metros.",
+   "c": "12 metros.",
+   "d": "15 metros."
+  },
+  "correcta": "d",
+  "cita": "Técnica de intervención",
+  "explicacion": "Una vez y media la altura.",
+  "temas": {
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": true
+ },
+ {
+  "id": "PATOL-N007",
+  "oficial": false,
+  "enunciado": "En un edificio dañado hay mucha agua sobre un forjado. Lo mejor es:",
+  "opciones": {
+   "a": "Achicarla para quitar peso.",
+   "b": "Dejarla para enfriar el suelo.",
+   "c": "Añadir más para limpiar.",
+   "d": "Poner muebles encima del agua."
+  },
+  "correcta": "a",
+  "cita": "Técnica de intervención",
+  "explicacion": "Cada centímetro de agua pesa 10 kilos por metro cuadrado.",
+  "temas": {
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": true
+ },
+ {
+  "id": "PATOL-N008",
+  "oficial": false,
+  "enunciado": "La pieza inclinada que sujeta un muro que puede volcar se llama:",
+  "opciones": {
+   "a": "Durmiente.",
+   "b": "Sopanda.",
+   "c": "Tornapunta.",
+   "d": "Cuña."
+  },
+  "correcta": "c",
+  "cita": "Técnica de apeos",
+  "explicacion": "El durmiente va en el suelo y la sopanda, arriba.",
+  "temas": {
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": true
+ },
+ {
+  "id": "PATOL-N009",
+  "oficial": false,
+  "enunciado": "Hay que apuntalar tres plantas seguidas. ¿Por dónde se empieza?",
+  "opciones": {
+   "a": "Por la más baja.",
+   "b": "Por la más alta.",
+   "c": "Por la del centro.",
+   "d": "Por el tejado."
+  },
+  "correcta": "a",
+  "cita": "Técnica de apeos",
+  "explicacion": "El peso tiene que llegar hasta el terreno.",
+  "temas": {
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": true
+ },
+ {
+  "id": "PATOL-N010",
+  "oficial": false,
+  "enunciado": "En un plano a escala 1/50, una pared mide 6 cm. ¿Cuánto mide de verdad?",
+  "opciones": {
+   "a": "6 metros.",
+   "b": "30 metros.",
+   "c": "1,2 metros.",
+   "d": "3 metros."
+  },
+  "correcta": "d",
+  "cita": "Escalas",
+  "explicacion": "6 × 50 = 300 cm.",
+  "temas": {
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": true
+ },
+ {
+  "id": "PATOL-N011",
+  "oficial": false,
+  "enunciado": "El vidrio de una ventana se rompe durante el incendio. ¿Qué efecto tiene?",
+  "opciones": {
+   "a": "El fuego se queda sin oxígeno.",
+   "b": "Baja la carga de fuego de la sala.",
+   "c": "Entra aire y el fuego puede crecer.",
+   "d": "La estructura se hace más fuerte."
+  },
+  "correcta": "c",
+  "cita": "Comportamiento ante el fuego",
+  "explicacion": "Cambia la ventilación de golpe.",
+  "temas": {
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": true
+ },
+ {
+  "id": "PATOL-N012",
+  "oficial": false,
+  "enunciado": "En un apeo, las cuñas se aprietan:",
+  "opciones": {
+   "a": "De un golpe, hasta enderezar la viga.",
+   "b": "Poco a poco, sin levantar la estructura.",
+   "c": "Solo después de quitar los puntales.",
+   "d": "Únicamente si la grieta ya se ha cerrado."
+  },
+  "correcta": "b",
+  "cita": "Técnica de apeos",
+  "explicacion": "Levantar puede romper lo que todavía aguanta.",
+  "temas": {
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": true
+ }
+]

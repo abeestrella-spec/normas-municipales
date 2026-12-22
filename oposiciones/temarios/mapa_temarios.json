@@ -359,6 +359,66 @@
    "nombre": "Violencia de género: marco, prevención, normativa y recursos",
    "normas": "LO 1/2004; Ley 13/2010 CyL",
    "fuentes": []
+  },
+  "DPERC": {
+   "nombre": "Percepción, creatividad, lenguaje visual, forma y composición",
+   "normas": "Orden de 9-9-1993 (temario); Decretos 39/2022 y 40/2022 CyL (currículo)",
+   "fuentes": []
+  },
+  "DPROP": {
+   "nombre": "Proporción y geometría en la naturaleza y el arte",
+   "normas": "Orden de 9-9-1993 (temario); Decretos 39/2022 y 40/2022 CyL (currículo)",
+   "fuentes": []
+  },
+  "DCOLOR": {
+   "nombre": "Color y luz",
+   "normas": "Orden de 9-9-1993 (temario); Decretos 39/2022 y 40/2022 CyL (currículo)",
+   "fuentes": []
+  },
+  "DIMAGEN": {
+   "nombre": "Imagen fija y en movimiento, publicidad, nuevas tecnologías, fotografía, cómic, animación y cine",
+   "normas": "Orden de 9-9-1993 (temario); Decretos 39/2022 y 40/2022 CyL (currículo)",
+   "fuentes": []
+  },
+  "DDISENO": {
+   "nombre": "Diseño (gráfico, industrial, espacio habitable, escenografía) y Bauhaus",
+   "normas": "Orden de 9-9-1993 (temario); Decretos 39/2022 y 40/2022 CyL (currículo)",
+   "fuentes": []
+  },
+  "DTECNI": {
+   "nombre": "Técnicas gráfico-plásticas, estampación, cerámica y escultura",
+   "normas": "Orden de 9-9-1993 (temario); Decretos 39/2022 y 40/2022 CyL (currículo)",
+   "fuentes": []
+  },
+  "DNORMA": {
+   "nombre": "Normalización, croquización, acotación, cortes y escalas",
+   "normas": "Orden de 9-9-1993 (temario); Decretos 39/2022 y 40/2022 CyL (currículo)",
+   "fuentes": []
+  },
+  "DGEOPL": {
+   "nombre": "Geometría plana: construcciones, polígonos, transformaciones, homología, tangencias y cónicas",
+   "normas": "Orden de 9-9-1993 (temario); Decretos 39/2022 y 40/2022 CyL (currículo)",
+   "fuentes": []
+  },
+  "DDESCR": {
+   "nombre": "Geometría descriptiva: diédrico, superficies, poliedros y planos acotados",
+   "normas": "Orden de 9-9-1993 (temario); Decretos 39/2022 y 40/2022 CyL (currículo)",
+   "fuentes": []
+  },
+  "DAXOCO": {
+   "nombre": "Axonometría, sombras y perspectiva cónica",
+   "normas": "Orden de 9-9-1993 (temario); Decretos 39/2022 y 40/2022 CyL (currículo)",
+   "fuentes": []
+  },
+  "DHART1": {
+   "nombre": "Historia del arte I: funciones del arte, análisis e iconografía, de la Antigüedad al Barroco",
+   "normas": "Orden de 9-9-1993 (temario); Decretos 39/2022 y 40/2022 CyL (currículo)",
+   "fuentes": []
+  },
+  "DHART2": {
+   "nombre": "Historia del arte II: siglos XIX-XXI, escultura contemporánea, conservación y museo",
+   "normas": "Orden de 9-9-1993 (temario); Decretos 39/2022 y 40/2022 CyL (currículo)",
+   "fuentes": []
   }
  },
  "convocatorias": {
@@ -1726,6 +1786,512 @@
     "modulos": [
      "IGUAL",
      "VIOGEN"
+    ]
+   }
+  ],
+  "sec-dibujo": [
+   {
+    "tema": 1,
+    "epigrafe": "La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad.",
+    "modulos": [
+     "DPERC"
+    ]
+   },
+   {
+    "tema": 2,
+    "epigrafe": "Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias.",
+    "modulos": [
+     "DPERC"
+    ]
+   },
+   {
+    "tema": 3,
+    "epigrafe": "Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes.",
+    "modulos": [
+     "DPERC"
+    ]
+   },
+   {
+    "tema": 4,
+    "epigrafe": "Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales.",
+    "modulos": [
+     "DPERC"
+    ]
+   },
+   {
+    "tema": 5,
+    "epigrafe": "Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen.",
+    "modulos": [
+     "DPERC"
+    ]
+   },
+   {
+    "tema": 6,
+    "epigrafe": "Forma y composición. Expresividad de los elementos formales en el campo visual.",
+    "modulos": [
+     "DPERC"
+    ]
+   },
+   {
+    "tema": 7,
+    "epigrafe": "La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales.",
+    "modulos": [
+     "DPERC"
+    ]
+   },
+   {
+    "tema": 8,
+    "epigrafe": "La proporción en las formas: El módulo y la estructura. Redes. La proporción en el cuerpo humano: diferentes concepciones estéticas.",
+    "modulos": [
+     "DPROP"
+    ]
+   },
+   {
+    "tema": 9,
+    "epigrafe": "La proporción en el arte: arquitectura, escultura y pintura.",
+    "modulos": [
+     "DPROP"
+    ]
+   },
+   {
+    "tema": 10,
+    "epigrafe": "Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales.",
+    "modulos": [
+     "DPERC"
+    ]
+   },
+   {
+    "tema": 11,
+    "epigrafe": "El color como fenómeno físico y visual. Color luz, color pigmento.",
+    "modulos": [
+     "DCOLOR"
+    ]
+   },
+   {
+    "tema": 12,
+    "epigrafe": "Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte.",
+    "modulos": [
+     "DCOLOR"
+    ]
+   },
+   {
+    "tema": 13,
+    "epigrafe": "La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro.",
+    "modulos": [
+     "DCOLOR"
+    ]
+   },
+   {
+    "tema": 14,
+    "epigrafe": "Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales.",
+    "modulos": [
+     "DCOLOR"
+    ]
+   },
+   {
+    "tema": 15,
+    "epigrafe": "La imagen fija y en movimiento. Origen y evolución. Imágenes secuenciadas. El montaje.",
+    "modulos": [
+     "DIMAGEN"
+    ]
+   },
+   {
+    "tema": 16,
+    "epigrafe": "La imagen publicitaria. Discurso denotativo y connotativo. Recursos, estrategias e interacciones. Estética y cultura.",
+    "modulos": [
+     "DIMAGEN"
+    ]
+   },
+   {
+    "tema": 17,
+    "epigrafe": "Las nuevas tecnologías y la imagen. Ámbitos y aplicaciones.",
+    "modulos": [
+     "DIMAGEN"
+    ]
+   },
+   {
+    "tema": 18,
+    "epigrafe": "El dibujo y el diseño asistidos por ordenador.",
+    "modulos": [
+     "DIMAGEN"
+    ]
+   },
+   {
+    "tema": 19,
+    "epigrafe": "El diseño. Forma y función. Factores concurrentes. Evolución y cultura.",
+    "modulos": [
+     "DDISENO"
+    ]
+   },
+   {
+    "tema": 20,
+    "epigrafe": "Diseño gráfico. Áreas de actuación. Recursos y procedimientos.",
+    "modulos": [
+     "DDISENO"
+    ]
+   },
+   {
+    "tema": 21,
+    "epigrafe": "Diseño industrial. Procesos de creación y elaboración de materiales. Campos de aplicación.",
+    "modulos": [
+     "DDISENO"
+    ]
+   },
+   {
+    "tema": 22,
+    "epigrafe": "El diseño del espacio habitable. Arquitectura y urbanismo. Interiorismo y ambientes. Materiales.",
+    "modulos": [
+     "DDISENO"
+    ]
+   },
+   {
+    "tema": 23,
+    "epigrafe": "Escenografía y decorado. Elementos visuales y plásticos.",
+    "modulos": [
+     "DDISENO"
+    ]
+   },
+   {
+    "tema": 24,
+    "epigrafe": "Presencia de la geometría en la naturaleza y en el arte. Aspectos estructurales. Panorámica histórica.",
+    "modulos": [
+     "DPROP"
+    ]
+   },
+   {
+    "tema": 25,
+    "epigrafe": "Las técnicas gráfico-plásticas en el proceso de creación artística.",
+    "modulos": [
+     "DTECNI"
+    ]
+   },
+   {
+    "tema": 26,
+    "epigrafe": "Técnicas de expresión en el dibujo y en la pintura. Materiales.",
+    "modulos": [
+     "DTECNI"
+    ]
+   },
+   {
+    "tema": 27,
+    "epigrafe": "Técnicas de reproducción y estampación. Materiales. El grabado.",
+    "modulos": [
+     "DTECNI"
+    ]
+   },
+   {
+    "tema": 28,
+    "epigrafe": "Técnicas y procedimientos de cerámica, vidriería y esmalte.",
+    "modulos": [
+     "DTECNI"
+    ]
+   },
+   {
+    "tema": 29,
+    "epigrafe": "La fotografía. Origen y evolución. Técnicas y modos expresivos.",
+    "modulos": [
+     "DIMAGEN"
+    ]
+   },
+   {
+    "tema": 30,
+    "epigrafe": "La escultura. Estudio del volumen. Técnicas, procedimientos y materiales.",
+    "modulos": [
+     "DTECNI"
+    ]
+   },
+   {
+    "tema": 31,
+    "epigrafe": "Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación.",
+    "modulos": [
+     "DNORMA"
+    ]
+   },
+   {
+    "tema": 32,
+    "epigrafe": "Convencionalismos gráficos, secciones, cortes y roturas.",
+    "modulos": [
+     "DNORMA"
+    ]
+   },
+   {
+    "tema": 33,
+    "epigrafe": "Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz.",
+    "modulos": [
+     "DGEOPL"
+    ]
+   },
+   {
+    "tema": 34,
+    "epigrafe": "Los polígonos. Propiedades y construcciones.",
+    "modulos": [
+     "DGEOPL"
+    ]
+   },
+   {
+    "tema": 35,
+    "epigrafe": "Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión.",
+    "modulos": [
+     "DGEOPL"
+    ]
+   },
+   {
+    "tema": 36,
+    "epigrafe": "Escalas. Campos de aplicación.",
+    "modulos": [
+     "DNORMA"
+    ]
+   },
+   {
+    "tema": 37,
+    "epigrafe": "Geometría proyectiva. Homografía: Homología, afinidad.",
+    "modulos": [
+     "DGEOPL"
+    ]
+   },
+   {
+    "tema": 38,
+    "epigrafe": "Tangencias y enlaces. Aplicaciones.",
+    "modulos": [
+     "DGEOPL"
+    ]
+   },
+   {
+    "tema": 39,
+    "epigrafe": "Curvas cónicas. Curvas técnicas.",
+    "modulos": [
+     "DGEOPL"
+    ]
+   },
+   {
+    "tema": 40,
+    "epigrafe": "Fundamentos y finalidades de la geometría descriptiva.",
+    "modulos": [
+     "DDESCR"
+    ]
+   },
+   {
+    "tema": 41,
+    "epigrafe": "Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones.",
+    "modulos": [
+     "DDESCR"
+    ]
+   },
+   {
+    "tema": 42,
+    "epigrafe": "Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias.",
+    "modulos": [
+     "DDESCR"
+    ]
+   },
+   {
+    "tema": 43,
+    "epigrafe": "Sistema diédrico. Métodos: giros y abatimientos y cambios de plano. Verdaderas magnitudes.",
+    "modulos": [
+     "DDESCR"
+    ]
+   },
+   {
+    "tema": 44,
+    "epigrafe": "Superficies radiadas. Secciones por planos, desarrollos y transformada.",
+    "modulos": [
+     "DDESCR"
+    ]
+   },
+   {
+    "tema": 45,
+    "epigrafe": "Los poliedros en los sistemas de representación.",
+    "modulos": [
+     "DDESCR"
+    ]
+   },
+   {
+    "tema": 46,
+    "epigrafe": "Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos.",
+    "modulos": [
+     "DDESCR"
+    ]
+   },
+   {
+    "tema": 47,
+    "epigrafe": "Superficies de revolución. Secciones planas. Intersecciones.",
+    "modulos": [
+     "DDESCR"
+    ]
+   },
+   {
+    "tema": 48,
+    "epigrafe": "Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones.",
+    "modulos": [
+     "DAXOCO"
+    ]
+   },
+   {
+    "tema": 49,
+    "epigrafe": "Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos.",
+    "modulos": [
+     "DAXOCO"
+    ]
+   },
+   {
+    "tema": 50,
+    "epigrafe": "Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos.",
+    "modulos": [
+     "DAXOCO"
+    ]
+   },
+   {
+    "tema": 51,
+    "epigrafe": "Sombras propias y arrojadas en los distintos sistemas de representación.",
+    "modulos": [
+     "DAXOCO"
+    ]
+   },
+   {
+    "tema": 52,
+    "epigrafe": "Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos.",
+    "modulos": [
+     "DAXOCO"
+    ]
+   },
+   {
+    "tema": 53,
+    "epigrafe": "Perspectiva cónica. Intersecciones. Figuras planas y sólidos.",
+    "modulos": [
+     "DAXOCO"
+    ]
+   },
+   {
+    "tema": 54,
+    "epigrafe": "Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales.",
+    "modulos": [
+     "DDESCR"
+    ]
+   },
+   {
+    "tema": 55,
+    "epigrafe": "Las funciones sociales del arte en la historia. Pervivencia y valoración del patrimonio artístico.",
+    "modulos": [
+     "DHART1"
+    ]
+   },
+   {
+    "tema": 56,
+    "epigrafe": "Percepción y análisis de la obra de arte. Iconografía e iconología.",
+    "modulos": [
+     "DHART1"
+    ]
+   },
+   {
+    "tema": 57,
+    "epigrafe": "Las artes figurativas en el mundo antiguo.",
+    "modulos": [
+     "DHART1"
+    ]
+   },
+   {
+    "tema": 58,
+    "epigrafe": "El arte clásico. Su influencia histórica.",
+    "modulos": [
+     "DHART1"
+    ]
+   },
+   {
+    "tema": 59,
+    "epigrafe": "El arte románico.",
+    "modulos": [
+     "DHART1"
+    ]
+   },
+   {
+    "tema": 60,
+    "epigrafe": "El arte gótico.",
+    "modulos": [
+     "DHART1"
+    ]
+   },
+   {
+    "tema": 61,
+    "epigrafe": "El arte islámico. Su significación en el arte español.",
+    "modulos": [
+     "DHART1"
+    ]
+   },
+   {
+    "tema": 62,
+    "epigrafe": "El Renacimiento. Significación cultural y estética. Aportaciones. El Renacimiento en España.",
+    "modulos": [
+     "DHART1"
+    ]
+   },
+   {
+    "tema": 63,
+    "epigrafe": "El Barroco. Sentido dinámico de las formas y de la luz en las artes plásticas. El Barroco en España.",
+    "modulos": [
+     "DHART1"
+    ]
+   },
+   {
+    "tema": 64,
+    "epigrafe": "La evolución de la arquitectura y las artes plásticas en el siglo XIX. Estilos y rupturas.",
+    "modulos": [
+     "DHART2"
+    ]
+   },
+   {
+    "tema": 65,
+    "epigrafe": "Las vanguardias del siglo XX. Tendencias artísticas recientes.",
+    "modulos": [
+     "DHART2"
+    ]
+   },
+   {
+    "tema": 66,
+    "epigrafe": "La Bauhaus. Cambios pedagógicos e intenciones sociales. Su influencia en las artes aplicadas al diseño.",
+    "modulos": [
+     "DDISENO"
+    ]
+   },
+   {
+    "tema": 67,
+    "epigrafe": "El cómic. Evolución del género.",
+    "modulos": [
+     "DIMAGEN"
+    ]
+   },
+   {
+    "tema": 68,
+    "epigrafe": "La animación en la imagen. Técnicas. Aplicación al cine y a las artes para la comunicación.",
+    "modulos": [
+     "DIMAGEN"
+    ]
+   },
+   {
+    "tema": 69,
+    "epigrafe": "El cine: origen y evolución. La estética cinematográfica en las formas y contenidos del arte actual.",
+    "modulos": [
+     "DIMAGEN"
+    ]
+   },
+   {
+    "tema": 70,
+    "epigrafe": "Conceptos y tendencias en la escultura desde Rodin a la actualidad.",
+    "modulos": [
+     "DHART2"
+    ]
+   },
+   {
+    "tema": 71,
+    "epigrafe": "Teoría de la conservación y restauración de la obra de arte.",
+    "modulos": [
+     "DHART2"
+    ]
+   },
+   {
+    "tema": 72,
+    "epigrafe": "La obra de arte en su contexto. Pautas para su apreciación y análisis. El museo como recurso didáctico.",
+    "modulos": [
+     "DHART2"
     ]
    }
   ]

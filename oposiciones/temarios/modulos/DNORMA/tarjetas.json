@@ -1,0 +1,410 @@
+[
+ {
+  "id": "DN31-001",
+  "pregunta": "¿Qué es una norma según la Ley de Industria?",
+  "respuesta": "Especificación técnica de aplicación repetitiva, de observancia no obligatoria, aprobada por un organismo reconocido con participación de las partes interesadas.",
+  "cita": "art. 8.3 Ley 21/1992, de Industria",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN31-002",
+  "pregunta": "¿Norma o reglamento técnico: cuál es obligatorio?",
+  "respuesta": "El reglamento técnico (establecido por una disposición). La norma es voluntaria salvo que la cite un reglamento o contrato.",
+  "cita": "art. 8.3 y 8.4 Ley 21/1992",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DN31-003",
+  "pregunta": "¿Qué es normalizar según la Ley de Industria?",
+  "respuesta": "Unificar criterios y posibilitar un lenguaje común en un campo de actividad concreto.",
+  "cita": "art. 8.5 Ley 21/1992",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN31-004",
+  "pregunta": "¿Cuándo nace el organismo alemán de normalización y qué norma famosa publica en 1922?",
+  "respuesta": "1917 (comité de normas de la industria alemana; nombre DIN desde 1975). DIN 476, formatos de papel serie A (W. Porstmann).",
+  "cita": "Historia de la normalización",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN31-005",
+  "pregunta": "¿Qué significa UNE y quién la elabora hoy?",
+  "respuesta": "«Una Norma Española». La Asociación Española de Normalización (UNE), desde 2017; antes AENOR (1986) e IRANOR (1945).",
+  "cita": "Historia de la normalización",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN31-006",
+  "pregunta": "¿Cuándo se funda ISO y dónde tiene su sede?",
+  "respuesta": "1947, Ginebra. Su nombre alude al griego isos, «igual».",
+  "cita": "ISO",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN31-007",
+  "pregunta": "¿Qué indica el código UNE-EN ISO 5457:2000?",
+  "respuesta": "Norma española que adopta una norma europea idéntica a la internacional ISO 5457; 2000 es el año de la edición UNE.",
+  "cita": "UNE-EN ISO 5457:2000",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN31-008",
+  "pregunta": "¿Qué norma regula hoy los tipos de línea?",
+  "respuesta": "UNE-EN ISO 128-2:2022, Convenciones básicas para las líneas.",
+  "cita": "UNE-EN ISO 128-2:2022",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN31-009",
+  "pregunta": "¿Qué norma regula los principios de acotación?",
+  "respuesta": "UNE-EN ISO 129-1:2019 (y A1:2021), Presentación de dimensiones y tolerancias. Principios generales.",
+  "cita": "UNE-EN ISO 129-1:2019",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN31-010",
+  "pregunta": "Medidas y área del formato A0",
+  "respuesta": "841 × 1189 mm; 1 m²; lados en proporción 1:√2.",
+  "cita": "UNE-EN ISO 5457 / ISO 216",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN31-011",
+  "pregunta": "¿Por qué la serie A usa la proporción 1:√2?",
+  "respuesta": "Es la única proporción que se conserva al partir el rectángulo por la mitad.",
+  "cita": "Formatos A",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN31-012",
+  "pregunta": "Serie de grosores de línea",
+  "respuesta": "0,13 - 0,18 - 0,25 - 0,35 - 0,5 - 0,7 - 1 - 1,4 - 2 mm (razón √2); gruesa/fina 2:1.",
+  "cita": "Serie ISO 128 (líneas)",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN31-013",
+  "pregunta": "¿Qué línea se usa para ejes de simetría?",
+  "respuesta": "Fina de trazo y punto (no de trazos).",
+  "cita": "Serie ISO 128 (líneas)",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DN31-014",
+  "pregunta": "Diferencia entre croquis, boceto y plano",
+  "respuesta": "Boceto: exploratorio, creativo. Croquis: a mano alzada, proporcionado y completo. Plano: delineado y a escala.",
+  "cita": "Tema 31, apdo. 1.5",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN31-015",
+  "pregunta": "Primer criterio para elegir el alzado",
+  "respuesta": "La vista que da más información de la forma, con menos ocultas y en posición de trabajo o fabricación.",
+  "cita": "Tema 31, apdo. 1.5",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN31-016",
+  "pregunta": "Principio de unicidad de la acotación",
+  "respuesta": "Cada elemento se acota una sola vez, en la vista que mejor lo muestra.",
+  "cita": "UNE-EN ISO 129-1 (principios)",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN31-017",
+  "pregunta": "Si un plano está a escala 1:5, ¿qué medida se escribe en la cota?",
+  "respuesta": "La medida real de la pieza, nunca la medida dibujada.",
+  "cita": "UNE-EN ISO 129-1 (principios)",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DN31-018",
+  "pregunta": "¿Qué indica una cota entre paréntesis?",
+  "respuesta": "Cota auxiliar: informativa, no se verifica ni lleva tolerancia.",
+  "cita": "UNE-EN ISO 129-1",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DN31-019",
+  "pregunta": "¿Qué sistema de acotación acumula errores?",
+  "respuesta": "El acotado en serie (cadena). El paralelo y el progresivo parten de una referencia común.",
+  "cita": "Tema 31, apdo. 1.6",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN32-001",
+  "pregunta": "¿Qué norma regula vistas, secciones y cortes?",
+  "respuesta": "UNE-EN ISO 128-3:2022.",
+  "cita": "UNE-EN ISO 128-3:2022",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN32-002",
+  "pregunta": "En el sistema europeo, ¿dónde va la planta y dónde el perfil izquierdo?",
+  "respuesta": "Planta debajo del alzado; perfil izquierdo a la derecha del alzado.",
+  "cita": "Primer diedro (método E)",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DN32-003",
+  "pregunta": "Diferencia entre corte y sección",
+  "respuesta": "Sección: solo la superficie cortada. Corte: superficie cortada más lo que se ve detrás.",
+  "cita": "Tema 32, apdo. 2.4",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN32-004",
+  "pregunta": "¿Cómo se indica el plano de corte?",
+  "respuesta": "Línea fina de trazo y punto, gruesa en extremos y cambios de dirección, con flechas y letras (A-A).",
+  "cita": "Serie ISO 128",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN32-005",
+  "pregunta": "¿Qué separa las dos mitades de un semicorte?",
+  "respuesta": "El eje de simetría (trazo y punto), nunca una línea gruesa.",
+  "cita": "Tema 32, apdo. 2.5",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DN32-006",
+  "pregunta": "En un corte por planos paralelos, ¿se dibuja el escalón entre planos?",
+  "respuesta": "No: se representa como si fuera un único plano.",
+  "cita": "Tema 32, apdo. 2.5",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DN32-007",
+  "pregunta": "¿Para qué sirve el corte por planos concurrentes (girado)?",
+  "respuesta": "Para piezas de revolución con elementos a distintos ángulos: uno de los planos se gira hasta el de proyección.",
+  "cita": "Tema 32, apdo. 2.5",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN32-008",
+  "pregunta": "Sección abatida frente a desplazada",
+  "respuesta": "Abatida: girada sobre la vista, contorno fino. Desplazada: fuera de la vista, contorno grueso y designada.",
+  "cita": "Tema 32, apdo. 2.6",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN32-009",
+  "pregunta": "Características del rayado",
+  "respuesta": "Líneas finas paralelas a 45°, iguales en todos los cortes de una misma pieza; piezas contiguas en otra dirección o separación.",
+  "cita": "Serie ISO 128",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN32-010",
+  "pregunta": "Elementos que no se rayan cortados longitudinalmente",
+  "respuesta": "Nervios, ejes macizos, tornillos, tuercas, pasadores, chavetas, remaches, bolas, radios de ruedas, dientes de engranajes.",
+  "cita": "Tema 32, apdo. 2.7",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DN32-011",
+  "pregunta": "¿Qué línea marca una rotura?",
+  "respuesta": "Continua fina a mano alzada o en zigzag.",
+  "cita": "Serie ISO 128",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN32-012",
+  "pregunta": "En una vista interrumpida, ¿qué longitud se acota?",
+  "respuesta": "La longitud real de la pieza.",
+  "cita": "Tema 32, apdo. 2.8",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DN32-013",
+  "pregunta": "Representación de una rosca exterior en vista",
+  "respuesta": "Cresta en línea gruesa, fondo en fina; en vista frontal, el fondo es un arco fino de unos 3/4.",
+  "cita": "UNE-EN ISO 6410-1 (edición no verificada)",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN32-014",
+  "pregunta": "¿Qué es una vista local?",
+  "respuesta": "Vista de un detalle (agujero, chavetero) en tercer diedro, unida a la principal por un eje.",
+  "cita": "Tema 32, apdo. 2.3",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN32-015",
+  "pregunta": "¿Qué línea representa piezas adyacentes o posiciones extremas?",
+  "respuesta": "Fina de trazo y doble punto.",
+  "cita": "Serie ISO 128",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN32-016",
+  "pregunta": "¿Qué es un convencionalismo gráfico?",
+  "respuesta": "Forma de representar acordada por la norma que se aparta de la proyección exacta para ganar claridad o rapidez.",
+  "cita": "Tema 32, apdo. 2.2",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN36-001",
+  "pregunta": "Definición de escala",
+  "respuesta": "Razón entre la medida en el dibujo y la medida real (E = dibujo/realidad).",
+  "cita": "UNE-EN ISO 5455:1996",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN36-002",
+  "pregunta": "¿5:1 es ampliación o reducción?",
+  "respuesta": "Ampliación: el primer término es el dibujo.",
+  "cita": "UNE-EN ISO 5455:1996",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DN36-003",
+  "pregunta": "Escalas de ampliación recomendadas",
+  "respuesta": "50:1, 20:1, 10:1, 5:1, 2:1.",
+  "cita": "UNE-EN ISO 5455:1996",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN36-004",
+  "pregunta": "Escalas de reducción recomendadas",
+  "respuesta": "1:2, 1:5, 1:10, 1:20, 1:50, 1:100, 1:200, 1:500, 1:1000, 1:2000, 1:5000, 1:10000.",
+  "cita": "UNE-EN ISO 5455:1996",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN36-005",
+  "pregunta": "Si la escala es 1:2, ¿qué fracción del área real ocupa el dibujo?",
+  "respuesta": "1/4 (las áreas se multiplican por la razón al cuadrado).",
+  "cita": "Semejanza",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DN36-006",
+  "pregunta": "Ventaja de la escala gráfica",
+  "respuesta": "Sigue siendo válida aunque el plano se amplíe o reduzca.",
+  "cita": "Tema 36, apdo. 3.3",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN36-007",
+  "pregunta": "¿Qué es la contraescala o talón?",
+  "respuesta": "Segmento a la izquierda del 0 de la escala gráfica, subdividido para leer fracciones de la unidad.",
+  "cita": "Tema 36, apdo. 3.5",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN36-008",
+  "pregunta": "¿Qué permite la escala transversal?",
+  "respuesta": "Apreciar centésimas de la unidad mediante transversales y semejanza (Tales).",
+  "cita": "Tema 36, apdo. 3.5",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN36-009",
+  "pregunta": "¿Qué escala de reducción eliges si el cálculo da 0,4?",
+  "respuesta": "La normalizada inmediatamente inferior: 1:5 (0,2), porque 1:2 no cabe.",
+  "cita": "Tema 36, apdo. 3.7",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN36-010",
+  "pregunta": "Escalas habituales de plantas de vivienda",
+  "respuesta": "1:50 y 1:100.",
+  "cita": "Tema 36, apdo. 3.8",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN36-011",
+  "pregunta": "¿A qué escala es el Mapa Topográfico Nacional clásico del IGN?",
+  "respuesta": "1:50.000 (y la serie 1:25.000).",
+  "cita": "Tema 36, apdo. 3.8",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN36-012",
+  "pregunta": "¿Qué transformación geométrica materializa el pantógrafo?",
+  "respuesta": "La homotecia.",
+  "cita": "Tema 36, apdo. 3.6",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN36-013",
+  "pregunta": "¿Qué es el Modulor?",
+  "respuesta": "Sistema de proporciones de Le Corbusier (1948) basado en la estatura humana y la sección áurea.",
+  "cita": "Le Corbusier, El Modulor",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DN36-014",
+  "pregunta": "Diferencia entre escala y proporción",
+  "respuesta": "Escala: relación dibujo/realidad. Proporción: relación de las partes entre sí y con el todo.",
+  "cita": "Tema 36, apdo. 3.9",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN36-015",
+  "pregunta": "En CAD, ¿a qué escala se dibuja el modelo?",
+  "respuesta": "Siempre a 1:1 en el espacio modelo; la escala se aplica al imprimir o en las ventanas del espacio papel.",
+  "cita": "Tema 36, apdo. 3.8 bis",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DN36-016",
+  "pregunta": "Un segmento de 7,5 cm en un plano 1:200, ¿cuánto mide en la realidad?",
+  "respuesta": "15 m (7,5 × 200 = 1500 cm).",
+  "cita": "Tema 36, apdo. 3.8 bis",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "nivel": "basico"
+ }
+]

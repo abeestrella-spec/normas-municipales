@@ -153,7 +153,7 @@ Si tiene desperfectos y el titular no aparece en **48 horas**, se retira de inme
 
 **Grúa (art. 144).** Procede, entre otros casos:
 - por peligro o perturbación grave;
-- cuando se **rebasa el doble del tiempo** abonado en la ORA o no se exhibe distintivo;
+- cuando se **rebasa el doble del tiempo** abonado en la ORA o no se exhibe distintivo (art. 144.1.e). **Ojo:** hoy el art. 105.1.g TRLSV fija la retirada al rebasar el **triple** del tiempo abonado, y la ley prevalece sobre la ordenanza de 2001;
 - cuando el vehículo lleva **24 horas** denunciado sin moverse;
 - por ruido del autorradio o por una alarma que suena sin motivo.
 
@@ -200,7 +200,7 @@ En el **interior** (Anexo II), por ejemplo, el máximo en dormitorios es de 32 d
 
 **Otras reglas.**
 - Las **obras** no se hacen de 23:01 a 08:00 y no pueden superar 85 dB(A) a 5 m, salvo las urgentes autorizadas (art. 14).
-- Está prohibido usar aparatos de sonido, instrumentos musicales o publicidad sonora en la vía pública, salvo festejos tradicionales o autorización (art. 16).
+- Está prohibido usar aparatos de sonido, instrumentos musicales o publicidad sonora en la vía pública, salvo alarma o emergencia, festejos tradicionales o razones de interés público o social (art. 16).
 - En el interior de los locales el límite es de **90 dB(A)** (art. 23). Por encima hay que colocar un cartel amarillo de advertencia (Anexo VI).
 - Las alarmas necesitan autorización y registro (arts. 24-25). Las pruebas excepcionales se hacen de 10:00 a 18:00 en días laborables; las rutinarias, una vez al mes durante un máximo de 5 minutos (art. 26).
 - Los locales con música deben tener **puertas y ventanas cerradas** (art. 27).
@@ -246,8 +246,8 @@ Publicada en el **BOP 10 de 16-1-2009** y modificada en el **BOP 112 de 13-6-201
 | V (21-26) | Inspección, infracciones y sanciones |
 
 **El cartel (art. 9).** Es obligatorio en **todos** los establecimientos en los que se **vendan, dispensen o consuman** bebidas alcohólicas, sin excepciones.
-- Texto: «Prohibida la venta de bebidas alcohólicas a los menores de 18 años. El consumo abusivo de alcohol es causa de accidentes y de problemas graves de salud».
-- Va en el acceso y en el interior, junto a la caja, con uno por mostrador.
+- Texto: «Prohibida la venta de bebidas alcohólicas a los menores de 18 años. El consumo abusivo de alcohol es causa de accidentes y de problemas graves de salud. Ley 3/1994, modificada por la Ley 3/2007».
+- Va en el acceso y en el interior (preferentemente en la zona de pago); donde hay mostrador, detrás de él, uno por cada mostrador (art. 9.2-3).
 - Mide como mínimo **21 cm de diámetro**.
 
 **Publicidad.** Está prohibida a menos de **100 m** de la entrada de centros educativos de menores (art. 6.1).
@@ -408,14 +408,14 @@ Publicada en el **BOP 99 de 27-5-1999** y corregida en el **BOP 109 de 10-6-1999
 - Responde el **poseedor** del animal y, subsidiariamente, el propietario (art. 8).
 - Hay que identificar y censar al animal; el titular debe ser mayor de edad (art. 11).
 - La desaparición se denuncia ante la Policía Local en **5 días** (art. 11).
-- En una vivienda pueden convivir como máximo **3 perros o 3 gatos adultos, o 10 aves**; para más hace falta licencia (art. 13).
+- En una vivienda pueden convivir como máximo **3 perros o 3 gatos adultos, o 10 aves**; para más hace falta licencia (art. 16).
 
 **En la vía pública.**
-- Los perros van **con correa o cadena** (art. 22).
+- Los perros van **con correa o cadena** (art. 23).
 - Los **peligrosos** llevan correa de **1 m como máximo y bozal**, y no pueden llevarlos menores de edad (arts. 22-23).
-- No pueden entrar en **zonas ajardinadas ni en parques infantiles** (art. 24).
-- En las zonas para perros pueden ir **sueltos** en horario fijado: en verano (21 de marzo a 21 de octubre) de 22 a 8 h y en invierno de 20 a 8 h (art. 25).
-- Las deyecciones se recogen; si el agente lo requiere y el dueño no lo hace, se sanciona (art. 27).
+- No pueden entrar en **zonas ajardinadas ni en parques infantiles** (art. 25).
+- En las zonas para perros habilitadas pueden ir **sueltos** bajo vigilancia; en las zonas verdes que determine el Ayuntamiento, en horario fijado: en verano (21 de marzo a 21 de octubre) de 22 a 8 h y en invierno de 20 a 8 h (art. 26). Los peligrosos nunca sueltos ni sin bozal.
+- Las deyecciones se recogen; si el agente lo requiere y el dueño no lo hace, se sanciona (art. 27, **derogado expresamente** por la Ordenanza de limpieza y residuos de 2014, disposición derogatoria; hoy rige su art. 18; la misma disposición derogatoria incluyó el art. 15 de la de convivencia).
 - Está prohibido alimentar palomas y animales vagabundos (art. 30).
 - Si un perro muerde, el propietario presenta la cartilla a la Policía Local (art. 31).
 - Los **perros guía** quedan exentos de las prohibiciones de acceso (art. 37).
@@ -432,7 +432,7 @@ Publicada en el **BOP 99 de 27-5-1999** y corregida en el **BOP 109 de 10-6-1999
 - **Graves**: llevar perros peligrosos sin medidas o agresiones con lesiones leves.
 - **Muy graves**: **abandonar** al animal, matarlo, organizar peleas o envenenar.
 
-**Medidas cautelares.** La Policía Local puede adoptarlas por propia autoridad (art. 68).
+**Medidas cautelares.** La Policía Local puede adoptarlas por propia autoridad (art. 69).
 
 **Multas (art. 74), en pesetas:**
 

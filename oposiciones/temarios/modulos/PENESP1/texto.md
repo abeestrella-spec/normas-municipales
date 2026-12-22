@@ -98,7 +98,7 @@ Ejemplo: un puñetazo en una pelea en la calle Varillas que rompe la nariz y req
 
 En el examen de 2025 (turno de movilidad) aparecieron tres preguntas sobre violencia de género, dos de ellas de reserva (marco de prevención, concepto de la ONU y contenido de la LO 1/2004): es un tema con muchas probabilidades.
 
-**La LO 1/2004 en lo penal (Título IV).** Modificó el Código Penal para proteger a la mujer víctima: agravó las **lesiones** (art. 36 → art. 148.4.º CP), los **malos tratos** (art. 37 → art. 153 CP), las **amenazas leves** (art. 38 → art. 171.4, 5 y 6 CP), las **coacciones leves** (art. 39 → art. 172.2 CP) y el **quebrantamiento** (art. 40 → art. 468 CP). Además creó los **Juzgados de Violencia sobre la Mujer** (art. 43 → art. 87 bis LOPJ) con competencia para instruir los delitos de homicidio, aborto, lesiones, contra la libertad, la integridad moral, sexuales o cualquier otro cometido con violencia o intimidación contra la mujer pareja o expareja, y para adoptar las **órdenes de protección** (art. 44 → art. 87 ter LOPJ).
+**La LO 1/2004 en lo penal (Título IV).** Modificó el Código Penal para proteger a la mujer víctima: agravó las **lesiones** (art. 36 → art. 148.4.º CP), los **malos tratos** (art. 37 → art. 153 CP), las **amenazas leves** (art. 38 → art. 171.4, 5 y 6 CP), las **coacciones leves** (art. 39 → art. 172.2 CP) y el **quebrantamiento** (art. 40 → art. 468 CP). Además creó los **Juzgados de Violencia sobre la Mujer** (art. 43 → art. 87 bis LOPJ) con competencia para instruir los delitos de homicidio, aborto, lesiones, contra la libertad, la integridad moral, sexuales o cualquier otro cometido con violencia o intimidación contra la mujer pareja o expareja, y para adoptar las **órdenes de protección** (art. 44 → art. 87 ter LOPJ). Desde la **LO 1/2025** esos juzgados son las **Secciones de Violencia sobre la Mujer** de los Tribunales de Instancia (art. 89 LOPJ).
 
 **Tabla de delitos de violencia de género y doméstica:**
 
@@ -146,7 +146,7 @@ El art. 163.4 te interesa: un ciudadano que retiene a alguien y lo entrega a la 
 
 **Autoridad o funcionario (art. 167).** La autoridad o funcionario que, **fuera de los casos permitidos por la ley y sin mediar causa por delito**, cometa estos hechos: pena en su **mitad superior**, pudiendo llegar a la superior en grado, más **inhabilitación absoluta de 8 a 12 años**. También se castiga al funcionario que no reconozca la detención u oculte el paradero del detenido (**desaparición forzada**, art. 167.2.a).
 
-> **Trampa típica:** si **media causa por delito** (hay indicios de delito) pero el agente incumple garantías, no se aplica el art. 167, sino otros delitos contra las garantías constitucionales (arts. 530 y ss., tema 32). El art. 167 exige actuar **sin causa por delito**.
+> **Trampa típica:** si **media causa por delito** (hay indicios de delito) pero el agente incumple garantías, no se aplica el art. 167, sino otros delitos contra las garantías constitucionales (arts. 530 y ss., tema 32). El art. 167.1 exige actuar **sin causa por delito**; la excepción es no reconocer la privación de libertad u ocultar el paradero (art. 167.2.a), que se castiga **medie o no** causa por delito.
 
 ## 5. Amenazas y coacciones (arts. 169 a 172 quater)
 
@@ -249,7 +249,7 @@ Si concurren **dos o más**, mitad superior (180.2). Si el culpable se prevale d
 | Con violencia, intimidación, superioridad, voluntad anulada… (modalidades del 178.2 y 3) | prisión de **5 a 10 años** |
 | Acceso carnal o introducción de miembros u objetos por las dos primeras vías | **8 a 12 años**; con las modalidades anteriores, **12 a 15 años** |
 
-Mitad superior si concurren agravantes como actuación conjunta, especial vulnerabilidad y, **en todo caso, si la víctima es menor de 4 años**, pareja del autor, prevalimiento, armas, sumisión química u organización criminal (181.5).
+Mitad superior si concurren agravantes como actuación conjunta, violencia extrema, especial vulnerabilidad (**en todo caso, víctima menor de 4 años**), ser o haber sido pareja del autor, prevalimiento, armas, sumisión química u organización criminal (181.5).
 
 **Otros delitos con menores de 16:**
 - Hacer presenciar actos sexuales con fines sexuales (art. 182): prisión de 6 meses a 2 años.
@@ -268,7 +268,7 @@ Mitad superior si concurren agravantes como actuación conjunta, especial vulner
 
 **Disposiciones comunes (arts. 191 a 194 bis):**
 - **Perseguibilidad** (art. 191): para las **agresiones sexuales y el acoso sexual** hace falta **denuncia** de la persona agraviada, de su representante legal o **querella del Ministerio Fiscal**. Si la víctima es **menor**, persona con discapacidad necesitada de especial protección o desvalida, **basta la denuncia del Ministerio Fiscal**. El **perdón** del ofendido **no extingue** la acción penal ni la responsabilidad.
-- **Libertad vigilada obligatoria** tras la prisión (art. 192.1): de **5 a 10 años** si algún delito es grave; de **1 a 5 años** si son menos graves.
+- **Libertad vigilada obligatoria** tras la prisión (art. 192.1): de **5 a 10 años** si algún delito es grave; de **1 a 5 años** si son menos graves (si es un solo delito menos grave de un delincuente primario, el tribunal puede no imponerla).
 - **Inhabilitación** para profesiones con contacto regular y directo con menores (art. 192.3).
 - **Clausura definitiva** de locales usados en delitos de los capítulos IV y V (art. 194).
 - Las penas se imponen **sin perjuicio** de las que correspondan por los actos de violencia física o psíquica (art. 194 bis).
@@ -430,7 +430,7 @@ Cadena de la estafa: **engaño → error → acto de disposición → perjuicio*
 
 **Daños con incendio o explosión (art. 266):** prisión de 1 a 3 años (más si son agravados). **Daños imprudentes** (art. 267): solo los causados por **imprudencia grave** de cuantía **superior a 80.000 euros**: multa de 3 a 9 meses; solo por **denuncia**, y el **perdón extingue** la acción. Un golpe por despiste a un coche aparcado es asunto civil, no penal.
 
-**Excusa absolutoria entre parientes (art. 268).** **Están exentos de responsabilidad criminal y sujetos únicamente a la civil** los **cónyuges** que no estén separados legalmente o de hecho o en proceso de separación, divorcio o nulidad, y los **ascendientes, descendientes y hermanos** por naturaleza o adopción, así como los **afines en primer grado si viviesen juntos**, por los delitos **patrimoniales** que se causen entre sí, **siempre que no concurra violencia o intimidación, o abuso de la vulnerabilidad de la víctima** (por edad, enfermedad o discapacidad). No se aplica a los **extraños** que participen. Salió como pregunta de reserva en 2025.
+**Excusa absolutoria entre parientes (art. 268).** **Están exentos de responsabilidad criminal y sujetos únicamente a la civil** los **cónyuges** que no estén separados legalmente o de hecho o en proceso de separación, divorcio o nulidad, y los **ascendientes, descendientes y hermanos** por naturaleza o adopción, así como los **afines en primer grado si viviesen juntos**, por los delitos **patrimoniales** que se causen entre sí, **siempre que no concurra violencia o intimidación, o abuso de la vulnerabilidad de la víctima** (por razón de edad o de discapacidad). No se aplica a los **extraños** que participen. Salió como pregunta de reserva en 2025.
 
 **Actos preparatorios (art. 269):** se castigan la provocación, conspiración y proposición para el **robo, extorsión, estafa o apropiación indebida**.
 

@@ -148,7 +148,7 @@ Regla: solo actúan en **su municipio** (art. 51.3 LOFCS; art. 4 Ley 9/2003). Ex
 | Supuesto | Requisitos | Norma |
 |---|---|---|
 | **Emergencia** fuera del municipio | Requerimiento de la autoridad competente **y** situación de emergencia; autorización de la **Junta Local de Seguridad** o, en su caso, del **Alcalde**; actúan bajo la dependencia del Alcalde del municipio donde actúan, a través del mando de mayor categoría desplazado | art. 15.1 Ley 9/2003; art. 51.3 LOFCS |
-| **Protección de autoridades locales** que salen del término | Dispensados de uniformidad | art. 15.2 Ley 9/2003; art. 51.3 párr. 2 LOFCS |
+| **Protección de autoridades locales** que salen del término | Autorización del Ministerio del Interior o de la autoridad autonómica con policía propia (LOFCS); pueden ir dispensados de uniformidad (Ley 9/2003) | art. 15.2 Ley 9/2003; art. 51.3 párr. 2 LOFCS |
 | **Convenio entre ayuntamientos** para necesidades eventuales | Aceptación del policía; tiempo determinado; **comisión de servicios**; mando del Alcalde y mandos del municipio de destino; comunicar a la Consejería **en un mes** | art. 16 Ley 9/2003 |
 | **Asociación de municipios limítrofes** sin recursos suficientes | Misma Comunidad; autorización del Ministerio del Interior o de la Comunidad | disp. adic. 5.ª LOFCS |
 
@@ -411,7 +411,7 @@ Lo que **sí** queda en la Ley 9/2003:
 - **Órgano competente:** el **Alcalde** incoa el expediente y sanciona; el que incoa nombra **instructor** y, en su caso, **secretario** (art. 47).
 - **Medidas preventivas** (art. 48): **suspensión provisional** de **hasta seis meses** (se computa en la sanción); **retirada temporal del arma y de la credencial**; **prohibición de acceso** a las dependencias sin autorización.
 
-> **Trampa típica:** en el CNP las sanciones las imponen el Ministro, el Secretario de Estado o el Director General (art. 13 LO 4/2010). En la Policía Local, **el Alcalde** (art. 47 Ley 9/2003).
+> **Trampa típica:** en el CNP las sanciones las imponen el Ministro, el Secretario de Estado o el Director General, y las de faltas leves también otros órganos, como los Delegados del Gobierno o los jefes de comisaría (art. 13 LO 4/2010). En la Policía Local, **el Alcalde** (art. 47 Ley 9/2003).
 
 ### 14.2. Faltas (LO 4/2010)
 

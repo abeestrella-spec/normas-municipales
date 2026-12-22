@@ -203,7 +203,7 @@ Se basan en la **peligrosidad criminal** del sujeto, exteriorizada en la comisi�
 
 **Correspondencia con las eximentes:** al exento por **anomalía psíquica** (art. 20.1.º), internamiento para tratamiento médico o educación especial (art. 101); al exento por **intoxicación** (20.2.º), internamiento en **centro de deshabituación** (art. 102); al exento por **alteración de la percepción** (20.3.º), internamiento en **centro educativo especial** (art. 103). El internamiento **no puede exceder** del tiempo que habría durado la pena de prisión. En las **eximentes incompletas** se pueden imponer pena y medida; la medida se cumple primero y se **abona** a la pena (arts. 99 y 104).
 
-La **libertad vigilada** (art. 106) somete al condenado a control judicial: estar localizable por aparatos electrónicos, presentarse periódicamente, prohibiciones de aproximarse o comunicarse con la víctima, de acudir a lugares, programas formativos, tratamiento médico, etc. Es obligatoria, tras la prisión, en los delitos sexuales (art. 192).
+La **libertad vigilada** (art. 106) somete al condenado a control judicial: estar localizable por aparatos electrónicos, presentarse periódicamente, prohibiciones de aproximarse o comunicarse con la víctima, de acudir a lugares, programas formativos, tratamiento médico, etc. Se impone tras la prisión en los delitos sexuales (art. 192.1); el tribunal solo puede prescindir de ella cuando se trata de un único delito menos grave cometido por un delincuente primario.
 
 El juez de vigilancia penitenciaria eleva **al menos una vez al año** propuesta de mantenimiento, cese, sustitución o suspensión de la medida privativa de libertad (art. 98).
 

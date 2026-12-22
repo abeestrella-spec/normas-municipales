@@ -214,6 +214,39 @@ El tribunal de Sacyl pregunta por varios **procedimientos internos** de prevenci
 
 Consejos prácticos (buenas prácticas de ergonomía, no textos legales): la parte superior de la pantalla, a la altura de los ojos o algo por debajo; la pantalla a una distancia cómoda (en torno a un brazo); la pantalla perpendicular a la ventana para evitar reflejos; pies apoyados en el suelo o en el reposapiés; muñecas rectas; levantarse y cambiar de postura con frecuencia; descansar la vista mirando a lo lejos.
 
+## 12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)
+
+El tema 21 empieza por los conceptos antes de llegar a la Ley 31/1995 (LPRL). Comprobado en el BOE el 22-12-2026 lo que cita artículos; el resto es doctrina (no verificado en norma).
+
+**Trabajo.** Actividad humana, física o intelectual, orientada a producir bienes o prestar servicios a cambio de una contraprestación (no verificado). Al modificar el entorno (herramientas, turnos, organización) el trabajo puede dañar la salud o mejorarla: da sustento, relación social y desarrollo personal.
+
+**Salud.** La Organización Mundial de la Salud la define, en el preámbulo de su Constitución, como «un estado de completo **bienestar físico, mental y social**, y no solamente la **ausencia de afecciones o enfermedades**» (texto de la OMS, no consultado en esta sesión). Tres dimensiones: física, mental y social.
+
+**Condiciones de trabajo (art. 4.7 LPRL).** Cualquier característica del trabajo que pueda tener una **influencia significativa en la generación de riesgos**. Incluye expresamente:
+- las características de **locales, instalaciones, equipos, productos** y útiles;
+- los **agentes físicos, químicos y biológicos** y sus intensidades o concentraciones;
+- los **procedimientos** para usar esos agentes;
+- las demás características, incluidas las de **organización y ordenación** del trabajo.
+
+**Riesgo, daño y prevención (art. 4).**
+
+| Concepto | Definición legal |
+|---|---|
+| Prevención | Actividades o medidas en todas las fases de la actividad para **evitar o disminuir** los riesgos del trabajo |
+| Riesgo laboral | **Posibilidad** de que un trabajador sufra un daño derivado del trabajo; se valora con **probabilidad y severidad** |
+| Daños derivados del trabajo | Enfermedades, patologías o lesiones sufridas **con motivo u ocasión** del trabajo |
+| Equipo de protección individual | El destinado a ser **llevado o sujetado** por el trabajador para protegerle |
+
+**El trabajo y la salud: ejemplos de patrulla.** Riesgos de seguridad (atropello regulando el tráfico, agresión), higiénicos (frío, calor, ruido), ergonómicos (chaleco, horas en coche) y psicosociales (turno de noche, intervenciones traumáticas). La clasificación es doctrinal (no verificada). Los daños pueden ser accidente de trabajo o enfermedad profesional (se definen en la Ley General de la Seguridad Social, módulo SS).
+
+**Marco normativo básico.** Constitución, **art. 40.2** (los poderes públicos velan por la **seguridad e higiene en el trabajo**) y art. 15 (vida e integridad); la **LPRL**; sus reglamentos (RD 39/1997 de los Servicios de Prevención, RD 486/1997 de lugares de trabajo, RD 773/1997 de EPI).
+
+**¿Se aplica a la Policía Local?** La LPRL alcanza al personal funcionario (art. 3.1), pero **no se aplica en las actividades cuyas particularidades lo impidan** en las funciones públicas de **policía**, seguridad y resguardo aduanero (art. 3.2), y entonces **inspira** la normativa específica. No es una exclusión de la persona: en la actividad ordinaria (vehículos, oficina, formación) se protege al policía como a cualquier empleado municipal; lo que se excluye es la parte incompatible con la función policial (intervenir ante un agresor armado).
+
+> **Trampa típica:** pregunta de 2025: la respuesta correcta era que la Ley **no se aplica en aquellas actividades cuyas particularidades lo impidan** en las funciones de Policía. «Se aplica a los policías sin más» o «nunca se aplica a la policía» son falsas.
+
+**Ideas para fijar** (desarrolladas en las secciones 2 a 9): objeto de la Ley, promover seguridad y salud mediante la prevención (art. 2.1); principios de la acción preventiva (art. 15); derecho a protección eficaz y deber correlativo del empresario (art. 14); obligaciones del trabajador (art. 29); Delegados de Prevención y Comité de Seguridad y Salud (arts. 35 y 38).
+
 ## Para recordar
 
 1. LPRL: objeto = **promover la seguridad y la salud** de los trabajadores mediante la prevención (art. 2.1). Sus normas laborales son **Derecho necesario mínimo indisponible** (art. 2.2).

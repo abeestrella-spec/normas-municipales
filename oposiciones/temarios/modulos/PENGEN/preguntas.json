@@ -1,0 +1,410 @@
+[
+ {
+  "id": "PENGEN-N001",
+  "enunciado": "Según el Código Penal vigente, las leyes penales que favorezcan al reo:",
+  "opciones": {
+   "a": "Tienen efecto retroactivo, aunque al entrar en vigor hubiera recaído sentencia firme y el sujeto estuviese cumpliendo condena.",
+   "b": "Solo se aplican a los hechos cometidos después de su entrada en vigor.",
+   "c": "Tienen efecto retroactivo solo si no ha recaído sentencia firme.",
+   "d": "Tienen efecto retroactivo solo si el juez lo acuerda de oficio, sin oír al reo."
+  },
+  "correcta": "a",
+  "cita": "art. 2.2 CP",
+  "explicacion": "El art. 2.2 da efecto retroactivo a la ley favorable incluso con sentencia firme y condena en cumplimiento. La b) y la c) limitan lo que la ley no limita. La d) es falsa: en caso de duda sobre la ley más favorable, será oído el reo.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N002",
+  "enunciado": "A los efectos de determinar la ley penal aplicable en el tiempo, los delitos se consideran cometidos:",
+  "opciones": {
+   "a": "En el momento en que se produce el resultado.",
+   "b": "En el momento en que se presenta la denuncia.",
+   "c": "En el momento en que el sujeto ejecuta la acción u omite el acto que estaba obligado a realizar.",
+   "d": "En el momento en que el juez de instrucción incoa diligencias."
+  },
+  "correcta": "c",
+  "cita": "art. 7 CP",
+  "explicacion": "El art. 7 fija el momento en la acción u omisión. El resultado (a), la denuncia (b) o la incoación (d) no determinan la ley aplicable.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N003",
+  "enunciado": "Cuando un mismo hecho puede calificarse con arreglo a dos preceptos del Código Penal y no se trata de un concurso de delitos, la primera regla que se aplica es:",
+  "opciones": {
+   "a": "El precepto penal más grave excluye los que castiguen el hecho con pena menor.",
+   "b": "Se aplicará el precepto más favorable al reo.",
+   "c": "El precepto subsidiario se aplicará con preferencia al principal.",
+   "d": "El precepto especial se aplicará con preferencia al general."
+  },
+  "correcta": "d",
+  "cita": "art. 8.1.ª CP",
+  "explicacion": "La regla 1.ª del art. 8 es la especialidad. La de mayor gravedad (a) es la 4.ª y solo funciona en defecto de las demás. La c) invierte la regla 2.ª (el subsidiario solo se aplica en defecto del principal). La b) no figura en el art. 8.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N004",
+  "enunciado": "Las acciones u omisiones imprudentes:",
+  "opciones": {
+   "a": "Se castigan siempre, con la pena inferior en grado a la del delito doloso.",
+   "b": "Nunca constituyen delito, solo infracción administrativa.",
+   "c": "Solo se castigarán cuando expresamente lo disponga la ley.",
+   "d": "Solo se castigan si producen la muerte de una persona."
+  },
+  "correcta": "c",
+  "cita": "art. 12 CP",
+  "explicacion": "El art. 12 exige previsión expresa. No hay castigo general de la imprudencia (a). Hay delitos imprudentes, como el homicidio o las lesiones imprudentes, luego la b) es falsa, y no solo el homicidio (d): también lesiones (art. 152) o daños de más de 80.000 euros (art. 267).",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N005",
+  "enunciado": "Cuando la pena, por su extensión, pueda considerarse a la vez como leve y como menos grave, el delito se considerará:",
+  "opciones": {
+   "a": "Menos grave.",
+   "b": "Leve.",
+   "c": "Grave.",
+   "d": "Lo decide el juez según las circunstancias."
+  },
+  "correcta": "b",
+  "cita": "art. 13.4 CP",
+  "explicacion": "El art. 13.4 resuelve el caso a favor de la categoría leve. Si la duda es entre grave y menos grave, el delito es grave (c es la regla del otro supuesto). No hay margen judicial (d).",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N006",
+  "enunciado": "Una patrulla sorprende a un individuo cuando ya ha roto el cristal de un turismo en la calle Zamora y está intentando arrancarlo, sin conseguirlo por la llegada de los agentes. Respecto del robo del vehículo, ¿qué pena le corresponde según las reglas generales?",
+  "opciones": {
+   "a": "La pena inferior en uno o dos grados a la del delito consumado.",
+   "b": "La misma que al delito consumado, porque ya inició la ejecución.",
+   "c": "Ninguna, porque el delito no se consumó.",
+   "d": "La pena superior en grado por haber sido sorprendido in fraganti."
+  },
+  "correcta": "a",
+  "cita": "arts. 16.1 y 62 CP",
+  "explicacion": "Hay tentativa: principio de ejecución por hechos exteriores y no se produce el resultado por causa ajena a su voluntad (la llegada policial). El art. 62 fija pena inferior en uno o dos grados. La c) confunde tentativa con desistimiento voluntario. La b) y la d) no tienen base legal.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N007",
+  "enunciado": "Existe proposición para delinquir cuando:",
+  "opciones": {
+   "a": "Dos o más personas se conciertan para la ejecución de un delito y resuelven ejecutarlo.",
+   "b": "El que ha resuelto cometer un delito invita a otra u otras personas a participar en él.",
+   "c": "Se incita directamente, por medio de la imprenta o ante una concurrencia de personas, a la perpetración de un delito.",
+   "d": "Se exponen ideas que ensalzan el crimen o enaltecen a su autor."
+  },
+  "correcta": "b",
+  "cita": "art. 17.2 CP",
+  "explicacion": "La b) reproduce el art. 17.2. La a) es la conspiración (art. 17.1), la c) la provocación (art. 18.1) y la d) la apología (art. 18.1, párrafo segundo).",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N008",
+  "enunciado": "Según el Código Penal, son responsables criminalmente de los delitos:",
+  "opciones": {
+   "a": "Los autores, los cómplices y los encubridores.",
+   "b": "Los autores, los inductores y los encubridores.",
+   "c": "Únicamente los autores materiales.",
+   "d": "Los autores y los cómplices."
+  },
+  "correcta": "d",
+  "cita": "art. 27 CP",
+  "explicacion": "El art. 27 solo menciona autores y cómplices. El encubrimiento (a y b) es hoy un delito autónomo contra la Administración de Justicia. Los inductores se consideran autores (art. 28), por eso no son una categoría aparte, y no solo responden los autores materiales (c).",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N009",
+  "enunciado": "El que coopera a la ejecución de un delito con un acto sin el cual no se habría efectuado:",
+  "opciones": {
+   "a": "Es cómplice.",
+   "b": "Es considerado autor.",
+   "c": "Es encubridor.",
+   "d": "No responde penalmente si no ejecuta materialmente el hecho."
+  },
+  "correcta": "b",
+  "cita": "art. 28 b) CP",
+  "explicacion": "El cooperador necesario se considera autor (art. 28, párrafo segundo, b). El cómplice (a) coopera con actos anteriores o simultáneos no imprescindibles (art. 29). El encubridor (c) actúa después y no es partícipe. La d) es falsa.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N010",
+  "enunciado": "Un chico de 13 años sustrae un teléfono móvil a un compañero en la plaza Mayor. Según la normativa vigente:",
+  "opciones": {
+   "a": "Responde conforme al Código Penal con la pena atenuada.",
+   "b": "Responde conforme a la Ley Orgánica 5/2000, reguladora de la responsabilidad penal de los menores.",
+   "c": "No se le exige responsabilidad conforme a la LO 5/2000 y se le aplican las normas sobre protección de menores.",
+   "d": "Responden penalmente sus padres en su lugar."
+  },
+  "correcta": "c",
+  "cita": "art. 19 CP; arts. 1.1 y 3 LO 5/2000",
+  "explicacion": "La LO 5/2000 se aplica a mayores de 14 y menores de 18 (art. 1.1). Al menor de 14 no se le exige responsabilidad con arreglo a esa ley y se aplican las normas de protección de menores (art. 3). El CP no se aplica a menores de 18 (a). La responsabilidad penal es personal; los padres no responden penalmente (d).",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N011",
+  "enunciado": "A los efectos penales se reputará autoridad:",
+  "opciones": {
+   "a": "El que por sí solo o como miembro de alguna corporación, tribunal u órgano colegiado tenga mando o ejerza jurisdicción propia.",
+   "b": "Todo el que participe en el ejercicio de funciones públicas.",
+   "c": "Únicamente los jueces y magistrados.",
+   "d": "Todo funcionario de carrera de los grupos A1 y A2."
+  },
+  "correcta": "a",
+  "cita": "art. 24.1 CP",
+  "explicacion": "La a) es la definición literal del art. 24.1. La b) es la definición de funcionario público (art. 24.2). La c) es incompleta: también son autoridad, entre otros, diputados, senadores y fiscales. La d) no existe en el CP.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N012",
+  "enunciado": "Las disposiciones relativas a la responsabilidad penal de las personas jurídicas:",
+  "opciones": {
+   "a": "Se aplican a todas las personas jurídicas, públicas y privadas.",
+   "b": "No son aplicables al Estado ni a las Administraciones públicas territoriales e institucionales.",
+   "c": "Solo se aplican a las administraciones locales cuando actúan como empresa.",
+   "d": "Se aplican a los ayuntamientos de más de 50.000 habitantes."
+  },
+  "correcta": "b",
+  "cita": "art. 31 quinquies.1 CP",
+  "explicacion": "El art. 31 quinquies.1 excluye al Estado, a las Administraciones públicas territoriales e institucionales, organismos reguladores, agencias, entidades públicas empresariales y organizaciones internacionales de derecho público. Las demás opciones inventan excepciones o umbrales.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N013",
+  "enunciado": "En la legítima defensa de la morada o sus dependencias, se reputará agresión ilegítima:",
+  "opciones": {
+   "a": "Solo el ataque con armas.",
+   "b": "Cualquier presencia de un extraño en la calle frente a la vivienda.",
+   "c": "La entrada indebida en aquella o estas.",
+   "d": "El ataque que ponga en grave peligro de deterioro los bienes del interior."
+  },
+  "correcta": "c",
+  "cita": "art. 20.4.º, primero CP",
+  "explicacion": "El art. 20.4.º dice literalmente que en defensa de la morada es agresión ilegítima la entrada indebida. La d) es la regla para la defensa de los bienes. La a) y la b) no figuran en la ley.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N014",
+  "enunciado": "¿Cuál de los siguientes NO es requisito del estado de necesidad como eximente?",
+  "opciones": {
+   "a": "Que el mal causado no sea mayor que el que se trate de evitar.",
+   "b": "Que la situación de necesidad no haya sido provocada intencionadamente por el sujeto.",
+   "c": "Que el necesitado no tenga, por su oficio o cargo, obligación de sacrificarse.",
+   "d": "Que exista una agresión ilegítima previa."
+  },
+  "correcta": "d",
+  "cita": "art. 20.5.º CP",
+  "explicacion": "La agresión ilegítima es requisito de la legítima defensa (art. 20.4.º), no del estado de necesidad. Las opciones a), b) y c) son los tres requisitos del art. 20.5.º.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N015",
+  "enunciado": "La atenuante de confesión requiere que el culpable confiese la infracción a las autoridades:",
+  "opciones": {
+   "a": "Antes de la celebración del juicio oral.",
+   "b": "Antes de conocer que el procedimiento judicial se dirige contra él.",
+   "c": "En cualquier momento, si además repara el daño.",
+   "d": "Dentro de las 72 horas siguientes a su detención."
+  },
+  "correcta": "b",
+  "cita": "art. 21.4.ª CP",
+  "explicacion": "El límite de la confesión es conocer que el procedimiento se dirige contra él. Antes del juicio oral (a) es el límite de la atenuante de reparación del daño (art. 21.5.ª). La c) y la d) no tienen base legal.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N016",
+  "enunciado": "Ejecutar el hecho aumentando deliberada e inhumanamente el sufrimiento de la víctima, causándole padecimientos innecesarios para la ejecución del delito, es:",
+  "opciones": {
+   "a": "Ensañamiento, circunstancia agravante.",
+   "b": "Abuso de superioridad.",
+   "c": "Alevosía.",
+   "d": "Abuso de confianza."
+  },
+  "correcta": "a",
+  "cita": "art. 22.5.ª CP",
+  "explicacion": "La descripción es la del ensañamiento (art. 22.5.ª). La alevosía (22.1.ª) busca asegurar la ejecución sin riesgo; el abuso de superioridad (22.2.ª) aprovecha un desequilibrio de fuerzas; el abuso de confianza (22.6.ª) se apoya en una relación de confianza.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N017",
+  "enunciado": "A efectos de la agravante de reincidencia:",
+  "opciones": {
+   "a": "Se computan todos los antecedentes penales, incluidos los cancelados.",
+   "b": "Basta haber sido condenado antes por cualquier delito.",
+   "c": "Las condenas impuestas en otros Estados de la Unión Europea nunca producen reincidencia.",
+   "d": "Es necesario haber sido condenado ejecutoriamente por un delito comprendido en el mismo título del Código, siempre que sea de la misma naturaleza."
+  },
+  "correcta": "d",
+  "cita": "art. 22.8.ª CP",
+  "explicacion": "La d) recoge los requisitos del art. 22.8.ª. No se computan los antecedentes cancelados o cancelables (a). No sirve cualquier delito (b). Las condenas firmes de otros Estados de la UE sí producen reincidencia salvo cancelación (c).",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N018",
+  "enunciado": "La pena de multa se impondrá, salvo que la ley disponga otra cosa, por el sistema de días-multa, con una extensión:",
+  "opciones": {
+   "a": "Mínima de diez días y máxima de dos años.",
+   "b": "Mínima de un día y máxima de un año.",
+   "c": "Mínima de un mes y máxima de cinco años.",
+   "d": "Mínima de diez días y máxima de cinco años, también para personas físicas."
+  },
+  "correcta": "a",
+  "cita": "art. 50.3 CP",
+  "explicacion": "El art. 50.3 fija de 10 días a 2 años. El máximo de 5 años es solo para personas jurídicas (por eso falla la d). La b) y la c) no corresponden a ningún límite legal.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N019",
+  "enunciado": "Según el Código Penal, NO se reputarán penas:",
+  "opciones": {
+   "a": "La localización permanente.",
+   "b": "La privación del derecho a conducir vehículos a motor y ciclomotores.",
+   "c": "La detención y prisión preventiva y las demás medidas cautelares de naturaleza penal.",
+   "d": "Los trabajos en beneficio de la comunidad."
+  },
+  "correcta": "c",
+  "cita": "art. 34.1 CP",
+  "explicacion": "El art. 34.1 dice que la detención y prisión preventiva y las medidas cautelares penales no son penas. La localización permanente es pena privativa de libertad (art. 35) y la privación de conducir y los TBC son penas privativas de derechos (art. 39).",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N020",
+  "enunciado": "Si el condenado no satisface la multa impuesta, quedará sujeto a una responsabilidad personal subsidiaria de:",
+  "opciones": {
+   "a": "Un día de privación de libertad por cada cuota diaria no satisfecha.",
+   "b": "Un día de privación de libertad por cada dos cuotas diarias no satisfechas.",
+   "c": "Un día de privación de libertad por cada tres cuotas diarias no satisfechas.",
+   "d": "Un día de trabajos en beneficio de la comunidad por cada cuota, obligatoriamente."
+  },
+  "correcta": "b",
+  "cita": "art. 53.1 CP",
+  "explicacion": "El art. 53.1 establece un día por cada dos cuotas. Los TBC (d) solo se aplican con conformidad del penado y a razón de una jornada por cada día de privación de libertad, no de forma obligatoria.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N021",
+  "enunciado": "Las medidas de seguridad se fundamentan en:",
+  "opciones": {
+   "a": "La culpabilidad del sujeto.",
+   "b": "La reincidencia del sujeto.",
+   "c": "La gravedad del daño causado a la víctima.",
+   "d": "La peligrosidad criminal del sujeto al que se impongan, exteriorizada en la comisión de un hecho previsto como delito."
+  },
+  "correcta": "d",
+  "cita": "art. 6.1 CP",
+  "explicacion": "El art. 6.1 basa las medidas en la peligrosidad criminal exteriorizada en un hecho delictivo. La culpabilidad (a) es el fundamento de la pena. La c) y la b) no son el fundamento legal.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N022",
+  "enunciado": "¿Cuál de las siguientes es una medida de seguridad privativa de libertad?",
+  "opciones": {
+   "a": "La libertad vigilada.",
+   "b": "La custodia familiar.",
+   "c": "El internamiento en centro de deshabituación.",
+   "d": "La expulsión del territorio nacional de extranjeros no residentes legalmente."
+  },
+  "correcta": "c",
+  "cita": "art. 96.2 CP",
+  "explicacion": "El internamiento en centro de deshabituación es privativo de libertad (art. 96.2.2.ª). La libertad vigilada, la custodia familiar y la expulsión son medidas no privativas de libertad (art. 96.3).",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N023",
+  "enunciado": "La responsabilidad civil derivada del delito comprende:",
+  "opciones": {
+   "a": "Únicamente la indemnización de perjuicios materiales.",
+   "b": "La multa y las costas procesales.",
+   "c": "La restitución, la reparación del daño y la indemnización de perjuicios materiales y morales.",
+   "d": "La restitución y el decomiso."
+  },
+  "correcta": "c",
+  "cita": "art. 110 CP",
+  "explicacion": "El art. 110 enumera restitución, reparación e indemnización de perjuicios materiales y morales. La a) olvida los morales y las otras dos formas. La multa es una pena (b) y el decomiso (d) es una consecuencia accesoria del art. 127, no responsabilidad civil.",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "PENGEN-N024",
+  "enunciado": "Un agente de Policía Local, de servicio, causa unas lesiones constitutivas de delito a un ciudadano durante una intervención desproporcionada. Respecto de la responsabilidad civil, el Ayuntamiento:",
+  "opciones": {
+   "a": "Responde subsidiariamente, siempre que la lesión sea consecuencia directa del funcionamiento de los servicios públicos.",
+   "b": "Responde como responsable civil directo y exclusivo.",
+   "c": "No responde nunca, porque la responsabilidad penal es personal.",
+   "d": "Responde penalmente como persona jurídica."
+  },
+  "correcta": "a",
+  "cita": "art. 121 CP",
+  "explicacion": "El art. 121 establece la responsabilidad civil subsidiaria de los entes públicos por los delitos de sus funcionarios en el ejercicio de sus cargos. No es directa (b). Sí responde civilmente (c). Y la Administración no es penalmente responsable (art. 31 quinquies), por lo que falla la d).",
+  "temas": {
+   "pl-ayto": 25
+  },
+  "probable": false
+ }
+]

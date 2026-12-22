@@ -1006,5 +1006,923 @@
    "ayto-aux": 5
   },
   "probable": false
+ },
+ {
+  "id": "CE-N056",
+  "enunciado": "Según el artículo 1.1 de la Constitución, España se constituye en:",
+  "opciones": {
+   "a": "Un Estado liberal y de Derecho.",
+   "b": "Un Estado democrático, federal y de Derecho.",
+   "c": "Un Estado social y democrático de Derecho.",
+   "d": "Una República social y democrática."
+  },
+  "correcta": "c",
+  "cita": "art. 1.1 CE",
+  "explicacion": "Es la fórmula literal del art. 1.1.",
+  "temas": {
+   "pl-ayto": 1
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N057",
+  "enunciado": "El artículo 1.2 de la Constitución establece que la soberanía nacional:",
+  "opciones": {
+   "a": "Reside en el pueblo español, del que emanan los poderes del Estado.",
+   "b": "Reside en las Cortes Generales, que representan al pueblo.",
+   "c": "Se comparte entre el Estado y las Comunidades Autónomas.",
+   "d": "Reside en el Rey, como Jefe del Estado."
+  },
+  "correcta": "a",
+  "cita": "art. 1.2 CE",
+  "explicacion": "La soberanía es del pueblo; las Cortes lo representan (art. 66) pero no son soberanas.",
+  "temas": {
+   "pl-ayto": 1
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N058",
+  "enunciado": "La forma política del Estado español es:",
+  "opciones": {
+   "a": "La República parlamentaria.",
+   "b": "La Monarquía parlamentaria.",
+   "c": "La Monarquía constitucional.",
+   "d": "La Monarquía federal."
+  },
+  "correcta": "b",
+  "cita": "art. 1.3 CE",
+  "explicacion": "Literal del art. 1.3.",
+  "temas": {
+   "pl-ayto": 1
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N059",
+  "enunciado": "Según el artículo 10.1 de la Constitución, NO es fundamento del orden político y de la paz social:",
+  "opciones": {
+   "a": "El respeto a la ley y a los derechos de los demás.",
+   "b": "La dignidad de la persona.",
+   "c": "El libre desarrollo de la personalidad.",
+   "d": "La seguridad ciudadana."
+  },
+  "correcta": "d",
+  "cita": "art. 10.1 CE",
+  "explicacion": "El art. 10.1 cita dignidad, derechos inviolables, libre desarrollo de la personalidad y respeto a la ley y a los derechos de los demás.",
+  "temas": {
+   "pl-ayto": 1
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N060",
+  "enunciado": "¿Cuál de estos principios garantiza expresamente el artículo 9.3 de la Constitución?",
+  "opciones": {
+   "a": "La interdicción de la arbitrariedad de los poderes públicos.",
+   "b": "La eficacia y la descentralización.",
+   "c": "La retroactividad de todas las disposiciones sancionadoras.",
+   "d": "La gratuidad de la justicia."
+  },
+  "correcta": "a",
+  "cita": "art. 9.3 CE",
+  "explicacion": "Eficacia y descentralización están en el art. 103.1; la irretroactividad del 9.3 es de las disposiciones sancionadoras no favorables.",
+  "temas": {
+   "pl-ayto": 1
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N061",
+  "enunciado": "La promoción de las condiciones para que la libertad y la igualdad del individuo sean reales y efectivas corresponde, según el artículo 9.2 CE, a:",
+  "opciones": {
+   "a": "Exclusivamente las Cortes Generales.",
+   "b": "Los tribunales de justicia.",
+   "c": "El Defensor del Pueblo.",
+   "d": "Los poderes públicos."
+  },
+  "correcta": "d",
+  "cita": "art. 9.2 CE",
+  "explicacion": "El art. 9.2 obliga a todos los poderes públicos; es la expresión del Estado social.",
+  "temas": {
+   "pl-ayto": 1
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N062",
+  "enunciado": "La iniciativa de reforma constitucional se ejerce:",
+  "opciones": {
+   "a": "Solo por el Congreso de los Diputados.",
+   "b": "En los términos de los apartados 1 y 2 del artículo 87.",
+   "c": "Por iniciativa popular con 500.000 firmas.",
+   "d": "Solo por el Gobierno."
+  },
+  "correcta": "b",
+  "cita": "art. 166 CE",
+  "explicacion": "Gobierno, Congreso, Senado y Asambleas autonómicas (solicitud o proposición). No hay iniciativa popular de reforma.",
+  "temas": {
+   "pl-ayto": 1
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N063",
+  "enunciado": "En el procedimiento del artículo 167 CE, la reforma se somete a referéndum cuando lo solicite, dentro de los quince días siguientes a su aprobación:",
+  "opciones": {
+   "a": "Una quinta parte de los miembros del Congreso.",
+   "b": "500.000 electores.",
+   "c": "Una décima parte de los miembros de cualquiera de las Cámaras.",
+   "d": "La mayoría absoluta del Senado."
+  },
+  "correcta": "c",
+  "cita": "art. 167.3 CE",
+  "explicacion": "Referéndum facultativo a petición de 1/10 de cualquiera de las Cámaras.",
+  "temas": {
+   "pl-ayto": 1
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N064",
+  "enunciado": "Exige seguir el procedimiento agravado del artículo 168 CE una reforma parcial que afecte:",
+  "opciones": {
+   "a": "Al Título IX, del Tribunal Constitucional.",
+   "b": "Al Título II, de la Corona.",
+   "c": "Al Capítulo tercero del Título I.",
+   "d": "Al Título VIII, de la organización territorial."
+  },
+  "correcta": "b",
+  "cita": "art. 168.1 CE",
+  "explicacion": "Van por el 168 la revisión total y la que afecte al Título Preliminar, la Sección 1.ª del Capítulo II del Título I y el Título II.",
+  "temas": {
+   "pl-ayto": 1
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N065",
+  "enunciado": "Las banderas y enseñas propias de las Comunidades Autónomas, según el artículo 4.2 CE:",
+  "opciones": {
+   "a": "Sustituyen a la bandera de España en sus edificios.",
+   "b": "Las reconoce una ley ordinaria de las Cortes.",
+   "c": "Se utilizarán junto a la bandera de España en sus edificios públicos y actos oficiales.",
+   "d": "Solo pueden usarse en fiestas locales."
+  },
+  "correcta": "c",
+  "cita": "art. 4.2 CE",
+  "explicacion": "Las reconocen los Estatutos y se usan junto a la de España.",
+  "temas": {
+   "pl-ayto": 1
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N066",
+  "enunciado": "Según el artículo 53.2 CE, el procedimiento basado en los principios de preferencia y sumariedad ante los Tribunales ordinarios protege:",
+  "opciones": {
+   "a": "El artículo 14 y la Sección primera del Capítulo segundo del Título I.",
+   "b": "Todos los derechos del Título I.",
+   "c": "La Sección segunda del Capítulo segundo.",
+   "d": "Solo los principios rectores del Capítulo tercero."
+  },
+  "correcta": "a",
+  "cita": "art. 53.2 CE",
+  "explicacion": "El amparo judicial y constitucional cubre el art. 14, los arts. 15 a 29 y, para el amparo ante el TC, la objeción de conciencia del art. 30.2.",
+  "temas": {
+   "pl-ayto": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N067",
+  "enunciado": "El Defensor del Pueblo es, según el artículo 54 CE:",
+  "opciones": {
+   "a": "Órgano del Poder Judicial.",
+   "b": "Delegado del Rey para los derechos fundamentales.",
+   "c": "Alto cargo del Gobierno.",
+   "d": "Alto comisionado de las Cortes Generales."
+  },
+  "correcta": "d",
+  "cita": "art. 54 CE",
+  "explicacion": "Lo designan las Cortes para defender los derechos del Título I y puede supervisar la Administración.",
+  "temas": {
+   "pl-ayto": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N068",
+  "enunciado": "La institución del Defensor del Pueblo se regula mediante:",
+  "opciones": {
+   "a": "Reglamento de las Cortes.",
+   "b": "Ley orgánica.",
+   "c": "Real decreto-ley.",
+   "d": "Ley ordinaria."
+  },
+  "correcta": "b",
+  "cita": "art. 54 CE",
+  "explicacion": "El art. 54 exige ley orgánica (LO 3/1981).",
+  "temas": {
+   "pl-ayto": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N069",
+  "enunciado": "Los derechos reconocidos en el Capítulo segundo del Título I solo pueden regularse:",
+  "opciones": {
+   "a": "Por ley o por reglamento, indistintamente.",
+   "b": "Por reglamento, con audiencia del interesado.",
+   "c": "Por ley, que deberá respetar su contenido esencial.",
+   "d": "Por real decreto del Consejo de Ministros."
+  },
+  "correcta": "c",
+  "cita": "art. 53.1 CE",
+  "explicacion": "Reserva de ley y respeto al contenido esencial.",
+  "temas": {
+   "pl-ayto": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N070",
+  "enunciado": "En el estado de excepción NO puede suspenderse:",
+  "opciones": {
+   "a": "El derecho del detenido a ser informado y a la asistencia de abogado (art. 17.3).",
+   "b": "El plazo máximo de la detención preventiva (art. 17.2).",
+   "c": "El derecho de reunión (art. 21).",
+   "d": "La inviolabilidad del domicilio (art. 18.2)."
+  },
+  "correcta": "a",
+  "cita": "art. 55.1 CE",
+  "explicacion": "El art. 55.1 exceptúa el 17.3 en el estado de excepción; en el de sitio sí puede suspenderse.",
+  "temas": {
+   "pl-ayto": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N071",
+  "enunciado": "Un agente es requerido por un vecino que alega que han entrado en su domicilio sin permiso. La Constitución solo permite la entrada sin consentimiento ni resolución judicial:",
+  "opciones": {
+   "a": "Si la policía tiene sospechas fundadas.",
+   "b": "Si lo ordena el Alcalde.",
+   "c": "Si lo autoriza el Delegado del Gobierno.",
+   "d": "En caso de flagrante delito."
+  },
+  "correcta": "d",
+  "cita": "art. 18.2 CE",
+  "explicacion": "Consentimiento, resolución judicial o flagrante delito.",
+  "temas": {
+   "pl-ayto": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N072",
+  "enunciado": "La detención preventiva no podrá durar más del tiempo estrictamente necesario y, en todo caso, el detenido deberá ser puesto en libertad o a disposición judicial en el plazo máximo de:",
+  "opciones": {
+   "a": "72 horas.",
+   "b": "96 horas.",
+   "c": "24 horas.",
+   "d": "48 horas."
+  },
+  "correcta": "a",
+  "cita": "art. 17.2 CE",
+  "explicacion": "El máximo constitucional es de 72 horas.",
+  "temas": {
+   "pl-ayto": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N073",
+  "enunciado": "El Tribunal Constitucional se compone de:",
+  "opciones": {
+   "a": "12 miembros nombrados por el CGPJ.",
+   "b": "15 miembros nombrados por el Gobierno.",
+   "c": "12 miembros nombrados por el Rey.",
+   "d": "10 miembros nombrados por las Cortes."
+  },
+  "correcta": "c",
+  "cita": "art. 159.1 CE",
+  "explicacion": "4 Congreso, 4 Senado, 2 Gobierno y 2 CGPJ; todos los nombra el Rey.",
+  "temas": {
+   "pl-ayto": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N074",
+  "enunciado": "El Presidente del Tribunal Constitucional es nombrado entre sus miembros por el Rey, a propuesta del Pleno del Tribunal, por un periodo de:",
+  "opciones": {
+   "a": "Cinco años.",
+   "b": "Nueve años.",
+   "c": "Cuatro años.",
+   "d": "Tres años."
+  },
+  "correcta": "d",
+  "cita": "art. 160 CE",
+  "explicacion": "Nueve años es el mandato de magistrado; la presidencia dura tres.",
+  "temas": {
+   "pl-ayto": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N075",
+  "enunciado": "NO está legitimado para interponer el recurso de inconstitucionalidad:",
+  "opciones": {
+   "a": "El Presidente del Gobierno.",
+   "b": "El Ministerio Fiscal.",
+   "c": "Cincuenta Senadores.",
+   "d": "El Defensor del Pueblo."
+  },
+  "correcta": "b",
+  "cita": "art. 162.1 CE",
+  "explicacion": "El Ministerio Fiscal está legitimado para el amparo, no para la inconstitucionalidad.",
+  "temas": {
+   "pl-ayto": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N076",
+  "enunciado": "Las sentencias del Tribunal Constitucional:",
+  "opciones": {
+   "a": "Pueden recurrirse ante el Tribunal Supremo.",
+   "b": "Deben ratificarse por las Cortes Generales.",
+   "c": "Tienen valor de cosa juzgada desde el día siguiente a su publicación y no cabe recurso contra ellas.",
+   "d": "Producen efectos desde que se notifican al Gobierno."
+  },
+  "correcta": "c",
+  "cita": "art. 164.1 CE",
+  "explicacion": "Literal del art. 164.1.",
+  "temas": {
+   "pl-ayto": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N077",
+  "enunciado": "La protección de la salud se reconoce en el artículo 43 CE, que forma parte de:",
+  "opciones": {
+   "a": "La Sección primera de derechos fundamentales.",
+   "b": "Los principios rectores de la política social y económica.",
+   "c": "Los derechos y deberes de los ciudadanos de la Sección segunda.",
+   "d": "El Título Preliminar."
+  },
+  "correcta": "b",
+  "cita": "art. 43 y 53.3 CE",
+  "explicacion": "Capítulo III: se alegan ante los jueces según las leyes que los desarrollen.",
+  "temas": {
+   "pl-ayto": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N078",
+  "enunciado": "Según el artículo 56.3 CE, la persona del Rey:",
+  "opciones": {
+   "a": "Es inviolable y no está sujeta a responsabilidad.",
+   "b": "Solo es responsable de los actos no refrendados.",
+   "c": "Responde ante el Tribunal Supremo.",
+   "d": "Responde ante las Cortes Generales."
+  },
+  "correcta": "a",
+  "cita": "art. 56.3 CE",
+  "explicacion": "Sus actos van refrendados y responde quien refrenda.",
+  "temas": {
+   "pl-ayto": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N079",
+  "enunciado": "La propuesta y el nombramiento del Presidente del Gobierno son refrendados por:",
+  "opciones": {
+   "a": "El Presidente del Gobierno saliente.",
+   "b": "El Ministro de Justicia.",
+   "c": "El Presidente del Senado.",
+   "d": "El Presidente del Congreso."
+  },
+  "correcta": "d",
+  "cita": "art. 64.1 CE",
+  "explicacion": "También refrenda la disolución del art. 99.",
+  "temas": {
+   "pl-ayto": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N080",
+  "enunciado": "Corresponde al Rey declarar la guerra y hacer la paz:",
+  "opciones": {
+   "a": "A propuesta del Jefe del Estado Mayor.",
+   "b": "Previo dictamen del Consejo de Estado.",
+   "c": "Previa autorización de las Cortes Generales.",
+   "d": "Por decisión propia, como mando supremo."
+  },
+  "correcta": "c",
+  "cita": "art. 63.3 CE",
+  "explicacion": "Necesita autorización de las Cortes.",
+  "temas": {
+   "pl-ayto": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N081",
+  "enunciado": "Las Cámaras se reúnen anualmente en dos periodos ordinarios de sesiones:",
+  "opciones": {
+   "a": "De enero a junio y de septiembre a diciembre.",
+   "b": "De octubre a diciembre y de enero a julio.",
+   "c": "De marzo a julio y de septiembre a enero.",
+   "d": "De septiembre a diciembre y de febrero a junio."
+  },
+  "correcta": "d",
+  "cita": "art. 73.1 CE",
+  "explicacion": "Literal del art. 73.1.",
+  "temas": {
+   "pl-ayto": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N082",
+  "enunciado": "Para adoptar acuerdos, las Cámaras deben estar reunidas reglamentariamente y con asistencia de:",
+  "opciones": {
+   "a": "La mayoría de sus miembros.",
+   "b": "Un tercio de sus miembros.",
+   "c": "Dos tercios de sus miembros.",
+   "d": "La totalidad de la Mesa."
+  },
+  "correcta": "a",
+  "cita": "art. 79.1 CE",
+  "explicacion": "Quórum: mayoría de los miembros.",
+  "temas": {
+   "pl-ayto": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N083",
+  "enunciado": "El voto de Senadores y Diputados es:",
+  "opciones": {
+   "a": "Personal pero delegable por enfermedad.",
+   "b": "Personal e indelegable.",
+   "c": "Delegable en el portavoz del grupo.",
+   "d": "Siempre secreto."
+  },
+  "correcta": "b",
+  "cita": "art. 79.3 CE",
+  "explicacion": "Literal del art. 79.3.",
+  "temas": {
+   "pl-ayto": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N084",
+  "enunciado": "NO puede delegarse en las Comisiones Legislativas Permanentes la aprobación de:",
+  "opciones": {
+   "a": "Las leyes orgánicas.",
+   "b": "Los proyectos de ley ordinaria.",
+   "c": "Los proyectos de ley sobre sanidad.",
+   "d": "Las proposiciones de ley ordinaria."
+  },
+  "correcta": "a",
+  "cita": "art. 75.3 CE",
+  "explicacion": "Quedan fuera: reforma constitucional, cuestiones internacionales, orgánicas, de bases y presupuestos.",
+  "temas": {
+   "pl-ayto": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N085",
+  "enunciado": "La iniciativa popular para presentar proposiciones de ley exige no menos de:",
+  "opciones": {
+   "a": "1.000.000 de firmas acreditadas.",
+   "b": "750.000 firmas acreditadas.",
+   "c": "500.000 firmas acreditadas.",
+   "d": "100.000 firmas acreditadas."
+  },
+  "correcta": "c",
+  "cita": "art. 87.3 CE",
+  "explicacion": "No cabe en materias de ley orgánica, tributarias, internacionales ni gracia.",
+  "temas": {
+   "pl-ayto": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N086",
+  "enunciado": "El veto del Senado a un proyecto de ley debe aprobarse por:",
+  "opciones": {
+   "a": "Tres quintos.",
+   "b": "Mayoría absoluta.",
+   "c": "Dos tercios.",
+   "d": "Mayoría simple."
+  },
+  "correcta": "b",
+  "cita": "art. 90.2 CE",
+  "explicacion": "El Senado dispone de dos meses para vetar o enmendar.",
+  "temas": {
+   "pl-ayto": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N087",
+  "enunciado": "El Rey sancionará las leyes aprobadas por las Cortes Generales en el plazo de:",
+  "opciones": {
+   "a": "Diez días.",
+   "b": "Veinte días.",
+   "c": "Un mes.",
+   "d": "Quince días."
+  },
+  "correcta": "d",
+  "cita": "art. 91 CE",
+  "explicacion": "Sanciona, promulga y ordena publicar.",
+  "temas": {
+   "pl-ayto": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N088",
+  "enunciado": "La aprobación, modificación o derogación de las leyes orgánicas exige:",
+  "opciones": {
+   "a": "Mayoría absoluta de ambas Cámaras.",
+   "b": "Dos tercios del Congreso.",
+   "c": "Mayoría absoluta del Congreso en votación final sobre el conjunto del proyecto.",
+   "d": "Tres quintos del Congreso y del Senado."
+  },
+  "correcta": "c",
+  "cita": "art. 81.2 CE",
+  "explicacion": "Solo del Congreso.",
+  "temas": {
+   "pl-ayto": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N089",
+  "enunciado": "Los Decretos-leyes deben someterse a debate y votación de totalidad del Congreso en el plazo de:",
+  "opciones": {
+   "a": "Sesenta días siguientes a su aprobación.",
+   "b": "Treinta días siguientes a su promulgación.",
+   "c": "Un mes desde su entrada en vigor, ante ambas Cámaras.",
+   "d": "Quince días siguientes a su publicación."
+  },
+  "correcta": "b",
+  "cita": "art. 86.2 CE",
+  "explicacion": "El Congreso debe convalidar o derogar en ese plazo.",
+  "temas": {
+   "pl-ayto": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N090",
+  "enunciado": "Según el artículo 26 de la Ley Orgánica del Poder Judicial, NO figura entre los Tribunales que ejercen la potestad jurisdiccional:",
+  "opciones": {
+   "a": "Los Juzgados de Primera Instancia.",
+   "b": "El Tribunal Central de Instancia.",
+   "c": "Los Jueces de paz.",
+   "d": "Los Tribunales de Instancia."
+  },
+  "correcta": "a",
+  "cita": "art. 26 LOPJ (LO 1/2025)",
+  "explicacion": "Desde la LO 1/2025 los antiguos juzgados se integran en los Tribunales de Instancia.",
+  "temas": {
+   "pl-ayto": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N091",
+  "enunciado": "Habrá un Tribunal de Instancia:",
+  "opciones": {
+   "a": "En cada Comunidad Autónoma.",
+   "b": "Solo en cada capital de provincia.",
+   "c": "En cada municipio.",
+   "d": "En cada partido judicial, con sede en su capital."
+  },
+  "correcta": "d",
+  "cita": "art. 84.1 LOPJ",
+  "explicacion": "Uno por partido judicial, del que toma nombre.",
+  "temas": {
+   "pl-ayto": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N092",
+  "enunciado": "En un municipio donde no exista Tribunal de Instancia habrá:",
+  "opciones": {
+   "a": "Un juez o una jueza de paz.",
+   "b": "Un Juzgado de Instrucción de guardia.",
+   "c": "Un Fiscal de Área.",
+   "d": "Una Sección de Violencia sobre la Mujer."
+  },
+  "correcta": "a",
+  "cita": "art. 99 LOPJ",
+  "explicacion": "Literal del art. 99.",
+  "temas": {
+   "pl-ayto": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N093",
+  "enunciado": "Los jueces de paz son elegidos:",
+  "opciones": {
+   "a": "Por el Alcalde, por decreto.",
+   "b": "Por el Pleno del Ayuntamiento, por mayoría absoluta de sus miembros.",
+   "c": "Por los vecinos en las elecciones municipales.",
+   "d": "Por el Ministro de Justicia."
+  },
+  "correcta": "b",
+  "cita": "art. 101 LOPJ",
+  "explicacion": "Elige el Pleno; nombra la Sala de Gobierno del TSJ por cuatro años.",
+  "temas": {
+   "pl-ayto": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N094",
+  "enunciado": "La organización judicial en el ámbito territorial de la Comunidad Autónoma la culmina:",
+  "opciones": {
+   "a": "La Audiencia Provincial de la capital.",
+   "b": "La Audiencia Nacional.",
+   "c": "El Tribunal Superior de Justicia, sin perjuicio de la jurisdicción del Tribunal Supremo.",
+   "d": "El Tribunal Supremo, sin Salas territoriales."
+  },
+  "correcta": "c",
+  "cita": "art. 152.1 CE y art. 70 LOPJ",
+  "explicacion": "Literal del art. 70 LOPJ.",
+  "temas": {
+   "pl-ayto": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N095",
+  "enunciado": "La Sala de lo Penal del Tribunal Supremo es la Sala:",
+  "opciones": {
+   "a": "Primera.",
+   "b": "Cuarta.",
+   "c": "Tercera.",
+   "d": "Segunda."
+  },
+  "correcta": "d",
+  "cita": "art. 55 LOPJ",
+  "explicacion": "1.ª Civil, 2.ª Penal, 3.ª Contencioso, 4.ª Social, 5.ª Militar.",
+  "temas": {
+   "pl-ayto": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N096",
+  "enunciado": "Según el artículo 3 del Estatuto Orgánico, el Ministerio Fiscal instruye directamente el procedimiento:",
+  "opciones": {
+   "a": "En todos los delitos leves.",
+   "b": "En los delitos cometidos por policías.",
+   "c": "En los delitos contra la seguridad vial.",
+   "d": "En el ámbito de la responsabilidad penal de los menores."
+  },
+  "correcta": "d",
+  "cita": "art. 3.5 Ley 50/1981",
+  "explicacion": "Puede ordenar diligencias a la Policía Judicial.",
+  "temas": {
+   "pl-ayto": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N097",
+  "enunciado": "El Fiscal General del Estado es nombrado:",
+  "opciones": {
+   "a": "Por las Cortes Generales, por tres quintos.",
+   "b": "Por el Rey, a propuesta del Gobierno, oído el Consejo General del Poder Judicial.",
+   "c": "Por el Rey, a propuesta del Congreso.",
+   "d": "Por el Gobierno, a propuesta del Ministro de Justicia."
+  },
+  "correcta": "b",
+  "cita": "art. 124.4 CE y art. 29 Ley 50/1981",
+  "explicacion": "El CGPJ solo es oído.",
+  "temas": {
+   "pl-ayto": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N098",
+  "enunciado": "El Estado se organiza territorialmente, según el artículo 137 CE, en:",
+  "opciones": {
+   "a": "Municipios, partidos judiciales y provincias.",
+   "b": "Provincias y Comunidades Autónomas exclusivamente.",
+   "c": "Municipios, provincias y las Comunidades Autónomas que se constituyan.",
+   "d": "Municipios, comarcas y Comunidades Autónomas."
+  },
+  "correcta": "c",
+  "cita": "art. 137 CE",
+  "explicacion": "Todas gozan de autonomía para sus intereses.",
+  "temas": {
+   "pl-ayto": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N099",
+  "enunciado": "Cualquier alteración de los límites provinciales habrá de ser aprobada:",
+  "opciones": {
+   "a": "Por las Cortes Generales mediante ley orgánica.",
+   "b": "Por la Comunidad Autónoma mediante ley.",
+   "c": "Por el Gobierno mediante real decreto.",
+   "d": "Por las Diputaciones afectadas."
+  },
+  "correcta": "a",
+  "cita": "art. 141.1 CE",
+  "explicacion": "Literal del art. 141.1.",
+  "temas": {
+   "pl-ayto": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N100",
+  "enunciado": "El gobierno y la administración de los municipios corresponde a:",
+  "opciones": {
+   "a": "Los Alcaldes en exclusiva.",
+   "b": "Los Delegados Territoriales de la Junta.",
+   "c": "Sus respectivos Ayuntamientos, integrados por los Alcaldes y los Concejales.",
+   "d": "Las Diputaciones Provinciales."
+  },
+  "correcta": "c",
+  "cita": "art. 140 CE",
+  "explicacion": "Literal del art. 140.",
+  "temas": {
+   "pl-ayto": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N101",
+  "enunciado": "Según el artículo 147.1 CE, los Estatutos de Autonomía son:",
+  "opciones": {
+   "a": "Reglamentos aprobados por cada Gobierno autonómico.",
+   "b": "Normas de desarrollo de las leyes estatales.",
+   "c": "Leyes ordinarias de las Cortes Generales.",
+   "d": "La norma institucional básica de cada Comunidad Autónoma."
+  },
+  "correcta": "d",
+  "cita": "art. 147.1 CE",
+  "explicacion": "Su reforma exige ley orgánica.",
+  "temas": {
+   "pl-ayto": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N102",
+  "enunciado": "Una Comunidad Autónoma que haya accedido por la vía común puede ampliar sucesivamente sus competencias, dentro del marco del artículo 149, una vez transcurridos:",
+  "opciones": {
+   "a": "Dos años.",
+   "b": "Cinco años.",
+   "c": "Diez años.",
+   "d": "Cuatro años."
+  },
+  "correcta": "b",
+  "cita": "art. 148.2 CE",
+  "explicacion": "Plazo de cinco años.",
+  "temas": {
+   "pl-ayto": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N103",
+  "enunciado": "Es competencia exclusiva del Estado según el artículo 149.1 CE:",
+  "opciones": {
+   "a": "El tráfico y circulación de vehículos a motor.",
+   "b": "La ordenación del territorio, urbanismo y vivienda.",
+   "c": "El turismo en el ámbito autonómico.",
+   "d": "La asistencia social."
+  },
+  "correcta": "a",
+  "cita": "art. 149.1.21.ª CE",
+  "explicacion": "Urbanismo, asistencia social y turismo figuran en el art. 148 como asumibles por las CCAA.",
+  "temas": {
+   "pl-ayto": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N104",
+  "enunciado": "Las medidas del artículo 155 CE frente a una Comunidad Autónoma requieren la aprobación:",
+  "opciones": {
+   "a": "Del Tribunal Constitucional.",
+   "b": "Del Senado por mayoría absoluta.",
+   "c": "Del Congreso por mayoría absoluta.",
+   "d": "De ambas Cámaras por tres quintos."
+  },
+  "correcta": "b",
+  "cita": "art. 155.1 CE",
+  "explicacion": "Previo requerimiento al Presidente autonómico.",
+  "temas": {
+   "pl-ayto": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N105",
+  "enunciado": "En relación con las Comunidades Autónomas, la Constitución dispone que:",
+  "opciones": {
+   "a": "En ningún caso se admitirá la federación de Comunidades Autónomas.",
+   "b": "Podrán federarse por referéndum.",
+   "c": "Solo las limítrofes podrán federarse.",
+   "d": "Podrán federarse con autorización de las Cortes."
+  },
+  "correcta": "a",
+  "cita": "art. 145.1 CE",
+  "explicacion": "Literal del art. 145.1.",
+  "temas": {
+   "pl-ayto": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N106",
+  "enunciado": "La iniciativa autonómica del artículo 143.2 CE corresponde a las Diputaciones interesadas y:",
+  "opciones": {
+   "a": "A la mitad de los municipios de cada provincia.",
+   "b": "A todos los municipios capitales de provincia.",
+   "c": "A las tres cuartas partes de los municipios, con referéndum.",
+   "d": "A las dos terceras partes de los municipios que representen al menos la mayoría del censo electoral de cada provincia."
+  },
+  "correcta": "d",
+  "cita": "art. 143.2 CE",
+  "explicacion": "Las tres cuartas partes con referéndum es la vía del art. 151.",
+  "temas": {
+   "pl-ayto": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N107",
+  "enunciado": "La Administración del Estado en el territorio de una Comunidad Autónoma la dirige:",
+  "opciones": {
+   "a": "Un Gobernador civil elegido por las Cortes.",
+   "b": "El Subdelegado del Gobierno de la capital.",
+   "c": "Un Delegado nombrado por el Gobierno.",
+   "d": "El Presidente de la Comunidad Autónoma."
+  },
+  "correcta": "c",
+  "cita": "art. 154 CE",
+  "explicacion": "Literal del art. 154.",
+  "temas": {
+   "pl-ayto": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N108",
+  "enunciado": "Las diferencias entre los Estatutos de las distintas Comunidades Autónomas:",
+  "opciones": {
+   "a": "Deben eliminarse por ley de armonización.",
+   "b": "Permiten competencias exclusivas sobre defensa.",
+   "c": "No podrán implicar en ningún caso privilegios económicos o sociales.",
+   "d": "Podrán implicar privilegios económicos justificados."
+  },
+  "correcta": "c",
+  "cita": "art. 138.2 CE",
+  "explicacion": "Literal del art. 138.2.",
+  "temas": {
+   "pl-ayto": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "CE-N109",
+  "enunciado": "Las Haciendas locales se nutrirán fundamentalmente de:",
+  "opciones": {
+   "a": "Tributos propios y participación en los del Estado y de las Comunidades Autónomas.",
+   "b": "Operaciones de crédito.",
+   "c": "Sanciones y multas.",
+   "d": "Subvenciones finalistas de la Unión Europea."
+  },
+  "correcta": "a",
+  "cita": "art. 142 CE",
+  "explicacion": "Literal del art. 142.",
+  "temas": {
+   "pl-ayto": 5
+  },
+  "probable": false
  }
 ]

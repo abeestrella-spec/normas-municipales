@@ -690,6 +690,40 @@ En b), c) y d) el plazo es de **3 meses** desde el conocimiento de los documento
 
 > **Trampa típica:** "el plazo del recurso potestativo de reposición es de 20 días hábiles": falso, es **un mes**. "Contra la resolución de una alzada cabe reposición": falso, **no cabe ningún otro recurso administrativo** salvo el extraordinario de revisión.
 
+## 20. Procedimientos especiales y especialidades del procedimiento local
+
+### 20.1 Especialidades dentro de la propia Ley 39/2015
+
+Desde 2015 no hay un reglamento aparte para sancionar o para la responsabilidad patrimonial: son **especialidades** dentro del procedimiento común.
+
+| Fase | Sancionador | Responsabilidad patrimonial |
+|---|---|---|
+| Inicio | **Siempre de oficio**; instrucción y resolución en **órganos distintos** (art. 63.1); acuerdo con hechos, calificación, instructor y órgano (art. 64) | De oficio (art. 65: audiencia inicial de 10 días) o a solicitud (art. 67: **un año**) |
+| Terminación | Reconocimiento de responsabilidad o pago voluntario; reducciones de **al menos el 20 %** (art. 85) | Debe pronunciarse sobre la **relación de causalidad** (art. 91) |
+| Quién resuelve en un Ayuntamiento | El órgano que fije la norma aplicable | Los órganos que correspondan de la Entidad local (art. 92) |
+
+Además, la **disposición adicional 1.ª** deja con normativa propia (y la LPAC como supletoria) los procedimientos **tributarios**, de **Seguridad Social**, y los **sancionadores de tráfico** y extranjería, entre otros. El de tráfico se estudia en el tema de tráfico.
+
+### 20.2 El procedimiento en el Ayuntamiento
+
+Se aplica la Ley 39/2015, completada por la **Ley 7/1985 (LBRL)** y el **ROF** (RD 2568/1986).
+
+- **Expediente** (art. 164 ROF): documentos y actuaciones que sirven de antecedente y fundamento a la resolución, y diligencias para ejecutarla.
+- **Inicio** (art. 165 ROF): **de oficio** (necesidades del servicio o responsabilidades de miembros y funcionarios) o **a instancia de parte**.
+- **Informes** (arts. 172-175 ROF): informa el jefe de la dependencia; se redactan como **propuesta de resolución** (hechos, disposiciones aplicables y parte dispositiva). Secretario e Interventor informan, entre otros casos, cuando lo ordena el Presidente, lo pide **un tercio** de los miembros o se exige mayoría especial (art. 173).
+- **Silencio, plazos y caducidad:** los de la legislación de procedimiento común (arts. 169, 176 y 178 ROF).
+
+### 20.3 Revisión y recursos en el ámbito local
+
+- **Potestades (art. 4.1 LBRL):** entre ellas, la de **revisión de oficio** de sus actos y acuerdos y la sancionadora.
+- **Fin de la vía administrativa (art. 52.2 LBRL):** resoluciones del **Pleno, Alcaldes y Juntas de Gobierno** (con las excepciones de la ley), las dictadas por delegación de ellos y las que diga una ley. Contra ellas: **reposición potestativa** o contencioso (art. 52.1).
+- **Lesividad:** en las entidades locales la declara el **Pleno** o, en su defecto, el órgano colegiado superior (art. 107.5 Ley 39/2015).
+- **Tributos locales:** la nulidad y revisión en gestión tributaria corresponde al **Pleno** (art. 110.1 LBRL). Contra los actos sobre tributos e ingresos de derecho público locales **solo cabe el recurso de reposición** del art. 14.2 del texto refundido de las Haciendas Locales (RDLeg 2/2004), ante el mismo órgano, en **un mes**. En municipios de gran población hay además vía económico-administrativa (no es el caso general).
+- **Control por otras Administraciones (art. 65 LBRL):** el Estado o la Comunidad pueden requerir la anulación de un acto que consideren ilegal (**15 días hábiles** para requerir; hasta **un mes** para anularlo).
+
+> **Trampa típica:** en el recurso de reposición **general** la interposición es **potestativa**; en los **tributos locales** la reposición es el recurso obligado antes de ir al contencioso en los municipios de régimen común.
+
+
 ## Para recordar
 
 1. **Ámbito (art. 2):** AGE, CCAA, Entidades Locales y sector público institucional; las entidades de derecho privado y las universidades no son "Administración Pública".

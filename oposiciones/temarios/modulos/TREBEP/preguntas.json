@@ -273,7 +273,7 @@
   },
   "correcta": "c",
   "cita": "art. 49.a TREBEP (RDL 42/2026)",
-  "explicacion": "20 semanas (34 en monoparentalidad), con 6 obligatorias. 19 era la redacción del RDL 9/2025. A 21-12-2026 el RDL 42/2026 está pendiente de convalidación (votación prevista el 22-12). Compruebe la fecha de la convocatoria.",
+  "explicacion": "20 semanas (34 en monoparentalidad), con 6 obligatorias. 19 era la redacción del RDL 9/2025. El RDL 42/2026 fue convalidado el 22-12-2026. Compruebe la fecha de la convocatoria.",
   "temas": {
    "sacyl-aux": 9,
    "jcyl-aux": 15,
@@ -1168,6 +1168,193 @@
   "temas": {
    "ayto-aux": 16,
    "ayto-salamanca-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "TREBEP-N063",
+  "enunciado": "Según el artículo 62.1 del TREBEP, ¿cuál es el orden de los requisitos para adquirir la condición de funcionario de carrera?",
+  "opciones": {
+   "a": "Acatamiento, nombramiento, superación del proceso y toma de posesión",
+   "b": "Nombramiento, superación del proceso selectivo, toma de posesión y juramento",
+   "c": "Superación del proceso selectivo, toma de posesión, nombramiento y acatamiento",
+   "d": "Superación del proceso selectivo, nombramiento publicado, acatamiento de la Constitución y toma de posesión"
+  },
+  "correcta": "d",
+  "cita": "art. 62.1 TREBEP",
+  "explicacion": "El cumplimiento es sucesivo y en ese orden.",
+  "temas": {
+   "pl-ayto": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "TREBEP-N064",
+  "enunciado": "No es causa de pérdida de la condición de funcionario de carrera:",
+  "opciones": {
+   "a": "La pena firme de inhabilitación especial para cargo público",
+   "b": "La pérdida de la nacionalidad",
+   "c": "La excedencia voluntaria por interés particular",
+   "d": "La renuncia"
+  },
+  "correcta": "c",
+  "cita": "art. 63 TREBEP",
+  "explicacion": "La excedencia es una situación administrativa, no extingue la condición.",
+  "temas": {
+   "pl-ayto": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "TREBEP-N065",
+  "enunciado": "La Administración no podrá aceptar la renuncia a la condición de funcionario cuando:",
+  "opciones": {
+   "a": "Esté sujeto a expediente disciplinario",
+   "b": "Lleve menos de cinco años de servicios",
+   "c": "No haya preavisado con tres meses",
+   "d": "Haya solicitado antes una excedencia"
+  },
+  "correcta": "a",
+  "cita": "art. 64.2 TREBEP",
+  "explicacion": "Tampoco si hay auto de procesamiento o de apertura de juicio oral.",
+  "temas": {
+   "pl-ayto": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "TREBEP-N066",
+  "enunciado": "La jubilación forzosa del funcionario se declarará de oficio al cumplir, con carácter general:",
+  "opciones": {
+   "a": "Setenta años",
+   "b": "Sesenta y siete años en todo caso",
+   "c": "Sesenta años",
+   "d": "Sesenta y cinco años"
+  },
+  "correcta": "d",
+  "cita": "art. 67.3 TREBEP",
+  "explicacion": "65 años, con posible prolongación hasta los 70 según las leyes de función pública (hay regímenes especiales).",
+  "temas": {
+   "pl-ayto": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "TREBEP-N067",
+  "enunciado": "La excedencia voluntaria por interés particular exige haber prestado servicios efectivos, como regla general, durante:",
+  "opciones": {
+   "a": "Diez años",
+   "b": "Cinco años inmediatamente anteriores",
+   "c": "Un año",
+   "d": "Dos años en cualquier momento"
+  },
+  "correcta": "b",
+  "cita": "art. 89.2 TREBEP",
+  "explicacion": "Cinco años; las leyes de desarrollo pueden fijar menos.",
+  "temas": {
+   "pl-ayto": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "TREBEP-N068",
+  "enunciado": "La suspensión de funciones determinará la pérdida del puesto de trabajo cuando exceda de:",
+  "opciones": {
+   "a": "Un año",
+   "b": "Dos años",
+   "c": "Seis meses",
+   "d": "Tres meses"
+  },
+  "correcta": "c",
+  "cita": "art. 90.1 TREBEP",
+  "explicacion": "Más de seis meses.",
+  "temas": {
+   "pl-ayto": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "TREBEP-N069",
+  "enunciado": "La suspensión firme de funciones por sanción disciplinaria no podrá exceder de:",
+  "opciones": {
+   "a": "Diez años",
+   "b": "Dos años",
+   "c": "Seis años",
+   "d": "Tres años"
+  },
+  "correcta": "c",
+  "cita": "art. 90.2 TREBEP",
+  "explicacion": "Seis años.",
+  "temas": {
+   "pl-ayto": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "TREBEP-N070",
+  "enunciado": "Según el artículo 97 del TREBEP, las faltas graves prescriben:",
+  "opciones": {
+   "a": "A los dos años",
+   "b": "A los seis meses",
+   "c": "Al año",
+   "d": "A los tres años"
+  },
+  "correcta": "a",
+  "cita": "art. 97.1 TREBEP",
+  "explicacion": "Muy graves 3 años, graves 2, leves 6 meses.",
+  "temas": {
+   "pl-ayto": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "TREBEP-N071",
+  "enunciado": "Si un superior da una orden que constituye una infracción manifiesta del ordenamiento jurídico, el empleado público:",
+  "opciones": {
+   "a": "Debe cumplirla si es por escrito",
+   "b": "No está obligado a obedecerla y debe ponerlo inmediatamente en conocimiento de los órganos de inspección",
+   "c": "Puede ignorarla sin comunicarlo",
+   "d": "Debe cumplirla y recurrir después"
+  },
+  "correcta": "b",
+  "cita": "art. 54.3 TREBEP",
+  "explicacion": "Es la excepción al deber de obediencia.",
+  "temas": {
+   "pl-ayto": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "TREBEP-N072",
+  "enunciado": "La separación del servicio solo puede sancionar:",
+  "opciones": {
+   "a": "Faltas muy graves o graves",
+   "b": "Faltas muy graves",
+   "c": "Cualquier falta si hay reincidencia",
+   "d": "Faltas graves reiteradas"
+  },
+  "correcta": "b",
+  "cita": "art. 96.1.a TREBEP",
+  "explicacion": "Solo muy graves.",
+  "temas": {
+   "pl-ayto": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "TREBEP-N073",
+  "enunciado": "El acceso a la rehabilitación de la condición de funcionario tras una condena de inhabilitación es:",
+  "opciones": {
+   "a": "Excepcional, y si no se resuelve en plazo se entiende desestimada",
+   "b": "Imposible en todo caso",
+   "c": "Automática al cumplir la condena",
+   "d": "Obligatoria, y el silencio es positivo"
+  },
+  "correcta": "a",
+  "cita": "art. 68.2 TREBEP",
+  "explicacion": "Es discrecional y excepcional.",
+  "temas": {
+   "pl-ayto": 11
   },
   "probable": false
  }

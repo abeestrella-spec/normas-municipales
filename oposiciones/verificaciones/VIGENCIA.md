@@ -35,3 +35,9 @@ Herramienta: `python3 oposiciones/tools/vigencia.py boe "<número>"`. Registro d
 | [Ley 3/2015, de 4 de marzo, de Transparencia y Participación Ciudadana de Castilla y León.](https://www.boe.es/buscar/act.php?id=BOE-A-2015-3281) | BOE-A-2015-3281 | sí | 19-12-2025 |  |
 | [Real Decreto Legislativo 781/1986, de 18 de abril, por el que se aprueba el texto refundid](https://www.boe.es/buscar/act.php?id=BOE-A-1986-9865) | BOE-A-1986-9865 | sí | 17-12-2025 |  |
 | [Real Decreto 2568/1986, de 28 de noviembre, por el que se aprueba el Reglamento de Organiz](https://www.boe.es/buscar/act.php?id=BOE-A-1986-33252) | BOE-A-1986-33252 | sí | 05-05-2026 | ⚠ |
+
+## Banco PL (Ayto. Salamanca 2025): respuestas oficiales a tratar con cuidado (comprobado 22-12-2026)
+
+- P0055 (habeas corpus): la opción oficial usa "personas incapacitadas"; el art. 3 LO 6/1984 (redacción LO 5/2024) ya no lo dice así y añade legitimados. No estudiar esa redacción.
+- P0015 (gestión administrativa diaria): plantilla "Secretaría General"; el art. 21.1.a) LBRL atribuye al Alcalde dirigir la administración municipal. Discutible.
+- P0056 (art. 268 CP): la opción oficial omite a los ascendientes.

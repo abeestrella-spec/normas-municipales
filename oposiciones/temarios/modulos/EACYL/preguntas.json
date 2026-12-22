@@ -1379,5 +1379,209 @@
    "sacyl-adm": 4
   },
   "probable": false
+ },
+ {
+  "id": "EACYL-N073",
+  "enunciado": "Las instituciones básicas de la Comunidad de Castilla y León son:",
+  "opciones": {
+   "a": "La Junta, el Procurador del Común y el Consejo Consultivo.",
+   "b": "Las Cortes, el Presidente de la Junta y la Junta de Castilla y León.",
+   "c": "Las Cortes, la Junta y el Tribunal Superior de Justicia.",
+   "d": "Las Cortes, las Diputaciones y los Ayuntamientos."
+  },
+  "correcta": "b",
+  "cita": "art. 19.1 EACyL",
+  "explicacion": "Las del 19.2 (CES, Procurador, Consultivo, Cuentas) son instituciones propias.",
+  "temas": {
+   "pl-ayto": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "EACYL-N074",
+  "enunciado": "NO es una institución propia de la Comunidad citada en el artículo 19.2 del Estatuto:",
+  "opciones": {
+   "a": "El Procurador del Común.",
+   "b": "El Consejo Económico y Social.",
+   "c": "El Consejo de Estado.",
+   "d": "El Consejo de Cuentas."
+  },
+  "correcta": "c",
+  "cita": "art. 19.2 EACyL",
+  "explicacion": "El Consejo de Estado es órgano estatal.",
+  "temas": {
+   "pl-ayto": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "EACYL-N075",
+  "enunciado": "Los miembros de las Cortes de Castilla y León reciben la denominación de:",
+  "opciones": {
+   "a": "Procuradores.",
+   "b": "Consejeros.",
+   "c": "Parlamentarios.",
+   "d": "Diputados autonómicos."
+  },
+  "correcta": "a",
+  "cita": "art. 21.1 EACyL",
+  "explicacion": "Denominación tradicional.",
+  "temas": {
+   "pl-ayto": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "EACYL-N076",
+  "enunciado": "A efectos de las elecciones a Cortes de Castilla y León, se asigna a cada provincia un mínimo de:",
+  "opciones": {
+   "a": "Dos Procuradores y uno más por cada 50.000 habitantes.",
+   "b": "Cinco Procuradores y uno más por cada 45.000 habitantes.",
+   "c": "Tres Procuradores y uno más por cada 100.000 habitantes.",
+   "d": "Tres Procuradores y uno más por cada 45.000 habitantes o fracción superior a 22.500."
+  },
+  "correcta": "d",
+  "cita": "art. 21.2 EACyL",
+  "explicacion": "Literal del art. 21.2.",
+  "temas": {
+   "pl-ayto": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "EACYL-N077",
+  "enunciado": "El Presidente de la Junta de Castilla y León es:",
+  "opciones": {
+   "a": "Nombrado por el Gobierno de la Nación.",
+   "b": "Elegido directamente por los ciudadanos.",
+   "c": "Elegido por las Cortes de entre sus miembros y nombrado por el Rey.",
+   "d": "Elegido por los Consejeros y nombrado por las Cortes."
+  },
+  "correcta": "c",
+  "cita": "art. 26.2 EACyL",
+  "explicacion": "Literal del art. 26.2.",
+  "temas": {
+   "pl-ayto": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "EACYL-N078",
+  "enunciado": "La moción de censura en las Cortes de Castilla y León debe ser propuesta, al menos, por:",
+  "opciones": {
+   "a": "El 10 por 100 de los Procuradores, sin candidato.",
+   "b": "Un tercio de los Procuradores.",
+   "c": "La mayoría absoluta de los Procuradores.",
+   "d": "El 15 por 100 de los Procuradores, con candidato a Presidente."
+  },
+  "correcta": "d",
+  "cita": "art. 36.1 EACyL",
+  "explicacion": "Se aprueba por mayoría absoluta.",
+  "temas": {
+   "pl-ayto": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "EACYL-N079",
+  "enunciado": "La cuestión de confianza planteada por el Presidente de la Junta se entiende otorgada con:",
+  "opciones": {
+   "a": "Dos tercios de los Procuradores.",
+   "b": "El voto de la mayoría simple de los Procuradores.",
+   "c": "Tres quintos de los Procuradores.",
+   "d": "La mayoría absoluta de los Procuradores."
+  },
+  "correcta": "b",
+  "cita": "art. 35.2 EACyL",
+  "explicacion": "Mayoría simple.",
+  "temas": {
+   "pl-ayto": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "EACYL-N080",
+  "enunciado": "El Presidente de la Junta NO puede acordar la disolución anticipada de las Cortes:",
+  "opciones": {
+   "a": "Durante el primer período de sesiones de la legislatura.",
+   "b": "Si ha transcurrido más de un año desde la anterior disolución.",
+   "c": "Previa deliberación de la Junta.",
+   "d": "Tras la aprobación de los Presupuestos."
+  },
+  "correcta": "a",
+  "cita": "art. 37.2 EACyL",
+  "explicacion": "Tampoco con moción de censura en trámite ni antes de un año desde la anterior disolución.",
+  "temas": {
+   "pl-ayto": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "EACYL-N081",
+  "enunciado": "La Junta de Castilla y León está compuesta por:",
+  "opciones": {
+   "a": "El Presidente, los Vicepresidentes, en su caso, y los Consejeros.",
+   "b": "Solo los Consejeros.",
+   "c": "El Presidente, los Consejeros y los Procuradores.",
+   "d": "El Presidente y los Delegados Territoriales."
+  },
+  "correcta": "a",
+  "cita": "art. 28.2 EACyL",
+  "explicacion": "Los Vicepresidentes son potestativos.",
+  "temas": {
+   "pl-ayto": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "EACYL-N082",
+  "enunciado": "La fiesta oficial de la Comunidad de Castilla y León es:",
+  "opciones": {
+   "a": "El 25 de julio.",
+   "b": "El 2 de mayo.",
+   "c": "El 8 de septiembre.",
+   "d": "El 23 de abril."
+  },
+  "correcta": "d",
+  "cita": "art. 6.2 EACyL",
+  "explicacion": "Literal del art. 6.2.",
+  "temas": {
+   "pl-ayto": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "EACYL-N083",
+  "enunciado": "La iniciativa de reforma del Estatuto ante las Cortes de Castilla y León corresponde:",
+  "opciones": {
+   "a": "A un grupo parlamentario o al Gobierno de España.",
+   "b": "A la mitad de sus miembros o al Presidente.",
+   "c": "A una tercera parte de sus miembros o a la Junta.",
+   "d": "Solo a la Junta."
+  },
+  "correcta": "c",
+  "cita": "art. 91.1 EACyL",
+  "explicacion": "La propuesta se aprueba por dos tercios y después por las Cortes Generales mediante ley orgánica.",
+  "temas": {
+   "pl-ayto": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "EACYL-N084",
+  "enunciado": "La sede o sedes de las instituciones básicas de la Comunidad se fijan:",
+  "opciones": {
+   "a": "Por ley aprobada por mayoría simple.",
+   "b": "Por ley de las Cortes aprobada por mayoría de dos tercios.",
+   "c": "Por decreto de la Junta.",
+   "d": "Por el propio Estatuto, en Valladolid."
+  },
+  "correcta": "b",
+  "cita": "art. 3.1 EACyL",
+  "explicacion": "La ubicación de organismos y servicios la decide la Junta.",
+  "temas": {
+   "pl-ayto": 6
+  },
+  "probable": false
  }
 ]

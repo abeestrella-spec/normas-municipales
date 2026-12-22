@@ -472,7 +472,7 @@ El derecho se extingue por: el transcurso de **545 días naturales** desde la ba
 
 El **nacimiento**, la **adopción**, la **guarda con fines de adopción** y el **acogimiento familiar**, durante los periodos de descanso que regulan el art. 48.4 a 6 del Estatuto de los Trabajadores y el **art. 49 a) y b) del TREBEP**.
 
-**Duración del descanso** (TREBEP art. 49.a, redacción del Real Decreto-ley 42/2026, vigente desde el **26 de noviembre de 2026**; el art. 48.4 del Estatuto de los Trabajadores tiene la regla equivalente). A 21-12-2026 ese real decreto-ley está **pendiente de convalidación** (votación prevista el 22-12); si se derogara, el total volvería a 19 semanas:
+**Duración del descanso** (TREBEP art. 49.a, redacción del Real Decreto-ley 42/2026, vigente desde el **26 de noviembre de 2026**; el art. 48.4 del Estatuto de los Trabajadores tiene la regla equivalente). El Congreso convalidó ese real decreto-ley el **22-12-2026** (acuerdo pendiente de publicarse en el BOE a esa fecha), así que las 20 semanas se mantienen:
 
 | Tramo | Cada progenitor | Monoparentalidad |
 |---|---|---|

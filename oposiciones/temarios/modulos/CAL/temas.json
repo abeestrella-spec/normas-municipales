@@ -55,6 +55,40 @@
    ]
   }
  },
+ "pl-ayto": {
+  "49": {
+   "secciones": [
+    "2. Nociones básicas de calidad",
+    "3. Los modelos de calidad",
+    "4. Planificación estratégica: misión, visión y valores",
+    "8. La dirección por objetivos",
+    "Para recordar"
+   ],
+   "anexo": [
+    {
+     "boe": "BOE-A-2015-10566",
+     "articulos": "3"
+    },
+    {
+     "boe": "BOE-A-2005-14836",
+     "articulos": "1-5,8-11,14-23"
+    }
+   ],
+   "audio": [
+    "ep1",
+    "ep3"
+   ],
+   "nota": "Los datos propios del Ayuntamiento (líneas estratégicas, misión, visión y cartas de servicios) están en la sección 14 del módulo ORDSAL, que ya tiene entrada pl-ayto 49.",
+   "enlaces": [
+    {
+     "modulo": "ORDSAL",
+     "secciones": [
+      "14. Tema 49: el Plan de Calidad del Ayuntamiento de Salamanca, misión, visión, valores y cartas de servicios"
+     ]
+    }
+   ]
+  }
+ },
  "ayto-salamanca-bombero": {
   "36": {
    "secciones": [
@@ -68,7 +102,8 @@
    "anexo": [],
    "audio": [
     "ep1",
-    "ep2"
+    "ep2",
+    "ep3"
    ]
   },
   "37": {

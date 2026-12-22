@@ -299,6 +299,66 @@
      "Práctica"
     ]
    ]
+  },
+  "FCS": {
+   "nombre": "Fuerzas y Cuerpos de Seguridad y Policía Local: LO 2/1986, Ley 9/2003 CyL y desarrollo, juntas locales, derechos, deberes y régimen disciplinario",
+   "normas": "LO 2/1986; Ley 9/2003 CyL; Decreto 84/2005 CyL; RD 1087/2010; LO 4/2010",
+   "fuentes": []
+  },
+  "PROCPEN": {
+   "nombre": "Proceso penal, Policía Judicial, atestado, detención y habeas corpus",
+   "normas": "LECrim; RD 769/1987; LO 6/1984; LOPJ",
+   "fuentes": []
+  },
+  "PENGEN": {
+   "nombre": "Código Penal, parte general",
+   "normas": "LO 10/1995 Libro I",
+   "fuentes": []
+  },
+  "PENESP1": {
+   "nombre": "Delitos contra las personas, libertad, libertad sexual, intimidad, patrimonio y falsedades; violencia de género y doméstica (penal)",
+   "normas": "LO 10/1995 Libro II",
+   "fuentes": []
+  },
+  "PENESP2": {
+   "nombre": "Seguridad colectiva y vial, funcionarios, Administración Pública, orden público e imprudencia",
+   "normas": "LO 10/1995 Libro II",
+   "fuentes": []
+  },
+  "SEGCIU": {
+   "nombre": "Seguridad ciudadana y Reglamento de Armas",
+   "normas": "LO 4/2015; Reglamento de Armas vigente",
+   "fuentes": []
+  },
+  "PROTCIV": {
+   "nombre": "Protección civil en España y en Castilla y León",
+   "normas": "Ley 17/2015; Ley 4/2007 CyL",
+   "fuentes": []
+  },
+  "POLADM": {
+   "nombre": "Espectáculos y actividades recreativas, drogodependencias y animales (normativa autonómica y estatal)",
+   "normas": "Ley 7/2006 CyL; normativa CyL drogas; Ley 50/1999; Ley CyL animales de compañía",
+   "fuentes": []
+  },
+  "TRAF": {
+   "nombre": "Tráfico, circulación y seguridad vial",
+   "normas": "RDL 6/2015; RD 1428/2003; RD 818/2009; RD 2822/1998",
+   "fuentes": []
+  },
+  "SALAM": {
+   "nombre": "Salamanca: historia, cultura, geografía, economía, callejero y barrios",
+   "normas": "",
+   "fuentes": []
+  },
+  "ORDSAL": {
+   "nombre": "Reglamento Orgánico y ordenanzas municipales del Ayuntamiento de Salamanca",
+   "normas": "Ordenanzas publicadas en el BOP de Salamanca",
+   "fuentes": []
+  },
+  "VIOGEN": {
+   "nombre": "Violencia de género: marco, prevención, normativa y recursos",
+   "normas": "LO 1/2004; Ley 13/2010 CyL",
+   "fuentes": []
   }
  },
  "convocatorias": {
@@ -1190,6 +1250,482 @@
     "epigrafe": "Violencia de Género: marco conceptual. Prevención. Normativa. Recursos asistenciales.",
     "modulos": [
      "IGUAL"
+    ]
+   }
+  ],
+  "pl-ayto": [
+   {
+    "tema": 1,
+    "grupo": "A",
+    "tema_bases": "A1",
+    "epigrafe": "El sistema constitucional español. La Constitución Española de 1978. Estructura y contenido. Principios generales. La reforma de la Constitución Española. El Estado Español como Estado Social y Democrático de Derecho.",
+    "modulos": [
+     "CE"
+    ]
+   },
+   {
+    "tema": 2,
+    "grupo": "A",
+    "tema_bases": "A2",
+    "epigrafe": "Derechos y deberes fundamentales. Derechos y Libertades. Garantías de las libertades y derechos fundamentales. Los principios rectores de la política social y económica. El Tribunal Constitucional. El Defensor del Pueblo.",
+    "modulos": [
+     "CE"
+    ]
+   },
+   {
+    "tema": 3,
+    "grupo": "A",
+    "tema_bases": "A3",
+    "epigrafe": "Organización política del Estado español. Clase y forma de Estado. La Corona. Las Cortes Generales: Estructura y competencias. Procedimiento de elaboración de las leyes.",
+    "modulos": [
+     "CE"
+    ]
+   },
+   {
+    "tema": 4,
+    "grupo": "A",
+    "tema_bases": "A4",
+    "epigrafe": "Organización política del Estado español. El poder ejecutivo. El Gobierno y la Administración. El Poder Judicial. Organización judicial española. El Ministerio Fiscal.",
+    "modulos": [
+     "CE",
+     "AGE"
+    ]
+   },
+   {
+    "tema": 5,
+    "grupo": "A",
+    "tema_bases": "A5",
+    "epigrafe": "La Organización territorial del Estado. Las comunidades autónomas. Las administraciones Locales.",
+    "modulos": [
+     "CE",
+     "LOCAL"
+    ]
+   },
+   {
+    "tema": 6,
+    "grupo": "A",
+    "tema_bases": "A6",
+    "epigrafe": "La Comunidad Autónoma de Castilla y León. Instituciones: las Cortes de Castilla y León, el Presidente y la Junta de Castilla y León. El Estatuto de Autonomía. Competencias de la Comunidad Autónoma.",
+    "modulos": [
+     "EACYL"
+    ]
+   },
+   {
+    "tema": 7,
+    "grupo": "A",
+    "tema_bases": "A7",
+    "epigrafe": "La administración pública. Derecho administrativo general. Concepto. Fuentes del derecho administrativo: enumeración y clasificación. La jerarquía normativa. Los reglamentos.",
+    "modulos": [
+     "FUENTES"
+    ]
+   },
+   {
+    "tema": 8,
+    "grupo": "A",
+    "tema_bases": "A8",
+    "epigrafe": "El acto administrativo: concepto, clases y elementos. Motivación y notificación. Eficacia y validez de los actos administrativos.",
+    "modulos": [
+     "LPAC"
+    ]
+   },
+   {
+    "tema": 9,
+    "grupo": "A",
+    "tema_bases": "A9",
+    "epigrafe": "El procedimiento administrativo: principios informadores. Los interesados. Las fases del procedimiento administrativo: iniciación, ordenación, instrucción y terminación. Dimensión temporal del procedimiento.",
+    "modulos": [
+     "LPAC"
+    ]
+   },
+   {
+    "tema": 10,
+    "grupo": "A",
+    "tema_bases": "A10",
+    "epigrafe": "Referencia a los procedimientos especiales. Especialidades del procedimiento administrativo Local. La revisión de los actos administrativos: de oficio. Recursos administrativos.",
+    "modulos": [
+     "LPAC",
+     "LOCAL"
+    ]
+   },
+   {
+    "tema": 11,
+    "grupo": "A",
+    "tema_bases": "A11",
+    "epigrafe": "La función pública en general. El Estatuto del empleado público. Adquisición y pérdida de la condición de funcionario. Derechos, deberes e incompatibilidades de los funcionarios. Situaciones administrativas.",
+    "modulos": [
+     "TREBEP"
+    ]
+   },
+   {
+    "tema": 12,
+    "grupo": "A",
+    "tema_bases": "A12",
+    "epigrafe": "Los funcionarios de las entidades Locales. Organización de la función pública Local. Los grupos de funcionarios de la Administración Especial y General de las entidades Locales.",
+    "modulos": [
+     "TREBEP",
+     "LOCAL"
+    ]
+   },
+   {
+    "tema": 13,
+    "grupo": "A",
+    "tema_bases": "A13",
+    "epigrafe": "La responsabilidad de la Administración. Fundamentos y clases. La responsabilidad de los funcionarios.",
+    "modulos": [
+     "LRJSP"
+    ]
+   },
+   {
+    "tema": 14,
+    "grupo": "A",
+    "tema_bases": "A14",
+    "epigrafe": "La Administración Local. Principios constitucionales y regulación jurídica. Entidades que comprende. La provincia: concepto, elementos y competencias. El municipio: concepto y elementos. El término municipal. La población: especial referencia al empadronamiento.",
+    "modulos": [
+     "LOCAL"
+    ]
+   },
+   {
+    "tema": 15,
+    "grupo": "A",
+    "tema_bases": "A15",
+    "epigrafe": "La organización del municipio: El ayuntamiento. El alcalde. Los concejales. El pleno. La comisión de gobierno Local. Otros órganos administrativos.",
+    "modulos": [
+     "LOCAL"
+    ]
+   },
+   {
+    "tema": 16,
+    "grupo": "A",
+    "tema_bases": "A16",
+    "epigrafe": "Funcionamiento y competencias municipales. Los servicios públicos Locales y sus formas de gestión. Las formas de actividad de las Entidades Locales. La intervención administrativa en la actividad privada; estudio especial de las licencias municipales. Ordenanzas, Reglamentos y Bandos: Clases, procedimiento de elaboración y aprobación.",
+    "modulos": [
+     "LOCAL"
+    ]
+   },
+   {
+    "tema": 17,
+    "grupo": "A",
+    "tema_bases": "A17",
+    "epigrafe": "Las fuerzas y Cuerpos de seguridad. Clases y competencias. Disposiciones estatutarias comunes. Función y deontología policial. Los principios básicos de actuación.",
+    "modulos": [
+     "FCS"
+    ]
+   },
+   {
+    "tema": 18,
+    "grupo": "A",
+    "tema_bases": "A18",
+    "epigrafe": "Los Cuerpos de Policía Local. Su participación en la seguridad pública. Funciones como Policía administrativa, de seguridad y Policía judicial. Coordinación con otros Cuerpos policiales. Las juntas locales de seguridad.",
+    "modulos": [
+     "FCS"
+    ]
+   },
+   {
+    "tema": 19,
+    "grupo": "A",
+    "tema_bases": "A19",
+    "epigrafe": "Los Cuerpos de Policía Local. Organización y estructura. Estatuto personal: La Ley 9/2003 de coordinación de Policías Locales de Castilla y León y su desarrollo.",
+    "modulos": [
+     "FCS"
+    ]
+   },
+   {
+    "tema": 20,
+    "grupo": "A",
+    "tema_bases": "A20",
+    "epigrafe": "Los Cuerpos de Policía Local. Derechos y deberes. Sistema de responsabilidad, penal civil y administrativa. Régimen disciplinario.",
+    "modulos": [
+     "FCS"
+    ]
+   },
+   {
+    "tema": 21,
+    "grupo": "A",
+    "tema_bases": "A21",
+    "epigrafe": "Introducción a la Prevención de Riesgos Laborales. Concepto general de trabajo. Concepto general de salud y condiciones de trabajo. El trabajo y la salud. Concepto general de riesgos laborales. Marco normativo básico en prevención de riesgos laborales: La Ley 31/1995, de Prevención de Riesgos Laborales.",
+    "modulos": [
+     "PRL"
+    ]
+   },
+   {
+    "tema": 22,
+    "grupo": "B",
+    "tema_bases": "B1",
+    "epigrafe": "El procedimiento penal. Principios que lo rigen y clases. Clases y competencias de los juzgados y tribunales.",
+    "modulos": [
+     "PROCPEN"
+    ]
+   },
+   {
+    "tema": 23,
+    "grupo": "B",
+    "tema_bases": "B2",
+    "epigrafe": "La Policía Judicial. Concepto y funciones. El atestado policial en la Ley de Enjuiciamiento Criminal. Concepto y estructura.",
+    "modulos": [
+     "PROCPEN"
+    ]
+   },
+   {
+    "tema": 24,
+    "grupo": "B",
+    "tema_bases": "B3",
+    "epigrafe": "Detención: concepto, clases y supuestos. Plazos de detención. Obligaciones del funcionario que efectúa una detención. Contenido de la asistencia letrada. Derecho del detenido. Responsabilidades penales en las que puede incurrir el funcionario que efectúa una detención. El procedimiento de «habeas corpus».",
+    "modulos": [
+     "PROCPEN"
+    ]
+   },
+   {
+    "tema": 25,
+    "grupo": "B",
+    "tema_bases": "B4",
+    "epigrafe": "El Código Penal. Las infracciones penales. Personas criminalmente responsables. Circunstancias modificativas de la responsabilidad criminal. Las penas y sus clases. Las medidas de seguridad. La responsabilidad civil derivada de los delitos.",
+    "modulos": [
+     "PENGEN"
+    ]
+   },
+   {
+    "tema": 26,
+    "grupo": "B",
+    "tema_bases": "B5",
+    "epigrafe": "El homicidio y sus formas. Las lesiones. La violencia de género y doméstica.",
+    "modulos": [
+     "PENESP1"
+    ]
+   },
+   {
+    "tema": 27,
+    "grupo": "B",
+    "tema_bases": "B6",
+    "epigrafe": "Delitos contra la libertad. Las torturas y otros delitos contra la integridad moral.",
+    "modulos": [
+     "PENESP1"
+    ]
+   },
+   {
+    "tema": 28,
+    "grupo": "B",
+    "tema_bases": "B7",
+    "epigrafe": "Delitos contra la libertad e indemnidad sexuales.",
+    "modulos": [
+     "PENESP1"
+    ]
+   },
+   {
+    "tema": 29,
+    "grupo": "B",
+    "tema_bases": "B8",
+    "epigrafe": "Delitos contra la intimidad, el derecho a la propia imagen y la inviolabilidad del domicilio.",
+    "modulos": [
+     "PENESP1"
+    ]
+   },
+   {
+    "tema": 30,
+    "grupo": "B",
+    "tema_bases": "B9",
+    "epigrafe": "Delitos contra el patrimonio y contra el orden socioeconómico. Las falsedades documentales.",
+    "modulos": [
+     "PENESP1"
+    ]
+   },
+   {
+    "tema": 31,
+    "grupo": "B",
+    "tema_bases": "B10",
+    "epigrafe": "Delitos contra la seguridad colectiva. Los incendios. Delitos contra la salud pública. Delitos contra la seguridad vial. La omisión del deber de socorro.",
+    "modulos": [
+     "PENESP2"
+    ]
+   },
+   {
+    "tema": 32,
+    "grupo": "B",
+    "tema_bases": "B11",
+    "epigrafe": "Delitos cometidos por los funcionarios contra las garantías constitucionales. Delitos contra la Administración Pública.",
+    "modulos": [
+     "PENESP2"
+    ]
+   },
+   {
+    "tema": 33,
+    "grupo": "B",
+    "tema_bases": "B12",
+    "epigrafe": "Delitos contra el orden público.",
+    "modulos": [
+     "PENESP2"
+    ]
+   },
+   {
+    "tema": 34,
+    "grupo": "B",
+    "tema_bases": "B13",
+    "epigrafe": "Los delitos de imprudencia, con especial relación a los cometidos con vehículos de motor.",
+    "modulos": [
+     "PENESP2"
+    ]
+   },
+   {
+    "tema": 35,
+    "grupo": "B",
+    "tema_bases": "B14",
+    "epigrafe": "La protección de la seguridad ciudadana: Ley Orgánica 4/2015, de 30 de marzo.",
+    "modulos": [
+     "SEGCIU"
+    ]
+   },
+   {
+    "tema": 36,
+    "grupo": "B",
+    "tema_bases": "B15",
+    "epigrafe": "La protección civil en España y en Castilla y León. Normas reguladoras.",
+    "modulos": [
+     "PROTCIV"
+    ]
+   },
+   {
+    "tema": 37,
+    "grupo": "B",
+    "tema_bases": "B16",
+    "epigrafe": "El Reglamento de armas: tipos de armas; armas prohibidas; tipos de licencias; guías de armas.",
+    "modulos": [
+     "SEGCIU"
+    ]
+   },
+   {
+    "tema": 38,
+    "grupo": "B",
+    "tema_bases": "B17",
+    "epigrafe": "Normativa autonómica en materia de espectáculos públicos y actividades recreativas.",
+    "modulos": [
+     "POLADM"
+    ]
+   },
+   {
+    "tema": 39,
+    "grupo": "B",
+    "tema_bases": "B18",
+    "epigrafe": "Normativa autonómica reguladora de la prevención, asistencia e integración social de drogodependientes.",
+    "modulos": [
+     "POLADM"
+    ]
+   },
+   {
+    "tema": 40,
+    "grupo": "B",
+    "tema_bases": "B19",
+    "epigrafe": "Normativa reguladora de la tenencia de animales potencialmente peligrosos y normativa autonómica reguladora de la protección de los animales de compañía.",
+    "modulos": [
+     "POLADM"
+    ]
+   },
+   {
+    "tema": 41,
+    "grupo": "B",
+    "tema_bases": "B20",
+    "epigrafe": "Normativa básica sobre tráfico, circulación de vehículos a motor y seguridad vial. Conceptos básicos. Competencias de las Administraciones del Estado y de los Municipios.",
+    "modulos": [
+     "TRAF"
+    ]
+   },
+   {
+    "tema": 42,
+    "grupo": "B",
+    "tema_bases": "B21",
+    "epigrafe": "Normas generales de circulación. Circulación de vehículos: velocidad, prioridad de paso, cambio de dirección, cambio de sentido y marcha atrás, adelantamientos, paradas y estacionamientos. Cruce de pasos a nivel y puentes levadizos. Utilización del alumbrado. Advertencias de los conductores.",
+    "modulos": [
+     "TRAF"
+    ]
+   },
+   {
+    "tema": 43,
+    "grupo": "B",
+    "tema_bases": "B22",
+    "epigrafe": "Autorizaciones administrativas. Autorizaciones para conducir. Autorizaciones relativas a los vehículos.",
+    "modulos": [
+     "TRAF"
+    ]
+   },
+   {
+    "tema": 44,
+    "grupo": "B",
+    "tema_bases": "B23",
+    "epigrafe": "Infracciones y sanciones. Medidas cautelares. Procedimiento sancionador en materia de tráfico.",
+    "modulos": [
+     "TRAF"
+    ]
+   },
+   {
+    "tema": 45,
+    "grupo": "C",
+    "tema_bases": "C1",
+    "epigrafe": "Historia, cultura, geografía física y económica de Salamanca. Callejero de Salamanca, barrios y zonas de influencia.",
+    "modulos": [
+     "SALAM"
+    ]
+   },
+   {
+    "tema": 46,
+    "grupo": "C",
+    "tema_bases": "C2",
+    "epigrafe": "Reglamento Orgánico y de Funcionamiento del Ayuntamiento de Salamanca. Ordenanza Municipal de Tráfico y Seguridad Vial. Ordenanza general de protección del Medio Ambiente contra la emisión de ruidos y vibraciones. Ordenanza Municipal sobre prevención del Alcoholismo y Tabaquismo.",
+    "modulos": [
+     "ORDSAL"
+    ]
+   },
+   {
+    "tema": 47,
+    "grupo": "C",
+    "tema_bases": "C3",
+    "epigrafe": "Ordenanza reguladora de la instalación de terrazas en terrenos de uso público. Ordenanza municipal reguladora de la venta realizada fuera de establecimiento comercial permanente y la realización de actividades en la vía pública. Ordenanza municipal sobre animales de compañía. Ordenanza municipal sobre protección de la convivencia ciudadana.",
+    "modulos": [
+     "ORDSAL"
+    ]
+   },
+   {
+    "tema": 48,
+    "grupo": "C",
+    "tema_bases": "C4",
+    "epigrafe": "Ordenanza reguladora de las condiciones higiénico-sanitarias y protección de consumidores en establecimientos donde se consumen comidas y bebidas. Ordenanza municipal reguladora de establecimientos públicos y actividades recreativas. Ordenanza reguladora de la limpieza urbana y gestión de residuos sólidos. Ordenanza municipal sobre prevención ambiental.",
+    "modulos": [
+     "ORDSAL"
+    ]
+   },
+   {
+    "tema": 49,
+    "grupo": "C",
+    "tema_bases": "C5",
+    "epigrafe": "Plan de calidad del Ayuntamiento de Salamanca: líneas estratégicas y programas. Misión, Visión y Valores del Ayuntamiento. Cartas de Servicio. Modelos estándar de Calidad: principales modelos en la Administración Pública. La gestión por objetivos.",
+    "modulos": [
+     "CAL",
+     "ORDSAL"
+    ]
+   },
+   {
+    "tema": 50,
+    "grupo": "C",
+    "tema_bases": "C6",
+    "epigrafe": "Igualdad de género: conceptos generales. Igualdad de oportunidades para las mujeres. Políticas de igualdad. Normativa. Conceptos clave.",
+    "modulos": [
+     "IGUAL"
+    ]
+   },
+   {
+    "tema": 51,
+    "grupo": "C",
+    "tema_bases": "C7",
+    "epigrafe": "Planes de Igualdad: planes de igualdad. III Plan de Igualdad de Oportunidades entre Mujeres y Hombres de la ciudad de Salamanca.",
+    "modulos": [
+     "IGUAL"
+    ]
+   },
+   {
+    "tema": 52,
+    "grupo": "C",
+    "tema_bases": "C8",
+    "epigrafe": "Violencia de género: marco conceptual. Prevención. Normativa. Recursos asistenciales.",
+    "modulos": [
+     "IGUAL",
+     "VIOGEN"
     ]
    }
   ]

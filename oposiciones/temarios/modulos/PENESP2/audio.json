@@ -1,0 +1,844 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor a Policía Local"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Socorro, incendios, drogas y seguridad vial",
+   "temas": {
+    "pl-ayto": [
+     31
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy toca el tema 31, que es un cajón con muchas cosas: seguridad colectiva, incendios, salud pública, seguridad vial y omisión del deber de socorro. Para un policía local, es el tema del fin de semana."
+    },
+    {
+     "p": "B",
+     "t": "Eso pensaba yo. Controles de alcoholemia, accidentes... ¿Empezamos por ahí?"
+    },
+    {
+     "p": "A",
+     "t": "Empezamos por lo más corto: la omisión del deber de socorro. Artículo 195. Dime qué tiene que pasarle a la víctima."
+    },
+    {
+     "p": "B",
+     "t": "Que esté herida."
+    },
+    {
+     "p": "A",
+     "t": "Más preciso. La ley dice desamparada y en peligro manifiesto y grave. Desamparada significa que nadie la está ayudando. Y además, tú tienes que poder ayudar sin riesgo propio ni de terceros."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y la pena? ¿Prisión?"
+    },
+    {
+     "p": "A",
+     "t": "No. El básico es solo multa, de tres a doce meses. La prisión aparece cuando el que no socorre es el que causó el accidente. Si fue fortuito, de seis a dieciocho meses. Si fue por imprudencia, de seis meses a cuatro años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si no sé primeros auxilios?"
+    },
+    {
+     "p": "A",
+     "t": "Entonces pides ayuda. El 195.2 castiga igual al que, impedido de socorrer, no demanda con urgencia auxilio ajeno. Llamar al 112 ya es cumplir."
+    },
+    {
+     "p": "B",
+     "t": "Entendido. Ahora la seguridad colectiva. ¿Cuántos capítulos?"
+    },
+    {
+     "p": "A",
+     "t": "Cuatro. Riesgo catastrófico, incendios, salud pública y seguridad vial. Y fíjate: la omisión del socorro no está ahí. Está en el Título Nueve. Es una pregunta trampa fácil."
+    },
+    {
+     "p": "B",
+     "t": "Del riesgo catastrófico, ¿qué me quedo?"
+    },
+    {
+     "p": "A",
+     "t": "Los estragos, artículo 346. Destruir edificios, puentes, vías, con explosiones o medios de potencia parecida. Con peligro para las personas, de diez a veinte años. Sin peligro, de cuatro a ocho. Por imprudencia grave, de uno a cuatro."
+    },
+    {
+     "p": "B",
+     "t": "Incendios. El que quema un monte, ¿cuánto?"
+    },
+    {
+     "p": "A",
+     "t": "Incendio forestal básico, artículo 352: de uno a cinco años y multa. Si tiene especial gravedad, por superficie, cerca de pueblos, en días de mucho riesgo, de tres a seis años. Y si hay peligro para las personas, se va al 351: de diez a veinte años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si prendo fuego y no se propaga?"
+    },
+    {
+     "p": "A",
+     "t": "Seis meses a un año. Pero aquí hay un regalo: si no se propaga porque tú mismo lo apagas, voluntariamente, quedas exento de pena. Artículo 354.2."
+    },
+    {
+     "p": "B",
+     "t": "Me han dicho que el juez puede impedir que se recalifique el suelo quemado durante cincuenta años."
+    },
+    {
+     "p": "A",
+     "t": "No. Hasta treinta años. Artículo 355. Cincuenta es un número inventado que suele aparecer como distractor."
+    },
+    {
+     "p": "B",
+     "t": "Vale, treinta. ¿Y quemar mi propio coche?"
+    },
+    {
+     "p": "A",
+     "t": "Quemar lo tuyo no es delito por sí solo. Lo es si buscas defraudar, por ejemplo al seguro, o si hay peligro de que se propague a lo ajeno. Entonces, de uno a cuatro años. Artículo 357."
+    },
+    {
+     "p": "B",
+     "t": "Salud pública. Drogas."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 368. Cultivo, elaboración, tráfico, o promover, favorecer o facilitar el consumo ilegal, o poseer con esos fines. Si la sustancia causa grave daño a la salud, de tres a seis años. Las demás, de uno a tres."
+    },
+    {
+     "p": "B",
+     "t": "Entonces si pillo a alguien fumándose un porro en la Plaza Mayor, delito de uno a tres años."
+    },
+    {
+     "p": "A",
+     "t": "No, Marcos. Error típico. El consumo propio no es delito. Falta la finalidad de tráfico. Eso es una infracción grave de la Ley de Seguridad Ciudadana, el artículo 36.16. Multa administrativa, no atestado penal."
+    },
+    {
+     "p": "B",
+     "t": "Vale, vale. ¿Y las agravantes?"
+    },
+    {
+     "p": "A",
+     "t": "Las del 369.1 suben la pena un grado. Las que más vas a ver: vender a menores de dieciocho, en centros docentes o en sus proximidades, cantidad de notoria importancia, en establecimientos abiertos al público por sus empleados, y usar armas o violencia."
+    },
+    {
+     "p": "B",
+     "t": "Y ahora sí, seguridad vial. Velocidad."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 379.1. Más de sesenta kilómetros por hora por encima del límite en vía urbana. Más de ochenta en interurbana. En 2025 el tribunal puso ochenta en vía urbana como trampa."
+    },
+    {
+     "p": "B",
+     "t": "Alcohol: cero coma sesenta."
+    },
+    {
+     "p": "A",
+     "t": "Más de cero coma sesenta miligramos por litro en aire espirado, o más de uno coma dos gramos por litro en sangre. Eso es delito siempre. Pero también es delito conducir bajo la influencia, aunque des menos, si los síntomas demuestran que el alcohol afectaba a la conducción."
+    },
+    {
+     "p": "B",
+     "t": "¿Pena?"
+    },
+    {
+     "p": "A",
+     "t": "Prisión de tres a seis meses, o multa de seis a doce meses, o trabajos en beneficio de la comunidad de treinta y uno a noventa días. Y siempre privación del permiso de más de uno y hasta cuatro años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si se niega a soplar?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 383. Prisión de seis meses a un año, sin alternativa, y privación de más de uno a cuatro años. Se castiga más negarse que dar positivo."
+    },
+    {
+     "p": "B",
+     "t": "Conducción temeraria."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 380: temeridad manifiesta y peligro concreto para las personas. Seis meses a dos años. Y si además hay manifiesto desprecio por la vida de los demás, el kamikaze, artículo 381: de dos a cinco años y privación de seis a diez."
+    },
+    {
+     "p": "B",
+     "t": "El 384, sin carné."
+    },
+    {
+     "p": "A",
+     "t": "Tres casos: pérdida total de puntos, privación judicial y no haberlo tenido nunca. El permiso caducado no está en la lista."
+    },
+    {
+     "p": "B",
+     "t": "Una duda práctica. Si en un control alguien da cero coma cuarenta, ¿qué hago?"
+    },
+    {
+     "p": "A",
+     "t": "Por debajo de cero coma sesenta no hay delito automático. Si no presenta síntomas de influencia, es infracción administrativa muy grave de la Ley de Tráfico, porque supera el cero coma veinticinco general. Si presenta síntomas claros y la conducción lo demuestra, puede ser delito por influencia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuántas pruebas hago?"
+    },
+    {
+     "p": "A",
+     "t": "Dos, con un intervalo mínimo de diez minutos, y le informas de su derecho a un análisis de contraste de sangre u orina. Eso está en los artículos 22 y 23 del Reglamento General de Circulación."
+    },
+    {
+     "p": "B",
+     "t": "¿El artículo 385 qué era?"
+    },
+    {
+     "p": "A",
+     "t": "Crear un grave riesgo para la circulación: poner obstáculos imprevisibles, derramar sustancias deslizantes, quitar o cambiar señales, o no restablecer la seguridad de la vía cuando estás obligado. De seis meses a dos años, o multa y trabajos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el coche del delincuente?"
+    },
+    {
+     "p": "A",
+     "t": "El 385 bis lo considera instrumento del delito, a efectos de decomiso. Y el 385 ter permite al juez bajar un grado la prisión en los artículos 379, 383, 384 y 385 si el riesgo fue menor. Ojo, no en el 380 ni en el 381."
+    },
+    {
+     "p": "B",
+     "t": "Última: si con el alcohol mato a alguien, ¿sumo los dos delitos?"
+    },
+    {
+     "p": "A",
+     "t": "No. Artículo 382: solo la infracción más grave, en su mitad superior. Bien, tres ideas para llevarse."
+    },
+    {
+     "p": "A",
+     "t": "Una: omisión del socorro, víctima desamparada y en peligro manifiesto y grave; el básico es solo multa."
+    },
+    {
+     "p": "A",
+     "t": "Dos: el consumo de droga en la calle no es delito; es infracción grave de la Ley de Seguridad Ciudadana."
+    },
+    {
+     "p": "A",
+     "t": "Tres: seguridad vial, sesenta urbana, ochenta interurbana, cero coma sesenta en aire, y la negativa a las pruebas se castiga con prisión de seis meses a un año."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Funcionarios, garantías y delitos contra la Administración",
+   "temas": {
+    "pl-ayto": [
+     32
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema 32, Marcos. Delitos de funcionarios contra las garantías constitucionales y delitos contra la Administración pública. Es el tema en el que el delincuente puedes ser tú si haces mal tu trabajo."
+    },
+    {
+     "p": "B",
+     "t": "Qué tranquilizador. ¿Por dónde empezamos?"
+    },
+    {
+     "p": "A",
+     "t": "Por el concepto. Artículo 24. Autoridad es quien tiene mando o ejerce jurisdicción propia. Funcionario es quien participa en el ejercicio de funciones públicas por ley, elección o nombramiento."
+    },
+    {
+     "p": "B",
+     "t": "Entonces yo, como policía local, soy autoridad."
+    },
+    {
+     "p": "A",
+     "t": "No. Eres funcionario público y agente de la autoridad. Autoridad es el alcalde, el juez. Esto importa en el atentado, que veremos en el tema 33."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Garantías constitucionales."
+    },
+    {
+     "p": "A",
+     "t": "Están en los artículos 529 a 542. Se repite una expresión: mediando causa por delito. Es decir, hay una investigación penal de verdad, pero el funcionario no respeta las garantías."
+    },
+    {
+     "p": "B",
+     "t": "Pon un ejemplo."
+    },
+    {
+     "p": "A",
+     "t": "Tienes un detenido y lo mantienes en el calabozo más de setenta y dos horas sin llevarlo al juez. Artículo 530: inhabilitación especial de cuatro a ocho años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si no le leo los derechos?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 537. No informarle de forma inmediata y comprensible de sus derechos y de las razones de la detención, o impedirle el abogado. Multa de cuatro a diez meses e inhabilitación de dos a cuatro años."
+    },
+    {
+     "p": "B",
+     "t": "¿La incomunicación?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 531, inhabilitación de dos a seis años. Y si la prolongación o la incomunicación se hacen por imprudencia grave, artículo 532, suspensión de seis meses a dos años."
+    },
+    {
+     "p": "B",
+     "t": "¿Entrar en una casa sin orden?"
+    },
+    {
+     "p": "A",
+     "t": "Si media causa por delito y no respetas las garantías, artículo 534: multa de seis a doce meses e inhabilitación de dos a seis años. Y si disuelves una reunión pacífica fuera de los casos legales, artículo 540."
+    },
+    {
+     "p": "B",
+     "t": "Pasamos a la Administración pública. La prevaricación, que salió en 2025."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 404. Dictar, a sabiendas de su injusticia, una resolución arbitraria en un asunto administrativo. La pena es inhabilitación especial de nueve a quince años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y prisión?"
+    },
+    {
+     "p": "A",
+     "t": "Ninguna. Solo inhabilitación. Es una pregunta trampa clásica."
+    },
+    {
+     "p": "B",
+     "t": "En el examen salían otras tres opciones muy parecidas."
+    },
+    {
+     "p": "A",
+     "t": "Sí: el 408, dejar de perseguir delitos; el 410, negarse abiertamente a cumplir resoluciones judiciales u órdenes superiores; y el 413, ocultar o destruir documentos que custodias. Todos son del Título XIX, pero la prevaricación es la de la resolución arbitraria."
+    },
+    {
+     "p": "B",
+     "t": "El 408 me afecta, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Mucho. Si ves un delito y no haces nada para que se persiga, inhabilitación de seis meses a dos años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si mi jefe me da una orden ilegal?"
+    },
+    {
+     "p": "A",
+     "t": "El 410.2 dice que no hay responsabilidad por no cumplir un mandato que sea una infracción manifiesta, clara y terminante de la ley. No vale cualquier discrepancia: tiene que ser claramente ilegal."
+    },
+    {
+     "p": "B",
+     "t": "Denegación de auxilio."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 412. Al agente de la autoridad se le castiga más: multa de doce a dieciocho meses y suspensión de dos a tres años si, requerido por la autoridad, no presta el auxilio debido."
+    },
+    {
+     "p": "B",
+     "t": "Revelar secretos. Mirar en la base de datos para un amigo."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 417. Si es secreto de un particular, prisión de dos a cuatro años. No es una tontería."
+    },
+    {
+     "p": "B",
+     "t": "Cohecho."
+    },
+    {
+     "p": "A",
+     "t": "Tres niveles. Para un acto contrario al deber, artículo 419, de tres a seis años. Para un acto propio del cargo, artículo 420, de dos a cuatro. Y aceptar regalos por el cargo, artículo 422, de seis meses a un año."
+    },
+    {
+     "p": "B",
+     "t": "Si me ofrecen dinero en un control y digo que no, el que lo ofrece no hace nada malo."
+    },
+    {
+     "p": "A",
+     "t": "Error. El particular que ofrece comete cohecho del artículo 424, con las mismas penas de prisión y multa que el funcionario. Aunque tú lo rechaces."
+    },
+    {
+     "p": "B",
+     "t": "¿Hay alguna salida para el particular?"
+    },
+    {
+     "p": "A",
+     "t": "Una: el 426. Si accedió ocasionalmente a una petición del funcionario y lo denuncia antes de que se abra el procedimiento, y en dos meses, queda exento."
+    },
+    {
+     "p": "B",
+     "t": "Malversación."
+    },
+    {
+     "p": "A",
+     "t": "Desde 2023 hay dos figuras. Apropiarse del patrimonio público con ánimo de lucro, artículo 432, de dos a seis años, agravada por encima de cincuenta mil euros, atenuada por debajo de cuatro mil. Y usarlo para fines privados sin quedárselo, artículo 432 bis, de seis meses a tres años."
+    },
+    {
+     "p": "B",
+     "t": "Como coger el coche patrulla para ir a la playa."
+    },
+    {
+     "p": "A",
+     "t": "Ese es el ejemplo. Y si no lo devuelves en diez días desde que se abre el proceso, te aplican las penas del 432."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los nombramientos ilegales?"
+    },
+    {
+     "p": "A",
+     "t": "El 405: nombrar a sabiendas a alguien que no reúne los requisitos. Multa de tres a ocho meses y suspensión de uno a tres años. Y el que acepta sabiendo que no los cumple, la misma multa, artículo 406."
+    },
+    {
+     "p": "B",
+     "t": "¿El abandono de destino?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 407. Abandonar el puesto para no impedir o no perseguir delitos graves contra la Constitución o el orden público, de uno a cuatro años de prisión e inhabilitación absoluta. Imagínate al agente que se va del servicio para no tener que intervenir en unos disturbios."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el tráfico de influencias?"
+    },
+    {
+     "p": "A",
+     "t": "Influir en otro funcionario aprovechando tu cargo o tu relación personal para conseguir una resolución que te dé un beneficio económico. Si eres funcionario, artículo 428; si eres particular, 429. En los dos, de seis meses a dos años. Y el que vende humo, el que cobra por decir que va a influir, artículo 430."
+    },
+    {
+     "p": "B",
+     "t": "¿Exacciones ilegales?"
+    },
+    {
+     "p": "A",
+     "t": "Cobrar tasas o aranceles que no se deben o más de lo debido, artículo 437. Multa y suspensión de seis meses a cuatro años."
+    },
+    {
+     "p": "B",
+     "t": "Y la solicitud sexual."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 443. Si es a una persona bajo tu custodia en un centro de detención, incluso temporal, como un calabozo, de uno a cuatro años e inhabilitación absoluta de seis a doce. Tres ideas para llevarse."
+    },
+    {
+     "p": "A",
+     "t": "Una: el policía local es funcionario y agente de la autoridad, no autoridad."
+    },
+    {
+     "p": "A",
+     "t": "Dos: no leer los derechos es el 537; prolongar la detención, el 530; la prevaricación del 404 se castiga solo con inhabilitación de nueve a quince años."
+    },
+    {
+     "p": "A",
+     "t": "Tres: en el cohecho, el particular que ofrece tiene la misma pena que el funcionario, y solo se libra si denuncia en dos meses la petición que aceptó ocasionalmente."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "Atentado, resistencia, desórdenes y armas",
+   "temas": {
+    "pl-ayto": [
+     33
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema 33: delitos contra el orden público. Para ti es el tema del atentado, la resistencia y la desobediencia, y lo vas a vivir en primera persona."
+    },
+    {
+     "p": "B",
+     "t": "Ya. Empezamos por la sedición, que sale en todas partes."
+    },
+    {
+     "p": "A",
+     "t": "Pues la sedición ya no existe. La Ley Orgánica 14 de 2022 suprimió los artículos 544 a 549 desde enero de 2023. Si una pregunta te da una pena para la sedición, desconfía."
+    },
+    {
+     "p": "B",
+     "t": "Apuntado. Atentado."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 550. Tres conductas: agredir; oponer resistencia grave con intimidación grave o violencia; o acometer. Contra la autoridad, sus agentes o funcionarios públicos, en el ejercicio de sus funciones o con ocasión de ellas."
+    },
+    {
+     "p": "B",
+     "t": "¿Pena?"
+    },
+    {
+     "p": "A",
+     "t": "Contra la autoridad, de uno a cuatro años y multa. Contra agentes y funcionarios, de seis meses a tres años. Y si la autoridad es un miembro del Gobierno, de las Cortes, de una corporación local, un juez o un fiscal, de uno a seis años."
+    },
+    {
+     "p": "B",
+     "t": "Yo soy agente, así que seis meses a tres años."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Y otra cosa: los docentes y sanitarios son siempre sujetos de atentado. Pegar a un médico de urgencias es atentado."
+    },
+    {
+     "p": "B",
+     "t": "Agravantes."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 551, pena superior en grado. Cuatro: armas u objetos peligrosos; violencia potencialmente peligrosa para la vida, como lanzar objetos contundentes o líquidos inflamables, incendio o explosivos; acometer con un vehículo de motor; y en un motín dentro de una prisión."
+    },
+    {
+     "p": "B",
+     "t": "En 2025 preguntaron cuál no agravaba."
+    },
+    {
+     "p": "A",
+     "t": "Y la respuesta era invadir instalaciones alterando servicios esenciales. Eso es desórdenes públicos, no atentado."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién más está protegido?"
+    },
+    {
+     "p": "A",
+     "t": "El 554: el militar de uniforme de servicio, quien acude a ayudarte, bomberos y sanitarios en una emergencia, y los vigilantes de seguridad privada cuando cooperan bajo vuestro mando."
+    },
+    {
+     "p": "B",
+     "t": "Resistencia y desobediencia."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 556.1. Resistir o desobedecer gravemente sin llegar al atentado: de tres meses a un año, o multa de seis a dieciocho meses."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si un tío me escupe y me da manotazos?"
+    },
+    {
+     "p": "A",
+     "t": "Eso salió en el supuesto de 2025. Golpes y manotazos son acometimiento: atentado del 550. Y ojo, una de las opciones hablaba del artículo 555. Está suprimido desde 2015."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los insultos?"
+    },
+    {
+     "p": "A",
+     "t": "Faltar al respeto a la autoridad es delito leve del 556.2, multa de uno a tres meses. Pero las faltas de respeto a un agente, si no son delito, son infracción leve de la Ley de Seguridad Ciudadana, artículo 37.4."
+    },
+    {
+     "p": "B",
+     "t": "Y la desobediencia leve, infracción grave de esa ley."
+    },
+    {
+     "p": "A",
+     "t": "Bien. Artículo 36.6. Desórdenes públicos."
+    },
+    {
+     "p": "B",
+     "t": "Una pelea en la calle."
+    },
+    {
+     "p": "A",
+     "t": "No necesariamente. El 557 exige actuar en grupo y con el fin de atentar contra la paz pública, con violencia o intimidación sobre personas o cosas, cortando vías con peligro o invadiendo instalaciones de servicios esenciales. Seis meses a tres años. Si lo hace una multitud capaz de afectar gravemente al orden público, de tres a cinco."
+    },
+    {
+     "p": "B",
+     "t": "Leí algo de estampidas."
+    },
+    {
+     "p": "A",
+     "t": "Sí, el 557.5. Provocar una avalancha o estampida en un lugar concurrido poniendo en peligro a la gente: seis meses a dos años. Y el 561, la falsa alarma: avisar de una bomba falsa y movilizar a la policía, de tres meses y un día a un año, o multa."
+    },
+    {
+     "p": "B",
+     "t": "Armas."
+    },
+    {
+     "p": "A",
+     "t": "Tenencia de armas prohibidas, 563: de uno a tres años. Armas de fuego sin licencia, 564: cortas de uno a dos años, largas de seis meses a un año."
+    },
+    {
+     "p": "B",
+     "t": "Al revés, ¿no? Las largas son más peligrosas."
+    },
+    {
+     "p": "A",
+     "t": "No, Marcos. La corta se castiga más porque se oculta y se lleva encima. Y depósito de armas de fuego reglamentadas son cinco o más."
+    },
+    {
+     "p": "B",
+     "t": "¿Algo nuevo?"
+    },
+    {
+     "p": "A",
+     "t": "La Ley Orgánica 1 de 2026 añadió el 568.2: si la sustancia inflamable es combustible líquido, de tres a cinco años, con rebaja en casos de menor entidad."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el artículo 557 bis?"
+    },
+    {
+     "p": "A",
+     "t": "Es nuevo de 2023. Invadir u ocupar en grupo, contra la voluntad del titular, una oficina, un local o la sede de una empresa, aunque esté abierta al público, causando una perturbación relevante. De tres a seis meses o multa."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el 558?"
+    },
+    {
+     "p": "A",
+     "t": "Perturbar gravemente el orden en un juicio, en un pleno municipal, en un colegio electoral, en un centro docente o en un espectáculo deportivo o cultural. De tres a seis meses o multa. Y puede añadirse la prohibición de acudir a eventos parecidos."
+    },
+    {
+     "p": "B",
+     "t": "Algo de terrorismo."
+    },
+    {
+     "p": "A",
+     "t": "Lo básico. Organización terrorista: dirigirla, de ocho a quince años; formar parte, de seis a doce. Delito de terrorismo: cualquier delito grave cometido para subvertir el orden constitucional, alterar gravemente la paz pública, desestabilizar una organización internacional o provocar terror. Y el enaltecimiento, artículo 578, de uno a tres años."
+    },
+    {
+     "p": "B",
+     "t": "¿Hay alguna regla si el autor de estos delitos es una autoridad?"
+    },
+    {
+     "p": "A",
+     "t": "El 562: la inhabilitación se sustituye por inhabilitación absoluta de diez a quince años, salvo que el tipo ya lo tenga en cuenta."
+    },
+    {
+     "p": "B",
+     "t": "Volviendo al atentado, ¿qué pasa si alguien ayuda al detenido a escapar empujándome?"
+    },
+    {
+     "p": "A",
+     "t": "Si te empuja con violencia para impedir la detención, puede ser atentado o resistencia grave, según la intensidad. Y si es un vecino el que te ayuda a ti y le agreden, también está protegido por el 554.2."
+    },
+    {
+     "p": "B",
+     "t": "Organización y grupo criminal."
+    },
+    {
+     "p": "A",
+     "t": "Los dos exigen más de dos personas. La organización es estable, con reparto de tareas. El grupo no reúne todas esas notas. Y el grupo dedicado a cometer delitos leves de forma reiterada, como hurtos, también se castiga. Tres ideas para llevarse."
+    },
+    {
+     "p": "A",
+     "t": "Una: atentado contra agentes, de seis meses a tres años, y agravado por armas, objetos peligrosos, vehículo de motor o motín en prisión."
+    },
+    {
+     "p": "A",
+     "t": "Dos: la sedición está suprimida y el artículo 555 también; la resistencia grave es el 556.1."
+    },
+    {
+     "p": "A",
+     "t": "Tres: desórdenes públicos exige grupo y finalidad de atentar contra la paz pública; la tenencia de arma corta sin licencia es de uno a dos años."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "titulo": "La imprudencia y los accidentes de tráfico",
+   "temas": {
+    "pl-ayto": [
+     34
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema 34. Los delitos de imprudencia, sobre todo con vehículos de motor. Es corto, pero cae casi seguro, en el test o en el supuesto."
+    },
+    {
+     "p": "B",
+     "t": "Empieza por lo básico."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 5: no hay pena sin dolo o imprudencia. Dolo es saber y querer. Imprudencia es no querer el resultado, pero causarlo por no tener el cuidado debido."
+    },
+    {
+     "p": "B",
+     "t": "Y cualquier delito puede ser imprudente."
+    },
+    {
+     "p": "A",
+     "t": "No. Ese es el error más común. El artículo 12 dice que las acciones imprudentes solo se castigan cuando la ley lo dice expresamente. No hay hurto imprudente ni amenazas imprudentes."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuáles hay?"
+    },
+    {
+     "p": "A",
+     "t": "Los más preguntados: homicidio, 142; aborto, 146; lesiones, 152; lesiones al feto, 158; daños de más de ochenta mil euros, 267; incendios, 358; estragos, 347; salud pública, 367; y algunos de funcionarios, como el 391 o el 532."
+    },
+    {
+     "p": "B",
+     "t": "Grados de imprudencia. Grave, menos grave y muy grave."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado. Muy grave no existe. Hay grave, que es delito con prisión; menos grave, que es delito leve con multa; y leve, que no es delito."
+    },
+    {
+     "p": "B",
+     "t": "Eso lo preguntaron en 2025."
+    },
+    {
+     "p": "A",
+     "t": "Sí. Homicidio con vehículo y el alcohol determina el resultado: ¿qué imprudencia reputa en todo caso el Código? Grave. Artículo 142.1. Cuando una circunstancia del 379, velocidad, alcohol o drogas, determina el hecho, la imprudencia es grave en todo caso."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuándo es menos grave en todo caso?"
+    },
+    {
+     "p": "A",
+     "t": "Cuando, no siendo grave, ha sido determinante una infracción grave de tráfico. Por ejemplo, saltarse una preferencia de paso."
+    },
+    {
+     "p": "B",
+     "t": "Penas del homicidio imprudente."
+    },
+    {
+     "p": "A",
+     "t": "Grave: de uno a cuatro años de prisión, y con vehículo, privación del permiso de uno a seis años. Menos grave: multa de tres a dieciocho meses y privación de tres a dieciocho meses."
+    },
+    {
+     "p": "B",
+     "t": "Y el menos grave necesita denuncia."
+    },
+    {
+     "p": "A",
+     "t": "Depende. El homicidio por imprudencia menos grave necesita denuncia, salvo que se cometa con vehículo a motor o ciclomotor. Con vehículo, es de oficio."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las lesiones?"
+    },
+    {
+     "p": "A",
+     "t": "Las lesiones por imprudencia menos grave necesitan denuncia siempre, también con vehículo. Ahí está la trampa: homicidio con vehículo, de oficio; lesiones menos graves, siempre denuncia."
+    },
+    {
+     "p": "B",
+     "t": "Penas de lesiones por imprudencia grave."
+    },
+    {
+     "p": "A",
+     "t": "Del 147.1, que requieren tratamiento médico: de tres a seis meses o multa. Del 149, las gravísimas: de uno a tres años. Del 150: de seis meses a dos años. Con vehículo, privación de uno a cuatro años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si solo necesita una cura?"
+    },
+    {
+     "p": "A",
+     "t": "Entonces no hay delito imprudente. El 152 solo habla de las lesiones del 147.1, 149 y 150."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el error?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 14. El error vencible sobre un hecho constitutivo hace que se castigue, en su caso, como imprudente. El invencible excluye la responsabilidad."
+    },
+    {
+     "p": "B",
+     "t": "Hablemos de daños con el coche. Si doy un golpe a otro coche aparcado."
+    },
+    {
+     "p": "A",
+     "t": "Los daños imprudentes solo son delito si superan los ochenta mil euros, con imprudencia grave, y solo con denuncia del perjudicado. Un golpe en un aparcamiento es asunto civil y del seguro."
+    },
+    {
+     "p": "B",
+     "t": "Dame el orden de actuación en un accidente con heridos."
+    },
+    {
+     "p": "A",
+     "t": "Proteger la zona, auxiliar y llamar al 112, porque tú también tienes deber de socorro. Identificar a implicados y testigos. Pruebas de alcohol y drogas a los conductores implicados, que están obligados por el artículo 14.2 de la Ley de Tráfico. Inspección ocular, croquis, fotos y huellas. Parte médico de los heridos y comunicación al juzgado de guardia. Y si hay delito flagrante, detención y lectura de derechos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el herido no quiere denunciar?"
+    },
+    {
+     "p": "A",
+     "t": "Si las lesiones son por imprudencia menos grave, sin denuncia no hay proceso penal. Pero si la imprudencia es grave, por ejemplo con alcohol determinante, se persigue de oficio. Por eso es tan importante reflejar bien en el atestado la tasa y los síntomas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el conductor da positivo y además se niega a la segunda prueba?"
+    },
+    {
+     "p": "A",
+     "t": "El 383 castiga negarse a las pruebas legalmente establecidas, y la segunda prueba de aire forma parte de ellas según el Reglamento General de Circulación. Si eso es o no delito en cada caso lo decide el juez; es un criterio que no hemos comprobado. Tú lo reflejas con detalle en el atestado."
+    },
+    {
+     "p": "B",
+     "t": "Muchas víctimas."
+    },
+    {
+     "p": "A",
+     "t": "Los artículos 142 bis y 152 bis permiten subir un grado si hay notoria gravedad y varias víctimas, y dos grados si son muchísimas."
+    },
+    {
+     "p": "B",
+     "t": "El que atropella y se va."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 382 bis, abandono del lugar del accidente. El conductor que, voluntariamente y sin riesgo, se marcha tras causar un accidente con muertos o lesiones del 147.1, 149 o 150. Si el accidente fue imprudente, de seis meses a cuatro años. Si fue fortuito, de tres a seis meses."
+    },
+    {
+     "p": "B",
+     "t": "¿Y no es lo mismo que la omisión del socorro?"
+    },
+    {
+     "p": "A",
+     "t": "No. El 195 castiga no socorrer a alguien vivo que lo necesita. El 382 bis castiga irse, aunque la víctima haya muerto. Por eso empieza diciendo fuera de los casos del artículo 195."
+    },
+    {
+     "p": "B",
+     "t": "Supuesto de 2023: un tío atropella a propósito al que se había peleado con él."
+    },
+    {
+     "p": "A",
+     "t": "Eso no es imprudencia. Si diriges el coche contra alguien, hay dolo: homicidio o asesinato. La imprudencia es para quien no quiere el resultado."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si además va borracho y mata a alguien sin querer?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 382: se aplica solo el delito más grave, normalmente el homicidio imprudente, en su mitad superior. Tres ideas para llevarse."
+    },
+    {
+     "p": "A",
+     "t": "Una: la imprudencia solo se castiga cuando la ley lo dice, y no existe la imprudencia muy grave."
+    },
+    {
+     "p": "A",
+     "t": "Dos: alcohol, drogas o velocidad del 379 que determinan el resultado, imprudencia grave; infracción grave de tráfico determinante, menos grave."
+    },
+    {
+     "p": "A",
+     "t": "Tres: homicidio por imprudencia menos grave con vehículo, de oficio; lesiones por imprudencia menos grave, siempre por denuncia; y huir tras un accidente con víctimas es el 382 bis."
+    }
+   ]
+  }
+ ]
+}

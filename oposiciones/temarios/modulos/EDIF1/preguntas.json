@@ -1,0 +1,218 @@
+[
+ {
+  "id": "EDIF1-N001",
+  "oficial": false,
+  "enunciado": "La energía liberada por unidad de tiempo en un incendio es:",
+  "opciones": {
+   "a": "La carga de fuego",
+   "b": "La potencia de incendio",
+   "c": "El poder calorífico del combustible",
+   "d": "La densidad de carga de fuego"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.5",
+  "explicacion": "Se mide en MW. La carga de fuego es la energía total.",
+  "temas": {
+   "cam-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF1-N002",
+  "oficial": false,
+  "enunciado": "El poder calorífico medio de los combustibles sintéticos es, aproximadamente:",
+  "opciones": {
+   "a": "17 MJ/kg",
+   "b": "20 MJ/kg",
+   "c": "45 MJ/kg",
+   "d": "30 MJ/kg"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.6.1",
+  "explicacion": "17 MJ/kg es el de los naturales.",
+  "temas": {
+   "cam-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF1-N003",
+  "oficial": false,
+  "enunciado": "En un patrón de ventilación bidireccional:",
+  "opciones": {
+   "a": "El aire y los gases usan la misma abertura",
+   "b": "Hacen falta al menos dos huecos a distinta altura",
+   "c": "El humo no sale del recinto",
+   "d": "Existe siempre presión de viento en fachada"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.4.2",
+  "explicacion": "El aire entra por abajo y el humo sale por arriba.",
+  "temas": {
+   "cam-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF1-N004",
+  "oficial": false,
+  "enunciado": "Un incendio hiperventilado está controlado por:",
+  "opciones": {
+   "a": "La ventilación",
+   "b": "La humedad del aire",
+   "c": "El combustible",
+   "d": "El volumen del recinto"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 17, ap. 3",
+  "explicacion": "Le sobra el aire, así que limita el combustible.",
+  "temas": {
+   "cam-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF1-N005",
+  "oficial": false,
+  "enunciado": "¿En qué momento pasa un incendio ventilado de ILC a ILV?",
+  "opciones": {
+   "a": "En la ignición",
+   "b": "Entre el flashover y el desarrollo total",
+   "c": "Al comenzar el decrecimiento",
+   "d": "Cuando el humo alcanza el techo del recinto"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.4",
+  "explicacion": "En el decrecimiento vuelve a ser ILC.",
+  "temas": {
+   "cam-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF1-N006",
+  "oficial": false,
+  "enunciado": "La llama característica de una vela o de una hoguera es de:",
+  "opciones": {
+   "a": "Premezcla",
+   "b": "Pirólisis",
+   "c": "Convección",
+   "d": "Difusión"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.1",
+  "explicacion": "La de premezcla es azul, como la de un soplete.",
+  "temas": {
+   "cam-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF1-N007",
+  "oficial": false,
+  "enunciado": "Las llamas flotantes que aparecen en la capa de humos se conocen como:",
+  "opciones": {
+   "a": "Rollover",
+   "b": "Backdraft",
+   "c": "Flashover",
+   "d": "Flow path"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.2",
+  "explicacion": "Surgen en torno a los 600 °C.",
+  "temas": {
+   "cam-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF1-N008",
+  "oficial": false,
+  "enunciado": "¿Qué ubicación del foco produce un penacho con mayor temperatura?",
+  "opciones": {
+   "a": "El centro de la habitación",
+   "b": "Junto a una pared",
+   "c": "Un rincón",
+   "d": "Bajo una ventana abierta con buena entrada de aire"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.2",
+  "explicacion": "Es donde menos aire entra en el penacho.",
+  "temas": {
+   "cam-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF1-N009",
+  "oficial": false,
+  "enunciado": "La inflamación súbita de una masa de gases ya mezclada con aire, iniciada por las brasas del propio incendio, es:",
+  "opciones": {
+   "a": "Un rollover",
+   "b": "Un backdraft",
+   "c": "Un flashover inducido por ventilación",
+   "d": "Una explosión de humos"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 17, ap. 5.2",
+  "explicacion": "En la explosión de humos la fuente es otra.",
+  "temas": {
+   "cam-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF1-N010",
+  "oficial": false,
+  "enunciado": "En una explosión de humos, la fuente de ignición:",
+  "opciones": {
+   "a": "Es distinta de la del incendio",
+   "b": "Son siempre las brasas",
+   "c": "No existe",
+   "d": "Es la radiación del techo"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 17, ap. 5.3",
+  "explicacion": "La masa de gases puede haber viajado lejos.",
+  "temas": {
+   "cam-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF1-N011",
+  "oficial": false,
+  "enunciado": "Respecto al plano neutro, por debajo del colchón de humos existe:",
+  "opciones": {
+   "a": "Presión positiva",
+   "b": "La misma presión que en el exterior",
+   "c": "Una temperatura superior",
+   "d": "Presión ligeramente negativa"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.2",
+  "explicacion": "Por eso entra aire por la parte baja del hueco.",
+  "temas": {
+   "cam-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF1-N012",
+  "oficial": false,
+  "enunciado": "La carga de fuego de un recinto condiciona sobre todo:",
+  "opciones": {
+   "a": "El color de las llamas",
+   "b": "El patrón de ventilación",
+   "c": "La duración del incendio",
+   "d": "La altura del plano neutro"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.6",
+  "explicacion": "Es la energía total disponible.",
+  "temas": {
+   "cam-bombero": 17
+  },
+  "probable": true
+ }
+]

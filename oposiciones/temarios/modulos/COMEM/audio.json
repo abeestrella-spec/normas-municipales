@@ -1,0 +1,183 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Qué canal toca: de una salida simple a un gran incendio",
+   "temas": {
+    "cam-operador": [
+     16
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema dieciséis, comunicaciones en emergencias. Hoy no quiero que memorices una tabla. Vamos a hacer crecer un incendio y ver qué pasa con los canales."
+    },
+    {
+     "p": "B",
+     "t": "Me gusta. Empieza pequeño."
+    },
+    {
+     "p": "A",
+     "t": "Arde un contenedor en la zona dos. Sale un solo camión. ¿Por qué canal lo activas?"
+    },
+    {
+     "p": "B",
+     "t": "Por Operativo dos."
+    },
+    {
+     "p": "A",
+     "t": "Siempre. La activación va por el Operativo de zona. Y el Alfa del camión, que es el jefe de intervención, habla contigo por ese mismo canal y con su dotación por Directo. Eso es una intervención elemental."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si llega un jefe?"
+    },
+    {
+     "p": "A",
+     "t": "Pasa a básica. El jefe habla contigo por Operativo y con los Alfa por Directo. Para ti nada cambia."
+    },
+    {
+     "p": "B",
+     "t": "Sigue siendo Operativo. Cayó en dos mil veinticinco."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Ahora se complica. Ya tienes siete recursos activados."
+    },
+    {
+     "p": "B",
+     "t": "Ahí se abre Coordinación, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, con más de seis. Coordinación dos, porque estamos en la zona dos. Y si en la misma zona hiciera falta otro canal de coordinación, se usa Coordinación uno."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los sectores?"
+    },
+    {
+     "p": "A",
+     "t": "En la intervención intermedia se abren sectores. Cada jefe de sector usa dos canales: Coordinación hacia arriba y Sector hacia abajo. Y cada sector lleva un Directo diferente."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué diferente?"
+    },
+    {
+     "p": "A",
+     "t": "Por seguridad. Si dos sectores comparten Directo, alguien puede obedecer una orden que no era para él."
+    },
+    {
+     "p": "B",
+     "t": "Eso da miedo."
+    },
+    {
+     "p": "A",
+     "t": "Por eso lo preguntan. El último paso: llega el puesto de mando, el PC o el PCL. Intervención avanzada. ¿Por dónde hablas ahora?"
+    },
+    {
+     "p": "B",
+     "t": "Por Coordinación, como antes."
+    },
+    {
+     "p": "A",
+     "t": "Esa es la trampa. Cuando hay puesto de mando físico, hablas con él por el Operativo de la zona."
+    },
+    {
+     "p": "B",
+     "t": "O sea: Operativo, Operativo, Coordinación y otra vez Operativo."
+    },
+    {
+     "p": "A",
+     "t": "Muy buena forma de recordarlo. Ahora, ¿quién puede hablar contigo durante la intervención?"
+    },
+    {
+     "p": "B",
+     "t": "¿Cualquiera?"
+    },
+    {
+     "p": "A",
+     "t": "No. Hay un único interlocutor, el jefe de intervención o quien él diga. La excepción son las claves de estado, que las da cada recurso."
+    },
+    {
+     "p": "B",
+     "t": "Y si un camión que va de camino me pregunta cómo está aquello..."
+    },
+    {
+     "p": "A",
+     "t": "Si ya hay compañeros en el lugar, tiene que preguntarle al jefe de intervención."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con los helicópteros."
+    },
+    {
+     "p": "A",
+     "t": "Un número: dos. Hasta dos helicópteros, se habla por TETRA, en el Operativo. Más de dos, Banda Aérea."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la frecuencia?"
+    },
+    {
+     "p": "A",
+     "t": "La de trabajo es ciento veintidós punto cuatro siete cinco. La de reserva, ciento veintinueve punto ocho dos cinco."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el jefe de intervención quiere hablar con el coordinador de medios aéreos?"
+    },
+    {
+     "p": "A",
+     "t": "Si hay un jefe embarcado en el helicóptero de mando, a través de él. Si no, a través del JOA, por el canal Aéreo uno. También cayó."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuándo puedo usar el teléfono?"
+    },
+    {
+     "p": "A",
+     "t": "Cuando la radio no funciona, cuando la información no interesa a los demás y ocuparía mucho la red, cuando es sensible o cuando lo dice otra norma."
+    },
+    {
+     "p": "B",
+     "t": "Un parte médico delicado, por ejemplo."
+    },
+    {
+     "p": "A",
+     "t": "Ese sería un buen ejemplo de comunicación sensible. Y ahora lo más serio, el SOS."
+    },
+    {
+     "p": "B",
+     "t": "Emergencia, emergencia, emergencia."
+    },
+    {
+     "p": "A",
+     "t": "Tres veces. Después el indicativo de la dotación, dónde está y qué ha pasado. ¿Por qué canal?"
+    },
+    {
+     "p": "B",
+     "t": "Por el de gestión, porque lo escuchan todos."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Todos callan y responde el inmediato superior. Si no responde, el jefe de intervención. Y si tampoco, tú, desde CECOP, o el puesto de mando."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que tengo que estar siempre pendiente."
+    },
+    {
+     "p": "A",
+     "t": "Siempre. Y recuerda la regla más sencilla: aprietas el botón, cuentas dos segundos y hablas. Mensajes claros, cortos y concisos."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+[
+ {
+  "id": "TIPIF-N001",
+  "oficial": false,
+  "enunciado": "Según la IT.0141, si no está claro el grupo al que pertenece una intervención única, el orden de prioridad es:",
+  "opciones": {
+   "a": "Incendio, Salvamento, Asistencia Técnica y Otros.",
+   "b": "Salvamento, Asistencia Técnica, Incendio y Otros.",
+   "c": "Salvamento, Incendio, Asistencia Técnica y Otros.",
+   "d": "Asistencia Técnica, Salvamento, Incendio y Otros."
+  },
+  "correcta": "c",
+  "cita": "Tema 10, IT.0141, ap. 5.1",
+  "explicacion": "Es el orden literal del criterio 1.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N002",
+  "oficial": false,
+  "enunciado": "Según la IT.0141, ¿cómo se tipifica un incendio en el interior de una vivienda con rescate de dos personas?",
+  "opciones": {
+   "a": "Incendio / Interior / Vivienda / Interior.",
+   "b": "Salvamento / Rescate / En Edificio – Obra – Estructura / En domicilio.",
+   "c": "Salvamento / Rescate / OTROS.",
+   "d": "Incendio / Interior / OTROS."
+  },
+  "correcta": "a",
+  "cita": "Tema 10, IT.0141, ap. 5.1 y anexo 3, caso 11",
+  "explicacion": "El salvamento es consecuencia normal y previsible del incendio en vivienda.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N003",
+  "oficial": false,
+  "enunciado": "Un incendio en interfaz urbano-forestal que afecta a viviendas se atiende con 10 BFP, 4 BRP y 1 AEA que han estado en C3. ¿Cómo se tipifica?",
+  "opciones": {
+   "a": "Incendio / Interior / Vivienda / Interior.",
+   "b": "Incendio / Exterior / Vegetación / Urbana.",
+   "c": "Salvamento / Rescate / OTROS.",
+   "d": "Incendio / Exterior / Vegetación / Forestal."
+  },
+  "correcta": "d",
+  "cita": "Tema 10, IT.0141, ap. 5.1",
+  "explicacion": "Los recursos son de distinto tipo, así que manda la tipología con más recursos en C3.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N004",
+  "oficial": false,
+  "enunciado": "Según la IT.0141, ¿cómo se tipifica el caso de un bebé encerrado en un coche con las llaves dentro?",
+  "opciones": {
+   "a": "Asistencia Técnica / Otros.",
+   "b": "Salvamento / Rescate / OTROS.",
+   "c": "Otros / Colaboración con otros organismos.",
+   "d": "Asistencia Técnica / Entrada en domicilio."
+  },
+  "correcta": "b",
+  "cita": "Tema 10, IT.0141, anexo 3, caso 25",
+  "explicacion": "Hay una persona a la que liberar: es un rescate, sin rama específica.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N005",
+  "oficial": false,
+  "enunciado": "El solicitante indica que se le ha cerrado la puerta de su vivienda con las llaves dentro y tiene la sartén al fuego. ¿Cómo se tipifica según la IT.0141?",
+  "opciones": {
+   "a": "Incendio / Interior / Revisión – Conato.",
+   "b": "Incendio / Interior / Vivienda / Interior.",
+   "c": "Asistencia Técnica / Entrada en domicilio.",
+   "d": "Otros / Falsa alarma."
+  },
+  "correcta": "c",
+  "cita": "Tema 10, IT.0141, anexo 3, caso 46",
+  "explicacion": "Es una entrada forzada con riesgo en el interior. \"Comida al fuego\", sin más, sí es Revisión-Conato.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N006",
+  "oficial": false,
+  "enunciado": "A efectos de la IT.0141, una residencia geriátrica es un edificio de:",
+  "opciones": {
+   "a": "Uso público hospitalario.",
+   "b": "Uso público residencial.",
+   "c": "Uso residencial vivienda.",
+   "d": "Uso público administrativo."
+  },
+  "correcta": "a",
+  "cita": "Tema 10, IT.0141, ap. 4",
+  "explicacion": "La definición de uso hospitalario cita expresamente las residencias geriátricas.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N007",
+  "oficial": false,
+  "enunciado": "Según la IT.0141, la búsqueda en montaña se refiere a un territorio:",
+  "opciones": {
+   "a": "A más de 1.000 metros de un casco urbano y más de 2.000 metros de altitud.",
+   "b": "A más de 1.000 metros de altitud, sin otro requisito.",
+   "c": "A más de 500 metros de cualquier vía asfaltada.",
+   "d": "A más de 2.000 metros de cualquier casco urbano y más de 1.000 metros de altitud."
+  },
+  "correcta": "d",
+  "cita": "Tema 10, IT.0141, ap. 4",
+  "explicacion": "La opción a intercambia las dos cifras.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N008",
+  "oficial": false,
+  "enunciado": "¿Con cuál de las siguientes tipologías NO permite SITREM cerrar un servicio?",
+  "opciones": {
+   "a": "Otros / Falsa alarma.",
+   "b": "General Rescate.",
+   "c": "Salvamento / Rescate / OTROS.",
+   "d": "CECOP / Consulta."
+  },
+  "correcta": "b",
+  "cita": "Tema 10, IT.0141, ap. 5",
+  "explicacion": "Las tipologías \"General\" son un puente con M112 y no sirven para el cierre.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N009",
+  "oficial": false,
+  "enunciado": "Un recurso del CBCM llega al lugar y comprueba que el humo procede de una quema de vegetación atendida por personal y sin riesgo de propagación. ¿Cómo se tipifica?",
+  "opciones": {
+   "a": "CECOP / Incendio / Quema vegetal controlada.",
+   "b": "Incendio / Exterior / Vegetación / Agrícola.",
+   "c": "Otros / Falsa alarma.",
+   "d": "Incendio / Exterior / Revisión de humo."
+  },
+  "correcta": "c",
+  "cita": "Tema 10, IT.0141, anexo 3, caso 63",
+  "explicacion": "La rama CECOP solo se usa si no se activan recursos.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N010",
+  "oficial": false,
+  "enunciado": "Se propaga un incendio de un contenedor a un coche y de este al toldo de una terraza, sin más daños en la vivienda. ¿Con qué tipología se cierra?",
+  "opciones": {
+   "a": "Incendio / Exterior / Vehículos – Transporte / Vehículo ligero.",
+   "b": "Incendio / Interior / Vivienda / Interior.",
+   "c": "Incendio / Exterior / Elementos en exterior, vía pública / Contenedor, papelera…",
+   "d": "Incendio / Exterior / Elementos en exterior, vía pública / OTROS."
+  },
+  "correcta": "a",
+  "cita": "Tema 10, IT.0141, ap. 5.1",
+  "explicacion": "Solo hay bienes afectados y el valor del coche se entiende mayor que el del toldo.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N011",
+  "oficial": false,
+  "enunciado": "Según la IT.0141, si una explosión va acompañada de incendio, el servicio se tipifica como incendio:",
+  "opciones": {
+   "a": "Siempre.",
+   "b": "Nunca.",
+   "c": "Solo si hay víctimas.",
+   "d": "Cuando los daños del incendio sean mayores que los de la explosión."
+  },
+  "correcta": "d",
+  "cita": "Tema 10, IT.0141, ap. 5.1",
+  "explicacion": "En caso contrario, Asistencia Técnica.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N012",
+  "oficial": false,
+  "enunciado": "Los recursos asignados a un servicio pasan a C5 antes de llegar al lugar y no hay más información. ¿Qué tipología definitiva se asigna?",
+  "opciones": {
+   "a": "Otros / Falsa alarma.",
+   "b": "La tipología inicial.",
+   "c": "CECOP / Anulado.",
+   "d": "Otros / OTROS."
+  },
+  "correcta": "b",
+  "cita": "Tema 10, IT.0141, ap. 5",
+  "explicacion": "Se mantiene la inicial, salvo que se infiera que la adecuada es otra.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N013",
+  "oficial": false,
+  "enunciado": "Una persona sufre un accidente de tráfico en la A-6 y no está atrapada. Según la IT.0141, el servicio se tipifica como:",
+  "opciones": {
+   "a": "Salvamento / Rescate / Accidente de tráfico / Carretera.",
+   "b": "Otros / Colaboración con otros organismos.",
+   "c": "Asistencia Técnica / Accidente tráfico sin atrapados / Carretera.",
+   "d": "Incendio / Exterior / Vehículos – Transporte."
+  },
+  "correcta": "c",
+  "cita": "Tema 10, IT.0141, anexo 3, caso 40",
+  "explicacion": "La rama de Salvamento exige personas atrapadas.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N014",
+  "oficial": false,
+  "enunciado": "¿Cómo se tipifica el rescate de un perro que ha caído a un pantano?",
+  "opciones": {
+   "a": "Salvamento / Rescate / En medio acuático.",
+   "b": "Salvamento / Rescate / Animales.",
+   "c": "Asistencia Técnica / Otros.",
+   "d": "Salvamento / Búsqueda / En medio acuático."
+  },
+  "correcta": "a",
+  "cita": "Tema 10, IT.0141, ap. 5.1",
+  "explicacion": "El entorno acuático es la excepción a la rama Animales.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N015",
+  "oficial": false,
+  "enunciado": "¿A quién corresponde, según la IT.0141, la tarea de tipificación durante la gestión del servicio?",
+  "opciones": {
+   "a": "A la Jefatura de Sala.",
+   "b": "A los Operadores del CECOP.",
+   "c": "Al mando de la primera dotación.",
+   "d": "Al Técnico Forestal de Sala, en todos los casos."
+  },
+  "correcta": "b",
+  "cita": "Tema 10, IT.0141, ap. 5",
+  "explicacion": "J2 interviene al cierre. El Técnico Forestal corrige los incendios de vegetación (Tema 8).",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "TIPIF-N016",
+  "oficial": false,
+  "enunciado": "Un incendio afecta a un trastero situado en planta sobre rasante. Su tipificación es:",
+  "opciones": {
+   "a": "Incendio / Interior / Garaje – Aparcamiento – Trastero (BR) – Sótano.",
+   "b": "Incendio / Interior / OTROS.",
+   "c": "Incendio / Interior / Uso público / Residencial.",
+   "d": "Incendio / Interior / Vivienda / Interior."
+  },
+  "correcta": "d",
+  "cita": "Tema 10, IT.0141, anexo 3, caso 21",
+  "explicacion": "La rama con (BR) es para los trasteros bajo rasante. El árbol del anexo 1 tiene además una rama Vivienda / Trastero (SR), pero el caso 21 usa Vivienda / Interior.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": true
+ }
+]

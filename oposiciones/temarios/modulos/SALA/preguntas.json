@@ -1,0 +1,254 @@
+[
+ {
+  "id": "SALA-N001",
+  "oficial": false,
+  "enunciado": "En la sala de CECOP hay 22 recursos en C2/C3 y 11 servicios activos. ¿Cuál es la presencia mínima en sala?",
+  "opciones": {
+   "a": "6.",
+   "b": "Todo el personal de guardia.",
+   "c": "3.",
+   "d": "La que decida el puesto de apoyo."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 4",
+  "explicacion": "Más de 20 recursos y más de 10 servicios: situación intensa.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ },
+ {
+  "id": "SALA-N002",
+  "oficial": false,
+  "enunciado": "En la sala de CECOP hay 14 recursos en C2/C3 y 2 servicios activos. ¿Cuál es la presencia mínima (OP+JSC)?",
+  "opciones": {
+   "a": "6.",
+   "b": "4.",
+   "c": "Todo el personal de guardia.",
+   "d": "3."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 4",
+  "explicacion": "Hay menos de 3 servicios activos, y en calma basta una de las dos condiciones.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ },
+ {
+  "id": "SALA-N003",
+  "oficial": false,
+  "enunciado": "Según el Anexo de funcionamiento de la sala, ¿cuál es el primer puesto de operador que se moviliza fuera de la sala si no hay segundo Jefe de Sala?",
+  "opciones": {
+   "a": "D5.",
+   "b": "D2.",
+   "c": "C4.",
+   "d": "AP."
+  },
+  "correcta": "a",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.10",
+  "explicacion": "El orden es D5, D6, D2, D3, D4, PF, C2, C3, C4.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ },
+ {
+  "id": "SALA-N004",
+  "oficial": false,
+  "enunciado": "Cuando se activa un canal de coordinación, el puesto Cx correspondiente:",
+  "opciones": {
+   "a": "Mantiene solo tareas de despacho.",
+   "b": "Deja la sala y se desplaza a la intervención.",
+   "c": "Desempeña las tareas de un puesto de radio.",
+   "d": "Asume las funciones de la Jefatura de Sala."
+  },
+  "correcta": "c",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.6",
+  "explicacion": "Hasta ese momento hace tareas de despacho.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ },
+ {
+  "id": "SALA-N005",
+  "oficial": false,
+  "enunciado": "Ante un descubierto de la Jefatura de Sala, la dirección del relevo de sala corresponde a:",
+  "opciones": {
+   "a": "J2.",
+   "b": "El puesto de apoyo.",
+   "c": "El operador de R2.",
+   "d": "J1."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.2",
+  "explicacion": "El apoyo asume lo administrativo y el relevo. J2 asume la coordinación de la sala.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ },
+ {
+  "id": "SALA-N006",
+  "oficial": false,
+  "enunciado": "Los puestos de atención telefónica a Parques (ATPx):",
+  "opciones": {
+   "a": "Atienden llamadas del 112 en situación intensa.",
+   "b": "Atienden llamadas del 112 si no hay despachos libres.",
+   "c": "Se cubren siempre, durante toda la guardia.",
+   "d": "En ningún caso atienden llamadas de emergencias procedentes del 112."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.9",
+  "explicacion": "La prohibición no tiene excepciones en el documento.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ },
+ {
+  "id": "SALA-N007",
+  "oficial": false,
+  "enunciado": "Según el Anexo de funcionamiento de la sala de CECOP, los TEII cubren los puestos en el siguiente orden:",
+  "opciones": {
+   "a": "V2, V1 y PF.",
+   "b": "PF, V1 y V2.",
+   "c": "V1, V2 y PF.",
+   "d": "ATP1, ATP2 y PF."
+  },
+  "correcta": "a",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 3",
+  "explicacion": "No coincide con el orden general de cobertura, en el que PF y V1 van antes que V2.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ },
+ {
+  "id": "SALA-N008",
+  "oficial": false,
+  "enunciado": "Durante el horario en que está activa la red de vigilancia, en situación moderada, ¿cuántas personas deben cubrir V1 y V2?",
+  "opciones": {
+   "a": "Ninguna.",
+   "b": "1.",
+   "c": "2.",
+   "d": "3."
+  },
+  "correcta": "c",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 4",
+  "explicacion": "En calma, 1. En moderada e intensa, 2.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ },
+ {
+  "id": "SALA-N009",
+  "oficial": false,
+  "enunciado": "¿Quién puede autorizar, de forma excepcional, que se coma en el puesto de trabajo de la Sala?",
+  "opciones": {
+   "a": "Solo J1.",
+   "b": "El Jefe de Sala o J2.",
+   "c": "El Jefe CECOP, por escrito.",
+   "d": "El operador de mayor antigüedad."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 6",
+  "explicacion": "La norma general es no comer en la sala. Se puede usar la Sala de Operadores.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ },
+ {
+  "id": "SALA-N010",
+  "oficial": false,
+  "enunciado": "¿Qué puesto verifica la información de los PCM validados de los Parques y elabora el borrador de Parte Resumen de Medios?",
+  "opciones": {
+   "a": "Prevención forestal (PF).",
+   "b": "Radio 4 (R4).",
+   "c": "Vigilancia 1 (V1).",
+   "d": "Apoyo (AP)."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.3",
+  "explicacion": "Los puestos V validan los PCM de los puestos de vigilancia, no los de los parques.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ },
+ {
+  "id": "SALA-N011",
+  "oficial": false,
+  "enunciado": "Si la activación de un recurso se hace por teléfono, la realizará preferentemente:",
+  "opciones": {
+   "a": "El puesto de despacho o coordinación de la misma zona.",
+   "b": "El puesto de radio de la zona, en todo caso.",
+   "c": "La Jefatura de Sala.",
+   "d": "El puesto de atención a Parques."
+  },
+  "correcta": "a",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.4",
+  "explicacion": "También puede hacerlo el de otra zona que esté disponible.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ },
+ {
+  "id": "SALA-N012",
+  "oficial": false,
+  "enunciado": "En situación intensa, el puesto de prevención forestal (PF):",
+  "opciones": {
+   "a": "Se refuerza con un segundo operador.",
+   "b": "Se traslada a la ECAF.",
+   "c": "Suspende sus funciones y pasa a realizar funciones de despacho.",
+   "d": "Asume los canales de coordinación."
+  },
+  "correcta": "c",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 4",
+  "explicacion": "Lo indica la nota de la tabla de presencia mínima.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ },
+ {
+  "id": "SALA-N013",
+  "oficial": false,
+  "enunciado": "¿Cuál de los siguientes NO es uno de los principios que rigen la organización de la Sala?",
+  "opciones": {
+   "a": "Flexibilidad.",
+   "b": "Exclusividad de las tareas de cada puesto.",
+   "c": "Complementariedad.",
+   "d": "Asistencia activa."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 1",
+  "explicacion": "El documento dice lo contrario: las tareas no deben, en general, ser exclusivas.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ },
+ {
+  "id": "SALA-N014",
+  "oficial": false,
+  "enunciado": "En condiciones meteorológicas favorables, el puesto V2 puede suprimirse:",
+  "opciones": {
+   "a": "Traspasando su canal a R4.",
+   "b": "Traspasando su canal a la ECAF.",
+   "c": "Solo en horario nocturno.",
+   "d": "Uniendo los dos canales de vigilancia mediante el integrador, a cargo de V1."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 3",
+  "explicacion": "El documento dice \"en función de las condiciones meteorológicas\".",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": true
+ }
+]

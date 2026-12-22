@@ -23,7 +23,7 @@ EXAMENES = [
     ('SA23', 'ayto-salamanca-bombero', 'Bombero Salamanca 2023, ejercicio 1', 'bombero-2023-15plazas__*ENUNCIADO_PRIMER*', 'bombero-2023-15plazas__09_10*', 1, 55),
     ('SB23', 'ayto-salamanca-bombero', 'Bombero Salamanca 2023, ejercicio 2', 'bombero-2023-15plazas__*ENUNCIADO_SEGUNDO*', 'bombero-2023-15plazas__23_10*', 1, 35),
 ]
-RUIDO = re.compile(r'^\s*(\d{1,3}|P[áa]g(ina|\.)?\s*\d+.*|.*Copyright.*|distribuci[óo]n, difusi[óo]n.*|CMBE.*|BE_BC\d.*|Contin[úu]e en la p[áa]gina.*|TRIBUNAL DE SELECCI[ÓO]N|126 PLAZAS.*|CATEGOR[ÍI]A DE BOMBERO/A.*|DEL CUERPO DE BOMBEROS|RECOPILADO POR.*|ANEXO II: PLANTILLA.*)\s*$', re.I)
+RUIDO = re.compile(r'^\s*(\d{1,3}|P[áa]g(ina|\.)?\s*\d+.*|.*Copyright.*|distribuci[óo]n, difusi[óo]n.*|CMBE.*|CB_OPR.*|PREGUNTAS DE RESERVA.*|BC2 - \d+|EXAMEN ESTABILIZACI[ÓO]N OPERADORES.*|BE_BC\d.*|Contin[úu]e en la p[áa]gina.*|TRIBUNAL DE SELECCI[ÓO]N|126 PLAZAS.*|CATEGOR[ÍI]A DE BOMBERO/A.*|DEL CUERPO DE BOMBEROS|RECOPILADO POR.*|ANEXO II: PLANTILLA.*)\s*$', re.I)
 
 
 def leer(base, patron):

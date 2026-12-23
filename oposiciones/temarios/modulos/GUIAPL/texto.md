@@ -4,7 +4,7 @@ Esta guía resume cómo se entra de Agente de Policía Local en el Ayuntamiento 
 
 > **Importante:** cada convocatoria tiene sus propias bases. Lee las nuevas cuando salgan y compara marcas, penalizaciones y plazos.
 
-Novedad que conviene vigilar: la Orden MAV/411/2026, de 6 de mayo (BOCYL 12-05-2026), permite que los ayuntamientos encomienden a la Junta una oposición unificada. Es voluntaria (art. 2). La misma orden modifica solo los apartados 11.1 y 11.3 de la base 11 del modelo autonómico de bases (Orden FYM/633/2021): lugares de publicación de aprobados y, en los procesos unificados, cinco días hábiles para presentar la documentación. No afecta a las pruebas físicas. No se ha comprobado si Salamanca se ha adherido (no verificado).
+Novedad que conviene vigilar: la Orden MAV/411/2026, de 6 de mayo (BOCYL 12-05-2026), permite que los ayuntamientos encomienden a la Junta una oposición unificada. Es voluntaria (art. 2). La misma orden modifica solo los apartados 11.1 y 11.3 de la base 11 del modelo autonómico de bases (Orden FYM/633/2021): lugares de publicación de aprobados y, en los procesos unificados, cinco días hábiles para presentar la documentación. No afecta a las pruebas físicas. Salamanca se adhirió: en 2026 sus plazas salieron en el proceso unificado de la Junta (ORDEN MAV/482/2026, 143 plazas en 40 ayuntamientos). Mira la guía de la oposición de Castilla y León.
 
 Turnos en 2024: de las 18 plazas iniciales, 5 eran de movilidad (policías locales de Castilla y León) y 2 de reserva para militares de tropa y marinería con más de cinco años de servicio. El resto, y las reservadas no cubiertas, iban a turno libre. Solo puedes pedir un turno.
 

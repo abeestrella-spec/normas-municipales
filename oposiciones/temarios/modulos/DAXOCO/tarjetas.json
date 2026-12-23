@@ -1,0 +1,842 @@
+[
+ {
+  "id": "DX48-001",
+  "pregunta": "¿Qué tipo de proyección es la axonometría ortogonal?",
+  "respuesta": "Cilíndrica ortogonal sobre un único plano oblicuo a los tres ejes del triedro.",
+  "cita": "Tema 48, apdo. 1.2",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX48-002",
+  "pregunta": "¿Qué es el triángulo de trazas?",
+  "respuesta": "El que forman los cortes del plano del cuadro con los tres ejes (X, Y, Z); sus lados son las trazas del cuadro con los planos coordenados.",
+  "cita": "Tema 48, apdo. 1.3",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX48-003",
+  "pregunta": "¿Qué son las proyecciones de los ejes respecto al triángulo de trazas?",
+  "respuesta": "Sus alturas; la proyección del origen O' es el ortocentro.",
+  "cita": "Tema 48, apdo. 1.3",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX48-004",
+  "pregunta": "¿Cómo es siempre el triángulo de trazas?",
+  "respuesta": "Acutángulo. Por eso los ángulos entre ejes proyectados son obtusos y suman 360°.",
+  "cita": "Tema 48, apdo. 1.3",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX48-005",
+  "pregunta": "Define coeficiente de reducción de un eje",
+  "respuesta": "c = cos del ángulo que forma el eje con el plano del cuadro.",
+  "cita": "Tema 48, apdo. 1.4",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX48-006",
+  "pregunta": "Relación fundamental de los coeficientes en axonometría ortogonal",
+  "respuesta": "cₓ² + c_y² + c_z² = 2.",
+  "cita": "Tema 48, apdo. 1.4",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX48-007",
+  "pregunta": "Coeficiente isométrico",
+  "respuesta": "c = √(2/3) ≈ 0,816; cada eje forma 35°16' con el cuadro.",
+  "cita": "Tema 48, apdo. 1.5",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX48-008",
+  "pregunta": "Ángulos entre ejes en la isométrica",
+  "respuesta": "120° entre cada par; X e Y forman 30° con la horizontal del papel, no entre sí.",
+  "cita": "Tema 48, apdo. 1.5",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX48-009",
+  "pregunta": "Dimétrica normalizada ISO 5456-3",
+  "respuesta": "Ejes a ≈ 7° y 42° con la horizontal; proporciones 1 : 1 : ½, con ½ en el eje de 42°.",
+  "cita": "Tema 48, apdo. 1.5",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX48-010",
+  "pregunta": "¿Qué triángulo de trazas tiene cada tipo?",
+  "respuesta": "Isométrica: equilátero; dimétrica: isósceles; trimétrica: escaleno.",
+  "cita": "Tema 48, apdo. 1.5",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX48-011",
+  "pregunta": "Dibujo isométrico frente a perspectiva isométrica",
+  "respuesta": "El dibujo usa medidas reales (sin coeficiente) y queda ampliado 1/0,816 ≈ 1,225 veces.",
+  "cita": "Tema 48, apdo. 1.6",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX48-012",
+  "pregunta": "Fórmula de la medida dibujada en axonometría",
+  "respuesta": "L real × escala × coeficiente. Ej.: 40 mm a 3:2 isométrica con coeficiente ≈ 49 mm.",
+  "cita": "Tema 48, apdo. 1.6",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX48-013",
+  "pregunta": "¿Cómo se construye la escala isométrica?",
+  "respuesta": "Recta a 45° con la escala real y recta a 30°; se proyecta con verticales de la primera a la segunda.",
+  "cita": "Tema 48, apdo. 1.6",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX48-014",
+  "pregunta": "Método gráfico general para hallar coeficientes",
+  "respuesta": "Abatir la cara del triedro sobre el cuadro tomando un lado del triángulo de trazas como charnela; O₀ está en la semicircunferencia de ese lado y en la prolongación de la altura.",
+  "cita": "Tema 48, apdo. 1.4",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX48-015",
+  "pregunta": "Ejes de la elipse de una circunferencia horizontal en isométrica (con reducción)",
+  "respuesta": "Eje mayor horizontal = D; eje menor vertical ≈ 0,577·D.",
+  "cita": "Tema 48, apdo. 1.7",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX48-016",
+  "pregunta": "Centros del óvalo isométrico",
+  "respuesta": "Los dos vértices de 120° del rombo y los cortes de las rectas que unen esos vértices con los puntos medios opuestos con la diagonal mayor.",
+  "cita": "Tema 48, apdo. 1.7",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX48-017",
+  "pregunta": "¿Por qué la 'isométrica' de los videojuegos no es isométrica?",
+  "respuesta": "Usa líneas 2:1 (≈ 26,57°): es una dimétrica.",
+  "cita": "Tema 48, apdo. 1.5",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX48-018",
+  "pregunta": "¿Quién presentó la 'isometrical perspective' y cuándo?",
+  "respuesta": "William Farish, en Cambridge; publicada en 1822.",
+  "cita": "Tema 48, apdo. 1.8",
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX49-001",
+  "pregunta": "¿Por qué necesita la axonometría una proyección secundaria?",
+  "respuesta": "Porque una sola proyección corresponde a todos los puntos de un rayo proyectante: sin ella el dibujo no es reversible.",
+  "cita": "Tema 49, apdo. 2.2",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX49-002",
+  "pregunta": "¿Dónde están P' y P'₁?",
+  "respuesta": "En una misma paralela al eje O'Z; su separación es la cota reducida.",
+  "cita": "Tema 49, apdo. 2.2",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX49-003",
+  "pregunta": "Punto contenido en el plano XOY",
+  "respuesta": "P' y P'₁ coinciden.",
+  "cita": "Tema 49, apdo. 2.3",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX49-004",
+  "pregunta": "Traza horizontal de una recta en axonometría",
+  "respuesta": "Intersección de r' con su proyección secundaria r'₁.",
+  "cita": "Tema 49, apdo. 2.4",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX49-005",
+  "pregunta": "Traza de una recta con el plano XOZ",
+  "respuesta": "Donde r'₁ corta a O'X, se sube paralela a O'Z hasta r'.",
+  "cita": "Tema 49, apdo. 2.4",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX49-006",
+  "pregunta": "Recta horizontal en axonometría",
+  "respuesta": "Su proyección directa es paralela a r'₁ (no necesariamente horizontal en el papel).",
+  "cita": "Tema 49, apdo. 2.4",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX49-007",
+  "pregunta": "Recta vertical",
+  "respuesta": "r' paralela a O'Z y r'₁ reducida a un punto.",
+  "cita": "Tema 49, apdo. 2.4",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX49-008",
+  "pregunta": "¿Cuándo pertenece una recta a un plano?",
+  "respuesta": "Cuando sus trazas están sobre las trazas homónimas del plano.",
+  "cita": "Tema 49, apdo. 2.6",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX49-009",
+  "pregunta": "Planos paralelos en axonometría",
+  "respuesta": "Tienen las trazas homónimas paralelas.",
+  "cita": "Tema 49, apdo. 2.6",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX49-010",
+  "pregunta": "Intersección de dos planos dados por trazas",
+  "respuesta": "Recta que une los cortes de sus trazas homónimas (h con h, v con v).",
+  "cita": "Tema 49, apdo. 2.7",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX49-011",
+  "pregunta": "Plano auxiliar para la intersección recta-plano",
+  "respuesta": "El proyectante vertical que contiene a la recta: su traza horizontal es r'₁.",
+  "cita": "Tema 49, apdo. 2.7",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX49-012",
+  "pregunta": "Comprobación de la sección de un prisma por un plano",
+  "respuesta": "Lados de la sección y de la base se cortan sobre la traza horizontal del plano (afinidad).",
+  "cita": "Tema 49, apdo. 2.7",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX49-013",
+  "pregunta": "Dos métodos para dibujar figuras en un plano coordenado",
+  "respuesta": "Coordenadas reducidas o abatimiento del plano y afinidad.",
+  "cita": "Tema 49, apdo. 2.8",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX49-014",
+  "pregunta": "Método más usado para isométricas de piezas desde vistas",
+  "respuesta": "El del prisma envolvente o caja: dibujar la caja y tallar.",
+  "cita": "Tema 49, apdo. 2.9",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX49-015",
+  "pregunta": "Contorno de la esfera en axonometría ortogonal",
+  "respuesta": "Una circunferencia: radio R con reducción, 1,225·R en dibujo isométrico.",
+  "cita": "Tema 49, apdo. 2.9",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX49-016",
+  "pregunta": "Tetraedro y octaedro a partir del cubo",
+  "respuesta": "Tetraedro: vértices alternos del cubo. Octaedro: centros de las caras del cubo.",
+  "cita": "Tema 49, apdo. 2.9",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX49-017",
+  "pregunta": "Propiedades que conserva la proyección cilíndrica",
+  "respuesta": "Incidencia, paralelismo y razón simple (es una afinidad).",
+  "cita": "Tema 49, apdo. 2.6",
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX50-001",
+  "pregunta": "Definición de axonometría oblicua",
+  "respuesta": "Proyección cilíndrica oblicua sobre un plano, normalmente paralelo a un plano coordenado.",
+  "cita": "Tema 50, apdo. 3.2",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX50-002",
+  "pregunta": "¿Qué se ve en verdadera magnitud en la caballera?",
+  "respuesta": "Las figuras paralelas al plano XOZ (caras frontales).",
+  "cita": "Tema 50, apdo. 3.3",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX50-003",
+  "pregunta": "¿Y en la perspectiva militar?",
+  "respuesta": "La planta (figuras horizontales).",
+  "cita": "Tema 50, apdo. 3.4",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX50-004",
+  "pregunta": "Enunciado del teorema de Pohlke",
+  "respuesta": "Tres segmentos coplanarios desde un punto, no alineados los tres, son la proyección paralela de tres segmentos iguales y perpendiculares entre sí.",
+  "cita": "Tema 50, apdo. 3.2",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX50-005",
+  "pregunta": "Autores y fechas del teorema fundamental de la axonometría oblicua",
+  "respuesta": "Karl Pohlke lo enunció en 1853 (publicado en 1860); H. A. Schwarz lo demostró en 1864.",
+  "cita": "Tema 50, apdo. 3.2",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX50-006",
+  "pregunta": "Coeficiente de reducción en caballera",
+  "respuesta": "c = cot β, siendo β el ángulo de los rayos con el cuadro.",
+  "cita": "Tema 50, apdo. 3.3",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX50-007",
+  "pregunta": "¿Qué coeficiente da la perspectiva 'cabinet' o de gabinete?",
+  "respuesta": "c = ½ (rayos a ≈ 63,4° del cuadro).",
+  "cita": "Tema 50, apdo. 3.3",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX50-008",
+  "pregunta": "¿Vale cₓ² + c_y² + c_z² = 2 en la caballera?",
+  "respuesta": "No; solo en la ortogonal. En la caballera cₓ = c_z = 1 y c_y es libre.",
+  "cita": "Tema 50, apdo. 3.2",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX50-009",
+  "pregunta": "¿Son dependientes el ángulo φ y el coeficiente en caballera?",
+  "respuesta": "No: φ depende de la dirección del rayo y c de su inclinación; se eligen por separado.",
+  "cita": "Tema 50, apdo. 3.3",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX50-010",
+  "pregunta": "Criterios de orientación en caballera",
+  "respuesta": "Cara con más información o curvas de frente; menor dimensión en profundidad.",
+  "cita": "Tema 50, apdo. 3.3",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX50-011",
+  "pregunta": "Circunferencia horizontal en caballera",
+  "respuesta": "Elipse por 8 puntos: 4 puntos medios y 4 en diagonales a 0,707·r.",
+  "cita": "Tema 50, apdo. 3.6",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX50-012",
+  "pregunta": "¿Qué son las medianas del paralelogramo circunscrito?",
+  "respuesta": "Diámetros conjugados de la elipse, no sus ejes.",
+  "cita": "Tema 50, apdo. 3.6",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX50-013",
+  "pregunta": "Construcción de Rytz: datos y resultado",
+  "respuesta": "Datos: dos semidiámetros conjugados. Resultado: direcciones y longitudes de los ejes.",
+  "cita": "Tema 50, apdo. 3.6",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX50-014",
+  "pregunta": "Contorno de la esfera en axonometría oblicua",
+  "respuesta": "Una elipse, no una circunferencia.",
+  "cita": "Tema 50, apdo. 3.7",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX50-015",
+  "pregunta": "Orientación de un cilindro en caballera más rápida",
+  "respuesta": "Eje perpendicular al cuadro: bases circulares con compás.",
+  "cita": "Tema 50, apdo. 3.7",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX50-016",
+  "pregunta": "¿Qué arquitecto usó la axonometría desde abajo para explicar la estructura?",
+  "respuesta": "Auguste Choisy, Histoire de l'architecture (1899).",
+  "cita": "Tema 50, apdo. 3.4",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX50-017",
+  "pregunta": "Disposición habitual de la planta en militar",
+  "respuesta": "Girada 30°/60° o 45°/45° con la horizontal; eje Z vertical, coeficiente 1 o reducido.",
+  "cita": "Tema 50, apdo. 3.4",
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX51-001",
+  "pregunta": "Foco impropio y foco propio",
+  "respuesta": "Impropio: rayos paralelos (sol), proyección cilíndrica. Propio: rayos desde un punto (vela), proyección central.",
+  "cita": "Tema 51, apdo. 4.2",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX51-002",
+  "pregunta": "Sombra propia",
+  "respuesta": "Parte del cuerpo que no recibe luz por estar orientada en sentido contrario al foco.",
+  "cita": "Tema 51, apdo. 4.2",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX51-003",
+  "pregunta": "Sombra arrojada o proyectada",
+  "respuesta": "Zona de otra superficie (o del propio cuerpo) a la que no llega la luz porque el cuerpo se interpone.",
+  "cita": "Tema 51, apdo. 4.2",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX51-004",
+  "pregunta": "Separatriz",
+  "respuesta": "Línea que separa en el cuerpo la parte iluminada de la sombra propia; los rayos son tangentes al cuerpo en ella.",
+  "cita": "Tema 51, apdo. 4.2",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX51-005",
+  "pregunta": "¿Qué es el contorno de la sombra arrojada?",
+  "respuesta": "La sombra de la separatriz.",
+  "cita": "Tema 51, apdo. 4.3",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX51-006",
+  "pregunta": "Sombra de un punto (principio general)",
+  "respuesta": "Intersección del rayo luminoso que pasa por el punto con la superficie receptora.",
+  "cita": "Tema 51, apdo. 4.3",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX51-007",
+  "pregunta": "Sombra de un segmento paralelo al plano receptor con luz paralela",
+  "respuesta": "Un segmento paralelo e igual.",
+  "cita": "Tema 51, apdo. 4.3",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX51-008",
+  "pregunta": "Sombras de verticales sobre el suelo con foco puntual",
+  "respuesta": "Convergen en el pie del foco F₁.",
+  "cita": "Tema 51, apdo. 4.3",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX51-009",
+  "pregunta": "Separatriz de la esfera con luz paralela",
+  "respuesta": "El círculo máximo perpendicular a los rayos.",
+  "cita": "Tema 51, apdo. 4.4",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX51-010",
+  "pregunta": "Separatriz del cilindro de eje vertical",
+  "respuesta": "Las dos generatrices de tangencia de los planos de luz paralelos al eje.",
+  "cita": "Tema 51, apdo. 4.4",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX51-011",
+  "pregunta": "Dirección de luz convencional en diédrico",
+  "respuesta": "Paralela a la diagonal del cubo: proyecciones a 45°; ángulo real con el PH ≈ 35°16'.",
+  "cita": "Tema 51, apdo. 4.5",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX51-012",
+  "pregunta": "Sombra de P con luz convencional si cota > alejamiento",
+  "respuesta": "En el PV, desplazada a la derecha y hacia abajo la medida del alejamiento.",
+  "cita": "Tema 51, apdo. 4.5",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX51-013",
+  "pregunta": "Datos de la luz en axonometría",
+  "respuesta": "Rayo l y su proyección secundaria l₁ (o foco F y su pie F₁).",
+  "cita": "Tema 51, apdo. 4.6",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX51-014",
+  "pregunta": "Sol de frente en cónica",
+  "respuesta": "L por encima de la LH; las sombras vienen hacia el observador.",
+  "cita": "Tema 51, apdo. 4.7",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX51-015",
+  "pregunta": "Sol detrás del observador en cónica",
+  "respuesta": "L por debajo de la LH; las sombras se alejan hacia L₁.",
+  "cita": "Tema 51, apdo. 4.7",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX51-016",
+  "pregunta": "Sol lateral en cónica",
+  "respuesta": "Rayos paralelos al cuadro, sin fuga: sombras paralelas a la LT.",
+  "cita": "Tema 51, apdo. 4.7",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX51-017",
+  "pregunta": "Término de Leonardo para sombra propia y arrojada",
+  "respuesta": "Ombra primitiva y ombra derivativa.",
+  "cita": "Tema 51, apdo. 4.2",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX51-018",
+  "pregunta": "Materia de Bachillerato que cita 'sombras propias y proyectadas'",
+  "respuesta": "Dibujo Artístico I (Decreto 40/2022, bloque D).",
+  "cita": "Tema 51, apdo. 4.1",
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX52-001",
+  "pregunta": "Tipo de proyección del sistema cónico",
+  "respuesta": "Proyección central con centro en el punto de vista.",
+  "cita": "Tema 52, apdo. 5.3",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX52-002",
+  "pregunta": "Punto principal",
+  "respuesta": "Proyección ortogonal del punto de vista sobre el cuadro; está en la LH.",
+  "cita": "Tema 52, apdo. 5.3",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX52-003",
+  "pregunta": "Puntos de distancia",
+  "respuesta": "Puntos de la LH a distancia d (distancia principal) del punto principal; fuga de las horizontales a 45°.",
+  "cita": "Tema 52, apdo. 5.3",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX52-004",
+  "pregunta": "Abertura convencional del cono visual",
+  "respuesta": "Unos 60° (30° a cada lado del rayo principal).",
+  "cita": "Tema 52, apdo. 5.3",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX52-005",
+  "pregunta": "Plano de desaparición o neutro",
+  "respuesta": "Paralelo al cuadro por el punto de vista; sus puntos se proyectan en el infinito.",
+  "cita": "Tema 52, apdo. 5.3",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX52-006",
+  "pregunta": "¿Qué conserva y qué no la proyección central?",
+  "respuesta": "Conserva incidencia y razón doble; no conserva paralelismo, medidas ni razón simple.",
+  "cita": "Tema 52, apdo. 5.4",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX52-007",
+  "pregunta": "Punto de fuga de una recta",
+  "respuesta": "Intersección con el cuadro de la paralela a la recta por el punto de vista.",
+  "cita": "Tema 52, apdo. 5.6",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX52-008",
+  "pregunta": "¿Dónde fugan las perpendiculares al cuadro?",
+  "respuesta": "En el punto principal P.",
+  "cita": "Tema 52, apdo. 5.6",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX52-009",
+  "pregunta": "Distancia de la fuga de una horizontal a P",
+  "respuesta": "PF = d·cot α (α, ángulo con el cuadro).",
+  "cita": "Tema 52, apdo. 5.6",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX52-010",
+  "pregunta": "Rectas paralelas al cuadro",
+  "respuesta": "No tienen punto de fuga; se dibujan paralelas a sí mismas.",
+  "cita": "Tema 52, apdo. 5.6",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX52-011",
+  "pregunta": "Fuga de una recta inclinada de un plano vertical",
+  "respuesta": "En la vertical de la fuga de su proyección horizontal; arriba si sube al alejarse.",
+  "cita": "Tema 52, apdo. 5.6",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX52-012",
+  "pregunta": "Línea de fuga de los planos horizontales",
+  "respuesta": "La línea del horizonte.",
+  "cita": "Tema 52, apdo. 5.7",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX52-013",
+  "pregunta": "Relación entre traza y línea de fuga de un plano",
+  "respuesta": "Son paralelas.",
+  "cita": "Tema 52, apdo. 5.7",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX52-014",
+  "pregunta": "Punto métrico M",
+  "respuesta": "Punto de la LH con FM = FV; permite llevar longitudes reales desde la LT.",
+  "cita": "Tema 52, apdo. 5.8",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX52-015",
+  "pregunta": "Homología entre el geometral abatido y su perspectiva",
+  "respuesta": "Eje: LT; centro: punto de vista abatido; recta límite: LH.",
+  "cita": "Tema 52, apdo. 5.8",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX52-016",
+  "pregunta": "¿Dónde se miden las alturas en verdadera magnitud?",
+  "respuesta": "Solo en el plano del cuadro; para el resto, línea de alturas.",
+  "cita": "Tema 52, apdo. 5.8",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX52-017",
+  "pregunta": "Fecha y autor de De pictura",
+  "respuesta": "Leon Battista Alberti, 1435 (versión italiana, 1436).",
+  "cita": "Tema 52, apdo. 5.2",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX52-018",
+  "pregunta": "Número de puntos de fuga en frontal, oblicua y cuadro inclinado",
+  "respuesta": "Uno (P), dos (en la LH) y tres.",
+  "cita": "Tema 52, apdo. 5.9",
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX53-001",
+  "pregunta": "¿Cómo se levanta una altura z en un punto del geometral en cónica?",
+  "respuesta": "Llevar el punto a la LT hacia una fuga, levantar z en verdadera magnitud y volver hacia la fuga.",
+  "cita": "Tema 53, apdo. 6.2",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX53-002",
+  "pregunta": "Regla del horizonte",
+  "respuesta": "La LH corta a todas las figuras de pie en el suelo a la altura del ojo.",
+  "cita": "Tema 53, apdo. 6.2",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX53-003",
+  "pregunta": "Cómo dividir en partes iguales un segmento en profundidad",
+  "respuesta": "Paralela a la LT por un extremo, Tales con un punto auxiliar de la LH.",
+  "cita": "Tema 53, apdo. 6.2",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX53-004",
+  "pregunta": "Método de la diagonal para repetir intervalos",
+  "respuesta": "Cabeza del poste 1 por el punto medio del poste 2 hasta el suelo: pie del poste 3.",
+  "cita": "Tema 53, apdo. 6.2",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX53-005",
+  "pregunta": "Centro de un rectángulo en perspectiva",
+  "respuesta": "Cruce de sus diagonales en perspectiva.",
+  "cita": "Tema 53, apdo. 6.2",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX53-006",
+  "pregunta": "Intersección de dos planos en cónica",
+  "respuesta": "Recta que une el corte de sus trazas con el corte de sus líneas de fuga.",
+  "cita": "Tema 53, apdo. 6.3",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX53-007",
+  "pregunta": "Plano auxiliar habitual para recta-plano en cónica",
+  "respuesta": "El vertical que contiene a la recta.",
+  "cita": "Tema 53, apdo. 6.3",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX53-008",
+  "pregunta": "Perspectiva de una circunferencia",
+  "respuesta": "Una cónica: elipse si está delante del plano neutro, parábola si es tangente, hipérbola si lo corta.",
+  "cita": "Tema 53, apdo. 6.5",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX53-009",
+  "pregunta": "¿Es la perspectiva del centro el centro de la elipse?",
+  "respuesta": "No: queda más lejos del observador que el centro de la elipse.",
+  "cita": "Tema 53, apdo. 6.5",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX53-010",
+  "pregunta": "Circunferencia paralela al cuadro en cónica",
+  "respuesta": "Se ve como circunferencia.",
+  "cita": "Tema 53, apdo. 6.5",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX53-011",
+  "pregunta": "Figuras en planos frontales",
+  "respuesta": "Semejantes a la real, reducidas en la razón d/(d + p).",
+  "cita": "Tema 53, apdo. 6.4",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX53-012",
+  "pregunta": "Contorno de una esfera en cónica",
+  "respuesta": "En general una elipse; circunferencia solo si su centro está en el rayo principal.",
+  "cita": "Tema 53, apdo. 6.6",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DX53-013",
+  "pregunta": "Fugas de los faldones de un tejado a dos aguas",
+  "respuesta": "Sus rectas de máxima pendiente fugan en la misma vertical, una sobre y otra bajo la LH.",
+  "cita": "Tema 53, apdo. 6.4",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX53-014",
+  "pregunta": "Reflejo de un punto en el agua",
+  "respuesta": "En su vertical, a la misma distancia bajo el plano del agua que el punto sobre él.",
+  "cita": "Tema 53, apdo. 6.7",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX53-015",
+  "pregunta": "Propiedad del triángulo de fugas en cuadro inclinado",
+  "respuesta": "Su ortocentro es el punto principal P.",
+  "cita": "Tema 53, apdo. 6.8",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DX53-016",
+  "pregunta": "Techo de San Ignacio en Roma",
+  "respuesta": "Andrea Pozzo, 1685-1694; quadratura para un punto de vista marcado en el suelo.",
+  "cita": "Tema 53, apdo. 6.9",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DX53-017",
+  "pregunta": "Materia y saber de DT II sobre cónica",
+  "respuesta": "'Perspectiva cónica. Representación de sólidos y formas tridimensionales a partir de sus vistas'.",
+  "cita": "Tema 53, apdo. 6.1",
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos",
+  "nivel": "clave"
+ }
+]

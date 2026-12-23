@@ -1,0 +1,556 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Tema 11: el color como fenómeno físico y visual. Color luz y color pigmento",
+   "temas": {
+    "sec-dibujo": [
+     11
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, empezamos el bloque de color con el tema once: el color como fenómeno físico y visual, color luz y color pigmento."
+    },
+    {
+     "p": "B",
+     "t": "Empiezo fuerte: el color está en los objetos. Un tomate es rojo."
+    },
+    {
+     "p": "A",
+     "t": "Pues empiezas con la trampa. El color es el resultado de tres cosas: la luz, el objeto y el observador. El tomate absorbe casi todas las longitudes de onda y refleja sobre todo las largas, que tus conos interpretan como rojo. Si lo iluminas con luz azul, se ve casi negro."
+    },
+    {
+     "p": "B",
+     "t": "Vale. La luz es una onda."
+    },
+    {
+     "p": "A",
+     "t": "Radiación electromagnética, que se comporta como onda y como partícula. Y solo vemos una franja pequeña, el espectro visible, más o menos entre trescientos ochenta y setecientos ochenta nanómetros. Newton, hacia mil seiscientos sesenta y seis, pasó la luz del sol por un prisma y obtuvo los colores; con un segundo prisma comprobó que no se descomponían más y que, juntos, volvían a dar blanco."
+    },
+    {
+     "p": "B",
+     "t": "Y nombró siete colores."
+    },
+    {
+     "p": "A",
+     "t": "Por analogía con las siete notas musicales, y cerró el espectro en un círculo. Por cierto, el magenta no está en el espectro: es una sensación que construye el cerebro cuando se excitan a la vez el rojo y el azul violeta."
+    },
+    {
+     "p": "B",
+     "t": "Fenómenos físicos: reflexión y absorción."
+    },
+    {
+     "p": "A",
+     "t": "Y transmisión, refracción, dispersión e interferencia. Dos que dan mucho juego. La difusión de Rayleigh: las partículas del aire desvían más las ondas cortas y por eso el cielo es azul y los fondos lejanos se azulan, que es la base de la perspectiva aérea. Y los colores estructurales, que no tienen pigmento: pompas de jabón, plumas de pavo real."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el metamerismo?"
+    },
+    {
+     "p": "A",
+     "t": "Dos muestras iguales con una luz y distintas con otra. El tejido que compras bajo fluorescentes y en la calle es otro color."
+    },
+    {
+     "p": "B",
+     "t": "Pasemos al ojo. Tres conos: rojo, verde y azul."
+    },
+    {
+     "p": "A",
+     "t": "Mejor di sensibles a ondas cortas, medias y largas, S, M y L. Y dos teorías. La tricromática, de Young en mil ochocientos dos, desarrollada por Helmholtz: tres receptores bastan. Y la de los procesos oponentes de Hering, de mil ochocientos setenta y ocho: rojo frente a verde, azul frente a amarillo, blanco frente a negro. Hoy se sabe que las dos son ciertas en niveles distintos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y Goethe?"
+    },
+    {
+     "p": "A",
+     "t": "Su Teoría de los colores, de mil ochocientos diez, se equivoca en la física, pero abre el estudio psicológico del color: sombras coloreadas, imágenes residuales. Y Chevreul, en mil ochocientos treinta y nueve, describe el contraste simultáneo. Lo veremos en el tema doce."
+    },
+    {
+     "p": "B",
+     "t": "Las dimensiones del color: tono, brillo y saturación."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado con brillo. Di tono, valor y saturación. El valor es la claridad; la saturación, la pureza respecto al gris. Un azul ultramar puro es muy saturado y oscuro. Y añade la terna de Dibujo Artístico II: color local, el propio del objeto; tonal, según la luz; y ambiental, por los reflejos."
+    },
+    {
+     "p": "B",
+     "t": "Ahora lo importante: aditiva y sustractiva."
+    },
+    {
+     "p": "A",
+     "t": "Aditiva, color luz: primarios rojo, verde y azul. Rojo más verde da amarillo; verde más azul, cian; azul más rojo, magenta; los tres, blanco. Es la lógica de las pantallas, los proyectores y los focos."
+    },
+    {
+     "p": "B",
+     "t": "Y sustractiva, color pigmento: primarios rojo, amarillo y azul."
+    },
+    {
+     "p": "A",
+     "t": "Esa es la convención tradicional del pintor. En el sistema sustractivo riguroso, el de la imprenta, los primarios son cian, magenta y amarillo. Cian más amarillo da verde; amarillo más magenta, rojo; magenta más cian, azul violeta; y los tres, un negro teórico que en la práctica es marrón. Por eso la imprenta añade el negro: cuatricromía CMYK."
+    },
+    {
+     "p": "B",
+     "t": "Entonces los primarios de uno son los secundarios del otro."
+    },
+    {
+     "p": "A",
+     "t": "Exacto, y es una idea muy elegante para el examen. Luego está la mezcla óptica: manchas pequeñas yuxtapuestas que el ojo funde a distancia, como en el puntillismo de Seurat o en las tramas de imprenta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los pigmentos?"
+    },
+    {
+     "p": "A",
+     "t": "Pigmento es un polvo insoluble que se dispersa en un aglutinante; colorante es soluble y tiñe. El aglutinante da nombre a la técnica: aceite, óleo; yema de huevo, temple; goma arábiga, acuarela; cal, fresco. Y algunos hitos: el ultramar del lapislázuli, más caro que el oro; el azul de Prusia, a principios del dieciocho; el tubo de pintura en mil ochocientos cuarenta y uno, que permitió pintar al aire libre; y el azul de Yves Klein."
+    },
+    {
+     "p": "B",
+     "t": "Sistemas de color."
+    },
+    {
+     "p": "A",
+     "t": "Munsell, con tono, valor y croma; NCS, basado en Hering y muy usado en arquitectura; CIE de mil novecientos treinta y uno y CIELAB; y Pantone para tintas planas. En el aula, un laboratorio de color en tercero de ESO: prisma, tres linternas con filtros, mezclas de cian, magenta y amarillo, y una infografía final."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el alumnado con daltonismo?"
+    },
+    {
+     "p": "A",
+     "t": "Afecta más o menos al ocho por ciento de los varones de ascendencia europea. Etiqueta los colores, trabaja por valores y usa simuladores para que toda la clase entienda cómo ve un compañero. Es inclusión real."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la temperatura de color dónde la pongo?"
+    },
+    {
+     "p": "A",
+     "t": "En la parte de la luz. Una vela ronda los mil novecientos kelvin, una bombilla incandescente unos tres mil, la luz del día entre cinco mil quinientos y seis mil quinientos. Cuanto más alta, más azulada. Sirve para enlazar con el tema trece y con la fotografía: el balance de blancos."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: el color es luz, objeto y observador; espectro visible entre trescientos ochenta y setecientos ochenta nanómetros. Dos: aditiva, RGB, suma blanco; sustractiva, CMY, resta hasta el negro; los primarios de una son los secundarios de la otra. Tres: tono, valor y saturación, con color local, tonal y ambiental, y las teorías de Young-Helmholtz y Hering."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Tema 12: expresividad, relatividad y códigos del color. El color en el arte",
+   "temas": {
+    "sec-dibujo": [
+     12
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, tema doce: expresividad del color, relatividad, códigos e interpretaciones, y el color en el arte."
+    },
+    {
+     "p": "B",
+     "t": "El rojo es pasión y el azul es calma, y ya está."
+    },
+    {
+     "p": "A",
+     "t": "Eso es solo una parte, y además relativa. Los colores cálidos parecen avanzar y activan; los fríos retroceden y calman. Pero la temperatura es relativa: un verde amarillento es cálido al lado de un azul y frío al lado de un naranja. Y los significados cambian con el contexto y la cultura."
+    },
+    {
+     "p": "B",
+     "t": "Eva Heller hizo una lista de significados."
+    },
+    {
+     "p": "A",
+     "t": "Basada en una encuesta a unas dos mil personas en Alemania. Y su conclusión es la importante: un color no actúa solo, actúa en un acorde con otros colores. El mismo rojo puede ser amor o peligro."
+    },
+    {
+     "p": "B",
+     "t": "Los contrastes de Itten. Siete."
+    },
+    {
+     "p": "A",
+     "t": "De tono, claro-oscuro, frío-cálido, complementarios, simultáneo, de calidad y de cantidad. Pon un ejemplo de cada uno. Complementarios: El café de noche de Van Gogh, donde quiso expresar las terribles pasiones humanas con el rojo y el verde. Frío-cálido: Impresión, sol naciente de Monet. Cantidad: un pequeño acento rojo en un campo verde."
+    },
+    {
+     "p": "B",
+     "t": "Lo de cantidad no lo entiendo bien."
+    },
+    {
+     "p": "A",
+     "t": "Itten recoge de Goethe unos valores de luminosidad: amarillo nueve, naranja ocho, rojo seis, verde seis, azul cuatro, violeta tres. Como el amarillo es tres veces más luminoso que el violeta, necesita un tercio de su superficie para equilibrarse."
+    },
+    {
+     "p": "B",
+     "t": "Relatividad: el contraste simultáneo, que solo pasa entre complementarios."
+    },
+    {
+     "p": "A",
+     "t": "Error típico. Pasa con cualquier par de colores, incluso con grises. Un gris sobre rojo parece verdoso, y sobre verde, rojizo. Entre complementarios lo que ocurre es que se exaltan. Luego está el contraste sucesivo, la imagen residual. Y el efecto contrario, la asimilación o efecto de Bezold: un color entretejido con líneas finas de otro se parece más a él."
+    },
+    {
+     "p": "B",
+     "t": "¿Y Albers?"
+    },
+    {
+     "p": "A",
+     "t": "Albers, La interacción del color, de mil novecientos sesenta y tres. Demostró con papeles que un color puede parecer dos y que dos colores distintos pueden parecer uno. Para él el color es el más relativo de los medios del arte. Y para clase hay un ejemplo genial: el vestido de dos mil quince, que unos veían azul y negro y otros blanco y dorado. Es la constancia del color fallando cuando no sabemos qué luz hay."
+    },
+    {
+     "p": "B",
+     "t": "Códigos: el negro es luto."
+    },
+    {
+     "p": "A",
+     "t": "En Occidente. En la tradición china, japonesa e india el luto ha sido blanco. Añade los colores litúrgicos: blanco, rojo, verde y morado. La heráldica: metales oro y plata, esmaltes gules, azur, sinople, sable y púrpura, sin metal sobre metal ni color sobre color. Y los códigos normativos del Real Decreto cuatrocientos ochenta y cinco de mil novecientos noventa y siete: rojo prohibición, amarillo advertencia, azul obligación, verde salvamento."
+    },
+    {
+     "p": "B",
+     "t": "Y Pastoureau, el de la historia del azul."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien traído. Pastoureau demuestra que los significados cambian con los siglos: el azul, poco valorado en la Antigüedad, se convierte en el color favorito de Europa desde la Edad Media."
+    },
+    {
+     "p": "B",
+     "t": "El color en el arte. Empiezo por los griegos y su mármol blanco."
+    },
+    {
+     "p": "A",
+     "t": "Otro error. La escultura griega estaba policromada; el blanco es una idealización neoclásica. Después: el oro y el ultramar medievales, las vidrieras de la catedral de León, el debate entre disegno florentino y colorito veneciano, con Tiziano. En el Barroco, la querella del colorido en la Academia francesa, rubenistas contra poussinistas. Luego Delacroix y Turner, los impresionistas con la serie de la catedral de Ruán, Seurat, Van Gogh."
+    },
+    {
+     "p": "B",
+     "t": "Y el fauvismo libera el color."
+    },
+    {
+     "p": "A",
+     "t": "En el Salón de Otoño de mil novecientos cinco. Matisse, Mujer con sombrero. Luego Kandinsky y Franz Marc, con sus caballos azules, Malévich, Mondrian, Rothko, Klein. Y para actualizar, el caso del Vantablack: Anish Kapoor consiguió en dos mil dieciséis la exclusiva de uso artístico y Stuart Semple respondió vendiendo su rosa más rosa a todos menos a Kapoor."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en España?"
+    },
+    {
+     "p": "A",
+     "t": "El Greco, los blancos de Zurbarán, Goya, la luz de Sorolla, y la abstracción de Esteban Vicente, con su museo en Segovia. En el aula, en Dibujo Artístico II: el mismo paisaje de Castilla y León en cuatro emociones, eligiendo gama, clave y contraste para cada una."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué armonías debo nombrar?"
+    },
+    {
+     "p": "A",
+     "t": "Monocromática, un solo tono con variaciones de valor y saturación. Análoga, tonos vecinos. Complementaria, opuestos, a menudo desaturados. Complementarios divididos, un tono y los dos vecinos de su complementario. Y tríada, tres tonos equidistantes. Más las gamas cálida, fría y quebrada."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué decía Kandinsky del color?"
+    },
+    {
+     "p": "A",
+     "t": "En De lo espiritual en el arte atribuye resonancias anímicas y sonoras: el amarillo, terrenal y agresivo como una trompeta; el azul, celeste y profundo como un órgano. Y en la Bauhaus, en mil novecientos veintitrés, pasó un cuestionario para asociar formas y colores: él esperaba triángulo amarillo, cuadrado rojo y círculo azul."
+    },
+    {
+     "p": "B",
+     "t": "¿Y Franz Marc?"
+    },
+    {
+     "p": "A",
+     "t": "En una carta a August Macke, en mil novecientos diez, explica que el azul es el principio masculino y espiritual, el amarillo el femenino, y el rojo la materia. En Los caballos azules, de mil novecientos once, el color es símbolo, no imitación."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo enlazo con Cultura Audiovisual?"
+    },
+    {
+     "p": "A",
+     "t": "Con su saber básico: simbología y psicología del color, con ejemplos en grandes obras del cine y la fotografía. Analiza una secuencia y su paleta: es una actividad muy motivadora."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: la expresividad del color depende del acorde y del contexto; cálidos avanzan, fríos retroceden, pero la temperatura es relativa. Dos: los siete contrastes de Itten y la relatividad de Chevreul y Albers: un color parece dos y dos parecen uno. Tres: códigos culturales, religiosos, heráldicos y normativos, y un recorrido histórico con obra y fecha, de la policromía griega a Rothko."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "Tema 13: la luz definidora de formas y el claroscuro",
+   "temas": {
+    "sec-dibujo": [
+     13
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, tema trece: la luz definidora de formas, luz natural y artificial, representación del volumen en dos dimensiones y claroscuro."
+    },
+    {
+     "p": "B",
+     "t": "La luz sirve para ver las cosas."
+    },
+    {
+     "p": "A",
+     "t": "Sirve para mucho más: define la forma. Los cambios de luz sobre una superficie le dicen al cerebro si es plana, curva, cóncava o convexa. Y un dato precioso: el cerebro supone que la luz viene de arriba. Si iluminas un relieve desde abajo, parece hundido. Lo estudió Ramachandran en mil novecientos ochenta y ocho."
+    },
+    {
+     "p": "B",
+     "t": "Y la cita del currículo."
+    },
+    {
+     "p": "A",
+     "t": "De Dibujo Artístico I, bloque D: la luz y las sombras como definidoras de las formas. Es casi el título. Y otra, del mismo bloque: tipos de luz y de iluminación; luces suaves o duras, directas o rebotadas, frontales, laterales y contraluces."
+    },
+    {
+     "p": "B",
+     "t": "Cualidades de la luz: fuerte o débil."
+    },
+    {
+     "p": "A",
+     "t": "Intensidad es una. Añade fuente, puntual o extensa; dirección; calidad, dura o suave; color, medido en kelvin; y número de fuentes. La calidad depende del tamaño de la fuente: una ventana grande o un cielo nublado dan luz suave; un foco pequeño, luz dura con sombras nítidas."
+    },
+    {
+     "p": "B",
+     "t": "Direcciones: frontal, lateral..."
+    },
+    {
+     "p": "A",
+     "t": "Frontal aplana. Lateral modela y saca la textura, con dramatismo. Tres cuartos, unos cuarenta y cinco grados, la más equilibrada para dibujar. Cenital, sombras cortas, solemnidad. Contraluz, silueta. Y desde abajo, inquietud, el recurso de la linterna bajo la barbilla. En cine, el esquema de tres puntos: principal, relleno y contraluz."
+    },
+    {
+     "p": "B",
+     "t": "Luz natural y artificial. La natural es mejor."
+    },
+    {
+     "p": "A",
+     "t": "Ni mejor ni peor, distinta. La solar llega en rayos paralelos y da sombras paralelas. Un foco cercano da rayos divergentes, y las sombras se abren y crecen. La natural cambia con la hora: la hora dorada, cálida y rasante; el mediodía, cenital y duro; la hora azul, fría. La artificial va del fuego de las velas de La Tour a la bombilla de Edison y Swan, hacia mil ochocientos setenta y nueve, y al LED, cuyo azul eficiente se premió con el Nobel de Física de dos mil catorce."
+    },
+    {
+     "p": "B",
+     "t": "Y Cennino Cennini decía algo de la ventana."
+    },
+    {
+     "p": "A",
+     "t": "Sí, en El libro del arte, hacia mil cuatrocientos, aconsejaba dibujar con la luz entrando por un lado. Vermeer convirtió esa luz de ventana en tema, como en La lechera."
+    },
+    {
+     "p": "B",
+     "t": "Zonas de luz sobre la esfera."
+    },
+    {
+     "p": "A",
+     "t": "De claro a oscuro: brillo, luz, medios tonos, separatriz, sombra propia con su núcleo, luz reflejada y sombra arrojada, con su penumbra."
+    },
+    {
+     "p": "B",
+     "t": "Entonces lo más oscuro es el borde de la sombra propia."
+    },
+    {
+     "p": "A",
+     "t": "No, esa es la trampa. El borde lo aclara la luz reflejada del entorno. Lo más oscuro del cuerpo es el núcleo, justo después de la separatriz. Y lo más oscuro de toda la composición suele ser el contacto de la sombra arrojada con el objeto."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se representa el volumen en el papel?"
+    },
+    {
+     "p": "A",
+     "t": "Con recursos lineales: contorno modulado, líneas de contorno transversal, rayado, tramado y punteado. Con mancha: sombreado, difuminado, aguada, grisalla, papel tonado con tiza o los tres lápices de Watteau; y los dibujos de masas tonales de Seurat. Con color: modelar, que es aclarar y oscurecer, o modular, como Cézanne, con cambios de temperatura. Y con indicadores de profundidad, como la perspectiva atmosférica."
+    },
+    {
+     "p": "B",
+     "t": "Claroscuro: luz y sombra."
+    },
+    {
+     "p": "A",
+     "t": "Organización de la imagen por contraste y gradación de valores. Empieza por la escala de valores, de siete a diez pasos, y las claves tonales: alta, media y baja, con contraste amplio o reducido. Ansel Adams y Fred Archer hicieron el sistema de zonas, once zonas del cero al diez. Y los tipos: sfumato de Leonardo, tenebrismo de Caravaggio, claroscuro atmosférico de Velázquez y Vermeer, y la vela de La Tour."
+    },
+    {
+     "p": "B",
+     "t": "¿Algún pintor que el tribunal haya usado?"
+    },
+    {
+     "p": "A",
+     "t": "Juan Sánchez Cotán. En dos mil veintiséis pidieron dibujar a grafito uno de sus bodegones con la iluminación invertida. El Bodegón con membrillo, repollo, melón y pepino, hacia mil seiscientos dos: objetos que salen de un fondo negro con luz lateral rasante. Si te toca este tema, nómbralo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y patrimonio de Castilla y León?"
+    },
+    {
+     "p": "A",
+     "t": "La imaginería de Gregorio Fernández, pensada para la luz de capillas y procesiones, en el Museo Nacional de Escultura de Valladolid. Y en el aula, un bodegón de objetos blancos dibujado con cuatro iluminaciones y una versión final con la luz invertida."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en la arquitectura y la escultura?"
+    },
+    {
+     "p": "A",
+     "t": "Bernini y la luz oculta del Éxtasis de santa Teresa. Le Corbusier en Ronchamp. Tadao Ando, con la cruz de luz recortada en el muro de la Iglesia de la Luz. Y el saber de Volumen: la luz como elemento generador y modelador de formas y espacios."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en el cine?"
+    },
+    {
+     "p": "A",
+     "t": "El expresionismo alemán, con El gabinete del doctor Caligari, el cine negro de los cuarenta, y Kubrick, que rodó escenas de Barry Lyndon solo con luz de velas. En tercero de ESO puedes hacer luces de cine: un retrato con el móvil iluminado de cinco maneras y el análisis del efecto expresivo de cada una."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo compruebo la valoración tonal del alumnado?"
+    },
+    {
+     "p": "A",
+     "t": "Fotografiando el bodegón y el dibujo en blanco y negro y comparándolos. Y enseñando a entornar los ojos para simplificar la escena en masas de valor."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: la luz define la forma, y el cerebro supone que viene de arriba. Dos: cualidades de la luz, fuente, intensidad, dirección, calidad y color; solar paralela, artificial divergente. Tres: las siete zonas de la esfera, con el núcleo de sombra como zona más oscura, y el claroscuro del sfumato al tenebrismo de Sánchez Cotán."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "titulo": "Tema 14: funciones y aplicaciones del color y la luz",
+   "temas": {
+    "sec-dibujo": [
+     14
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, último tema del bloque, el catorce: funciones y aplicaciones del color y la luz en el diseño y las artes visuales."
+    },
+    {
+     "p": "B",
+     "t": "La función del color es decorar."
+    },
+    {
+     "p": "A",
+     "t": "Esa es solo la estética, y es una entre muchas. Haz una tabla: perceptiva o de visibilidad, denotativa, connotativa, simbólica, señalética, identificativa, jerárquica, compositiva, persuasiva, ambiental, ergonómica y narrativa. Y la luz añade las suyas: iluminar, modelar, orientar, crear ambiente, marcar el tiempo y ser material artístico."
+    },
+    {
+     "p": "B",
+     "t": "Luego lo organizo por campos."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Pero antes, un apartado técnico que demuestra actualización. Pantalla en RGB, imprenta en CMYK o tintas planas. Al pasar de uno a otro se pierden colores fuera de gama. Y gestión del color con perfiles. Y la accesibilidad: las pautas WCAG dos punto cero piden un contraste de cuatro coma cinco a uno para texto normal, y no transmitir información solo con el color."
+    },
+    {
+     "p": "B",
+     "t": "Diseño gráfico: el logotipo."
+    },
+    {
+     "p": "A",
+     "t": "La identidad corporativa: logotipo, tipografía y color fijados en un manual de identidad. El turquesa de Tiffany, el rojo de Coca-Cola. También las administraciones públicas tienen sus manuales. Y además diseño editorial, cartel, packaging y diseño web."
+    },
+    {
+     "p": "B",
+     "t": "Señalética: el semáforo."
+    },
+    {
+     "p": "A",
+     "t": "Y mucho más. El Real Decreto cuatrocientos ochenta y cinco de mil novecientos noventa y siete fija los colores de seguridad. Harry Beck hizo en mil novecientos treinta y tres el mapa del metro de Londres, con un color por línea; Vignelli, el de Nueva York en mil novecientos setenta y dos; Otl Aicher, los pictogramas de Múnich setenta y dos. Y la señalética de hospitales, con códigos por áreas y contraste para baja visión."
+    },
+    {
+     "p": "B",
+     "t": "Producto: Apple."
+    },
+    {
+     "p": "A",
+     "t": "El iMac de colores de mil novecientos noventa y ocho, sí. Pero antes la Olivetti Valentine de Sottsass, roja, en mil novecientos sesenta y nueve, y Memphis en mil novecientos ochenta y uno, contra la sobriedad gris de Braun. En moda, el vestidito negro de Chanel, que Vogue publicó en mil novecientos veintiséis, y los vestidos Mondrian de Yves Saint Laurent."
+    },
+    {
+     "p": "B",
+     "t": "Arquitectura: los colores de Barragán."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Y Le Corbusier, que diseñó para Salubra la Polychromie architecturale en mil novecientos treinta y uno y mil novecientos cincuenta y nueve. En luz: el óculo del Panteón, las vidrieras de León, Louis Kahn en el Kimbell, Tadao Ando y su Iglesia de la Luz. Y el color patrimonial de nuestras ciudades: la piedra dorada de Villamayor en Salamanca, el granito de Ávila."
+    },
+    {
+     "p": "B",
+     "t": "Y el cine: el Technicolor."
+    },
+    {
+     "p": "A",
+     "t": "El de tres bandas se estrenó en mil novecientos treinta y dos en un corto de Disney; el primer largometraje fue Becky Sharp, en mil novecientos treinta y cinco. El color narrativo: el abrigo rojo de La lista de Schindler. El etalonaje digital. En escena, Appia y Craig defendieron la luz como elemento expresivo frente al decorado pintado. Y en fotografía, la exposición de Eggleston en el MoMA en mil novecientos setenta y seis legitimó el color."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el arte de la luz?"
+    },
+    {
+     "p": "A",
+     "t": "Moholy-Nagy y su Modulador luz-espacio, Fontana con el neón en mil novecientos cincuenta y uno, Dan Flavin con fluorescentes desde mil novecientos sesenta y tres, James Turrell y Olafur Eliasson con The Weather Project."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué situación de aprendizaje propongo?"
+    },
+    {
+     "p": "A",
+     "t": "En Diseño de segundo de Bachillerato: color e inclusión en mi centro. El alumnado analiza la señalización y la luz del instituto, simula daltonismo y baja visión, investiga el decreto de seguridad y las pautas de contraste, y propone un sistema de color por áreas, pictogramas y la iluminación de la biblioteca. Lo prueba con usuarios y lo presenta a la dirección."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la visualización de datos tiene que ver con el color?"
+    },
+    {
+     "p": "A",
+     "t": "Mucho. Escalas secuenciales, de claro a oscuro, para cantidades; escalas cualitativas, de tonos distintos, para categorías. Un arco iris sin orden de luminosidad puede engañar. Por eso se usan paletas como viridis o las de ColorBrewer, pensadas también para el daltonismo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los espacios sanitarios?"
+    },
+    {
+     "p": "A",
+     "t": "Colores suaves y luz natural para el confort, contraste para orientar a personas mayores o con baja visión, y el verde azulado de los quirófanos, que reduce el contraste con el rojo de la sangre."
+    },
+    {
+     "p": "B",
+     "t": "¿Algo sobre sostenibilidad?"
+    },
+    {
+     "p": "A",
+     "t": "Tintas de bajo impacto, iluminación LED eficiente y regulable, y la contaminación lumínica: proteger los cielos oscuros. Es un argumento de actualidad que conecta con los saberes de sostenibilidad del currículo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en el diseño de interfaces?"
+    },
+    {
+     "p": "A",
+     "t": "Colores de acción en botones, estados de error y éxito acompañados de icono o texto, modo oscuro y contraste suficiente. Y en los videojuegos, modos para daltonismo."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo cierro el tema?"
+    },
+    {
+     "p": "A",
+     "t": "Diciendo que cada campo combina las mismas funciones de forma distinta, y que hoy se suman accesibilidad, coherencia digital y sostenibilidad. Mostrar estas aplicaciones conecta el aula con profesiones reales."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: el color y la luz tienen muchas funciones, no solo la estética; organízalas en una tabla. Dos: cada campo las combina a su modo, del manual de identidad al mapa de Beck, de Barragán al Technicolor. Tres: actualiza con accesibilidad, gestión del color y LED, y conecta con profesiones reales."
+    }
+   ]
+  }
+ ]
+}

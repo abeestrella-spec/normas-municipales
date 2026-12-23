@@ -10,7 +10,7 @@ for d in sorted(glob.glob(M+'*/')):
     for line in open(d+'texto.md'):
         if line.startswith('## '): cur=line[3:].strip(); secs[cur]=''
         if cur: secs[cur]+=line
-    MOD[k]=dict(secs=secs,temas=j('temas.json') or {},tarj=j('tarjetas.json') or [],pre=j('preguntas.json') or [],mapa=open(d+'mapa.md').read(),audio=j('audio.json') or {},prac=open(d+'practicos.md').read() if os.path.exists(d+'practicos.md') else '',txt=open(d+'texto.md').read())
+    MOD[k]=dict(secs=secs,temas=j('temas.json') or {},tarj=j('tarjetas.json') or [],pre=j('preguntas.json') or [],mapa=open(d+'mapa.md').read() if os.path.exists(d+'mapa.md') else '',audio=j('audio.json') or {},prac=open(d+'practicos.md').read() if os.path.exists(d+'practicos.md') else '',txt=open(d+'texto.md').read())
 for conv,lst in mapa['convocatorias'].items():
     out={}
     for x in lst:

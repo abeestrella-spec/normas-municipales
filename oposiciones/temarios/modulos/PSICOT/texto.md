@@ -242,30 +242,30 @@ El anuncio dice qué se observa, entre otras cosas: conducta y funcionamiento ge
 
 ## 8. Lo que han dicho los tribunales
 
-**El caso de Salamanca.** Cuatro aspirantes de la oposición de 2022, declarados no aptos, recurrieron. Un juzgado anuló esa prueba para ellos y el Tribunal Superior de Justicia de Castilla y León extendió la repetición a los catorce que ya tenían plaza, según La Gaceta de Salamanca (21-7-2025). El Ayuntamiento anunció la nueva prueba el 7-7-2025. Algunos afectados contaron al periódico que se les hizo una entrevista de personalidad mal especificada en las bases. Las de 2022 solo hablaban de «varios test-cuestionarios». No se ha podido leer la sentencia, ni consta aquí el resultado de la repetición.
+**El caso de Salamanca.** Cuatro aspirantes de la oposición de 2022, declarados no aptos, recurrieron. Un juzgado anuló esa prueba para ellos y el Tribunal Superior de Justicia de Castilla y León extendió la repetición a los catorce que ya tenían plaza, según [La Gaceta de Salamanca (21-7-2025)](https://www.lagacetadesalamanca.es/salamanca/bomberos-salamanca-juegan-empleo-nuevo-examen-anularse-20250721061500-nt.html). El Ayuntamiento anunció la nueva prueba el 7-7-2025. Algunos afectados contaron al periódico que se les hizo una entrevista de personalidad mal especificada en las bases. Las de 2022 solo hablaban de «varios test-cuestionarios». No se ha podido leer la sentencia, ni consta aquí el resultado de la repetición.
 
-**Lo que se repite en las sentencias:**
+**Lo que se repite en las sentencias.** Toca el número o la fecha de cada una para leerla.
 
 | Idea | Sentencias |
 |---|---|
-| Los criterios se fijan y se **publican antes** de la prueba | Tribunal Supremo, 15-12-2011 (rec. 4928/2010) y 15-3-2013 (rec. 1131/2012), bomberos de Cataluña; 74/2022, de 27 de enero (rec. 8179/2019), Policía Foral de Navarra |
-| Un no apto se **motiva**: con qué fuentes, con qué criterios y por qué dan ese resultado | Tribunal Supremo 74/2022; 666/2022, de 1 de junio (rec. 1960/2021), Policía Nacional |
-| El juez **puede declarar apto** sin repetir la prueba, si las pruebas del juicio, sobre todo una pericial, lo justifican | Tribunal Supremo 705/2024, de 25 de abril (rec. 4854/2022), y 942/2024, de 29 de mayo (rec. 5721/2022), Policía Nacional |
-| Al repetir un psicotécnico por sentencia, se aplica la **nota de corte** de la convocatoria en que se hace | Tribunal Supremo 562/2026, de 5 de mayo (rec. 1914/2024), Policía Nacional |
-| Un test de personalidad sin criterios previos ni explicación se anula | TSJ de Cataluña 1968/2023, de 29 de mayo (rec. 720/2021), bomberos |
+| Los criterios se fijan y se **publican antes** de la prueba | Tribunal Supremo, [15-12-2011](https://vlex.es/vid/342727990) (rec. 4928/2010) y [15-3-2013](https://vlex.es/vid/433519998) (rec. 1131/2012), bomberos de Cataluña; [74/2022](https://laadministracionaldia.inap.es/noticia.asp?id=1220730), de 27 de enero (rec. 8179/2019), Policía Foral de Navarra |
+| Un no apto se **motiva**: con qué fuentes, con qué criterios y por qué dan ese resultado | Tribunal Supremo [74/2022](https://laadministracionaldia.inap.es/noticia.asp?id=1220730); [666/2022](https://laadministracionaldia.inap.es/noticia.asp?id=1226113), de 1 de junio (rec. 1960/2021), Policía Nacional: mandó repetir la entrevista |
+| El juez **puede declarar apto** sin repetir la prueba, si las pruebas del juicio, sobre todo una pericial, lo justifican | Tribunal Supremo [705/2024](https://vlex.es/vid/1035941175), de 25 de abril (rec. 4854/2022), y [942/2024](https://vlex.es/vid/1038682269), de 29 de mayo (rec. 5721/2022), Policía Nacional |
+| Al repetir un psicotécnico por sentencia, se aplica la **nota de corte** de la convocatoria en que se hace | Tribunal Supremo [562/2026](https://laadministracionaldia.inap.es/noticia.asp?id=1267051), de 5 de mayo (rec. 1914/2024), Policía Nacional |
+| Un test de personalidad sin criterios previos ni explicación se anula | TSJ de Cataluña [1968/2023](https://www.iberley.es/jurisprudencia/sentencia-contencioso-administrativo-tsj-cataluna-29-5-23-48519554), de 29 de mayo (rec. 720/2021), bomberos |
 
-**También se pierde.** El TSJ del País Vasco (sentencia 405/2024, de 20 de septiembre, rec. 202/2024) rechazó el recurso de un aspirante a bombero. Dijo que un test de aptitudes con una sola respuesta correcta puede ser eliminatorio y no necesita la motivación reforzada de un test de personalidad.
+**También se pierde.** El TSJ del País Vasco (sentencia [405/2024](https://www.iberley.es/jurisprudencia/sentencia-contencioso-administrativo-tribunal-superior-justicia-sala-lo-contencioso-administrativo-seccion-segunda-20-9-24-48618491), de 20 de septiembre, rec. 202/2024) rechazó el recurso de un aspirante a bombero. Dijo que un test de aptitudes con una sola respuesta correcta puede ser eliminatorio y no necesita la motivación reforzada de un test de personalidad.
 
-> Estas sentencias se han consultado en INAP, vLex e Iberley, no en la base oficial del Poder Judicial (CENDOJ). Antes de citarlas en un recurso, hay que leerlas enteras.
+> Los enlaces llevan al texto publicado en INAP, vLex e Iberley, no a la base oficial del Poder Judicial (CENDOJ). Falta cotejarlas con ella. Antes de citarlas en un recurso, hay que leerlas enteras.
 
-**La base legal.** El artículo 61.5 del Estatuto Básico del Empleado Público permite completar las pruebas con psicotécnicos y entrevistas. El 61.2 pide que las pruebas tengan que ver con las tareas del puesto.
+**La base legal.** El artículo 61.5 del [Estatuto Básico del Empleado Público](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719) permite completar las pruebas con psicotécnicos y entrevistas. El 61.2 pide que las pruebas tengan que ver con las tareas del puesto.
 
 ## 9. Si sales no apto
 
 1. **Guarda** las bases, el anuncio con los criterios y la hoja de resultados.
 2. **Pide por escrito** la motivación y tu expediente. En Salamanca el Tribunal ofrece explicar las fuentes, los criterios y tu resultado cuando acaba el proceso.
 3. **Presenta alegaciones.** Las bases de Salamanca de 2024 dan **cinco días naturales** desde que se publican los resultados de esta prueba.
-4. **Recurso de alzada:** un mes si el acto es expreso (artículo 122 de la Ley 39/2015). Va ante el órgano que nombró al presidente del tribunal (artículo 121).
+4. **Recurso de alzada:** un mes si el acto es expreso (artículo 122 de la [Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565)). Va ante el órgano que nombró al presidente del tribunal (artículo 121).
 5. Si no te dan la razón, queda el juzgado. Ahí conviene un abogado y, casi siempre, un informe pericial de un psicólogo.
 
 Mira qué recurso y qué plazo indica la publicación: manda lo que diga ella. Esto es una orientación para estudiar, no asesoramiento jurídico.

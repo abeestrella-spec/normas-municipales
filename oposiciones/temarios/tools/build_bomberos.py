@@ -14,8 +14,10 @@ T = os.path.dirname(os.path.abspath(__file__))
 R = os.path.join(T, '..', '..')
 NOMBRES = {'cam-operador': 'Comunidad de Madrid · Operador de sala · Orden 1083/2025',
            'cam-bombero': 'Comunidad de Madrid · Bombero · Orden 877/2026',
-           'ayto-salamanca-bombero': 'Ayuntamiento de Salamanca · Bombero · bases de 2024'}
-AVISO = {'ayto-salamanca-bombero': 'Las bases de 2024 no dan temario oficial, solo epígrafes. Si una norma cambia, vale el texto vigente.'}
+           'ayto-salamanca-bombero': 'Ayuntamiento de Salamanca · Bombero · bases de 2024',
+           'asturias-bombero': 'Principado de Asturias · Bombero-Conductor · bases de 2026'}
+AVISO = {'ayto-salamanca-bombero': 'Las bases de 2024 no dan temario oficial, solo epígrafes. Si una norma cambia, vale el texto vigente.',
+         'asturias-bombero': 'Las bases dan el programa, pero no hay temario oficial. Las preguntas son nuevas: no hemos encontrado cuestionarios de exámenes anteriores.'}
 AVISO.update(dict.fromkeys(('cam-operador', 'cam-bombero'), 'En la Comunidad de Madrid las preguntas salen del temario oficial: si algo no cuadra, vale el documento oficial.'))
 E = html.escape
 

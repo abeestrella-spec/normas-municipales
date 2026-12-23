@@ -201,7 +201,8 @@ const CONV=[
  {id:'sacyl-adm',g:'aux',name:'Sacyl · Administrativo',title:'Sacyl · Administrativo (C1)',n:90,parts:[[90,null]],pen:1/4,fmtNote:'Orden SAN/1399/2025: 90 preguntas del programa. La Seguridad Social pesa alrededor del 23%.'},
  {id:'cam-bombero',g:'bom',name:'Comunidad de Madrid · Bombero',title:'Comunidad de Madrid · Bombero',n:140,parts:[[140,null]],pen:1/3,prof:'Bombero de la Comunidad de Madrid',src:'Texto preparado con el temario oficial de la Comunidad de Madrid. Si algo no cuadra, vale el documento oficial.',fmtNote:'Orden 877/2026: 140 preguntas del programa en 146 minutos, y antes 40 psicotécnicas, que se preparan en el tema 0. Hay que llegar al equivalente a 70 correctas, descontados los errores.'},
  {id:'cam-operador',g:'bom',name:'Comunidad de Madrid · Operador',title:'Comunidad de Madrid · Operador de sala',n:100,parts:[[100,null]],pen:1/3,prof:'Operador de sala de bomberos de la Comunidad de Madrid',src:'Texto preparado con el temario oficial de la Comunidad de Madrid. Si algo no cuadra, vale el documento oficial.',fmtNote:'Orden 1083/2025: 100 preguntas en 105 minutos. En 2025 cayeron cinco de cada tema.'},
- {id:'ayto-salamanca-bombero',g:'bom',name:'Ayto. Salamanca · Bombero',title:'Ayuntamiento de Salamanca · Bombero',n:50,parts:[[50,[1,40]]],pen:1/3,prof:'Bombero del Ayuntamiento de Salamanca',src:'Las bases solo dan epígrafes, sin temario oficial. Las leyes salen de su texto; parte de los datos técnicos, de guías y manuales.',fmtNote:'Bases de 2024: al menos 50 preguntas de los temas 1 a 40. El territorio (T1 a T5) tiene su propio ejercicio: practícalo tocando cada tema. La prueba psíquica se prepara en el tema 0.'}
+ {id:'ayto-salamanca-bombero',g:'bom',name:'Ayto. Salamanca · Bombero',title:'Ayuntamiento de Salamanca · Bombero',n:50,parts:[[50,[1,40]]],pen:1/3,prof:'Bombero del Ayuntamiento de Salamanca',src:'Las bases solo dan epígrafes, sin temario oficial. Las leyes salen de su texto; parte de los datos técnicos, de guías y manuales.',fmtNote:'Bases de 2024: al menos 50 preguntas de los temas 1 a 40. El territorio (T1 a T5) tiene su propio ejercicio: practícalo tocando cada tema. La prueba psíquica se prepara en el tema 0.'},
+ {id:'asturias-bombero',g:'bom',nuevas:true,name:'Principado de Asturias · Bombero',title:'Principado de Asturias · Bombero',n:80,parts:[[80,[1,37]]],pen:1/3,prof:'Bombero del Principado de Asturias',src:'Las bases dan el programa, sin temario oficial. Las leyes y los planes de Asturias salen de su texto en el BOPA o el BOE; parte de los datos técnicos, de guías y manuales. Donde un texto común dice que algo cayó en examen, se refiere a Salamanca o a la Comunidad de Madrid.',fmtNote:'Bases de 2026: 80 preguntas en 90 minutos, repartidas por igual entre los temas. No hemos encontrado exámenes anteriores, así que todas estas preguntas son nuevas. Requisitos, pruebas físicas y baremo están en el tema 0. Faltan por subir los temas 3, 10, 13, 14, 16 y 29.',foot:'Fuente: bases publicadas en el BOPA el 11 de diciembre de 2026 y normas de su programa. Las preguntas son de práctica: ninguna procede de un examen oficial de Asturias.'}
 ];
 const $=id=>document.getElementById(id);
 const cut=(s,n)=>{s=String(s).replace(/^[\s–-]+/,'');return s.length<=n?s:s.slice(0,s.lastIndexOf(' ',n))+'…'};
@@ -253,7 +254,7 @@ function renderQ(){
  $('bWhy').classList.add('hide');
  $('bNext').textContent='Comprobar';$('bBlank').classList.remove('hide');
  run.checked=false;run.sel=null;
- $('qSrc').textContent=(conv.g==='bom'?'Ya cayó en examen: ':'Examen oficial: ')+M.examenes[q.e]+', pregunta '+q.n+'.';
+ $('qSrc').textContent=q.e==='nueva'?'Pregunta nueva, de práctica: no procede de un examen.':(conv.g==='bom'?'Ya cayó en examen: ':'Examen oficial: ')+M.examenes[q.e]+', pregunta '+q.n+'.';
 }
 $('qOpts').addEventListener('click',e=>{
  const b=e.target.closest('button[data-k]');if(!b||run.checked)return;
@@ -292,7 +293,7 @@ $('bAgain').onclick=()=>start(pickWeighted(conv,run.qs.length),run.label);
 $('bHome').onclick=()=>{show('home');renderHome()};
 function renderTabs(){
  $('who').innerHTML=GRUPOS.map(x=>x.g?`<button data-g="${x.g}" aria-pressed="${x.g===conv.g}">${esc(x.name)}</button>`:`<span>${esc(x.name)} · en preparación</span>`).join('');
- $('foot').textContent=conv.g==='bom'?FOOT_BOM:FOOT;
+ $('foot').textContent=conv.foot||(conv.g==='bom'?FOOT_BOM:FOOT);$('mTop').classList.toggle('hide',!!conv.nuevas);
  $('tabs').innerHTML=CONV.filter(c=>c.g===conv.g).map(c=>`<button role="tab" data-id="${c.id}" aria-selected="${c===conv}">${esc(c.name)}</button>`).join('');
 }
 const FOOT=$('foot').textContent,FOOT_BOM='Fuente: cuestionarios y plantillas de la Comunidad de Madrid (2018-2026) y del Ayuntamiento de Salamanca (2023 y 2025). La plantilla de Operador 2018 es la provisional. Algunas preguntas antiguas pueden no estar al día: ante la duda, comprueba la norma. Documentos operativos del Cuerpo de Bomberos de la Comunidad de Madrid con licencia CC BY-NC-SA 4.0.';
@@ -302,7 +303,7 @@ function setConv(c){conv=c;{const tb=document.querySelector('#views button[data-
 function renderHome(){
  const P=pool(conv);
  $('hTitle').textContent=conv.title;
- $('hFmt').innerHTML=[[conv.n,'preguntas'],['4','respuestas'],[conv.pen===1/3?'−1/3':'−1/4','por error'],[P.length,'preguntas oficiales para practicar']].map(([b,s])=>`<div><b>${esc(b)}</b><small>${esc(s)}</small></div>`).join('');
+ $('hFmt').innerHTML=[[conv.n,'preguntas'],['4','respuestas'],[conv.pen===1/3?'−1/3':'−1/4','por error'],[P.length,conv.nuevas?'preguntas nuevas para practicar':'preguntas oficiales para practicar']].map(([b,s])=>`<div><b>${esc(b)}</b><small>${esc(s)}</small></div>`).join('');
  $('mSimS').textContent=`${conv.n} preguntas con la estructura de la convocatoria`;
  const fails=P.filter(q=>hist[q.i]&&hist[q.i].u===0);
  $('mFailS').textContent=fails.length?`${fails.length} pendientes`:'Aún no tienes fallos guardados';

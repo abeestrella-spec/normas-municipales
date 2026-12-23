@@ -10,7 +10,7 @@ for d in sorted(glob.glob(M+'*/')):
     for line in open(d+'texto.md'):
         if line.startswith('## '): cur=line[3:].strip(); secs[cur]=''
         if cur: secs[cur]+=line
-    MOD[k]=dict(secs=secs,temas=j('temas.json') or {},tarj=j('tarjetas.json') or [],pre=j('preguntas.json') or [],mapa=open(d+'mapa.md').read(),audio=j('audio.json') or {},prac=open(d+'practicos.md').read() if os.path.exists(d+'practicos.md') else '',txt=open(d+'texto.md').read())
+    MOD[k]=dict(secs=secs,temas=j('temas.json') or {},tarj=j('tarjetas.json') or [],pre=j('preguntas.json') or [],mapa=open(d+'mapa.md').read() if os.path.exists(d+'mapa.md') else '',audio=j('audio.json') or {},prac=open(d+'practicos.md').read() if os.path.exists(d+'practicos.md') else '',txt=open(d+'texto.md').read())
 for conv,lst in mapa['convocatorias'].items():
     out={}
     for x in lst:
@@ -29,15 +29,16 @@ for conv,lst in mapa['convocatorias'].items():
                 tv=(q.get('temas') or {}).get(conv)
                 if tv==t or str(tv)==str(t) or (isinstance(tv,list) and t in tv):
                     o=q['opciones']; pre.append({'q':q['enunciado'],'o':[o.get(k,'') for k in 'abcd'],'c':'abcd'.index(q['correcta']),'cita':q.get('cita',''),'ex':q.get('explicacion',''),'p':bool(q.get('probable'))})
-        if conv=='pl-ayto':
+        if conv in ('pl-ayto','sec-dibujo'):
             for mo in mods:
                 ks=[int(k) for k in MOD[mo]['temas'].get(conv,{}) if k.isdigit()]
                 if MOD[mo]['prac'] and ks and t==max(ks): body+='\n## Supuestos prácticos del bloque\n\n'+re.sub(r'^# .*\n','',MOD[mo]['prac']).replace('\n## ','\n### ')
         out[t]={'epi':x['epigrafe'],'mods':mods,'html':md2html(body),'cards':cards,'mapa':mm,'audio':aud,'pre':pre}
-    if conv=='pl-ayto' and 'GUIAPL' in MOD:
-        G=MOD['GUIAPL']; out={0:{'epi':'Guía de la oposición: requisitos, pruebas físicas y marcas, fases, calendario y plan de entrenamiento','mods':['GUIAPL'],'html':md2html(G['txt']),'cards':[[c['pregunta'],c['respuesta'],c.get('cita','')] for c in G['tarj']],'mapa':[G['mapa']],'audio':[],'pre':[]},**out}
+    GU={'pl-ayto':('GUIAPL','Guía de la oposición: requisitos, pruebas físicas y marcas, fases, calendario y plan de entrenamiento'),'sec-dibujo':('GUIADIB','Guía de la oposición: pruebas y criterios, cómo escribir el tema, parte práctica, programación y unidad didáctica')}
+    if conv in GU and GU[conv][0] in MOD:
+        G=MOD[GU[conv][0]]; out={0:{'epi':GU[conv][1],'mods':[GU[conv][0]],'html':md2html(G['txt']),'cards':[[c['pregunta'],c['respuesta'],c.get('cita','')] for c in G['tarj']],'mapa':[G['mapa']],'audio':[],'pre':[]},**out}
     json.dump(out,open(A+f'temario/{conv}.json','w'),ensure_ascii=False,separators=(',',':'))
-BLOQ=[('Constitución, Unión Europea y Castilla y León',['CE','UE','AGE','EACYL']),('Derecho administrativo',['FUENTES','LPAC','LRJSP','LJCA','CONTR']),('Empleo público',['TREBEP','ESTAT']),('Sanidad, salud laboral y datos',['SALUD','PRL','LOPD']),('Economía y Seguridad Social',['HAC','HLOC','SS']),('Atención al ciudadano, documentos e igualdad',['DOC','ADME','TRANSP','IGUAL','CAL']),('Régimen local',['LOCAL']),('Informática y ofimática',['OFI']),('Policía Local: Fuerzas y Cuerpos de Seguridad y proceso penal',['FCS','PROCPEN']),('Policía Local: Código Penal',['PENGEN','PENESP1','PENESP2']),('Policía Local: seguridad ciudadana, protección civil y policía administrativa',['SEGCIU','PROTCIV','POLADM','VIOGEN']),('Policía Local: tráfico y seguridad vial',['TRAF']),('Policía Local: Salamanca y ordenanzas municipales',['SALAM','ORDSAL'])]
+BLOQ=[('Constitución, Unión Europea y Castilla y León',['CE','UE','AGE','EACYL']),('Derecho administrativo',['FUENTES','LPAC','LRJSP','LJCA','CONTR']),('Empleo público',['TREBEP','ESTAT']),('Sanidad, salud laboral y datos',['SALUD','PRL','LOPD']),('Economía y Seguridad Social',['HAC','HLOC','SS']),('Atención al ciudadano, documentos e igualdad',['DOC','ADME','TRANSP','IGUAL','CAL']),('Régimen local',['LOCAL']),('Informática y ofimática',['OFI']),('Policía Local: Fuerzas y Cuerpos de Seguridad y proceso penal',['FCS','PROCPEN']),('Policía Local: Código Penal',['PENGEN','PENESP1','PENESP2']),('Policía Local: seguridad ciudadana, protección civil y policía administrativa',['SEGCIU','PROTCIV','POLADM','VIOGEN']),('Policía Local: tráfico y seguridad vial',['TRAF']),('Policía Local: Salamanca y ordenanzas municipales',['SALAM','ORDSAL']),('Dibujo: percepción, lenguaje visual, proporción y color',['DPERC','DPROP','DCOLOR']),('Dibujo: imagen, diseño y técnicas',['DIMAGEN','DDISENO','DTECNI']),('Dibujo: normalización y geometría plana',['DNORMA','DGEOPL']),('Dibujo: sistemas de representación',['DDESCR','DAXOCO']),('Dibujo: historia del arte',['DHART1','DHART2'])]
 bl=[]
 for n,ms in BLOQ:
     parts=[]

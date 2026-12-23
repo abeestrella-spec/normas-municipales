@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "DX48-N001",
+  "enunciado": "En la axonometría ortogonal, las proyecciones de los ejes respecto al triángulo de trazas son:",
+  "opciones": {
+   "a": "sus bisectrices",
+   "b": "sus medianas",
+   "c": "sus mediatrices",
+   "d": "sus alturas"
+  },
+  "correcta": "d",
+  "cita": "Tema 48, apdo. 1.3",
+  "explicacion": "Son las alturas y O' es el ortocentro (teorema de las tres perpendiculares). Medianas, bisectrices y mediatrices solo coinciden con ellas en el triángulo equilátero (isométrica).",
+  "temas": {
+   "sec-dibujo": 48
+  },
+  "probable": false
+ },
+ {
+  "id": "DX48-N002",
+  "enunciado": "La suma de los cuadrados de los tres coeficientes de reducción en axonometría ortogonal vale:",
+  "opciones": {
+   "a": "1",
+   "b": "Depende del tipo de axonometría",
+   "c": "2",
+   "d": "3"
+  },
+  "correcta": "c",
+  "cita": "Tema 48, apdo. 1.4",
+  "explicacion": "cₓ² + c_y² + c_z² = 2 siempre en la ortogonal. 1 es la suma de los cuadrados de los cosenos directores de la normal; no depende del tipo.",
+  "temas": {
+   "sec-dibujo": 48
+  },
+  "probable": false
+ },
+ {
+  "id": "DX48-N003",
+  "enunciado": "El coeficiente de reducción de la perspectiva isométrica es aproximadamente:",
+  "opciones": {
+   "a": "0,500",
+   "b": "0,816",
+   "c": "0,707",
+   "d": "0,943"
+  },
+  "correcta": "b",
+  "cita": "Tema 48, apdo. 1.5",
+  "explicacion": "c = √(2/3) ≈ 0,816. 0,707 es cos 45°; 0,943 y ≈0,471 son los coeficientes de la dimétrica normalizada; 0,5 es un coeficiente habitual de la caballera.",
+  "temas": {
+   "sec-dibujo": 48
+  },
+  "probable": false
+ },
+ {
+  "id": "DX48-N004",
+  "enunciado": "En la perspectiva isométrica, los ejes X e Y proyectados forman entre sí:",
+  "opciones": {
+   "a": "120°",
+   "b": "30°",
+   "c": "90°",
+   "d": "135°"
+  },
+  "correcta": "a",
+  "cita": "Tema 48, apdo. 1.5",
+  "explicacion": "Los tres ejes forman 120° entre sí. Los 30° son el ángulo con la horizontal del papel; 135° es el ángulo habitual del eje Y en caballera.",
+  "temas": {
+   "sec-dibujo": 48
+  },
+  "probable": false
+ },
+ {
+  "id": "DX48-N005",
+  "enunciado": "El triángulo de trazas de una axonometría dimétrica es:",
+  "opciones": {
+   "a": "escaleno",
+   "b": "equilátero",
+   "c": "rectángulo",
+   "d": "isósceles"
+  },
+  "correcta": "d",
+  "cita": "Tema 48, apdo. 1.5",
+  "explicacion": "Dos coeficientes iguales → dos lados iguales: isósceles. Equilátero es la isométrica, escaleno la trimétrica; nunca es rectángulo, porque siempre es acutángulo.",
+  "temas": {
+   "sec-dibujo": 48
+  },
+  "probable": false
+ },
+ {
+  "id": "DX48-N006",
+  "enunciado": "Una arista de 40 mm se dibuja en perspectiva isométrica a escala 3:2 aplicando el coeficiente de reducción. Su longitud en el dibujo es aproximadamente:",
+  "opciones": {
+   "a": "60,0 mm",
+   "b": "73,5 mm",
+   "c": "49,0 mm",
+   "d": "32,7 mm"
+  },
+  "correcta": "c",
+  "cita": "Tema 48, apdo. 1.6",
+  "explicacion": "40 × 1,5 × 0,816 ≈ 49,0 mm. 60 mm es sin coeficiente (dibujo isométrico); 32,7 mm es 40 × 0,816 sin escala; 73,5 mm resulta de dividir por el coeficiente.",
+  "temas": {
+   "sec-dibujo": 48
+  },
+  "probable": false
+ },
+ {
+  "id": "DX48-N007",
+  "enunciado": "Para construir la escala isométrica gráfica se proyecta, mediante verticales, una recta con las medidas reales a:",
+  "opciones": {
+   "a": "45° sobre otra a 15°",
+   "b": "45° sobre otra a 30°",
+   "c": "60° sobre otra a 30°",
+   "d": "30° sobre otra a 45°"
+  },
+  "correcta": "b",
+  "cita": "Tema 48, apdo. 1.6",
+  "explicacion": "Recta real a 45° y recta isométrica a 30°, con verticales: cos 45° / cos 30° = 0,816. Las otras combinaciones no dan ese cociente.",
+  "temas": {
+   "sec-dibujo": 48
+  },
+  "probable": false
+ },
+ {
+  "id": "DX48-N008",
+  "enunciado": "En la dimétrica normalizada (ISO 5456-3), el eje con coeficiente reducido a la mitad es el que forma con la horizontal unos:",
+  "opciones": {
+   "a": "42°",
+   "b": "90°",
+   "c": "7°",
+   "d": "30°"
+  },
+  "correcta": "a",
+  "cita": "Tema 48, apdo. 1.5",
+  "explicacion": "Proporciones 1 : 1 : ½ con la mitad en el eje de ≈ 42° (41°25'). El de ≈ 7° y el vertical tienen proporción 1; 30° corresponde a la isométrica.",
+  "temas": {
+   "sec-dibujo": 48
+  },
+  "probable": false
+ },
+ {
+  "id": "DX48-N009",
+  "enunciado": "Respecto al óvalo isométrico de cuatro centros, es correcto que:",
+  "opciones": {
+   "a": "sus cuatro centros están sobre la diagonal mayor",
+   "b": "es la proyección exacta de la circunferencia",
+   "c": "sirve para cualquier axonometría ortogonal",
+   "d": "dos de sus centros son los vértices de 120° del rombo"
+  },
+  "correcta": "d",
+  "cita": "Tema 48, apdo. 1.7",
+  "explicacion": "Los arcos mayores tienen centro en los vértices de 120°; los menores, en dos puntos de la diagonal mayor. Solo sirve en el rombo isométrico y es una aproximación, no la elipse exacta.",
+  "temas": {
+   "sec-dibujo": 48
+  },
+  "probable": false
+ },
+ {
+  "id": "DX48-N010",
+  "enunciado": "El método de la 'isometrical perspective' fue presentado en Cambridge y publicado en 1822 por:",
+  "opciones": {
+   "a": "Brook Taylor",
+   "b": "Gaspard Monge",
+   "c": "William Farish",
+   "d": "Karl Pohlke"
+  },
+  "correcta": "c",
+  "cita": "Tema 48, apdo. 1.8",
+  "explicacion": "William Farish (1822). Monge sistematizó la geometría descriptiva (1799); Pohlke enunció el teorema de la axonometría oblicua (1853); Taylor escribió sobre perspectiva lineal (1715).",
+  "temas": {
+   "sec-dibujo": 48
+  },
+  "probable": false
+ },
+ {
+  "id": "DX49-N001",
+  "enunciado": "En axonometría ortogonal, la proyección directa P' y la proyección secundaria P'₁ de un punto están siempre:",
+  "opciones": {
+   "a": "en una paralela al eje O'Z",
+   "b": "en una perpendicular al eje O'Z",
+   "c": "en una paralela al eje O'X",
+   "d": "en una recta que pasa por O'"
+  },
+  "correcta": "a",
+  "cita": "Tema 49, apdo. 2.2",
+  "explicacion": "Están en la paralela a O'Z (proyección de la recta vertical PP₁); su separación es la cota reducida.",
+  "temas": {
+   "sec-dibujo": 49
+  },
+  "probable": false
+ },
+ {
+  "id": "DX49-N002",
+  "enunciado": "La traza horizontal de una recta r, en axonometría con proyección secundaria sobre XOY, se halla:",
+  "opciones": {
+   "a": "cortando r'₁ con el eje O'Z",
+   "b": "trazando por O' una paralela a r",
+   "c": "cortando r' con el eje O'X",
+   "d": "cortando r' con su proyección secundaria r'₁"
+  },
+  "correcta": "d",
+  "cita": "Tema 49, apdo. 2.4",
+  "explicacion": "Un punto de XOY coincide con su proyección horizontal, así que la traza está en r' ∩ r'₁. Las otras construcciones no dan un punto del plano XOY de la recta.",
+  "temas": {
+   "sec-dibujo": 49
+  },
+  "probable": false
+ },
+ {
+  "id": "DX49-N003",
+  "enunciado": "Una recta horizontal (paralela a XOY) cumple en axonometría que:",
+  "opciones": {
+   "a": "r' es paralela a O'Z",
+   "b": "r'₁ es un punto",
+   "c": "r' es paralela a r'₁",
+   "d": "r' es siempre horizontal en el papel"
+  },
+  "correcta": "c",
+  "cita": "Tema 49, apdo. 2.4",
+  "explicacion": "Todos sus puntos tienen la misma cota, por lo que r' y r'₁ son paralelas. r'₁ es un punto en las verticales; r' paralela a O'Z también es propio de las verticales.",
+  "temas": {
+   "sec-dibujo": 49
+  },
+  "probable": false
+ },
+ {
+  "id": "DX49-N004",
+  "enunciado": "La intersección de dos planos dados por sus trazas en axonometría se obtiene:",
+  "opciones": {
+   "a": "uniendo O' con el corte de las trazas horizontales",
+   "b": "uniendo los puntos de corte de sus trazas homónimas",
+   "c": "trazando la perpendicular común a sus trazas",
+   "d": "abatiendo ambos planos sobre el cuadro"
+  },
+  "correcta": "b",
+  "cita": "Tema 49, apdo. 2.7",
+  "explicacion": "Cada par de trazas homónimas da un punto común; dos puntos determinan la intersección. Las demás opciones no son procedimientos generales.",
+  "temas": {
+   "sec-dibujo": 49
+  },
+  "probable": false
+ },
+ {
+  "id": "DX49-N005",
+  "enunciado": "Para hallar la intersección de una recta con un plano en axonometría, el plano auxiliar más cómodo es:",
+  "opciones": {
+   "a": "el proyectante vertical que contiene a la recta",
+   "b": "el plano del cuadro",
+   "c": "un plano paralelo al dado",
+   "d": "el plano bisector"
+  },
+  "correcta": "a",
+  "cita": "Tema 49, apdo. 2.7",
+  "explicacion": "Su traza horizontal es r'₁ y sus otras trazas son verticales, por lo que su intersección con el plano dado es inmediata.",
+  "temas": {
+   "sec-dibujo": 49
+  },
+  "probable": false
+ },
+ {
+  "id": "DX49-N006",
+  "enunciado": "En axonometría ortogonal, el contorno aparente de una esfera es:",
+  "opciones": {
+   "a": "una elipse con el eje mayor vertical",
+   "b": "un óvalo de cuatro centros",
+   "c": "una elipse con el eje mayor horizontal",
+   "d": "una circunferencia"
+  },
+  "correcta": "d",
+  "cita": "Tema 49, apdo. 2.9",
+  "explicacion": "El cilindro proyectante es perpendicular al cuadro y toca a la esfera en un círculo máximo paralelo al cuadro: contorno circular. En la oblicua y en la cónica sí es, en general, una elipse.",
+  "temas": {
+   "sec-dibujo": 49
+  },
+  "probable": false
+ },
+ {
+  "id": "DX49-N007",
+  "enunciado": "Al seccionar un prisma recto apoyado en XOY por un plano α, los lados de la sección y los lados correspondientes de la base se cortan:",
+  "opciones": {
+   "a": "en el infinito siempre",
+   "b": "en el origen O'",
+   "c": "sobre la traza horizontal de α",
+   "d": "sobre el eje O'Z"
+  },
+  "correcta": "c",
+  "cita": "Tema 49, apdo. 2.7",
+  "explicacion": "Base y sección son afines con eje la traza horizontal de α (recta común a ambos planos). Solo se cortan en el infinito si son paralelos a esa traza.",
+  "temas": {
+   "sec-dibujo": 49
+  },
+  "probable": false
+ },
+ {
+  "id": "DX49-N008",
+  "enunciado": "¿Qué método es el más usado para dibujar en isométrica una pieza a partir de sus vistas?",
+  "opciones": {
+   "a": "El de Rytz",
+   "b": "El del prisma envolvente o caja",
+   "c": "El de los puntos de distancia",
+   "d": "El de los puntos métricos"
+  },
+  "correcta": "b",
+  "cita": "Tema 49, apdo. 2.9",
+  "explicacion": "Se dibuja la caja con las medidas máximas y se talla. Puntos métricos y de distancia son métodos de la cónica; Rytz obtiene ejes de una elipse.",
+  "temas": {
+   "sec-dibujo": 49
+  },
+  "probable": false
+ },
+ {
+  "id": "DX49-N009",
+  "enunciado": "En axonometría ortogonal, una recta perpendicular al plano del cuadro se proyecta como:",
+  "opciones": {
+   "a": "un punto",
+   "b": "una recta paralela a O'Z",
+   "c": "una recta en verdadera magnitud",
+   "d": "una recta paralela a la traza horizontal"
+  },
+  "correcta": "a",
+  "cita": "Tema 49, apdo. 2.4",
+  "explicacion": "Su dirección coincide con la de proyección, así que todos sus puntos tienen la misma proyección. Por eso hace falta la proyección secundaria para distinguir los puntos.",
+  "temas": {
+   "sec-dibujo": 49
+  },
+  "probable": false
+ },
+ {
+  "id": "DX49-N010",
+  "enunciado": "Un tetraedro regular puede inscribirse en un cubo:",
+  "opciones": {
+   "a": "uniendo los puntos medios de las aristas",
+   "b": "no puede inscribirse",
+   "c": "uniendo los centros de las caras",
+   "d": "uniendo cuatro vértices alternos del cubo"
+  },
+  "correcta": "d",
+  "cita": "Tema 49, apdo. 2.9",
+  "explicacion": "Cuatro vértices alternos del cubo forman un tetraedro regular (sus aristas son diagonales de caras). Los centros de las caras dan un octaedro; los puntos medios de las aristas, un cuboctaedro.",
+  "temas": {
+   "sec-dibujo": 49
+  },
+  "probable": false
+ },
+ {
+  "id": "DX50-N001",
+  "enunciado": "En la perspectiva caballera se representan en verdadera magnitud:",
+  "opciones": {
+   "a": "ninguna figura",
+   "b": "las figuras paralelas al plano XOZ (frontales)",
+   "c": "las figuras de perfil",
+   "d": "las figuras horizontales"
+  },
+  "correcta": "b",
+  "cita": "Tema 50, apdo. 3.3",
+  "explicacion": "El cuadro es paralelo a XOZ. Las horizontales están en verdadera magnitud en la militar.",
+  "temas": {
+   "sec-dibujo": 50
+  },
+  "probable": false
+ },
+ {
+  "id": "DX50-N002",
+  "enunciado": "El coeficiente de reducción del eje Y en caballera, si los rayos forman un ángulo β con el cuadro, es:",
+  "opciones": {
+   "a": "cot β",
+   "b": "sen β",
+   "c": "cos β",
+   "d": "tan β"
+  },
+  "correcta": "a",
+  "cita": "Tema 50, apdo. 3.3",
+  "explicacion": "Un segmento perpendicular al cuadro de longitud L se proyecta como L·cot β. Con β = 45°, c = 1; con tan β = 2, c = ½.",
+  "temas": {
+   "sec-dibujo": 50
+  },
+  "probable": false
+ },
+ {
+  "id": "DX50-N003",
+  "enunciado": "Respecto a la perspectiva caballera, es correcto que:",
+  "opciones": {
+   "a": "el coeficiente de Y es siempre 0,816",
+   "b": "el eje Y debe formar 30° con la horizontal",
+   "c": "cumple cₓ² + c_y² + c_z² = 2",
+   "d": "el ángulo del eje Y y el coeficiente son independientes"
+  },
+  "correcta": "d",
+  "cita": "Tema 50, apdo. 3.3",
+  "explicacion": "El ángulo depende de la dirección del rayo y el coeficiente de su inclinación. La relación de suma 2 es de la ortogonal; 30° y 0,816 son de la isométrica.",
+  "temas": {
+   "sec-dibujo": 50
+  },
+  "probable": false
+ },
+ {
+  "id": "DX50-N004",
+  "enunciado": "El teorema fundamental de la axonometría oblicua se debe a:",
+  "opciones": {
+   "a": "Monge",
+   "b": "Farish",
+   "c": "Pohlke",
+   "d": "Desargues"
+  },
+  "correcta": "c",
+  "cita": "Tema 50, apdo. 3.2",
+  "explicacion": "Karl Pohlke (1853), demostrado en general por H. A. Schwarz (1864).",
+  "temas": {
+   "sec-dibujo": 50
+  },
+  "probable": false
+ },
+ {
+  "id": "DX50-N005",
+  "enunciado": "En la perspectiva militar:",
+  "opciones": {
+   "a": "los ejes X e Y forman 120°",
+   "b": "la planta está en verdadera magnitud",
+   "c": "no se pueden dibujar alturas",
+   "d": "las caras verticales están en verdadera magnitud"
+  },
+  "correcta": "b",
+  "cita": "Tema 50, apdo. 3.4",
+  "explicacion": "El cuadro es horizontal: la planta no se deforma y X e Y forman 90°; las caras verticales se deforman.",
+  "temas": {
+   "sec-dibujo": 50
+  },
+  "probable": false
+ },
+ {
+  "id": "DX50-N006",
+  "enunciado": "Las medianas del paralelogramo en que se transforma un cuadrado horizontal en caballera son, respecto a la elipse inscrita:",
+  "opciones": {
+   "a": "diámetros conjugados",
+   "b": "sus asíntotas",
+   "c": "sus directrices",
+   "d": "sus ejes"
+  },
+  "correcta": "a",
+  "cita": "Tema 50, apdo. 3.6",
+  "explicacion": "En la oblicua las medianas no son perpendiculares: son diámetros conjugados. Los ejes se obtienen con la construcción de Rytz. Las asíntotas y directrices no tienen relación con este procedimiento.",
+  "temas": {
+   "sec-dibujo": 50
+  },
+  "probable": false
+ },
+ {
+  "id": "DX50-N007",
+  "enunciado": "En la construcción de Rytz, a partir de dos semidiámetros conjugados OP y OQ, el primer paso es:",
+  "opciones": {
+   "a": "abatir el plano de la elipse",
+   "b": "dibujar el óvalo de cuatro centros",
+   "c": "trazar la mediatriz de PQ",
+   "d": "girar OP 90° alrededor de O"
+  },
+  "correcta": "d",
+  "cita": "Tema 50, apdo. 3.6",
+  "explicacion": "Se gira OP 90° para obtener P', se une con Q y se usa la circunferencia de centro el punto medio de P'Q que pasa por O.",
+  "temas": {
+   "sec-dibujo": 50
+  },
+  "probable": false
+ },
+ {
+  "id": "DX50-N008",
+  "enunciado": "Para dibujar con rapidez en caballera una pieza con varios taladros paralelos, conviene situar sus ejes:",
+  "opciones": {
+   "a": "paralelos al eje X",
+   "b": "a 45° con el cuadro",
+   "c": "perpendiculares al cuadro (paralelos a Y)",
+   "d": "paralelos al eje Z"
+  },
+  "correcta": "c",
+  "cita": "Tema 50, apdo. 3.7",
+  "explicacion": "Así las circunferencias quedan en planos frontales y se trazan con compás; en las demás orientaciones serían elipses.",
+  "temas": {
+   "sec-dibujo": 50
+  },
+  "probable": false
+ },
+ {
+  "id": "DX50-N009",
+  "enunciado": "El contorno aparente de una esfera en axonometría oblicua es:",
+  "opciones": {
+   "a": "un óvalo de cuatro centros",
+   "b": "una elipse",
+   "c": "una circunferencia de radio R",
+   "d": "un punto"
+  },
+  "correcta": "b",
+  "cita": "Tema 50, apdo. 3.7",
+  "explicacion": "El cilindro proyectante oblicuo corta al cuadro según una elipse; solo en la ortogonal es una circunferencia.",
+  "temas": {
+   "sec-dibujo": 50
+  },
+  "probable": false
+ },
+ {
+  "id": "DX50-N010",
+  "enunciado": "La perspectiva de 'gabinete' (cabinet) corresponde a una caballera con coeficiente:",
+  "opciones": {
+   "a": "1/2",
+   "b": "2/3",
+   "c": "3/4",
+   "d": "1"
+  },
+  "correcta": "a",
+  "cita": "Tema 50, apdo. 3.3",
+  "explicacion": "Cabinet: c = ½ (rayos a ≈ 63,4°). Con c = 1 es la cavalier; 2/3 y 3/4 son valores escolares habituales sin nombre propio.",
+  "temas": {
+   "sec-dibujo": 50
+  },
+  "probable": false
+ },
+ {
+  "id": "DX51-N001",
+  "enunciado": "La línea que separa en un cuerpo la zona iluminada de la sombra propia se llama:",
+  "opciones": {
+   "a": "traza de sombra",
+   "b": "contorno aparente",
+   "c": "separatriz",
+   "d": "línea de quiebre"
+  },
+  "correcta": "c",
+  "cita": "Tema 51, apdo. 4.2",
+  "explicacion": "Separatriz o línea de sombra propia. El contorno de la sombra arrojada es la sombra de la separatriz; el quiebre es el cambio de plano receptor.",
+  "temas": {
+   "sec-dibujo": 51
+  },
+  "probable": false
+ },
+ {
+  "id": "DX51-N002",
+  "enunciado": "El contorno de la sombra arrojada de un cuerpo es:",
+  "opciones": {
+   "a": "la proyección ortogonal del cuerpo",
+   "b": "la sombra de su separatriz",
+   "c": "independiente de la forma del cuerpo",
+   "d": "su contorno aparente desde el observador"
+  },
+  "correcta": "b",
+  "cita": "Tema 51, apdo. 4.3",
+  "explicacion": "Los rayos tangentes al cuerpo pasan por la separatriz, y sus intersecciones con la superficie receptora forman el contorno de la arrojada.",
+  "temas": {
+   "sec-dibujo": 51
+  },
+  "probable": false
+ },
+ {
+  "id": "DX51-N003",
+  "enunciado": "Con luz paralela, la sombra de un segmento paralelo al plano receptor es:",
+  "opciones": {
+   "a": "un segmento paralelo e igual",
+   "b": "un punto",
+   "c": "un segmento semejante pero mayor",
+   "d": "un segmento convergente con los rayos"
+  },
+  "correcta": "a",
+  "cita": "Tema 51, apdo. 4.3",
+  "explicacion": "Proyección cilíndrica sobre un plano paralelo al segmento: se conserva dirección y longitud. Con foco puntual sería semejante (homotecia).",
+  "temas": {
+   "sec-dibujo": 51
+  },
+  "probable": false
+ },
+ {
+  "id": "DX51-N004",
+  "enunciado": "En el diédrico con luz convencional, la sombra de un punto de cota 70 mm y alejamiento 40 mm cae:",
+  "opciones": {
+   "a": "en el PH, desplazada 70 mm",
+   "b": "en el PV, desplazada 70 mm",
+   "c": "sobre la línea de tierra",
+   "d": "en el PV, desplazada a la derecha y hacia abajo 40 mm"
+  },
+  "correcta": "d",
+  "cita": "Tema 51, apdo. 4.5",
+  "explicacion": "Como la cota es mayor que el alejamiento, el rayo alcanza antes el PV; con proyecciones a 45° la sombra se desplaza una distancia igual al alejamiento.",
+  "temas": {
+   "sec-dibujo": 51
+  },
+  "probable": false
+ },
+ {
+  "id": "DX51-N005",
+  "enunciado": "En perspectiva cónica, con el sol detrás del observador, el punto de fuga de los rayos L está:",
+  "opciones": {
+   "a": "en el punto principal",
+   "b": "por encima de la línea del horizonte",
+   "c": "por debajo de la línea del horizonte",
+   "d": "en el infinito"
+  },
+  "correcta": "c",
+  "cita": "Tema 51, apdo. 4.7",
+  "explicacion": "Con el sol a la espalda, la paralela a los rayos por el ojo desciende hacia el cuadro: L bajo la LH y sombras que se alejan hacia L₁. Con sol de frente, L sobre la LH; con sol lateral, sin fuga.",
+  "temas": {
+   "sec-dibujo": 51
+  },
+  "probable": false
+ },
+ {
+  "id": "DX51-N006",
+  "enunciado": "Las sombras de varios postes verticales sobre el suelo en perspectiva cónica con el sol lateral (rayos paralelos al cuadro) son:",
+  "opciones": {
+   "a": "verticales",
+   "b": "paralelas a la línea de tierra",
+   "c": "convergentes en L₁",
+   "d": "convergentes en el punto principal"
+  },
+  "correcta": "b",
+  "cita": "Tema 51, apdo. 4.7",
+  "explicacion": "Si los rayos son paralelos al cuadro, sus proyecciones horizontales también lo son y se dibujan paralelas a la LT. En los demás casos convergen en L₁.",
+  "temas": {
+   "sec-dibujo": 51
+  },
+  "probable": false
+ },
+ {
+  "id": "DX51-N007",
+  "enunciado": "Con un foco puntual F de pie F₁, la sombra de un poste vertical AA₁ sobre el suelo se encuentra:",
+  "opciones": {
+   "a": "sobre la recta F₁A₁, en su corte con la recta FA",
+   "b": "sobre la recta FA₁",
+   "c": "sobre la paralela a la LT por A₁",
+   "d": "sobre la recta que une A con F₁"
+  },
+  "correcta": "a",
+  "cita": "Tema 51, apdo. 4.7",
+  "explicacion": "La sombra de A está en el plano vertical FF₁AA₁: en la recta del suelo F₁A₁ y en el rayo FA.",
+  "temas": {
+   "sec-dibujo": 51
+  },
+  "probable": false
+ },
+ {
+  "id": "DX51-N008",
+  "enunciado": "La separatriz de una esfera iluminada por luz paralela es:",
+  "opciones": {
+   "a": "un punto",
+   "b": "un círculo menor",
+   "c": "el ecuador horizontal siempre",
+   "d": "el círculo máximo perpendicular a los rayos"
+  },
+  "correcta": "d",
+  "cita": "Tema 51, apdo. 4.4",
+  "explicacion": "Los rayos tangentes paralelos tocan la esfera en el círculo máximo perpendicular a su dirección. Con foco puntual sería un círculo menor.",
+  "temas": {
+   "sec-dibujo": 51
+  },
+  "probable": false
+ },
+ {
+  "id": "DX51-N009",
+  "enunciado": "¿Qué materia del Bachillerato de Castilla y León recoge expresamente 'Sombras propias y proyectadas'?",
+  "opciones": {
+   "a": "Diseño",
+   "b": "Dibujo Técnico I",
+   "c": "Dibujo Artístico I",
+   "d": "Dibujo Técnico II"
+  },
+  "correcta": "c",
+  "cita": "Tema 51, apdo. 4.1",
+  "explicacion": "Decreto 40/2022, Dibujo Artístico I, bloque D. Dibujo Técnico I y II no nombran las sombras; DTAAPD II habla de 'luces y sombras' en cónica.",
+  "temas": {
+   "sec-dibujo": 51
+  },
+  "probable": false
+ },
+ {
+  "id": "DX51-N010",
+  "enunciado": "Leonardo da Vinci llamó 'ombra derivativa' a:",
+  "opciones": {
+   "a": "la sombra propia",
+   "b": "la sombra arrojada",
+   "c": "la penumbra",
+   "d": "la luz reflejada"
+  },
+  "correcta": "b",
+  "cita": "Tema 51, apdo. 4.2",
+  "explicacion": "Ombra primitiva = propia; ombra derivativa = arrojada (derivada del cuerpo).",
+  "temas": {
+   "sec-dibujo": 51
+  },
+  "probable": false
+ },
+ {
+  "id": "DX52-N001",
+  "enunciado": "El punto principal del sistema cónico es:",
+  "opciones": {
+   "a": "el punto de fuga de las rectas a 45°",
+   "b": "el pie del observador en el geometral",
+   "c": "el ojo del observador",
+   "d": "la proyección ortogonal del punto de vista sobre el cuadro"
+  },
+  "correcta": "d",
+  "cita": "Tema 52, apdo. 5.3",
+  "explicacion": "P es la proyección de V sobre el cuadro; el ojo es V; el pie es V₁; las horizontales a 45° fugan en D.",
+  "temas": {
+   "sec-dibujo": 52
+  },
+  "probable": false
+ },
+ {
+  "id": "DX52-N002",
+  "enunciado": "Las rectas horizontales que forman 45° con el cuadro fugan en:",
+  "opciones": {
+   "a": "la línea de tierra",
+   "b": "el infinito",
+   "c": "los puntos de distancia",
+   "d": "el punto principal"
+  },
+  "correcta": "c",
+  "cita": "Tema 52, apdo. 5.6",
+  "explicacion": "PF = d·cot 45° = d: puntos de distancia D y D'. Las perpendiculares fugan en P; las paralelas al cuadro no tienen fuga.",
+  "temas": {
+   "sec-dibujo": 52
+  },
+  "probable": false
+ },
+ {
+  "id": "DX52-N003",
+  "enunciado": "La propiedad que conserva la proyección central es:",
+  "opciones": {
+   "a": "la verdadera magnitud",
+   "b": "la razón doble",
+   "c": "el paralelismo",
+   "d": "la razón simple"
+  },
+  "correcta": "b",
+  "cita": "Tema 52, apdo. 5.4",
+  "explicacion": "La razón doble es invariante proyectivo. El paralelismo solo se conserva en rectas paralelas al cuadro; la razón simple y las magnitudes no se conservan.",
+  "temas": {
+   "sec-dibujo": 52
+  },
+  "probable": false
+ },
+ {
+  "id": "DX52-N004",
+  "enunciado": "La línea de fuga de un plano horizontal es:",
+  "opciones": {
+   "a": "la línea del horizonte",
+   "b": "no tiene",
+   "c": "la línea de tierra",
+   "d": "una vertical por P"
+  },
+  "correcta": "a",
+  "cita": "Tema 52, apdo. 5.7",
+  "explicacion": "El plano paralelo por el ojo es el plano del horizonte, que corta al cuadro en la LH.",
+  "temas": {
+   "sec-dibujo": 52
+  },
+  "probable": false
+ },
+ {
+  "id": "DX52-N005",
+  "enunciado": "Si una recta horizontal forma un ángulo α con el cuadro, la distancia de su punto de fuga al punto principal es:",
+  "opciones": {
+   "a": "d·tan α",
+   "b": "d·sen α",
+   "c": "d/cos α",
+   "d": "d·cot α"
+  },
+  "correcta": "d",
+  "cita": "Tema 52, apdo. 5.6",
+  "explicacion": "La paralela por V forma α con el cuadro: PF = d·cot α. d/sen α es la distancia VF (que se usa para el punto métrico).",
+  "temas": {
+   "sec-dibujo": 52
+  },
+  "probable": false
+ },
+ {
+  "id": "DX52-N006",
+  "enunciado": "El punto métrico M de una dirección horizontal de fuga F se sitúa en la LH de modo que:",
+  "opciones": {
+   "a": "FM = d",
+   "b": "PM = d",
+   "c": "FM = FV",
+   "d": "FM = FP"
+  },
+  "correcta": "c",
+  "cita": "Tema 52, apdo. 5.8",
+  "explicacion": "FM es igual a la distancia real de F al ojo (FV), obtenida con el punto de vista abatido.",
+  "temas": {
+   "sec-dibujo": 52
+  },
+  "probable": false
+ },
+ {
+  "id": "DX52-N007",
+  "enunciado": "En el método del abatimiento del geometral, la homología que relaciona la planta abatida y su perspectiva tiene por eje:",
+  "opciones": {
+   "a": "la vertical por P",
+   "b": "la línea de tierra",
+   "c": "la línea del horizonte",
+   "d": "la recta de puntos de distancia"
+  },
+  "correcta": "b",
+  "cita": "Tema 52, apdo. 5.8",
+  "explicacion": "Eje LT, centro el punto de vista abatido, recta límite LH.",
+  "temas": {
+   "sec-dibujo": 52
+  },
+  "probable": false
+ },
+ {
+  "id": "DX52-N008",
+  "enunciado": "Una recta inclinada contenida en un plano vertical, que sube al alejarse, fuga:",
+  "opciones": {
+   "a": "en la vertical del punto de fuga de su proyección horizontal, por encima de la LH",
+   "b": "por debajo de la LH",
+   "c": "en la LH",
+   "d": "en el punto principal"
+  },
+  "correcta": "a",
+  "cita": "Tema 52, apdo. 5.6",
+  "explicacion": "Su fuga está en la vertical de F₁, a la altura VF₁·tan β por encima de la LH; si baja al alejarse, por debajo.",
+  "temas": {
+   "sec-dibujo": 52
+  },
+  "probable": false
+ },
+ {
+  "id": "DX52-N009",
+  "enunciado": "La obra en la que Alberti codificó la construcción legítima de la perspectiva es:",
+  "opciones": {
+   "a": "Perspectivae libri sex",
+   "b": "Underweysung der Messung",
+   "c": "De prospectiva pingendi",
+   "d": "De pictura"
+  },
+  "correcta": "d",
+  "cita": "Tema 52, apdo. 5.2",
+  "explicacion": "De pictura (1435). De prospectiva pingendi es de Piero della Francesca; Underweysung der Messung, de Durero (1525); Perspectivae libri sex, de Guidobaldo del Monte (1600).",
+  "temas": {
+   "sec-dibujo": 52
+  },
+  "probable": false
+ },
+ {
+  "id": "DX52-N010",
+  "enunciado": "En perspectiva cónica, las alturas se pueden medir en verdadera magnitud:",
+  "opciones": {
+   "a": "en cualquier vertical",
+   "b": "en ningún caso",
+   "c": "solo en el plano del cuadro",
+   "d": "solo sobre la línea del horizonte"
+  },
+  "correcta": "c",
+  "cita": "Tema 52, apdo. 5.8",
+  "explicacion": "Solo los elementos del cuadro están en verdadera magnitud (a la escala del dibujo); para el resto se usa una línea de alturas.",
+  "temas": {
+   "sec-dibujo": 52
+  },
+  "probable": false
+ },
+ {
+  "id": "DX53-N001",
+  "enunciado": "La perspectiva de una circunferencia situada totalmente delante del plano neutro (y no paralela al cuadro) es:",
+  "opciones": {
+   "a": "una elipse",
+   "b": "una parábola",
+   "c": "una hipérbola",
+   "d": "una circunferencia"
+  },
+  "correcta": "a",
+  "cita": "Tema 53, apdo. 6.5",
+  "explicacion": "Elipse. Parábola si es tangente al plano neutro; hipérbola si lo corta; circunferencia si es paralela al cuadro.",
+  "temas": {
+   "sec-dibujo": 53
+  },
+  "probable": false
+ },
+ {
+  "id": "DX53-N002",
+  "enunciado": "En la perspectiva de una circunferencia horizontal, la perspectiva de su centro:",
+  "opciones": {
+   "a": "está sobre la línea del horizonte",
+   "b": "queda más cerca del observador que el centro de la elipse",
+   "c": "coincide con el centro de la elipse",
+   "d": "queda más lejos del observador que el centro de la elipse"
+  },
+  "correcta": "d",
+  "cita": "Tema 53, apdo. 6.5",
+  "explicacion": "La mitad cercana de la circunferencia se ve mayor, por lo que el centro de la elipse queda más cerca del observador que O'.",
+  "temas": {
+   "sec-dibujo": 53
+  },
+  "probable": false
+ },
+ {
+  "id": "DX53-N003",
+  "enunciado": "Para dividir en partes iguales un segmento horizontal que fuga en F, se traza por uno de sus extremos:",
+  "opciones": {
+   "a": "una vertical",
+   "b": "la perpendicular al segmento en perspectiva",
+   "c": "una paralela a la línea de tierra y se aplica Tales con un punto auxiliar de la LH",
+   "d": "una recta hacia el punto principal"
+  },
+  "correcta": "c",
+  "cita": "Tema 53, apdo. 6.2",
+  "explicacion": "Las rectas paralelas al cuadro conservan las medidas; las auxiliares fugan todas en el mismo punto de la LH, por lo que son paralelas en el espacio.",
+  "temas": {
+   "sec-dibujo": 53
+  },
+  "probable": false
+ },
+ {
+  "id": "DX53-N004",
+  "enunciado": "La 'regla del horizonte' afirma que la línea del horizonte:",
+  "opciones": {
+   "a": "pasa siempre por el centro del dibujo",
+   "b": "corta a todas las figuras de pie en el suelo a la altura del ojo",
+   "c": "es la línea de fuga de los planos verticales",
+   "d": "coincide con la línea de tierra"
+  },
+  "correcta": "b",
+  "cita": "Tema 53, apdo. 6.2",
+  "explicacion": "El horizonte está a la altura del ojo: todos los puntos a esa altura sobre el suelo se proyectan en la LH.",
+  "temas": {
+   "sec-dibujo": 53
+  },
+  "probable": false
+ },
+ {
+  "id": "DX53-N005",
+  "enunciado": "La intersección de dos planos en perspectiva cónica se obtiene uniendo:",
+  "opciones": {
+   "a": "el punto común de sus trazas con el punto común de sus líneas de fuga",
+   "b": "sus puntos de fuga",
+   "c": "los puntos de distancia",
+   "d": "el punto principal con el corte de las trazas"
+  },
+  "correcta": "a",
+  "cita": "Tema 53, apdo. 6.3",
+  "explicacion": "Traza común y fuga común determinan la recta intersección.",
+  "temas": {
+   "sec-dibujo": 53
+  },
+  "probable": false
+ },
+ {
+  "id": "DX53-N006",
+  "enunciado": "Las figuras contenidas en planos paralelos al cuadro se ven en perspectiva:",
+  "opciones": {
+   "a": "en verdadera magnitud siempre",
+   "b": "como rectas",
+   "c": "deformadas en elipses",
+   "d": "semejantes a la real y reducidas"
+  },
+  "correcta": "d",
+  "cita": "Tema 53, apdo. 6.4",
+  "explicacion": "Se reducen en la razón d/(d + p); solo están en verdadera magnitud si están en el propio cuadro (p = 0).",
+  "temas": {
+   "sec-dibujo": 53
+  },
+  "probable": false
+ },
+ {
+  "id": "DX53-N007",
+  "enunciado": "En una perspectiva de cuadro inclinado, el punto principal es, respecto al triángulo de los tres puntos de fuga:",
+  "opciones": {
+   "a": "su incentro",
+   "b": "su circuncentro",
+   "c": "su ortocentro",
+   "d": "su baricentro"
+  },
+  "correcta": "c",
+  "cita": "Tema 53, apdo. 6.8",
+  "explicacion": "Es el ortocentro, igual que O' en el triángulo de trazas de la axonometría ortogonal.",
+  "temas": {
+   "sec-dibujo": 53
+  },
+  "probable": false
+ },
+ {
+  "id": "DX53-N008",
+  "enunciado": "El contorno aparente de una esfera en perspectiva cónica es una circunferencia:",
+  "opciones": {
+   "a": "siempre",
+   "b": "solo si el centro de la esfera está en el rayo principal",
+   "c": "nunca",
+   "d": "solo si la esfera toca el cuadro"
+  },
+  "correcta": "b",
+  "cita": "Tema 53, apdo. 6.6",
+  "explicacion": "En general es una elipse alargada hacia fuera de P; solo es circunferencia si el cono tangente es de revolución alrededor del rayo principal.",
+  "temas": {
+   "sec-dibujo": 53
+  },
+  "probable": false
+ },
+ {
+  "id": "DX53-N009",
+  "enunciado": "El reflejo de un punto en una superficie de agua horizontal se sitúa:",
+  "opciones": {
+   "a": "en la vertical del punto, a igual distancia bajo el agua que el punto sobre ella",
+   "b": "en la línea del horizonte",
+   "c": "en la vertical del punto principal",
+   "d": "en el punto de fuga del objeto"
+  },
+  "correcta": "a",
+  "cita": "Tema 53, apdo. 6.7",
+  "explicacion": "Es la simetría respecto al plano del agua; en perspectiva, la distancia se mide desde el pie del punto en el plano del agua.",
+  "temas": {
+   "sec-dibujo": 53
+  },
+  "probable": false
+ },
+ {
+  "id": "DX53-N010",
+  "enunciado": "El techo de la iglesia de San Ignacio de Roma, con quadratura calculada para un punto de vista marcado en el suelo, es obra de:",
+  "opciones": {
+   "a": "Hans Vredeman de Vries",
+   "b": "Piero della Francesca",
+   "c": "Paolo Uccello",
+   "d": "Andrea Pozzo"
+  },
+  "correcta": "d",
+  "cita": "Tema 53, apdo. 6.9",
+  "explicacion": "Andrea Pozzo (1685-1694). Uccello y Piero son del siglo XV; Vredeman de Vries publicó su Perspective en 1604-1605.",
+  "temas": {
+   "sec-dibujo": 53
+  },
+  "probable": false
+ }
+]

@@ -1,0 +1,1587 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Tema 40: fundamentos y finalidades de la geometría descriptiva",
+   "temas": {
+    "sec-dibujo": [
+     40
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy abrimos el bloque de geometría descriptiva con el tema cuarenta: fundamentos y finalidades. Es el tema que da sentido a todos los demás."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué es exactamente la geometría descriptiva? Siempre la he visto como planta y alzado."
+    },
+    {
+     "p": "A",
+     "t": "Es más que eso. Es la ciencia que representa en un plano las formas del espacio de manera que se pueda volver atrás, reconstruir el objeto y resolver con regla y compás problemas de medidas y posiciones. Dos caras: representar y restituir."
+    },
+    {
+     "p": "B",
+     "t": "Restituir es volver del dibujo al objeto, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Y operar: sacar del dibujo distancias, ángulos, verdaderas magnitudes, intersecciones, sombras. Sin cálculo."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Para la introducción histórica, ¿por dónde empiezo?"
+    },
+    {
+     "p": "A",
+     "t": "Por Vitruvio, en el siglo primero antes de Cristo. En su tratado De architectura distingue tres dibujos: ichnographia, que es la planta; orthographia, el alzado; y scaenographia, la perspectiva."
+    },
+    {
+     "p": "B",
+     "t": "Después vendría Monge directamente."
+    },
+    {
+     "p": "A",
+     "t": "No tan deprisa. Entre medias están los canteros medievales, que resolvían las bóvedas a tamaño real en la montea, y el cuaderno de Villard de Honnecourt, hacia mil doscientos treinta. En el Renacimiento, Piero della Francesca y Durero. Durero publica en mil quinientos veinticinco Underweysung der Messung, con los primeros desarrollos de poliedros impresos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y algo español para lucirme?"
+    },
+    {
+     "p": "A",
+     "t": "Los tratados de cantería: el Libro de trazas de cortes de piedras, atribuido a Alonso de Vandelvira, y los Cerramientos y trazas de montea de Ginés Martínez de Aranda. Y en Castilla y León, la cantería de Salamanca, con Rodrigo Gil de Hontañón. El tribunal valora la conexión con el entorno."
+    },
+    {
+     "p": "B",
+     "t": "Ahora sí, Monge."
+    },
+    {
+     "p": "A",
+     "t": "Gaspard Monge. Imparte sus lecciones en mil setecientos noventa y cinco y publica la Géométrie descriptive en mil setecientos noventa y nueve. Convierte la práctica en ciencia. Antes, Desargues, en mil seiscientos treinta y nueve, había introducido los elementos impropios, y después Poncelet, en mil ochocientos veintidós, funda la geometría proyectiva moderna."
+    },
+    {
+     "p": "B",
+     "t": "Pasemos a la proyección. Tengo claro que hay dos tipos: central y paralela."
+    },
+    {
+     "p": "A",
+     "t": "Central o cónica, con el centro a distancia finita y rayos que concurren. Y cilíndrica, con el centro en el infinito y rayos paralelos. La cilíndrica a su vez puede ser ortogonal u oblicua."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué sistema usa cada una?"
+    },
+    {
+     "p": "A",
+     "t": "La central, la perspectiva cónica. La cilíndrica ortogonal, el diédrico, los planos acotados y las axonometrías ortogonales, como la isométrica. La oblicua, la caballera y la militar."
+    },
+    {
+     "p": "B",
+     "t": "Y la proyección conserva los ángulos, ¿no? Por eso medimos en el dibujo."
+    },
+    {
+     "p": "A",
+     "t": "Ahí está la trampa típica. La proyección no conserva los ángulos en general. Un cuadrado inclinado se ve como un rombo o un romboide. Solo se conservan longitudes y ángulos en figuras paralelas al plano de proyección, y el ángulo recto cuando uno de sus lados es paralelo al plano."
+    },
+    {
+     "p": "B",
+     "t": "Entonces, ¿qué se conserva siempre?"
+    },
+    {
+     "p": "A",
+     "t": "La pertenencia, la alineación y la razón doble. En la cilíndrica, además, el paralelismo y la razón simple, por ejemplo el punto medio. En la central, las paralelas concurren en un punto de fuga."
+    },
+    {
+     "p": "B",
+     "t": "Me suena que hay una relación con el tema treinta y siete."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien visto. Entre una figura plana y su proyección cilíndrica hay una afinidad; en la central, una homología. Por eso las secciones de prismas se resuelven por afinidad y las de pirámides por homología. Decirlo en el tema demuestra visión de conjunto."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es eso de la reversibilidad?"
+    },
+    {
+     "p": "A",
+     "t": "Una sola proyección no basta, porque todos los puntos del rayo proyectante caen en el mismo sitio. Cada sistema añade algo para que el dibujo determine un único objeto. El diédrico, una segunda proyección. Los planos acotados, un número: la cota."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo clasifico los sistemas?"
+    },
+    {
+     "p": "A",
+     "t": "Por su finalidad. Sistemas de medida, que son el diédrico y los acotados: permiten operar y medir, pero son menos intuitivos. Y sistemas perspectivos: axonometrías, caballera y cónica, que dan una imagen única y cercana a la visión."
+    },
+    {
+     "p": "B",
+     "t": "Y las finalidades de la descriptiva, ¿cuántas pongo?"
+    },
+    {
+     "p": "A",
+     "t": "Monge habla de dos: representar con exactitud y deducir de esa representación todo lo que se sigue de la forma. Hoy podemos ordenar cinco: representativa, operativa, comunicativa, formativa y creativa. La formativa conecta con la visión espacial que pide el currículo."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué cito del currículo de Castilla y León?"
+    },
+    {
+     "p": "A",
+     "t": "La competencia específica tres de Dibujo Técnico Uno, que habla de desarrollar la visión espacial con la geometría descriptiva. El criterio tres punto uno, seleccionar el sistema adecuado. Y en tercero de la ESO, el criterio siete punto cuatro: relacionar tipos de proyección y sistemas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y una actividad de aula?"
+    },
+    {
+     "p": "A",
+     "t": "El experimento de las sombras: un cubo de alambre con una linterna y con un foco lejano. Con la linterna las aristas paralelas dejan de serlo: proyección central. Con el foco lejano siguen paralelas: casi cilíndrica. El alumnado descubre los invariantes por sí mismo."
+    },
+    {
+     "p": "B",
+     "t": "Me encanta. ¿Normas?"
+    },
+    {
+     "p": "A",
+     "t": "La UNE-EN ISO cinco mil cuatrocientos cincuenta y seis, sobre métodos de proyección, y la ciento veintiocho, sobre principios de representación. Y recuerda: el currículo usa el sistema europeo, primer diedro."
+    },
+    {
+     "p": "B",
+     "t": "Una duda: ¿cuándo me conviene cada sistema en un examen de taller?"
+    },
+    {
+     "p": "A",
+     "t": "Para fabricar una pieza, diédrico con vistas normalizadas, porque permite acotar. Para terrenos y cubiertas, planos acotados. Para un catálogo o un montaje, isométrica o caballera. Y para arquitectura e ilustración, la cónica. Ese cuadro de criterios de selección conecta directamente con el criterio tres punto uno."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el ordenador no ha matado la descriptiva?"
+    },
+    {
+     "p": "A",
+     "t": "Al contrario. Desde Sketchpad, de Ivan Sutherland, en mil novecientos sesenta y tres, el CAD automatiza las proyecciones, pero quien no entiende la descriptiva no sabe qué le pide al programa ni comprueba si el resultado es correcto."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: la descriptiva representa y restituye, y lo que busca siempre es poner las figuras paralelas o perpendiculares a un plano de proyección. Dos: la proyección no conserva ángulos ni longitudes salvo en figuras paralelas al plano; la cilíndrica conserva el paralelismo y la central no. Tres: fechas seguras, Vitruvio siglo primero antes de Cristo, Durero mil quinientos veinticinco y Monge mil setecientos noventa y nueve."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Tema 41: sistema diédrico. Punto, recta, plano e intersecciones",
+   "temas": {
+    "sec-dibujo": [
+     41
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema cuarenta y uno, Marcos: el sistema diédrico, punto, recta y plano, e intersecciones. Aquí el tribunal mira mucho el vocabulario."
+    },
+    {
+     "p": "B",
+     "t": "Pues empiezo: dos planos, el horizontal y el vertical, y la línea de tierra donde se cortan."
+    },
+    {
+     "p": "A",
+     "t": "Bien. Y al abatir el plano horizontal sobre el vertical, la parte de delante del horizontal queda por debajo de la línea de tierra. Por eso la planta está debajo del alzado en el primer diedro."
+    },
+    {
+     "p": "B",
+     "t": "Cota es la distancia al plano vertical y alejamiento al horizontal."
+    },
+    {
+     "p": "A",
+     "t": "Al revés. Cota es la altura, la distancia al plano horizontal. Alejamiento es la distancia al plano vertical. Piensa en la palabra: alejamiento, lo que se aleja de la pared."
+    },
+    {
+     "p": "B",
+     "t": "Vale, error de principiante. ¿Cómo leo las coordenadas de los exámenes?"
+    },
+    {
+     "p": "A",
+     "t": "A, paréntesis, menos cuarenta, cincuenta y cinco, cuarenta y cinco. Abscisa menos cuarenta, alejamiento cincuenta y cinco, cota cuarenta y cinco, en milímetros. Así aparecían en el octaedro de dos mil veintiséis, según el resumen de los tribunales."
+    },
+    {
+     "p": "B",
+     "t": "Los bisectores siempre los confundo."
+    },
+    {
+     "p": "A",
+     "t": "Truco: en el primer bisector, cota igual a alejamiento, las proyecciones son simétricas respecto a la línea de tierra. En el segundo bisector las proyecciones coinciden. Coinciden, segundo. Esa es una trampa clásica."
+    },
+    {
+     "p": "B",
+     "t": "Pasamos a la recta. Sus trazas son los puntos donde corta a los planos."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. La traza horizontal, H, tiene cota cero. Se prolonga la proyección vertical hasta la línea de tierra y, por la línea de referencia, se baja hasta la proyección horizontal. La vertical, igual, cambiando los papeles."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué parte de la recta se ve?"
+    },
+    {
+     "p": "A",
+     "t": "La que está en el primer diedro. Al cruzar una traza, la recta cambia de diedro y se dibuja a trazos."
+    },
+    {
+     "p": "B",
+     "t": "Posiciones de la recta: horizontal, frontal, vertical, de punta, de perfil..."
+    },
+    {
+     "p": "A",
+     "t": "Y paralela a la línea de tierra, la que corta a la línea de tierra y las de los bisectores. Recuerda: la horizontal y la frontal tienen una proyección en verdadera magnitud. La de perfil es la excepción a la regla de pertenencia."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué?"
+    },
+    {
+     "p": "A",
+     "t": "Porque sus dos proyecciones están en la misma línea de referencia. Un punto cuyas proyecciones caigan sobre ellas puede no pertenecer a la recta. Hay que comprobarlo en la tercera proyección."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo sé si dos rectas se cortan?"
+    },
+    {
+     "p": "A",
+     "t": "Si los puntos de corte de sus proyecciones están en la misma línea de referencia, se cortan. Si no, se cruzan. Si las proyecciones son paralelas, son paralelas, salvo otra vez las de perfil."
+    },
+    {
+     "p": "B",
+     "t": "El plano. Se representa por sus trazas."
+    },
+    {
+     "p": "A",
+     "t": "Sí. Y tienes que dominar los planos particulares: horizontal, frontal, proyectante horizontal, de canto, de perfil, paralelo a la línea de tierra, el que pasa por la línea de tierra y el oblicuo. El de canto, por ejemplo, tiene la traza vertical oblicua y la horizontal perpendicular a la línea de tierra."
+    },
+    {
+     "p": "B",
+     "t": "Y las rectas notables del plano."
+    },
+    {
+     "p": "A",
+     "t": "Horizontales: proyección vertical paralela a la línea de tierra y horizontal paralela a la traza horizontal del plano. Frontales, al revés. Y la recta de máxima pendiente, cuya proyección horizontal es perpendicular a la traza horizontal. Con ella se mide el ángulo del plano con el horizontal."
+    },
+    {
+     "p": "B",
+     "t": "Una recta está en un plano si sus trazas están en las trazas del plano."
+    },
+    {
+     "p": "A",
+     "t": "Correcto. Y un punto está en un plano si está en una recta del plano: normalmente se usa una horizontal."
+    },
+    {
+     "p": "B",
+     "t": "Lo más importante: intersecciones. Intersección de dos planos: unir los cortes de las trazas."
+    },
+    {
+     "p": "A",
+     "t": "El corte de las trazas horizontales da un punto, el de las verticales otro, y se unen. Si las trazas no se cortan en el papel, planos auxiliares horizontales o frontales."
+    },
+    {
+     "p": "B",
+     "t": "Y recta con plano: corto la proyección vertical de la recta con la traza vertical del plano, y ya está."
+    },
+    {
+     "p": "A",
+     "t": "No, y esa es la trampa más típica. Eso te da un punto del plano vertical, no el punto de corte con el plano. El método tiene tres pasos: por la recta, un plano auxiliar proyectante; intersección de ese plano con el dado; y donde esa recta corta a la recta inicial está el punto."
+    },
+    {
+     "p": "B",
+     "t": "Tres pasos. Apuntado. ¿Y de tres planos?"
+    },
+    {
+     "p": "A",
+     "t": "Dos rectas intersección y su punto común."
+    },
+    {
+     "p": "B",
+     "t": "¿Aplicaciones para la introducción?"
+    },
+    {
+     "p": "A",
+     "t": "Las vistas normalizadas del plano de taller son proyecciones diédricas. Las cubiertas son planos que se cortan. Y en arte, las Cajas metafísicas de Oteiza son esculturas de planos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en el aula?"
+    },
+    {
+     "p": "A",
+     "t": "El rincón del aula como diedro: suelo y pared. Con varillas y cartulinas se materializan puntos, rectas y planos, se proyecta con plomada y se abate el suelo. Después, comprobación en GeoGebra tres D."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la tercera proyección cuándo la necesito?"
+    },
+    {
+     "p": "A",
+     "t": "Siempre que haya rectas o planos de perfil, o planos paralelos a la línea de tierra. Se añade un plano de perfil, perpendicular a la línea de tierra, y se llevan los alejamientos en horizontal a la altura de la cota."
+    },
+    {
+     "p": "B",
+     "t": "Otra cosa: sistema europeo y americano."
+    },
+    {
+     "p": "A",
+     "t": "En el europeo, primer diedro, el objeto está entre el observador y el plano, y la planta queda debajo del alzado. En el americano, tercer diedro, al revés. El currículo de Castilla y León y las normas UNE usan el europeo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si las trazas de dos planos no se cortan en el papel?"
+    },
+    {
+     "p": "A",
+     "t": "Planos auxiliares horizontales o frontales. Cada uno corta a los dos planos en dos rectas, y su punto común es de la intersección. Con dos planos auxiliares tienes dos puntos y la recta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la visibilidad de una recta que atraviesa un triángulo opaco?"
+    },
+    {
+     "p": "A",
+     "t": "Comparas cotas para la planta y alejamientos para el alzado en los puntos donde las proyecciones se cruzan. Lo que queda detrás o debajo, a trazos."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: cota es altura sobre el plano horizontal y alejamiento distancia al vertical; en el segundo bisector las proyecciones coinciden. Dos: recta en plano, trazas sobre trazas; punto en plano, a través de una horizontal. Tres: intersección de recta y plano, siempre con plano auxiliar, en tres pasos."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "Tema 42: paralelismo, perpendicularidad, ángulos y distancias",
+   "temas": {
+    "sec-dibujo": [
+     42
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema cuarenta y dos: paralelismo y perpendicularidad, ángulos y distancias. Una idea vertebral: toda distancia es la verdadera magnitud de un segmento perpendicular, y todo ángulo es la verdadera magnitud de un ángulo plano."
+    },
+    {
+     "p": "B",
+     "t": "Me gusta. Empiezo por el paralelismo: dos rectas paralelas tienen las proyecciones paralelas."
+    },
+    {
+     "p": "A",
+     "t": "Sí, porque la proyección cilíndrica conserva el paralelismo. Y el recíproco vale, salvo para rectas de perfil."
+    },
+    {
+     "p": "B",
+     "t": "¿Y una recta paralela a un plano?"
+    },
+    {
+     "p": "A",
+     "t": "Es paralela si es paralela a alguna recta del plano. Por un punto exterior hay infinitas; se elige, por ejemplo, una horizontal del plano y se traza su paralela."
+    },
+    {
+     "p": "B",
+     "t": "Planos paralelos, trazas paralelas."
+    },
+    {
+     "p": "A",
+     "t": "Correcto, salvo los planos paralelos a la línea de tierra, que siempre tienen las trazas paralelas: ahí hay que mirar el perfil."
+    },
+    {
+     "p": "B",
+     "t": "Perpendicularidad. Aquí me lío."
+    },
+    {
+     "p": "A",
+     "t": "Todo sale del teorema de la proyección del ángulo recto: un ángulo recto se proyecta recto si uno de sus lados es paralelo al plano de proyección. De ahí el teorema fundamental: si una recta es perpendicular a un plano, sus proyecciones son perpendiculares a las trazas del plano."
+    },
+    {
+     "p": "B",
+     "t": "Entonces, si dos rectas son perpendiculares, sus proyecciones también."
+    },
+    {
+     "p": "A",
+     "t": "Error típico. Dos rectas perpendiculares, en general, no tienen proyecciones perpendiculares. Solo si una de ellas es horizontal o frontal. La regla de las proyecciones perpendiculares es para recta y plano."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y dos planos perpendiculares?"
+    },
+    {
+     "p": "A",
+     "t": "Uno contiene una recta perpendicular al otro. Para trazar un plano que contiene a una recta y es perpendicular a otro plano, por un punto de la recta se traza la perpendicular al plano, y las dos rectas definen el plano buscado."
+    },
+    {
+     "p": "B",
+     "t": "Verdadera magnitud de un segmento. El método del triángulo."
+    },
+    {
+     "p": "A",
+     "t": "Catetos: la proyección horizontal del segmento y la diferencia de cotas. La hipotenusa es la verdadera magnitud y el ángulo con la proyección es el ángulo con el plano horizontal. Con la proyección vertical y la diferencia de alejamientos obtienes el ángulo con el vertical."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuál es el esquema de las distancias?"
+    },
+    {
+     "p": "A",
+     "t": "Siempre tres pasos: trazar la perpendicular, hallar su pie con una intersección y medir la verdadera magnitud. Punto-plano: perpendicular por el punto, intersección con el plano, verdadera magnitud. Punto-recta: plano perpendicular a la recta por el punto, intersección, verdadera magnitud."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la mínima distancia entre rectas que se cruzan? Eso salió en la oposición."
+    },
+    {
+     "p": "A",
+     "t": "En dos mil veinticuatro, el tetraedro se definía por la mínima distancia entre aristas opuestas, según el resumen de los tribunales. Método más limpio: cambios de plano hasta poner una recta de punta. Entonces la distancia se ve en verdadera magnitud como la perpendicular desde ese punto a la otra recta."
+    },
+    {
+     "p": "B",
+     "t": "Ángulos. La suma de los ángulos de una recta con los dos planos es mayor que noventa."
+    },
+    {
+     "p": "A",
+     "t": "Al revés. Para la recta, la suma es menor o igual que noventa grados; igual en la recta de perfil. Para el plano, entre noventa y ciento ochenta. Piensa en el plano de perfil: forma noventa con cada uno, suma ciento ochenta."
+    },
+    {
+     "p": "B",
+     "t": "¿Ángulo de dos rectas que se cortan?"
+    },
+    {
+     "p": "A",
+     "t": "Se abate el plano que forman y se mide. Si se cruzan, por un punto de una se traza la paralela a la otra."
+    },
+    {
+     "p": "B",
+     "t": "¿Y de recta con plano?"
+    },
+    {
+     "p": "A",
+     "t": "Truco elegante: por un punto de la recta, la perpendicular al plano. Mides el ángulo entre la recta y esa perpendicular, y el buscado es su complementario, noventa menos ese ángulo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el diedro de dos planos?"
+    },
+    {
+     "p": "A",
+     "t": "Cortar con un plano perpendicular a la arista y abatir; o, con cambios de plano, poner la arista de punta: los planos se ven como rectas y su ángulo es el diedro."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué lugares geométricos del espacio pongo?"
+    },
+    {
+     "p": "A",
+     "t": "Plano mediador de un segmento, planos bisectores de un diedro, cilindro de revolución, esfera y cono de revolución. Cortándolos se resuelven problemas como un punto de una recta que equidiste de otros dos."
+    },
+    {
+     "p": "B",
+     "t": "¿Actividad?"
+    },
+    {
+     "p": "A",
+     "t": "La rampa accesible: medir un desnivel real del centro, dibujar el plano de la rampa, hallar su ángulo con la recta de máxima pendiente y compararlo con la normativa vigente de accesibilidad, que se consulta en clase."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se traza un plano perpendicular a una recta por un punto?"
+    },
+    {
+     "p": "A",
+     "t": "Por el punto, una horizontal del plano buscado: su proyección vertical paralela a la línea de tierra y la horizontal perpendicular a la proyección horizontal de la recta. Su traza vertical es un punto de la traza vertical del plano, que se dibuja perpendicular a la proyección vertical de la recta. Y desde la línea de tierra, la traza horizontal, perpendicular a la proyección horizontal."
+    },
+    {
+     "p": "B",
+     "t": "¿Y un plano por un punto paralelo a otro plano?"
+    },
+    {
+     "p": "A",
+     "t": "Lo mismo, pero con trazas paralelas: una horizontal por el punto, paralela a la traza horizontal del plano dado; su traza vertical da un punto de la nueva traza vertical, paralela a la del plano dado."
+    },
+    {
+     "p": "B",
+     "t": "Para la distancia entre rectas paralelas, ¿cómo hago?"
+    },
+    {
+     "p": "A",
+     "t": "Un plano perpendicular a las dos, que las corta en dos puntos; la verdadera magnitud del segmento es la distancia. O más fácil, la distancia de un punto de una a la otra."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo se construye un plano que forma ángulos dados con los dos planos de proyección?"
+    },
+    {
+     "p": "A",
+     "t": "Con una esfera y dos conos circunscritos: uno de eje vertical con el ángulo respecto al horizontal y otro de eje de punta con el ángulo respecto al vertical. El plano tangente a los dos conos es la solución. Pero solo existe si la suma de los ángulos está entre noventa y ciento ochenta."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: recta perpendicular a plano, proyecciones perpendiculares a las trazas; dos rectas perpendiculares, en general no. Dos: toda distancia es perpendicular, pie y verdadera magnitud; la mínima distancia entre rectas que se cruzan, poniendo una de punta. Tres: recta, suma de ángulos menor o igual que noventa; plano, entre noventa y ciento ochenta."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "titulo": "Tema 43: giros, abatimientos y cambios de plano",
+   "temas": {
+    "sec-dibujo": [
+     43
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema cuarenta y tres, Marcos: los métodos. Giros, abatimientos y cambios de plano para obtener verdaderas magnitudes."
+    },
+    {
+     "p": "B",
+     "t": "Tres métodos distintos para lo mismo."
+    },
+    {
+     "p": "A",
+     "t": "Exacto, y esa es la clave: los tres buscan poner la figura paralela a un plano de proyección, para verla en verdadera magnitud, o perpendicular, para verla de punta o de canto."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué se mueve en cada uno?"
+    },
+    {
+     "p": "A",
+     "t": "En el giro se mueve la figura. En el cambio de plano se mueve el plano de proyección. Y en el abatimiento se lleva el plano de la figura a coincidir con un plano de proyección."
+    },
+    {
+     "p": "B",
+     "t": "Empecemos por el giro."
+    },
+    {
+     "p": "A",
+     "t": "Un giro queda definido por eje, sentido y ángulo. En diédrico usamos ejes verticales o de punta. Con eje vertical, el punto describe en planta una circunferencia centrada en el eje y en alzado se mueve paralelo a la línea de tierra, porque la cota no cambia."
+    },
+    {
+     "p": "B",
+     "t": "Para girar una recta, giro dos puntos."
+    },
+    {
+     "p": "A",
+     "t": "Sí, y si el eje corta a la recta, ese punto queda fijo y basta con otro. Aplicación clásica: girar una recta oblicua hasta hacerla frontal; su alzado girado está en verdadera magnitud y da el ángulo con el plano horizontal."
+    },
+    {
+     "p": "B",
+     "t": "¿Y un plano? Giro la traza horizontal y la vertical la traslado paralela."
+    },
+    {
+     "p": "A",
+     "t": "Esa es la trampa típica. La traza vertical cambia de dirección. Hay que girar la traza horizontal, que se mantiene tangente a una circunferencia centrada en el eje, y además girar un punto conocido del plano para redibujar la vertical."
+    },
+    {
+     "p": "B",
+     "t": "Abatimientos. Girar el plano alrededor de la charnela."
+    },
+    {
+     "p": "A",
+     "t": "Eso. La charnela suele ser una traza. Y entre la proyección de la figura y su abatimiento hay una afinidad ortogonal: eje, la charnela; dirección, perpendicular a ella. Con un punto abatido, los demás salen por afinidad."
+    },
+    {
+     "p": "B",
+     "t": "Para abatir un punto llevo su cota sobre la perpendicular a la charnela."
+    },
+    {
+     "p": "A",
+     "t": "No. El radio de giro es la hipotenusa del triángulo cuyos catetos son la distancia de la proyección horizontal a la charnela y la cota. Siempre es mayor que la cota. Es la trampa más repetida."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el desabatimiento?"
+    },
+    {
+     "p": "A",
+     "t": "El camino inverso: construir la figura en verdadera magnitud en el abatimiento, por ejemplo un pentágono de centro dado, y devolverla al plano por afinidad. Es muy frecuente en los prácticos: poliedros apoyados en planos oblicuos."
+    },
+    {
+     "p": "B",
+     "t": "Cambios de plano."
+    },
+    {
+     "p": "A",
+     "t": "Se sustituye un plano de proyección por otro perpendicular al que se conserva, con una nueva línea de tierra. En un cambio de plano vertical se conservan la proyección horizontal y la cota. En uno horizontal, la proyección vertical y el alejamiento."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo pongo una recta oblicua de punta?"
+    },
+    {
+     "p": "A",
+     "t": "Dos cambios. Primero a frontal, con la nueva línea de tierra paralela a la proyección horizontal. Después a de punta, con la segunda línea de tierra perpendicular a la nueva proyección vertical."
+    },
+    {
+     "p": "B",
+     "t": "¿Y un plano oblicuo a de canto?"
+    },
+    {
+     "p": "A",
+     "t": "Nueva línea de tierra perpendicular a la traza horizontal. Y un segundo cambio, paralelo a la nueva traza, lo pone horizontal o frontal y la figura queda en verdadera magnitud."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo elijo el método?"
+    },
+    {
+     "p": "A",
+     "t": "Segmento aislado: triángulo o giro. Figura plana en plano oblicuo: abatimiento. Sólidos apoyados en planos oblicuos o problemas con rectas de punta: cambios de plano. El criterio tres punto dos de Dibujo Técnico Dos pide reflexionar sobre los métodos: haz una tabla comparativa en el tema."
+    },
+    {
+     "p": "B",
+     "t": "¿Aplicaciones con historia?"
+    },
+    {
+     "p": "A",
+     "t": "Las plantillas de los canteros, de Vandelvira y Martínez de Aranda, son abatimientos de las caras de las dovelas. Y en CAD, las vistas auxiliares son cambios de plano."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la situación de aprendizaje?"
+    },
+    {
+     "p": "A",
+     "t": "Una lámpara de papel con caras triangulares no regulares. Cada miembro del grupo obtiene la verdadera magnitud de una cara por un método distinto, se comparan, y la lámpara solo encaja si están bien."
+    },
+    {
+     "p": "B",
+     "t": "¿El abatimiento de la traza vertical cómo se hace?"
+    },
+    {
+     "p": "A",
+     "t": "El punto donde la traza vertical corta a la línea de tierra está en la charnela y no se mueve. Tomas otro punto de la traza vertical; su abatido está en la perpendicular a la charnela por su proyección horizontal, y a la misma distancia del punto fijo que en el espacio. Así se dibuja la traza vertical abatida."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el plano es de canto?"
+    },
+    {
+     "p": "A",
+     "t": "Facilísimo: con centro en el punto donde la traza vertical corta a la línea de tierra, llevas cada punto con un arco desde el alzado hasta la línea de tierra y bajas la perpendicular hasta la línea de referencia de su planta. No hace falta triángulo."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué figura uso para demostrar que domino los tres métodos?"
+    },
+    {
+     "p": "A",
+     "t": "Un caso integrador: la verdadera magnitud de un triángulo resuelta por abatimiento, por dos cambios de plano y por dos giros, comprobando que sale la misma figura. Y una tabla: qué se mueve, qué se conserva y cuándo conviene cada método."
+    },
+    {
+     "p": "B",
+     "t": "¿Algún error típico más en los cambios de plano?"
+    },
+    {
+     "p": "A",
+     "t": "Medir la cota desde la línea de tierra antigua en vez de desde la nueva. En un cambio vertical, la nueva proyección vertical está a una distancia de la nueva línea de tierra igual a la cota de siempre."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo hallo el ángulo diedro con cambios de plano?"
+    },
+    {
+     "p": "A",
+     "t": "Pones la arista de los dos planos de punta. Entonces los dos planos se ven como rectas, de canto, y el ángulo que forman es el diedro en verdadera magnitud."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: giro mueve la figura, cambio de plano mueve el plano, abatimiento lleva el plano al de proyección; todos buscan paralelismo o perpendicularidad. Dos: el radio de abatimiento es la hipotenusa, no la cota, y proyección y abatimiento son afines. Tres: cambio vertical conserva la cota; cambio horizontal, el alejamiento."
+    }
+   ]
+  },
+  {
+   "id": "ep5",
+   "titulo": "Tema 44: superficies radiadas, secciones, desarrollos y transformada",
+   "temas": {
+    "sec-dibujo": [
+     44
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, tema cuarenta y cuatro: superficies radiadas, secciones por planos, desarrollos y transformada. Es el tema del calderero y de la diseñadora de envases."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es una superficie radiada?"
+    },
+    {
+     "p": "A",
+     "t": "Una superficie engendrada por una recta que pasa siempre por un punto fijo, el vértice, y se apoya en una línea, la directriz. Si el vértice es un punto normal, propio, tienes el cono o la pirámide. Si está en el infinito, todas las generatrices son paralelas y tienes el cilindro o el prisma."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que el cilindro es un cono con el vértice en el infinito."
+    },
+    {
+     "p": "A",
+     "t": "Exacto, la idea viene de Desargues. Y por eso cono y cilindro se tratan igual. Lo que en el cilindro haces por afinidad, en el cono lo haces por homología."
+    },
+    {
+     "p": "B",
+     "t": "¿Todas las superficies regladas son desarrollables? El hiperboloide de Gaudí está hecho de rectas."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado, esa es una trampa. Reglada no es lo mismo que desarrollable. El hiperboloide de una hoja y el paraboloide hiperbólico son regladas alabeadas: sus generatrices próximas se cruzan y no se pueden extender en un plano. Las radiadas sí son desarrollables, porque dos generatrices próximas pasan por el vértice y están en un plano."
+    },
+    {
+     "p": "B",
+     "t": "Entendido. Un cilindro recto, si lo inclino, se vuelve oblicuo."
+    },
+    {
+     "p": "A",
+     "t": "No. Recto u oblicuo es una propiedad de la superficie, no de su posición. Un cilindro de revolución inclinado sigue siendo recto."
+    },
+    {
+     "p": "B",
+     "t": "Vamos a las secciones. ¿Cómo corto un cono por un plano?"
+    },
+    {
+     "p": "A",
+     "t": "El método general es cortar varias generatrices con el plano. Si el plano es de canto, es inmediato: la sección se ve en alzado sobre la traza vertical y refieres los puntos a la planta. Si es oblicuo, un cambio de plano lo pone de canto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la homología?"
+    },
+    {
+     "p": "A",
+     "t": "La base y la proyección de la sección son homológicas: el centro es la proyección del vértice y el eje es la traza horizontal del plano secante. Con un par de puntos homólogos sacas todos. En el cilindro es una afinidad, con la dirección de las generatrices."
+    },
+    {
+     "p": "B",
+     "t": "Las cónicas. Si el plano es paralelo a una generatriz, sale una hipérbola."
+    },
+    {
+     "p": "A",
+     "t": "Parábola. Paralelo a una generatriz, parábola. Paralelo a dos generatrices, hipérbola. Si corta a todas, elipse. Y perpendicular al eje, circunferencia. Y los focos se demuestran con las esferas de Dandelin, de mil ochocientos veintidós."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué puntos no se me pueden olvidar en la sección del cono por un plano de canto?"
+    },
+    {
+     "p": "A",
+     "t": "Los de las generatrices de contorno, que dan el eje mayor, y el punto medio del segmento, que da el eje menor. Ese no se puede referir con una generatriz: se usa el paralelo que pasa por él."
+    },
+    {
+     "p": "B",
+     "t": "Y para la verdadera magnitud, abatimiento."
+    },
+    {
+     "p": "A",
+     "t": "Sí. Un ejemplo para comprobar: un cilindro de radio treinta cortado por un plano que forma treinta grados con las generatrices da una elipse de semiejes treinta y sesenta. Semieje mayor, radio partido por el seno del ángulo."
+    },
+    {
+     "p": "B",
+     "t": "Desarrollos. El cono recto se desarrolla en un sector circular."
+    },
+    {
+     "p": "A",
+     "t": "De radio la generatriz y ángulo trescientos sesenta por el radio de la base partido por la generatriz. Radio veinte y generatriz sesenta, ciento veinte grados. El cilindro recto, un rectángulo de dos pi erre por la altura."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los oblicuos?"
+    },
+    {
+     "p": "A",
+     "t": "El cono oblicuo, por triangulación: verdadera magnitud de cada generatriz con giros y triángulos sucesivos. El cilindro oblicuo, por la sección recta, que en el desarrollo es un segmento rectilíneo, con las generatrices perpendiculares."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la transformada?"
+    },
+    {
+     "p": "A",
+     "t": "Es la curva en que se convierte la sección al desarrollar la superficie: la línea por la que se corta la chapa. En el cilindro recto cortado en bisel, la transformada es una sinusoide, con los puntos de inflexión en las generatrices de los extremos del eje menor."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en el cono, cómo mido cada punto?"
+    },
+    {
+     "p": "A",
+     "t": "Las generatrices del cono no están en verdadera magnitud en el alzado, salvo las de contorno. Llevas cada punto horizontalmente hasta la generatriz de contorno y mides allí la distancia al vértice. Es como girarla."
+    },
+    {
+     "p": "B",
+     "t": "¿Alguna propiedad bonita para el tema?"
+    },
+    {
+     "p": "A",
+     "t": "La hélice. La línea más corta sobre un cilindro se desarrolla como una recta, y la hélice de una escalera de caracol es la diagonal del rectángulo de dos pi erre por el paso."
+    },
+    {
+     "p": "B",
+     "t": "¿Arte?"
+    },
+    {
+     "p": "A",
+     "t": "Cézanne, en su carta de mil novecientos cuatro a Émile Bernard: tratar la naturaleza por el cilindro, la esfera y el cono. Léger y su tubismo. Y Josef Albers con el plegado de papel en la Bauhaus."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en el aula?"
+    },
+    {
+     "p": "A",
+     "t": "Una lámpara de pantalla cónica o cilíndrica cortada en bisel. Sección, verdadera magnitud, desarrollo, transformada y prototipo en cartulina. Si encaja, está bien."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el plano tangente a un cono?"
+    },
+    {
+     "p": "A",
+     "t": "Contiene una generatriz y es tangente a lo largo de toda ella; en el cono pasa siempre por el vértice. Su traza horizontal es tangente a la base en el pie de la generatriz."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo se traza la tangente en un punto de la transformada?"
+    },
+    {
+     "p": "A",
+     "t": "Como el desarrollo conserva longitudes y ángulos, el triángulo formado por la tangente a la sección, la generatriz y la tangente a la base se desarrolla en verdadera magnitud. Hallas dónde la tangente a la sección corta al plano de la base y llevas esa distancia sobre la tangente a la base desarrollada."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: radiada es recta por un vértice, propio o impropio, y siempre desarrollable; reglada no implica desarrollable. Dos: secciones del cilindro por afinidad y del cono por homología; parábola si el plano es paralelo a una generatriz. Tres: cono recto, sector de trescientos sesenta por erre partido por ge; la sección oblicua del cilindro se transforma en sinusoide."
+    }
+   ]
+  },
+  {
+   "id": "ep6",
+   "titulo": "Tema 45: los poliedros en los sistemas de representación",
+   "temas": {
+    "sec-dibujo": [
+     45
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema cuarenta y cinco: los poliedros en los sistemas de representación. Ojo, Marcos, porque es el ejercicio práctico más repetido: tetraedro en dos mil veinticuatro, octaedro y hexaedro en dos mil veintiséis, según el resumen de los tribunales."
+    },
+    {
+     "p": "B",
+     "t": "Entonces hay que saberlo de verdad. ¿Por dónde empiezo?"
+    },
+    {
+     "p": "A",
+     "t": "Por la definición: cuerpo limitado por polígonos planos, de modo que cada lado pertenece a dos caras. Elementos: caras, aristas, vértices, ángulos diedros y ángulos poliedros."
+    },
+    {
+     "p": "B",
+     "t": "Y el teorema de Euler: caras más aristas igual a vértices más dos."
+    },
+    {
+     "p": "A",
+     "t": "Casi. Caras más vértices igual a aristas más dos. Compruébalo con el cubo: seis caras más ocho vértices son catorce; doce aristas más dos, catorce. Euler lo publicó en mil setecientos cincuenta y ocho."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué solo hay cinco regulares?"
+    },
+    {
+     "p": "A",
+     "t": "En cada vértice concurren al menos tres caras y la suma de sus ángulos tiene que ser menor que trescientos sesenta. Con triángulos caben tres, cuatro o cinco: tetraedro, octaedro, icosaedro. Con cuadrados, tres: cubo. Con pentágonos, tres: dodecaedro. Con hexágonos ya suman trescientos sesenta y se aplanan."
+    },
+    {
+     "p": "B",
+     "t": "Platón, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Platón los asocia a los elementos en el Timeo, y Euclides demuestra en el libro trece de los Elementos que solo hay cinco."
+    },
+    {
+     "p": "B",
+     "t": "Dualidad."
+    },
+    {
+     "p": "A",
+     "t": "Uniendo los centros de las caras de uno sale su dual: cubo y octaedro, dodecaedro e icosaedro, y el tetraedro es dual de sí mismo."
+    },
+    {
+     "p": "B",
+     "t": "Ahora lo práctico: relaciones métricas."
+    },
+    {
+     "p": "A",
+     "t": "Tetraedro de arista a: altura, a por raíz de seis entre tres, más o menos cero coma ochocientos dieciséis a. Distancia entre aristas opuestas, a por raíz de dos entre dos. Cubo: diagonal de cara, a raíz de dos; diagonal del cubo, a raíz de tres. Octaedro: diagonal, a raíz de dos."
+    },
+    {
+     "p": "B",
+     "t": "La altura del tetraedro es la altura de una cara."
+    },
+    {
+     "p": "A",
+     "t": "No, esa es la trampa. La altura de una cara, la apotema, es a raíz de tres entre dos, cero coma ochocientos sesenta y seis a. La altura del tetraedro es menor, cero coma ochocientos dieciséis a. Las dos aparecen en la sección principal, que es un triángulo isósceles."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo dibujo el tetraedro con una cara en el plano horizontal?"
+    },
+    {
+     "p": "A",
+     "t": "Planta: triángulo equilátero y su centro, unido a los vértices. Alzado: base sobre la línea de tierra y el vértice a la altura calculada. Y la visibilidad: en alzado es oculta la arista que queda detrás de una cara."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el cubo con la diagonal vertical?"
+    },
+    {
+     "p": "A",
+     "t": "Su planta es un hexágono regular. Lo mismo el octaedro apoyado en una cara. El octaedro con una diagonal vertical da un cuadrado en planta y un rombo en alzado. El dodecaedro con una cara apoyada y el icosaedro con una diagonal vertical dan un decágono de contorno."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el poliedro está apoyado en un plano oblicuo?"
+    },
+    {
+     "p": "A",
+     "t": "Abates el plano, construyes la cara en verdadera magnitud, desabates por afinidad, trazas la perpendicular al plano por el centro y llevas la altura en verdadera magnitud. O con dos cambios de plano."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si me dan la esfera inscrita en el cubo?"
+    },
+    {
+     "p": "A",
+     "t": "La arista es el diámetro. Radio treinta, arista sesenta: era el turno cinco de dos mil veinticuatro. Y si te dan la mínima distancia entre aristas opuestas del tetraedro, la arista es esa distancia por raíz de dos."
+    },
+    {
+     "p": "B",
+     "t": "¿Visibilidad en general?"
+    },
+    {
+     "p": "A",
+     "t": "El contorno se ve siempre. En planta se ve el vértice de mayor cota; en alzado, el de mayor alejamiento. Una arista mal resuelta cambia el sólido y cuenta como resultado incorrecto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en isométrica?"
+    },
+    {
+     "p": "A",
+     "t": "Truco: la caja envolvente. El tetraedro se inscribe en el cubo uniendo diagonales de caras, y el octaedro uniendo los centros de las caras."
+    },
+    {
+     "p": "B",
+     "t": "¿Arte y ciencia?"
+    },
+    {
+     "p": "A",
+     "t": "Pacioli, De divina proportione, mil quinientos nueve, con dibujos de Leonardo. Durero, Melencolia uno, mil quinientos catorce. Kepler, Mysterium cosmographicum. Escher, Estrellas y Gravitación. Dalí y su última cena dentro de un dodecaedro. El Atomium de Bruselas, un cubo apoyado en un vértice. Y las cúpulas geodésicas de Buckminster Fuller."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los arquimedianos?"
+    },
+    {
+     "p": "A",
+     "t": "Trece, con caras regulares de dos o más tipos y todos los vértices iguales. Muchos salen truncando los platónicos. El icosaedro truncado, con doce pentágonos y veinte hexágonos, es el balón clásico, y también la molécula de fullereno."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los estrellados?"
+    },
+    {
+     "p": "A",
+     "t": "Los de Kepler-Poinsot, cuatro. Kepler describió dos en mil seiscientos diecinueve y Poinsot los otros dos en mil ochocientos nueve. Cauchy demostró en mil ochocientos trece que no hay más."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la perspectiva cónica de un cubo?"
+    },
+    {
+     "p": "A",
+     "t": "Dibujas la planta en el geometral, obtienes la perspectiva de la base y levantas las alturas en el plano del cuadro, donde están en verdadera magnitud, y las llevas a los puntos de fuga. Frontal, un punto de fuga; oblicua, dos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué actividad propongo?"
+    },
+    {
+     "p": "A",
+     "t": "Del Timeo al balón: cada equipo un sólido platónico, comprobación de Euler, maqueta, diédrico en dos posiciones, isométrica con caja envolvente y modelo en GeoGebra. Y perspectiva de género con Hipatia de Alejandría, que el decreto cita en Dibujo Técnico Uno."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en planos acotados se pueden dibujar poliedros?"
+    },
+    {
+     "p": "A",
+     "t": "Claro: planta de las aristas y cota de cada vértice. Un tejado a cuatro aguas es un poliedro cuyas caras son los faldones. Lo veremos en el tema cincuenta y cuatro."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: caras más vértices igual a aristas más dos, y solo cinco regulares por la suma de ángulos en el vértice. Dos: tetraedro, altura cero coma ochocientos dieciséis a y aristas opuestas cero coma setecientos siete a; cubo, diagonal a raíz de tres. Tres: poliedro en plano oblicuo, abatir, construir, desabatir y levantar la perpendicular; y cuidar la visibilidad."
+    }
+   ]
+  },
+  {
+   "id": "ep7",
+   "titulo": "Tema 46: secciones planas de poliedros y desarrollos",
+   "temas": {
+    "sec-dibujo": [
+     46
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema cuarenta y seis: secciones planas de poliedros, sus verdaderas magnitudes y los desarrollos. Una idea fuerte para el examen: la sección de un prisma es afín a su base y la de una pirámide es homológica."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es exactamente una sección plana?"
+    },
+    {
+     "p": "A",
+     "t": "El polígono que resulta de cortar el poliedro con un plano. Sus vértices son los cortes del plano con las aristas, y sus lados, los cortes con las caras."
+    },
+    {
+     "p": "B",
+     "t": "Entonces un cubo puede dar una sección de ocho lados si el plano es raro."
+    },
+    {
+     "p": "A",
+     "t": "No. El número de lados no puede superar el de caras. El cubo tiene seis caras: secciones de tres, cuatro, cinco o seis lados."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué métodos hay?"
+    },
+    {
+     "p": "A",
+     "t": "Intersección de aristas con el plano, intersección de caras con el plano, el plano proyectante, que es lo más cómodo, y las transformaciones: afinidad en prismas y homología en pirámides. Si el plano es oblicuo, un cambio de plano lo pone de canto y todo es más fácil."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué afinidad y homología?"
+    },
+    {
+     "p": "A",
+     "t": "Porque un lado de la base y su correspondiente de la sección están en la misma cara lateral y se cortan en la traza del plano secante: ese es el eje. Las aristas laterales unen puntos correspondientes: en el prisma son paralelas, afinidad; en la pirámide pasan por el vértice, homología."
+    },
+    {
+     "p": "B",
+     "t": "Ejemplo resuelto."
+    },
+    {
+     "p": "A",
+     "t": "Pirámide recta de base cuadrada de ochenta milímetros y altura ciento veinte, cortada por un plano de canto. En alzado, el plano corta a las aristas; refieres esos puntos a la planta sobre cada arista y sale un trapecio isósceles. La verdadera magnitud, en la figura del tema, tiene bases de cuarenta y cinco coma siete y sesenta y cuatro milímetros y altura sesenta y uno coma tres."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el prisma recto?"
+    },
+    {
+     "p": "A",
+     "t": "Si las aristas son verticales, la planta de la sección coincide con la base. Solo tienes que hallar la cota de cada vértice."
+    },
+    {
+     "p": "B",
+     "t": "Secciones notables. Un plano puede cortar al cubo en un pentágono regular."
+    },
+    {
+     "p": "A",
+     "t": "No, trampa. La sección pentagonal corta a cinco caras, y dos pares son paralelas, así que el pentágono tiene dos pares de lados paralelos. Un pentágono regular no tiene lados paralelos. Lo que sí da el cubo es un hexágono regular, con un plano perpendicular a la diagonal por el centro."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el tetraedro?"
+    },
+    {
+     "p": "A",
+     "t": "Un cuadrado de lado la mitad de la arista, con un plano paralelo a dos aristas opuestas a media distancia. Y el octaedro, un hexágono regular por el centro, paralelo a dos caras."
+    },
+    {
+     "p": "B",
+     "t": "Desarrollos. Un cubo tiene seis desarrollos."
+    },
+    {
+     "p": "A",
+     "t": "Tiene once desarrollos distintos, igual que el octaedro. El tetraedro tiene dos. El dodecaedro y el icosaedro, cuarenta y tres mil trescientos ochenta. Y los primeros desarrollos impresos son de Durero, mil quinientos veinticinco."
+    },
+    {
+     "p": "B",
+     "t": "¿Prisma truncado?"
+    },
+    {
+     "p": "A",
+     "t": "Rectificas el perímetro de la base, levantas las aristas y llevas sobre cada una su altura hasta la sección. Unes con rectas: la transformada de la sección de un prisma es una poligonal, porque cada lado está en una cara plana."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la pirámide?"
+    },
+    {
+     "p": "A",
+     "t": "Necesitas la verdadera magnitud de la arista lateral: la giras alrededor del eje vertical que pasa por el vértice hasta hacerla frontal. Con ese radio, arco, y llevas los lados de la base como cuerdas. En la truncada, cada punto de la sección se lleva horizontalmente a la arista girada para medir su distancia al vértice."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la oblicua?"
+    },
+    {
+     "p": "A",
+     "t": "Triangulación, como el cono oblicuo."
+    },
+    {
+     "p": "B",
+     "t": "¿Aplicaciones?"
+    },
+    {
+     "p": "A",
+     "t": "El packaging: la caja es un desarrollo con solapas, y el troquel es su dibujo técnico. La estereotomía. Y la escultura: Oteiza y sus cajas, de mil novecientos cincuenta y ocho, y Sol LeWitt con sus ciento veintidós cubos abiertos incompletos, de mil novecientos setenta y cuatro."
+    },
+    {
+     "p": "B",
+     "t": "¿Y una actividad?"
+    },
+    {
+     "p": "A",
+     "t": "La caja que corta: el envase de un producto local de Castilla y León, un queso o unas pastas, con forma de prisma o pirámide truncada. Sección, verdadera magnitud, desarrollo y prototipo, y optimizar el troquel para gastar menos cartón."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué pasa si el plano corta a la prolongación de una arista y no a la arista?"
+    },
+    {
+     "p": "A",
+     "t": "Ese punto no es vértice de la sección. Hay que pasar a la cara contigua y buscar el corte con otra arista, o con la base si el plano la atraviesa: entonces la sección tiene un lado sobre la base."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo compruebo la homología en la pirámide del ejemplo?"
+    },
+    {
+     "p": "A",
+     "t": "Prolongas un lado de la base y el lado correspondiente de la sección en planta: se tienen que cortar sobre la traza horizontal del plano secante. En la figura del tema se cortan justo en ella, y eso confirma que el trazado está bien."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el cilindro oblicuo y el prisma oblicuo se parecen?"
+    },
+    {
+     "p": "A",
+     "t": "Mucho: los dos se desarrollan por la sección recta, que se rectifica como un segmento, con las aristas o generatrices perpendiculares. La diferencia es que en el prisma la transformada es poligonal y en el cilindro, curva."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo enlazo con el currículo?"
+    },
+    {
+     "p": "A",
+     "t": "Dibujo Técnico Dos: representación de prismas y pirámides, secciones planas y verdaderas magnitudes de la sección. Y el criterio tres punto tres, con secciones, verdadera magnitud y desarrollo. En Dibujo Técnico Aplicado, el packaging."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: sección de prisma afín a la base, de pirámide homológica; eje, la traza del plano secante. Dos: cubo, hexágono regular sí, pentágono regular nunca; tetraedro, cuadrado de lado a medios. Tres: el cubo tiene once desarrollos, el tetraedro dos; la transformada de un poliedro es poligonal."
+    }
+   ]
+  },
+  {
+   "id": "ep8",
+   "titulo": "Tema 47: superficies de revolución, secciones e intersecciones",
+   "temas": {
+    "sec-dibujo": [
+     47
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema cuarenta y siete: superficies de revolución, secciones planas e intersecciones. Una sola idea gobierna todo: los paralelos son circunferencias."
+    },
+    {
+     "p": "B",
+     "t": "Empecemos por la definición."
+    },
+    {
+     "p": "A",
+     "t": "Superficie engendrada por una línea que gira alrededor de un eje. Cada punto describe un paralelo, perpendicular al eje. Las secciones por planos que contienen al eje son los meridianos, todos iguales. El paralelo mayor es el ecuador y el menor, la gola."
+    },
+    {
+     "p": "B",
+     "t": "Clasificación: cilindro, cono, esfera..."
+    },
+    {
+     "p": "A",
+     "t": "Regladas desarrollables: cilindro y cono. Reglada alabeada: el hiperboloide de una hoja. Y no regladas: esfera, toro, elipsoide, paraboloide, hiperboloide de dos hojas."
+    },
+    {
+     "p": "B",
+     "t": "El hiperboloide no es reglado, porque su meridiano es una hipérbola."
+    },
+    {
+     "p": "A",
+     "t": "Trampa. Es doblemente reglado: por cada punto pasan dos rectas de la superficie. Así se construyen con barras rectas la torre de Shújov en Moscú y la catedral de Brasilia de Niemeyer."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se representa con el eje vertical?"
+    },
+    {
+     "p": "A",
+     "t": "En planta, el contorno es el ecuador y los paralelos se ven como circunferencias. En alzado, el contorno es el meridiano principal y los paralelos se ven como segmentos horizontales. Para situar un punto, trazas el paralelo que pasa por él."
+    },
+    {
+     "p": "B",
+     "t": "Secciones planas: ¿método?"
+    },
+    {
+     "p": "A",
+     "t": "Planos auxiliares horizontales. Cada uno corta a la superficie en un paralelo y al plano secante en una horizontal. Donde se cortan, puntos de la sección."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué puntos son obligatorios?"
+    },
+    {
+     "p": "A",
+     "t": "Los de máxima y mínima cota, que están en el plano meridiano perpendicular a la traza horizontal; los del meridiano principal, donde cambia la visibilidad en alzado; y los del ecuador, donde cambia en planta."
+    },
+    {
+     "p": "B",
+     "t": "La esfera cortada por un plano de canto da una elipse."
+    },
+    {
+     "p": "A",
+     "t": "En planta se ve como elipse, sí. Pero la sección es siempre una circunferencia. Su centro es el pie de la perpendicular desde el centro de la esfera al plano y su radio, raíz de erre cuadrado menos de cuadrado. En planta, el eje mayor de la elipse es el diámetro de punta, en verdadera magnitud, y la elipse es tangente al contorno en los puntos del ecuador."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el toro?"
+    },
+    {
+     "p": "A",
+     "t": "Da curvas curiosas: las espíricas de Perseo con planos paralelos al eje, y los círculos de Villarceau, de mil ochocientos cuarenta y ocho, con un plano bitangente."
+    },
+    {
+     "p": "B",
+     "t": "Intersección de recta y superficie."
+    },
+    {
+     "p": "A",
+     "t": "Plano auxiliar que contiene a la recta y corte la superficie en algo sencillo. En el cono, el plano por el vértice, que da dos generatrices. En el cilindro, el plano paralelo a las generatrices. En la esfera, un plano proyectante y después abatimiento."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la intersección de dos superficies?"
+    },
+    {
+     "p": "A",
+     "t": "Superficies auxiliares que corten a las dos en líneas sencillas. Si los ejes son paralelos, planos perpendiculares a ellos. Si los ejes se cortan, esferas auxiliares centradas en el punto de corte: cada esfera corta a las dos superficies en paralelos, que con los ejes frontales se ven como segmentos."
+    },
+    {
+     "p": "B",
+     "t": "¿Hay un radio mínimo de esfera?"
+    },
+    {
+     "p": "A",
+     "t": "Sí: la mayor de las dos esferas inscritas, la que es tangente a una superficie y corta a la otra. Por debajo de ese radio no cortas a las dos."
+    },
+    {
+     "p": "B",
+     "t": "Penetración y mordedura."
+    },
+    {
+     "p": "A",
+     "t": "Penetración, cuando una atraviesa del todo a la otra: dos curvas cerradas. Mordedura: una sola curva. Y en el caso límite de tangencia, una curva con un punto doble."
+    },
+    {
+     "p": "B",
+     "t": "Dos cilindros iguales que se cortan dan una curva complicada."
+    },
+    {
+     "p": "A",
+     "t": "No. Si tienen el mismo radio y los ejes se cortan, la intersección son dos elipses, y en la vista con los dos ejes frontales se ven como dos rectas. Es el teorema de Monge, y es la bóveda de arista romana."
+    },
+    {
+     "p": "B",
+     "t": "¿La esfera se puede desarrollar?"
+    },
+    {
+     "p": "A",
+     "t": "No, solo de forma aproximada: por husos, como un globo terráqueo, o por zonas, como troncos de cono."
+    },
+    {
+     "p": "B",
+     "t": "¿Ejemplos para la introducción?"
+    },
+    {
+     "p": "A",
+     "t": "El Panteón de Roma, la cúpula de Torroja en el mercado de Algeciras, las láminas de la Zarzuela, las torres de refrigeración. Y en arte, Brancusi y las cerámicas torneadas."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se representa el cono de revolución en estas secciones?"
+    },
+    {
+     "p": "A",
+     "t": "Con el método de los planos auxiliares, cada plano horizontal corta al cono en un paralelo, así que puedes obtener puntos de cualquier sección aunque el plano no sea proyectante. Y el tipo de cónica depende del ángulo del plano con el eje comparado con el semiángulo del cono."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el plano tangente a una superficie de revolución?"
+    },
+    {
+     "p": "A",
+     "t": "Contiene la tangente al paralelo y la tangente al meridiano en el punto. Y la normal en cualquier punto corta siempre al eje."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué situación de aprendizaje propones?"
+    },
+    {
+     "p": "A",
+     "t": "Del torno al plano: objetos torneados del entorno, como un jarrón de alfarería tradicional. Croquis a mano alzada, diédrico, sección oblicua, una bóveda de arista con maqueta y la operación revolución en un programa de modelado tres D."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué pasa con dos cilindros de distinto radio?"
+    },
+    {
+     "p": "A",
+     "t": "Ya no se cumple Monge: la intersección es una curva de cuarto grado, que en la vista con los dos ejes frontales se ve como arcos de hipérbola. Es el injerto de una tubería en otra mayor."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo desarrollo una cúpula de chapa?"
+    },
+    {
+     "p": "A",
+     "t": "Por zonas: divides la esfera con paralelos y sustituyes cada franja por un tronco de cono tangente, que sí es desarrollable. Los gajos de un balón, en cambio, son husos."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: los paralelos son circunferencias; secciones con planos auxiliares horizontales y puntos notables en el meridiano perpendicular a la traza. Dos: toda sección de la esfera es una circunferencia; en planta, elipse tangente al contorno en el ecuador. Tres: ejes paralelos, planos auxiliares; ejes que se cortan, esferas auxiliares; dos cilindros iguales, dos elipses."
+    }
+   ]
+  },
+  {
+   "id": "ep9",
+   "titulo": "Tema 54: sistema de planos acotados",
+   "temas": {
+    "sec-dibujo": [
+     54
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Último tema del bloque, Marcos: el cincuenta y cuatro, sistema de planos acotados. Y aviso: el currículo de Dibujo Técnico Dos pide expresamente cubiertas y perfiles de terreno."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es el sistema?"
+    },
+    {
+     "p": "A",
+     "t": "Una sola proyección ortogonal sobre un plano horizontal, el plano de comparación, y un número junto a cada punto: su cota. Y una escala, imprescindible."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué imprescindible?"
+    },
+    {
+     "p": "A",
+     "t": "Porque solo hay una proyección. Sin escala no puedes relacionar distancias horizontales con las cotas."
+    },
+    {
+     "p": "B",
+     "t": "¿Para qué sirve?"
+    },
+    {
+     "p": "A",
+     "t": "Para formas muy extensas y de poca altura: terrenos, carreteras, cubiertas, explanaciones, geología."
+    },
+    {
+     "p": "B",
+     "t": "La recta. Se gradúa, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Graduar es marcar los puntos de cota entera, por Tales. Y aparecen dos conceptos clave. El intervalo: la distancia en proyección para subir una unidad. Y la pendiente: la tangente del ángulo con la horizontal. Pendiente igual a uno partido por el intervalo."
+    },
+    {
+     "p": "B",
+     "t": "Entonces, a más pendiente, más intervalo."
+    },
+    {
+     "p": "A",
+     "t": "Al revés. A más pendiente, menor intervalo: subes una unidad en menos distancia. Una pendiente del diez por ciento tiene un intervalo de diez."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la verdadera magnitud de un segmento?"
+    },
+    {
+     "p": "A",
+     "t": "El mismo triángulo del diédrico: catetos la proyección y la diferencia de cotas."
+    },
+    {
+     "p": "B",
+     "t": "El plano."
+    },
+    {
+     "p": "A",
+     "t": "Sus horizontales son las curvas de nivel del plano: rectas paralelas y equidistantes. La recta de máxima pendiente es perpendicular a ellas, y el plano se representa por su escala de pendiente: esa recta graduada con doble trazo."
+    },
+    {
+     "p": "B",
+     "t": "¿Intersección de dos planos?"
+    },
+    {
+     "p": "A",
+     "t": "Muy sencilla: cortas dos pares de horizontales de la misma cota. Cada par da un punto, y la recta que los une es la intersección, ya graduada."
+    },
+    {
+     "p": "B",
+     "t": "Recta perpendicular a un plano: igual que en diédrico, proyección perpendicular a las horizontales."
+    },
+    {
+     "p": "A",
+     "t": "Sí, es decir, paralela a la recta de máxima pendiente. Pero además el intervalo es el inverso del del plano y el sentido de subida, el contrario. Si el plano sube hacia el norte, la perpendicular sube hacia el sur."
+    },
+    {
+     "p": "B",
+     "t": "Cubiertas. Faldones, aleros, cumbreras."
+    },
+    {
+     "p": "A",
+     "t": "Y limatesas, las aristas convexas que reparten el agua, y limahoyas, las cóncavas que la recogen. Regla de oro: si dos faldones tienen la misma pendiente y los aleros la misma cota, su intersección se proyecta según la bisectriz del ángulo de los aleros."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo resuelvo una planta en ele?"
+    },
+    {
+     "p": "A",
+     "t": "Bisectrices en todas las esquinas: en las convexas salen limatesas y en la entrante una limahoya. Donde se encuentran dos limas nace una cumbrera, paralela a los aleros, a media distancia. Comprobación: tantos faldones como aleros, seis en la ele."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la cota de la cumbrera?"
+    },
+    {
+     "p": "A",
+     "t": "Cota del alero más la media anchura del ala por la pendiente. Con veinte metros y un treinta por ciento, seis metros."
+    },
+    {
+     "p": "B",
+     "t": "El terreno. Curvas de nivel."
+    },
+    {
+     "p": "A",
+     "t": "Curvas de igual cota separadas una equidistancia constante. Juntas, pendiente fuerte; separadas, suave. En las vaguadas las curvas forman una uve que apunta aguas arriba."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el perfil?"
+    },
+    {
+     "p": "A",
+     "t": "Cortas el terreno con un plano vertical: marcas los cortes de la traza con cada curva, llevas las distancias a una línea horizontal y levantas las cotas. La escala vertical puede ir realzada, por ejemplo por cinco, pero siempre hay que indicarlo."
+    },
+    {
+     "p": "B",
+     "t": "Explanaciones."
+    },
+    {
+     "p": "A",
+     "t": "Una plataforma a una cota exige desmonte, donde el terreno queda por encima, y terraplén, donde queda por debajo. Los taludes tienen su pendiente, y el límite se halla cortando las horizontales de los taludes con las curvas de igual cota. La línea de paso separa desmonte y terraplén."
+    },
+    {
+     "p": "B",
+     "t": "¿Actividad?"
+    },
+    {
+     "p": "A",
+     "t": "El mirador de mi pueblo: con una hoja real del mapa topográfico uno a veinticinco mil del Instituto Geográfico, perfil de una ruta, diseño de un mirador con su explanación y su cubierta. Y una maqueta de cartón por capas."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo determino un plano con tres puntos?"
+    },
+    {
+     "p": "A",
+     "t": "Gradúas dos lados del triángulo, unes los puntos de igual cota, que son horizontales del plano, y trazas su perpendicular: la recta de máxima pendiente, que gradúas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la intersección de recta y plano?"
+    },
+    {
+     "p": "A",
+     "t": "Como en diédrico: por la recta haces pasar un plano auxiliar, trazando por dos puntos de cota entera dos rectas paralelas cualesquiera, que serán sus horizontales. Hallas la intersección de los dos planos y donde corta a la recta está el punto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el abatimiento?"
+    },
+    {
+     "p": "A",
+     "t": "Charnela, una horizontal del plano. El radio de giro de cada punto es la hipotenusa del triángulo con la distancia a la charnela y la diferencia de cotas. Igual que en diédrico."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se representa un cono en acotados?"
+    },
+    {
+     "p": "A",
+     "t": "Base y cota del vértice. Sus curvas de nivel son circunferencias concéntricas equidistantes, y todas sus generatrices tienen la misma pendiente. Es la superficie de los taludes en las curvas de una carretera."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la historia?"
+    },
+    {
+     "p": "A",
+     "t": "Las líneas de igual profundidad aparecen en cartas náuticas; Philippe Buache publicó en mil setecientos cincuenta y dos un mapa del canal de la Mancha con ellas, y a finales del siglo dieciocho se aplicaron al relieve terrestre."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si los faldones tienen pendientes distintas?"
+    },
+    {
+     "p": "A",
+     "t": "Entonces la bisectriz ya no vale. Buscas dos puntos de la intersección cortando horizontales de la misma cota de los dos faldones, como en cualquier intersección de planos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué valores de talud pongo en un ejercicio?"
+    },
+    {
+     "p": "A",
+     "t": "Los que dé el enunciado. Como orientación, se usan valores del orden de uno a uno en desmonte y dos tercios en terraplén, pero dependen del terreno y no son normativos."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: una proyección, una cota y una escala; pendiente igual a uno partido por el intervalo. Dos: intersección de planos cortando horizontales de igual cota; la perpendicular a un plano tiene intervalo inverso y sentido contrario. Tres: cubiertas de igual pendiente, bisectrices de los aleros; y tantos faldones como aleros."
+    }
+   ]
+  }
+ ]
+}

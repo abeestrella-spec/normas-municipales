@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "DG33-N001",
+  "enunciado": "El lugar geométrico de los puntos que equidistan de dos rectas que se cortan es:",
+  "opciones": {
+   "a": "las bisectrices de los ángulos que forman",
+   "b": "el arco capaz",
+   "c": "la mediatriz",
+   "d": "una circunferencia"
+  },
+  "correcta": "a",
+  "cita": "Tema 33, apdo. 1.2",
+  "explicacion": "Las bisectrices (dos, perpendiculares entre sí). La mediatriz equidista de dos puntos; el arco capaz ve un segmento bajo un ángulo.",
+  "temas": {
+   "sec-dibujo": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "DG33-N002",
+  "enunciado": "Un ángulo inscrito que abarca un arco de 140° mide:",
+  "opciones": {
+   "a": "280°",
+   "b": "70°",
+   "c": "140°",
+   "d": "40°"
+  },
+  "correcta": "b",
+  "cita": "Tema 33, apdo. 1.4",
+  "explicacion": "El inscrito mide la mitad del arco. 140° sería el central; 280° el doble; 40° el suplemento del arco respecto a 180°.",
+  "temas": {
+   "sec-dibujo": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "DG33-N003",
+  "enunciado": "El ángulo exterior a una circunferencia mide:",
+  "opciones": {
+   "a": "la semisuma de los arcos que abarca",
+   "b": "el arco mayor",
+   "c": "la semidiferencia de los arcos que abarca",
+   "d": "la mitad del arco menor"
+  },
+  "correcta": "c",
+  "cita": "Tema 33, apdo. 1.4",
+  "explicacion": "Semidiferencia. La semisuma corresponde al ángulo interior.",
+  "temas": {
+   "sec-dibujo": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "DG33-N004",
+  "enunciado": "En la construcción del arco capaz de AB bajo α, el centro se halla en la intersección de la mediatriz de AB con:",
+  "opciones": {
+   "a": "la paralela a AB por A",
+   "b": "la perpendicular a AB por su punto medio",
+   "c": "la bisectriz del ángulo α",
+   "d": "la perpendicular por A al lado del ángulo α construido en A"
+  },
+  "correcta": "d",
+  "cita": "Tema 33, apdo. 1.5",
+  "explicacion": "La recta del ángulo α es tangente en A; su perpendicular por A contiene el centro. La b es la propia mediatriz.",
+  "temas": {
+   "sec-dibujo": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "DG33-N005",
+  "enunciado": "La potencia de un punto P situado a 13 cm del centro de una circunferencia de 5 cm de radio es:",
+  "opciones": {
+   "a": "144 cm²",
+   "b": "8 cm²",
+   "c": "169 cm²",
+   "d": "64 cm²"
+  },
+  "correcta": "a",
+  "cita": "Pot = d² − r²",
+  "explicacion": "13² − 5² = 169 − 25 = 144 cm² (y la tangente mide 12 cm). 8 es d − r; 169 es d².",
+  "temas": {
+   "sec-dibujo": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "DG33-N006",
+  "enunciado": "La potencia de un punto interior a una circunferencia es:",
+  "opciones": {
+   "a": "igual al radio al cuadrado",
+   "b": "negativa",
+   "c": "nula",
+   "d": "positiva"
+  },
+  "correcta": "b",
+  "cita": "Tema 33, apdo. 1.6",
+  "explicacion": "Dentro, d < r y d² − r² < 0. Nula sobre la circunferencia; positiva fuera.",
+  "temas": {
+   "sec-dibujo": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "DG33-N007",
+  "enunciado": "El eje radical de dos circunferencias exteriores es:",
+  "opciones": {
+   "a": "la recta que une sus centros",
+   "b": "una circunferencia",
+   "c": "una recta perpendicular a la línea de centros",
+   "d": "la mediatriz del segmento que une sus centros"
+  },
+  "correcta": "c",
+  "cita": "Tema 33, apdo. 1.7",
+  "explicacion": "Siempre es perpendicular a la línea de centros; solo coincide con la mediatriz de los centros si los radios son iguales.",
+  "temas": {
+   "sec-dibujo": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "DG33-N008",
+  "enunciado": "El centro radical de tres circunferencias con centros alineados:",
+  "opciones": {
+   "a": "no existe porque los ejes se cortan dos a dos",
+   "b": "está en el centro de la menor",
+   "c": "coincide con el centro de la mayor",
+   "d": "es un punto impropio"
+  },
+  "correcta": "d",
+  "cita": "Tema 33, apdo. 1.7",
+  "explicacion": "Los ejes radicales son perpendiculares a la misma recta, luego paralelos: se cortan en un punto impropio.",
+  "temas": {
+   "sec-dibujo": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "DG33-N009",
+  "enunciado": "¿Quién demostró en 1837 la imposibilidad de la trisección del ángulo con regla y compás?",
+  "opciones": {
+   "a": "Wantzel",
+   "b": "Mascheroni",
+   "c": "Gauss",
+   "d": "Lindemann"
+  },
+  "correcta": "a",
+  "cita": "Tema 33, apdo. 1.2",
+  "explicacion": "Pierre Wantzel (1837). Lindemann (1882) probó la trascendencia de π; Gauss, la constructibilidad del heptadecágono; Mascheroni, la geometría del compás.",
+  "temas": {
+   "sec-dibujo": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "DG33-N010",
+  "enunciado": "La media proporcional entre 4 cm y 9 cm mide:",
+  "opciones": {
+   "a": "6,5 cm",
+   "b": "6 cm",
+   "c": "13 cm",
+   "d": "36 cm"
+  },
+  "correcta": "b",
+  "cita": "Tema 33, apdo. 1.3",
+  "explicacion": "√(4·9) = 6. 6,5 es la media aritmética; 36, el producto.",
+  "temas": {
+   "sec-dibujo": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "DG34-N001",
+  "enunciado": "La suma de los ángulos interiores de un octógono es:",
+  "opciones": {
+   "a": "900°",
+   "b": "135°",
+   "c": "1080°",
+   "d": "1440°"
+  },
+  "correcta": "c",
+  "cita": "(n − 2) · 180°",
+  "explicacion": "(8 − 2) · 180° = 1080°. 135° es cada ángulo interior del regular; 1440° corresponde al decágono.",
+  "temas": {
+   "sec-dibujo": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "DG34-N002",
+  "enunciado": "El número de diagonales de un hexágono es:",
+  "opciones": {
+   "a": "12",
+   "b": "3",
+   "c": "6",
+   "d": "9"
+  },
+  "correcta": "d",
+  "cita": "n (n − 3) / 2",
+  "explicacion": "6 · 3 / 2 = 9.",
+  "temas": {
+   "sec-dibujo": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "DG34-N003",
+  "enunciado": "El circuncentro de un triángulo es el punto de corte de:",
+  "opciones": {
+   "a": "las mediatrices",
+   "b": "las alturas",
+   "c": "las medianas",
+   "d": "las bisectrices"
+  },
+  "correcta": "a",
+  "cita": "Tema 34, apdo. 2.4",
+  "explicacion": "Mediatrices. Bisectrices → incentro; alturas → ortocentro; medianas → baricentro.",
+  "temas": {
+   "sec-dibujo": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "DG34-N004",
+  "enunciado": "Un cuadrilátero es inscriptible en una circunferencia si:",
+  "opciones": {
+   "a": "sus lados opuestos suman lo mismo",
+   "b": "sus ángulos opuestos son suplementarios",
+   "c": "sus diagonales son iguales",
+   "d": "tiene dos lados paralelos"
+  },
+  "correcta": "b",
+  "cita": "Tema 34, apdo. 2.5",
+  "explicacion": "Ángulos opuestos suplementarios. La a es la condición de circunscriptible (Pitot).",
+  "temas": {
+   "sec-dibujo": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "DG34-N005",
+  "enunciado": "¿Cuál de estos polígonos regulares es construible exactamente con regla y compás?",
+  "opciones": {
+   "a": "Eneágono",
+   "b": "Heptágono",
+   "c": "Heptadecágono",
+   "d": "Endecágono"
+  },
+  "correcta": "c",
+  "cita": "Gauss (1796) y Wantzel (1837)",
+  "explicacion": "17 es primo de Fermat. 7 y 11 no lo son; 9 = 3² repite el primo 3.",
+  "temas": {
+   "sec-dibujo": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "DG34-N006",
+  "enunciado": "En la construcción de Ptolomeo del pentágono inscrito, el segmento ON (del centro al punto obtenido en el radio) es:",
+  "opciones": {
+   "a": "el lado del pentágono",
+   "b": "la diagonal",
+   "c": "la apotema",
+   "d": "el lado del decágono"
+  },
+  "correcta": "d",
+  "cita": "Tema 34, apdo. 2.7",
+  "explicacion": "ON es el lado del decágono y CN el del pentágono.",
+  "temas": {
+   "sec-dibujo": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "DG34-N007",
+  "enunciado": "En el pentágono regular, la razón entre la diagonal y el lado es:",
+  "opciones": {
+   "a": "φ ≈ 1,618",
+   "b": "√3",
+   "c": "√2",
+   "d": "2"
+  },
+  "correcta": "a",
+  "cita": "Tema 34, apdo. 2.8",
+  "explicacion": "La diagonal es el lado multiplicado por el número de oro.",
+  "temas": {
+   "sec-dibujo": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "DG34-N008",
+  "enunciado": "¿Cuál de estas notaciones corresponde a un estrellado verdadero?",
+  "opciones": {
+   "a": "{6/2}",
+   "b": "{7/3}",
+   "c": "{8/2}",
+   "d": "{10/5}"
+  },
+  "correcta": "b",
+  "cita": "Tema 34, apdo. 2.9",
+  "explicacion": "7 y 3 son primos entre sí y 3 < 7/2. Las demás tienen divisores comunes.",
+  "temas": {
+   "sec-dibujo": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "DG34-N009",
+  "enunciado": "¿Cuántas teselaciones semirregulares (arquimedianas) del plano hay?",
+  "opciones": {
+   "a": "3",
+   "b": "11",
+   "c": "8",
+   "d": "17"
+  },
+  "correcta": "c",
+  "cita": "Kepler, Harmonices Mundi (1619)",
+  "explicacion": "Ocho. Tres son las regulares; 11 suman regulares y semirregulares; 17 son los grupos cristalográficos.",
+  "temas": {
+   "sec-dibujo": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "DG34-N010",
+  "enunciado": "Para construir un cuadrado equivalente a un rectángulo de lados a y b, su lado debe ser:",
+  "opciones": {
+   "a": "la diagonal del rectángulo",
+   "b": "la tercera proporcional de a y b",
+   "c": "(a + b)/2",
+   "d": "la media proporcional √(a·b)"
+  },
+  "correcta": "d",
+  "cita": "Tema 34, apdo. 2.9 bis",
+  "explicacion": "Área a·b = lado², luego lado = √(a·b). La media aritmética (c) solo coincide si a = b.",
+  "temas": {
+   "sec-dibujo": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "DG35-N001",
+  "enunciado": "El producto de dos simetrías axiales de ejes paralelos separados 3 cm es:",
+  "opciones": {
+   "a": "una traslación de 6 cm",
+   "b": "una traslación de 3 cm",
+   "c": "un giro de 180°",
+   "d": "una simetría central"
+  },
+  "correcta": "a",
+  "cita": "Tema 35, apdo. 3.3",
+  "explicacion": "Traslación perpendicular a los ejes de módulo el doble de su distancia (6 cm).",
+  "temas": {
+   "sec-dibujo": 35
+  },
+  "probable": false
+ },
+ {
+  "id": "DG35-N002",
+  "enunciado": "Dos simetrías axiales cuyos ejes forman 40° equivalen a:",
+  "opciones": {
+   "a": "una traslación",
+   "b": "un giro de 80°",
+   "c": "un giro de 40°",
+   "d": "una simetría con deslizamiento"
+  },
+  "correcta": "b",
+  "cita": "Tema 35, apdo. 3.3",
+  "explicacion": "Giro de ángulo doble (80°) con centro en el corte de los ejes.",
+  "temas": {
+   "sec-dibujo": 35
+  },
+  "probable": false
+ },
+ {
+  "id": "DG35-N003",
+  "enunciado": "El centro de un giro que transforma AB en A'B' es la intersección de:",
+  "opciones": {
+   "a": "las rectas AA' y BB'",
+   "b": "las bisectrices de los ángulos en A y B",
+   "c": "las mediatrices de AA' y BB'",
+   "d": "las rectas AB y A'B'"
+  },
+  "correcta": "c",
+  "cita": "Tema 35, apdo. 3.3",
+  "explicacion": "El centro equidista de A y A', y de B y B'.",
+  "temas": {
+   "sec-dibujo": 35
+  },
+  "probable": false
+ },
+ {
+  "id": "DG35-N004",
+  "enunciado": "¿Cuál de estas transformaciones es un movimiento inverso?",
+  "opciones": {
+   "a": "Traslación",
+   "b": "Giro",
+   "c": "Simetría central",
+   "d": "Simetría axial"
+  },
+  "correcta": "d",
+  "cita": "Tema 35, apdo. 3.2",
+  "explicacion": "La simetría axial invierte el sentido de giro de la figura. La central es un giro de 180° (directo).",
+  "temas": {
+   "sec-dibujo": 35
+  },
+  "probable": false
+ },
+ {
+  "id": "DG35-N005",
+  "enunciado": "En una homotecia de razón k = −2:",
+  "opciones": {
+   "a": "la figura se amplía al doble al otro lado del centro",
+   "b": "la figura se reduce a la mitad del mismo lado del centro",
+   "c": "las rectas homólogas son perpendiculares",
+   "d": "la figura no cambia de tamaño"
+  },
+  "correcta": "a",
+  "cita": "Tema 35, apdo. 3.4",
+  "explicacion": "|k| = 2 amplía; el signo negativo sitúa la imagen al otro lado del centro. Las rectas homólogas son siempre paralelas.",
+  "temas": {
+   "sec-dibujo": 35
+  },
+  "probable": false
+ },
+ {
+  "id": "DG35-N006",
+  "enunciado": "En una homotecia de razón 3, las áreas quedan multiplicadas por:",
+  "opciones": {
+   "a": "27",
+   "b": "9",
+   "c": "6",
+   "d": "3"
+  },
+  "correcta": "b",
+  "cita": "Tema 35, apdo. 3.4",
+  "explicacion": "Por k² = 9. 27 sería el factor de volúmenes.",
+  "temas": {
+   "sec-dibujo": 35
+  },
+  "probable": false
+ },
+ {
+  "id": "DG35-N007",
+  "enunciado": "La figura inversa de una recta que no pasa por el centro de inversión es:",
+  "opciones": {
+   "a": "la misma recta",
+   "b": "una circunferencia que no pasa por el centro",
+   "c": "una circunferencia que pasa por el centro de inversión",
+   "d": "otra recta paralela"
+  },
+  "correcta": "c",
+  "cita": "Tema 35, apdo. 3.5",
+  "explicacion": "Recta que no pasa por O ↔ circunferencia que pasa por O.",
+  "temas": {
+   "sec-dibujo": 35
+  },
+  "probable": false
+ },
+ {
+  "id": "DG35-N008",
+  "enunciado": "La inversión conserva:",
+  "opciones": {
+   "a": "las distancias",
+   "b": "las áreas",
+   "c": "el paralelismo",
+   "d": "los ángulos y las tangencias"
+  },
+  "correcta": "d",
+  "cita": "Tema 35, apdo. 3.5",
+  "explicacion": "Es conforme. No conserva distancias, áreas ni paralelismo (dos paralelas se invierten en circunferencias tangentes en O).",
+  "temas": {
+   "sec-dibujo": 35
+  },
+  "probable": false
+ },
+ {
+  "id": "DG35-N009",
+  "enunciado": "El inversor de Peaucellier (1864) es un mecanismo que:",
+  "opciones": {
+   "a": "transforma un movimiento circular en rectilíneo",
+   "b": "amplía dibujos",
+   "c": "traza elipses",
+   "d": "traza espirales"
+  },
+  "correcta": "a",
+  "cita": "Tema 35, apdo. 3.5",
+  "explicacion": "Aplica que la inversa de una circunferencia que pasa por O es una recta. Ampliar dibujos es el pantógrafo.",
+  "temas": {
+   "sec-dibujo": 35
+  },
+  "probable": false
+ },
+ {
+  "id": "DG35-N010",
+  "enunciado": "Los grupos cristalográficos planos (de mosaicos periódicos) son:",
+  "opciones": {
+   "a": "7",
+   "b": "17",
+   "c": "8",
+   "d": "12"
+  },
+  "correcta": "b",
+  "cita": "Fedorov (1891), Pólya (1924)",
+  "explicacion": "17. Siete son los tipos de frisos; ocho las teselaciones semirregulares.",
+  "temas": {
+   "sec-dibujo": 35
+  },
+  "probable": false
+ },
+ {
+  "id": "DG37-N001",
+  "enunciado": "El invariante fundamental de la geometría proyectiva es:",
+  "opciones": {
+   "a": "la distancia",
+   "b": "el ángulo",
+   "c": "la razón doble",
+   "d": "el área"
+  },
+  "correcta": "c",
+  "cita": "Tema 37, apdo. 4.4",
+  "explicacion": "La razón doble se conserva en toda proyección y sección; distancias, ángulos y áreas no.",
+  "temas": {
+   "sec-dibujo": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "DG37-N002",
+  "enunciado": "La obra considerada acta de nacimiento de la geometría proyectiva moderna (1822) se debe a:",
+  "opciones": {
+   "a": "Desargues",
+   "b": "Pascal",
+   "c": "Monge",
+   "d": "Poncelet"
+  },
+  "correcta": "d",
+  "cita": "Tema 37, apdo. 4.2",
+  "explicacion": "Poncelet, Traité des propriétés projectives des figures. Monge (1799) es la descriptiva; Desargues (1639) y Pascal (1640), precursores.",
+  "temas": {
+   "sec-dibujo": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "DG37-N003",
+  "enunciado": "En una homología plana, dos rectas homólogas:",
+  "opciones": {
+   "a": "se cortan en el eje",
+   "b": "se cortan en el centro",
+   "c": "son paralelas",
+   "d": "son perpendiculares al eje"
+  },
+  "correcta": "a",
+  "cita": "Tema 37, apdo. 4.6",
+  "explicacion": "Se cortan en el eje. Son los puntos homólogos los que están alineados con el centro.",
+  "temas": {
+   "sec-dibujo": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "DG37-N004",
+  "enunciado": "Las rectas límite de una homología son:",
+  "opciones": {
+   "a": "perpendiculares al eje",
+   "b": "paralelas al eje",
+   "c": "concurrentes en el centro",
+   "d": "coincidentes con el eje"
+  },
+  "correcta": "b",
+  "cita": "Tema 37, apdo. 4.6",
+  "explicacion": "Son homólogas de la recta impropia y paralelas al eje.",
+  "temas": {
+   "sec-dibujo": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "DG37-N005",
+  "enunciado": "Si la distancia del centro a la recta límite RL es 30 mm, la distancia del eje a RL' es:",
+  "opciones": {
+   "a": "15 mm",
+   "b": "60 mm",
+   "c": "30 mm",
+   "d": "no se puede saber"
+  },
+  "correcta": "c",
+  "cita": "Tema 37, apdo. 4.6",
+  "explicacion": "Propiedad: distancia del centro a una recta límite = distancia del eje a la otra.",
+  "temas": {
+   "sec-dibujo": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "DG37-N006",
+  "enunciado": "La figura homóloga de una circunferencia tangente a la recta límite es:",
+  "opciones": {
+   "a": "una hipérbola",
+   "b": "otra circunferencia",
+   "c": "una elipse",
+   "d": "una parábola"
+  },
+  "correcta": "d",
+  "cita": "Tema 37, apdo. 4.6",
+  "explicacion": "Tangente → parábola; secante → hipérbola; exterior → elipse.",
+  "temas": {
+   "sec-dibujo": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "DG37-N007",
+  "enunciado": "La afinidad es una homología con:",
+  "opciones": {
+   "a": "centro impropio",
+   "b": "eje impropio",
+   "c": "centro y eje impropios",
+   "d": "razón −1"
+  },
+  "correcta": "a",
+  "cita": "Tema 37, apdo. 4.8",
+  "explicacion": "Centro impropio. Eje impropio → homotecia; ambos impropios → traslación; razón −1 → involutiva.",
+  "temas": {
+   "sec-dibujo": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "DG37-N008",
+  "enunciado": "La relación entre la base de un prisma y una sección plana oblicua es de:",
+  "opciones": {
+   "a": "homología",
+   "b": "afinidad",
+   "c": "inversión",
+   "d": "homotecia"
+  },
+  "correcta": "b",
+  "cita": "Tema 37, apdo. 4.9",
+  "explicacion": "Las aristas son paralelas (centro impropio): afinidad. En la pirámide es homología.",
+  "temas": {
+   "sec-dibujo": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "DG37-N009",
+  "enunciado": "La simetría axial puede considerarse una afinidad:",
+  "opciones": {
+   "a": "oblicua de razón −2",
+   "b": "ortogonal de razón 2",
+   "c": "ortogonal de razón −1",
+   "d": "oblicua de razón 1"
+  },
+  "correcta": "c",
+  "cita": "Tema 37, apdo. 4.7",
+  "explicacion": "Dirección perpendicular al eje y distancias iguales a ambos lados: ortogonal de razón −1.",
+  "temas": {
+   "sec-dibujo": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "DG37-N010",
+  "enunciado": "Una homografía plana queda determinada por:",
+  "opciones": {
+   "a": "dos pares de puntos homólogos",
+   "b": "tres pares de puntos homólogos",
+   "c": "un par de puntos y el eje",
+   "d": "cuatro pares de puntos, sin tres alineados"
+  },
+  "correcta": "d",
+  "cita": "Tema 37, apdo. 4.5",
+  "explicacion": "Cuatro pares. Tres pares determinan una proyectividad entre series. La homología, como caso particular, se fija con centro, eje y un par.",
+  "temas": {
+   "sec-dibujo": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "DG38-N001",
+  "enunciado": "La distancia entre los centros de dos circunferencias tangentes interiores de radios 5 y 2 cm es:",
+  "opciones": {
+   "a": "3 cm",
+   "b": "7 cm",
+   "c": "10 cm",
+   "d": "2,5 cm"
+  },
+  "correcta": "a",
+  "cita": "Tema 38, apdo. 5.2",
+  "explicacion": "Interiores: |r₁ − r₂| = 3 cm. 7 cm sería el caso exterior.",
+  "temas": {
+   "sec-dibujo": 38
+  },
+  "probable": false
+ },
+ {
+  "id": "DG38-N002",
+  "enunciado": "El lugar de los centros de las circunferencias de radio ρ tangentes a una recta es:",
+  "opciones": {
+   "a": "una circunferencia",
+   "b": "dos paralelas a la recta a distancia ρ",
+   "c": "la perpendicular a la recta",
+   "d": "la bisectriz"
+  },
+  "correcta": "b",
+  "cita": "Tema 38, apdo. 5.3",
+  "explicacion": "Dos paralelas, una a cada lado.",
+  "temas": {
+   "sec-dibujo": 38
+  },
+  "probable": false
+ },
+ {
+  "id": "DG38-N003",
+  "enunciado": "Para trazar las tangentes desde un punto exterior P a una circunferencia de centro O se usa:",
+  "opciones": {
+   "a": "la mediatriz de OP como tangente",
+   "b": "una circunferencia concéntrica de radio doble",
+   "c": "el arco capaz de 90° sobre OP",
+   "d": "la homotecia de razón 2"
+  },
+  "correcta": "c",
+  "cita": "Tema 38, apdo. 5.4",
+  "explicacion": "La circunferencia de diámetro OP corta a la dada en los puntos de tangencia (ángulo recto entre radio y tangente).",
+  "temas": {
+   "sec-dibujo": 38
+  },
+  "probable": false
+ },
+ {
+  "id": "DG38-N004",
+  "enunciado": "Para las tangentes comunes exteriores a dos circunferencias de radios 6 y 2 cm, la circunferencia auxiliar concéntrica con la mayor tiene radio:",
+  "opciones": {
+   "a": "8 cm",
+   "b": "12 cm",
+   "c": "3 cm",
+   "d": "4 cm"
+  },
+  "correcta": "d",
+  "cita": "Tema 38, apdo. 5.4",
+  "explicacion": "r₁ − r₂ = 4 cm. Con 8 cm (r₁ + r₂) se obtienen las interiores.",
+  "temas": {
+   "sec-dibujo": 38
+  },
+  "probable": false
+ },
+ {
+  "id": "DG38-N005",
+  "enunciado": "El problema de Apolonio tiene:",
+  "opciones": {
+   "a": "10 casos",
+   "b": "6 casos",
+   "c": "3 casos",
+   "d": "8 casos"
+  },
+  "correcta": "a",
+  "cita": "Tema 38, apdo. 5.6",
+  "explicacion": "Diez combinaciones de punto, recta y circunferencia. Ocho es el máximo de soluciones del caso CCC.",
+  "temas": {
+   "sec-dibujo": 38
+  },
+  "probable": false
+ },
+ {
+  "id": "DG38-N006",
+  "enunciado": "En el caso PPR resuelto por potencia, el segmento PT (P = AB ∩ r) es:",
+  "opciones": {
+   "a": "la suma PA + PB",
+   "b": "la media proporcional de PA y PB",
+   "c": "la media aritmética de PA y PB",
+   "d": "la diferencia PA − PB"
+  },
+  "correcta": "b",
+  "cita": "Tema 38, apdo. 5.6",
+  "explicacion": "PT² = PA·PB (potencia de P).",
+  "temas": {
+   "sec-dibujo": 38
+  },
+  "probable": false
+ },
+ {
+  "id": "DG38-N007",
+  "enunciado": "El método de dilatación consiste en:",
+  "opciones": {
+   "a": "girar la figura 90°",
+   "b": "trazar la homotecia de las circunferencias",
+   "c": "variar radios y desplazar rectas la misma cantidad para reducir una circunferencia a un punto",
+   "d": "invertir respecto a un punto"
+  },
+  "correcta": "c",
+  "cita": "Tema 38, apdo. 5.6",
+  "explicacion": "Es el método de reducción. La d es el método de inversión.",
+  "temas": {
+   "sec-dibujo": 38
+  },
+  "probable": false
+ },
+ {
+  "id": "DG38-N008",
+  "enunciado": "El centro del arco de radio ρ que enlaza exteriormente dos circunferencias (R₁, R₂) está en la intersección de circunferencias concéntricas de radios:",
+  "opciones": {
+   "a": "R₁ − ρ y R₂ − ρ",
+   "b": "R₁ + R₂ y ρ",
+   "c": "ρ − R₁ y ρ − R₂",
+   "d": "R₁ + ρ y R₂ + ρ"
+  },
+  "correcta": "d",
+  "cita": "Tema 38, apdo. 5.7",
+  "explicacion": "Exterior: sumar ρ. El enlace interior (que las contiene) usa ρ − R₁ y ρ − R₂.",
+  "temas": {
+   "sec-dibujo": 38
+  },
+  "probable": false
+ },
+ {
+  "id": "DG38-N009",
+  "enunciado": "El arco apuntado equilátero tiene sus centros:",
+  "opciones": {
+   "a": "en los arranques, con radio igual a la luz",
+   "b": "en el punto medio de la luz",
+   "c": "en los tercios de la luz",
+   "d": "por encima de la línea de arranques"
+  },
+  "correcta": "a",
+  "cita": "Tema 38, apdo. 5.8",
+  "explicacion": "Dos arcos de radio igual a la luz con centro en cada arranque. Centro por encima de los arranques: herradura.",
+  "temas": {
+   "sec-dibujo": 38
+  },
+  "probable": false
+ },
+ {
+  "id": "DG38-N010",
+  "enunciado": "¿Qué curva de transición se intercala entre una recta y un arco en el trazado de carreteras?",
+  "opciones": {
+   "a": "Evolvente",
+   "b": "Clotoide",
+   "c": "Cicloide",
+   "d": "Catenaria"
+  },
+  "correcta": "b",
+  "cita": "Tema 38, apdo. 5.8",
+  "explicacion": "La clotoide, cuya curvatura crece linealmente con la longitud.",
+  "temas": {
+   "sec-dibujo": 38
+  },
+  "probable": false
+ },
+ {
+  "id": "DG39-N001",
+  "enunciado": "Un plano que corta a un cono de revolución formando con el eje un ángulo igual al semiángulo del cono produce:",
+  "opciones": {
+   "a": "una circunferencia",
+   "b": "una hipérbola",
+   "c": "una parábola",
+   "d": "una elipse"
+  },
+  "correcta": "c",
+  "cita": "Tema 39, apdo. 6.2",
+  "explicacion": "β = α: plano paralelo a una generatriz → parábola.",
+  "temas": {
+   "sec-dibujo": 39
+  },
+  "probable": false
+ },
+ {
+  "id": "DG39-N002",
+  "enunciado": "En una elipse de semiejes a = 5 cm y b = 3 cm, la semidistancia focal c es:",
+  "opciones": {
+   "a": "√34 cm",
+   "b": "2 cm",
+   "c": "8 cm",
+   "d": "4 cm"
+  },
+  "correcta": "d",
+  "cita": "a² = b² + c²",
+  "explicacion": "c = √(25 − 9) = 4 cm. √34 aplicaría erróneamente la relación de la hipérbola.",
+  "temas": {
+   "sec-dibujo": 39
+  },
+  "probable": false
+ },
+ {
+  "id": "DG39-N003",
+  "enunciado": "En una hipérbola de a = 3 cm y b = 4 cm, la semidistancia focal es:",
+  "opciones": {
+   "a": "5 cm",
+   "b": "√7 cm",
+   "c": "1 cm",
+   "d": "7 cm"
+  },
+  "correcta": "a",
+  "cita": "c² = a² + b²",
+  "explicacion": "c = √(9 + 16) = 5. √7 aplicaría la relación de la elipse.",
+  "temas": {
+   "sec-dibujo": 39
+  },
+  "probable": false
+ },
+ {
+  "id": "DG39-N004",
+  "enunciado": "La tangente a una elipse en un punto es:",
+  "opciones": {
+   "a": "la bisectriz interior del ángulo de los radios vectores",
+   "b": "la bisectriz exterior del ángulo de los radios vectores",
+   "c": "la perpendicular al radio vector mayor",
+   "d": "la paralela al eje mayor"
+  },
+  "correcta": "b",
+  "cita": "Tema 39, apdo. 6.4",
+  "explicacion": "Exterior. La interior es la normal (y la tangente de la hipérbola).",
+  "temas": {
+   "sec-dibujo": 39
+  },
+  "probable": false
+ },
+ {
+  "id": "DG39-N005",
+  "enunciado": "La circunferencia focal de una elipse tiene:",
+  "opciones": {
+   "a": "centro en un vértice y radio b",
+   "b": "centro en un foco y radio c",
+   "c": "centro en un foco y radio 2a",
+   "d": "centro en el centro de la elipse y radio a"
+  },
+  "correcta": "c",
+  "cita": "Tema 39, apdo. 6.3",
+  "explicacion": "Centro en un foco y radio 2a. La de centro O y radio a es la principal.",
+  "temas": {
+   "sec-dibujo": 39
+  },
+  "probable": false
+ },
+ {
+  "id": "DG39-N006",
+  "enunciado": "El teorema de Dandelin (1822) relaciona:",
+  "opciones": {
+   "a": "la cicloide con la braquistócrona",
+   "b": "la elipse con el óvalo",
+   "c": "las cónicas con los polígonos estrellados",
+   "d": "la definición de las cónicas como secciones con sus focos y directrices"
+  },
+  "correcta": "d",
+  "cita": "Tema 39, apdo. 6.2",
+  "explicacion": "Las esferas inscritas tocan el plano en los focos y determinan las directrices.",
+  "temas": {
+   "sec-dibujo": 39
+  },
+  "probable": false
+ },
+ {
+  "id": "DG39-N007",
+  "enunciado": "La diferencia esencial entre óvalo y elipse es que:",
+  "opciones": {
+   "a": "el óvalo está formado por arcos de circunferencia y la elipse es una cónica de curvatura variable",
+   "b": "el óvalo tiene un solo eje de simetría",
+   "c": "no hay diferencia",
+   "d": "la elipse está formada por cuatro arcos"
+  },
+  "correcta": "a",
+  "cita": "Tema 39, apdo. 6.8",
+  "explicacion": "El óvalo tiene dos ejes y cuatro arcos; un solo eje es el ovoide.",
+  "temas": {
+   "sec-dibujo": 39
+  },
+  "probable": false
+ },
+ {
+  "id": "DG39-N008",
+  "enunciado": "El perfil de los dientes de la mayoría de los engranajes actuales es:",
+  "opciones": {
+   "a": "una cicloide",
+   "b": "una evolvente de circunferencia",
+   "c": "una espiral de Arquímedes",
+   "d": "una parábola"
+  },
+  "correcta": "b",
+  "cita": "Tema 39, apdo. 6.9",
+  "explicacion": "La evolvente. La cicloide (y epicicloide) se usó en engranajes cicloidales; la espiral de Arquímedes en levas.",
+  "temas": {
+   "sec-dibujo": 39
+  },
+  "probable": false
+ },
+ {
+  "id": "DG39-N009",
+  "enunciado": "La curva que describe un punto de una circunferencia que rueda sin deslizar por el interior de otra es:",
+  "opciones": {
+   "a": "evolvente",
+   "b": "cicloide",
+   "c": "hipocicloide",
+   "d": "epicicloide"
+  },
+  "correcta": "c",
+  "cita": "Tema 39, apdo. 6.9",
+  "explicacion": "Por el interior: hipocicloide. Por el exterior: epicicloide; sobre recta: cicloide.",
+  "temas": {
+   "sec-dibujo": 39
+  },
+  "probable": false
+ },
+ {
+  "id": "DG39-N010",
+  "enunciado": "La planta de la columnata de la plaza de San Pedro de Bernini es:",
+  "opciones": {
+   "a": "una hipérbola",
+   "b": "un círculo",
+   "c": "una elipse exacta",
+   "d": "un óvalo de arcos de circunferencia"
+  },
+  "correcta": "d",
+  "cita": "Tema 39, apdo. 6.10",
+  "explicacion": "Es un óvalo: ejemplo clásico para no confundirlo con la elipse.",
+  "temas": {
+   "sec-dibujo": 39
+  },
+  "probable": false
+ }
+]

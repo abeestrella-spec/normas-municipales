@@ -38,7 +38,7 @@ def mm2html(s):
         if m: o.append(f'<div class="mm l{len(m[1])}">{html.escape(m[2])}</div>')
         elif l.strip().startswith('- '): ind=(len(l)-len(l.lstrip()))//2; o.append(f'<div class="mm leaf" style="margin-left:{6+ind*4}mm">• {html.escape(l.strip()[2:])}</div>')
     return ''.join(o)
-NAMES={'sacyl-aux':'Sacyl · Auxiliar Administrativo · Orden SAN/1378/2026','sacyl-adm':'Sacyl · Administrativo · Orden SAN/1399/2025','jcyl-aux':'Junta de Castilla y León · Auxiliar Administrativo · programa 2024/25','ayto-aux':'Ayuntamiento de Salamanca · Auxiliar Administrativo · bases 2019','pl-ayto':'Ayuntamiento de Salamanca · Agente de Policía Local · bases 2024'}
+NAMES={'sacyl-aux':'Sacyl · Auxiliar Administrativo · Orden SAN/1378/2026','sacyl-adm':'Sacyl · Administrativo · Orden SAN/1399/2025','jcyl-aux':'Junta de Castilla y León · Auxiliar Administrativo · programa 2024/25','ayto-aux':'Ayuntamiento de Salamanca · Auxiliar Administrativo · bases 2019','pl-ayto':'Ayuntamiento de Salamanca · Agente de Policía Local · bases 2024','sec-dibujo':'Junta de Castilla y León · Profesorado de Secundaria · Dibujo (0590-009) · temario de 1993'}
 css=open('/tmp/scripts/tema.css').read()
 only=sys.argv[1:]
 index=[]
@@ -61,7 +61,7 @@ for conv,lst in mapa['convocatorias'].items():
             mm+=mm2html(MOD[mo]['mapa'])
         prac=''
         for mo in used:
-            if conv=='pl-ayto' and MOD[mo]['prac']:
+            if conv in ('pl-ayto','sec-dibujo') and MOD[mo]['prac']:
                 last=max(int(k) for k in MOD[mo]['temas'].get(conv,{}) if k.isdigit())
                 if t==last: prac+=MOD[mo]['prac']+'\n'
         if not body: print('SIN TEXTO',conv,t,x['modulos']); continue

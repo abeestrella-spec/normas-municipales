@@ -1,0 +1,1532 @@
+[
+ {
+  "id": "DD40-N001",
+  "enunciado": "El tratado en el que Vitruvio distingue ichnographia, orthographia y scaenographia es:",
+  "opciones": {
+   "a": "De re aedificatoria",
+   "b": "De prospectiva pingendi",
+   "c": "Underweysung der Messung",
+   "d": "De architectura"
+  },
+  "correcta": "d",
+  "cita": "Tema 40, apdo. 1.3",
+  "explicacion": "De architectura (s. I a. C.). De re aedificatoria es de Alberti; De prospectiva pingendi, de Piero della Francesca; Underweysung der Messung, de Durero (1525).",
+  "temas": {
+   "sec-dibujo": 40
+  },
+  "probable": false
+ },
+ {
+  "id": "DD40-N002",
+  "enunciado": "La Géométrie descriptive de Gaspard Monge se publicó en:",
+  "opciones": {
+   "a": "1639",
+   "b": "1737",
+   "c": "1799",
+   "d": "1822"
+  },
+  "correcta": "c",
+  "cita": "Tema 40, apdo. 1.3",
+  "explicacion": "1799 (lecciones de 1795). 1639 es el Brouillon project de Desargues; 1737, el inicio del tratado de Frézier; 1822, el Traité de Poncelet.",
+  "temas": {
+   "sec-dibujo": 40
+  },
+  "probable": false
+ },
+ {
+  "id": "DD40-N003",
+  "enunciado": "¿Qué propiedad NO conserva la proyección central?",
+  "opciones": {
+   "a": "La pertenencia",
+   "b": "El paralelismo",
+   "c": "La alineación",
+   "d": "La razón doble"
+  },
+  "correcta": "b",
+  "cita": "Tema 40, apdo. 1.5",
+  "explicacion": "En la central las paralelas concurren en un punto de fuga. Pertenencia, alineación y razón doble se conservan en todo tipo de proyección.",
+  "temas": {
+   "sec-dibujo": 40
+  },
+  "probable": false
+ },
+ {
+  "id": "DD40-N004",
+  "enunciado": "El sistema diédrico utiliza una proyección:",
+  "opciones": {
+   "a": "Cilíndrica ortogonal",
+   "b": "Central",
+   "c": "Cilíndrica oblicua",
+   "d": "Central con cuadro inclinado"
+  },
+  "correcta": "a",
+  "cita": "Tema 40, apdo. 1.4",
+  "explicacion": "Diédrico, acotados y axonometrías ortogonales usan la cilíndrica ortogonal. La oblicua es la de la caballera; la central, la de la cónica.",
+  "temas": {
+   "sec-dibujo": 40
+  },
+  "probable": false
+ },
+ {
+  "id": "DD40-N005",
+  "enunciado": "Entre una figura plana y su proyección cilíndrica sobre un plano existe una relación de:",
+  "opciones": {
+   "a": "Homología",
+   "b": "Inversión",
+   "c": "Homotecia de razón negativa",
+   "d": "Afinidad"
+  },
+  "correcta": "d",
+  "cita": "Tema 40, apdo. 1.5",
+  "explicacion": "Proyección cilíndrica: afinidad (centro impropio). Homología corresponde a la central; inversión y homotecia no describen la proyección paralela en general.",
+  "temas": {
+   "sec-dibujo": 40
+  },
+  "probable": false
+ },
+ {
+  "id": "DD40-N006",
+  "enunciado": "El sistema de planos acotados consigue la reversibilidad mediante:",
+  "opciones": {
+   "a": "Dos proyecciones ortogonales",
+   "b": "Una proyección central y el punto de vista",
+   "c": "Una proyección ortogonal y la cota de cada punto",
+   "d": "Una proyección oblicua con coeficiente de reducción"
+  },
+  "correcta": "c",
+  "cita": "Tema 40, apdo. 1.6",
+  "explicacion": "Una proyección y un número (cota). Dos proyecciones es el diédrico; la central con punto de vista, la cónica; la oblicua con coeficiente, la caballera.",
+  "temas": {
+   "sec-dibujo": 40
+  },
+  "probable": false
+ },
+ {
+  "id": "DD40-N007",
+  "enunciado": "¿Cuál de estos es un sistema de medida?",
+  "opciones": {
+   "a": "Perspectiva caballera",
+   "b": "Planos acotados",
+   "c": "Isométrica",
+   "d": "Perspectiva cónica oblicua"
+  },
+  "correcta": "b",
+  "cita": "Tema 40, apdo. 1.6",
+  "explicacion": "Diédrico y acotados son sistemas de medida; caballera, isométrica y cónica son perspectivos.",
+  "temas": {
+   "sec-dibujo": 40
+  },
+  "probable": false
+ },
+ {
+  "id": "DD40-N008",
+  "enunciado": "La primera publicación impresa de desarrollos de poliedros se atribuye a:",
+  "opciones": {
+   "a": "Durero (1525)",
+   "b": "Piero della Francesca (h. 1475)",
+   "c": "Philibert de l'Orme (1567)",
+   "d": "Desargues (1639)"
+  },
+  "correcta": "a",
+  "cita": "Tema 40, apdo. 1.3",
+  "explicacion": "Durero, Underweysung der Messung. Piero trató la perspectiva; De l'Orme, la estereotomía; Desargues, las cónicas proyectivas.",
+  "temas": {
+   "sec-dibujo": 40
+  },
+  "probable": false
+ },
+ {
+  "id": "DD40-N009",
+  "enunciado": "Una figura plana se proyecta en verdadera magnitud en proyección cilíndrica cuando es:",
+  "opciones": {
+   "a": "Perpendicular al plano de proyección",
+   "b": "Oblicua a 45°",
+   "c": "Paralela a los rayos proyectantes",
+   "d": "Paralela al plano de proyección"
+  },
+  "correcta": "d",
+  "cita": "Tema 40, apdo. 1.5",
+  "explicacion": "Solo las figuras paralelas al plano se ven en VM. Si es perpendicular (o paralela a los rayos) se proyecta como un segmento.",
+  "temas": {
+   "sec-dibujo": 40
+  },
+  "probable": false
+ },
+ {
+  "id": "DD40-N010",
+  "enunciado": "La norma UNE-EN ISO que trata los métodos de proyección es la:",
+  "opciones": {
+   "a": "ISO 128",
+   "b": "ISO 216",
+   "c": "ISO 5456",
+   "d": "ISO 3098"
+  },
+  "correcta": "c",
+  "cita": "Tema 40, apdo. 1.8",
+  "explicacion": "UNE-EN ISO 5456 (métodos de proyección). La 128 son principios de representación; la 216, formatos de papel; la 3098, rotulación.",
+  "temas": {
+   "sec-dibujo": 40
+  },
+  "probable": false
+ },
+ {
+  "id": "DD41-N001",
+  "enunciado": "Un punto con proyecciones coincidentes está en:",
+  "opciones": {
+   "a": "El primer bisector",
+   "b": "El segundo bisector",
+   "c": "La línea de tierra necesariamente",
+   "d": "El plano horizontal"
+  },
+  "correcta": "b",
+  "cita": "Tema 41, apdo. 2.3",
+  "explicacion": "Cota = −alejamiento: segundo bisector. En el primero son simétricas respecto a LT; en la LT ambas están sobre ella.",
+  "temas": {
+   "sec-dibujo": 41
+  },
+  "probable": false
+ },
+ {
+  "id": "DD41-N002",
+  "enunciado": "La cota de un punto es su distancia al:",
+  "opciones": {
+   "a": "Plano horizontal",
+   "b": "Plano vertical",
+   "c": "Plano de perfil",
+   "d": "Primer bisector"
+  },
+  "correcta": "a",
+  "cita": "Tema 41, apdo. 2.2",
+  "explicacion": "Cota = altura sobre el PH. La distancia al PV es el alejamiento; al plano de perfil, la abscisa.",
+  "temas": {
+   "sec-dibujo": 41
+  },
+  "probable": false
+ },
+ {
+  "id": "DD41-N003",
+  "enunciado": "Un punto del tercer diedro tiene:",
+  "opciones": {
+   "a": "Cota + y alejamiento +",
+   "b": "Cota + y alejamiento −",
+   "c": "Cota − y alejamiento +",
+   "d": "Cota − y alejamiento −"
+  },
+  "correcta": "d",
+  "cita": "Tema 41, apdo. 2.3",
+  "explicacion": "Tercer diedro: debajo del PH y detrás del PV. (+,+) es el primero; (+,−) el segundo; (−,+) el cuarto.",
+  "temas": {
+   "sec-dibujo": 41
+  },
+  "probable": false
+ },
+ {
+  "id": "DD41-N004",
+  "enunciado": "Una recta frontal tiene:",
+  "opciones": {
+   "a": "La proyección vertical paralela a la LT",
+   "b": "Las dos proyecciones paralelas a la LT",
+   "c": "La proyección horizontal paralela a la LT",
+   "d": "La proyección vertical reducida a un punto"
+  },
+  "correcta": "c",
+  "cita": "Tema 41, apdo. 2.4",
+  "explicacion": "Frontal: paralela al PV, r' paralela a LT y r'' en VM. La horizontal tiene r'' paralela; la paralela a LT, las dos; la de punta, r'' es un punto.",
+  "temas": {
+   "sec-dibujo": 41
+  },
+  "probable": false
+ },
+ {
+  "id": "DD41-N005",
+  "enunciado": "La regla de pertenencia punto-recta no basta para la recta:",
+  "opciones": {
+   "a": "Horizontal",
+   "b": "De perfil",
+   "c": "De punta",
+   "d": "Del segundo bisector"
+  },
+  "correcta": "b",
+  "cita": "Tema 41, apdo. 2.4",
+  "explicacion": "En la recta de perfil las dos proyecciones están en la misma línea de referencia: hace falta la tercera proyección.",
+  "temas": {
+   "sec-dibujo": 41
+  },
+  "probable": false
+ },
+ {
+  "id": "DD41-N006",
+  "enunciado": "Un plano de canto tiene:",
+  "opciones": {
+   "a": "α₂ oblicua y α₁ perpendicular a LT",
+   "b": "α₁ oblicua y α₂ perpendicular a LT",
+   "c": "Las dos trazas paralelas a LT",
+   "d": "Las dos trazas perpendiculares a LT"
+  },
+  "correcta": "a",
+  "cita": "Tema 41, apdo. 2.5",
+  "explicacion": "De canto = proyectante vertical: α₂ oblicua, α₁ perpendicular a LT. α₁ oblicua y α₂ perpendicular es el proyectante horizontal; trazas paralelas a LT, plano paralelo a LT; ambas perpendiculares, plano de perfil.",
+  "temas": {
+   "sec-dibujo": 41
+  },
+  "probable": false
+ },
+ {
+  "id": "DD41-N007",
+  "enunciado": "La proyección horizontal de una horizontal de un plano es:",
+  "opciones": {
+   "a": "Perpendicular a α₁",
+   "b": "Paralela a α₂",
+   "c": "Paralela a la LT",
+   "d": "Paralela a α₁"
+  },
+  "correcta": "d",
+  "cita": "Tema 41, apdo. 2.5",
+  "explicacion": "h' paralela a α₁ y h'' paralela a LT. La perpendicular a α₁ es la recta de máxima pendiente.",
+  "temas": {
+   "sec-dibujo": 41
+  },
+  "probable": false
+ },
+ {
+  "id": "DD41-N008",
+  "enunciado": "Una recta está contenida en un plano si:",
+  "opciones": {
+   "a": "Sus proyecciones son paralelas a las trazas",
+   "b": "Corta a la LT",
+   "c": "Sus trazas están sobre las trazas homónimas del plano",
+   "d": "Es perpendicular a α₁"
+  },
+  "correcta": "c",
+  "cita": "Tema 41, apdo. 2.5",
+  "explicacion": "Condición de pertenencia: H sobre α₁ y V sobre α₂.",
+  "temas": {
+   "sec-dibujo": 41
+  },
+  "probable": false
+ },
+ {
+  "id": "DD41-N009",
+  "enunciado": "El primer paso para hallar la intersección de una recta con un plano es:",
+  "opciones": {
+   "a": "Cortar r'' con α₂",
+   "b": "Trazar por la recta un plano auxiliar, normalmente proyectante",
+   "c": "Abatir el plano",
+   "d": "Hallar la tercera proyección"
+  },
+  "correcta": "b",
+  "cita": "Tema 41, apdo. 2.6",
+  "explicacion": "Plano auxiliar que contenga a r; después, intersección de planos y corte con r. Cortar r'' con α₂ da solo la traza vertical de r.",
+  "temas": {
+   "sec-dibujo": 41
+  },
+  "probable": false
+ },
+ {
+  "id": "DD41-N010",
+  "enunciado": "Dos planos con las trazas horizontales paralelas se cortan según una recta:",
+  "opciones": {
+   "a": "Horizontal",
+   "b": "Frontal",
+   "c": "De punta",
+   "d": "Que corta a la LT"
+  },
+  "correcta": "a",
+  "cita": "Tema 41, apdo. 2.6",
+  "explicacion": "La intersección es paralela a las trazas paralelas: horizontal.",
+  "temas": {
+   "sec-dibujo": 41
+  },
+  "probable": false
+ },
+ {
+  "id": "DD42-N001",
+  "enunciado": "Si una recta es perpendicular a un plano, sus proyecciones son:",
+  "opciones": {
+   "a": "Paralelas a las trazas",
+   "b": "Perpendiculares a la LT",
+   "c": "Coincidentes",
+   "d": "Perpendiculares a las trazas homónimas"
+  },
+  "correcta": "d",
+  "cita": "Tema 42, apdo. 3.3",
+  "explicacion": "Teorema fundamental: p' ⟂ α₁ y p'' ⟂ α₂ (salvo planos paralelos a la LT).",
+  "temas": {
+   "sec-dibujo": 42
+  },
+  "probable": false
+ },
+ {
+  "id": "DD42-N002",
+  "enunciado": "Dos rectas perpendiculares en el espacio tienen proyecciones perpendiculares:",
+  "opciones": {
+   "a": "Siempre",
+   "b": "Nunca",
+   "c": "Solo si una de ellas es horizontal o frontal (en la proyección correspondiente)",
+   "d": "Solo si se cruzan"
+  },
+  "correcta": "c",
+  "cita": "Tema 42, apdo. 3.3",
+  "explicacion": "Por el teorema del ángulo recto, solo si un lado es paralelo al plano de proyección.",
+  "temas": {
+   "sec-dibujo": 42
+  },
+  "probable": false
+ },
+ {
+  "id": "DD42-N003",
+  "enunciado": "En el método del triángulo, los catetos son la proyección horizontal y:",
+  "opciones": {
+   "a": "La diferencia de alejamientos",
+   "b": "La diferencia de cotas",
+   "c": "La suma de cotas",
+   "d": "La proyección vertical"
+  },
+  "correcta": "b",
+  "cita": "Tema 42, apdo. 3.4",
+  "explicacion": "Con A'B' y Δz se obtiene la VM y el ángulo con el PH. Con A''B'' se usa Δy.",
+  "temas": {
+   "sec-dibujo": 42
+  },
+  "probable": false
+ },
+ {
+  "id": "DD42-N004",
+  "enunciado": "Un segmento con proyección horizontal de 120 mm y diferencia de cotas de 50 mm mide en VM:",
+  "opciones": {
+   "a": "130 mm",
+   "b": "170 mm",
+   "c": "110 mm",
+   "d": "144 mm"
+  },
+  "correcta": "a",
+  "cita": "Tema 42, apdo. 3.4",
+  "explicacion": "√(120² + 50²) = 130 mm. 170 es la suma; 110 una resta mal hecha; 144 no corresponde.",
+  "temas": {
+   "sec-dibujo": 42
+  },
+  "probable": false
+ },
+ {
+  "id": "DD42-N005",
+  "enunciado": "La suma de los ángulos que forma una recta con el PH y el PV es:",
+  "opciones": {
+   "a": "Mayor o igual que 90°",
+   "b": "Siempre 90°",
+   "c": "Entre 90° y 180°",
+   "d": "Menor o igual que 90°"
+  },
+  "correcta": "d",
+  "cita": "Tema 42, apdo. 3.6",
+  "explicacion": "Recta: ≤ 90° (90° si es de perfil). Entre 90° y 180° es la condición del plano.",
+  "temas": {
+   "sec-dibujo": 42
+  },
+  "probable": false
+ },
+ {
+  "id": "DD42-N006",
+  "enunciado": "El ángulo de un plano con el PH se mide con:",
+  "opciones": {
+   "a": "Su recta de máxima inclinación",
+   "b": "Una frontal del plano",
+   "c": "Su recta de máxima pendiente",
+   "d": "La LT"
+  },
+  "correcta": "c",
+  "cita": "Tema 42, apdo. 3.6",
+  "explicacion": "La recta de máxima pendiente da el ángulo con el PH; la de máxima inclinación, el ángulo con el PV.",
+  "temas": {
+   "sec-dibujo": 42
+  },
+  "probable": false
+ },
+ {
+  "id": "DD42-N007",
+  "enunciado": "Para la mínima distancia entre dos rectas que se cruzan por cambios de plano, hay que:",
+  "opciones": {
+   "a": "Poner las dos rectas frontales",
+   "b": "Poner una de ellas de punta",
+   "c": "Abatir una sobre el PH",
+   "d": "Hallar sus trazas"
+  },
+  "correcta": "b",
+  "cita": "Tema 42, apdo. 3.5",
+  "explicacion": "Con una recta de punta, la distancia se ve en VM como perpendicular a la otra proyección.",
+  "temas": {
+   "sec-dibujo": 42
+  },
+  "probable": false
+ },
+ {
+  "id": "DD42-N008",
+  "enunciado": "El ángulo de una recta con un plano se obtiene midiendo el ángulo φ con la perpendicular al plano y tomando:",
+  "opciones": {
+   "a": "90° − φ",
+   "b": "φ",
+   "c": "180° − φ",
+   "d": "2φ"
+  },
+  "correcta": "a",
+  "cita": "Tema 42, apdo. 3.6",
+  "explicacion": "El ángulo recta-plano es el complementario del ángulo recta-perpendicular.",
+  "temas": {
+   "sec-dibujo": 42
+  },
+  "probable": false
+ },
+ {
+  "id": "DD42-N009",
+  "enunciado": "Una recta es paralela a un plano si:",
+  "opciones": {
+   "a": "Es perpendicular a sus trazas",
+   "b": "Corta a la LT en el mismo punto que las trazas",
+   "c": "Tiene las proyecciones paralelas a la LT",
+   "d": "Es paralela a alguna recta del plano"
+  },
+  "correcta": "d",
+  "cita": "Tema 42, apdo. 3.2",
+  "explicacion": "Condición de paralelismo recta-plano.",
+  "temas": {
+   "sec-dibujo": 42
+  },
+  "probable": false
+ },
+ {
+  "id": "DD42-N010",
+  "enunciado": "El lugar de los puntos que equidistan de los extremos de un segmento en el espacio es:",
+  "opciones": {
+   "a": "Una recta mediatriz",
+   "b": "Un cilindro",
+   "c": "Un plano mediador",
+   "d": "Una esfera"
+  },
+  "correcta": "c",
+  "cita": "Tema 42, apdo. 3.7",
+  "explicacion": "Plano perpendicular al segmento por su punto medio. La mediatriz es el lugar en el plano.",
+  "temas": {
+   "sec-dibujo": 42
+  },
+  "probable": false
+ },
+ {
+  "id": "DD43-N001",
+  "enunciado": "En un giro de eje vertical, ¿qué se conserva?",
+  "opciones": {
+   "a": "El alejamiento",
+   "b": "La cota",
+   "c": "La proyección horizontal",
+   "d": "La traza vertical"
+  },
+  "correcta": "b",
+  "cita": "Tema 43, apdo. 4.3",
+  "explicacion": "Con eje vertical, el punto se mueve en un plano horizontal: la cota no cambia y A'' se desplaza paralelo a la LT.",
+  "temas": {
+   "sec-dibujo": 43
+  },
+  "probable": false
+ },
+ {
+  "id": "DD43-N002",
+  "enunciado": "En un cambio de plano vertical se conservan:",
+  "opciones": {
+   "a": "La proyección horizontal y la cota",
+   "b": "La proyección vertical y la cota",
+   "c": "La proyección horizontal y el alejamiento",
+   "d": "Las dos proyecciones"
+  },
+  "correcta": "a",
+  "cita": "Tema 43, apdo. 4.5",
+  "explicacion": "Se conserva el PH: proyección horizontal y cota. En el cambio horizontal se conservan la proyección vertical y el alejamiento.",
+  "temas": {
+   "sec-dibujo": 43
+  },
+  "probable": false
+ },
+ {
+  "id": "DD43-N003",
+  "enunciado": "Para que una recta oblicua quede frontal por cambio de plano, la nueva LT debe ser:",
+  "opciones": {
+   "a": "Perpendicular a r'",
+   "b": "Paralela a r''",
+   "c": "Perpendicular a r''",
+   "d": "Paralela a r'"
+  },
+  "correcta": "d",
+  "cita": "Tema 43, apdo. 4.5",
+  "explicacion": "LT₁ ∥ r': la nueva proyección vertical está en VM.",
+  "temas": {
+   "sec-dibujo": 43
+  },
+  "probable": false
+ },
+ {
+  "id": "DD43-N004",
+  "enunciado": "Para poner de canto un plano oblicuo con un cambio de plano vertical, la nueva LT es:",
+  "opciones": {
+   "a": "Paralela a α₁",
+   "b": "Paralela a α₂",
+   "c": "Perpendicular a α₁",
+   "d": "Perpendicular a α₂"
+  },
+  "correcta": "c",
+  "cita": "Tema 43, apdo. 4.5",
+  "explicacion": "LT₁ ⟂ α₁: el plano queda perpendicular al nuevo PV.",
+  "temas": {
+   "sec-dibujo": 43
+  },
+  "probable": false
+ },
+ {
+  "id": "DD43-N005",
+  "enunciado": "Entre la proyección horizontal de una figura y su abatimiento sobre el PH existe:",
+  "opciones": {
+   "a": "Una homología de centro el vértice",
+   "b": "Una afinidad de eje la charnela",
+   "c": "Una homotecia",
+   "d": "Una simetría central"
+  },
+  "correcta": "b",
+  "cita": "Tema 43, apdo. 4.4",
+  "explicacion": "Afinidad ortogonal de eje la charnela α₁ y dirección perpendicular a ella.",
+  "temas": {
+   "sec-dibujo": 43
+  },
+  "probable": false
+ },
+ {
+  "id": "DD43-N006",
+  "enunciado": "El radio de giro de un punto A al abatir un plano sobre el PH es:",
+  "opciones": {
+   "a": "La hipotenusa del triángulo de catetos la distancia A'-charnela y la cota de A",
+   "b": "La cota de A",
+   "c": "La distancia de A' a la charnela",
+   "d": "El alejamiento de A"
+  },
+  "correcta": "a",
+  "cita": "Tema 43, apdo. 4.4",
+  "explicacion": "Es la distancia real de A a la charnela; llevar solo la cota es la trampa típica.",
+  "temas": {
+   "sec-dibujo": 43
+  },
+  "probable": false
+ },
+ {
+  "id": "DD43-N007",
+  "enunciado": "¿Qué método se considera el más indicado para obtener la VM de una figura plana contenida en un plano oblicuo?",
+  "opciones": {
+   "a": "Un giro de eje vertical",
+   "b": "Un cambio de plano horizontal",
+   "c": "El método del triángulo",
+   "d": "El abatimiento"
+  },
+  "correcta": "d",
+  "cita": "Tema 43, apdo. 4.6",
+  "explicacion": "El abatimiento lleva la figura en una sola operación al plano de proyección. Un giro o un cambio de plano necesitan dos.",
+  "temas": {
+   "sec-dibujo": 43
+  },
+  "probable": false
+ },
+ {
+  "id": "DD43-N008",
+  "enunciado": "Para medir el diedro de dos planos con cambios de plano se pone:",
+  "opciones": {
+   "a": "Uno de los planos horizontal",
+   "b": "Las trazas paralelas a la LT",
+   "c": "La arista de intersección de punta",
+   "d": "Una de las trazas sobre la LT"
+  },
+  "correcta": "c",
+  "cita": "Tema 43, apdo. 4.5",
+  "explicacion": "Con la arista de punta, los dos planos se ven de canto y su ángulo es el diedro.",
+  "temas": {
+   "sec-dibujo": 43
+  },
+  "probable": false
+ },
+ {
+  "id": "DD43-N009",
+  "enunciado": "Al girar un plano alrededor de un eje vertical, la traza horizontal:",
+  "opciones": {
+   "a": "Se traslada paralela a sí misma",
+   "b": "Se mantiene tangente a una circunferencia de centro el eje",
+   "c": "No cambia",
+   "d": "Pasa a ser paralela a la LT siempre"
+  },
+  "correcta": "b",
+  "cita": "Tema 43, apdo. 4.3",
+  "explicacion": "El punto de α₁ más próximo al eje describe una circunferencia; la traza girada es tangente a ella.",
+  "temas": {
+   "sec-dibujo": 43
+  },
+  "probable": false
+ },
+ {
+  "id": "DD43-N010",
+  "enunciado": "El criterio de Dibujo Técnico II que pide resolver problemas con abatimientos, giros y cambios de plano 'reflexionando sobre los métodos' es el:",
+  "opciones": {
+   "a": "3.2",
+   "b": "2.3",
+   "c": "3.5",
+   "d": "4.1"
+  },
+  "correcta": "a",
+  "cita": "Tema 43, apdo. 4.1",
+  "explicacion": "Criterio 3.2 (Decreto 40/2022). El 3.5 trata de planos acotados; el 4.1, de documentación gráfica de proyectos.",
+  "temas": {
+   "sec-dibujo": 43
+  },
+  "probable": false
+ },
+ {
+  "id": "DD44-N001",
+  "enunciado": "Una superficie radiada de vértice impropio y directriz curva es una superficie:",
+  "opciones": {
+   "a": "Cónica",
+   "b": "Piramidal",
+   "c": "Esférica",
+   "d": "Cilíndrica"
+  },
+  "correcta": "d",
+  "cita": "Tema 44, apdo. 5.2",
+  "explicacion": "Vértice impropio: generatrices paralelas, superficie cilíndrica. Con vértice propio sería cónica; con directriz poligonal, prismática o piramidal.",
+  "temas": {
+   "sec-dibujo": 44
+  },
+  "probable": false
+ },
+ {
+  "id": "DD44-N002",
+  "enunciado": "¿Cuál de estas superficies es reglada pero NO desarrollable?",
+  "opciones": {
+   "a": "Cono oblicuo",
+   "b": "Cilindro recto",
+   "c": "Hiperboloide de una hoja",
+   "d": "Superficie prismática"
+  },
+  "correcta": "c",
+  "cita": "Tema 44, apdo. 5.2",
+  "explicacion": "El hiperboloide de una hoja es reglado alabeado. Las radiadas (cono, cilindro, prisma) son desarrollables.",
+  "temas": {
+   "sec-dibujo": 44
+  },
+  "probable": false
+ },
+ {
+  "id": "DD44-N003",
+  "enunciado": "En la sección plana de un cono, la base y la proyección de la sección se relacionan por una homología cuyo centro es:",
+  "opciones": {
+   "a": "El centro de la base",
+   "b": "La proyección del vértice",
+   "c": "Un punto impropio",
+   "d": "La traza vertical del plano"
+  },
+  "correcta": "b",
+  "cita": "Tema 44, apdo. 5.4",
+  "explicacion": "Centro: V'; eje: traza del plano secante en el plano de la base. Con centro impropio sería afinidad (cilindro).",
+  "temas": {
+   "sec-dibujo": 44
+  },
+  "probable": false
+ },
+ {
+  "id": "DD44-N004",
+  "enunciado": "Un plano que corta a un cono de revolución paralelamente a una sola generatriz produce:",
+  "opciones": {
+   "a": "Una parábola",
+   "b": "Una elipse",
+   "c": "Una hipérbola",
+   "d": "Dos generatrices"
+  },
+  "correcta": "a",
+  "cita": "Tema 44, apdo. 5.4",
+  "explicacion": "Paralelo a una generatriz: parábola. A dos: hipérbola. Si corta a todas: elipse. Por el vértice: generatrices.",
+  "temas": {
+   "sec-dibujo": 44
+  },
+  "probable": false
+ },
+ {
+  "id": "DD44-N005",
+  "enunciado": "Los focos de las secciones cónicas se demuestran con dos esferas inscritas en el cono tangentes al plano. Se debe a:",
+  "opciones": {
+   "a": "Apolonio",
+   "b": "Pascal",
+   "c": "Monge",
+   "d": "Dandelin"
+  },
+  "correcta": "d",
+  "cita": "Tema 44, apdo. 5.4",
+  "explicacion": "Germinal Pierre Dandelin, 1822.",
+  "temas": {
+   "sec-dibujo": 44
+  },
+  "probable": false
+ },
+ {
+  "id": "DD44-N006",
+  "enunciado": "Un cono recto tiene radio de base 30 mm y generatriz 90 mm. El ángulo del sector de su desarrollo es:",
+  "opciones": {
+   "a": "90°",
+   "b": "180°",
+   "c": "120°",
+   "d": "60°"
+  },
+  "correcta": "c",
+  "cita": "Tema 44, apdo. 5.6",
+  "explicacion": "θ = 360° · 30 / 90 = 120°.",
+  "temas": {
+   "sec-dibujo": 44
+  },
+  "probable": false
+ },
+ {
+  "id": "DD44-N007",
+  "enunciado": "Un cilindro recto de radio 25 mm se corta por un plano que forma 30° con las generatrices. El eje mayor de la elipse sección mide:",
+  "opciones": {
+   "a": "50 mm",
+   "b": "100 mm",
+   "c": "86,6 mm",
+   "d": "57,7 mm"
+  },
+  "correcta": "b",
+  "cita": "Tema 44, apdo. 5.4",
+  "explicacion": "Semieje mayor = r / sen 30° = 50 mm; eje mayor = 100 mm. 50 mm es el eje menor (2r).",
+  "temas": {
+   "sec-dibujo": 44
+  },
+  "probable": false
+ },
+ {
+  "id": "DD44-N008",
+  "enunciado": "El método adecuado para desarrollar un cilindro oblicuo es:",
+  "opciones": {
+   "a": "La sección recta, que se desarrolla como un segmento",
+   "b": "Triangulación desde el vértice",
+   "c": "Husos",
+   "d": "Proyección cónica sobre el plano de la base"
+  },
+  "correcta": "a",
+  "cita": "Tema 44, apdo. 5.6",
+  "explicacion": "La sección recta se rectifica y las generatrices quedan perpendiculares. La triangulación es para el cono oblicuo.",
+  "temas": {
+   "sec-dibujo": 44
+  },
+  "probable": false
+ },
+ {
+  "id": "DD44-N009",
+  "enunciado": "La transformada de la sección de un cilindro recto por un plano oblicuo a sus generatrices es:",
+  "opciones": {
+   "a": "Una recta",
+   "b": "Un arco de circunferencia",
+   "c": "Una parábola",
+   "d": "Una sinusoide"
+  },
+  "correcta": "d",
+  "cita": "Tema 44, apdo. 5.7",
+  "explicacion": "Sinusoide de un periodo en 2πr. La sección recta se transforma en recta; el paralelo de un cono, en arco.",
+  "temas": {
+   "sec-dibujo": 44
+  },
+  "probable": false
+ },
+ {
+  "id": "DD44-N010",
+  "enunciado": "La hélice cilíndrica se transforma en el desarrollo del cilindro en:",
+  "opciones": {
+   "a": "Una sinusoide",
+   "b": "Una espiral de Arquímedes",
+   "c": "Una recta",
+   "d": "Una circunferencia"
+  },
+  "correcta": "c",
+  "cita": "Tema 44, apdo. 5.7",
+  "explicacion": "Es una geodésica: diagonal del rectángulo 2πr × paso.",
+  "temas": {
+   "sec-dibujo": 44
+  },
+  "probable": false
+ },
+ {
+  "id": "DD45-N001",
+  "enunciado": "El teorema de Euler para poliedros convexos establece que:",
+  "opciones": {
+   "a": "C + A = V + 2",
+   "b": "C + V = A + 2",
+   "c": "V + A = C + 2",
+   "d": "C · V = A + 2"
+  },
+  "correcta": "b",
+  "cita": "Tema 45, apdo. 6.2",
+  "explicacion": "C + V = A + 2 (cubo: 6 + 8 = 12 + 2).",
+  "temas": {
+   "sec-dibujo": 45
+  },
+  "probable": false
+ },
+ {
+  "id": "DD45-N002",
+  "enunciado": "¿Cuántos poliedros regulares convexos existen?",
+  "opciones": {
+   "a": "5",
+   "b": "4",
+   "c": "13",
+   "d": "Infinitos"
+  },
+  "correcta": "a",
+  "cita": "Tema 45, apdo. 6.3",
+  "explicacion": "Cinco (Euclides, libro XIII). 13 son los arquimedianos; 4, los estrellados de Kepler-Poinsot.",
+  "temas": {
+   "sec-dibujo": 45
+  },
+  "probable": false
+ },
+ {
+  "id": "DD45-N003",
+  "enunciado": "El dual del dodecaedro es el:",
+  "opciones": {
+   "a": "Dodecaedro",
+   "b": "Hexaedro",
+   "c": "Octaedro",
+   "d": "Icosaedro"
+  },
+  "correcta": "d",
+  "cita": "Tema 45, apdo. 6.3",
+  "explicacion": "Dodecaedro-icosaedro; cubo-octaedro; el tetraedro es autodual.",
+  "temas": {
+   "sec-dibujo": 45
+  },
+  "probable": false
+ },
+ {
+  "id": "DD45-N004",
+  "enunciado": "La altura de un tetraedro regular de arista a es:",
+  "opciones": {
+   "a": "a·√3/2",
+   "b": "a·√2/2",
+   "c": "a·√6/3",
+   "d": "a·√3"
+  },
+  "correcta": "c",
+  "cita": "Tema 45, apdo. 6.3",
+  "explicacion": "a√6/3 ≈ 0,816 a. a√3/2 es la apotema de una cara; a√2/2, la distancia entre aristas opuestas; a√3, la diagonal del cubo.",
+  "temas": {
+   "sec-dibujo": 45
+  },
+  "probable": false
+ },
+ {
+  "id": "DD45-N005",
+  "enunciado": "La distancia mínima entre dos aristas opuestas de un tetraedro regular es 42,43 mm. Su arista mide aproximadamente:",
+  "opciones": {
+   "a": "30 mm",
+   "b": "60 mm",
+   "c": "51,96 mm",
+   "d": "42,43 mm"
+  },
+  "correcta": "b",
+  "cita": "Tema 45, apdo. 6.3",
+  "explicacion": "d = a√2/2 → a = d·√2 = 42,43 · 1,414 ≈ 60 mm.",
+  "temas": {
+   "sec-dibujo": 45
+  },
+  "probable": false
+ },
+ {
+  "id": "DD45-N006",
+  "enunciado": "Un hexaedro regular con una diagonal vertical se proyecta en planta como:",
+  "opciones": {
+   "a": "Un hexágono regular",
+   "b": "Un cuadrado",
+   "c": "Un rombo",
+   "d": "Un rectángulo"
+  },
+  "correcta": "a",
+  "cita": "Tema 45, apdo. 6.5",
+  "explicacion": "Hexágono regular de lado a√6/3.",
+  "temas": {
+   "sec-dibujo": 45
+  },
+  "probable": false
+ },
+ {
+  "id": "DD45-N007",
+  "enunciado": "Un hexaedro circunscrito a una esfera de radio 30 mm tiene arista:",
+  "opciones": {
+   "a": "30 mm",
+   "b": "34,6 mm",
+   "c": "42,4 mm",
+   "d": "60 mm"
+  },
+  "correcta": "d",
+  "cita": "Tema 45, apdo. 6.3",
+  "explicacion": "La esfera inscrita en el cubo tiene radio a/2 → a = 60 mm.",
+  "temas": {
+   "sec-dibujo": 45
+  },
+  "probable": false
+ },
+ {
+  "id": "DD45-N008",
+  "enunciado": "El diedro del octaedro regular mide aproximadamente:",
+  "opciones": {
+   "a": "70,53°",
+   "b": "90°",
+   "c": "109,47°",
+   "d": "138,19°"
+  },
+  "correcta": "c",
+  "cita": "Tema 45, apdo. 6.3",
+  "explicacion": "Octaedro 109,47°; tetraedro 70,53°; cubo 90°; icosaedro 138,19°.",
+  "temas": {
+   "sec-dibujo": 45
+  },
+  "probable": false
+ },
+ {
+  "id": "DD45-N009",
+  "enunciado": "La obra De divina proportione (1509), con poliedros dibujados por Leonardo, es de:",
+  "opciones": {
+   "a": "Piero della Francesca",
+   "b": "Luca Pacioli",
+   "c": "Wenzel Jamnitzer",
+   "d": "Johannes Kepler"
+  },
+  "correcta": "b",
+  "cita": "Tema 45, apdo. 6.8",
+  "explicacion": "Luca Pacioli. Piero escribió el Libellus de quinque corporibus; Jamnitzer, Perspectiva corporum regularium (1568); Kepler, Harmonices mundi (1619).",
+  "temas": {
+   "sec-dibujo": 45
+  },
+  "probable": false
+ },
+ {
+  "id": "DD45-N010",
+  "enunciado": "En el alzado de un poliedro es vista la arista que:",
+  "opciones": {
+   "a": "Está más cerca del observador (mayor alejamiento) y no queda tapada",
+   "b": "Tiene mayor cota",
+   "c": "Es paralela a la LT",
+   "d": "Tiene menor alejamiento"
+  },
+  "correcta": "a",
+  "cita": "Tema 45, apdo. 6.5",
+  "explicacion": "En alzado manda el alejamiento; en planta, la cota. El contorno aparente siempre se ve.",
+  "temas": {
+   "sec-dibujo": 45
+  },
+  "probable": false
+ },
+ {
+  "id": "DD46-N001",
+  "enunciado": "La sección plana de un prisma es, respecto a su base (en proyección):",
+  "opciones": {
+   "a": "Homológica",
+   "b": "Simétrica",
+   "c": "Inversa",
+   "d": "Afín"
+  },
+  "correcta": "d",
+  "cita": "Tema 46, apdo. 7.3",
+  "explicacion": "Aristas laterales paralelas: afinidad, con eje la traza del plano secante en el plano de la base.",
+  "temas": {
+   "sec-dibujo": 46
+  },
+  "probable": false
+ },
+ {
+  "id": "DD46-N002",
+  "enunciado": "En la sección de una pirámide, el centro de la homología entre base y sección es:",
+  "opciones": {
+   "a": "El centro de la base",
+   "b": "La traza del plano",
+   "c": "El vértice de la pirámide",
+   "d": "Un punto impropio"
+  },
+  "correcta": "c",
+  "cita": "Tema 46, apdo. 7.3",
+  "explicacion": "Las aristas laterales concurren en el vértice: centro de homología.",
+  "temas": {
+   "sec-dibujo": 46
+  },
+  "probable": false
+ },
+ {
+  "id": "DD46-N003",
+  "enunciado": "El número máximo de lados de una sección plana de un cubo es:",
+  "opciones": {
+   "a": "4",
+   "b": "6",
+   "c": "5",
+   "d": "8"
+  },
+  "correcta": "b",
+  "cita": "Tema 46, apdo. 7.2",
+  "explicacion": "No puede superar el número de caras (6).",
+  "temas": {
+   "sec-dibujo": 46
+  },
+  "probable": false
+ },
+ {
+  "id": "DD46-N004",
+  "enunciado": "La sección de un cubo por un plano perpendicular a una diagonal en su punto medio es:",
+  "opciones": {
+   "a": "Un hexágono regular",
+   "b": "Un triángulo equilátero",
+   "c": "Un cuadrado",
+   "d": "Un pentágono regular"
+  },
+  "correcta": "a",
+  "cita": "Tema 46, apdo. 7.5",
+  "explicacion": "Hexágono regular de lado a√2/2, por los puntos medios de seis aristas.",
+  "temas": {
+   "sec-dibujo": 46
+  },
+  "probable": false
+ },
+ {
+  "id": "DD46-N005",
+  "enunciado": "La sección de un tetraedro regular de arista 80 mm por un plano paralelo a dos aristas opuestas y equidistante de ellas es:",
+  "opciones": {
+   "a": "Un triángulo equilátero de 40 mm",
+   "b": "Un rombo de diagonales 80 y 40",
+   "c": "Un cuadrado de 80 mm",
+   "d": "Un cuadrado de 40 mm de lado"
+  },
+  "correcta": "d",
+  "cita": "Tema 46, apdo. 7.5",
+  "explicacion": "Cuadrado de lado a/2 = 40 mm.",
+  "temas": {
+   "sec-dibujo": 46
+  },
+  "probable": false
+ },
+ {
+  "id": "DD46-N006",
+  "enunciado": "¿Cuántos desarrollos distintos tiene el cubo?",
+  "opciones": {
+   "a": "6",
+   "b": "8",
+   "c": "11",
+   "d": "24"
+  },
+  "correcta": "c",
+  "cita": "Tema 46, apdo. 7.7",
+  "explicacion": "11, igual que el octaedro. El tetraedro tiene 2.",
+  "temas": {
+   "sec-dibujo": 46
+  },
+  "probable": false
+ },
+ {
+  "id": "DD46-N007",
+  "enunciado": "La transformada de la sección plana de un prisma en su desarrollo es:",
+  "opciones": {
+   "a": "Una sinusoide",
+   "b": "Una poligonal",
+   "c": "Una circunferencia",
+   "d": "Una curva de cuarto grado"
+  },
+  "correcta": "b",
+  "cita": "Tema 46, apdo. 7.7",
+  "explicacion": "Cada lado de la sección está en una cara plana: poligonal.",
+  "temas": {
+   "sec-dibujo": 46
+  },
+  "probable": false
+ },
+ {
+  "id": "DD46-N008",
+  "enunciado": "Si las aristas laterales de un prisma recto son verticales, la proyección horizontal de su sección por cualquier plano:",
+  "opciones": {
+   "a": "Coincide con la de la base",
+   "b": "Es afín pero distinta de la base",
+   "c": "Es un segmento",
+   "d": "Es homológica de la base"
+  },
+  "correcta": "a",
+  "cita": "Tema 46, apdo. 7.4",
+  "explicacion": "Las aristas se proyectan como puntos; la sección se proyecta sobre el contorno de la base.",
+  "temas": {
+   "sec-dibujo": 46
+  },
+  "probable": false
+ },
+ {
+  "id": "DD46-N009",
+  "enunciado": "Para desarrollar una pirámide recta se necesita la VM de la arista lateral, que se obtiene:",
+  "opciones": {
+   "a": "Midiendo su proyección horizontal",
+   "b": "Abatiendo la base",
+   "c": "Proyectándola sobre el plano de perfil",
+   "d": "Girándola alrededor del eje vertical por el vértice hasta hacerla frontal"
+  },
+  "correcta": "d",
+  "cita": "Tema 46, apdo. 7.7",
+  "explicacion": "Con el giro, su alzado queda en VM.",
+  "temas": {
+   "sec-dibujo": 46
+  },
+  "probable": false
+ },
+ {
+  "id": "DD46-N010",
+  "enunciado": "Una sección pentagonal de un cubo no puede ser un pentágono regular porque:",
+  "opciones": {
+   "a": "Un cubo no admite secciones de cinco lados",
+   "b": "Sus ángulos son todos rectos",
+   "c": "Tiene dos pares de lados paralelos",
+   "d": "Corta a seis caras"
+  },
+  "correcta": "c",
+  "cita": "Tema 46, apdo. 7.5",
+  "explicacion": "Corta a cinco caras, dos pares paralelas: dos pares de lados paralelos, imposible en el pentágono regular.",
+  "temas": {
+   "sec-dibujo": 46
+  },
+  "probable": false
+ },
+ {
+  "id": "DD47-N001",
+  "enunciado": "Los paralelos de una superficie de revolución son:",
+  "opciones": {
+   "a": "Secciones por planos que contienen al eje",
+   "b": "Circunferencias en planos perpendiculares al eje",
+   "c": "Generatrices rectas",
+   "d": "Hélices"
+  },
+  "correcta": "b",
+  "cita": "Tema 47, apdo. 8.2",
+  "explicacion": "Paralelos: circunferencias perpendiculares al eje. Las secciones por planos que contienen al eje son meridianos.",
+  "temas": {
+   "sec-dibujo": 47
+  },
+  "probable": false
+ },
+ {
+  "id": "DD47-N002",
+  "enunciado": "¿Cuál de estas superficies de revolución es doblemente reglada?",
+  "opciones": {
+   "a": "El hiperboloide de una hoja",
+   "b": "La esfera",
+   "c": "El toro",
+   "d": "El paraboloide de revolución"
+  },
+  "correcta": "a",
+  "cita": "Tema 47, apdo. 8.2",
+  "explicacion": "Por cada punto pasan dos rectas de la superficie (Shújov, Niemeyer).",
+  "temas": {
+   "sec-dibujo": 47
+  },
+  "probable": false
+ },
+ {
+  "id": "DD47-N003",
+  "enunciado": "Con el eje vertical, el contorno aparente en alzado de una superficie de revolución es:",
+  "opciones": {
+   "a": "El ecuador",
+   "b": "La gola",
+   "c": "Cualquier paralelo",
+   "d": "El meridiano principal"
+  },
+  "correcta": "d",
+  "cita": "Tema 47, apdo. 8.3",
+  "explicacion": "Meridiano frontal. En planta, el contorno es el ecuador.",
+  "temas": {
+   "sec-dibujo": 47
+  },
+  "probable": false
+ },
+ {
+  "id": "DD47-N004",
+  "enunciado": "Toda sección plana de una esfera es:",
+  "opciones": {
+   "a": "Una elipse",
+   "b": "Una parábola",
+   "c": "Una circunferencia",
+   "d": "Una circunferencia solo si el plano es horizontal"
+  },
+  "correcta": "c",
+  "cita": "Tema 47, apdo. 8.4",
+  "explicacion": "Siempre circunferencia; se proyecta como elipse si el plano es oblicuo al de proyección.",
+  "temas": {
+   "sec-dibujo": 47
+  },
+  "probable": false
+ },
+ {
+  "id": "DD47-N005",
+  "enunciado": "Una esfera de radio 50 mm se corta por un plano a 30 mm del centro. El radio de la sección es:",
+  "opciones": {
+   "a": "20 mm",
+   "b": "40 mm",
+   "c": "30 mm",
+   "d": "58,3 mm"
+  },
+  "correcta": "b",
+  "cita": "Tema 47, apdo. 8.4",
+  "explicacion": "ρ = √(50² − 30²) = 40 mm.",
+  "temas": {
+   "sec-dibujo": 47
+  },
+  "probable": false
+ },
+ {
+  "id": "DD47-N006",
+  "enunciado": "Para hallar la intersección de una recta con un cono se usa un plano auxiliar que:",
+  "opciones": {
+   "a": "Contiene a la recta y al vértice",
+   "b": "Es horizontal",
+   "c": "Es perpendicular al eje",
+   "d": "Es paralelo a las generatrices"
+  },
+  "correcta": "a",
+  "cita": "Tema 47, apdo. 8.6",
+  "explicacion": "Corta al cono en dos generatrices. El plano paralelo a las generatrices es el del cilindro.",
+  "temas": {
+   "sec-dibujo": 47
+  },
+  "probable": false
+ },
+ {
+  "id": "DD47-N007",
+  "enunciado": "El método de las esferas auxiliares se aplica a la intersección de dos superficies de revolución cuyos ejes:",
+  "opciones": {
+   "a": "Son paralelos",
+   "b": "Se cruzan",
+   "c": "Son perpendiculares al PV y no se cortan",
+   "d": "Se cortan"
+  },
+  "correcta": "d",
+  "cita": "Tema 47, apdo. 8.7",
+  "explicacion": "Esferas centradas en el punto común de los ejes: cortan a ambas en paralelos.",
+  "temas": {
+   "sec-dibujo": 47
+  },
+  "probable": false
+ },
+ {
+  "id": "DD47-N008",
+  "enunciado": "Dos cilindros de igual radio con ejes que se cortan se intersecan según:",
+  "opciones": {
+   "a": "Una curva de cuarto grado sin descomponer",
+   "b": "Dos parábolas",
+   "c": "Dos elipses",
+   "d": "Dos circunferencias"
+  },
+  "correcta": "c",
+  "cita": "Tema 47, apdo. 8.7",
+  "explicacion": "Teorema de Monge: dos cónicas planas (elipses), vistas como rectas con los ejes frontales. Bóveda de arista.",
+  "temas": {
+   "sec-dibujo": 47
+  },
+  "probable": false
+ },
+ {
+  "id": "DD47-N009",
+  "enunciado": "Si una superficie atraviesa completamente a otra, la intersección es:",
+  "opciones": {
+   "a": "Una mordedura con una curva",
+   "b": "Una penetración con dos curvas cerradas",
+   "c": "Siempre un punto doble",
+   "d": "Una recta"
+  },
+  "correcta": "b",
+  "cita": "Tema 47, apdo. 8.7",
+  "explicacion": "Penetración: entrada y salida. Mordedura: una sola curva.",
+  "temas": {
+   "sec-dibujo": 47
+  },
+  "probable": false
+ },
+ {
+  "id": "DD47-N010",
+  "enunciado": "La sección de un toro por un plano bitangente oblicuo da:",
+  "opciones": {
+   "a": "Dos circunferencias de Villarceau",
+   "b": "Óvalos de Cassini",
+   "c": "Una lemniscata",
+   "d": "Una elipse"
+  },
+  "correcta": "a",
+  "cita": "Tema 47, apdo. 8.4",
+  "explicacion": "Círculos de Villarceau (1848). Cassini y lemniscata son espíricas de planos paralelos al eje.",
+  "temas": {
+   "sec-dibujo": 47
+  },
+  "probable": false
+ },
+ {
+  "id": "DD54-N001",
+  "enunciado": "En planos acotados, la pendiente de una recta es igual a:",
+  "opciones": {
+   "a": "El intervalo",
+   "b": "La cota del punto más alto",
+   "c": "El seno del ángulo con la horizontal",
+   "d": "1 / intervalo"
+  },
+  "correcta": "d",
+  "cita": "Tema 54, apdo. 9.4",
+  "explicacion": "p = tan α = 1/i.",
+  "temas": {
+   "sec-dibujo": 54
+  },
+  "probable": false
+ },
+ {
+  "id": "DD54-N002",
+  "enunciado": "Una recta tiene pendiente del 25 %. Su intervalo es:",
+  "opciones": {
+   "a": "0,25",
+   "b": "2,5",
+   "c": "4",
+   "d": "25"
+  },
+  "correcta": "c",
+  "cita": "Tema 54, apdo. 9.4",
+  "explicacion": "i = 1/p = 1/0,25 = 4 unidades.",
+  "temas": {
+   "sec-dibujo": 54
+  },
+  "probable": false
+ },
+ {
+  "id": "DD54-N003",
+  "enunciado": "Las horizontales de un plano en acotados son:",
+  "opciones": {
+   "a": "Paralelas a la recta de máxima pendiente",
+   "b": "Perpendiculares a la recta de máxima pendiente",
+   "c": "Concurrentes",
+   "d": "Circunferencias concéntricas"
+  },
+  "correcta": "b",
+  "cita": "Tema 54, apdo. 9.5",
+  "explicacion": "Son paralelas entre sí y perpendiculares a la lmp.",
+  "temas": {
+   "sec-dibujo": 54
+  },
+  "probable": false
+ },
+ {
+  "id": "DD54-N004",
+  "enunciado": "La intersección de dos planos en acotados se obtiene:",
+  "opciones": {
+   "a": "Uniendo los puntos de corte de horizontales de igual cota",
+   "b": "Abatiendo los dos planos",
+   "c": "Uniendo los extremos de sus escalas de pendiente",
+   "d": "Con un cambio de plano"
+  },
+  "correcta": "a",
+  "cita": "Tema 54, apdo. 9.6",
+  "explicacion": "Dos pares de horizontales de igual cota dan dos puntos de la intersección.",
+  "temas": {
+   "sec-dibujo": 54
+  },
+  "probable": false
+ },
+ {
+  "id": "DD54-N005",
+  "enunciado": "Una recta perpendicular a un plano de intervalo 2 tiene, en las mismas unidades, intervalo:",
+  "opciones": {
+   "a": "2",
+   "b": "4",
+   "c": "1",
+   "d": "0,5"
+  },
+  "correcta": "d",
+  "cita": "Tema 54, apdo. 9.7",
+  "explicacion": "Intervalo inverso: 1/2 = 0,5, con proyección paralela a la lmp y sentido de subida contrario.",
+  "temas": {
+   "sec-dibujo": 54
+  },
+  "probable": false
+ },
+ {
+  "id": "DD54-N006",
+  "enunciado": "Dos faldones de igual pendiente con aleros a la misma cota se cortan según una recta cuya proyección es:",
+  "opciones": {
+   "a": "Paralela a uno de los aleros",
+   "b": "Perpendicular a uno de los aleros",
+   "c": "La bisectriz del ángulo de los aleros",
+   "d": "Siempre horizontal"
+  },
+  "correcta": "c",
+  "cita": "Tema 54, apdo. 9.9",
+  "explicacion": "Propiedad fundamental de las cubiertas de igual pendiente.",
+  "temas": {
+   "sec-dibujo": 54
+  },
+  "probable": false
+ },
+ {
+  "id": "DD54-N007",
+  "enunciado": "La arista inclinada cóncava de una cubierta, que recoge el agua, es la:",
+  "opciones": {
+   "a": "Limatesa",
+   "b": "Limahoya",
+   "c": "Cumbrera",
+   "d": "Alero"
+  },
+  "correcta": "b",
+  "cita": "Tema 54, apdo. 9.9",
+  "explicacion": "Limahoya. La limatesa es convexa; la cumbrera, horizontal superior; el alero, el borde inferior.",
+  "temas": {
+   "sec-dibujo": 54
+  },
+  "probable": false
+ },
+ {
+  "id": "DD54-N008",
+  "enunciado": "Una cubierta con 6 aleros y faldones de igual pendiente tiene:",
+  "opciones": {
+   "a": "6 faldones",
+   "b": "4 faldones",
+   "c": "5 faldones",
+   "d": "8 faldones"
+  },
+  "correcta": "a",
+  "cita": "Tema 54, apdo. 9.9",
+  "explicacion": "Cada faldón tiene un único alero: tantos faldones como aleros.",
+  "temas": {
+   "sec-dibujo": 54
+  },
+  "probable": false
+ },
+ {
+  "id": "DD54-N009",
+  "enunciado": "En un perfil del terreno con escala vertical realzada:",
+  "opciones": {
+   "a": "No es necesario indicarlo",
+   "b": "Las pendientes se leen en VM",
+   "c": "La escala horizontal también se multiplica",
+   "d": "Debe indicarse el realce"
+  },
+  "correcta": "d",
+  "cita": "Tema 54, apdo. 9.9",
+  "explicacion": "El realce deforma las pendientes; hay que indicarlo siempre.",
+  "temas": {
+   "sec-dibujo": 54
+  },
+  "probable": false
+ },
+ {
+  "id": "DD54-N010",
+  "enunciado": "La línea que separa el desmonte del terraplén en una explanación se llama:",
+  "opciones": {
+   "a": "Línea de máxima pendiente",
+   "b": "Cumbrera",
+   "c": "Línea de paso (o de ceros)",
+   "d": "Divisoria"
+  },
+  "correcta": "c",
+  "cita": "Tema 54, apdo. 9.9",
+  "explicacion": "Es donde la plataforma corta al terreno.",
+  "temas": {
+   "sec-dibujo": 54
+  },
+  "probable": false
+ }
+]

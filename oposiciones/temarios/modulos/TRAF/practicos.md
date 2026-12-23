@@ -135,7 +135,7 @@ Normas: LTSV (Real Decreto Legislativo 6/2015), RGC (RD 1428/2003, con la reform
    - **Multa de 601 a 3.005 euros**, graduada según si circulaba, la categoría del vehículo, el servicio, el perjuicio, la duración y la reiteración.
    - Además, la LTSV permite **inmovilizar** el vehículo sin seguro (art. 104.1.e).
 
-3. **Compraventa sin transferir.** El **comprador** debía pedir el nuevo permiso de circulación en **30 días** (art. 32 RGV). Han pasado dos meses. Mientras no lo haga, el vendedor sigue siendo **titular a efectos de tráfico** si comunicó la venta (si no la comunicó en 10 días, también responde) (art. 32 RGV). Esto tiene importancia para saber **a quién se notifica** la sanción del seguro (que es del **propietario**). Se recogen los datos del vendedor si el conductor los aporta (contrato de compraventa).
+3. **Compraventa sin transferir.** El **comprador** debía pedir el nuevo permiso de circulación en **30 días** (art. 32 RGV). Han pasado dos meses. Además, el vendedor debía notificar la venta en **10 días**; si **no** la notificó, sigue siendo considerado **titular a efectos de tráfico** hasta que el comprador inscriba el vehículo (art. 32.1 RGV). Si la notificó, Tráfico anota al adquirente como nuevo titular (art. 32.2 RGV). Esto tiene importancia para saber **a quién se notifica** la sanción del seguro (que es del **propietario**). Se recogen los datos del vendedor si el conductor los aporta (contrato de compraventa).
 
 4. **Quién sanciona.** La Policía Local **denuncia**, pero **no sanciona el Alcalde**: ITV, condiciones técnicas y seguro están **excluidos** de la competencia municipal (art. 84.4 LTSV). Sanciona la **Jefatura Provincial de Tráfico** (art. 3.2 RDL 8/2004 para el seguro).
 

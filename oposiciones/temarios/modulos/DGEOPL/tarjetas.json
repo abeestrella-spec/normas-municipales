@@ -1,0 +1,810 @@
+[
+ {
+  "id": "DG33-001",
+  "pregunta": "¿Qué es un lugar geométrico?",
+  "respuesta": "Conjunto de todos los puntos que cumplen una propiedad, y solo ellos.",
+  "cita": "Tema 33, apdo. 1.2",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG33-002",
+  "pregunta": "Lugar de los puntos que equidistan de dos puntos",
+  "respuesta": "La mediatriz del segmento que los une.",
+  "cita": "Tema 33, apdo. 1.3",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG33-003",
+  "pregunta": "¿Qué tres problemas griegos son imposibles con regla y compás?",
+  "respuesta": "Duplicación del cubo, trisección del ángulo (Wantzel, 1837) y cuadratura del círculo (Lindemann, 1882).",
+  "cita": "Tema 33, apdo. 1.2",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG33-004",
+  "pregunta": "¿Qué demostró Mascheroni en 1797?",
+  "respuesta": "Que todo lo construible con regla y compás se construye solo con compás (anticipado por Mohr, 1672).",
+  "cita": "Geometria del compasso, 1797",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG33-005",
+  "pregunta": "¿Cómo se construye la media proporcional de a y b?",
+  "respuesta": "Semicircunferencia sobre a + b; la perpendicular en el punto de unión hasta el arco mide √(a·b) (teorema de la altura).",
+  "cita": "Tema 33, apdo. 1.3",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG33-006",
+  "pregunta": "Valor de φ y nombre que le dio Pacioli",
+  "respuesta": "≈ 1,618; «divina proporción» (De divina proportione, 1509).",
+  "cita": "Tema 33, apdo. 1.3",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG33-007",
+  "pregunta": "Medida del ángulo inscrito",
+  "respuesta": "La mitad del arco que abarca (mitad del central correspondiente).",
+  "cita": "Tema 33, apdo. 1.4",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG33-008",
+  "pregunta": "Medida del ángulo interior",
+  "respuesta": "Semisuma de los arcos que abarcan él y su opuesto por el vértice.",
+  "cita": "Tema 33, apdo. 1.4",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG33-009",
+  "pregunta": "Medida del ángulo exterior",
+  "respuesta": "Semidiferencia de los arcos que abarca.",
+  "cita": "Tema 33, apdo. 1.4",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG33-010",
+  "pregunta": "¿Cuánto mide un ángulo inscrito en una semicircunferencia?",
+  "respuesta": "90° (teorema atribuido a Tales).",
+  "cita": "Tema 33, apdo. 1.4",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG33-011",
+  "pregunta": "Definición de arco capaz",
+  "respuesta": "Lugar de los puntos desde los que se ve un segmento bajo un ángulo dado.",
+  "cita": "Tema 33, apdo. 1.5",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG33-012",
+  "pregunta": "Pasos para hallar el centro del arco capaz",
+  "respuesta": "Mediatriz de AB; ángulo α en A; perpendicular por A a ese lado; corte con la mediatriz = centro.",
+  "cita": "Tema 33, apdo. 1.5",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG33-013",
+  "pregunta": "Arco capaz de 90°",
+  "respuesta": "Semicircunferencia de diámetro el segmento (centro en su punto medio).",
+  "cita": "Tema 33, apdo. 1.5",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG33-014",
+  "pregunta": "Definición de potencia de un punto",
+  "respuesta": "PA·PB constante para toda secante por P; vale d² − r².",
+  "cita": "Tema 33, apdo. 1.6",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG33-015",
+  "pregunta": "Signo de la potencia de un punto interior",
+  "respuesta": "Negativo (positivo fuera, nulo sobre la circunferencia).",
+  "cita": "Tema 33, apdo. 1.6",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG33-016",
+  "pregunta": "Potencia de un punto exterior y tangente",
+  "respuesta": "Pot(P) = PT², siendo PT el segmento de tangente.",
+  "cita": "Tema 33, apdo. 1.6",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG33-017",
+  "pregunta": "Definición y dirección del eje radical",
+  "respuesta": "Lugar de puntos de igual potencia respecto a dos circunferencias; recta perpendicular a la línea de centros.",
+  "cita": "Tema 33, apdo. 1.7",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG33-018",
+  "pregunta": "¿Qué es el centro radical?",
+  "respuesta": "Punto de igual potencia respecto a tres circunferencias; corte de sus tres ejes radicales.",
+  "cita": "Tema 33, apdo. 1.7",
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG34-001",
+  "pregunta": "Suma de ángulos interiores de un polígono de n lados",
+  "respuesta": "(n − 2) · 180°.",
+  "cita": "Tema 34, apdo. 2.3",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG34-002",
+  "pregunta": "Número de diagonales de un polígono",
+  "respuesta": "n (n − 3) / 2.",
+  "cita": "Tema 34, apdo. 2.3",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG34-003",
+  "pregunta": "Ángulo interior de un pentágono regular",
+  "respuesta": "108°.",
+  "cita": "Tema 34, apdo. 2.3",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG34-004",
+  "pregunta": "Incentro y circuncentro",
+  "respuesta": "Incentro: bisectrices, centro de la inscrita. Circuncentro: mediatrices, centro de la circunscrita.",
+  "cita": "Tema 34, apdo. 2.4",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG34-005",
+  "pregunta": "¿En qué razón divide el baricentro cada mediana?",
+  "respuesta": "2:1 desde el vértice.",
+  "cita": "Tema 34, apdo. 2.4",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG34-006",
+  "pregunta": "¿Qué puntos están en la recta de Euler?",
+  "respuesta": "Ortocentro, baricentro y circuncentro (Euler, 1765).",
+  "cita": "Tema 34, apdo. 2.4",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG34-007",
+  "pregunta": "Dónde está el circuncentro de un triángulo rectángulo",
+  "respuesta": "En el punto medio de la hipotenusa.",
+  "cita": "Tema 34, apdo. 2.4",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG34-008",
+  "pregunta": "Condición de cuadrilátero inscriptible",
+  "respuesta": "Ángulos opuestos suplementarios.",
+  "cita": "Tema 34, apdo. 2.5",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG34-009",
+  "pregunta": "Teorema de Pitot",
+  "respuesta": "Un cuadrilátero es circunscriptible si las sumas de lados opuestos son iguales.",
+  "cita": "Tema 34, apdo. 2.5",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG34-010",
+  "pregunta": "¿Qué polígono demostró Gauss que era construible en 1796?",
+  "respuesta": "El heptadecágono (17 lados).",
+  "cita": "Tema 34, apdo. 2.6",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG34-011",
+  "pregunta": "¿Es construible el eneágono con regla y compás?",
+  "respuesta": "No: 9 = 3² y los primos de Fermat no pueden repetirse.",
+  "cita": "Gauss-Wantzel",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG34-012",
+  "pregunta": "Pentágono inscrito (Ptolomeo): ¿qué dan CN y ON?",
+  "respuesta": "CN, lado del pentágono; ON, lado del decágono inscritos.",
+  "cita": "Tema 34, apdo. 2.7",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG34-013",
+  "pregunta": "Aproximación del lado del heptágono inscrito",
+  "respuesta": "Mitad del lado del triángulo equilátero inscrito (≈ 0,866 r frente a 0,868 r).",
+  "cita": "Tema 34, apdo. 2.7",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG34-014",
+  "pregunta": "Pentágono dado el lado: ¿qué segmento se obtiene con la sección áurea?",
+  "respuesta": "La diagonal: lado × φ.",
+  "cita": "Tema 34, apdo. 2.8",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG34-015",
+  "pregunta": "¿Cuándo {n/p} es un estrellado verdadero?",
+  "respuesta": "Cuando n y p son primos entre sí y 1 < p < n/2.",
+  "cita": "Tema 34, apdo. 2.9",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG34-016",
+  "pregunta": "¿Es el hexagrama un estrellado verdadero?",
+  "respuesta": "No: es la superposición de dos triángulos (falso estrellado).",
+  "cita": "Tema 34, apdo. 2.9",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG34-017",
+  "pregunta": "¿Qué polígonos regulares teselan el plano solos?",
+  "respuesta": "Triángulo, cuadrado y hexágono. Semirregulares: 8 (Kepler, Harmonices Mundi, 1619).",
+  "cita": "Tema 34, apdo. 2.10",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG34-018",
+  "pregunta": "Igual, semejante y equivalente",
+  "respuesta": "Igual: forma y tamaño. Semejante: forma. Equivalente: misma área.",
+  "cita": "Tema 34, apdo. 2.9 bis",
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG35-001",
+  "pregunta": "¿Qué propuso Klein en el Programa de Erlangen (1872)?",
+  "respuesta": "Clasificar las geometrías por el grupo de transformaciones que deja invariantes sus propiedades.",
+  "cita": "Tema 35, apdo. 3.1",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG35-002",
+  "pregunta": "Transformaciones isométricas",
+  "respuesta": "Traslación, giro, simetría central y simetría axial (conservan forma y tamaño).",
+  "cita": "Tema 35, apdo. 3.2",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG35-003",
+  "pregunta": "Movimiento directo o inverso: la simetría axial",
+  "respuesta": "Inverso (invierte el sentido de la figura).",
+  "cita": "Tema 35, apdo. 3.2",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG35-004",
+  "pregunta": "Producto de dos simetrías de ejes paralelos",
+  "respuesta": "Traslación perpendicular a los ejes, de módulo el doble de su distancia.",
+  "cita": "Tema 35, apdo. 3.3",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG35-005",
+  "pregunta": "Producto de dos simetrías de ejes concurrentes a 30°",
+  "respuesta": "Giro de 60° (el doble) con centro en el corte de los ejes.",
+  "cita": "Tema 35, apdo. 3.3",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG35-006",
+  "pregunta": "Cómo hallar el centro de un giro dados AB y A'B'",
+  "respuesta": "Intersección de las mediatrices de AA' y BB'.",
+  "cita": "Tema 35, apdo. 3.3",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG35-007",
+  "pregunta": "Homotecia de razón −1",
+  "respuesta": "Simetría central.",
+  "cita": "Tema 35, apdo. 3.4",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG35-008",
+  "pregunta": "¿Qué relación guardan las rectas homólogas en una homotecia?",
+  "respuesta": "Son paralelas.",
+  "cita": "Tema 35, apdo. 3.4",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG35-009",
+  "pregunta": "¿Por dónde pasan las tangentes comunes exteriores a dos circunferencias?",
+  "respuesta": "Por su centro de homotecia exterior.",
+  "cita": "Tema 35, apdo. 3.4",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG35-010",
+  "pregunta": "Definición de inversión",
+  "respuesta": "OA·OA' = k, con A y A' alineados con el centro O.",
+  "cita": "Tema 35, apdo. 3.5",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG35-011",
+  "pregunta": "Inversa de una recta que no pasa por el centro",
+  "respuesta": "Una circunferencia que pasa por el centro de inversión.",
+  "cita": "Tema 35, apdo. 3.5",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG35-012",
+  "pregunta": "Inversa de una circunferencia que no pasa por O",
+  "respuesta": "Otra circunferencia que no pasa por O (homotética de la primera respecto a O).",
+  "cita": "Tema 35, apdo. 3.5",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG35-013",
+  "pregunta": "¿Qué conserva la inversión?",
+  "respuesta": "Los ángulos (es conforme) y por tanto las tangencias.",
+  "cita": "Tema 35, apdo. 3.5",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG35-014",
+  "pregunta": "Inverso de un punto exterior P",
+  "respuesta": "Tangentes desde P; la cuerda de contacto corta a OP en P'.",
+  "cita": "Tema 35, apdo. 3.5",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG35-015",
+  "pregunta": "¿Qué hace el inversor de Peaucellier (1864)?",
+  "respuesta": "Convierte un movimiento circular en rectilíneo exacto, aplicando la inversión.",
+  "cita": "Tema 35, apdo. 3.5",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG35-016",
+  "pregunta": "¿Cuántos grupos cristalográficos planos y cuántos frisos hay?",
+  "respuesta": "17 grupos de mosaicos (Fedorov 1891, Pólya 1924) y 7 tipos de frisos.",
+  "cita": "Tema 35, apdo. 3.6",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG35-017",
+  "pregunta": "Serie de Escher basada en el disco de Poincaré",
+  "respuesta": "Circle Limit (Límite circular) I-IV, 1958-1960.",
+  "cita": "Tema 35, apdo. 3.5",
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG37-001",
+  "pregunta": "¿Qué se conserva en geometría proyectiva?",
+  "respuesta": "Alineación, incidencia y razón doble (no distancias ni ángulos).",
+  "cita": "Tema 37, apdo. 4.1",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG37-002",
+  "pregunta": "Obra de Poncelet considerada nacimiento de la proyectiva moderna",
+  "respuesta": "Traité des propriétés projectives des figures (1822).",
+  "cita": "Tema 37, apdo. 4.2",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG37-003",
+  "pregunta": "¿Quién introduce los puntos del infinito en 1639?",
+  "respuesta": "Girard Desargues (Brouillon project).",
+  "cita": "Tema 37, apdo. 4.2",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG37-004",
+  "pregunta": "Cuaterna armónica",
+  "respuesta": "Cuatro puntos alineados con razón doble −1.",
+  "cita": "Tema 37, apdo. 4.4",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG37-005",
+  "pregunta": "Teorema de Desargues",
+  "respuesta": "Si dos triángulos están en perspectiva desde un punto, sus lados homólogos se cortan en tres puntos alineados.",
+  "cita": "Tema 37, apdo. 4.4",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG37-006",
+  "pregunta": "¿Cuántos pares determinan una homografía plana?",
+  "respuesta": "Cuatro pares de puntos (sin tres alineados).",
+  "cita": "Tema 37, apdo. 4.5",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG37-007",
+  "pregunta": "Dos propiedades básicas de la homología",
+  "respuesta": "Puntos homólogos alineados con el centro; rectas homólogas se cortan en el eje.",
+  "cita": "Tema 37, apdo. 4.6",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG37-008",
+  "pregunta": "¿Qué son las rectas límite?",
+  "respuesta": "Las homólogas de la recta impropia de cada figura; paralelas al eje.",
+  "cita": "Tema 37, apdo. 4.6",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG37-009",
+  "pregunta": "Propiedad de distancias de las rectas límite",
+  "respuesta": "Distancia del centro a una recta límite = distancia del eje a la otra.",
+  "cita": "Tema 37, apdo. 4.6",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG37-010",
+  "pregunta": "Homóloga de una circunferencia secante a la recta límite",
+  "respuesta": "Una hipérbola (tangente: parábola; exterior: elipse).",
+  "cita": "Tema 37, apdo. 4.6",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG37-011",
+  "pregunta": "¿Qué es la afinidad?",
+  "respuesta": "Homología de centro impropio: los pares afines se unen por paralelas a una dirección.",
+  "cita": "Tema 37, apdo. 4.7",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG37-012",
+  "pregunta": "¿Qué conserva la afinidad que no conserva la homología general?",
+  "respuesta": "El paralelismo (y la razón simple; el punto medio va al punto medio).",
+  "cita": "Tema 37, apdo. 4.7",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG37-013",
+  "pregunta": "Homología de eje impropio",
+  "respuesta": "Homotecia (centro y eje impropios: traslación).",
+  "cita": "Tema 37, apdo. 4.8",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG37-014",
+  "pregunta": "Relación entre base y sección de una pirámide",
+  "respuesta": "Homología con centro en el vértice. En el prisma: afinidad.",
+  "cita": "Tema 37, apdo. 4.9",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG37-015",
+  "pregunta": "Relación entre una figura plana y su abatimiento en diédrico",
+  "respuesta": "Afinidad (eje = charnela).",
+  "cita": "Tema 37, apdo. 4.9",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG37-016",
+  "pregunta": "Anamorfosis célebre de 1533",
+  "respuesta": "La calavera de Los embajadores de Hans Holbein el Joven.",
+  "cita": "Tema 37, apdo. 4.9",
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG38-001",
+  "pregunta": "Posición de la tangente respecto al radio",
+  "respuesta": "Perpendicular al radio en el punto de tangencia.",
+  "cita": "Tema 38, apdo. 5.2",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG38-002",
+  "pregunta": "Distancia entre centros de dos circunferencias tangentes interiores",
+  "respuesta": "|r₁ − r₂| (exteriores: r₁ + r₂).",
+  "cita": "Tema 38, apdo. 5.2",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG38-003",
+  "pregunta": "Lugar de centros de circunferencias tangentes a dos rectas que se cortan",
+  "respuesta": "Las bisectrices de los ángulos que forman.",
+  "cita": "Tema 38, apdo. 5.3",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG38-004",
+  "pregunta": "Tangentes desde un punto exterior: construcción",
+  "respuesta": "Circunferencia de diámetro OP (arco capaz de 90°); sus cortes son los puntos de tangencia.",
+  "cita": "Tema 38, apdo. 5.4",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG38-005",
+  "pregunta": "Circunferencia auxiliar para las tangentes comunes exteriores",
+  "respuesta": "Radio r₁ − r₂ con centro en la mayor (interiores: r₁ + r₂).",
+  "cita": "Tema 38, apdo. 5.4",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG38-006",
+  "pregunta": "¿Cuántos casos tiene el problema de Apolonio?",
+  "respuesta": "Diez: PPP, PPR, PRR, RRR, PPC, PRC, RRC, PCC, RCC, CCC.",
+  "cita": "Tema 38, apdo. 5.6",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG38-007",
+  "pregunta": "Máximo número de soluciones del caso CCC",
+  "respuesta": "Ocho.",
+  "cita": "Tema 38, apdo. 5.6",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG38-008",
+  "pregunta": "¿Quién reconstruyó en 1600 el tratado perdido de Apolonio?",
+  "respuesta": "François Viète (Apollonius Gallus).",
+  "cita": "Tema 38, apdo. 5.6",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG38-009",
+  "pregunta": "Caso PPR: ¿cómo se halla el punto de tangencia?",
+  "respuesta": "P = AB ∩ r; PT = √(PA·PB) (media proporcional); se lleva PT sobre r.",
+  "cita": "Tema 38, apdo. 5.6",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG38-010",
+  "pregunta": "¿En qué consiste el método de dilatación?",
+  "respuesta": "Variar radios y desplazar rectas la misma cantidad para reducir una circunferencia a punto.",
+  "cita": "Tema 38, apdo. 5.6",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG38-011",
+  "pregunta": "Centro de un enlace exterior de dos circunferencias con arco ρ",
+  "respuesta": "Corte de circunferencias de radios R₁ + ρ y R₂ + ρ (interior: ρ − R₁ y ρ − R₂).",
+  "cita": "Tema 38, apdo. 5.7",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG38-012",
+  "pregunta": "Construcción del arco apuntado equilátero",
+  "respuesta": "Dos arcos de radio igual a la luz con centros en los arranques.",
+  "cita": "Tema 38, apdo. 5.8",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG38-013",
+  "pregunta": "Arco característico del gótico isabelino (San Gregorio de Valladolid)",
+  "respuesta": "Arco conopial.",
+  "cita": "Tema 38, apdo. 5.8",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG38-014",
+  "pregunta": "¿Qué curva se intercala entre recta y arco en carreteras?",
+  "respuesta": "La clotoide (curvatura que crece linealmente).",
+  "cita": "Tema 38, apdo. 5.8",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG38-015",
+  "pregunta": "Qué exige el criterio 2.3 de Dibujo Técnico I en las tangencias",
+  "respuesta": "Indicar la construcción auxiliar, los puntos de enlace y la relación entre los elementos.",
+  "cita": "Decreto 40/2022, Dibujo Técnico I, criterio 2.3",
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG39-001",
+  "pregunta": "Secciones del cono según el ángulo β del plano con el eje (semiángulo α)",
+  "respuesta": "β > α elipse; β = α parábola; β < α hipérbola; β = 90° circunferencia.",
+  "cita": "Tema 39, apdo. 6.2",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG39-002",
+  "pregunta": "¿Quién dio nombre a elipse, parábola e hipérbola?",
+  "respuesta": "Apolonio de Perga (Cónicas, h. 200 a. C.).",
+  "cita": "Tema 39, apdo. 6.2",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG39-003",
+  "pregunta": "Teorema de Dandelin (1822)",
+  "respuesta": "Las esferas inscritas en el cono tangentes al plano secante lo tocan en los focos.",
+  "cita": "Tema 39, apdo. 6.2",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG39-004",
+  "pregunta": "Excentricidad de elipse, parábola e hipérbola",
+  "respuesta": "e < 1; e = 1; e > 1.",
+  "cita": "Tema 39, apdo. 6.3",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG39-005",
+  "pregunta": "Relación entre a, b y c en la elipse",
+  "respuesta": "a² = b² + c².",
+  "cita": "Tema 39, apdo. 6.4",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG39-006",
+  "pregunta": "Relación entre a, b y c en la hipérbola",
+  "respuesta": "c² = a² + b².",
+  "cita": "Tema 39, apdo. 6.5",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG39-007",
+  "pregunta": "Cómo hallar los focos de una elipse dados los ejes",
+  "respuesta": "Arco con centro en un extremo del eje menor y radio a: corta al eje mayor en los focos.",
+  "cita": "Tema 39, apdo. 6.4",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG39-008",
+  "pregunta": "Tangente a la elipse en un punto",
+  "respuesta": "Bisectriz exterior del ángulo de los radios vectores (hipérbola: interior).",
+  "cita": "Tema 39, apdo. 6.4",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG39-009",
+  "pregunta": "Circunferencia focal",
+  "respuesta": "Centro en un foco y radio 2a; lugar de los simétricos del otro foco respecto a las tangentes.",
+  "cita": "Tema 39, apdo. 6.3",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG39-010",
+  "pregunta": "Definición de parábola",
+  "respuesta": "Lugar de puntos que equidistan del foco y de la directriz.",
+  "cita": "Tema 39, apdo. 6.6",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG39-011",
+  "pregunta": "Diferencia entre óvalo y elipse",
+  "respuesta": "Óvalo: curva técnica de 4 arcos de circunferencia. Elipse: cónica de curvatura continuamente variable.",
+  "cita": "Tema 39, apdo. 6.8",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DG39-012",
+  "pregunta": "Ovoide",
+  "respuesta": "Curva cerrada de arcos de circunferencia con un solo eje de simetría.",
+  "cita": "Tema 39, apdo. 6.8",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG39-013",
+  "pregunta": "Espiral de Arquímedes",
+  "respuesta": "r = a·θ: el radio crece uniformemente con el ángulo (levas, surcos de vinilo).",
+  "cita": "Tema 39, apdo. 6.8",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG39-014",
+  "pregunta": "¿Qué es la cicloide?",
+  "respuesta": "Curva que describe un punto de una circunferencia que rueda sin deslizar sobre una recta.",
+  "cita": "Tema 39, apdo. 6.9",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG39-015",
+  "pregunta": "¿Qué curva da el perfil de la mayoría de engranajes?",
+  "respuesta": "La evolvente de circunferencia.",
+  "cita": "Tema 39, apdo. 6.9",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "DG39-016",
+  "pregunta": "¿Qué es el paso de una hélice?",
+  "respuesta": "Lo que avanza en una vuelta completa.",
+  "cita": "Tema 39, apdo. 6.9",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "basico"
+ },
+ {
+  "id": "DG39-017",
+  "pregunta": "¿La plaza de San Pedro de Bernini es una elipse?",
+  "respuesta": "No: es un óvalo trazado con arcos de circunferencia.",
+  "cita": "Tema 39, apdo. 6.10",
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "nivel": "trampa"
+ }
+]

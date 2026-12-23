@@ -1,0 +1,634 @@
+[
+ {
+  "id": "DC11-001",
+  "pregunta": "¿Qué tres factores intervienen en el color?",
+  "respuesta": "La luz, el objeto y el observador.",
+  "cita": "Tema 11, apdo. 1.1",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC11-002",
+  "pregunta": "¿Cuál es aproximadamente el espectro visible?",
+  "respuesta": "Entre unos 380 y 780 nanómetros.",
+  "cita": "Tema 11, apdo. 1.2",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC11-003",
+  "pregunta": "¿Qué demostró Newton con el prisma (h. 1666)?",
+  "respuesta": "Que la luz blanca se descompone en colores que no se descomponen más y que, reunidos, vuelven a dar blanco.",
+  "cita": "Tema 11, apdo. 1.2",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC11-004",
+  "pregunta": "¿Por qué el magenta no está en el espectro?",
+  "respuesta": "Es una sensación construida por el cerebro al estimularse a la vez los extremos rojo y azul-violeta.",
+  "cita": "Tema 11, apdo. 1.2",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DC11-005",
+  "pregunta": "¿En qué unidad se mide la temperatura de color?",
+  "respuesta": "En kelvin; cuanto más alta, más azulada (luz día h. 5.500-6.500 K).",
+  "cita": "Tema 11, apdo. 1.2",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC11-006",
+  "pregunta": "¿Por qué el cielo es azul?",
+  "respuesta": "Por la difusión de Rayleigh: las partículas del aire desvían más las ondas cortas.",
+  "cita": "Tema 11, apdo. 1.3",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC11-007",
+  "pregunta": "¿Qué es el metamerismo?",
+  "respuesta": "Dos muestras que parecen iguales con una luz y distintas con otra.",
+  "cita": "Tema 11, apdo. 1.3",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC11-008",
+  "pregunta": "¿Qué son los colores estructurales?",
+  "respuesta": "Colores producidos por interferencia o difracción, sin pigmento (pompas, plumas de pavo real).",
+  "cita": "Tema 11, apdo. 1.3",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC11-009",
+  "pregunta": "¿Qué propone la teoría tricromática?",
+  "respuesta": "Tres tipos de receptores bastan para percibir todos los colores (Young, 1802; Helmholtz).",
+  "cita": "Tema 11, apdo. 1.4",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC11-010",
+  "pregunta": "¿Qué propone Hering (1878)?",
+  "respuesta": "Procesos oponentes: rojo-verde, azul-amarillo, blanco-negro.",
+  "cita": "Tema 11, apdo. 1.4",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC11-011",
+  "pregunta": "¿Quién describió el contraste simultáneo en 1839?",
+  "respuesta": "Michel-Eugène Chevreul.",
+  "cita": "Tema 11, apdo. 1.4",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC11-012",
+  "pregunta": "¿Cuáles son las tres dimensiones del color?",
+  "respuesta": "Tono (matiz), valor (luminosidad) y saturación (croma).",
+  "cita": "Tema 11, apdo. 1.5",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC11-013",
+  "pregunta": "¿Brillo y saturación son lo mismo?",
+  "respuesta": "No: el brillo (HSB) es luminosidad; la saturación es pureza respecto al gris.",
+  "cita": "Tema 11, apdo. 1.5",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DC11-014",
+  "pregunta": "Diferencia entre color local, tonal y ambiental",
+  "respuesta": "Local: propio del objeto. Tonal: según la luz que recibe. Ambiental: por reflejos y atmósfera.",
+  "cita": "Tema 11, apdo. 1.5",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC11-015",
+  "pregunta": "Primarios y secundarios de la síntesis aditiva",
+  "respuesta": "Primarios rojo, verde y azul; secundarios cian, magenta y amarillo; suma = blanco.",
+  "cita": "Tema 11, apdo. 1.6",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC11-016",
+  "pregunta": "Primarios y secundarios de la síntesis sustractiva",
+  "respuesta": "Primarios cian, magenta y amarillo; secundarios rojo, verde y azul; suma = negro teórico.",
+  "cita": "Tema 11, apdo. 1.7",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC11-017",
+  "pregunta": "¿Por qué la imprenta añade el negro (K)?",
+  "respuesta": "Porque CMY juntos dan un marrón oscuro, no un negro puro: cuatricromía CMYK.",
+  "cita": "Tema 11, apdo. 1.7",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC11-018",
+  "pregunta": "Diferencia entre pigmento y colorante",
+  "respuesta": "Pigmento: insoluble, se dispersa en aglutinante. Colorante: soluble, tiñe.",
+  "cita": "Tema 11, apdo. 1.7",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC11-019",
+  "pregunta": "¿Qué invento de 1841 facilitó el impresionismo?",
+  "respuesta": "El tubo de pintura plegable (John Goffe Rand).",
+  "cita": "Tema 11, apdo. 1.7",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC11-020",
+  "pregunta": "¿Qué es la mezcla óptica o partitiva?",
+  "respuesta": "Yuxtaposición de manchas que el ojo funde a distancia en un color de luminosidad media (Seurat).",
+  "cita": "Tema 11, apdo. 1.8",
+  "seccion": "1. Tema 11. El color como fenómeno físico y visual. Color luz, color pigmento",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC12-001",
+  "pregunta": "¿Qué colores parecen avanzar y cuáles retroceder?",
+  "respuesta": "Los cálidos avanzan; los fríos retroceden.",
+  "cita": "Tema 12, apdo. 2.2",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC12-002",
+  "pregunta": "¿Es absoluta la temperatura de un color?",
+  "respuesta": "No: un verde amarillento es cálido junto a un azul y frío junto a un naranja.",
+  "cita": "Tema 12, apdo. 2.2",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DC12-003",
+  "pregunta": "¿En qué se basó Eva Heller para su Psicología del color?",
+  "respuesta": "En una encuesta a unas 2.000 personas en Alemania; los efectos dependen del acorde cromático.",
+  "cita": "Tema 12, apdo. 2.2",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC12-004",
+  "pregunta": "¿Qué asociaciones esperaba Kandinsky en su cuestionario de 1923?",
+  "respuesta": "Triángulo-amarillo, cuadrado-rojo, círculo-azul.",
+  "cita": "Tema 12, apdo. 2.2",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC12-005",
+  "pregunta": "Los siete contrastes de Itten",
+  "respuesta": "De tono, claro-oscuro, frío-cálido, complementarios, simultáneo, de calidad y de cantidad.",
+  "cita": "Tema 12, apdo. 2.3",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC12-006",
+  "pregunta": "¿Qué es el contraste de cantidad?",
+  "respuesta": "Equilibrio por la proporción de superficie de cada color (el amarillo necesita un tercio de la del violeta).",
+  "cita": "Tema 12, apdo. 2.3",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC12-007",
+  "pregunta": "¿Qué es una armonía análoga?",
+  "respuesta": "La de tonos vecinos en el círculo cromático.",
+  "cita": "Tema 12, apdo. 2.3",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC12-008",
+  "pregunta": "¿Qué es el contraste simultáneo?",
+  "respuesta": "Un color tiñe a su vecino con su complementario; un gris parece verdoso sobre rojo.",
+  "cita": "Tema 12, apdo. 2.4",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC12-009",
+  "pregunta": "¿Qué es el contraste sucesivo?",
+  "respuesta": "La imagen residual complementaria tras mirar fijamente un color.",
+  "cita": "Tema 12, apdo. 2.4",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC12-010",
+  "pregunta": "¿Qué es el efecto de Bezold?",
+  "respuesta": "Asimilación: un color entretejido con líneas finas de otro se aproxima a él.",
+  "cita": "Tema 12, apdo. 2.4",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC12-011",
+  "pregunta": "¿Qué demostró el caso de 'el vestido' (2015)?",
+  "respuesta": "Que la constancia del color depende de la iluminación que el cerebro supone.",
+  "cita": "Tema 12, apdo. 2.4",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC12-012",
+  "pregunta": "¿Qué dos efectos demostró Albers (1963)?",
+  "respuesta": "Que un color puede parecer dos y dos colores distintos pueden parecer uno.",
+  "cita": "Tema 12, apdo. 2.4",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC12-013",
+  "pregunta": "¿Solo hay contraste simultáneo entre complementarios?",
+  "respuesta": "No: ocurre con cualquier par, también con grises; entre complementarios se exaltan.",
+  "cita": "Tema 12, apdo. 2.4",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DC12-014",
+  "pregunta": "Colores de seguridad del RD 485/1997",
+  "respuesta": "Rojo: prohibición, peligro, incendios. Amarillo: advertencia. Azul: obligación. Verde: salvamento.",
+  "cita": "Tema 12, apdo. 2.5",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC12-015",
+  "pregunta": "Metales y esmaltes heráldicos",
+  "respuesta": "Metales: oro y plata. Esmaltes: gules, azur, sinople, sable y púrpura.",
+  "cita": "Tema 12, apdo. 2.5",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC12-016",
+  "pregunta": "¿Qué lados del color distinguía Goethe?",
+  "respuesta": "Positivo (amarillo, rojo amarillento) y negativo (azul, rojo azulado).",
+  "cita": "Tema 12, apdo. 2.6",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC12-017",
+  "pregunta": "¿Qué fue la querella del colorido?",
+  "respuesta": "Debate en la Academia francesa (finales s. XVII) entre rubenistas (color) y poussinistas (dibujo).",
+  "cita": "Tema 12, apdo. 2.7",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC12-018",
+  "pregunta": "¿Qué quiso expresar Van Gogh en El café de noche?",
+  "respuesta": "'Las terribles pasiones humanas' con el rojo y el verde (carta a Theo, 1888).",
+  "cita": "Tema 12, apdo. 2.7",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC12-019",
+  "pregunta": "¿Cuándo y dónde surgió el fauvismo?",
+  "respuesta": "En el Salón de Otoño de París de 1905.",
+  "cita": "Tema 12, apdo. 2.7",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC12-020",
+  "pregunta": "¿Estaba blanca la escultura griega?",
+  "respuesta": "No: estaba policromada; el mármol blanco es una idealización neoclásica.",
+  "cita": "Tema 12, apdo. 2.7",
+  "seccion": "2. Tema 12. Expresividad del color. Relatividad. Códigos e interpretaciones. El color en el arte",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DC13-001",
+  "pregunta": "¿Desde dónde supone el cerebro que llega la luz?",
+  "respuesta": "Desde arriba: por eso un relieve con la luz invertida parece hundido (Ramachandran, 1988).",
+  "cita": "Tema 13, apdo. 3.2",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC13-002",
+  "pregunta": "¿Qué luz exagera la textura?",
+  "respuesta": "La rasante o lateral muy oblicua.",
+  "cita": "Tema 13, apdo. 3.2",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC13-003",
+  "pregunta": "Cualidades de la luz",
+  "respuesta": "Fuente, intensidad, dirección, calidad (dura o suave), color y número de fuentes.",
+  "cita": "Tema 13, apdo. 3.3",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC13-004",
+  "pregunta": "¿Qué efecto tiene la luz frontal?",
+  "respuesta": "Aplana el volumen y elimina sombras visibles.",
+  "cita": "Tema 13, apdo. 3.3",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC13-005",
+  "pregunta": "¿Qué es el esquema de tres puntos?",
+  "respuesta": "Luz principal, de relleno y contraluz.",
+  "cita": "Tema 13, apdo. 3.3",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC13-006",
+  "pregunta": "¿Cómo son los rayos de la luz solar y los de un foco cercano?",
+  "respuesta": "Solar: paralelos. Foco puntual: divergentes.",
+  "cita": "Tema 13, apdo. 3.4",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC13-007",
+  "pregunta": "¿Qué es la hora dorada?",
+  "respuesta": "Amanecer y atardecer: luz cálida, rasante, sombras largas.",
+  "cita": "Tema 13, apdo. 3.4",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC13-008",
+  "pregunta": "¿Qué premio recibió la invención del LED azul?",
+  "respuesta": "El Nobel de Física de 2014 (Akasaki, Amano y Nakamura).",
+  "cita": "Tema 13, apdo. 3.4",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC13-009",
+  "pregunta": "¿Qué es el IRC?",
+  "respuesta": "Índice de reproducción cromática: fidelidad con que una luz muestra los colores.",
+  "cita": "Tema 13, apdo. 3.4",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC13-010",
+  "pregunta": "Zonas de luz sobre una esfera",
+  "respuesta": "Brillo, luz, medios tonos, separatriz, sombra propia, luz reflejada y sombra arrojada.",
+  "cita": "Tema 13, apdo. 3.5",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC13-011",
+  "pregunta": "¿Qué es la separatriz?",
+  "respuesta": "La línea que separa la zona iluminada de la sombra propia.",
+  "cita": "Tema 13, apdo. 3.5",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC13-012",
+  "pregunta": "¿Dónde está el tono más oscuro del cuerpo?",
+  "respuesta": "En el núcleo de la sombra propia, junto a la separatriz, no en el borde (la luz reflejada lo aclara).",
+  "cita": "Tema 13, apdo. 3.5",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DC13-013",
+  "pregunta": "Diferencia entre sombra propia y arrojada",
+  "respuesta": "Propia: parte del cuerpo no iluminada. Arrojada: la que proyecta sobre otras superficies.",
+  "cita": "Tema 13, apdo. 3.5",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC13-014",
+  "pregunta": "¿Qué es la perspectiva atmosférica?",
+  "respuesta": "Los términos lejanos se ven más claros, azulados y desenfocados.",
+  "cita": "Tema 13, apdo. 3.6",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC13-015",
+  "pregunta": "Modelar frente a modular (Cézanne)",
+  "respuesta": "Modelar: claroscuro. Modular: construir el volumen con cambios de temperatura y tono.",
+  "cita": "Tema 13, apdo. 3.6",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC13-016",
+  "pregunta": "¿Qué es el sfumato?",
+  "respuesta": "Transiciones tan suaves que no se aprecian contornos (Leonardo).",
+  "cita": "Tema 13, apdo. 3.7",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC13-017",
+  "pregunta": "¿Qué son las claves tonales?",
+  "respuesta": "Alta (predominan claros), media y baja (predominan oscuros), con contraste amplio o reducido.",
+  "cita": "Tema 13, apdo. 3.7",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC13-018",
+  "pregunta": "¿Qué es el sistema de zonas?",
+  "respuesta": "Escala fotográfica de 11 zonas (0 a X) de Ansel Adams y Fred Archer (h. 1939-1940).",
+  "cita": "Tema 13, apdo. 3.7",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC13-019",
+  "pregunta": "¿Qué bodegón pidió el tribunal de 2026 con la luz invertida?",
+  "respuesta": "Uno de Juan Sánchez Cotán.",
+  "cita": "Tema 13, apdo. 3.8",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC13-020",
+  "pregunta": "¿Qué es el tenebrismo?",
+  "respuesta": "Contraste violento de luces intensas sobre fondos oscuros (Caravaggio, Ribera, Zurbarán).",
+  "cita": "Tema 13, apdo. 3.7",
+  "seccion": "3. Tema 13. La luz definidora de formas. Luz natural y artificial. Representación bidimensional del volumen. El claroscuro",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC14-001",
+  "pregunta": "Cita seis funciones del color",
+  "respuesta": "Perceptiva, denotativa, connotativa, simbólica, señalética, identificativa (y jerárquica, persuasiva, ambiental, narrativa).",
+  "cita": "Tema 14, apdo. 4.2",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC14-002",
+  "pregunta": "Funciones propias de la luz",
+  "respuesta": "Iluminar, modelar, orientar, crear ambiente, marcar el tiempo y ser material artístico.",
+  "cita": "Tema 14, apdo. 4.2",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC14-003",
+  "pregunta": "¿Qué modelo se usa para pantalla y cuál para impresión?",
+  "respuesta": "RGB para pantalla; CMYK o tintas planas para impresión.",
+  "cita": "Tema 14, apdo. 4.3",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC14-004",
+  "pregunta": "¿Qué es el gamut?",
+  "respuesta": "El conjunto de colores que puede reproducir un dispositivo.",
+  "cita": "Tema 14, apdo. 4.3",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC14-005",
+  "pregunta": "¿Qué contraste mínimo pide WCAG 2.0 (AA) para texto normal?",
+  "respuesta": "4,5:1 (3:1 para texto grande).",
+  "cita": "Tema 14, apdo. 4.3",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC14-006",
+  "pregunta": "¿Basta el color para transmitir información accesible?",
+  "respuesta": "No: hay que añadir formas, iconos o texto por las personas con daltonismo.",
+  "cita": "Tema 14, apdo. 4.3",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DC14-007",
+  "pregunta": "¿Qué es un manual de identidad?",
+  "respuesta": "Documento que fija logotipo, tipografía, colores y sus versiones para una marca.",
+  "cita": "Tema 14, apdo. 4.4",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC14-008",
+  "pregunta": "¿Quién diseñó el mapa esquemático del metro de Londres y cuándo?",
+  "respuesta": "Harry Beck, en 1933.",
+  "cita": "Tema 14, apdo. 4.5",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC14-009",
+  "pregunta": "¿Quién diseñó los pictogramas de Múnich 1972?",
+  "respuesta": "Otl Aicher.",
+  "cita": "Tema 14, apdo. 4.5",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC14-010",
+  "pregunta": "¿Qué máquina de Sottsass (1969) usó el rojo como carácter?",
+  "respuesta": "La Olivetti Valentine.",
+  "cita": "Tema 14, apdo. 4.6",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC14-011",
+  "pregunta": "¿Qué grupo de diseño de 1981 usó colores estridentes?",
+  "respuesta": "Memphis.",
+  "cita": "Tema 14, apdo. 4.6",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC14-012",
+  "pregunta": "¿Qué hizo Le Corbusier para Salubra?",
+  "respuesta": "La Polychromie architecturale (1931 y 1959), teclados de color para muros.",
+  "cita": "Tema 14, apdo. 4.7",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC14-013",
+  "pregunta": "Arquitecto mexicano conocido por sus muros de color",
+  "respuesta": "Luis Barragán (Cuadra San Cristóbal, 1966-1968).",
+  "cita": "Tema 14, apdo. 4.7",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC14-014",
+  "pregunta": "¿Qué defendieron Appia y Craig?",
+  "respuesta": "La luz como elemento expresivo y estructurante de la escena.",
+  "cita": "Tema 14, apdo. 4.8",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC14-015",
+  "pregunta": "¿Cuándo se estrenó el Technicolor de tres bandas?",
+  "respuesta": "En 1932, en el corto Flowers and Trees de Disney.",
+  "cita": "Tema 14, apdo. 4.8",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC14-016",
+  "pregunta": "¿Qué ejemplo de color narrativo da La lista de Schindler?",
+  "respuesta": "El abrigo rojo de la niña en una película en blanco y negro.",
+  "cita": "Tema 14, apdo. 4.8",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC14-017",
+  "pregunta": "¿Qué exposición de 1976 legitimó la fotografía en color?",
+  "respuesta": "La de William Eggleston en el MoMA.",
+  "cita": "Tema 14, apdo. 4.8",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DC14-018",
+  "pregunta": "¿Qué artista usa tubos fluorescentes desde 1963?",
+  "respuesta": "Dan Flavin.",
+  "cita": "Tema 14, apdo. 4.9",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DC14-019",
+  "pregunta": "¿Qué es el Modulador luz-espacio?",
+  "respuesta": "Máquina de Moholy-Nagy (1922-1930) que proyecta luces y sombras en movimiento.",
+  "cita": "Tema 14, apdo. 4.9",
+  "seccion": "4. Tema 14. Funciones y aplicaciones del color y la luz en los distintos campos del diseño y las artes visuales",
+  "nivel": "basico"
+ }
+]

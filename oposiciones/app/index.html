@@ -19,6 +19,7 @@ button{cursor:pointer;border-radius:10px;border:1px solid var(--line);background
 button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 button.pri{background:var(--brand);border-color:var(--brand);color:var(--brand-ink);font-weight:700}
 button.ghost{background:transparent}
+a.btn{display:inline-flex;align-items:center;text-decoration:none;border-radius:10px;min-height:44px;padding:10px 16px}a.btn.pri{background:var(--brand);color:var(--brand-ink);font-weight:700}
 button:disabled{opacity:.5;cursor:default}
 .band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
@@ -358,7 +359,7 @@ async function loadTem(){
 $('tList').onclick=e=>{const b=e.target.closest('button[data-t]');if(!b)return;cur=b.dataset.t;sub='leer';try{localStorage.setItem('opo-tema-'+conv.id,cur)}catch(e){}stopAudio();for(const x of $('tList').children)x.setAttribute('aria-current',x===b);renderTema();$('tView').scrollIntoView({block:'start'})};
 function renderTema(){
  const x=TEM[conv.id][cur];if(!x)return;
- const tabs=[['leer','Leer'],['oir','Escuchar ('+x.audio.length+')'],['tarj','Tarjetas ('+x.cards.length+')'],['mapa','Mapa mental'],['prac','Practicar ('+x.pre.length+')']];
+ const tabs=[['leer','Leer'],['oir','Escuchar ('+(x.audio.length+(x.nlm?1:0))+')'],['tarj','Tarjetas ('+x.cards.length+')'],['mapa','Mapa mental'],['prac','Practicar ('+x.pre.length+')']];
  $('tView').innerHTML=`<div class="meta"><span>${esc(conv.title)}</span></div><h2 style="font-size:clamp(24px,3vw,32px);margin-top:6px">Tema ${esc(tn(cur))}${x.tit?'. '+esc(x.tit):''}</h2><p class="note" style="margin-top:8px">${esc(x.epi)}</p><div class="subt" id="subt">${tabs.map(([k,l])=>`<button data-s="${k}" aria-pressed="${sub===k}">${l}</button>`).join('')}</div><div id="sBody"></div>`;
  $('subt').onclick=e=>{const b=e.target.closest('button[data-s]');if(!b)return;sub=b.dataset.s;stopAudio();for(const y of $('subt').children)y.setAttribute('aria-pressed',y===b);renderSub()};
  renderSub();
@@ -367,8 +368,9 @@ function renderSub(){
  const x=TEM[conv.id][cur],B=$('sBody');
  if(sub==='leer'){B.innerHTML=`<div class="doc">${x.html}</div><p class="note">${esc(conv.src||'Texto contrastado con el BOE y el BOCYL consolidados (diciembre de 2026).')} Donde pone "(no verificado)", compruébalo antes del examen.</p>`}
  else if(sub==='oir'){
-  if(!x.audio.length){B.innerHTML='<p class="note">Este tema aún no tiene resumen en audio.</p>';return}
-  B.innerHTML=(tts?'':'<p class="note">El audio no está disponible en este dispositivo; puedes leer el guion.</p>')+x.audio.map((e,i)=>`<div class="ep"><div class="row" style="margin-top:0"><strong class="grow">${esc(e.titulo)}</strong>${tts?`<button class="pri" data-play="${i}">▶ Escuchar</button><button class="ghost" data-stop>■ Parar</button>`:''}</div><p class="note">${esc(Object.values(e.pers||{}).join(' y '))} · unos ${Math.round(e.l.reduce((s,l)=>s+l[1].split(' ').length,0)/150)} minutos</p><div class="lines" id="ln${i}">${e.l.map((l,j)=>`<p id="ln${i}_${j}"><b>${esc((e.pers&&e.pers[l[0]]||l[0]).split(',')[0])}:</b> ${esc(l[1])}</p>`).join('')}</div></div>`).join('');
+  const NLM=x.nlm?`<div class="ep"><div class="row" style="margin-top:0"><strong class="grow">🎧 ${esc(x.nlm.t)}</strong><a class="btn pri" href="${esc(x.nlm.url)}" target="_blank" rel="noopener">▶ Escuchar en NotebookLM</a></div><p class="note">Resumen a dos voces de ${esc(x.nlm.dur||'')} min en tu cuaderno de NotebookLM. Busca este título en el panel Studio.</p></div>`:'';
+  if(!x.audio.length){B.innerHTML=NLM||'<p class="note">Este tema aún no tiene resumen en audio.</p>';return}
+  B.innerHTML=NLM+(tts?'':'<p class="note">El audio no está disponible en este dispositivo; puedes leer el guion.</p>')+x.audio.map((e,i)=>`<div class="ep"><div class="row" style="margin-top:0"><strong class="grow">${esc(e.titulo)}</strong>${tts?`<button class="pri" data-play="${i}">▶ Escuchar</button><button class="ghost" data-stop>■ Parar</button>`:''}</div><p class="note">${esc(Object.values(e.pers||{}).join(' y '))} · unos ${Math.round(e.l.reduce((s,l)=>s+l[1].split(' ').length,0)/150)} minutos</p><div class="lines" id="ln${i}">${e.l.map((l,j)=>`<p id="ln${i}_${j}"><b>${esc((e.pers&&e.pers[l[0]]||l[0]).split(',')[0])}:</b> ${esc(l[1])}</p>`).join('')}</div></div>`).join('');
   B.onclick=async ev=>{const p=ev.target.closest('[data-play]'),st=ev.target.closest('[data-stop]');if(st){stopAudio();return}if(!p||!tts)return;const i=+p.dataset.play,e=x.audio[i];stopAudio();
    const lines=e.l.map((l,j)=>({text:l[1].slice(0,2000),voice:VOICE[l[0]]||'rounded',language:'es',id:i+'_'+j}));
    p.textContent='Sonando…';

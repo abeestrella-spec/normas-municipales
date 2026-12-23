@@ -50,6 +50,7 @@ def guardar(ruta, datos):
 def main(salida):
     os.makedirs(f'{salida}/temario', exist_ok=True)
     mapa = cargar(f'{R}/temarios/mapa_bomberos.json', {})
+    nlm = cargar(f'{R}/temarios/audio_nlm_bomberos.json', {})
     banco = [q for q in cargar(f'{R}/datos/banco/preguntas_caidas_bomberos.json', [])
              if q['oposicion'] in BLOQUES and q.get('tema') and q['correcta'] != 'anulada']
     mods = {m: modulo(m) for l in mapa['convocatorias'].values() for x in l for m in x['modulos']}
@@ -75,6 +76,8 @@ def main(salida):
                            for q in d['preg'] if q['temas'].get(conv) == t]
             out[t] = {'tit': titulos[t], 'epi': x['epigrafe'], 'mods': x['modulos'], 'html': md(cuerpo),
                       'cards': cards, 'mapa': mm, 'audio': audio, 'pre': nuevas}
+            if str(t) in nlm.get(conv, {}):
+                out[t]['nlm'] = nlm[conv][str(t)]
         guardar(f'{salida}/temario/{conv}.json', out)
         programas[conv] = titulos
         base = [q['tema'] for q in banco if q['oposicion'] == conv and (conv not in PESO or q['examen'] in PESO[conv])]

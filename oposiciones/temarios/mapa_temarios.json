@@ -419,6 +419,17 @@
    "nombre": "Historia del arte II: siglos XIX-XXI, escultura contemporánea, conservación y museo",
    "normas": "Orden de 9-9-1993 (temario); Decretos 39/2022 y 40/2022 CyL (currículo)",
    "fuentes": []
+  },
+  "AMPAUX": {
+   "nombre": "Ampliación de los temas 1-11 (Auxiliar Ayuntamiento)",
+   "normas": "CE, LO 3/1981, LOPJ, EOMF, Ley 39/2015, Ley 40/2015, LJCA, LBRL, Código Civil (Ley 8/2021)",
+   "fuentes": [
+    [
+     "Temas de academia 1-11 (uso privado; solo como guía de contenidos, sin copiar)",
+     "",
+     "Comparados con el BOE el 23-12-2026; informe en temarios/revision/ACADEMIA_AUX_AYTO.md"
+    ]
+   ]
   }
  },
  "convocatorias": {
@@ -1068,49 +1079,57 @@
     "tema": 1,
     "epigrafe": "La Constitución Española de 1978. Principios generales. Estructura.",
     "modulos": [
-     "CE"
+     "CE",
+     "AMPAUX"
     ]
    },
    {
     "tema": 2,
     "epigrafe": "Derechos y deberes fundamentales de los españoles. Su garantía y suspensión. El Defensor del Pueblo.",
     "modulos": [
-     "CE"
+     "CE",
+     "AMPAUX"
     ]
    },
    {
     "tema": 3,
     "epigrafe": "La Corona. El Poder Legislativo.",
     "modulos": [
-     "CE"
+     "CE",
+     "AMPAUX"
     ]
    },
    {
     "tema": 4,
     "epigrafe": "El Gobierno y la Administración del Estado. Relaciones entre el Gobierno y las Cortes Generales.",
     "modulos": [
-     "CE"
+     "CE",
+     "AMPAUX"
     ]
    },
    {
     "tema": 5,
     "epigrafe": "El Poder Judicial. Principios constitucionales. El Consejo General del Poder Judicial. El Tribunal Supremo. El Ministerio Fiscal.",
     "modulos": [
-     "CE"
+     "CE",
+     "AMPAUX"
     ]
    },
    {
     "tema": 6,
     "epigrafe": "La Administración Pública. Clases de administraciones públicas. Principios.",
     "modulos": [
-     "LRJSP"
+     "LRJSP",
+     "AMPAUX"
     ]
    },
    {
     "tema": 7,
     "epigrafe": "El acto administrativo. Concepto, clases, elementos, motivación. Términos y plazos. Requisitos. Validez. Eficacia. Notificación y publicación. La nulidad y anulabilidad.",
     "modulos": [
-     "LPAC"
+     "LPAC",
+     "LRJSP",
+     "AMPAUX"
     ]
    },
    {
@@ -1118,14 +1137,16 @@
     "epigrafe": "Procedimiento administrativo electrónico: Garantías y fases. Abstención y recusación.",
     "modulos": [
      "LPAC",
-     "ADME"
+     "ADME",
+     "AMPAUX"
     ]
    },
    {
     "tema": 9,
     "epigrafe": "La capacidad de los ciudadanos y sus causas modificativas. Interesados en el procedimiento y la actividad de las Administraciones Públicas.",
     "modulos": [
-     "LPAC"
+     "LPAC",
+     "AMPAUX"
     ]
    },
    {
@@ -1133,14 +1154,17 @@
     "epigrafe": "La revisión de oficio. Los recursos administrativos: concepto y clases. Recurso contencioso administrativo.",
     "modulos": [
      "LPAC",
-     "LJCA"
+     "LJCA",
+     "LOCAL",
+     "AMPAUX"
     ]
    },
    {
     "tema": 11,
     "epigrafe": "El régimen local en la Constitución. Desarrollo normativo.",
     "modulos": [
-     "LOCAL"
+     "LOCAL",
+     "AMPAUX"
     ]
    },
    {

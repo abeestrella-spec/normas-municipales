@@ -1493,6 +1493,88 @@ Un día a la semana sin práctica (descanso de la mano y de la vista). Un día a
 
 ---
 
+## 14. Asturias 2021 (convocatoria de 2020): examen, criterios y rúbrica del tribunal (OFICIAL)
+
+Documentos oficiales del procedimiento convocado por Resolución de 7 de febrero de 2020 (examen en junio de 2021). Están en la carpeta de fuentes `examenes-asturias/` (prueba, criterios y rúbrica). Enlace de educastur: [2020 0590009 DIBUJO.zip](https://www.educastur.es/documents/34868/430284/2020+0590009+DIBUJO.zip/e9b977c9-7e61-0cee-247b-518c1debae80).
+
+### Qué se pidió (OFICIAL, descrito con nuestras palabras)
+
+**Bloque de diseño**
+- **Análisis de un envase**: a partir de fotos de una monodosis de mantequilla cuya tapa es a la vez una espátula, analizar sus aspectos funcionales y técnicos.
+- **Carátula de CD aplicando la metodología proyectual**: 120 × 120 mm, para una asociación de fotografía de Asturias. Tenía que llevar ilustración (tema: la fotografía) y texto (el nombre de la asociación), en cuatricromía, para un público variado y transmitiendo actualidad, dinamismo y creatividad.
+
+**Bloque de cultura audiovisual**
+1. Relacionar diez disciplinas fotográficas (retrato, fotografía plástica, fotoperiodismo, deportiva, paisaje, bélica, de calle, pictorialista, academicista y reportaje) con diez fotógrafos: Demachy, Avedon, Ouka Leele, Disdéri, Dorothea Lange, Vivian Maier, Gerda Taro, Ansel Adams, Cameron Spencer y Cristina García Rodero.
+2. Nombrar y explicar los seis tipos de angulación más usados en cine, cómic y fotografía.
+3. Relacionar cinco anuncios con cinco figuras retóricas: metáfora, símil, prosopopeya, erotema e hipérbole.
+4. Sonido e imagen:
+   - test sobre el timbre (depende del espectro);
+   - qué es el *sound flow*;
+   - los 4 elementos sonoros de una banda sonora (palabra, música, efectos y silencio);
+   - relacionar términos (gags, grabación, sonido, Woody Allen, croma) con su pareja (Max Linder, monofónico, timbre, Manhattan, efecto).
+5. **Storyboard**: completar la cuarta viñeta de una secuencia de robots, con continuidad narrativa y de estilo.
+
+**Bloque de dibujo técnico**
+- **Tangencias por inversión**: circunferencia tangente a una circunferencia de centro C y a una recta r, que pase por un punto P, en inversión positiva.
+- **Diédrico**: sección de una pirámide pentagonal regular apoyada en el plano horizontal, dada por su arista lateral A-V, con un plano definido por una horizontal h y que forma 30° con el PH.
+- **Croquis de taller**: desde dos isométricas de un soporte con cilindro y nervios, croquizar a mano alzada, en el primer diedro, el alzado con corte total, la planta y la vista lateral izquierda, acotando según norma (escala 1:1).
+
+### Cómo se puntuó (OFICIAL)
+
+**Primera prueba**
+- **Parte A, práctica**: hasta 5 puntos, con un mínimo de 1,25.
+  - orden y limpieza 0,25;
+  - redacción y ortografía 0,25;
+  - resolución y argumentación 3,75;
+  - métodos y técnicas 0,75.
+- **Parte B, tema**: hasta 5 puntos, con un mínimo de 1,25.
+  - orden 0,25;
+  - redacción 0,25;
+  - estructura (índice, introducción ligada al currículo, epígrafes equilibrados y conclusión) 1,25;
+  - contenidos (currículo, rigor, ejemplos y esquemas, normativa, **referencias a Asturias** y juicio crítico) 2,5;
+  - bibliografía 0,5;
+  - **lectura ante el tribunal** (cadencia y claridad) 0,25.
+- **Material permitido**: lápices 2H, 2B y 4B, goma, escuadra, cartabón, regla, compás, rotuladores u otra técnica seca, y bolígrafo azul y rojo.
+
+**Rúbrica de la práctica, por bloques**
+- **Dibujo técnico** (1,5 de resolución, más 0,05 de orden). Cada ejercicio vale 0,5.
+  - Tangencias: completa con centro y puntos de tangencia. Parciales: centro de inversión 0,1; inverso de P 0,1; centro radical 0,1.
+  - Diédrico: **si las trazas del plano están mal, el ejercicio vale 0**. Si están bien: trazas 0,25; pirámide 0,1; sección 0,15.
+  - Vistas: solo puntúa con al menos el 75 % del trazado hecho. Vistas 0,25 y acotación 0,25.
+- **Diseño** (1,25 de resolución).
+  - Análisis del envase 0,5: objeto, función, peculiaridades, estructura y materiales, y uso, a 0,1 cada uno.
+  - Carátula 0,75: consideraciones previas 0,1; bocetos comentados 0,1; tipografía 0,2; ilustración 0,25; defensa argumentada 0,1.
+  - Metodología: 0,125 solo si se cubren los cuatro pasos (análisis, bocetos, solución y defensa). Si falta uno, 0. Otros 0,125 por una técnica adecuada.
+- **Cultura audiovisual** (1,5 de resolución): 0,3 por ejercicio.
+  - Fotógrafos: 0,03 por acierto.
+  - Angulaciones: 0,05 si la respuesta es completa, 0,03 si es incompleta.
+  - Figuras retóricas: 0,06 por acierto.
+  - Sonido: entre 0,015 y 0,075 por apartado.
+
+**Segunda prueba** (de 0 a 10, mínimo 5).
+- **Programación**, 5 puntos:
+  - redacción 0,25;
+  - estructura 3, con una lista de comprobación de aspectos generales, objetivos, contenidos, metodología y evaluación, incluida la autoevaluación con indicadores de logro;
+  - bibliografía 0,5;
+  - defensa 1 (máximo 30 minutos y síntesis final);
+  - claridad 0,25.
+- **Unidad didáctica**, 5 puntos:
+  - estructura y contenido 1;
+  - bibliografía 0,5;
+  - exposición 2,5;
+  - claridad 0,5;
+  - debate con el tribunal 0,5.
+
+### Lo que enseña esta rúbrica (ELABORADO A PARTIR DE DATOS OFICIALES)
+- **Las trazas mandan.** En diédrico, un error en el dato de partida anula el ejercicio entero. Comprueba las trazas dos veces antes de seguir.
+- **El proceso puntúa aunque no acabes.** Hay puntos parciales por cada paso intermedio: centro de inversión, inverso, centro radical… Deja los pasos visibles y rotulados.
+- **En diseño, la metodología es todo o nada.** Sin uno de los cuatro pasos se pierde ese 0,125. Escribe siempre consideraciones previas, bocetos comentados, solución y defensa, aunque sean breves.
+- **La cultura audiovisual es memoria pura** y cada acierto suma poco, así que hace falta amplitud: fotógrafos por disciplina, planos y angulaciones, retórica publicitaria y sonido. En Asturias se repite en 2021 y en 2025.
+- **En el croquis, el 75 % es un umbral**: es mejor acabar las tres vistas sencillas que dejar a medias una muy detallada.
+- **El tema se lee en voz alta** y se valoran las referencias a Asturias. Prepara en cada tema un párrafo propio sobre Asturias: patrimonio, artistas y currículo del Decreto 59/2022.
+
+Con este examen, la tabla de la sección 2 pasa a 6 exámenes oficiales: 4 de Castilla y León (2024 y 2026) y 2 de Asturias (2021 y 2025). En los 6 hay diédrico con poliedros o secciones, y en los 2 de Asturias, además, tangencias y cultura audiovisual.
+
 ## Para recordar
 
 - En diez años, Castilla y León solo ha tenido práctico de Dibujo en **2024 y 2026** (cuatro exámenes); en 2023 no hubo práctico. Asturias, en 2021 y 2025.

@@ -11,7 +11,8 @@ for d in sorted(glob.glob(M+'*/')):
         if line.startswith('## '): cur=line[3:].strip(); secs[cur]=''
         if cur: secs[cur]+=line
     MOD[k]=dict(secs=secs,temas=j('temas.json') or {},tarj=j('tarjetas.json') or [],pre=j('preguntas.json') or [],mapa=open(d+'mapa.md').read() if os.path.exists(d+'mapa.md') else '',audio=j('audio.json') or {},prac=open(d+'practicos.md').read() if os.path.exists(d+'practicos.md') else '',txt=open(d+'texto.md').read())
-SRC={'pl-cyl':'pl-ayto'}
+SRC={'pl-cyl':'pl-ayto','sec-dibujo-ast':'sec-dibujo'}
+AST_NOTA='> **Asturias.** El tema es el mismo que en Castilla y León. Donde el texto cita el currículo de Castilla y León (Decretos 39/2022 y 40/2022), en Asturias cita el **Decreto 59/2022** (ESO: EPVA en 1.º y 3.º, Expresión Artística en 4.º) y el **Decreto 60/2022** (Bachillerato), y usa el término «saberes básicos». Detalles en el tema 0.\n\n'
 for conv,lst in mapa['convocatorias'].items():
     out={}
     for x in lst:
@@ -30,12 +31,13 @@ for conv,lst in mapa['convocatorias'].items():
                 tv=(q.get('temas') or {}).get(SRC.get(conv,conv))
                 if tv==t or str(tv)==str(t) or (isinstance(tv,list) and t in tv):
                     o=q['opciones']; pre.append({'q':q['enunciado'],'o':[o.get(k,'') for k in 'abcd'],'c':'abcd'.index(q['correcta']),'cita':q.get('cita',''),'ex':q.get('explicacion',''),'p':bool(q.get('probable'))})
-        if conv in ('pl-ayto','pl-cyl','sec-dibujo'):
+        if conv in ('pl-ayto','pl-cyl','sec-dibujo','sec-dibujo-ast'):
             for mo in mods:
                 ks=[int(k) for k in MOD[mo]['temas'].get(SRC.get(conv,conv),{}) if k.isdigit() and int(k)<=len(lst)]
                 if MOD[mo]['prac'] and ks and t==max(ks): body+='\n## Supuestos prácticos del bloque\n\n'+re.sub(r'^# .*\n','',MOD[mo]['prac']).replace('\n## ','\n### ')
+        if conv=='sec-dibujo-ast' and body: body=AST_NOTA+body
         out[t]={'epi':x['epigrafe'],'mods':mods,'html':md2html(body),'cards':cards,'mapa':mm,'audio':aud,'pre':pre}
-    GU={'pl-cyl':('GUIAPLCYL','Guía del proceso unificado de Castilla y León: quién convoca, fases, pruebas físicas, psicotécnico y elección de plaza'),'pl-ayto':('GUIAPL','Guía de la oposición: requisitos, pruebas físicas y marcas, fases, calendario y plan de entrenamiento'),'sec-dibujo':('GUIADIB','Guía de la oposición: pruebas y criterios, cómo escribir el tema, parte práctica, programación y unidad didáctica')}
+    GU={'pl-cyl':('GUIAPLCYL','Guía del proceso unificado de Castilla y León: quién convoca, fases, pruebas físicas, psicotécnico y elección de plaza'),'pl-ayto':('GUIAPL','Guía de la oposición: requisitos, pruebas físicas y marcas, fases, calendario y plan de entrenamiento'),'sec-dibujo-ast':('GUIADIBAST','Guía de Dibujo en Asturias: plazas, pruebas y puntuación, programación de 30 páginas, currículo asturiano y baremo, comparados con Castilla y León'),'sec-dibujo':('GUIADIB','Guía de la oposición: pruebas y criterios, cómo escribir el tema, parte práctica, programación y unidad didáctica')}
     if conv in GU and GU[conv][0] in MOD:
         G=MOD[GU[conv][0]]; X=MOD.get('PSICOPL') if conv in ('pl-ayto','pl-cyl') else None
         out={0:{'epi':GU[conv][1]+(' · psicotécnicos, personalidad, entrevista y sentencias' if X else ''),'mods':[GU[conv][0]]+(['PSICOPL'] if X else []),'html':md2html(G['txt']+('\n\n'+X['txt'] if X else '')),'cards':[[c['pregunta'],c['respuesta'],c.get('cita','')] for c in G['tarj']+(X['tarj'] if X else [])],'mapa':[G['mapa']],'audio':[],'pre':[]},**out}

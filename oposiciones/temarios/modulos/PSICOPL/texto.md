@@ -71,24 +71,24 @@ Anexo del anuncio de 31-01-2025. Se hizo el 4 de febrero (aptitudes, memoria y p
 
 ### 8.4. Qué han dicho los tribunales
 
-**Sin cotejar todavía**: todo lo de este apartado se ha leído en resúmenes de prensa, del CGPJ o de bases de datos jurídicas, no en el texto completo de la sentencia. Se cotejará con el texto oficial; hasta entonces, cada referencia lleva la marca (no cotejada).
+Cada sentencia enlaza a su texto oficial en el CENDOJ (buscador del Consejo General del Poder Judicial). **Sin cotejar todavía**: los resúmenes salen de prensa, del CGPJ o de bases de datos jurídicas; se cotejarán con el texto oficial y hasta entonces llevan la marca (no cotejada).
 
 **Sobre Policía Local en Castilla y León**
 
-- **TSJ de Castilla y León, 2023 (ECLI:ES:TSJCL:2023:4985), confirmada por el Tribunal Supremo.** (no cotejada) Proceso unificado de 2021 (Orden FYM/772/2021, 36 ayuntamientos). Tras la sospecha de filtración del psicotécnico, el tribunal hizo una entrevista solo a los 44 suspendidos que reclamaron y aprobó a varios. La Sala anuló esa repesca: la entrevista sustituyó una prueba objetiva por otra subjetiva y aplicada solo a unos, contra la igualdad, el mérito y la capacidad (art. 47.1 a y e de la Ley 39/2015). El proceso volvió a la primera lista de aptos.
+- **TSJ de Castilla y León, [ROJ STSJ CL 4985/2023](https://www.poderjudicial.es/search/AN/openDocument/cba0f4dbe2f4735fa0a8778d75e36f0d/20240212) (ECLI:ES:TSJCL:2023:4985), confirmada por el Tribunal Supremo.** (no cotejada) Proceso unificado de 2021 (Orden FYM/772/2021, 36 ayuntamientos). Tras la sospecha de filtración del psicotécnico, el tribunal hizo una entrevista solo a los 44 suspendidos que reclamaron y aprobó a varios. La Sala anuló esa repesca: la entrevista sustituyó una prueba objetiva por otra subjetiva y aplicada solo a unos, contra la igualdad, el mérito y la capacidad (art. 47.1 a y e de la Ley 39/2015). El proceso volvió a la primera lista de aptos.
 - **Bombero, Ayuntamiento de Salamanca (convocatoria de 2022).** (no cotejada) Las bases no citaban la entrevista y se hizo igualmente. Un juzgado y después el TSJ la anularon y la prueba se repitió en julio de 2025 (La Gaceta de Salamanca, 21-07-2025; sentencia no leída).
 
 **Doctrina del Tribunal Supremo**
 
-- **STS 74/2022, de 27 de enero (rec. 8179/2019), Policía Foral de Navarra.** (no cotejada) El perfil y los criterios de corrección deben conocerse antes de la prueba.
-- **STS 666/2022, de 1 de junio (rec. 1960/2021); STS 705/2024, de 25 de abril (rec. 4854/2022); STS 942/2024, de 29 de mayo (rec. 5721/2022), Policía Nacional.** (no cotejada) Un "no apto" en entrevista o personalidad debe motivarse diciendo: (a) en qué fuentes o material se basa el juicio, (b) qué criterios de valoración se aplican y (c) por qué esos criterios llevan a ese resultado en ese aspirante. Debe darse al decidir o, como tarde, cuando el aspirante lo pida o recurra, y debe salir del propio tribunal. Si falta, el juez puede anular y, con una prueba pericial psicológica bien hecha, **declarar apto** al aspirante sin repetir la prueba.
-- **STS 294/2025, de 19 de marzo (rec. 3216/2022), Policía Nacional.** (no cotejada) Ratifica que las explicaciones genéricas de un "no apto" en la entrevista no bastan.
-- **STS 562/2026, de 5 de mayo (rec. 1914/2024).** (no cotejada) Si un juez ordena repetir el psicotécnico y se hace junto a una convocatoria posterior, la nota de corte es la de la convocatoria en que se hace la prueba, con dificultad parecida a la original.
-- **STS de 15-12-2011 (rec. 4928/2010) y 15-03-2013 (rec. 1131/2012), bomberos de Cataluña.** (no cotejada) La discrecionalidad técnica no exime de explicar el resultado.
+- **[STS 74/2022](https://www.poderjudicial.es/search/AN/openDocument/b5aace362b01d77e/20220208), de 27 de enero (rec. 8179/2019), Policía Foral de Navarra.** (no cotejada) El perfil y los criterios de corrección deben conocerse antes de la prueba.
+- **[STS 666/2022](https://www.poderjudicial.es/search/AN/openDocument/d3f90186e2dd75e2a0a8778d75e36f0d/20220613), de 1 de junio (rec. 1960/2021); [STS 705/2024](https://www.poderjudicial.es/search/AN/openDocument/f7692e4cf9d6ec49a0a8778d75e36f0d/20240522), de 25 de abril (rec. 4854/2022); [STS 942/2024](https://www.poderjudicial.es/search/AN/openDocument/cdea7a049870c055a0a8778d75e36f0d/20240607), de 29 de mayo (rec. 5721/2022), Policía Nacional.** (no cotejada) Un "no apto" en entrevista o personalidad debe motivarse diciendo: (a) en qué fuentes o material se basa el juicio, (b) qué criterios de valoración se aplican y (c) por qué esos criterios llevan a ese resultado en ese aspirante. Debe darse al decidir o, como tarde, cuando el aspirante lo pida o recurra, y debe salir del propio tribunal. Si falta, el juez puede anular y, con una prueba pericial psicológica bien hecha, **declarar apto** al aspirante sin repetir la prueba. Las 705/2024 y 942/2024 mantuvieron esa declaración de apto; la 666/2022, en cambio, mandó repetir la entrevista.
+- **[STS 294/2025](https://www.poderjudicial.es/search/AN/openDocument/ee68b604f8abbfc7a0a8778d75e36f0d/20250328), de 19 de marzo (rec. 3216/2022), Policía Nacional.** (no cotejada) Ratifica que las explicaciones genéricas de un "no apto" en la entrevista no bastan.
+- **[STS 562/2026](https://www.poderjudicial.es/search/AN/openDocument/5ef768be3893609ba0a8778d75e36f0d/20260528), de 5 de mayo (rec. 1914/2024).** (no cotejada) Si un juez ordena repetir el psicotécnico y se hace junto a una convocatoria posterior, la nota de corte es la de la convocatoria en que se hace la prueba, con dificultad parecida a la original.
+- **[STS de 15-12-2011](https://www.poderjudicial.es/search/AN/openDocument/972dc7b6eab26ddb/20111230) (rec. 4928/2010) y [15-03-2013](https://www.poderjudicial.es/search/AN/openDocument/24af1435d10df671/20130422) (rec. 1131/2012), bomberos de Cataluña.** (no cotejada) La discrecionalidad técnica no exime de explicar el resultado.
 
 **En sentido contrario**
 
-- **STSJ del País Vasco 405/2024, bomberos.** (no cotejada) Un test de aptitudes con respuestas objetivas puede ser eliminatorio y no exige la motivación reforzada de la entrevista: basta la plantilla. La STSJ de Cataluña 1968/2023 (bomberos, no cotejada) se alinea con el Supremo en las pruebas de personalidad.
+- **[STSJ del País Vasco 405/2024](https://www.poderjudicial.es/search/AN/openDocument/326e7c8dbbf96a22a0a8778d75e36f0d/20241024), bomberos.** (no cotejada) Un test de aptitudes con respuestas objetivas puede ser eliminatorio y no exige la motivación reforzada de la entrevista: basta la plantilla. La [STSJ de Cataluña 1968/2023](https://www.poderjudicial.es/search/AN/openDocument/8b3ba478fe50a9a7a0a8778d75e36f0d/20230713) (bomberos, no cotejada) se alinea con el Supremo en las pruebas de personalidad.
 
 ### 8.5. Factor común: Policía Local y Bombero
 
@@ -113,7 +113,25 @@ Lo que se repite en todas y conviene llevar aprendido:
    - un juez puede declarar apto con pericial psicológica.
 5. **Qué hacer si te dan "no apto"**: presentar alegaciones en cinco días naturales y pedir por escrito la motivación (fuentes, criterios y su aplicación a tu caso) y copia de tus resultados. Si no te convence, recurso de alzada en un mes y luego vía contenciosa, con informe pericial de un psicólogo. Guarda todo por escrito.
 
-### 8.6. Fuentes
+### 8.6. Sentencias citadas, con su texto oficial
+
+Pulsa el número para abrir la sentencia completa en el CENDOJ.
+
+| Sentencia | Identificador | Fecha y recurso | Qué dice |
+|---|---|---|---|
+| [STSJ Castilla y León](https://www.poderjudicial.es/search/AN/openDocument/cba0f4dbe2f4735fa0a8778d75e36f0d/20240212) | ROJ STSJ CL 4985/2023 · ECLI:ES:TSJCL:2023:4985 |  | Anula la repesca por entrevista del proceso unificado de Policía Local de 2021. |
+| [STS 74/2022](https://www.poderjudicial.es/search/AN/openDocument/b5aace362b01d77e/20220208) | ROJ STS 233/2022 | 27-01-2022 · rec. 8179/2019 | Policía Foral: perfil y criterios públicos antes de la prueba. |
+| [STS 666/2022](https://www.poderjudicial.es/search/AN/openDocument/d3f90186e2dd75e2a0a8778d75e36f0d/20220613) | ROJ STS 2126/2022 | 01-06-2022 · rec. 1960/2021 | Policía Nacional: motivación del no apto; manda repetir la entrevista. |
+| [STS 705/2024](https://www.poderjudicial.es/search/AN/openDocument/f7692e4cf9d6ec49a0a8778d75e36f0d/20240522) | ROJ STS 2440/2024 · ECLI:ES:TS:2024:2440 | 25-04-2024 · rec. 4854/2022 | Policía Nacional: motivación (fuentes, criterios y porqué); mantiene la declaración de apto. |
+| [STS 942/2024](https://www.poderjudicial.es/search/AN/openDocument/cdea7a049870c055a0a8778d75e36f0d/20240607) | ROJ STS 2836/2024 · ECLI:ES:TS:2024:2836 | 29-05-2024 · rec. 5721/2022 | Reitera la 705/2024; el juez puede declarar apto con pericial. |
+| [STS 294/2025](https://www.poderjudicial.es/search/AN/openDocument/ee68b604f8abbfc7a0a8778d75e36f0d/20250328) | ROJ STS 1167/2025 | 19-03-2025 · rec. 3216/2022 | Policía Nacional: explicaciones genéricas no bastan; nota de corte al repetir. |
+| [STS 562/2026](https://www.poderjudicial.es/search/AN/openDocument/5ef768be3893609ba0a8778d75e36f0d/20260528) | ROJ STS 2251/2026 | 05-05-2026 · rec. 1914/2024 | Nota de corte cuando se repite el psicotécnico por orden judicial. |
+| [STS de 15-12-2011](https://www.poderjudicial.es/search/AN/openDocument/972dc7b6eab26ddb/20111230) | ROJ STS 8434/2011 | rec. 4928/2010 | Bomberos de Cataluña: la discrecionalidad técnica no exime de motivar. |
+| [STS de 15-03-2013](https://www.poderjudicial.es/search/AN/openDocument/24af1435d10df671/20130422) | ROJ STS 1670/2013 | rec. 1131/2012 | Bomberos de Cataluña: misma línea. |
+| [STSJ País Vasco 405/2024](https://www.poderjudicial.es/search/AN/openDocument/326e7c8dbbf96a22a0a8778d75e36f0d/20241024) | ROJ STSJ PV 2917/2024 | 20-09-2024 | Bomberos: test de aptitudes objetivo, basta la plantilla. |
+| [STSJ Cataluña 1968/2023](https://www.poderjudicial.es/search/AN/openDocument/8b3ba478fe50a9a7a0a8778d75e36f0d/20230713) | ROJ STSJ CAT 4309/2023 | 29-05-2023 | Bomberos: personalidad, en línea con el Supremo. |
+
+### 8.7. Fuentes
 
 - ORDEN MAV/482/2026, base 8.3, y Anexo III de 20-11-2026 (tramitacastillayleon.jcyl.es).
 - Bases de Policía Local del Ayuntamiento de Salamanca, BOP de 28-10-2024, base 8.3; anuncio del tribunal de 31-01-2025 y su anexo.

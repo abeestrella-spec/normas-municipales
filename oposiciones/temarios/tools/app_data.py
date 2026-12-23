@@ -2,7 +2,7 @@ import json,re,os,subprocess,glob
 R='/home/user/normas-municipales/oposiciones/'; M=R+'temarios/modulos/'; A='/home/user/app/data/'
 os.makedirs(A+'temario',exist_ok=True)
 mapa=json.load(open(R+'temarios/mapa_temarios.json'))
-def md2html(s): return subprocess.run(['pandoc','-f','markdown+lists_without_preceding_blankline','-t','html'],input=s,capture_output=True,text=True).stdout
+def md2html(s): return re.sub(r'<a\s+href="http','<a target="_blank" rel="noopener" href="http',subprocess.run(['pandoc','-f','markdown+lists_without_preceding_blankline','-t','html'],input=s,capture_output=True,text=True).stdout)
 MOD={}
 for d in sorted(glob.glob(M+'*/')):
     k=d.rstrip('/').split('/')[-1]; j=lambda f:json.load(open(d+f)) if os.path.exists(d+f) else None

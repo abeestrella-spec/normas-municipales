@@ -17,3 +17,11 @@ Los documentos operativos del CBCM se publican con licencia CC BY-NC-SA 4.0: cit
 `temarios/tools/psico_bomberos.py` genera `app/data/psico-bom.json`: dos tests de aptitudes de Salamanca, tres cuestionarios de la
 Comunidad de Madrid, el cuestionario de personalidad y la entrevista. Lo escrito a mano está en `temarios/psico/`.
 `temarios/tools/pdf_psico_bomberos.py <carpeta>` los pasa a PDF. No se copian cuestionarios oficiales.
+
+## Principado de Asturias
+
+`asturias-bombero` tiene el tema 0 (requisitos, plazo, pruebas físicas y baremo) y los 37 del programa. Los módulos comunes se enlazan con `tools/enlazar_asturias.py`; los propios empiezan casi todos por `AS`. No hay cuestionarios anteriores localizados, así que todas las preguntas son nuevas y pesan igual por tema.
+
+- PLAQUIMPA: texto no localizado; el tema 10 solo recoge lo que dice de él el PLATERPA.
+- "Masas forestales prioritarias" (tema 13): sin lista oficial localizada.
+- TUNEL cita el RD 635/2006; ventilación, respiración y táctica son conocimiento técnico general, igual que EXPLO, AEREO, GASCO y SOCOR. Sin revisión cruzada.

@@ -1,0 +1,218 @@
+[
+ {
+  "id": "EXPLO-N001",
+  "oficial": false,
+  "enunciado": "La diferencia principal entre deflagración y detonación está en:",
+  "opciones": {
+   "a": "El color de la llama.",
+   "b": "La presencia o no de oxígeno.",
+   "c": "La velocidad del frente respecto a la del sonido.",
+   "d": "El tamaño del recipiente."
+  },
+  "correcta": "c",
+  "cita": "Técnica de explosiones",
+  "explicacion": "La deflagración es subsónica y la detonación, supersónica.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "EXPLO-N002",
+  "oficial": false,
+  "enunciado": "La rotura de una botella de aire comprimido por exceso de presión es una explosión:",
+  "opciones": {
+   "a": "Física.",
+   "b": "Química.",
+   "c": "Por deflagración.",
+   "d": "Por detonación."
+  },
+  "correcta": "a",
+  "cita": "Técnica de explosiones",
+  "explicacion": "No hay reacción química, solo se libera presión.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "EXPLO-N003",
+  "oficial": false,
+  "enunciado": "En una detonación, la reacción se propaga por:",
+  "opciones": {
+   "a": "La conducción del calor.",
+   "b": "La radiación del humo.",
+   "c": "El movimiento del aire frío.",
+   "d": "Una onda de choque."
+  },
+  "correcta": "d",
+  "cita": "Técnica de explosiones",
+  "explicacion": "La transmisión de calor es propia de la deflagración.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "EXPLO-N004",
+  "oficial": false,
+  "enunciado": "Una mezcla de gas y aire por encima del límite superior de explosividad:",
+  "opciones": {
+   "a": "Es siempre segura, porque le falta oxígeno para arder.",
+   "b": "Puede llegar a explotar si entra aire.",
+   "c": "Detona sin necesidad de chispa.",
+   "d": "Se considera mezcla pobre."
+  },
+  "correcta": "b",
+  "cita": "Técnica de explosiones",
+  "explicacion": "Al diluirse pasa por el rango de inflamabilidad.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "EXPLO-N005",
+  "oficial": false,
+  "enunciado": "Un polvo con un valor Kst de 250 bar·m/s pertenece a la clase:",
+  "opciones": {
+   "a": "St 0.",
+   "b": "St 2.",
+   "c": "St 1.",
+   "d": "St 3."
+  },
+  "correcta": "b",
+  "cita": "Técnica de explosiones",
+  "explicacion": "St 1 llega hasta 200 y St 3 empieza por encima de 300.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "EXPLO-N006",
+  "oficial": false,
+  "enunciado": "En un almacén con polvo combustible, la explosión secundaria:",
+  "opciones": {
+   "a": "Es siempre más débil, porque queda menos polvo.",
+   "b": "Solo se da si hay gas.",
+   "c": "Solo ocurre al aire libre.",
+   "d": "Suele ser más violenta que la primera."
+  },
+  "correcta": "d",
+  "cita": "Técnica de explosiones",
+  "explicacion": "La primera levanta el polvo posado y crea una nube mayor.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "EXPLO-N007",
+  "oficial": false,
+  "enunciado": "La mezcla de un polvo combustible y un gas inflamable se llama:",
+  "opciones": {
+   "a": "Híbrida.",
+   "b": "Pobre.",
+   "c": "Condensada.",
+   "d": "Estequiométrica."
+  },
+  "correcta": "a",
+  "cita": "Técnica de explosiones",
+  "explicacion": "Puede explotar aunque cada parte esté por debajo de su límite.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "EXPLO-N008",
+  "oficial": false,
+  "enunciado": "Los explosivos en fase condensada no pueden apagarse por sofocación porque:",
+  "opciones": {
+   "a": "Arden a una temperatura demasiado baja.",
+   "b": "Son siempre líquidos.",
+   "c": "Contienen el oxígeno que necesitan.",
+   "d": "Solo arden bajo el agua."
+  },
+  "correcta": "c",
+  "cita": "Técnica de explosiones",
+  "explicacion": "No dependen del oxígeno del aire.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "EXPLO-N009",
+  "oficial": false,
+  "enunciado": "Un lugar donde la atmósfera explosiva de gas está presente de forma permanente es zona:",
+  "opciones": {
+   "a": "0.",
+   "b": "1.",
+   "c": "2.",
+   "d": "20."
+  },
+  "correcta": "a",
+  "cita": "RD 681/2003, anexo I",
+  "explicacion": "La zona 20 es la equivalente para polvo.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "EXPLO-N010",
+  "oficial": false,
+  "enunciado": "La técnica de protección que descarga un agente extintor al detectar el inicio de la explosión es:",
+  "opciones": {
+   "a": "El venteo.",
+   "b": "La contención.",
+   "c": "La inertización.",
+   "d": "La supresión."
+  },
+  "correcta": "d",
+  "cita": "Técnica de explosiones",
+  "explicacion": "El venteo solo libera la presión.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "EXPLO-N011",
+  "oficial": false,
+  "enunciado": "Meter nitrógeno en un depósito para bajar el oxígeno se llama:",
+  "opciones": {
+   "a": "Supresión.",
+   "b": "Venteo.",
+   "c": "Inertización.",
+   "d": "Aislamiento."
+  },
+  "correcta": "c",
+  "cita": "Técnica de explosiones",
+  "explicacion": "Es prevención: actúa antes de que haya explosión.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "EXPLO-N012",
+  "oficial": false,
+  "enunciado": "Un líquido combustible en forma de niebla fina:",
+  "opciones": {
+   "a": "Solo arde por encima de su punto de ebullición.",
+   "b": "Puede inflamarse por debajo de su punto de inflamación.",
+   "c": "No puede explotar.",
+   "d": "Necesita más energía de encendido que el mismo líquido en un charco."
+  },
+  "correcta": "b",
+  "cita": "Técnica de explosiones",
+  "explicacion": "Las gotas finas arden con facilidad aunque el líquido esté frío.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": true
+ }
+]

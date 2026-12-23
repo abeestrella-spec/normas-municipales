@@ -8,6 +8,10 @@
    "nombre": "Activación en entorno acuático",
    "proyecto": 2
   },
+  "AEREO": {
+   "nombre": "Medios aéreos en incendios forestales",
+   "proyecto": 2
+  },
   "ARBOL": {
    "nombre": "Apeos de arbolado",
    "proyecto": 2
@@ -24,8 +28,16 @@
    "nombre": "Ascensores y aperturas forzosas",
    "proyecto": 2
   },
+  "ASEMP": {
+   "nombre": "Ley de Empleo Público, jornada y permisos en Asturias",
+   "proyecto": 2
+  },
   "ASEST": {
    "nombre": "Estatuto de Autonomía del Principado de Asturias",
+   "proyecto": 2
+  },
+  "ASGEO": {
+   "nombre": "Geografía, carreteras y parques de bomberos de Asturias",
    "proyecto": 2
   },
   "ASGUIA": {
@@ -34,6 +46,18 @@
   },
   "ASIGU": {
    "nombre": "Ley de igualdad del Principado de Asturias",
+   "proyecto": 2
+  },
+  "ASNAT": {
+   "nombre": "Espacios naturales protegidos de Asturias",
+   "proyecto": 2
+  },
+  "ASPLAN": {
+   "nombre": "PLATERPA y planes especiales de Asturias",
+   "proyecto": 2
+  },
+  "ASRSP": {
+   "nombre": "Reglamento de los Servicios de Prevención",
    "proyecto": 2
   },
   "ASSEP": {
@@ -132,6 +156,10 @@
    "nombre": "Espumas y otros agentes",
    "proyecto": 2
   },
+  "EXPLO": {
+   "nombre": "Explosiones",
+   "proyecto": 2
+  },
   "FPMAD": {
    "nombre": "Función pública: TREBEP y Ley 1/1986 de la Comunidad de Madrid",
    "proyecto": 2
@@ -142,6 +170,10 @@
   },
   "GAS": {
    "nombre": "Suministros de gas",
+   "proyecto": 2
+  },
+  "GASCO": {
+   "nombre": "Gas manufacturado, GNL y acetileno",
    "proyecto": 2
   },
   "GINFO": {
@@ -268,6 +300,10 @@
    "nombre": "Sistema Nacional de Protección Civil (Ley 17/2015)",
    "proyecto": 2
   },
+  "SOCOR": {
+   "nombre": "Calor, shock y asfixias",
+   "proyecto": 2
+  },
   "SS": {
    "nombre": "Seguridad Social",
    "proyecto": 1
@@ -311,6 +347,10 @@
   "TREBEP": {
    "nombre": "Empleo público: TREBEP, Función Pública CyL, incompatibilidades",
    "proyecto": 1
+  },
+  "TUNEL": {
+   "nombre": "Incendios en túneles",
+   "proyecto": 2
   },
   "URBAN": {
    "nombre": "Incendios urbanos e investigación",
@@ -1164,6 +1204,14 @@
     "titulo": "Estatuto de Autonomía"
    },
    {
+    "tema": 3,
+    "epigrafe": "La Ley del Principado de Asturias 2/2023, de 15 de marzo, de Empleo Público: Clases de empleados públicos (Título II); Derechos y deberes (Título VIII); Regulación en materia de jornada, horario, vacaciones, permisos y régimen de ausencias en la Administración del Principado de Asturias: Jornada: Acuerdo de Consejo de Gobierno de 24 de mayo de 2019 (BOPA de 27/05/2019); Horario, vacaciones, permisos y régimen de ausencias: Acuerdo de Consejo de Gobierno de 30 de abril de 2013 (BOPA de 03/05/2013), modificado por sendos Acuerdos de 27 de enero de 2016 (BOPA de 29/01/2016).",
+    "modulos": [
+     "ASEMP"
+    ],
+    "titulo": "Empleo público, jornada y permisos"
+   },
+   {
     "tema": 4,
     "epigrafe": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales. Principios de protección de datos; Derechos de las personas.",
     "modulos": [
@@ -1212,6 +1260,14 @@
     "titulo": "Sistema Nacional de Protección Civil"
    },
    {
+    "tema": 10,
+    "epigrafe": "Plan Territorial de Protección Civil para el Principado de Asturias (PLATERPA). Planes especiales: INFOPA, PLAMERPA, PLANIMPA, PLACAMPA, PLAQUIMPA y Plan de Protección Civil ante el riesgo de nevadas en el Principado de Asturias.",
+    "modulos": [
+     "ASPLAN"
+    ],
+    "titulo": "PLATERPA y planes especiales"
+   },
+   {
     "tema": 11,
     "epigrafe": "Real Decreto 513/2017, de 22 de mayo, por el que se aprueba el Reglamento de instalaciones de protección contra incendios.",
     "modulos": [
@@ -1223,9 +1279,26 @@
     "tema": 12,
     "epigrafe": "Ley 31/1995, de 8 de noviembre, de prevención de riesgos laborales. Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención.",
     "modulos": [
-     "PRL"
+     "PRL",
+     "ASRSP"
     ],
     "titulo": "Prevención de riesgos laborales"
+   },
+   {
+    "tema": 13,
+    "epigrafe": "Red regional de espacios naturales protegidos del Principado de Asturias: Los Parques, las Reservas Naturales Integrales, las Reservas Naturales Parciales, los Monumentos Naturales y los Paisajes Protegidos (Decreto 38/1994, de 19 de mayo, por el que se aprueba el Plan de Ordenación de los recursos naturales del Principado de Asturias). Masas forestales prioritarias en el Principado de Asturias.",
+    "modulos": [
+     "ASNAT"
+    ],
+    "titulo": "Espacios naturales protegidos"
+   },
+   {
+    "tema": 14,
+    "epigrafe": "Geografía asturiana: relieve. Macizos, cordilleras, picos. La población y su distribución. Los concejos y pueblos. Red de carreteras del Principado de Asturias: nacionales, regionales, comarcales, locales y de primer orden. Ubicación geográfica de los Parques de Bomberos de la Entidad Pública Bomberos del Principado de Asturias.",
+    "modulos": [
+     "ASGEO"
+    ],
+    "titulo": "Geografía, carreteras y parques de bomberos"
    },
    {
     "tema": 15,
@@ -1235,6 +1308,14 @@
      "CALOR"
     ],
     "titulo": "Teoría del fuego"
+   },
+   {
+    "tema": 16,
+    "epigrafe": "Fuegos de túneles: Movimiento natural del aire en los túneles, instalaciones de un túnel, sistemas de ventilación forzada en los túneles, efectos de la ventilación forzada en el comportamiento del humo. Sistemas de evacuación de los túneles. Planificación y medidas de prevención en túneles. Problemática, principios de intervención y procedimientos de actuación. Equipos de protección respiratoria para intervención en túneles.",
+    "modulos": [
+     "TUNEL"
+    ],
+    "titulo": "Fuegos en túneles"
    },
    {
     "tema": 17,
@@ -1267,7 +1348,8 @@
     "tema": 20,
     "epigrafe": "Control y extinción de incendios forestales II: Métodos de intervención en incendios forestales: ataque directo, ataque indirecto, contrafuego, otros medios y técnicas de extinción. Intervención con medios aéreos en incendios forestales: clasificación y características; técnicas de trabajo con medios aéreos. Medidas de seguridad en las intervenciones por incendios forestales.",
     "modulos": [
-     "VEG2"
+     "VEG2",
+     "AEREO"
     ],
     "titulo": "Incendios forestales II"
    },
@@ -1345,10 +1427,19 @@
     "titulo": "Agua, gas, luz y alcantarillado"
    },
    {
+    "tema": 29,
+    "epigrafe": "Explosiones por deflagración: esencia de las explosiones, tipos de explosiones según su origen, características y estado de la sustancia involucrada, explosiones físicas, reacciones químicas que dan lugar a explosiones, deflagraciones de gases y vapores, deflagraciones de polvos en suspensión, deflagraciones de líquidos nebulizados, deflagraciones de mezclas híbridas de polvo y gas, deflagraciones en fases condensadas, detonaciones, técnicas de prevención y neutralización de explosiones.",
+    "modulos": [
+     "EXPLO"
+    ],
+    "titulo": "Explosiones"
+   },
+   {
     "tema": 30,
     "epigrafe": "Características específicas de los gases combustibles: concepto, propiedades, límites de inflamabilidad, deflagración, bleve. Origen, manipulación y transporte de los gases combustibles: gases manufacturados, aires carburados, gas natural. Almacenamiento, transporte y uso del gas natural. Gases licuados del petróleo: obtención y propiedades, almacenamiento, transporte y distribución. Acetileno.",
     "modulos": [
-     "GAS"
+     "GAS",
+     "GASCO"
     ],
     "titulo": "Gases combustibles"
    },
@@ -1387,7 +1478,8 @@
     "epigrafe": "Primeros auxilios: introducción al socorrismo. Principios generales, Valoración de lesionado. Lesiones por exposición al calor: síncope, calambres, agotamiento, insolación, golpe de calor. Quemaduras: valoración y tratamientos. Hemorragias: externas o internas, control y diagnóstico. Traumatismos músculo-esqueléticos, craneoencefálicos y de columna, en tórax y abdomen. El estado de shok: tipos, signos y síntomas; manejo general. Asfixias: Por obstrucción de la vía aérea, por sumersión en agua, por inhalación de humos o gases, Reanimación cardiopulmonar. Reanimación cardiopulmonar en lactantes y niños.",
     "modulos": [
      "SVB2",
-     "TRAUM"
+     "TRAUM",
+     "SOCOR"
     ],
     "titulo": "Primeros auxilios"
    },

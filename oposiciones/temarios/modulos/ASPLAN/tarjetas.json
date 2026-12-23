@@ -1,0 +1,154 @@
+[
+ {
+  "id": "ASPLAN-001",
+  "pregunta": "¿Qué norma aprueba el PLATERPA?",
+  "respuesta": "Decreto 69/2014, de 16 de julio",
+  "cita": "Decreto 69/2014",
+  "seccion": "1. El PLATERPA",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASPLAN-002",
+  "pregunta": "¿Cómo se calcula el riesgo en el PLATERPA?",
+  "respuesta": "Peligrosidad por exposición por vulnerabilidad",
+  "cita": "PLATERPA",
+  "seccion": "1. El PLATERPA",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASPLAN-003",
+  "pregunta": "¿Quién dirige el PLATERPA?",
+  "respuesta": "Titular de la Consejería competente en protección civil",
+  "cita": "PLATERPA",
+  "seccion": "2. Quién manda y desde dónde",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASPLAN-004",
+  "pregunta": "¿Dónde está el CECOP?",
+  "respuesta": "En la sede del SEPA, en La Morgal",
+  "cita": "PLATERPA",
+  "seccion": "2. Quién manda y desde dónde",
+  "nivel": "basico"
+ },
+ {
+  "id": "ASPLAN-005",
+  "pregunta": "¿Cuándo se constituye siempre el CECOPI?",
+  "respuesta": "Desde la situación 2",
+  "cita": "PLATERPA",
+  "seccion": "2. Quién manda y desde dónde",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ASPLAN-006",
+  "pregunta": "¿Cuántos grupos de acción tiene el PLATERPA?",
+  "respuesta": "Cinco",
+  "cita": "PLATERPA",
+  "seccion": "3. Los cinco grupos de acción",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASPLAN-007",
+  "pregunta": "¿Quién manda el Grupo de Intervención?",
+  "respuesta": "El mando de mayor graduación de Bomberos del SEPA",
+  "cita": "PLATERPA",
+  "seccion": "3. Los cinco grupos de acción",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASPLAN-008",
+  "pregunta": "¿Qué medios se usan en la situación 1?",
+  "respuesta": "Los del Plan ajenos a la zona",
+  "cita": "PLATERPA",
+  "seccion": "4. Fases y situaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASPLAN-009",
+  "pregunta": "¿Quién dirige en la situación 3?",
+  "respuesta": "El Ministerio del Interior",
+  "cita": "PLATERPA",
+  "seccion": "4. Fases y situaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "ASPLAN-010",
+  "pregunta": "¿Qué riesgo cubre PLAMERPA?",
+  "respuesta": "Transporte de mercancías peligrosas",
+  "cita": "PLAMERPA",
+  "seccion": "5. Los planes especiales",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASPLAN-011",
+  "pregunta": "¿Y PLAQUIMPA?",
+  "respuesta": "Accidentes químicos en instalaciones industriales",
+  "cita": "PLATERPA",
+  "seccion": "5. Los planes especiales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ASPLAN-012",
+  "pregunta": "¿Qué plan cubre las inundaciones?",
+  "respuesta": "PLANINPA",
+  "cita": "PLANINPA",
+  "seccion": "5. Los planes especiales",
+  "nivel": "basico"
+ },
+ {
+  "id": "ASPLAN-013",
+  "pregunta": "¿Cuándo es el peligro alto en INFOPA?",
+  "respuesta": "Del 15 de enero al 30 de abril",
+  "cita": "INFOPA",
+  "seccion": "6. INFOPA: incendios forestales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ASPLAN-014",
+  "pregunta": "¿Y el peligro medio?",
+  "respuesta": "Del 15 de julio al 15 de octubre",
+  "cita": "INFOPA",
+  "seccion": "6. INFOPA: incendios forestales",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASPLAN-015",
+  "pregunta": "¿Cuántos concejos son de alto riesgo de incendio?",
+  "respuesta": "55 de 78",
+  "cita": "INFOPA",
+  "seccion": "6. INFOPA: incendios forestales",
+  "nivel": "basico"
+ },
+ {
+  "id": "ASPLAN-016",
+  "pregunta": "En el IGP de 2026, ¿a qué número pasa \"severa\"?",
+  "respuesta": "Al 2",
+  "cita": "Anexo INFOPA 2026",
+  "seccion": "6. INFOPA: incendios forestales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ASPLAN-017",
+  "pregunta": "¿Cuál es la campaña de nevadas?",
+  "respuesta": "Del 1 de noviembre al 30 de abril",
+  "cita": "Plan de nevadas 2026-2027",
+  "seccion": "7. PLANINPA y nevadas",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASPLAN-018",
+  "pregunta": "¿Qué hace la población en la Zona de Alerta de PLAMERPA?",
+  "respuesta": "Recibir información; solo se actúa con grupos críticos",
+  "cita": "PLAMERPA",
+  "seccion": "8. PLAMERPA y PLACAMPA",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ASPLAN-019",
+  "pregunta": "¿Cuántos grupos tiene PLAMERPA?",
+  "respuesta": "Cuatro",
+  "cita": "PLAMERPA",
+  "seccion": "8. PLAMERPA y PLACAMPA",
+  "nivel": "trampa"
+ }
+]

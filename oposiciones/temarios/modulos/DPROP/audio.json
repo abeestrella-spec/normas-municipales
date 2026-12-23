@@ -1,0 +1,573 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Tema 8: módulo, estructura, redes y cánones del cuerpo",
+   "temas": {
+    "sec-dibujo": [
+     8
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy toca el tema ocho: la proporción en las formas, el módulo, la estructura, las redes y la proporción en el cuerpo humano."
+    },
+    {
+     "p": "B",
+     "t": "Es largo. ¿Por dónde empiezo a escribirlo?"
+    },
+    {
+     "p": "A",
+     "t": "Por una definición limpia. Proporción es la igualdad de dos razones: a es a b como c es a d. Habla de relaciones, no de medidas absolutas."
+    },
+    {
+     "p": "B",
+     "t": "Entonces proporción y escala son lo mismo, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "No. Ese es el primer error típico. La escala compara el dibujo con la realidad: uno a cincuenta. La proporción compara las partes entre sí y con el todo. Toda escala es una proporción, pero no al revés."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y el módulo?"
+    },
+    {
+     "p": "A",
+     "t": "El módulo es la unidad que se repite y que sirve para medir todo lo demás. En la arquitectura clásica, Vitruvio usa el diámetro de la columna en su base. Si el templo crece, crece el módulo, pero las proporciones se mantienen."
+    },
+    {
+     "p": "B",
+     "t": "Y en diseño, el módulo es la pieza que se repite, como un azulejo."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Wong lo llama forma unitaria. Y añade dos niveles: el submódulo, que es más pequeño, y el supermódulo, que es un grupo de módulos que funciona como una unidad nueva. De cerca ves el azulejo; de lejos, la rosa que forman cuatro azulejos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la estructura?"
+    },
+    {
+     "p": "A",
+     "t": "Es el orden interno que sostiene la forma. Wong distingue estructura formal, semiformal e informal. La formal puede ser de repetición, de gradación o de radiación. Además puede ser activa o inactiva, visible o invisible."
+    },
+    {
+     "p": "B",
+     "t": "Eso en clase, ¿cómo se traduce?"
+    },
+    {
+     "p": "A",
+     "t": "En el encaje. Cuando el alumnado dibuja del natural, buscar la estructura es buscar ejes, direcciones y medidas relativas antes del contorno."
+    },
+    {
+     "p": "B",
+     "t": "Las redes. Me sé que hay muchísimas redes regulares."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado, esa es la trampa. Redes regulares, con un solo polígono regular, solo hay tres: la triangular, la cuadrada y la hexagonal."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué solo tres?"
+    },
+    {
+     "p": "A",
+     "t": "Porque alrededor de un vértice tiene que sumar trescientos sesenta grados. Seis triángulos de sesenta, cuatro cuadrados de noventa, tres hexágonos de ciento veinte. El pentágono, con ciento ocho, no encaja."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las semirregulares?"
+    },
+    {
+     "p": "A",
+     "t": "Combinan varios polígonos regulares con todos los vértices iguales. Hay ocho. La de octógonos y cuadrados la pisas en muchos suelos. Kepler las estudió en mil seiscientos diecinueve."
+    },
+    {
+     "p": "B",
+     "t": "Luego están las derivadas."
+    },
+    {
+     "p": "A",
+     "t": "Sí: por cambio de proporción, de dirección, por deslizamiento, como el aparejo del ladrillo, por curvatura y por gradación. Con la curvatura y la gradación llegas al Op Art de Vasarely y Bridget Riley."
+    },
+    {
+     "p": "B",
+     "t": "Ahora el número de oro. Uno coma seis uno ocho."
+    },
+    {
+     "p": "A",
+     "t": "Bien. Fi es uno más raíz de cinco, partido por dos. Euclides lo define como dividir un segmento en extrema y media razón. Luca Pacioli lo llama divina proporción en mil quinientos nueve, con dibujos de Leonardo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo dibujo el rectángulo áureo en el examen?"
+    },
+    {
+     "p": "A",
+     "t": "Cuadrado. Punto medio de la base. Con centro ahí y radio hasta el vértice de arriba del lado opuesto, arco que corta la prolongación de la base. Levantas la perpendicular y ya está. Tres trazos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el rectángulo raíz de dos?"
+    },
+    {
+     "p": "A",
+     "t": "Diagonal del cuadrado abatida. Su gran propiedad es que, si lo partes por la mitad, sale otro igual en forma. Por eso es la base de los formatos A: el folio A cuatro."
+    },
+    {
+     "p": "B",
+     "t": "Pasamos al cuerpo. Policleto, ocho cabezas."
+    },
+    {
+     "p": "A",
+     "t": "No, otra trampa. A Policleto se le atribuyen unas siete cabezas, con el Doríforo, hacia el cuatrocientos cincuenta antes de Cristo, y el contrapposto. Las ocho cabezas son de Lisipo, que hizo las cabezas más pequeñas y los cuerpos más esbeltos para que parecieran como se ven. Eso es proporción óptica."
+    },
+    {
+     "p": "B",
+     "t": "¿Y Egipto?"
+    },
+    {
+     "p": "A",
+     "t": "Cuadrícula. Según Iversen, dieciocho cuadrados hasta el nacimiento del pelo, y veintiuno en la Baja Época. Es una convención fija, pensada para la eternidad."
+    },
+    {
+     "p": "B",
+     "t": "Vitruvio dibujó el hombre en el círculo y el cuadrado."
+    },
+    {
+     "p": "A",
+     "t": "Vitruvio lo escribió; quien lo dibujó fue Leonardo, hacia mil cuatrocientos noventa. Vitruvio da las medidas: la cara es un décimo de la altura, la cabeza un octavo, el pie un sexto, y el ombligo es el centro del círculo. Leonardo resuelve el problema poniendo el centro del cuadrado en el pubis y el del círculo en el ombligo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y después?"
+    },
+    {
+     "p": "A",
+     "t": "Edad Media: geometría para construir figuras, como Villard de Honnecourt. Renacimiento: Alberti mide cuerpos con la exempeda; Durero publica en mil quinientos veintiocho sus Cuatro libros de la proporción humana, con varios tipos de cuerpo y no un solo ideal. Manierismo: figuras alargadas. Academia: ocho cabezas para el héroe."
+    },
+    {
+     "p": "B",
+     "t": "Y el siglo veinte."
+    },
+    {
+     "p": "A",
+     "t": "Le Corbusier y el Modulor, de mil novecientos cuarenta y ocho: un hombre de uno ochenta y tres, con dos series áureas, la roja y la azul. Después, la antropometría de Dreyfuss. Y hoy, la crítica del canon como estereotipo de belleza, que está literalmente en el currículo de Dibujo Artístico dos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo lo llevo al aula?"
+    },
+    {
+     "p": "A",
+     "t": "En segundo de Bachillerato, en Dibujo Artístico dos, hay un saber básico que dice literalmente: canon y proporción, los estereotipos de belleza en diferentes épocas. Puedes plantear una situación de aprendizaje con una pregunta: ¿quién decide cómo es un cuerpo bello?"
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué hacen los alumnos?"
+    },
+    {
+     "p": "A",
+     "t": "Primero miden obras sobre reproducciones: cuántas cabezas tiene el Doríforo, el Apoxiómeno, una figura de Giacometti. Luego dibujan del natural usando el lápiz como módulo. Después dibujan la misma figura con siete, ocho y nueve cabezas, y comparan. Y terminan con un debate sobre los cuerpos en la publicidad y en las redes."
+    },
+    {
+     "p": "B",
+     "t": "Hay que tener cuidado con eso."
+    },
+    {
+     "p": "A",
+     "t": "Mucho. Se mide sobre reproducciones o con modelos voluntarios y vestidos. Y se ofrecen plantillas con cuadrícula para quien lo necesite. Eso es atención a la diversidad y también cuidado de la imagen corporal."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en la ESO?"
+    },
+    {
+     "p": "A",
+     "t": "En primero y tercero, con las redes: diseñar un módulo, girarlo, darle color y construir un azulejo o un estampado. Puedes relacionarlo con los mosaicos de la villa romana de La Olmeda, en Palencia."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas para llevarme."
+    },
+    {
+     "p": "A",
+     "t": "Una: proporción es relación, no medida, y el módulo la hace repetible. Dos: redes regulares solo hay tres, y el rectángulo áureo y el raíz de dos se construyen con compás desde el cuadrado. Tres: cada canon refleja una época: siete cabezas Policleto, ocho Lisipo y la academia, y el Modulor une el cuerpo con la industria."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Tema 9: la proporción en arquitectura, escultura y pintura",
+   "temas": {
+    "sec-dibujo": [
+     9
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema nueve, Marcos: la proporción en el arte. Arquitectura, escultura y pintura."
+    },
+    {
+     "p": "B",
+     "t": "Este me gusta. Empiezo por el Partenón y el número de oro."
+    },
+    {
+     "p": "A",
+     "t": "Empieza por el Partenón, pero sin número de oro. Esa es la trampa más famosa. No hay ninguna prueba de que se usara. La razón que sí se repite es cuatro a nueve."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién lo hizo?"
+    },
+    {
+     "p": "A",
+     "t": "Ictino y Calícrates, con Fidias dirigiendo la escultura, entre el cuatrocientos cuarenta y siete y el cuatrocientos treinta y dos antes de Cristo. Ocho columnas en la fachada y diecisiete en los lados."
+    },
+    {
+     "p": "B",
+     "t": "Las correcciones ópticas."
+    },
+    {
+     "p": "A",
+     "t": "Eso sí. El estilóbato se curva hacia arriba en el centro. Las columnas tienen éntasis, un ligero abombamiento. Se inclinan hacia dentro. Y las de las esquinas son más gruesas porque, contra el cielo, parecerían más finas."
+    },
+    {
+     "p": "B",
+     "t": "O sea, proporción para el ojo."
+    },
+    {
+     "p": "A",
+     "t": "Esa es la idea clave del tema. Hay tres maneras de entender la proporción: aritmética, con módulos y números enteros; geométrica, con compás, raíz de dos y fi; y óptica, que corrige para el espectador."
+    },
+    {
+     "p": "B",
+     "t": "Vitruvio otra vez."
+    },
+    {
+     "p": "A",
+     "t": "Sí, con sus seis conceptos: ordinatio, dispositio, eurythmia, symmetria, decor y distributio. Y el Panteón de Roma, donde cabe una esfera perfecta."
+    },
+    {
+     "p": "B",
+     "t": "En el gótico se usaba el número de oro."
+    },
+    {
+     "p": "A",
+     "t": "En el gótico se usaba sobre todo el cuadrado girado y el triángulo equilátero: ad quadratum y ad triangulum. En la catedral de Milán, a finales del siglo catorce, discutieron cuál aplicar. Allí se atribuye a Jean Mignot la frase el arte sin ciencia no es nada."
+    },
+    {
+     "p": "B",
+     "t": "Renacimiento."
+    },
+    {
+     "p": "A",
+     "t": "Brunelleschi y su módulo en San Lorenzo. Alberti, en mil cuatrocientos cincuenta y dos, une arquitectura y música: uno a dos es la octava, dos a tres la quinta, tres a cuatro la cuarta. Y Palladio, en mil quinientos setenta, propone siete plantas para las habitaciones: círculo, cuadrado, raíz de dos, tres a cuatro, dos a tres, tres a cinco y uno a dos."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién estudió eso?"
+    },
+    {
+     "p": "A",
+     "t": "Rudolf Wittkower, en mil novecientos cuarenta y nueve. Es un clásico para la bibliografía."
+    },
+    {
+     "p": "B",
+     "t": "¿Algo de Castilla y León?"
+    },
+    {
+     "p": "A",
+     "t": "Rodrigo Gil de Hontañón, arquitecto de la catedral nueva de Salamanca. Sus reglas para dimensionar templos y estribos nos llegan por el compendio de Simón García, de mil seiscientos ochenta y uno. Y Herrera en El Escorial, con su geometría de cuadrados y cubos."
+    },
+    {
+     "p": "B",
+     "t": "Siglo veinte: el Modulor."
+    },
+    {
+     "p": "A",
+     "t": "Antes, los trazados reguladores de Le Corbusier, de mil novecientos veintitrés: diagonales que comprueban que la fachada y las ventanas son rectángulos semejantes. Luego el Modulor. Y hoy el diseño paramétrico, donde la proporción se vuelve un algoritmo."
+    },
+    {
+     "p": "B",
+     "t": "Escultura."
+    },
+    {
+     "p": "A",
+     "t": "Del kouros arcaico al Doríforo de Policleto y al Apoxiómeno de Lisipo. Praxíteles con la Afrodita de Cnido. Y Miguel Ángel con el David: cabeza y manos grandes, porque se iba a ver desde abajo."
+    },
+    {
+     "p": "B",
+     "t": "Ron Mueck cambia las proporciones."
+    },
+    {
+     "p": "A",
+     "t": "No. Error típico. Ron Mueck cambia la escala y mantiene la proporción exacta. Lo inquietante es el tamaño. Distinguir escala y proporción da puntos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la proporción jerárquica?"
+    },
+    {
+     "p": "A",
+     "t": "La figura más importante es la más grande, como Cristo en el Pórtico de la Gloria. En Castilla tienes además a Berruguete, que alarga y retuerce las figuras para expresar."
+    },
+    {
+     "p": "B",
+     "t": "Pintura."
+    },
+    {
+     "p": "A",
+     "t": "Dos niveles: el formato y la composición interna. Piero della Francesca compone sobre redes geométricas. Leonardo pone a Cristo en el punto de fuga de La última cena. En mil novecientos doce, el grupo de la Section d'Or expone en París, con Juan Gris. Y Dalí pinta en mil novecientos cincuenta y cinco El sacramento de la última cena, con un dodecaedro y asesorado por Matila Ghyka."
+    },
+    {
+     "p": "B",
+     "t": "Entonces el número de oro, ¿sí o no?"
+    },
+    {
+     "p": "A",
+     "t": "Sí como construcción y como herramienta deliberada de algunos artistas. No como ley universal de la belleza. Markowsky, en mil novecientos noventa y dos, y Mario Livio, en dos mil dos, desmontan muchas atribuciones. Contarlo así es actualización científica."
+    },
+    {
+     "p": "B",
+     "t": "Una duda. ¿En qué se diferencia el Gótico del Renacimiento en esto?"
+    },
+    {
+     "p": "A",
+     "t": "Muy buena pregunta para el examen. El maestro gótico trabaja con geometría de compás sobre el terreno: proporciones irracionales, como raíz de dos, que no se pueden escribir con enteros. El arquitecto del Renacimiento prefiere la aritmética: números enteros sencillos, como en la música. Una es saber de oficio; la otra, teoría humanista escrita en tratados."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las otras culturas?"
+    },
+    {
+     "p": "A",
+     "t": "Puedes añadir una línea sobre la Mezquita de Córdoba, que crece repitiendo un módulo de naves; la Alhambra, con trazados de estrellas; y Japón, donde el tatami, más o menos de uno a dos, dimensiona la casa. Y en Castilla y León, las armaduras mudéjares de lazo, trazadas con cartabones."
+    },
+    {
+     "p": "B",
+     "t": "Para analizar un cuadro, ¿qué pasos sigo?"
+    },
+    {
+     "p": "A",
+     "t": "Cinco. Medir el formato y calcular su razón. Trazar diagonales y ejes. Probar divisiones en tercios, mitades y áureas. Comprobar si los elementos importantes caen ahí con un margen razonable. Y concluir con prudencia: compatible con, nunca demuestra."
+    },
+    {
+     "p": "B",
+     "t": "Eso suena a examen."
+    },
+    {
+     "p": "A",
+     "t": "Lo es. El tribunal valora la estructura, el conocimiento y los ejemplos. Con una frase prudente demuestras que conoces la investigación reciente."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en el aula?"
+    },
+    {
+     "p": "A",
+     "t": "Una situación de aprendizaje en tercero de la ESO: fotografiar una fachada del entorno, medirla, trazar diagonales y concluir con prudencia: compatible con uno a dos, no se ajusta a fi."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas."
+    },
+    {
+     "p": "A",
+     "t": "Una: proporción aritmética, geométrica y óptica; el Partenón es cuatro a nueve con correcciones ópticas, no número de oro. Dos: gótico ad quadratum, Renacimiento musical con Alberti y Palladio, siglo veinte con trazados reguladores y Modulor. Tres: escala no es proporción, y el mito áureo se trata con espíritu crítico."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "Tema 24: geometría en la naturaleza y en el arte",
+   "temas": {
+    "sec-dibujo": [
+     24
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema veinticuatro: la presencia de la geometría en la naturaleza y en el arte, los aspectos estructurales y una panorámica histórica."
+    },
+    {
+     "p": "B",
+     "t": "Tres partes, entonces."
+    },
+    {
+     "p": "A",
+     "t": "Tres, y las tres tienen que verse en tu índice. Si solo hablas del número de oro, pierdes estructura y conocimiento."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué la naturaleza es geométrica?"
+    },
+    {
+     "p": "A",
+     "t": "Por economía. D'Arcy Thompson, en mil novecientos diecisiete, en Sobre el crecimiento y la forma, explica que la forma es el diagrama de las fuerzas. Las formas geométricas ahorran material o energía, salen de un crecimiento regular, responden a cargas o vienen del orden de los átomos."
+    },
+    {
+     "p": "B",
+     "t": "Empiezo por las simetrías."
+    },
+    {
+     "p": "A",
+     "t": "Bilateral en casi todos los animales, radial en estrellas de mar y flores, hexagonal en el copo de nieve. Kepler escribió un librito sobre el copo de nieve en mil seiscientos once."
+    },
+    {
+     "p": "B",
+     "t": "El nautilo es la espiral áurea."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado. El nautilo es una espiral logarítmica, que crece sin cambiar de forma. Pero su razón, en general, no es la áurea. Esa afirmación es un mito muy repetido."
+    },
+    {
+     "p": "B",
+     "t": "¿Dónde sí está fi en la naturaleza?"
+    },
+    {
+     "p": "A",
+     "t": "En la filotaxis. En el girasol o en la piña, cada semilla nueva aparece girada unos ciento treinta y siete grados y medio respecto a la anterior. Es el ángulo áureo. Así se forman espirales en los dos sentidos, y su número suelen ser dos términos seguidos de Fibonacci: treinta y cuatro y cincuenta y cinco, por ejemplo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el panal?"
+    },
+    {
+     "p": "A",
+     "t": "Red hexagonal. Ya Pappus elogiaba a las abejas, pero la demostración de que el hexágono es la celda de menor perímetro la hizo Thomas Hales en mil novecientos noventa y nueve."
+    },
+    {
+     "p": "B",
+     "t": "También hay cristales."
+    },
+    {
+     "p": "A",
+     "t": "Siete sistemas cristalinos. Y los radiolarios que dibujó Haeckel en Formas artísticas de la naturaleza, entre mil ochocientos noventa y nueve y mil novecientos cuatro. Influyeron mucho en el modernismo."
+    },
+    {
+     "p": "B",
+     "t": "Y los fractales."
+    },
+    {
+     "p": "A",
+     "t": "Mandelbrot inventa la palabra en mil novecientos setenta y cinco. Formas que se repiten a distintas escalas: el helecho, el romanesco, los ríos. Y Turing, en mil novecientos cincuenta y dos, explica las manchas del leopardo con un modelo químico."
+    },
+    {
+     "p": "B",
+     "t": "Los aspectos estructurales."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas. La estructura precede a la forma: el esqueleto, la nervadura, la retícula. Forma y función: el tallo es un tubo porque resiste con poco material. Y biomímesis: copiar a la naturaleza, como el edificio de Harare que se ventila como un termitero."
+    },
+    {
+     "p": "B",
+     "t": "Y Gaudí."
+    },
+    {
+     "p": "A",
+     "t": "Gaudí es el ejemplo estrella. Colgaba cordeles con pesos para la cripta de la Colonia Güell: la maqueta funicular, al invertirla, da arcos que solo trabajan a compresión. Y usaba superficies regladas: paraboloides e hiperboloides."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo clasifico las estructuras?"
+    },
+    {
+     "p": "A",
+     "t": "Lineal, laminar, reticular, radial, espiral, ramificada y modular. Y para cada una, un ejemplo natural y otro artístico. Radial: el girasol y el rosetón de la catedral de León."
+    },
+    {
+     "p": "B",
+     "t": "Panorámica histórica. ¿Empiezo en Grecia?"
+    },
+    {
+     "p": "A",
+     "t": "Empieza en la Prehistoria, con signos geométricos y la cerámica campaniforme. Luego Egipto, donde la geometría nace para medir tierras. En Grecia se vuelve ciencia: Tales, Pitágoras, Euclides. Platón, en el Timeo, une los cinco sólidos con los elementos."
+    },
+    {
+     "p": "B",
+     "t": "El cubo con el fuego."
+    },
+    {
+     "p": "A",
+     "t": "No: el cubo con la tierra. El fuego es el tetraedro, el aire el octaedro, el agua el icosaedro y el dodecaedro el cosmos. Y nombra a Hipatia de Alejandría, que está en el currículo de Dibujo Técnico uno."
+    },
+    {
+     "p": "B",
+     "t": "Después, el arte islámico."
+    },
+    {
+     "p": "A",
+     "t": "Lacerías y alicatados en la Alhambra. Y en Castilla y León, el mudéjar de ladrillo de Sahagún, Arévalo o Cuéllar. Luego el gótico, que es geometría estructural; el Renacimiento con Pacioli y Leonardo en mil quinientos nueve y Durero con Melancolía uno en mil quinientos catorce; Kepler; y el Barroco de Borromini con sus óvalos."
+    },
+    {
+     "p": "B",
+     "t": "Y la modernidad."
+    },
+    {
+     "p": "A",
+     "t": "Cézanne en mil novecientos cuatro: tratar la naturaleza por el cilindro, la esfera y el cono. Cubismo, constructivismo, Malévich, Mondrian, la Bauhaus. Escher tras visitar la Alhambra. El Op Art. Y en España, Equipo cincuenta y siete, Palazuelo y Oteiza. Hoy, el arte generativo y el diseño paramétrico."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en clase cómo lo trabajo?"
+    },
+    {
+     "p": "A",
+     "t": "En primero de Bachillerato, en Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño, el currículo habla de observación directa e indirecta de la geometría en la naturaleza. Así que propón un cuaderno de campo."
+    },
+    {
+     "p": "B",
+     "t": "¿Con qué?"
+    },
+    {
+     "p": "A",
+     "t": "Diez formas del entorno: piñas, hojas, conchas, girasoles, nidos. Salida al parque o al pinar. Apuntes a mano alzada de la geometría interna y externa, que es otro saber literal. Análisis del tipo de simetría y de estructura. Y al final, diseñar un patrón modular o una pieza tridimensional inspirada en una de ellas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en la ESO?"
+    },
+    {
+     "p": "A",
+     "t": "Contar las espirales de una piña, que suelen ser ocho y trece. Construir el girasol de Vogel en una hoja de cálculo o con programación por bloques: cada punto girado ciento treinta y siete y medio y con radio proporcional a la raíz de su número. Y hacer un mosaico nazarí transformando un cuadrado."
+    },
+    {
+     "p": "B",
+     "t": "Eso conecta con Matemáticas y Biología."
+    },
+    {
+     "p": "A",
+     "t": "Exacto, y la interdisciplinariedad es un principio metodológico de los decretos de Castilla y León. Dilo en el tema."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los cuasicristales?"
+    },
+    {
+     "p": "A",
+     "t": "Un detalle de actualización: Dan Shechtman los descubrió en mil novecientos ochenta y dos y ganó el Nobel en dos mil once. Tienen orden sin repetición periódica, como las teselas de Penrose. Y se ha visto que algunos diseños islámicos del siglo quince se acercan a ese tipo de teselación."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas para llevarme."
+    },
+    {
+     "p": "A",
+     "t": "Una: la naturaleza es geométrica por economía, y Thompson lo explicó en mil novecientos diecisiete. Dos: fi está en la filotaxis, pero no en todas las espirales; el panal es hexagonal y los fractales son de Mandelbrot. Tres: el arte ha usado la geometría como modelo, símbolo, estructura y lenguaje, de Platón a Gaudí y al arte digital."
+    }
+   ]
+  }
+ ]
+}

@@ -12,3 +12,4 @@
 - La comparación es automática: no equivale a releer cada frase contra el original.
 - Salamanca no tiene temario oficial. TASA, AUTOP, PCCYL, RIPCI, RSCIEI, NORMB y SUA (texto de 2010) salen de la norma. VEHIC, INDUS, VARIAS, PATRI, CALOR, ESPUM, EPIB, CONFI, URBAN, MMPPB, GPSB, TRAUM y PATOL mezclan fuentes públicas (INSST, guías de bomberos) y conocimiento general.
 - La tasa de espuma de 6,5 l/m² y minuto y los 15 minutos se deducen de las plantillas de 2025; no se ha leído la NFPA 11.
+- PSICOT (23-12-2026): las sentencias se han consultado en INAP, vLex e Iberley, no en CENDOJ. La del TSJ de Castilla y León sobre Salamanca no se ha localizado; el dato sale de La Gaceta de Salamanca. Las claves de las preguntas numéricas y de figuras se comprueban al generar el módulo.

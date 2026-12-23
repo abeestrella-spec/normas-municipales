@@ -26,6 +26,7 @@ NUEVOS = {
     'AUTON': 'Estado de las Autonomías', 'CALOR': 'Calor, temperatura y clases de fuego', 'ESPUM': 'Espumas y otros agentes', 'EPIB': 'Equipos de protección para bomberos',
     'CONFI': 'Espacios confinados y rescate vertical', 'URBAN': 'Incendios urbanos e investigación', 'MMPPB': 'Mercancías peligrosas: actuación y explosiones',
     'GPSB': 'GPS y comunicaciones', 'TRAUM': 'Heridas, quemaduras y traumatismos', 'PATOL': 'Daños en edificios y apeos',
+    'PSICOT': 'Psicotécnicos, personalidad y entrevista',
     'PATRI': 'Ciudades Patrimonio y cascos históricos', 'MOTIV': 'Dirección por objetivos y motivación', 'TERSAL': 'Territorio y entorno urbano de Salamanca',
 }
 OPERADOR = 'FPMAD IGMAD PRLB DL106 SNPC TERMAD CBCM CECOP SALA TIPIF CERO SUIC ACUA VEGA GINFO COMEM COMB INFOR SVB1 SVB2'.split()
@@ -47,6 +48,15 @@ TITULOS_SAL = ('Constitución y Estatuto de Autonomía|La Administración local|
                'Igualdad de género|Violencia de género|El municipio de Salamanca|Zonas industriales|Infraestructuras culturales|Calles, barrios y edificios|Vías y accesos').split('|')
 
 
+# Tema 0: la prueba psicotécnica no está en el programa, sale de las bases
+PSICOTECNICOS = {
+    'cam-bombero': ('Psicotécnicos', 'No figura en el programa. Orden 877/2026, base octava, primer ejercicio: cuestionario psicotécnico de '
+                    'razonamiento abstracto y concreto, razonamiento espacial y medición de la atención.'),
+    'ayto-salamanca-bombero': ('Psicotécnicos, personalidad y entrevista', 'No figura en el programa. Bases de 2024, base 6.5, prueba de aptitud psíquica: '
+                               'cuestionarios, test o inventarios y entrevista semiestructurada basados en el perfil profesional del puesto.'),
+}
+
+
 def main():
     viejos = json.load(open(f'{R}/temarios/mapa_temarios.json', encoding='utf-8'))['modulos']
     conv = {}
@@ -57,6 +67,8 @@ def main():
     assert len(TITULOS_SAL) == len(conv['ayto-salamanca-bombero'])
     for x, titulo in zip(conv['ayto-salamanca-bombero'], TITULOS_SAL):
         x['titulo'] = titulo
+    for c, (titulo, epigrafe) in PSICOTECNICOS.items():
+        conv[c].insert(0, {'tema': 0, 'epigrafe': epigrafe, 'modulos': ['PSICOT'], 'titulo': titulo})
     usados = {m for c in conv.values() for x in c for m in x['modulos']}
     mods = {m: {'nombre': NUEVOS.get(m) or viejos[m]['nombre'], 'proyecto': 2 if m in NUEVOS else 1} for m in sorted(usados)}
     json.dump({'modulos': mods, 'convocatorias': conv}, open(f'{R}/temarios/mapa_bomberos.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

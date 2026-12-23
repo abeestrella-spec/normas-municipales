@@ -204,6 +204,10 @@
    "nombre": "Psicología para intervinientes",
    "proyecto": 2
   },
+  "PSICOT": {
+   "nombre": "Psicotécnicos, personalidad y entrevista",
+   "proyecto": 2
+  },
   "RACU": {
    "nombre": "Rescate en medio acuático",
    "proyecto": 2
@@ -462,6 +466,14 @@
   ],
   "cam-bombero": [
    {
+    "tema": 0,
+    "epigrafe": "No figura en el programa. Orden 877/2026, base octava, primer ejercicio: cuestionario psicotécnico de razonamiento abstracto y concreto, razonamiento espacial y medición de la atención.",
+    "modulos": [
+     "PSICOT"
+    ],
+    "titulo": "Psicotécnicos"
+   },
+   {
     "tema": 1,
     "epigrafe": "La Función Pública. a. Texto Refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre: Título 11: Artículos 8 al 12; Título II: Capítulo 1, Capítulo II, Capítulo III, artículos 47, 47bis, 48, 49 y 50 del Capítulo V, Capítulo VI; Título IV: Artículos 55, 56 y 59 al 68; Título VI: Artículos 85 al 92; Título VII; b. Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid: Título IV: Capítulos I, II, VI, VII, X y XI.",
     "modulos": [
@@ -708,6 +720,14 @@
    }
   ],
   "ayto-salamanca-bombero": [
+   {
+    "tema": 0,
+    "epigrafe": "No figura en el programa. Bases de 2024, base 6.5, prueba de aptitud psíquica: cuestionarios, test o inventarios y entrevista semiestructurada basados en el perfil profesional del puesto.",
+    "modulos": [
+     "PSICOT"
+    ],
+    "titulo": "Psicotécnicos, personalidad y entrevista"
+   },
    {
     "tema": 1,
     "epigrafe": "La Constitución Española de 1.978: Antecedentes, estructura y contenido. Derechos y deberes fundamentales de los españoles. La organización territorial del Estado: el Estado de las Autonomías: su significado. El Estatuto de Autonomía de Castilla y León.",

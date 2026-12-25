@@ -1,0 +1,21 @@
+# Paciente psiquiátrico
+- Llegada
+  - Sin sirena
+  - Armas: policía
+- Causa del cuerpo
+  - Inicio brusco
+  - Alucinaciones visuales
+- Documentos
+  - Juez: fechas, firma y sellos
+  - Médico: 24 horas
+- Actuación
+  - Colabora: siempre se traslada
+  - Sin riesgo ni papeles: retirarse
+  - Con riesgo: avanzada
+- Contención
+  - Cuatro personas
+  - Una sola voz
+  - Primero el abdomen
+- Suicidio
+  - Preguntar
+  - No dejar solo

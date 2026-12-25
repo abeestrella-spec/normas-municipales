@@ -1,0 +1,20 @@
+# Agentes físicos
+- Quemado
+  - Primer grado no cuenta
+  - Palma: 1 %
+  - Gel de agua y abrigo
+  - No irrigar más del 10 %
+- Calor
+  - Golpe: más de 40 y confuso
+  - Parar en 38,5
+  - Sin antitérmicos
+- Frío
+  - Menos de 35
+  - Mover con cuidado
+  - Calor en el tronco
+- Electricidad
+  - Cortar corriente
+  - Alta tensión: no acercarse
+- Ahogamiento
+  - Ventilar primero
+  - Trasladar siempre

@@ -1,0 +1,21 @@
+# Víctimas y vulnerables
+- Códigos
+  - 2.13 agresión sexual
+  - 5.7 género
+  - 5.8 menor
+  - 5.9 mayor
+- Agresión sexual
+  - VISEM: mujer desde 16
+  - VISNNA: menor y varón 16 y 17
+  - 10, 3 y 2 días
+  - Bolsa de papel
+- Género
+  - Leve: Romeo
+  - Grave: avanzada y Romeo
+- Menor
+  - Preguntas abiertas
+  - Rojo púrpura: 5 a 7 días
+  - Indicios, no certeza
+- Mayor
+  - Pfeiffer primero
+  - EASI: dos afirmativas

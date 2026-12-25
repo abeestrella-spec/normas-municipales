@@ -1,0 +1,514 @@
+[
+ {
+  "id": "PROCPEN-001",
+  "pregunta": "¿Puede imponerse una pena sin sentencia?",
+  "respuesta": "No: solo conforme a las leyes y en virtud de sentencia de juez competente.",
+  "cita": "art. 1 LECrim",
+  "seccion": "1. Idea general: qué es el proceso penal y por qué le importa a un policía local",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-002",
+  "pregunta": "¿Cuál es la base de la organización y funcionamiento de los tribunales?",
+  "respuesta": "El principio de unidad jurisdiccional.",
+  "cita": "art. 117.5 CE",
+  "seccion": "2. Principios que rigen el proceso penal",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-003",
+  "pregunta": "¿A quién corresponde en exclusiva juzgar y hacer ejecutar lo juzgado?",
+  "respuesta": "A los juzgados y tribunales determinados por las leyes.",
+  "cita": "art. 117.3 CE",
+  "seccion": "2. Principios que rigen el proceso penal",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-004",
+  "pregunta": "¿Qué debe consignar toda autoridad en el proceso penal?",
+  "respuesta": "Lo adverso y lo favorable al investigado.",
+  "cita": "art. 2 LECrim",
+  "seccion": "2. Principios que rigen el proceso penal",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-005",
+  "pregunta": "¿Son públicas las diligencias del sumario?",
+  "respuesta": "No: reservadas hasta la apertura del juicio oral.",
+  "cita": "art. 301 LECrim",
+  "seccion": "2. Principios que rigen el proceso penal",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-006",
+  "pregunta": "Duración máxima del secreto de actuaciones para las partes",
+  "respuesta": "No superior a un mes; se alza al menos 10 días antes de concluir el sumario.",
+  "cita": "art. 302 LECrim",
+  "seccion": "2. Principios que rigen el proceso penal",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-007",
+  "pregunta": "¿Qué delitos van por procedimiento abreviado?",
+  "respuesta": "Pena privativa de libertad no superior a 9 años o penas de otra naturaleza.",
+  "cita": "art. 757 LECrim",
+  "seccion": "3. Clases de procedimientos penales",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-008",
+  "pregunta": "Límite de pena del juicio rápido",
+  "respuesta": "Prisión no superior a 5 años u otras penas que no excedan de 10 años.",
+  "cita": "art. 795.1 LECrim",
+  "seccion": "3. Clases de procedimientos penales",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-009",
+  "pregunta": "¿Allanamiento de morada y usurpación van por juicio rápido?",
+  "respuesta": "Sí, desde la LO 1/2025.",
+  "cita": "art. 795.1.2.ª LECrim",
+  "seccion": "3. Clases de procedimientos penales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-010",
+  "pregunta": "¿Qué es delito flagrante?",
+  "respuesta": "El que se está cometiendo o se acaba de cometer cuando el autor es sorprendido en el acto.",
+  "cita": "art. 795.1.1.ª LECrim",
+  "seccion": "3. Clases de procedimientos penales",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-011",
+  "pregunta": "¿Qué ley regula el Tribunal del Jurado?",
+  "respuesta": "La LO 5/1995.",
+  "cita": "art. 1 LO 5/1995",
+  "seccion": "3. Clases de procedimientos penales",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-012",
+  "pregunta": "¿Qué sustituye a los juzgados unipersonales desde 2025?",
+  "respuesta": "Los Tribunales de Instancia, organizados en Secciones.",
+  "cita": "art. 26 y 84 LOPJ (LO 1/2025)",
+  "seccion": "4. Clases y competencias de los juzgados y tribunales",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-013",
+  "pregunta": "¿Quién juzga los delitos leves?",
+  "respuesta": "La Sección de Instrucción (y los jueces de paz en los que les atribuya la ley).",
+  "cita": "art. 14.1 LECrim",
+  "seccion": "4. Clases y competencias de los juzgados y tribunales",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-014",
+  "pregunta": "¿Qué delitos juzga la Sección de lo Penal?",
+  "respuesta": "Pena privativa de libertad no superior a 5 años, multa de cualquier cuantía u otras penas hasta 10 años.",
+  "cita": "art. 14.3 LECrim",
+  "seccion": "4. Clases y competencias de los juzgados y tribunales",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-015",
+  "pregunta": "¿Dónde tiene su sede el Tribunal Supremo?",
+  "respuesta": "En Madrid; es superior en todos los órdenes salvo garantías constitucionales.",
+  "cita": "art. 53 LOPJ",
+  "seccion": "4. Clases y competencias de los juzgados y tribunales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-016",
+  "pregunta": "¿Son Poder Judicial el TC y el Tribunal de Cuentas?",
+  "respuesta": "No.",
+  "cita": "art. 26 LOPJ",
+  "seccion": "4. Clases y competencias de los juzgados y tribunales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-017",
+  "pregunta": "Sin constar el lugar del delito, ¿qué juez instruye primero?",
+  "respuesta": "El del lugar donde se descubran pruebas materiales.",
+  "cita": "art. 15 LECrim",
+  "seccion": "4. Clases y competencias de los juzgados y tribunales",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-018",
+  "pregunta": "Lesiones recíprocas en una pelea: ¿cuántas causas?",
+  "respuesta": "Una: son delitos conexos.",
+  "cita": "art. 17.2.6.º LECrim",
+  "seccion": "4. Clases y competencias de los juzgados y tribunales",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-019",
+  "pregunta": "Concurrencia violencia sobre la mujer e infancia: ¿qué sección prevalece?",
+  "respuesta": "La de Violencia sobre la Mujer.",
+  "cita": "art. 14.7 LECrim",
+  "seccion": "4. Clases y competencias de los juzgados y tribunales",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-020",
+  "pregunta": "¿De quién depende la policía judicial según la CE?",
+  "respuesta": "De jueces, tribunales y Ministerio Fiscal.",
+  "cita": "art. 126 CE",
+  "seccion": "5. La Policía Judicial: concepto",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-021",
+  "pregunta": "¿Qué número del art. 283 LECrim incluye a la Policía Local?",
+  "respuesta": "El 5.º: agentes municipales de policía urbana o rural.",
+  "cita": "art. 283.5.º LECrim",
+  "seccion": "5. La Policía Judicial: concepto",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-022",
+  "pregunta": "¿Quién forma las Unidades orgánicas de Policía Judicial?",
+  "respuesta": "CNP y Guardia Civil.",
+  "cita": "art. 7 RD 769/1987; art. 30 LOFCS",
+  "seccion": "5. La Policía Judicial: concepto",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-023",
+  "pregunta": "¿Puede apartarse a un miembro de una Unidad orgánica de una investigación?",
+  "respuesta": "No hasta que termine, salvo decisión o autorización del juez o fiscal.",
+  "cita": "art. 34.1 LOFCS; art. 550.2 LOPJ",
+  "seccion": "5. La Policía Judicial: concepto",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-024",
+  "pregunta": "¿Cada cuánto se reúne la Comisión Provincial de Coordinación de Policía Judicial?",
+  "respuesta": "Mensualmente.",
+  "cita": "art. 38 RD 769/1987",
+  "seccion": "5. La Policía Judicial: concepto",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-025",
+  "pregunta": "¿Quién preside la Comisión Provincial de Policía Judicial?",
+  "respuesta": "El Presidente de la Audiencia Provincial.",
+  "cita": "art. 34 RD 769/1987",
+  "seccion": "5. La Policía Judicial: concepto",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-026",
+  "pregunta": "¿Quién no está obligado a denunciar por parentesco?",
+  "respuesta": "Cónyuge o pareja, ascendientes, descendientes y colaterales hasta 2.º grado (con excepciones).",
+  "cita": "art. 261 LECrim",
+  "seccion": "6. Funciones de la Policía Judicial en la LECrim",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-027",
+  "pregunta": "Atestado sin autor conocido: regla",
+  "respuesta": "Se conserva a disposición del Fiscal y juez, salvo excepciones o resultado tras 72 horas.",
+  "cita": "art. 284.2 LECrim",
+  "seccion": "6. Funciones de la Policía Judicial en la LECrim",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-028",
+  "pregunta": "¿Qué atestados sin autor se remiten siempre?",
+  "respuesta": "Vida, integridad física, libertad e indemnidad sexuales y corrupción.",
+  "cita": "art. 284.2.a LECrim",
+  "seccion": "6. Funciones de la Policía Judicial en la LECrim",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-029",
+  "pregunta": "¿Qué ocurre con las diligencias de prevención cuando llega el juez?",
+  "respuesta": "Cesan y se le entregan diligencias, efectos y detenidos.",
+  "cita": "art. 286 LECrim",
+  "seccion": "6. Funciones de la Policía Judicial en la LECrim",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-030",
+  "pregunta": "Multa al sanitario que no auxilia sin justa causa",
+  "respuesta": "De 500 a 5.000 euros.",
+  "cita": "art. 770.1.ª LECrim",
+  "seccion": "6. Funciones de la Policía Judicial en la LECrim",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-031",
+  "pregunta": "Cadáver en la vía pública: ¿qué hace la policía?",
+  "respuesta": "Reseña posición, fotografía, marca el lugar y lo traslada, dando cuenta al juez.",
+  "cita": "art. 770.4.ª LECrim",
+  "seccion": "6. Funciones de la Policía Judicial en la LECrim",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-032",
+  "pregunta": "¿A quién remite la Policía copia del atestado en el abreviado?",
+  "respuesta": "Al Fiscal.",
+  "cita": "art. 772.2 LECrim",
+  "seccion": "6. Funciones de la Policía Judicial en la LECrim",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-033",
+  "pregunta": "Multa por no comparecer sin justa causa al juicio por delito leve",
+  "respuesta": "De 200 a 2.000 euros.",
+  "cita": "art. 967.2 LECrim",
+  "seccion": "6. Funciones de la Policía Judicial en la LECrim",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-034",
+  "pregunta": "Definición legal de atestado",
+  "respuesta": "Documento con las diligencias practicadas, hechos averiguados, declaraciones, informes y circunstancias.",
+  "cita": "art. 292 LECrim",
+  "seccion": "7. El atestado policial",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-035",
+  "pregunta": "¿Qué valor legal tiene el atestado?",
+  "respuesta": "Se considera denuncia.",
+  "cita": "art. 297 LECrim",
+  "seccion": "7. El atestado policial",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-036",
+  "pregunta": "¿Dónde se regula la estructura del atestado?",
+  "respuesta": "En ninguna norma: no hay estructura legal tasada.",
+  "cita": "arts. 292-293 LECrim; examen PL 2025",
+  "seccion": "7. El atestado policial",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-037",
+  "pregunta": "Plazo máximo para dar conocimiento de las diligencias al juez o Fiscal",
+  "respuesta": "24 horas, salvo fuerza mayor.",
+  "cita": "art. 295 LECrim",
+  "seccion": "7. El atestado policial",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-038",
+  "pregunta": "Si un testigo no firma su declaración en el atestado",
+  "respuesta": "Se expresa la razón.",
+  "cita": "art. 293 LECrim",
+  "seccion": "7. El atestado policial",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-039",
+  "pregunta": "Identificación de los agentes en las declaraciones",
+  "respuesta": "Basta el número de carné profesional.",
+  "cita": "art. 762.7.ª LECrim",
+  "seccion": "7. El atestado policial",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-040",
+  "pregunta": "¿Quién puede detener al delincuente in fraganti?",
+  "respuesta": "Cualquier persona puede; la policía tiene obligación.",
+  "cita": "arts. 490 y 492 LECrim",
+  "seccion": "8. La detención: concepto, clases y supuestos",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-041",
+  "pregunta": "¿Se puede detener por delito leve?",
+  "respuesta": "No, salvo que no tenga domicilio conocido ni dé fianza bastante.",
+  "cita": "art. 495 LECrim",
+  "seccion": "8. La detención: concepto, clases y supuestos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-042",
+  "pregunta": "Traslado para identificación: duración máxima",
+  "respuesta": "En ningún caso más de seis horas.",
+  "cita": "art. 16.2 LO 4/2015",
+  "seccion": "8. La detención: concepto, clases y supuestos",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-043",
+  "pregunta": "Si el agente no detiene por no proceder, ¿qué hace?",
+  "respuesta": "Toma nota de nombre, domicilio y circunstancias para el juez.",
+  "cita": "art. 493 LECrim",
+  "seccion": "8. La detención: concepto, clases y supuestos",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-044",
+  "pregunta": "Plazo máximo de detención preventiva",
+  "respuesta": "72 horas; y el tiempo estrictamente necesario.",
+  "cita": "art. 17.2 CE; art. 520.1 LECrim",
+  "seccion": "9. Plazos de la detención",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-045",
+  "pregunta": "Prórroga en terrorismo",
+  "respuesta": "Hasta 48 horas más, pedida en las primeras 48 y autorizada en 24.",
+  "cita": "art. 520 bis.1 LECrim",
+  "seccion": "9. Plazos de la detención",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-046",
+  "pregunta": "Plazo del abogado para acudir al centro de detención",
+  "respuesta": "Tres horas desde el encargo.",
+  "cita": "art. 520.5 LECrim",
+  "seccion": "9. Plazos de la detención",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-047",
+  "pregunta": "Plazo del juez para elevar la detención a prisión o dejarla sin efecto",
+  "respuesta": "72 horas desde la entrega.",
+  "cita": "art. 497 LECrim",
+  "seccion": "9. Plazos de la detención",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-048",
+  "pregunta": "¿Cómo se informa de sus derechos al detenido?",
+  "respuesta": "Por escrito, en lenguaje sencillo y accesible, en lengua que comprenda y de forma inmediata.",
+  "cita": "art. 520.2 LECrim",
+  "seccion": "10. Obligaciones del funcionario que efectúa una detención",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-049",
+  "pregunta": "¿Puede el policía recomendar un abogado?",
+  "respuesta": "No.",
+  "cita": "art. 520.5 LECrim",
+  "seccion": "10. Obligaciones del funcionario que efectúa una detención",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-050",
+  "pregunta": "Detenido menor: ¿a quién se pone a disposición?",
+  "respuesta": "A las Secciones de Menores de la Fiscalía.",
+  "cita": "art. 520.4 LECrim",
+  "seccion": "10. Obligaciones del funcionario que efectúa una detención",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-051",
+  "pregunta": "¿Cuántas letras tiene el art. 520.2?",
+  "respuesta": "Diez (a a j).",
+  "cita": "art. 520.2 LECrim",
+  "seccion": "11. Derechos del detenido (art. 520.2 LECrim)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-052",
+  "pregunta": "Diferencia entre derechos e) y f)",
+  "respuesta": "e) aviso a familiar por la policía; f) llamada propia a un tercero ante un policía.",
+  "cita": "art. 520.2.e y f LECrim",
+  "seccion": "11. Derechos del detenido (art. 520.2 LECrim)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-053",
+  "pregunta": "¿Puede el detenido elegir médico privado?",
+  "respuesta": "No: forense o, en su defecto, de la institución u otro público.",
+  "cita": "art. 520.2.i LECrim",
+  "seccion": "11. Derechos del detenido (art. 520.2 LECrim)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-054",
+  "pregunta": "¿Cuándo puede renunciar el detenido a abogado?",
+  "respuesta": "Solo si la detención es exclusivamente por delitos contra la seguridad del tráfico.",
+  "cita": "art. 520.8 LECrim",
+  "seccion": "12. Contenido de la asistencia letrada",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-055",
+  "pregunta": "¿Cuándo puede el abogado entrevistarse reservadamente?",
+  "respuesta": "Incluso antes de la declaración (salvo incomunicación).",
+  "cita": "art. 520.6.d LECrim",
+  "seccion": "12. Contenido de la asistencia letrada",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-056",
+  "pregunta": "Incomunicación pedida por la policía: vigencia provisional",
+  "respuesta": "Máximo 24 horas mientras resuelve el juez.",
+  "cita": "art. 527.2 LECrim",
+  "seccion": "12. Contenido de la asistencia letrada",
+  "nivel": "basico"
+ },
+ {
+  "id": "PROCPEN-057",
+  "pregunta": "Detener sin causa por delito siendo funcionario",
+  "respuesta": "Art. 167 CP: penas de la detención ilegal en mitad superior más inhabilitación absoluta 8 a 12 años.",
+  "cita": "art. 167 CP",
+  "seccion": "13. Responsabilidades penales del funcionario que detiene",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-058",
+  "pregunta": "Con causa por delito, prolongar violando plazos",
+  "respuesta": "Art. 530 CP: inhabilitación especial de 4 a 8 años.",
+  "cita": "art. 530 CP",
+  "seccion": "13. Responsabilidades penales del funcionario que detiene",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-059",
+  "pregunta": "No informar de los derechos al detenido",
+  "respuesta": "Art. 537 CP: multa de 4 a 10 meses e inhabilitación especial de 2 a 4 años.",
+  "cita": "art. 537 CP",
+  "seccion": "13. Responsabilidades penales del funcionario que detiene",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-060",
+  "pregunta": "Juez competente para el habeas corpus",
+  "respuesta": "El de instrucción del lugar donde se encuentre el privado de libertad.",
+  "cita": "art. 2 LO 6/1984",
+  "seccion": "14. El procedimiento de «habeas corpus» (LO 6/1984)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-061",
+  "pregunta": "Plazo para resolver el habeas corpus",
+  "respuesta": "24 horas desde el auto de incoación.",
+  "cita": "art. 7 LO 6/1984",
+  "seccion": "14. El procedimiento de «habeas corpus» (LO 6/1984)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-062",
+  "pregunta": "¿Cabe recurso contra el auto que incoa o deniega el habeas corpus?",
+  "respuesta": "No.",
+  "cita": "art. 6 LO 6/1984",
+  "seccion": "14. El procedimiento de «habeas corpus» (LO 6/1984)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PROCPEN-063",
+  "pregunta": "¿Hace falta abogado para pedir habeas corpus?",
+  "respuesta": "No es preceptivo abogado ni procurador.",
+  "cita": "art. 4 LO 6/1984",
+  "seccion": "14. El procedimiento de «habeas corpus» (LO 6/1984)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PROCPEN-064",
+  "pregunta": "¿Pueden pedirlo 50 diputados?",
+  "respuesta": "No: eso es el recurso de inconstitucionalidad.",
+  "cita": "art. 3 LO 6/1984",
+  "seccion": "14. El procedimiento de «habeas corpus» (LO 6/1984)",
+  "nivel": "trampa"
+ }
+]

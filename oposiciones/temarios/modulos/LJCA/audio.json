@@ -1,0 +1,389 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Llevar a la Administración al juez: el recurso contencioso-administrativo",
+   "temas": {
+    "sacyl-adm": [
+     19
+    ],
+    "ayto-aux": [
+     10
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hasta ahora hemos visto cómo se recurre dentro de la Administración. Hoy salimos de ella: vamos al juez."
+    },
+    {
+     "p": "B",
+     "t": "El contencioso-administrativo. ¿Qué ley lo regula?"
+    },
+    {
+     "p": "A",
+     "t": "La Ley 29 de 1998, de 13 de julio. Y su base está en la Constitución: el artículo 24, la tutela judicial efectiva, y el 106.1, que dice que los tribunales controlan la potestad reglamentaria y la legalidad de la actuación administrativa."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué asuntos ve este juez?"
+    },
+    {
+     "p": "A",
+     "t": "La actuación de las Administraciones sujeta al Derecho Administrativo, los reglamentos, y los decretos legislativos cuando el Gobierno se pasa de la delegación. También los contratos administrativos y la responsabilidad patrimonial."
+    },
+    {
+     "p": "B",
+     "t": "Pero si el hospital tiene un seguro, puedo demandar a la aseguradora en el juzgado civil."
+    },
+    {
+     "p": "A",
+     "t": "No. La responsabilidad patrimonial de la Administración va siempre al contencioso, aunque haya seguro o particulares implicados. La aseguradora será codemandada junto a la Administración."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué no ve?"
+    },
+    {
+     "p": "A",
+     "t": "Lo que corresponde al orden civil, penal o social, por ejemplo el despido de un laboral; el contencioso-disciplinario militar; y los conflictos de jurisdicción o de atribuciones entre órganos de una misma Administración."
+    },
+    {
+     "p": "B",
+     "t": "Ahora los órganos. Supongo que hay juzgados y tribunales."
+    },
+    {
+     "p": "A",
+     "t": "Cinco tipos, artículo 6: Juzgados de lo Contencioso, Juzgados Centrales, Salas de los Tribunales Superiores de Justicia, Sala de la Audiencia Nacional y Sala del Tribunal Supremo."
+    },
+    {
+     "p": "B",
+     "t": "Y las Audiencias Provinciales, que también tienen sala de lo contencioso."
+    },
+    {
+     "p": "A",
+     "t": "No la tienen. Esa es exactamente una pregunta oficial del Sacyl. Las Audiencias Provinciales no forman parte de este orden."
+    },
+    {
+     "p": "B",
+     "t": "¿Y a cuál voy si el problema es con mi Ayuntamiento?"
+    },
+    {
+     "p": "A",
+     "t": "Contra los actos de las entidades locales, al Juzgado de lo Contencioso. Pero si lo que recurres es una ordenanza, que es un reglamento, va a la Sala del Tribunal Superior de Justicia. Y de la Administración autonómica, los Juzgados ven personal, multas de hasta sesenta mil euros y responsabilidad patrimonial de hasta treinta mil cincuenta euros."
+    },
+    {
+     "p": "B",
+     "t": "¿Necesito abogado?"
+    },
+    {
+     "p": "A",
+     "t": "Ante un juzgado, que es unipersonal, abogado siempre, y procurador si quieres. Ante una sala, que es colegiada, procurador y abogado obligatorios. Y un funcionario puede defenderse solo en cuestiones de personal que no impliquen su separación del servicio."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué se puede recurrir?"
+    },
+    {
+     "p": "A",
+     "t": "Los actos que ponen fin a la vía administrativa, expresos o presuntos, definitivos o de trámite cualificados; los reglamentos; la inactividad de la Administración y la vía de hecho."
+    },
+    {
+     "p": "B",
+     "t": "Si se me pasó el plazo, pido lo mismo otra vez y recurro la nueva negativa."
+    },
+    {
+     "p": "A",
+     "t": "Eso es lo que impide el artículo 28, que ha caído dos veces: no se admite el recurso contra actos que reproducen otros firmes ni contra los confirmatorios de actos consentidos por no haberse recurrido a tiempo."
+    },
+    {
+     "p": "B",
+     "t": "Los plazos, que es lo que más preguntan."
+    },
+    {
+     "p": "A",
+     "t": "Dos meses si el acto es expreso, desde el día siguiente a la notificación. Seis meses si es presunto. Dos meses para la lesividad desde que se declara. Y un detalle: en agosto no corren los plazos de esta ley, salvo en el procedimiento de derechos fundamentales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo empieza el pleito?"
+    },
+    {
+     "p": "A",
+     "t": "Con un escrito de interposición, breve, que cita el acto y pide que se tenga por interpuesto el recurso. Entonces el juzgado reclama el expediente a la Administración."
+    },
+    {
+     "p": "B",
+     "t": "Aquí entra la oficina, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Exacto. La Administración debe remitir el expediente en veinte días improrrogables desde que la comunicación del juzgado entra en su registro. Completo, electrónico, foliado, autentificado y con índice. Si no lo manda, multas coercitivas de trescientos a mil doscientos euros al responsable."
+    },
+    {
+     "p": "B",
+     "t": "¿Y después?"
+    },
+    {
+     "p": "A",
+     "t": "Demanda en veinte días y contestación en veinte días. Prueba si hace falta, vista o conclusiones, y sentencia en diez días. La sentencia puede inadmitir, estimar o desestimar. Estima si hay cualquier infracción del ordenamiento, incluida la desviación de poder."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién fija cuánto vale el pleito?"
+    },
+    {
+     "p": "A",
+     "t": "El Secretario judicial, hoy letrado de la Administración de Justicia, una vez presentadas la demanda y la contestación. Y si la cuantía no supera treinta mil euros, o se trata de personal o extranjería, se sigue el procedimiento abreviado, con vista oral."
+    },
+    {
+     "p": "B",
+     "t": "Un ejemplo para el Ayuntamiento."
+    },
+    {
+     "p": "A",
+     "t": "Multa de trescientos euros por decreto de Alcaldía. Pone fin a la vía administrativa: reposición en un mes o, directamente, Juzgado de lo Contencioso en dos meses. Irá por el abreviado y, por la cuantía, la sentencia no será apelable."
+    },
+    {
+     "p": "B",
+     "t": "¿Puede un órgano de la Junta recurrir ante el juez una decisión de la propia Junta?"
+    },
+    {
+     "p": "A",
+     "t": "No, salvo que una ley lo autorice expresamente. El artículo 20 dice que no pueden recurrir la actividad de una Administración sus propios órganos ni los miembros de sus órganos colegiados, ni los particulares que actúan como sus agentes o mandatarios, ni sus entidades dependientes, salvo las que tengan un estatuto específico de autonomía."
+    },
+    {
+     "p": "B",
+     "t": "¿Y hay un procedimiento más rápido para asuntos pequeños?"
+    },
+    {
+     "p": "A",
+     "t": "El procedimiento abreviado del artículo 78. Lo ven los Juzgados en cuestiones de personal, extranjería, asilo, dopaje deportivo y en asuntos cuya cuantía no supere treinta mil euros. Empieza directamente por demanda, sin escrito de interposición previo."
+    },
+    {
+     "p": "B",
+     "t": "O sea, si soy funcionaria y recurro mi trienio, voy por el abreviado."
+    },
+    {
+     "p": "A",
+     "t": "Exacto, es una cuestión de personal. Por eso interesa tanto a quienes trabajan en un hospital o en un ayuntamiento."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si me falta un dato en el escrito, me lo inadmiten directamente?"
+    },
+    {
+     "p": "A",
+     "t": "El letrado de la Administración de Justicia, antes Secretario judicial, requiere que se subsane en diez días; si no se hace, el juez decide sobre el archivo. Lo dice el artículo 45.3. Por eso conviene acompañar bien los documentos desde el principio."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Primera: cinco órganos y ninguno es la Audiencia Provincial; entes locales al Juzgado, ordenanzas al Tribunal Superior."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: dos meses contra actos expresos, seis contra presuntos, y agosto no cuenta salvo en derechos fundamentales."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: el expediente se remite en veinte días improrrogables, y no se admite recurso contra actos confirmatorios de otros consentidos."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Recursos judiciales, medidas cautelares y protección de los derechos fundamentales",
+   "temas": {
+    "sacyl-adm": [
+     19
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Segunda parte del contencioso, Marcos. Qué pasa después de la sentencia, cómo se protege uno mientras dura el pleito y cómo se defienden los derechos fundamentales."
+    },
+    {
+     "p": "B",
+     "t": "Si pierdo en el juzgado, ¿puedo recurrir?"
+    },
+    {
+     "p": "A",
+     "t": "Normalmente con apelación, en quince días, ante el mismo juzgado que dictó la sentencia, y la resuelve la Sala del Tribunal Superior. Pero no son apelables las sentencias de cuantía no superior a treinta mil euros ni las de materia electoral."
+    },
+    {
+     "p": "B",
+     "t": "¿Nunca, aunque sea un asunto importante?"
+    },
+    {
+     "p": "A",
+     "t": "Hay sentencias que son siempre apelables: las que inadmiten el recurso en esos asuntos pequeños, las dictadas en el procedimiento de derechos fundamentales, las de litigios entre Administraciones, las de impugnación indirecta de reglamentos y las susceptibles de extensión de efectos. Ha caído con la respuesta todas son correctas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la casación?"
+    },
+    {
+     "p": "A",
+     "t": "Ante el Tribunal Supremo, y exige interés casacional objetivo. Se prepara en treinta días. Y ojo: prepararla no impide la ejecución provisional de la sentencia. Pregunta oficial."
+    },
+    {
+     "p": "B",
+     "t": "Ganada la sentencia, ¿quién obliga a la Administración a cumplirla?"
+    },
+    {
+     "p": "A",
+     "t": "Los propios jueces, el que conoció en primera instancia. La sentencia firme se comunica en diez días al órgano responsable. Si en dos meses no la cumple, se pide la ejecución forzosa. Y no puede suspenderse el cumplimiento ni declararse la inejecución."
+    },
+    {
+     "p": "B",
+     "t": "Mientras dura el juicio, la Administración ejecuta su acto. ¿No hay forma de pararlo?"
+    },
+    {
+     "p": "A",
+     "t": "Con las medidas cautelares. Se pueden pedir en cualquier estado del proceso. Se conceden cuando la ejecución podría hacer perder su finalidad al recurso, valorando todos los intereses. Y pueden denegarse si perturban gravemente el interés general."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si es urgentísimo?"
+    },
+    {
+     "p": "A",
+     "t": "En especial urgencia, el juez puede decidir en dos días sin oír a la otra parte, y luego da audiencia. Y en vía de hecho e inactividad se pueden pedir incluso antes de interponer el recurso."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién paga las costas?"
+    },
+    {
+     "p": "A",
+     "t": "Quien ve rechazadas todas sus pretensiones, salvo que el caso tuviera serias dudas de hecho o de derecho. Si se estima en parte, cada uno paga las suyas."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con los derechos fundamentales. Es la segunda parte del epígrafe del Sacyl."
+    },
+    {
+     "p": "A",
+     "t": "Empieza en la Constitución, artículo 53.2: cualquier ciudadano puede pedir la tutela de los derechos del artículo 14 y de la sección primera del capítulo segundo ante los tribunales ordinarios, por un procedimiento preferente y sumario, y en su caso mediante el recurso de amparo ante el Tribunal Constitucional."
+    },
+    {
+     "p": "B",
+     "t": "Entonces voy directamente al Constitucional."
+    },
+    {
+     "p": "A",
+     "t": "No. Primero, los jueces ordinarios. En lo administrativo, el procedimiento especial de los artículos 114 a 122 de la Ley 29. Es preferente, y en él agosto es hábil."
+    },
+    {
+     "p": "B",
+     "t": "¿Plazos?"
+    },
+    {
+     "p": "A",
+     "t": "Diez días para interponer el recurso. La Administración remite el expediente en cinco días. Demanda en ocho días, alegaciones en ocho días, prueba no superior a veinte días comunes y sentencia en cinco días. Interviene siempre el Ministerio Fiscal. Y contra la sentencia del juzgado, apelación siempre."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si me prohíben una manifestación?"
+    },
+    {
+     "p": "A",
+     "t": "Recurso en las cuarenta y ocho horas siguientes a la notificación de la prohibición. El tribunal convoca una audiencia en cuatro días y resuelve sin ulterior recurso. Pregunta oficial."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si los jueces no me dan la razón y creo que me han vulnerado un derecho fundamental?"
+    },
+    {
+     "p": "A",
+     "t": "Entonces cabe el recurso de amparo ante el Tribunal Constitucional, una vez agotada la vía judicial, en veinte días desde la notificación de la última resolución judicial, según el artículo 43 de su Ley Orgánica. Protege los derechos de los artículos 14 a 29 y la objeción de conciencia del 30."
+    },
+    {
+     "p": "B",
+     "t": "Me lío con tantos plazos: diez días, veinte, cuarenta y ocho horas..."
+    },
+    {
+     "p": "A",
+     "t": "Ordénalos así: cuarenta y ocho horas, reunión; diez días, recurso especial de derechos fundamentales; veinte días, máximo de prueba en ese procedimiento y plazo del amparo constitucional."
+    },
+    {
+     "p": "B",
+     "t": "Una última. ¿Puede el juez contencioso decidir cuestiones penales que surjan?"
+    },
+    {
+     "p": "A",
+     "t": "No. Puede resolver cuestiones prejudiciales de otros órdenes, pero no las constitucionales ni las penales, y lo que decida solo vale para ese proceso."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuánto tiempo tiene la Administración para cumplir la sentencia?"
+    },
+    {
+     "p": "A",
+     "t": "Cuando la sentencia es firme, el letrado de la Administración de Justicia la comunica en diez días al órgano responsable. Si pasan dos meses desde esa comunicación, o el plazo que fije la sentencia, cualquiera de las partes puede pedir la ejecución forzosa. Lo dice el artículo 104."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la sentencia puede fijar un plazo más corto?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, cuando los dos meses la harían ineficaz o causarían grave perjuicio, artículo 104.3."
+    },
+    {
+     "p": "B",
+     "t": "Dos meses y luego ejecución forzosa. Me lo apunto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si la Administración dice que no puede cumplir la sentencia?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 105 es tajante: no puede suspenderse el cumplimiento ni declararse la inejecución del fallo. Si hay una imposibilidad material o legal, la Administración lo comunica al juez dentro de esos dos meses, el juez oye a las partes y adopta medidas, fijando en su caso una indemnización por la parte que no se pueda cumplir."
+    },
+    {
+     "p": "B",
+     "t": "Vuelvo a las medidas cautelares. ¿Con qué criterio las da el juez?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 130: tras valorar todos los intereses en conflicto, solo se acuerdan cuando ejecutar el acto pudiera hacer perder su finalidad legítima al recurso. Y pueden denegarse si causarían una perturbación grave de los intereses generales o de un tercero."
+    },
+    {
+     "p": "B",
+     "t": "Un ejemplo: me ordenan derribar una caseta y recurro. Si la derriban antes de la sentencia, ganar no me sirve de nada."
+    },
+    {
+     "p": "A",
+     "t": "Ese es justo el caso típico en el que el recurso perdería su finalidad. Muy bien."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Primera: apelación en quince días, no en asuntos de hasta treinta mil euros, pero siempre en derechos fundamentales y litigios entre Administraciones."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: las medidas cautelares se piden en cualquier momento del proceso y se conceden si la ejecución haría perder su finalidad al recurso."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: derechos fundamentales, procedimiento preferente de diez días, prueba de hasta veinte; reunión en cuarenta y ocho horas; amparo constitucional en veinte días tras agotar la vía judicial."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Ya tengo el mapa completo."
+    }
+   ]
+  }
+ ]
+}

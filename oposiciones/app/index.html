@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centro de oposiciones</title>
+<meta name="claude:search" content="Aplicación de estudio para oposiciones de Auxiliar y Administrativo en Castilla y León, y de Bombero y Operador de sala en Salamanca y la Comunidad de Madrid. Se eligen convocatoria y modo, y se practican preguntas tipo test de exámenes oficiales con su corrección, penalización y explicación. Muestra el peso de cada tema y el acierto propio. Parecida a un simulador de exámenes o a una academia online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Libre+Franklin:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141012);--ink:light-dark(#1a1817,#f3eeee);--mute:light-dark(#5d5558,#b5aaae);--line:light-dark(#e6dfe1,#3a3034);--card:light-dark(#faf7f8,#1e181b);--brand:#8c1d40;--brand-ink:#fff;--acc:light-dark(#0d7680,#4fc1c6);--ok:light-dark(#1d7a3d,#5fd38a);--ko:light-dark(#b3261e,#ff8a80);--okbg:light-dark(#e7f5ec,#173322);--kobg:light-dark(#fdecea,#3a1a18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 'Atkinson Hyperlegible',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Libre Franklin',system-ui,sans-serif;line-height:1.08;margin:0}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--card);min-height:44px;padding:10px 16px}
+button:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button.pri{background:var(--brand);border-color:var(--brand);color:var(--brand-ink);font-weight:700}
+button.ghost{background:transparent}
+a.btn{display:inline-flex;align-items:center;text-decoration:none;border-radius:10px;min-height:44px;padding:10px 16px}a.btn.pri{background:var(--brand);color:var(--brand-ink);font-weight:700}
+button:disabled{opacity:.5;cursor:default}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--brand);color:var(--brand-ink);padding-bottom:0}
+header h1{font-size:clamp(30px,4.6vw,48px)}
+header p{margin:6px 0 18px;opacity:.9;max-width:62ch}
+.who{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.who span,.who button{border:1px solid #ffffff55;border-radius:99px;padding:4px 14px;font-size:15px;background:transparent;color:#fff}
+.who span{font-size:14px;display:flex;align-items:center;opacity:.85}
+.who button:focus-visible{outline-color:#fff}
+.who button[aria-pressed=true]{background:#fff;color:var(--brand);font-weight:700}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;scroll-snap-type:x mandatory}
+nav.tabs button{flex:none;scroll-snap-align:start;border:0;border-radius:10px 10px 0 0;background:#ffffff22;color:#fff;font-weight:700;padding:12px 16px}
+nav.tabs button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+.grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.6vw,30px)}
+.fmt{display:flex;flex-wrap:wrap;gap:10px 26px;margin:14px 0 20px}
+.fmt div{display:flex;flex-direction:column}
+.fmt b{font:800 30px/1 'Libre Franklin',sans-serif;color:var(--brand)}
+:root[data-theme=dark] .fmt b{color:#ff9db8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .fmt b{color:#ff9db8}}
+.fmt small{color:var(--mute);font-size:14px}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.modes button{text-align:left;display:flex;flex-direction:column;gap:2px;padding:14px 16px}
+.modes button small{color:var(--mute);font-size:14px;font-weight:400}
+.modes button.pri small{color:#ffe3ea}
+.q{font-size:clamp(18px,2.2vw,21px);font-weight:700;margin:10px 0 18px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mute);font-size:14px;align-items:center}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc)}
+.opts{display:grid;gap:10px}
+.opts button{text-align:left;display:flex;gap:12px;align-items:flex-start;padding:14px 16px;font-size:17px;background:var(--bg)}
+.opts button b{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:15px}
+.opts button.sel{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}
+.opts button.ok{background:var(--okbg);border-color:var(--ok)}
+.opts button.ok b{background:var(--ok);border-color:var(--ok);color:#fff}
+.opts button.ko{background:var(--kobg);border-color:var(--ko)}
+.opts button.ko b{background:var(--ko);border-color:var(--ko);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.grow{flex:1}
+.note{font-size:14px;color:var(--mute)}
+.expl{margin-top:16px;padding:14px 16px;border-left:4px solid var(--acc);background:var(--bg);border-radius:0 10px 10px 0;white-space:pre-wrap}
+.temas{display:grid;gap:4px;margin-top:12px}
+.tema{display:grid;grid-template-columns:2.2em minmax(0,1fr) 3.6em;gap:8px;align-items:center;text-align:left;background:transparent;border:0;border-radius:8px;padding:8px 6px;min-height:44px}
+.tema:hover{background:var(--card)}
+.tema .t{font-size:15px;line-height:1.3}
+.tema .w{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.tema .n{font:800 15px 'Libre Franklin',sans-serif;color:var(--mute)}
+.tema .bar{grid-column:2/4;height:6px}
+.tema .bar i.me{background:var(--ok)}
+.big{font:800 clamp(44px,8vw,72px)/1 'Libre Franklin',sans-serif}
+.kpis{display:flex;flex-wrap:wrap;gap:12px 28px;margin:12px 0}
+.kpis div{display:flex;flex-direction:column}
+.kpis b{font:800 26px/1.1 'Libre Franklin',sans-serif}
+.kpis small{color:var(--mute);font-size:14px}
+.soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.soon div{border:1px dashed var(--line);border-radius:14px;padding:16px}
+.timer{font-variant-numeric:tabular-nums;font-weight:700}
+.hide{display:none!important}
+footer{color:var(--mute);font-size:14px}
+
+.views{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.views button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.sgrid{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(16px,2.6vw,32px);align-items:start}
+@media(max-width:860px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+.tlist{display:grid;gap:2px;max-height:78vh;overflow:auto;position:sticky;top:10px}
+@media(max-width:860px){.tlist{position:static;max-height:38vh;border:1px solid var(--line);border-radius:12px;padding:6px}}
+.tlist button{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:6px;text-align:left;border:0;background:transparent;padding:8px;font-size:15px;line-height:1.3}
+.tlist button[aria-current=true]{background:var(--card);box-shadow:inset 3px 0 0 var(--brand)}
+.subt{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 16px}
+.subt button[aria-pressed=true]{border-color:var(--acc);box-shadow:inset 0 0 0 2px var(--acc);font-weight:700}
+.doc{font-size:18px;line-height:1.65;max-width:72ch}
+.doc h2{font-size:22px;margin:28px 0 10px;color:var(--brand)}
+:root[data-theme=dark] .doc h2{color:#ff9db8}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .doc h2{color:#ff9db8}}
+.doc h3{font-size:19px;margin:20px 0 8px}
+.doc table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0;display:block;overflow-x:auto}
+.doc td,.doc th{border:1px solid var(--line);padding:6px 8px;vertical-align:top}
+.doc blockquote{margin:14px 0;padding:10px 14px;border-left:4px solid #c47f00;background:light-dark(#fff6e5,#2e2412);border-radius:0 10px 10px 0}
+.flash{min-height:220px;display:grid;place-items:center;text-align:center;font-size:21px;padding:26px;border-radius:16px;border:2px solid var(--line);background:var(--bg);cursor:pointer}
+.flash small{display:block;color:var(--mute);font-size:14px;margin-top:10px}
+.tree details{margin-left:16px;border-left:1px dashed var(--line);padding-left:10px}
+.tree summary{cursor:pointer;font-weight:700;padding:4px 0}
+.tree .r>summary{font-size:20px;color:var(--brand)}
+.tree li{margin:2px 0}
+.ep{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0;background:var(--bg)}
+.lines{max-height:340px;overflow:auto;margin-top:10px;font-size:16px}
+.lines p{margin:6px 0;padding:4px 8px;border-radius:8px}
+.lines p.now{background:var(--okbg)}
+.lines b{color:var(--acc)}
+.blk{border:1px solid var(--line);border-radius:14px;margin:12px 0;background:var(--card)}
+.blk>summary{padding:16px 18px;font:800 20px 'Libre Franklin',sans-serif;cursor:pointer}
+.blk .in{padding:0 18px 18px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.psfig{margin:10px 0;overflow-x:auto}.psfig svg{max-width:100%;height:auto;color:var(--ink)}.psfig.sm svg{max-height:120px;width:auto}.psgrid{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}.psn{min-height:34px;min-width:38px;padding:4px 6px;font-size:14px}.psn.done{background:var(--okbg)}.psn.cur{box-shadow:0 0 0 2px var(--acc) inset}.pstab{border-collapse:collapse;width:100%;margin:12px 0}.pstab td,.pstab th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}.pslist li{margin:0 0 14px}.psscale{display:flex;flex-wrap:wrap;gap:6px}.psscale button{min-height:38px;padding:6px 12px}.psscale button.sel{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}.psstar{display:grid;gap:4px;margin-top:8px}button.pri{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="who" id="who" role="group" aria-label="Oposición"></div>
+  <h1>Centro de oposiciones</h1>
+  <p id="lead">El temario completo de cada convocatoria para leer, escuchar y repasar con tarjetas, y los exámenes oficiales corregidos con su plantilla y su penalización.</p>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Convocatoria"></nav>
+ </div>
+</header>
+
+<main class="band" style="padding-bottom:0"><div class="wrap"><div class="views" id="views">
+ <button aria-pressed="true" data-v="study">Estudiar el temario</button><button aria-pressed="false" data-v="test">Hacer tests</button><button aria-pressed="false" data-v="blocks">Resúmenes por bloques</button><button aria-pressed="false" data-v="psico" class="hide">Psicotécnico y entrevista</button></div></div></main>
+<section class="band" id="vStudy" style="padding-top:0"><div class="wrap sgrid">
+ <nav class="tlist" id="tList" aria-label="Temas"></nav>
+ <div class="panel" id="tView"><p class="note">Elige un tema.</p></div>
+</div></section>
+<section class="band hide" id="vPsico" style="padding-top:0"><div class="wrap" id="pView"><p class="note">Cargando…</p></div></section>
+<section class="band hide" id="vBlocks" style="padding-top:0"><div class="wrap"><h2 style="font-size:26px">Resúmenes globales por bloques</h2><p class="note">Lo esencial de cada parte del temario, para repasar de un vistazo o escucharlo.</p><div id="bList"></div></div></section>
+<main class="band hide" id="vTest" style="padding-top:0"><div class="wrap grid">
+ <section class="panel" id="stage" aria-live="polite">
+  <div id="home">
+   <h2 id="hTitle">Sacyl · Auxiliar Administrativo</h2>
+   <div class="fmt" id="hFmt"></div>
+   <div class="modes">
+    <button class="pri" id="mSim"><strong>Simulacro completo</strong><small id="mSimS">Como el día del examen</small></button>
+    <button id="mQuick"><strong>20 preguntas rápidas</strong><small>Mezcla según el peso de cada tema</small></button>
+    <button id="mFail"><strong>Repasar mis fallos</strong><small id="mFailS">Las que fallaste o dejaste en blanco</small></button>
+    <button id="mTop"><strong>Lo que más sale</strong><small>Solo los temas que más pesan</small></button>
+   </div>
+   <p class="note" id="hNote"></p>
+  </div>
+
+  <div id="quiz" class="hide">
+   <div class="meta"><span id="qPos"></span><span id="qTema"></span><span class="grow"></span><span class="timer" id="qTime"></span></div>
+   <div class="bar" style="margin-top:8px"><i id="qBar" style="width:0"></i></div>
+   <p class="q" id="qText"></p>
+   <div class="opts" id="qOpts"></div>
+   <div id="qExpl" class="expl hide"></div>
+   <div class="row">
+    <button class="ghost" id="bListen" aria-label="Escuchar la pregunta">Escuchar</button>
+    <button class="ghost hide" id="bWhy">Explícamelo</button>
+    <span class="grow"></span>
+    <button class="ghost" id="bBlank">Dejar en blanco</button>
+    <button class="pri" id="bNext">Comprobar</button>
+   </div>
+   <p class="note" id="qSrc"></p>
+   <div class="row"><button class="ghost" id="bEnd">Terminar y corregir</button></div>
+  </div>
+
+  <div id="res" class="hide">
+   <h2>Resultado</h2>
+   <div class="big" id="rScore"></div>
+   <p class="note" id="rFormula"></p>
+   <div class="kpis" id="rK"></div>
+   <h3 style="font-size:20px;margin-top:18px">Dónde has fallado</h3>
+   <div class="temas" id="rTemas"></div>
+   <div class="row"><button class="pri" id="bAgain">Otro intento</button><button id="bHome">Volver</button></div>
+  </div>
+ </section>
+
+ <aside>
+  <h2 style="font-size:24px">Peso de cada tema</h2>
+  <p class="note">Porcentaje medio de preguntas en los exámenes oficiales analizados. En verde, tu acierto. Toca un tema para practicarlo.</p>
+  <div class="temas" id="temas"></div>
+ </aside>
+</div></main>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+ <footer style="margin-top:22px" id="foot">Fuente: cuestionarios y plantillas oficiales publicados por Sacyl, la Junta de Castilla y León y el Ayuntamiento de Salamanca (2016-2026), incluidos los de Policía Local de 2025. Algunas preguntas antiguas pueden no estar al día con la ley vigente: ante la duda, pulsa Explícamelo y comprueba la cita.</footer>
+</div></section>
+
+<script>
+{
+const GRUPOS=[{g:'aux',name:'Auxiliar y Administrativo'},{g:'pol',name:'Policía Local'},{g:'sec',name:'Secundaria Bellas Artes'},{g:'bom',name:'Bombero y Operador de sala'}];
+const CONV=[
+ {id:'sacyl-aux',g:'aux',name:'Sacyl · Auxiliar',title:'Sacyl · Auxiliar Administrativo',n:80,parts:[[60,null],[20,[21,29]]],pen:1/4,fmtNote:'Orden SAN/1378/2026: 60 preguntas de todo el programa y 20 de supuestos prácticos de los temas 21 a 29 (informática). Inscripción hasta el 14 de enero de 2027.'},
+ {id:'jcyl-aux',g:'aux',name:'Junta · Auxiliar',title:'Junta de Castilla y León · Cuerpo Auxiliar',n:90,parts:[[60,[1,24]],[30,[25,28]]],pen:1/4,fmtNote:'Último examen (2026): 60 preguntas de teoría y 30 de ofimática sobre anexos Word y Excel, 110 minutos.'},
+ {id:'ayto-aux',g:'aux',name:'Ayto. Salamanca · Auxiliar',title:'Ayuntamiento de Salamanca · Auxiliar Administrativo',n:50,parts:[[50,null]],pen:1/3,fmtNote:'Bases: cuestionario de al menos 50 preguntas; cada error resta un tercio. Solo hay un examen fiable (2021) en el banco.'},
+ {id:'pl-ayto',g:'pol',prof:'Policía Local en Castilla y León',name:'Ayto. Salamanca · Policía Local',title:'Ayuntamiento de Salamanca · Agente de Policía Local',n:50,parts:[[50,null]],pen:1/3,fmtNote:'Bases 2024: test de 50 preguntas (más 10 de reserva) en 60 minutos; cada error resta un tercio. El banco tiene los exámenes oficiales de 2025 (turno libre y movilidad). El tema 0 es la guía de la oposición: pruebas físicas, marcas mínimas, fases, psicotécnico, personalidad, entrevista y sentencias.'},
+ {id:'pl-cyl',g:'pol',prof:'Policía Local en Castilla y León',name:'Castilla y León · Policía Local (conjunta)',title:'Junta de Castilla y León · Proceso unificado de Policía Local',n:50,parts:[[50,null]],pen:1/3,fmtNote:'Orden MAV/482/2026 (143 plazas en 40 ayuntamientos, Salamanca incluida): test de al menos 50 preguntas, cada error resta un tercio, y supuesto práctico de 60 minutos. El banco tiene los exámenes conjuntos de 2024 y 2026. Los 44 temas son los de Salamanca sin el bloque local. El tema 0 es la guía del proceso y del psicotécnico.'},
+ {id:'sec-dibujo',g:'sec',noTest:true,prof:'Profesorado de Secundaria en Castilla y León',name:'Castilla y León · Secundaria Dibujo',title:'Junta de Castilla y León · Profesorado de Secundaria · Dibujo (0590-009)',n:0,parts:[],pen:1/4,fmtNote:'Primera prueba: parte práctica (4 puntos) y tema escrito a elegir entre 4 (6 puntos, 2 horas). Segunda prueba: programación y unidad didáctica. No hay examen tipo test: las preguntas de cada tema son de autoevaluación. El tema 0 es la guía de la oposición.'},
+ {id:'sec-dibujo-ast',g:'sec',noTest:true,prof:'Profesorado de Secundaria en el Principado de Asturias',name:'Asturias · Secundaria Dibujo',title:'Principado de Asturias · Profesorado de Secundaria · Dibujo (0590-009)',n:0,parts:[],pen:1/4,fmtNote:'Primera prueba: parte práctica (5 puntos, 2 horas) y tema escrito a elegir entre 4 (5 puntos, 2 horas), con un mínimo de 1,25 en cada parte. Segunda prueba: programación de 30 páginas (40 %) y unidad didáctica (60 %). El temario es el mismo que en Castilla y León. El tema 0 es la guía de Asturias.'},
+ {id:'sacyl-adm',g:'aux',name:'Sacyl · Administrativo',title:'Sacyl · Administrativo (C1)',n:90,parts:[[90,null]],pen:1/4,fmtNote:'Orden SAN/1399/2025: 90 preguntas del programa. La Seguridad Social pesa alrededor del 23%.'},
+ {id:'cam-bombero',g:'bom',name:'Comunidad de Madrid · Bombero',title:'Comunidad de Madrid · Bombero',n:140,parts:[[140,null]],pen:1/3,prof:'Bombero de la Comunidad de Madrid',src:'Texto preparado con el temario oficial de la Comunidad de Madrid. Si algo no cuadra, vale el documento oficial.',fmtNote:'Orden 877/2026: 140 preguntas del programa en 146 minutos, y antes 40 psicotécnicas, que se preparan en el tema 0. Hay que llegar al equivalente a 70 correctas, descontados los errores.'},
+ {id:'cam-operador',g:'bom',name:'Comunidad de Madrid · Operador',title:'Comunidad de Madrid · Operador de sala',n:100,parts:[[100,null]],pen:1/3,prof:'Operador de sala de bomberos de la Comunidad de Madrid',src:'Texto preparado con el temario oficial de la Comunidad de Madrid. Si algo no cuadra, vale el documento oficial.',fmtNote:'Orden 1083/2025: 100 preguntas en 105 minutos. En 2025 cayeron cinco de cada tema.'},
+ {id:'ayto-salamanca-bombero',g:'bom',name:'Ayto. Salamanca · Bombero',title:'Ayuntamiento de Salamanca · Bombero',n:50,parts:[[50,[1,40]]],pen:1/3,prof:'Bombero del Ayuntamiento de Salamanca',src:'Las bases solo dan epígrafes, sin temario oficial. Las leyes salen de su texto; parte de los datos técnicos, de guías y manuales.',fmtNote:'Bases de 2024: al menos 50 preguntas de los temas 1 a 40. El territorio (T1 a T5) tiene su propio ejercicio: practícalo tocando cada tema. La prueba psíquica se prepara en el tema 0.'},
+ {id:'asturias-bombero',g:'bom',nuevas:true,name:'Principado de Asturias · Bombero',title:'Principado de Asturias · Bombero',n:80,parts:[[80,[1,37]]],pen:1/3,prof:'Bombero del Principado de Asturias',src:'Las bases dan el programa, sin temario oficial. Las leyes y los planes de Asturias salen de su texto en el BOPA o el BOE; parte de los datos técnicos, de guías y manuales. Donde un texto común dice que algo cayó en examen, se refiere a Salamanca o a la Comunidad de Madrid.',fmtNote:'Bases de 2026: 80 preguntas en 90 minutos, repartidas por igual entre los temas. No hemos encontrado exámenes anteriores, así que todas estas preguntas son nuevas. Requisitos, pruebas físicas y baremo están en el tema 0.',foot:'Fuente: bases publicadas en el BOPA el 11 de diciembre de 2026 y normas de su programa. Las preguntas son de práctica: ninguna procede de un examen oficial de Asturias.'}
+];
+const $=id=>document.getElementById(id);
+const cut=(s,n)=>{s=String(s).replace(/^[\s–-]+/,'');return s.length<=n?s:s.slice(0,s.lastIndexOf(' ',n))+'…'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let Q=[],M=null,conv=CONV[0],run=null,hist={},db=null,uid=null,tts=null,sample=null,timerId=null;
+const LS='opo-hist-v1';
+try{hist=JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){hist={}}
+
+function saveHist(i){
+ try{localStorage.setItem(LS,JSON.stringify(hist))}catch(e){}
+ if(db&&uid){db.doc('data/users/'+uid+'/r/'+i).set(hist[i]).catch(()=>{})}
+}
+const tn=t=>+t>100?'T'+(t-100):t;
+const figure=q=>q.f!=null?!!q.f:/figura|anexo|tabla \d|imagen|supuesto/i.test(q.q);
+function pool(c){
+ return Q.filter(q=>q.t[c.id]>0&&!figure(q)&&(q.p===c.id||q.k[c.id]>=0.3));
+}
+function temaOf(q,c){return q.t[c.id]}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function pickWeighted(c,n,range,onlyTop){
+ const W=M.pesos[c.id]; let P=pool(c);
+ if(range)P=P.filter(q=>temaOf(q,c)>=range[0]&&temaOf(q,c)<=range[1]);
+ let temas=Object.keys(M.programas[c.id]).map(Number).filter(t=>!range||(t>=range[0]&&t<=range[1]));
+ if(onlyTop){const top=Object.entries(W).filter(([k])=>k!=='0').sort((a,b)=>b[1]-a[1]).slice(0,8).map(([k])=>+k);temas=temas.filter(t=>top.includes(t))}
+ const by={};for(const q of P){(by[temaOf(q,c)]=by[temaOf(q,c)]||[]).push(q)}
+ temas=temas.filter(t=>by[t]);
+ const tot=temas.reduce((s,t)=>s+(W[t]||1),0);
+ const out=[];
+ for(const t of temas){const k=Math.round(n*(W[t]||1)/tot);out.push(...shuffle(by[t].slice()).slice(0,k))}
+ const rest=shuffle(P.filter(q=>temas.includes(temaOf(q,c))&&!out.includes(q)));
+ while(out.length<n&&rest.length)out.push(rest.pop());
+ return shuffle(out).slice(0,n);
+}
+function start(qs,label){
+ if(!qs.length){$('hNote').textContent='No hay preguntas para este modo todavía.';return}
+ run={qs,label,i:0,ans:{},checked:false,t0:Date.now()};
+ show('quiz');renderQ();
+ clearInterval(timerId);timerId=setInterval(()=>{const s=Math.floor((Date.now()-run.t0)/1000);$('qTime').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')},1000);
+}
+function show(id){for(const s of ['home','quiz','res'])$(s).classList.toggle('hide',s!==id)}
+function renderQ(){
+ const q=run.qs[run.i],c=conv;
+ $('qPos').textContent=`Pregunta ${run.i+1} de ${run.qs.length}`;
+ const t=temaOf(q,c);$('qTema').textContent='Tema '+tn(t)+': '+cut(M.programas[c.id][t]||'',70);
+ $('qBar').style.width=(100*run.i/run.qs.length)+'%';
+ $('qText').textContent=q.q;
+ $('qOpts').innerHTML=q.o.map((o,k)=>o?`<button data-k="${k}"><b>${'abcd'[k]}</b><span>${esc(o)}</span></button>`:'').join('');
+ $('qExpl').classList.add('hide');$('qExpl').textContent='';
+ $('bWhy').classList.add('hide');
+ $('bNext').textContent='Comprobar';$('bBlank').classList.remove('hide');
+ run.checked=false;run.sel=null;
+ $('qSrc').textContent=q.e==='nueva'?'Pregunta nueva, de práctica: no procede de un examen.':(conv.g==='bom'?'Ya cayó en examen: ':'Examen oficial: ')+M.examenes[q.e]+', pregunta '+q.n+'.';
+}
+$('qOpts').addEventListener('click',e=>{
+ const b=e.target.closest('button[data-k]');if(!b||run.checked)return;
+ run.sel=+b.dataset.k;for(const x of $('qOpts').children)x.classList.toggle('sel',x===b);
+});
+function check(blank){
+ const q=run.qs[run.i];
+ if(run.checked){next();return}
+ if(!blank&&run.sel==null)return;
+ run.checked=true;const a=blank?null:run.sel;run.ans[run.i]=a;
+ [...$('qOpts').children].forEach(x=>{const k=+x.dataset.k;if(k===q.c)x.classList.add('ok');else if(k===a)x.classList.add('ko')});
+ const h=hist[q.i]||{v:0,a:0};h.v++;if(a===q.c)h.a++;h.u=a===q.c?1:0;h.d=Date.now();hist[q.i]=h;saveHist(q.i);
+ $('bNext').textContent=run.i+1<run.qs.length?'Siguiente':'Ver resultado';$('bBlank').classList.add('hide');
+ if(sample)$('bWhy').classList.remove('hide');
+ renderTemas();
+}
+function next(){if(run.i+1<run.qs.length){run.i++;renderQ()}else finish()}
+$('bNext').onclick=()=>check(false);
+$('bBlank').onclick=()=>check(true);
+$('bEnd').onclick=()=>finish();
+function finish(){
+ clearInterval(timerId);
+ const qs=run.qs.slice(0,Object.keys(run.ans).length?Math.max(...Object.keys(run.ans).map(Number))+1:0);
+ let ok=0,ko=0,bl=0;const per={};
+ qs.forEach((q,i)=>{const a=run.ans[i];const t=temaOf(q,conv);per[t]=per[t]||{ok:0,n:0};per[t].n++;if(a==null)bl++;else if(a===q.c){ok++;per[t].ok++}else ko++});
+ const n=qs.length||1,net=ok-ko*conv.pen,score=Math.max(0,10*net/n);
+ $('rScore').textContent=score.toFixed(2).replace('.',',')+' / 10';
+ $('rFormula').textContent=`Aciertos ${ok} − errores ${ko} × ${conv.pen===1/3?'1/3':'1/4'} = ${net.toFixed(2).replace('.',',')} netas sobre ${qs.length}. En blanco no resta.`;
+ const mins=Math.round((Date.now()-run.t0)/60000);
+ $('rK').innerHTML=[['Aciertos',ok],['Errores',ko],['En blanco',bl],['Minutos',mins]].map(([l,v])=>`<div><b>${v}</b><small>${l}</small></div>`).join('');
+ const rows=Object.entries(per).sort((a,b)=>(a[1].ok/a[1].n)-(b[1].ok/b[1].n));
+ $('rTemas').innerHTML=rows.map(([t,v])=>`<div class="tema"><span class="n">${esc(tn(t))}</span><span class="t">${esc(cut(M.programas[conv.id][t]||'',80))}</span><span class="w">${v.ok}/${v.n}</span><span class="bar"><i class="me" style="width:${100*v.ok/v.n}%"></i></span></div>`).join('');
+ show('res');
+}
+$('bAgain').onclick=()=>start(pickWeighted(conv,run.qs.length),run.label);
+$('bHome').onclick=()=>{show('home');renderHome()};
+function renderTabs(){
+ $('who').innerHTML=GRUPOS.map(x=>x.g?`<button data-g="${x.g}" aria-pressed="${x.g===conv.g}">${esc(x.name)}</button>`:`<span>${esc(x.name)} · en preparación</span>`).join('');
+ $('foot').textContent=conv.foot||(conv.g==='bom'?FOOT_BOM:FOOT);$('mTop').classList.toggle('hide',!!conv.nuevas);
+ $('tabs').innerHTML=CONV.filter(c=>c.g===conv.g).map(c=>`<button role="tab" data-id="${c.id}" aria-selected="${c===conv}">${esc(c.name)}</button>`).join('');
+}
+const FOOT=$('foot').textContent,FOOT_BOM='Fuente: cuestionarios y plantillas de la Comunidad de Madrid (2018-2026) y del Ayuntamiento de Salamanca (2023 y 2025). La plantilla de Operador 2018 es la provisional. Algunas preguntas antiguas pueden no estar al día: ante la duda, comprueba la norma. Documentos operativos del Cuerpo de Bomberos de la Comunidad de Madrid con licencia CC BY-NC-SA 4.0.';
+$('who').addEventListener('click',e=>{const b=e.target.closest('button[data-g]');if(b&&b.dataset.g!==conv.g)setConv(CONV.find(c=>c.g===b.dataset.g))});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)setConv(CONV.find(c=>c.id===b.dataset.id))});
+function setConv(c){conv=c;{const tb=document.querySelector('#views button[data-v="test"]');if(tb)tb.classList.toggle('hide',!!c.noTest);if(c.noTest&&view==='test')view='study';}try{localStorage.setItem('opo-conv',conv.id)}catch(e){}renderTabs();clearInterval(timerId);show('home');renderHome();renderTemas();cur=null;stopAudio();if(view==='study')loadTem();if(view==='blocks')loadBlocks();psToggleBtn();if(view==='psico')psHome()}
+function renderHome(){
+ const P=pool(conv);
+ $('hTitle').textContent=conv.title;
+ $('hFmt').innerHTML=[[conv.n,'preguntas'],['4','respuestas'],[conv.pen===1/3?'−1/3':'−1/4','por error'],[P.length,conv.nuevas?'preguntas nuevas para practicar':'preguntas oficiales para practicar']].map(([b,s])=>`<div><b>${esc(b)}</b><small>${esc(s)}</small></div>`).join('');
+ $('mSimS').textContent=`${conv.n} preguntas con la estructura de la convocatoria`;
+ const fails=P.filter(q=>hist[q.i]&&hist[q.i].u===0);
+ $('mFailS').textContent=fails.length?`${fails.length} pendientes`:'Aún no tienes fallos guardados';
+ $('hNote').textContent=conv.fmtNote+(conv.g==='bom'?'':' Las preguntas que dependen de una figura o anexo no se incluyen aquí todavía.');
+}
+function renderTemas(){
+ const W=M.pesos[conv.id],prog=M.programas[conv.id],P=pool(conv);
+ const max=Math.max(...Object.values(W));
+ const ks=Object.keys(prog).sort((a,b)=>(W[b]||0)-(W[a]||0)||a-b);
+ $('temas').innerHTML=ks.map(k=>{
+  const qs=P.filter(q=>temaOf(q,conv)==k);let v=0,a=0;for(const q of qs){const h=hist[q.i];if(h){v++;a+=h.u}}
+  const me=v?Math.round(100*a/v):null;
+  return `<button class="tema" data-t="${esc(k)}" ${qs.length?'':'disabled'}><span class="n">${esc(tn(k))}</span><span class="t">${esc(cut(prog[k],90))}</span><span class="w">${W[k]!=null?String(W[k]).replace('.',',')+'%':'—'}</span><span class="bar"><i style="width:${100*(W[k]||0)/max}%"></i></span>${me!=null?`<span class="bar"><i class="me" style="width:${me}%"></i></span>`:''}</button>`}).join('');
+}
+$('temas').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(!b)return;const t=+b.dataset.t;start(shuffle(pool(conv).filter(q=>temaOf(q,conv)===t)).slice(0,20),'Tema '+tn(t))});
+$('mSim').onclick=()=>{const qs=[];for(const [n,r] of conv.parts)qs.push(...pickWeighted(conv,n,r).filter(q=>!qs.includes(q)));start(qs,'Simulacro')};
+$('mQuick').onclick=()=>start(pickWeighted(conv,20),'Rápido');
+$('mTop').onclick=()=>start(pickWeighted(conv,20,null,true),'Lo que más sale');
+$('mFail').onclick=()=>start(shuffle(pool(conv).filter(q=>hist[q.i]&&hist[q.i].u===0)).slice(0,30),'Fallos');
+
+$('bListen').onclick=async()=>{
+ const q=run&&run.qs[run.i];if(!q)return;
+ if(!tts){$('bListen').disabled=true;return}
+ const txt=q.q+'. '+q.o.map((o,k)=>o?'Opción '+'abcd'[k]+': '+o:'').filter(Boolean).join('. ');
+ try{$('bListen').textContent='Leyendo…';await tts.speak(txt.slice(0,2000),{language:'es'})}catch(e){}finally{$('bListen').textContent='Escuchar'}
+};
+$('bWhy').onclick=async()=>{
+ const q=run.qs[run.i];if(!sample)return;
+ const box=$('qExpl');box.classList.remove('hide');box.textContent='Pensando…';$('bWhy').disabled=true;
+ const prompt=`Eres profesor de oposiciones de ${conv.prof||'Auxiliar Administrativo en Castilla y León'}. Explica a una persona que oposita y no tiene formación jurídica, en español claro y en menos de 160 palabras, por qué la respuesta correcta es la ${'abcd'[q.c]}. Cita la norma y el artículo exactos. Si crees que la norma ha cambiado desde el examen y la respuesta podría no estar vigente, dilo en una frase al final. Termina con un truco para recordarlo.\n\nPregunta (${M.examenes[q.e]}): ${q.q}\n`+q.o.map((o,k)=>`${'abcd'[k]}) ${o}`).join('\n')+`\nRespuesta oficial: ${'abcd'[q.c]}`;
+ try{const r=await sample(prompt,{modelTier:'default',onText:({text})=>{box.textContent=text}});box.textContent=r.text+'\n\n(Explicación generada por Claude: compruébala con la ley vigente.)'}
+ catch(e){box.textContent=e&&e.code==='not_granted'?'Las explicaciones no están activadas en este dispositivo.':'No se ha podido generar la explicación ahora. Inténtalo en un momento.'}
+ finally{$('bWhy').disabled=false}
+};
+
+
+/* ---- Estudiar ---- */
+let TEM={},view='study',cur=null,sub='leer';const BLS={};
+const VOICE={A:'rounded',B:'airy'};
+const LSF='opo-flash-v1';let FL={};try{FL=JSON.parse(localStorage.getItem(LSF)||'{}')}catch(e){}
+function setView(v){view=v;for(const b of $('views').children)b.setAttribute('aria-pressed',b.dataset.v===v);$('vStudy').classList.toggle('hide',v!=='study');$('vTest').classList.toggle('hide',v!=='test');$('vBlocks').classList.toggle('hide',v!=='blocks');$('vPsico').classList.toggle('hide',v!=='psico');if(v!=='psico')psStop();if(v==='psico')psHome();if(v==='study')loadTem();if(v==='blocks')loadBlocks();try{localStorage.setItem('opo-view',v)}catch(e){}}
+$('views').onclick=e=>{const b=e.target.closest('button[data-v]');if(b)setView(b.dataset.v)};
+async function loadTem(){
+ const own=conv;
+ if(!TEM[conv.id]){$('tView').innerHTML='<p class="note">Cargando el temario…</p>';try{TEM[own.id]=await fetch('data/temario/'+own.id+'.json').then(r=>r.json())}catch(e){$('tView').innerHTML='<p class="note">No se ha podido cargar el temario. Recarga la página.</p>';return}}
+ if(own!==conv)return;
+ const T=TEM[conv.id];
+ $('tList').innerHTML=Object.keys(T).map(k=>`<button data-t="${k}" aria-current="${cur==k}"><span class="n">${tn(k)}</span><span>${esc(T[k].tit||cut(T[k].epi,95))}</span></button>`).join('');
+ if(!cur||!T[cur]){let s=null;try{s=localStorage.getItem('opo-tema-'+conv.id)}catch(e){};cur=T[s]?s:Object.keys(T)[0]}
+ renderTema();
+}
+$('tList').onclick=e=>{const b=e.target.closest('button[data-t]');if(!b)return;cur=b.dataset.t;sub='leer';try{localStorage.setItem('opo-tema-'+conv.id,cur)}catch(e){}stopAudio();for(const x of $('tList').children)x.setAttribute('aria-current',x===b);renderTema();$('tView').scrollIntoView({block:'start'})};
+function renderTema(){
+ const x=TEM[conv.id][cur];if(!x)return;
+ const tabs=[['leer','Leer'],['oir','Escuchar ('+(x.audio.length+(x.nlm?1:0))+')'],['tarj','Tarjetas ('+x.cards.length+')'],['mapa','Mapa mental'],['prac','Practicar ('+x.pre.length+')']];
+ $('tView').innerHTML=`<div class="meta"><span>${esc(conv.title)}</span></div><h2 style="font-size:clamp(24px,3vw,32px);margin-top:6px">Tema ${esc(tn(cur))}${x.tit?'. '+esc(x.tit):''}</h2><p class="note" style="margin-top:8px">${esc(x.epi)}</p><div class="subt" id="subt">${tabs.map(([k,l])=>`<button data-s="${k}" aria-pressed="${sub===k}">${l}</button>`).join('')}</div><div id="sBody"></div>`;
+ $('subt').onclick=e=>{const b=e.target.closest('button[data-s]');if(!b)return;sub=b.dataset.s;stopAudio();for(const y of $('subt').children)y.setAttribute('aria-pressed',y===b);renderSub()};
+ renderSub();
+}
+function renderSub(){
+ const x=TEM[conv.id][cur],B=$('sBody');
+ if(sub==='leer'){B.innerHTML=`<div class="doc">${x.html}</div><p class="note">${esc(conv.src||'Texto contrastado con el BOE y el BOCYL consolidados (diciembre de 2026).')} Donde pone "(no verificado)", compruébalo antes del examen.</p>`}
+ else if(sub==='oir'){
+  const NLM=x.nlm?`<div class="ep"><div class="row" style="margin-top:0"><strong class="grow">🎧 ${esc(x.nlm.t)}</strong><a class="btn pri" href="${esc(x.nlm.url)}" target="_blank" rel="noopener">▶ Escuchar en NotebookLM</a></div><p class="note">Resumen a dos voces de ${esc(x.nlm.dur||'')} min en tu cuaderno de NotebookLM. Busca este título en el panel Studio.</p></div>`:'';
+  if(!x.audio.length){B.innerHTML=NLM||'<p class="note">Este tema aún no tiene resumen en audio.</p>';return}
+  B.innerHTML=NLM+(tts?'':'<p class="note">El audio no está disponible en este dispositivo; puedes leer el guion.</p>')+x.audio.map((e,i)=>`<div class="ep"><div class="row" style="margin-top:0"><strong class="grow">${esc(e.titulo)}</strong>${tts?`<button class="pri" data-play="${i}">▶ Escuchar</button><button class="ghost" data-stop>■ Parar</button>`:''}</div><p class="note">${esc(Object.values(e.pers||{}).join(' y '))} · unos ${Math.round(e.l.reduce((s,l)=>s+l[1].split(' ').length,0)/150)} minutos</p><div class="lines" id="ln${i}">${e.l.map((l,j)=>`<p id="ln${i}_${j}"><b>${esc((e.pers&&e.pers[l[0]]||l[0]).split(',')[0])}:</b> ${esc(l[1])}</p>`).join('')}</div></div>`).join('');
+  B.onclick=async ev=>{const p=ev.target.closest('[data-play]'),st=ev.target.closest('[data-stop]');if(st){stopAudio();return}if(!p||!tts)return;const i=+p.dataset.play,e=x.audio[i];stopAudio();
+   const lines=e.l.map((l,j)=>({text:l[1].slice(0,2000),voice:VOICE[l[0]]||'rounded',language:'es',id:i+'_'+j}));
+   p.textContent='Sonando…';
+   try{await tts.speak(lines)}catch(err){}finally{p.textContent='▶ Escuchar';document.querySelectorAll('.lines p.now').forEach(n=>n.classList.remove('now'))}}
+ }
+ else if(sub==='tarj'){
+  if(!x.cards.length){B.innerHTML='<p class="note">Sin tarjetas para este tema.</p>';return}
+  const key=c=>conv.id+'|'+c[0].slice(0,60);
+  const order=x.cards.map((c,i)=>i).sort((a,b)=>(FL[key(x.cards[a])]||0)-(FL[key(x.cards[b])]||0));
+  let k=0,flip=false;
+  const draw=()=>{const c=x.cards[order[k]],box=FL[key(c)]||0;B.innerHTML=`<p class="note">Tarjeta ${k+1} de ${x.cards.length} · ${x.cards.filter(c=>(FL[key(c)]||0)>=2).length} dominadas</p><div class="flash" id="fc" role="button" tabindex="0" aria-label="Dar la vuelta">${flip?`<div>${esc(c[1])}<small>${esc(c[2])}</small></div>`:`<div>${esc(c[0])}<small>Toca para ver la respuesta</small></div>`}</div><div class="row"><button class="ghost" id="fPrev">Anterior</button><span class="grow"></span>${flip?`<button id="fNo">Repasar otra vez</button><button class="pri" id="fYes">La sabía</button>`:`<button class="pri" id="fFlip">Ver respuesta</button>`}</div><p class="note">Nivel de esta tarjeta: ${'○○○'.split('').map((d,i)=>i<box?'●':'○').join('')}</p>`;
+   const go=d=>{k=(k+d+x.cards.length)%x.cards.length;flip=false;draw()};
+   $('fc').onclick=$('fc').onkeydown=ev=>{if(ev.type==='keydown'&&ev.key!=='Enter'&&ev.key!==' ')return;flip=!flip;draw()};
+   if($('fFlip'))$('fFlip').onclick=()=>{flip=true;draw()};
+   $('fPrev').onclick=()=>go(-1);
+   const mark=v=>{FL[key(c)]=v?Math.min(3,box+1):0;try{localStorage.setItem(LSF,JSON.stringify(FL))}catch(e){};go(1)};
+   if($('fYes'))$('fYes').onclick=()=>mark(1);if($('fNo'))$('fNo').onclick=()=>mark(0)};
+  draw();
+ }
+ else if(sub==='mapa'){B.innerHTML='<div class="tree">'+x.mapa.map(mapTree).join('')+'</div><p class="note">Toca cada rama para plegarla o desplegarla.</p>'}
+ else if(sub==='prac'){
+  if(!x.pre.length){B.innerHTML='<p class="note">Sin preguntas de práctica para este tema.</p>';return}
+  const qs=shuffle(x.pre.slice());let i=0,ok=0,done=0;
+  const draw=()=>{if(i>=qs.length){B.innerHTML=`<h3>Has hecho ${done} preguntas: ${ok} bien.</h3><div class="row"><button class="pri" id="pAg">Otra vez</button></div>`;$('pAg').onclick=renderSub;return}
+   const q=qs[i];B.innerHTML=`<p class="note">Pregunta ${i+1} de ${qs.length} · de práctica (no oficial)${q.p?' · probable en examen':''}</p><p class="q">${esc(q.q)}</p><div class="opts" id="pO">${q.o.map((o,k)=>`<button data-k="${k}"><b>${'abcd'[k]}</b><span>${esc(o)}</span></button>`).join('')}</div><div id="pE" class="expl hide"></div><div class="row"><span class="grow"></span><button class="pri hide" id="pN">Siguiente</button></div>`;
+   $('pO').onclick=ev=>{const b=ev.target.closest('button[data-k]');if(!b||$('pO').dataset.d)return;$('pO').dataset.d=1;const a=+b.dataset.k;done++;if(a===q.c)ok++;[...$('pO').children].forEach(y=>{const k=+y.dataset.k;if(k===q.c)y.classList.add('ok');else if(k===a)y.classList.add('ko')});$('pE').textContent=(q.cita?q.cita+'. ':'')+q.ex;$('pE').classList.remove('hide');$('pN').classList.remove('hide')};
+   $('pN').onclick=()=>{i++;draw()}};
+  draw();
+ }
+}
+function mapTree(md){
+ const L=md.split('\n').filter(l=>l.trim());let h='',depth=[];
+ const close=n=>{while(depth.length&&depth[depth.length-1]>=n){const d=depth.pop();h+=d>=9?'</ul>':'</details>'}};
+ for(const l of L){const m=l.match(/^(#{1,6}) (.*)/);
+  if(m){const n=m[1].length;close(n);h+=`<details open class="${n===1?'r':''}"><summary>${esc(m[2])}</summary>`;depth.push(n)}
+  else{const t=l.replace(/^\s*[-*] /,'');const ind=9+((l.length-l.trimStart().length)>>1);if(!depth.length||depth[depth.length-1]<9){h+='<ul>';depth.push(9)}h+=`<li>${esc(t)}</li>`}}
+ close(0);return h;
+}
+function stopAudio(){try{tts&&tts.stop()}catch(e){}}
+async function loadBlocks(){
+ const own=conv,bk=conv.g==='bom'?conv.id:'aux';
+ if(!BLS[bk]){try{if(bk==='aux')BLS.aux=await fetch('data/bloques.json').then(r=>r.json());else Object.assign(BLS,await fetch('data/bloques-bom.json').then(r=>r.json()))}catch(e){$('bList').innerHTML='<p class="note">No se han podido cargar.</p>';return}}
+ if(own!==conv)return;
+ const BL=BLS[bk].filter(b=>bk!=='aux'||(conv.g==='sec'?b.nombre.startsWith('Dibujo'):!b.nombre.startsWith('Dibujo')&&(conv.g==='pol'||!b.nombre.startsWith('Policía Local'))));
+ $('bList').innerHTML=BL.map((b,i)=>`<details class="blk"><summary>${esc(b.nombre)}</summary><div class="in">${tts?`<div class="row" style="margin-top:0"><button class="pri" data-bp="${i}">▶ Escuchar el bloque</button><button class="ghost" data-stop>■ Parar</button></div>`:''}${b.mods.map(m=>`<h3 style="margin-top:18px">${esc(m.nombre)}</h3><div class="doc">${m.html}</div>`).join('')}</div></details>`).join('');
+ $('bList').onclick=async e=>{if(e.target.closest('[data-stop]')){stopAudio();return}const p=e.target.closest('[data-bp]');if(!p||!tts)return;const b=BL[+p.dataset.bp];stopAudio();
+  const lines=[{text:'Resumen del bloque: '+b.nombre+'.',voice:VOICE.A,language:'es'}];
+  for(const m of b.mods){lines.push({text:m.nombre+'.',voice:VOICE.B,language:'es'});const d=document.createElement('div');d.innerHTML=m.html;for(const li of d.querySelectorAll('li,p')){const t=li.textContent.trim();if(t)lines.push({text:t.slice(0,2000),voice:VOICE.A,language:'es'})}}
+  p.textContent='Sonando…';try{await tts.speak(lines)}catch(err){}finally{p.textContent='▶ Escuchar el bloque'}};
+}
+
+// ===== Psicotécnico y entrevista =====
+let PS=null,PR=null,psTimer=null;const LSP='opo-psico-v1';let PH={};try{PH=JSON.parse(localStorage.getItem(LSP)||'{}')}catch(e){PH={}}
+const psMatch=c=>Array.isArray(c)?c.includes(conv.id):c===conv.id;
+async function loadPsico(){if(PS)return PS;PS={tests:[],personalidad:[],entrevista:[]};await Promise.all(['psico-pol','psico-bom'].map(async f=>{try{const r=await fetch('data/'+f+'.json');if(!r.ok)return;const d=await r.json();for(const k of ['tests','personalidad','entrevista'])PS[k].push(...(d[k]||[]))}catch(e){}}));return PS}
+function psFor(){if(!PS)return{t:[],p:[],e:[]};return{t:PS.tests.filter(x=>psMatch(x.conv)),p:PS.personalidad.filter(x=>psMatch(x.conv)),e:PS.entrevista.filter(x=>psMatch(x.conv))}}
+function psToggleBtn(){const b=document.querySelector('#views button[data-v="psico"]');if(!b)return;const f=psFor();const has=f.t.length+f.p.length+f.e.length>0;b.classList.toggle('hide',!has);if(!has&&view==='psico')setView('study')}
+const mmss=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+function psStop(){clearInterval(psTimer);psTimer=null}
+async function psHome(){psStop();PR=null;await loadPsico();const f=psFor(),V=$('pView');let h='';
+ if(f.t.length){h+='<h2>Tests de aptitudes</h2>';for(const t of f.t){const tot=t.partes.reduce((s,p)=>s+(p.items||[]).length,0),min=t.partes.reduce((s,p)=>s+(+p.min||0),0);const H=(PH[t.id]||[]).slice(-3).reverse();
+  h+=`<div class="panel" style="margin:14px 0"><h3 style="margin:0 0 6px">${esc(t.titulo)}</h3><p class="note">${esc(t.nota||'')}</p><p class="meta"><span>${tot} preguntas</span><span>${min} minutos</span><span>${t.resta?'cada error resta '+(t.resta>0.33&&t.resta<0.34?'un tercio':t.resta):'los errores no restan'}</span></p><div class="modes" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0"><button class="pri" onclick="psStart('${t.id}')">Simulacro completo</button></div><details><summary>Practicar un bloque suelto</summary><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">${t.partes.filter(p=>(p.items||[]).length).map(p=>`<button onclick="psStart('${t.id}','${p.id}')">${esc(p.nombre)} · ${p.items.length} en ${p.min} min</button>`).join('')}</div></details>${H.length?'<p class="note" style="margin-top:10px">Tus últimos intentos: '+H.map(x=>`${x.fecha}: ${x.ok}/${x.n} aciertos (${x.pct}%)`).join(' · ')+'</p>':''}</div>`}}
+ if(f.p.length){h+='<h2>Cuestionario de personalidad</h2>';f.p.forEach((p,i)=>{h+=`<div class="panel" style="margin:14px 0"><h3 style="margin:0 0 6px">${esc(p.titulo)}</h3><p class="note">${esc(p.nota||'')}</p><p class="meta"><span>${p.items.length} frases</span><span>sin límite de tiempo</span></p><button class="pri" onclick="psPers(${i})">Empezar</button></div>`})}
+ if(f.e.length){h+='<h2>Entrenamiento de entrevista</h2>';f.e.forEach((e,i)=>{h+=`<div class="panel" style="margin:14px 0"><h3 style="margin:0 0 6px">${esc(e.titulo)}</h3><p class="note">${esc(e.nota||'')}</p><p class="meta"><span>${e.preguntas.length} preguntas</span></p><div style="display:flex;flex-wrap:wrap;gap:8px"><button class="pri" onclick="psEntSim(${i})">Simulacro de entrevista (6 preguntas)</button><button onclick="psEntList(${i})">Ver todas por competencia</button></div></div>`})}
+ V.innerHTML=h||'<p class="note">Esta convocatoria no tiene prueba psicotécnica.</p>';window.scrollTo({top:$('vPsico').offsetTop-10})}
+function psStart(tid,only){const t=PS.tests.find(x=>x.id===tid);let parts=t.partes.slice();if(only){const p=parts.find(x=>x.id===only);parts=[p];if(p.de){const s=t.partes.find(x=>x.id===p.de);if(s)parts=[s,p]}}
+ PR={t,parts,pi:0,ii:0,ans:{},used:{},phase:'intro',only:!!only};psIntro()}
+function psIntro(){psStop();const p=PR.parts[PR.pi];const V=$('pView');PR.phase='intro';
+ V.innerHTML=`<div class="panel"><p class="meta"><span>${esc(PR.t.titulo)}</span><span>Parte ${PR.pi+1} de ${PR.parts.length}</span></p><h2 style="margin:6px 0">${esc(p.nombre)}</h2><p>${esc(p.instrucciones||'')}</p>${p.estudio?`<p class="note">Tendrás ${mmss(p.estudio.seg)} para memorizar la lámina. Después no podrás volver a verla.</p>`:`<p class="meta"><span>${(p.items||[]).length} preguntas</span><span>${p.min} minutos</span></p>`}<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="pri" onclick="psGo()">Empezar</button><button onclick="psHome()">Salir</button></div></div>`}
+function psGo(){const p=PR.parts[PR.pi];PR.t0=Date.now();PR.ii=0;PR.ans[p.id]=PR.ans[p.id]||{};const lim=p.estudio?p.estudio.seg:(+p.min||1)*60;PR.tEnd=Date.now()+lim*1000;PR.phase='run';
+ psStop();psTimer=setInterval(()=>{const l=(PR.tEnd-Date.now())/1000;const el=$('pClock');if(el)el.textContent=mmss(l);if(l<=0)psEndPart()},500);p.estudio?psStudy():psItem()}
+function psStudy(){const p=PR.parts[PR.pi];$('pView').innerHTML=`<div class="panel"><p class="meta"><span>${esc(p.nombre)}</span><span>Quedan <b id="pClock">${mmss(p.estudio.seg)}</b></span></p><div class="psfig">${p.estudio.svg}</div><button onclick="psEndPart()">Ya lo he memorizado</button></div>`}
+function psItem(){const p=PR.parts[PR.pi],it=p.items[PR.ii],a=PR.ans[p.id];const n=p.items.length;
+ const opts=it.o.map((o,k)=>`<button class="${a[PR.ii]===k?'sel':''}" onclick="psPick(${k})"><b>${'ABCDE'[k]}</b><span>${typeof o==='object'&&o.svg?'<span class="psfig sm">'+o.svg+'</span>':esc(o)}</span></button>`).join('');
+ const grid=p.items.map((_,k)=>`<button class="psn${k===PR.ii?' cur':''}${a[k]!=null?' done':''}" onclick="psJump(${k})">${k+1}</button>`).join('');
+ $('pView').innerHTML=`<div class="panel"><p class="meta"><span>${esc(p.nombre)}</span><span>Pregunta ${PR.ii+1} de ${n}</span><span>Quedan <b id="pClock">${mmss((PR.tEnd-Date.now())/1000)}</b></span></p><div class="bar"><i style="width:${Math.round(100*Object.keys(a).length/n)}%"></i></div><h3 style="margin:16px 0 10px;white-space:pre-line">${esc(it.e)}</h3>${it.svg?'<div class="psfig">'+it.svg+'</div>':''}<div class="opts">${opts}</div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><button onclick="psJump(${PR.ii-1})" ${PR.ii?'':'disabled'}>Anterior</button><button onclick="psJump(${PR.ii+1})" ${PR.ii<n-1?'':'disabled'}>Siguiente</button><button onclick="psClear()">Dejar en blanco</button><button class="pri" onclick="if(confirmEnd())psEndPart()">Terminar esta parte</button></div><details style="margin-top:12px"><summary>Ir a otra pregunta</summary><div class="psgrid">${grid}</div></details></div>`}
+function confirmEnd(){const p=PR.parts[PR.pi];const left=p.items.length-Object.keys(PR.ans[p.id]).length;if(!left)return true;const b=document.activeElement;if(b&&b.dataset.sure)return true;if(b){b.dataset.sure='1';b.textContent='Te quedan '+left+' sin contestar. Pulsa otra vez para terminar'}return false}
+function psPick(k){const p=PR.parts[PR.pi];PR.ans[p.id][PR.ii]=k;if(PR.ii<p.items.length-1)PR.ii++;psItem()}
+function psClear(){const p=PR.parts[PR.pi];delete PR.ans[p.id][PR.ii];psItem()}
+function psJump(k){const p=PR.parts[PR.pi];if(k<0||k>=p.items.length)return;PR.ii=k;psItem()}
+function psEndPart(){if(!PR||PR.phase!=='run')return;psStop();const p=PR.parts[PR.pi];PR.used[p.id]=Math.min((Date.now()-PR.t0)/1000,p.estudio?p.estudio.seg:(+p.min||1)*60);PR.phase='done';if(PR.pi<PR.parts.length-1){PR.pi++;psIntro()}else psResult()}
+function psResult(){const t=PR.t;let OK=0,N=0,rows='',rev='';const today=new Date().toLocaleDateString('es-ES');
+ for(const p of PR.parts){if(!(p.items||[]).length)continue;const a=PR.ans[p.id]||{};let ok=0,ko=0;p.items.forEach((it,k)=>{if(a[k]==null)return;a[k]===it.c?ok++:ko++});const bl=p.items.length-ok-ko,net=ok-(t.resta||0)*ko;OK+=ok;N+=p.items.length;
+  rows+=`<tr><td>${esc(p.nombre)}</td><td>${ok}</td><td>${ko}</td><td>${bl}</td><td>${t.resta?net.toFixed(2):ok} / ${p.items.length}</td><td>${mmss(PR.used[p.id]||0)} de ${p.min}:00</td></tr>`;
+  rev+=`<details><summary>${esc(p.nombre)}: revisar preguntas</summary>${p.items.map((it,k)=>{const r=a[k],good=r===it.c;return `<div style="border-top:1px solid var(--line);padding:10px 0"><p style="white-space:pre-line"><b>${k+1}.</b> ${esc(it.e)}</p>${it.svg?'<div class="psfig sm">'+it.svg+'</div>':''}<p class="note">Tu respuesta: <b style="color:var(${r==null?'--mute':good?'--ok':'--ko'})">${r==null?'en blanco':'ABCDE'[r]}</b> · Correcta: <b>${'ABCDE'[it.c]}${typeof it.o[it.c]==='string'?' ('+esc(it.o[it.c])+')':''}</b></p>${it.ex?'<p class="note">'+esc(it.ex)+'</p>':''}</div>`}).join('')}</details>`}
+ const pct=N?Math.round(100*OK/N):0;if(!PR.only){(PH[t.id]=PH[t.id]||[]).push({fecha:today,ok:OK,n:N,pct});try{localStorage.setItem(LSP,JSON.stringify(PH))}catch(e){}}
+ const prev=(PH[t.id]||[]).slice(-6,-1);
+ $('pView').innerHTML=`<div class="panel"><h2 style="margin-top:0">Resultado</h2><p class="big" style="font-size:40px;margin:0">${OK} / ${N} aciertos (${pct} %)</p><p class="note">No es un percentil: la nota oficial se calcula con un baremo que no se publica. Compárate contigo mismo: ${prev.length?'antes sacaste '+prev.map(x=>x.pct+' %').join(', ')+'.':'este es tu primer intento.'}</p><div style="overflow-x:auto"><table class="pstab"><tr><th>Parte</th><th>Bien</th><th>Mal</th><th>Blanco</th><th>Nota</th><th>Tiempo</th></tr>${rows}</table></div>${rev}<div style="display:flex;gap:8px;margin-top:14px"><button class="pri" onclick="psHome()">Volver</button></div></div>`}
+// Personalidad
+function psPers(i){const P=psFor().p[i];PR={pers:P,ans:{},i};psPersRender()}
+function psPersRender(){const P=PR.pers,sc=P.escala||['Nada','Poco','Algo','Bastante','Mucho'];const done=Object.keys(PR.ans).length;
+ $('pView').innerHTML=`<div class="panel"><h2 style="margin-top:0">${esc(P.titulo)}</h2><p class="note">Contesta con sinceridad, como eres de verdad y no como crees que deberías ser. No hay respuestas buenas ni malas. ${done}/${P.items.length} contestadas.</p><ol class="pslist">${P.items.map((it,k)=>`<li><p>${esc(it.t)}</p><div class="psscale">${sc.map((s,v)=>`<button class="${PR.ans[k]===v?'sel':''}" onclick="psAns(${k},${v},this)">${esc(s)}</button>`).join('')}</div></li>`).join('')}</ol><div style="display:flex;gap:8px"><button class="pri" onclick="psPersResult()">Ver mi perfil</button><button onclick="psHome()">Salir</button></div></div>`}
+function psPersResult(){const P=PR.pers,sc=(P.escala||[1,2,3,4,5]).length-1;const S={};P.items.forEach((it,k)=>{const v=PR.ans[k];if(v==null)return;const x=it.inv?sc-v:v;(S[it.esc]=S[it.esc]||[]).push(x/sc*100)});
+ const E=P.escalas;const keys=Array.isArray(E)?E.map(e=>e.id):Object.keys(E);const get=k=>Array.isArray(E)?E.find(e=>e.id===k):E[k];
+ const rows=keys.map(k=>{const e=get(k),v=S[k]?Math.round(S[k].reduce((a,b)=>a+b,0)/S[k].length):null;if(v==null)return '';const txt=v>=60?e.alta:v<=40?e.baja:'Puntuación intermedia. '+(e.medio||'');return `<div style="margin:12px 0"><p style="margin:0"><b>${esc(e.nombre)}</b> · ${v} sobre 100</p><div class="bar"><i style="width:${v}%"></i></div><p class="note" style="margin:4px 0 0">${esc(txt||'')}</p></div>`}).join('');
+ $('pView').innerHTML=`<div class="panel"><h2 style="margin-top:0">Tu perfil de práctica</h2><p class="note">Esto no dice apto ni no apto: el cuestionario oficial es otro y se corrige con un baremo que no se publica. Sirve para conocerte, ver si contestas de forma coherente y preparar la entrevista, donde te preguntarán por estos rasgos.</p>${rows}<button class="pri" onclick="psHome()">Volver</button></div>`}
+// Entrevista
+function psEntList(i){const E=psFor().e[i];const by={};E.preguntas.forEach((q,k)=>(by[q.comp]=by[q.comp]||[]).push([q,k]));
+ $('pView').innerHTML=`<div class="panel"><h2 style="margin-top:0">${esc(E.titulo)}</h2><p class="note">Toca una pregunta para entrenarla: contéstala en voz alta o por escrito y luego mira qué buscan.</p>${Object.entries(by).map(([c,l])=>`<h3>${esc(c)}</h3>${l.map(([q,k])=>`<button style="display:block;width:100%;text-align:left;margin:6px 0" onclick="psEntOne(${i},[${k}],0)">${esc(q.p)}</button>`).join('')}`).join('')}<button class="pri" onclick="psHome()">Volver</button></div>`}
+function psEntSim(i){const E=psFor().e[i];const ks=shuffle(E.preguntas.map((_,k)=>k)).slice(0,6);psEntOne(i,ks,0)}
+function psEntOne(i,ks,j){psStop();const E=psFor().e[i],q=E.preguntas[ks[j]];const key='ent-'+conv.id+'-'+ks[j];let saved='';try{saved=localStorage.getItem(key)||''}catch(e){}const t0=Date.now();
+ $('pView').innerHTML=`<div class="panel"><p class="meta"><span>${esc(q.comp)}</span>${ks.length>1?`<span>Pregunta ${j+1} de ${ks.length}</span>`:''}<span>Tiempo: <b id="pClock">0:00</b> (lo ideal, 1:30 a 2:30)</span></p><h2 style="margin:8px 0">${esc(q.p)}</h2>${tts?`<button data-t="${esc(q.p)}" onclick="psSay(this)">▶ Escuchar la pregunta</button>`:''}<p class="note">Responde con un caso real tuyo: situación, tarea, lo que hiciste tú y el resultado. Puedes escribirlo aquí; se guarda en este dispositivo.</p><textarea id="pAns" rows="7" style="width:100%;font:inherit;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)" oninput="try{localStorage.setItem('${key}',this.value)}catch(e){}">${esc(saved)}</textarea>
+ <div class="psstar"><label><input type="checkbox"> Situación concreta (cuándo y dónde)</label><label><input type="checkbox"> Mi tarea o papel</label><label><input type="checkbox"> Lo que hice yo, en primera persona</label><label><input type="checkbox"> Resultado y lo que aprendí</label></div>
+ <details style="margin-top:10px"><summary>Ver qué buscan, cómo responder y repreguntas</summary><p><b>Qué valoran:</b> ${esc(q.busca||'')}</p><p><b>Cómo armar la respuesta:</b> ${esc(q.guion||'')}</p>${(q.rep||[]).length?'<p><b>Te pueden repreguntar:</b></p><ul>'+q.rep.map(r=>'<li>'+esc(r)+'</li>').join('')+'</ul>':''}<p><b>Evita:</b> ${esc(q.evita||'')}</p></details>
+ <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">${j<ks.length-1?`<button class="pri" onclick="psEntOne(${i},[${ks}],${j+1})">Siguiente pregunta</button>`:''}<button onclick="psEntList(${i})">Todas las preguntas</button><button onclick="psHome()">Salir</button></div></div>`;
+ psTimer=setInterval(()=>{const el=$('pClock');if(el)el.textContent=mmss((Date.now()-t0)/1000)},500)}
+
+function psAns(k,v,el){if(!PR)return;PR.ans[k]=v;el.parentNode.querySelectorAll('button').forEach(b=>b.classList.remove('sel'));el.classList.add('sel')}
+function psSay(el){if(tts)tts.speak(el.dataset.t,{language:'es'})}
+window.psHome=psHome;window.loadPsico=loadPsico;
+async function boot(){
+ try{
+  const [a,b,x]=await Promise.all(['preguntas','meta','bomberos'].map(f=>fetch('data/'+f+'.json').then(r=>r.json())));
+  Q=a.concat(x.preguntas);M=b;M.examenes=Object.assign({},b.examenes,x.examenes);Object.assign(M.programas,x.programas);Object.assign(M.pesos,x.pesos);
+ }catch(e){$('hNote').textContent='No se han podido cargar las preguntas. Recarga la página.';return}
+ try{const s=localStorage.getItem('opo-conv');if(s)conv=CONV.find(c=>c.id===s)||conv}catch(e){}
+ renderTabs();renderHome();renderTemas();
+ await loadPsico();psToggleBtn();
+ let v0='study';try{v0=localStorage.getItem('opo-view')||'study'}catch(e){}setView(v0);
+ const cl=window.claude;if(!cl||!cl.use)return;
+ cl.use('tts').then(t=>{tts=t;if(!t){$('bListen').classList.add('hide');return}t.onLine(({id})=>{document.querySelectorAll('.lines p.now').forEach(n=>n.classList.remove('now'));if(id){const n=document.getElementById('ln'+id);if(n){n.classList.add('now');n.scrollIntoView({block:'nearest'})}}});if(view==='study'&&sub==='oir')renderSub();if(view==='blocks')loadBlocks()}).catch(()=>$('bListen').classList.add('hide'));
+ cl.use('sample').then(s=>{sample=s}).catch(()=>{});
+ try{
+  const [d,u]=await Promise.all([cl.use('db'),cl.use('user')]);
+  if(d&&u){uid=await u.id();db=d;
+   const snap=await db.collection('data/users/'+uid+'/r').get();
+   for(const doc of snap.docs){const v=doc.data(),k=doc.id;const loc=hist[k];if(!loc||(v.d||0)>(loc.d||0))hist[k]={...v}}
+   try{localStorage.setItem(LS,JSON.stringify(hist))}catch(e){}
+   renderHome();renderTemas();
+  }
+ }catch(e){}
+}
+renderTabs();boot();
+}
+</script>
+</body>
+</html>

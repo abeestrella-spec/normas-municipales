@@ -1,0 +1,809 @@
+[
+ {
+  "id": "PRL-N001",
+  "enunciado": "¿Qué consideración jurídica tienen las disposiciones de carácter laboral contenidas en la Ley 31/1995 y sus normas reglamentarias?",
+  "opciones": {
+   "a": "Derecho necesario mínimo indisponible.",
+   "b": "Normas de carácter orientativo.",
+   "c": "Derecho dispositivo.",
+   "d": "Derecho supletorio de los convenios."
+  },
+  "correcta": "a",
+  "cita": "art. 2.2 Ley 31/1995",
+  "explicacion": "Pueden ser mejoradas por convenio, pero no empeoradas; por eso no son dispositivas (c), supletorias (d) ni orientativas (b).",
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N002",
+  "enunciado": "La Ley 31/1995 NO será de aplicación, en aquellas actividades cuyas particularidades lo impidan, en el ámbito de:",
+  "opciones": {
+   "a": "Los centros sanitarios públicos.",
+   "b": "Las cooperativas con socios trabajadores.",
+   "c": "Las funciones públicas de policía, seguridad y resguardo aduanero.",
+   "d": "El personal estatutario de los servicios de salud."
+  },
+  "correcta": "c",
+  "cita": "art. 3.2 Ley 31/1995",
+  "explicacion": "El personal sanitario y estatutario está incluido (a, d), y la ley se aplica a las cooperativas (b).",
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N003",
+  "enunciado": "Según el art. 2.1 de la Ley 31/1995, el objeto de la Ley es:",
+  "opciones": {
+   "a": "Crear la Inspección de Trabajo.",
+   "b": "Sancionar a las empresas incumplidoras.",
+   "c": "Regular las prestaciones de la Seguridad Social por accidente de trabajo.",
+   "d": "Promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas y el desarrollo de actividades de prevención."
+  },
+  "correcta": "d",
+  "cita": "art. 2.1 Ley 31/1995",
+  "explicacion": "Las prestaciones son materia de Seguridad Social (c); las sanciones (b) y la Inspección (a) no son su objeto.",
+  "temas": {
+   "sacyl-adm": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N004",
+  "enunciado": "Según la Ley 31/1995, se entiende por «riesgo laboral»:",
+  "opciones": {
+   "a": "El daño efectivamente sufrido por el trabajador.",
+   "b": "La enfermedad profesional reconocida.",
+   "c": "Cualquier accidente in itinere.",
+   "d": "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo."
+  },
+  "correcta": "d",
+  "cita": "art. 4.2 Ley 31/1995",
+  "explicacion": "El daño sufrido es el «daño derivado del trabajo» (a); las otras opciones no son definiciones de la ley.",
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N005",
+  "enunciado": "Según la Ley 31/1995, se entiende por riesgo laboral grave e inminente:",
+  "opciones": {
+   "a": "Cualquier riesgo que haya causado un accidente.",
+   "b": "El que declare la autoridad laboral.",
+   "c": "El que afecte a más de diez trabajadores.",
+   "d": "Aquel que resulte probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud."
+  },
+  "correcta": "d",
+  "cita": "art. 4.4 Ley 31/1995",
+  "explicacion": "La definición combina probabilidad racional, inmediatez y gravedad; no depende del número de afectados (c) ni de una declaración (b).",
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N006",
+  "enunciado": "Según el art. 4 de la Ley 31/1995, se entenderá como «equipo de trabajo»:",
+  "opciones": {
+   "a": "Los locales de trabajo.",
+   "b": "El conjunto de trabajadores de una misma unidad.",
+   "c": "Cualquier equipo destinado a ser llevado o sujetado por el trabajador.",
+   "d": "Cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo."
+  },
+  "correcta": "d",
+  "cita": "art. 4.6 Ley 31/1995",
+  "explicacion": "La opción (c) define el equipo de protección individual (art. 4.8).",
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N007",
+  "enunciado": "Según el art. 4.1 de la Ley 31/1995, el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo se denomina:",
+  "opciones": {
+   "a": "Vigilancia de la salud.",
+   "b": "Prevención.",
+   "c": "Protección.",
+   "d": "Evaluación de riesgos."
+  },
+  "correcta": "b",
+  "cita": "art. 4.1 Ley 31/1995",
+  "explicacion": "Es la definición literal de prevención.",
+  "temas": {
+   "sacyl-adm": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N008",
+  "enunciado": "Según la Ley 31/1995, se consideran daños derivados del trabajo:",
+  "opciones": {
+   "a": "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.",
+   "b": "Solo los accidentes con baja.",
+   "c": "Los daños materiales en los equipos.",
+   "d": "Solo las enfermedades profesionales del cuadro oficial."
+  },
+  "correcta": "a",
+  "cita": "art. 4.3 Ley 31/1995",
+  "explicacion": "La definición es amplia: no se limita a accidentes con baja (b) ni al cuadro de enfermedades profesionales (d).",
+  "temas": {
+   "sacyl-adm": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N009",
+  "enunciado": "Corresponde la función de vigilancia y control de la normativa sobre prevención de riesgos laborales a:",
+  "opciones": {
+   "a": "El Instituto Nacional de Seguridad y Salud en el Trabajo.",
+   "b": "La Inspección de Trabajo y Seguridad Social.",
+   "c": "Los Delegados de Prevención.",
+   "d": "Las mutuas colaboradoras."
+  },
+  "correcta": "b",
+  "cita": "art. 9 Ley 31/1995",
+  "explicacion": "El INSST es órgano científico técnico (a); los Delegados vigilan dentro de su empresa (c).",
+  "temas": {
+   "sacyl-aux": 7,
+   "jcyl-aux": 28
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N010",
+  "enunciado": "Si la Inspección de Trabajo comprueba que la inobservancia de la normativa de prevención implica un riesgo grave e inminente, podrá:",
+  "opciones": {
+   "a": "Cerrar definitivamente la empresa.",
+   "b": "Detener al empresario.",
+   "c": "Ordenar la paralización inmediata de los trabajos.",
+   "d": "Solo levantar acta de advertencia."
+  },
+  "correcta": "c",
+  "cita": "art. 44 Ley 31/1995",
+  "explicacion": "La ley prevé la paralización inmediata, impugnable ante la autoridad laboral.",
+  "temas": {
+   "sacyl-aux": 7,
+   "jcyl-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N011",
+  "enunciado": "Entre los principios de la acción preventiva del art. 15 de la Ley 31/1995, NO figura:",
+  "opciones": {
+   "a": "Evitar los riesgos.",
+   "b": "Adoptar medidas que antepongan la protección individual a la colectiva.",
+   "c": "Evaluar los riesgos que no se puedan evitar.",
+   "d": "Combatir los riesgos en su origen."
+  },
+  "correcta": "b",
+  "cita": "art. 15.1 Ley 31/1995",
+  "explicacion": "La ley dice lo contrario: anteponer la protección colectiva a la individual.",
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N012",
+  "enunciado": "Respecto de la vigilancia periódica del estado de salud de los trabajadores, señale la respuesta INCORRECTA:",
+  "opciones": {
+   "a": "Respeta la intimidad, la dignidad y la confidencialidad.",
+   "b": "Se realiza en función de los riesgos inherentes al trabajo.",
+   "c": "Sus resultados no pueden usarse con fines discriminatorios.",
+   "d": "Únicamente podrá llevarse a cabo cuando el trabajador preste su consentimiento, sin excepción alguna."
+  },
+  "correcta": "d",
+  "cita": "art. 22.1 Ley 31/1995",
+  "explicacion": "Hay excepciones al consentimiento (reconocimientos imprescindibles, peligro para otros, exigencia legal).",
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N013",
+  "enunciado": "Según el art. 17 de la Ley 31/1995, los equipos de protección individual deberán utilizarse cuando:",
+  "opciones": {
+   "a": "Lo decida el Comité de Seguridad y Salud.",
+   "b": "El trabajador lo prefiera.",
+   "c": "Siempre, en cualquier puesto.",
+   "d": "Los riesgos no se puedan evitar o limitar suficientemente por medios técnicos de protección colectiva o medidas de organización del trabajo."
+  },
+  "correcta": "d",
+  "cita": "art. 17.2 Ley 31/1995",
+  "explicacion": "El EPI es subsidiario de la protección colectiva y organizativa.",
+  "temas": {
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N014",
+  "enunciado": "La formación en materia preventiva, según el art. 19 de la Ley 31/1995:",
+  "opciones": {
+   "a": "Solo se da al contratar.",
+   "b": "Debe impartirse, siempre que sea posible, dentro de la jornada, y su coste no recae en ningún caso sobre los trabajadores.",
+   "c": "Se imparte fuera de la jornada y a cargo del trabajador.",
+   "d": "Es voluntaria para el empresario."
+  },
+  "correcta": "b",
+  "cita": "art. 19 Ley 31/1995",
+  "explicacion": "Se da al contratar y cuando cambian funciones o tecnologías (d es incompleta).",
+  "temas": {
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N015",
+  "enunciado": "Ante un riesgo grave e inminente para su vida o su salud, el trabajador tiene derecho a:",
+  "opciones": {
+   "a": "Solicitar un traslado definitivo.",
+   "b": "Esperar instrucciones escritas del empresario.",
+   "c": "Interrumpir su actividad y abandonar el lugar de trabajo.",
+   "d": "Solo comunicarlo a la Inspección."
+  },
+  "correcta": "c",
+  "cita": "art. 21.2 Ley 31/1995",
+  "explicacion": "La ley reconoce el derecho a interrumpir y abandonar, sin perjuicio salvo mala fe o negligencia grave.",
+  "temas": {
+   "sacyl-aux": 7,
+   "jcyl-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N016",
+  "enunciado": "Respecto a la información médica de la vigilancia de la salud, el empresario:",
+  "opciones": {
+   "a": "Accede a todos los datos médicos.",
+   "b": "Solo es informado de las conclusiones sobre la aptitud del trabajador, salvo consentimiento expreso de este.",
+   "c": "Puede usarla para decidir despidos.",
+   "d": "No recibe ninguna información."
+  },
+  "correcta": "b",
+  "cita": "art. 22.4 Ley 31/1995",
+  "explicacion": "No accede a los datos médicos sin consentimiento expreso (a), pero sí a las conclusiones (d).",
+  "temas": {
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N017",
+  "enunciado": "Según el art. 29 de la Ley 31/1995, corresponde a cada trabajador:",
+  "opciones": {
+   "a": "Elaborar el plan de prevención.",
+   "b": "Nombrar a los Delegados de Prevención.",
+   "c": "Financiar sus equipos de protección.",
+   "d": "Velar por su propia seguridad y salud y por la de las personas a las que pueda afectar su actividad."
+  },
+  "correcta": "d",
+  "cita": "art. 29.1 Ley 31/1995",
+  "explicacion": "El plan es del empresario (a); el coste nunca recae en el trabajador (c).",
+  "temas": {
+   "sacyl-aux": 7,
+   "jcyl-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N018",
+  "enunciado": "El incumplimiento por el personal estatutario de sus obligaciones en materia de prevención tendrá la consideración de:",
+  "opciones": {
+   "a": "Infracción administrativa de la empresa.",
+   "b": "Infracción penal en todo caso.",
+   "c": "Mera recomendación sin consecuencias.",
+   "d": "Falta a efectos disciplinarios."
+  },
+  "correcta": "d",
+  "cita": "art. 29.3 Ley 31/1995",
+  "explicacion": "La ley lo califica como incumplimiento laboral o falta disciplinaria.",
+  "temas": {
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N019",
+  "enunciado": "¿En qué capítulo de la Ley 31/1995 se desarrollan los servicios de prevención?",
+  "opciones": {
+   "a": "Capítulo VII.",
+   "b": "Capítulo IV.",
+   "c": "Capítulo V.",
+   "d": "Capítulo III."
+  },
+  "correcta": "b",
+  "cita": "Ley 31/1995, capítulo IV",
+  "explicacion": "El III es derechos y obligaciones (d); el V, consulta y participación (c); el VII, responsabilidades (a).",
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N020",
+  "enunciado": "Según el art. 31 de la Ley 31/1995, se entiende como servicio de prevención:",
+  "opciones": {
+   "a": "El conjunto de medios humanos y materiales necesarios para realizar las actividades preventivas.",
+   "b": "La mutua de accidentes.",
+   "c": "El departamento de recursos humanos.",
+   "d": "El órgano paritario de consulta."
+  },
+  "correcta": "a",
+  "cita": "art. 31.2 Ley 31/1995",
+  "explicacion": "El órgano paritario es el Comité de Seguridad y Salud (d).",
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N021",
+  "enunciado": "Conforme al art. 35.2 de la Ley 31/1995, en las empresas de treinta y uno a cuarenta y nueve trabajadores:",
+  "opciones": {
+   "a": "No habrá Delegado de Prevención.",
+   "b": "Habrá dos Delegados de Prevención.",
+   "c": "Habrá un Delegado de Prevención que será elegido por y entre los Delegados de Personal.",
+   "d": "El Delegado de Prevención lo designa el empresario."
+  },
+  "correcta": "c",
+  "cita": "art. 35.2 Ley 31/1995",
+  "explicacion": "Dos delegados corresponden de 50 a 100 trabajadores (b); el empresario no los designa (d).",
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N022",
+  "enunciado": "¿Cuál es el órgano paritario y colegiado de participación destinado a la consulta regular y periódica de las actuaciones de la empresa en materia de prevención?",
+  "opciones": {
+   "a": "El Comité de Empresa.",
+   "b": "La Junta de Personal.",
+   "c": "El Servicio de Prevención.",
+   "d": "El Comité de Seguridad y Salud."
+  },
+  "correcta": "d",
+  "cita": "art. 38.1 Ley 31/1995",
+  "explicacion": "El Servicio de Prevención es un órgano técnico (c); los otros son órganos generales de representación.",
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N023",
+  "enunciado": "Según la Ley 31/1995, ¿cuántos Delegados de Prevención corresponden a una empresa de 51 trabajadores?",
+  "opciones": {
+   "a": "Uno.",
+   "b": "Tres.",
+   "c": "Cuatro.",
+   "d": "Dos."
+  },
+  "correcta": "d",
+  "cita": "art. 35.2 Ley 31/1995",
+  "explicacion": "El tramo de 50 a 100 trabajadores tiene dos Delegados.",
+  "temas": {
+   "sacyl-adm": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N024",
+  "enunciado": "El Comité de Seguridad y Salud se constituirá en las empresas o centros que cuenten con:",
+  "opciones": {
+   "a": "Cien o más trabajadores.",
+   "b": "Treinta o más trabajadores.",
+   "c": "Cincuenta o más trabajadores.",
+   "d": "Seis o más trabajadores."
+  },
+  "correcta": "c",
+  "cita": "art. 38.2 Ley 31/1995",
+  "explicacion": "Seis es el umbral de la participación a través de representantes (d).",
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N025",
+  "enunciado": "De acuerdo con el procedimiento para la valoración del puesto de trabajo por causa de salud (Orden SAN/1037/2014), este se iniciará de oficio por:",
+  "opciones": {
+   "a": "La Gerencia en la que preste servicios el trabajador.",
+   "b": "El médico de familia del trabajador.",
+   "c": "La Inspección de Trabajo.",
+   "d": "El Comité de Seguridad y Salud."
+  },
+  "correcta": "a",
+  "cita": "Orden SAN/1037/2014 (según exámenes Sacyl 2023 y 2026; texto no verificado)",
+  "explicacion": "El tribunal ha dado como correcta la Gerencia. Las demás opciones no inician este procedimiento.",
+  "temas": {
+   "sacyl-aux": 7
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N026",
+  "enunciado": "El órgano responsable de revisar y actualizar el procedimiento de protección de las trabajadoras durante el embarazo y la lactancia en la Gerencia Regional de Salud es:",
+  "opciones": {
+   "a": "El Comité de Seguridad y Salud de cada Área.",
+   "b": "El Servicio de Seguridad y Salud en el Trabajo.",
+   "c": "La Inspección Médica.",
+   "d": "La Dirección General de Salud Pública."
+  },
+  "correcta": "b",
+  "cita": "Exámenes Sacyl Auxiliar 2023 y 2026; art. 67 Orden SAN/1204/2026",
+  "explicacion": "Es el servicio central competente en prevención de la DG de Personal y Desarrollo Profesional.",
+  "temas": {
+   "sacyl-aux": 7
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N027",
+  "enunciado": "Según el procedimiento de prevención y gestión de las agresiones externas de la Gerencia Regional de Salud, solo se pedirá la incoación de expediente sancionador al agresor cuando, entre otras condiciones:",
+  "opciones": {
+   "a": "El trabajador no quiera intervenir.",
+   "b": "El agresor sea menor de edad.",
+   "c": "El agresor esté identificado y el trabajador preste su consentimiento.",
+   "d": "La agresión sea susceptible de denuncia penal."
+  },
+  "correcta": "c",
+  "cita": "Examen Sacyl Auxiliar 2026 (procedimiento no verificado en texto)",
+  "explicacion": "Se exige que no haya vía penal (d), que el agresor no sea menor ni inimputable (b) y que el trabajador consienta (a).",
+  "temas": {
+   "sacyl-aux": 7
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N028",
+  "enunciado": "La base legal de la condición de autoridad pública de los profesionales de los centros sanitarios de Castilla y León está en:",
+  "opciones": {
+   "a": "El art. 29 de la Ley 31/1995.",
+   "b": "El art. 17 de la Ley 41/2002.",
+   "c": "El art. 34.3 de la Ley 8/2010.",
+   "d": "El art. 5 del RD 488/1997."
+  },
+  "correcta": "c",
+  "cita": "art. 34.3 Ley 8/2010",
+  "explicacion": "Las demás normas no regulan esa condición.",
+  "temas": {
+   "sacyl-aux": 7
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N029",
+  "enunciado": "Según el RD 486/1997, la temperatura de los locales donde se realicen trabajos sedentarios propios de oficinas estará comprendida entre:",
+  "opciones": {
+   "a": "15 y 22 ºC.",
+   "b": "20 y 30 ºC.",
+   "c": "17 y 27 ºC.",
+   "d": "14 y 25 ºC."
+  },
+  "correcta": "c",
+  "cita": "RD 486/1997, anexo III",
+  "explicacion": "Es el intervalo legal para trabajos sedentarios.",
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N030",
+  "enunciado": "El nivel mínimo de iluminación para zonas donde se ejecuten tareas con exigencias visuales altas es:",
+  "opciones": {
+   "a": "500 lux.",
+   "b": "200 lux.",
+   "c": "1.000 lux.",
+   "d": "100 lux."
+  },
+  "correcta": "a",
+  "cita": "RD 486/1997, anexo IV",
+  "explicacion": "100 lux es para exigencias bajas (d), 200 para moderadas (b) y 1.000 para muy altas (c).",
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N031",
+  "enunciado": "A efectos del RD 488/1997, se considera «trabajador» al que:",
+  "opciones": {
+   "a": "Habitualmente y durante una parte relevante de su trabajo normal utiliza un equipo con pantalla de visualización.",
+   "b": "Usa la pantalla al menos una vez al mes.",
+   "c": "Usa un ordenador portátil ocasionalmente fuera del puesto.",
+   "d": "Trabaja con calculadoras o cajas registradoras."
+  },
+  "correcta": "a",
+  "cita": "art. 2.c RD 488/1997",
+  "explicacion": "Calculadoras, cajas registradoras y portátiles de uso no continuado están excluidos (c, d).",
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N032",
+  "enunciado": "Según el RD 488/1997, el empresario deberá evaluar los riesgos de los puestos con pantallas teniendo en cuenta, en particular, los posibles riesgos para:",
+  "opciones": {
+   "a": "La vista, los problemas físicos y la carga mental.",
+   "b": "Solo la vista.",
+   "c": "El ruido exclusivamente.",
+   "d": "Solo la espalda."
+  },
+  "correcta": "a",
+  "cita": "art. 3.1 RD 488/1997",
+  "explicacion": "El decreto cita las tres familias de riesgo.",
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "probable": true
+ },
+ {
+  "id": "PRL-N033",
+  "enunciado": "Respecto de las pausas en el trabajo con pantallas, el RD 488/1997:",
+  "opciones": {
+   "a": "Fija una pausa de treinta minutos cada dos horas.",
+   "b": "Fija diez minutos de pausa cada hora.",
+   "c": "Obliga a reducir el trabajo continuado con pausas o alternancia de tareas, sin fijar minutos concretos.",
+   "d": "Prohíbe las pausas dentro de la jornada."
+  },
+  "correcta": "c",
+  "cita": "art. 3.4 RD 488/1997",
+  "explicacion": "La concreción se deja a la evaluación y a la negociación colectiva.",
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N034",
+  "enunciado": "Según el anexo del RD 488/1997, el reposapiés:",
+  "opciones": {
+   "a": "Está prohibido.",
+   "b": "Solo se exige a mayores de 50 años.",
+   "c": "Es obligatorio en todos los puestos.",
+   "d": "Se pondrá a disposición de quienes lo deseen."
+  },
+  "correcta": "d",
+  "cita": "RD 488/1997, anexo",
+  "explicacion": "El anexo lo prevé a petición del trabajador.",
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N035",
+  "enunciado": "La humedad relativa en los locales de trabajo, según el RD 486/1997, estará comprendida, con carácter general, entre:",
+  "opciones": {
+   "a": "El 50 y el 90 %.",
+   "b": "El 30 y el 70 %.",
+   "c": "El 20 y el 50 %.",
+   "d": "El 10 y el 40 %."
+  },
+  "correcta": "b",
+  "cita": "RD 486/1997, anexo III",
+  "explicacion": "Con riesgo de electricidad estática, el límite inferior es el 50 %.",
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N036",
+  "enunciado": "Según el artículo 4.7 de la Ley 31/1995, se entiende por «condición de trabajo»:",
+  "opciones": {
+   "a": "Cualquier característica del mismo que pueda tener una influencia significativa en la generación de riesgos para la seguridad y la salud",
+   "b": "Cualquier enfermedad sufrida con ocasión del trabajo",
+   "c": "El conjunto de medidas para evitar los riesgos",
+   "d": "El conjunto de retribuciones y horario pactados en el convenio"
+  },
+  "correcta": "a",
+  "cita": "art. 4.7 LPRL",
+  "explicacion": "Las demás opciones confunden con retribución, daño o prevención.",
+  "temas": {
+   "pl-ayto": 21
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N037",
+  "enunciado": "Está expresamente incluido en las condiciones de trabajo:",
+  "opciones": {
+   "a": "La organización y ordenación del trabajo, en cuanto influya en la magnitud de los riesgos",
+   "b": "El lugar de residencia del trabajador",
+   "c": "El importe del complemento específico",
+   "d": "La antigüedad del trabajador"
+  },
+  "correcta": "a",
+  "cita": "art. 4.7.d LPRL",
+  "explicacion": "La letra d) cita organización y ordenación.",
+  "temas": {
+   "pl-ayto": 21
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N038",
+  "enunciado": "La definición de salud de la OMS comprende:",
+  "opciones": {
+   "a": "El bienestar físico que permite trabajar",
+   "b": "La ausencia de enfermedad y de lesión",
+   "c": "Un estado de completo bienestar físico, mental y social, y no solo la ausencia de enfermedades",
+   "d": "La aptitud médica para el puesto"
+  },
+  "correcta": "c",
+  "cita": "Constitución de la OMS (no verificado)",
+  "explicacion": "Incluye las tres dimensiones.",
+  "temas": {
+   "pl-ayto": 21
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N039",
+  "enunciado": "Para calificar la gravedad de un riesgo laboral se valorarán conjuntamente:",
+  "opciones": {
+   "a": "La frecuencia de las inspecciones y el tipo de contrato",
+   "b": "La duración de la jornada y la edad",
+   "c": "La probabilidad de que se produzca el daño y su severidad",
+   "d": "El coste de la prevención y el número de afectados"
+  },
+  "correcta": "c",
+  "cita": "art. 4.2 LPRL",
+  "explicacion": "Probabilidad y severidad.",
+  "temas": {
+   "pl-ayto": 21
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N040",
+  "enunciado": "Se consideran daños derivados del trabajo:",
+  "opciones": {
+   "a": "Las posibilidades de sufrir un daño",
+   "b": "Solo las enfermedades profesionales del cuadro",
+   "c": "Solo las lesiones producidas en el centro de trabajo",
+   "d": "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo"
+  },
+  "correcta": "d",
+  "cita": "art. 4.3 LPRL",
+  "explicacion": "La posibilidad es «riesgo», no daño.",
+  "temas": {
+   "pl-ayto": 21
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N041",
+  "enunciado": "¿Qué artículo de la Constitución encomienda a los poderes públicos velar por la seguridad e higiene en el trabajo?",
+  "opciones": {
+   "a": "El artículo 28.2",
+   "b": "El artículo 40.2",
+   "c": "El artículo 43.3",
+   "d": "El artículo 35.1"
+  },
+  "correcta": "b",
+  "cita": "art. 40.2 CE",
+  "explicacion": "35 es el derecho al trabajo; 43, la salud.",
+  "temas": {
+   "pl-ayto": 21
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N042",
+  "enunciado": "Se entiende por «prevención», según la Ley 31/1995:",
+  "opciones": {
+   "a": "El conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad para evitar o disminuir los riesgos derivados del trabajo",
+   "b": "La reparación de los daños una vez producidos",
+   "c": "La vigilancia médica anual",
+   "d": "La posibilidad de sufrir un daño"
+  },
+  "correcta": "a",
+  "cita": "art. 4.1 LPRL",
+  "explicacion": "Literal.",
+  "temas": {
+   "pl-ayto": 21
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N043",
+  "enunciado": "Respecto de las funciones públicas de Policía, la Ley 31/1995:",
+  "opciones": {
+   "a": "Solo se aplica a la Policía Local, no a la estatal",
+   "b": "No se aplica nunca a ningún policía",
+   "c": "Se aplica íntegramente sin excepciones",
+   "d": "No se aplica en aquellas actividades cuyas particularidades lo impidan, pero inspira su normativa específica"
+  },
+  "correcta": "d",
+  "cita": "art. 3.2 LPRL",
+  "explicacion": "La exclusión es por actividades.",
+  "temas": {
+   "pl-ayto": 21
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N044",
+  "enunciado": "El «equipo de protección individual» es:",
+  "opciones": {
+   "a": "Cualquier máquina o instrumento usado en el trabajo",
+   "b": "El equipo destinado a ser llevado o sujetado por el trabajador para protegerle de riesgos, y sus complementos",
+   "c": "El uniforme reglamentario en todo caso",
+   "d": "Los sistemas de protección colectiva"
+  },
+  "correcta": "b",
+  "cita": "art. 4.8 LPRL",
+  "explicacion": "La máquina es «equipo de trabajo».",
+  "temas": {
+   "pl-ayto": 21
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N045",
+  "enunciado": "La protección eficaz frente a los riesgos laborales es, respecto de las Administraciones públicas y su personal:",
+  "opciones": {
+   "a": "Un deber exclusivo del trabajador",
+   "b": "Un derecho solo del personal laboral",
+   "c": "Un derecho del trabajador y un deber de la Administración",
+   "d": "Una mera recomendación"
+  },
+  "correcta": "c",
+  "cita": "art. 14.1 LPRL",
+  "explicacion": "Deber también de las Administraciones.",
+  "temas": {
+   "pl-ayto": 21
+  },
+  "probable": false
+ },
+ {
+  "id": "PRL-N046",
+  "enunciado": "Entre los riesgos de un agente en patrulla, el trabajo a turnos y las intervenciones traumáticas se suelen clasificar como:",
+  "opciones": {
+   "a": "De seguridad",
+   "b": "Psicosociales",
+   "c": "Higiénicos",
+   "d": "Biológicos"
+  },
+  "correcta": "b",
+  "cita": "Doctrina preventiva (no verificado)",
+  "explicacion": "Clasificación habitual de la disciplina.",
+  "temas": {
+   "pl-ayto": 21
+  },
+  "probable": false
+ }
+]

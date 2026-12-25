@@ -1,0 +1,665 @@
+[
+ {
+  "id": "DC11-N001",
+  "enunciado": "En la síntesis aditiva, la suma de luz roja y verde produce:",
+  "opciones": {
+   "a": "amarillo",
+   "b": "marrón",
+   "c": "cian",
+   "d": "blanco"
+  },
+  "correcta": "a",
+  "cita": "Tema 11, apdo. 1.6",
+  "explicacion": "Rojo + verde = amarillo. El cian es verde + azul; el blanco requiere los tres primarios; el marrón es propio de mezclas de pigmentos.",
+  "temas": {
+   "sec-dibujo": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "DC11-N002",
+  "enunciado": "Los primarios de la síntesis sustractiva (impresión) son:",
+  "opciones": {
+   "a": "rojo, verde y azul",
+   "b": "cian, magenta y amarillo",
+   "c": "rojo, amarillo y azul",
+   "d": "blanco, negro y gris"
+  },
+  "correcta": "b",
+  "cita": "Tema 11, apdo. 1.7",
+  "explicacion": "RGB son los primarios luz; rojo, amarillo y azul es la convención tradicional del pintor; blanco, negro y gris son acromáticos.",
+  "temas": {
+   "sec-dibujo": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "DC11-N003",
+  "enunciado": "La teoría de los procesos oponentes de la visión del color se debe a:",
+  "opciones": {
+   "a": "Ewald Hering",
+   "b": "Albert Munsell",
+   "c": "Isaac Newton",
+   "d": "Thomas Young"
+  },
+  "correcta": "a",
+  "cita": "Tema 11, apdo. 1.4",
+  "explicacion": "Young formuló la tricromática; Newton descompuso la luz; Munsell creó un sistema de ordenación.",
+  "temas": {
+   "sec-dibujo": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "DC11-N004",
+  "enunciado": "El cielo se ve azul porque:",
+  "opciones": {
+   "a": "los conos L son más sensibles al azul",
+   "b": "el ozono es de color azul",
+   "c": "las partículas del aire dispersan más las ondas cortas",
+   "d": "el aire refleja el color del mar"
+  },
+  "correcta": "c",
+  "cita": "Tema 11, apdo. 1.3",
+  "explicacion": "Es la difusión de Rayleigh. Las demás explicaciones son falsas.",
+  "temas": {
+   "sec-dibujo": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "DC11-N005",
+  "enunciado": "Dos tejidos que parecen iguales en la tienda y distintos a la luz del día presentan:",
+  "opciones": {
+   "a": "contraste simultáneo",
+   "b": "constancia del color",
+   "c": "metamerismo",
+   "d": "mezcla óptica"
+  },
+  "correcta": "c",
+  "cita": "Tema 11, apdo. 1.3",
+  "explicacion": "Reflejan espectros distintos que coinciden solo con una iluminación.",
+  "temas": {
+   "sec-dibujo": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "DC11-N006",
+  "enunciado": "La dimensión del color que indica su grado de pureza respecto al gris es:",
+  "opciones": {
+   "a": "la temperatura",
+   "b": "el valor",
+   "c": "el tono",
+   "d": "la saturación"
+  },
+  "correcta": "d",
+  "cita": "Tema 11, apdo. 1.5",
+  "explicacion": "El valor es la claridad; el tono, el matiz; la temperatura, la sensación cálida o fría.",
+  "temas": {
+   "sec-dibujo": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "DC11-N007",
+  "enunciado": "El sistema de ordenación del color que usa tono, valor y croma con escalas perceptivamente equidistantes es el de:",
+  "opciones": {
+   "a": "Ostwald",
+   "b": "Munsell",
+   "c": "Pantone",
+   "d": "CMYK"
+  },
+  "correcta": "b",
+  "cita": "Tema 11, apdo. 1.9",
+  "explicacion": "Ostwald usa mezclas de color pleno, blanco y negro; Pantone es una carta comercial; CMYK es un modelo de impresión.",
+  "temas": {
+   "sec-dibujo": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "DC11-N008",
+  "enunciado": "La mezcla de colores por yuxtaposición de pequeños puntos que el ojo funde a distancia se llama:",
+  "opciones": {
+   "a": "sustractiva",
+   "b": "quebrada",
+   "c": "aditiva por proyección",
+   "d": "óptica o partitiva"
+  },
+  "correcta": "d",
+  "cita": "Tema 11, apdo. 1.8",
+  "explicacion": "Es la del puntillismo de Seurat y las tramas de imprenta.",
+  "temas": {
+   "sec-dibujo": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "DC11-N009",
+  "enunciado": "El aglutinante tradicional del temple es:",
+  "opciones": {
+   "a": "el aceite de linaza",
+   "b": "la goma arábiga",
+   "c": "la cal",
+   "d": "la yema de huevo"
+  },
+  "correcta": "d",
+  "cita": "Tema 11, apdo. 1.7",
+  "explicacion": "El aceite es del óleo; la goma arábiga, de la acuarela; la cal, del fresco.",
+  "temas": {
+   "sec-dibujo": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "DC11-N010",
+  "enunciado": "El primer pigmento sintético moderno, obtenido en Berlín a principios del siglo XVIII, es:",
+  "opciones": {
+   "a": "el International Klein Blue",
+   "b": "el azul de Prusia",
+   "c": "el azul egipcio",
+   "d": "el ultramar artificial"
+  },
+  "correcta": "b",
+  "cita": "Tema 11, apdo. 1.7",
+  "explicacion": "El ultramar artificial es de 1826; el azul egipcio es antiguo; el IKB, de 1960.",
+  "temas": {
+   "sec-dibujo": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "DC12-N001",
+  "enunciado": "En el contraste simultáneo, un gris rodeado de rojo tiende a parecer:",
+  "opciones": {
+   "a": "verdoso",
+   "b": "más saturado",
+   "c": "rojizo",
+   "d": "amarillento"
+  },
+  "correcta": "a",
+  "cita": "Tema 12, apdo. 2.4",
+  "explicacion": "El color vecino tiñe al gris con su complementario (verde).",
+  "temas": {
+   "sec-dibujo": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "DC12-N002",
+  "enunciado": "La obra La interacción del color (1963), que demuestra que un color puede parecer dos, es de:",
+  "opciones": {
+   "a": "Eva Heller",
+   "b": "Josef Albers",
+   "c": "Michel-Eugène Chevreul",
+   "d": "Johannes Itten"
+  },
+  "correcta": "b",
+  "cita": "Tema 12, apdo. 2.4",
+  "explicacion": "Itten escribió El arte del color; Chevreul, la ley del contraste simultáneo; Heller, Psicología del color.",
+  "temas": {
+   "sec-dibujo": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "DC12-N003",
+  "enunciado": "El contraste de Itten que equilibra los colores según la superficie que ocupan es el de:",
+  "opciones": {
+   "a": "complementarios",
+   "b": "cantidad",
+   "c": "calidad",
+   "d": "claro-oscuro"
+  },
+  "correcta": "b",
+  "cita": "Tema 12, apdo. 2.3",
+  "explicacion": "El de calidad se refiere a la saturación.",
+  "temas": {
+   "sec-dibujo": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "DC12-N004",
+  "enunciado": "Según el RD 485/1997, el color de seguridad de la señal de obligación es:",
+  "opciones": {
+   "a": "rojo",
+   "b": "verde",
+   "c": "amarillo",
+   "d": "azul"
+  },
+  "correcta": "d",
+  "cita": "Tema 12, apdo. 2.5",
+  "explicacion": "Rojo: prohibición; amarillo: advertencia; verde: salvamento o auxilio.",
+  "temas": {
+   "sec-dibujo": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "DC12-N005",
+  "enunciado": "En heráldica, el sinople es el:",
+  "opciones": {
+   "a": "rojo",
+   "b": "verde",
+   "c": "azul",
+   "d": "negro"
+  },
+  "correcta": "b",
+  "cita": "Tema 12, apdo. 2.5",
+  "explicacion": "Gules es rojo; azur, azul; sable, negro.",
+  "temas": {
+   "sec-dibujo": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "DC12-N006",
+  "enunciado": "El efecto por el cual un color entretejido con líneas finas de otro se aproxima a él es el de:",
+  "opciones": {
+   "a": "constancia del color",
+   "b": "asimilación o de Bezold",
+   "c": "contraste simultáneo",
+   "d": "contraste sucesivo"
+  },
+  "correcta": "b",
+  "cita": "Tema 12, apdo. 2.4",
+  "explicacion": "El contraste simultáneo hace lo contrario (alejarlo).",
+  "temas": {
+   "sec-dibujo": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "DC12-N007",
+  "enunciado": "La 'querella del colorido' de la Academia francesa enfrentó a:",
+  "opciones": {
+   "a": "florentinos y venecianos",
+   "b": "impresionistas y académicos",
+   "c": "rubenistas y poussinistas",
+   "d": "fauves y cubistas"
+  },
+  "correcta": "c",
+  "cita": "Tema 12, apdo. 2.7",
+  "explicacion": "El debate florentinos-venecianos (disegno/colorito) es del Renacimiento.",
+  "temas": {
+   "sec-dibujo": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "DC12-N008",
+  "enunciado": "El movimiento que debutó en el Salón de Otoño de 1905 liberando el color de la descripción fue el:",
+  "opciones": {
+   "a": "orfismo",
+   "b": "suprematismo",
+   "c": "expresionismo de Die Brücke",
+   "d": "fauvismo"
+  },
+  "correcta": "d",
+  "cita": "Tema 12, apdo. 2.7",
+  "explicacion": "Die Brücke se fundó en Dresde en 1905, pero el Salón de Otoño de París fue el de los fauves.",
+  "temas": {
+   "sec-dibujo": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "DC12-N009",
+  "enunciado": "Según Goethe, pertenece al lado 'positivo' del color:",
+  "opciones": {
+   "a": "el violeta",
+   "b": "el amarillo",
+   "c": "el azul",
+   "d": "el rojo azulado"
+  },
+  "correcta": "b",
+  "cita": "Tema 12, apdo. 2.6",
+  "explicacion": "Azul y rojo azulado pertenecen al lado negativo.",
+  "temas": {
+   "sec-dibujo": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "DC12-N010",
+  "enunciado": "Sobre El café de noche (1888) Van Gogh escribió que quería expresar las terribles pasiones humanas con:",
+  "opciones": {
+   "a": "el azul y el naranja",
+   "b": "el blanco y el negro",
+   "c": "el amarillo y el violeta",
+   "d": "el rojo y el verde"
+  },
+  "correcta": "d",
+  "cita": "Tema 12, apdo. 2.7",
+  "explicacion": "Carta a su hermano Theo: contraste de complementarios rojo-verde.",
+  "temas": {
+   "sec-dibujo": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "DC13-N001",
+  "enunciado": "Un relieve iluminado desde abajo tiende a percibirse hundido porque:",
+  "opciones": {
+   "a": "la sombra arrojada desaparece",
+   "b": "los conos no captan esa luz",
+   "c": "el cerebro supone que la luz viene de arriba",
+   "d": "la luz desde abajo es más fría"
+  },
+  "correcta": "c",
+  "cita": "Tema 13, apdo. 3.2",
+  "explicacion": "Ramachandran (1988): interpretamos el sombreado con la hipótesis de luz superior.",
+  "temas": {
+   "sec-dibujo": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "DC13-N002",
+  "enunciado": "La luz que más exagera la textura de una superficie es la:",
+  "opciones": {
+   "a": "rasante",
+   "b": "difusa de cielo nublado",
+   "c": "frontal",
+   "d": "cenital suave"
+  },
+  "correcta": "a",
+  "cita": "Tema 13, apdo. 3.2",
+  "explicacion": "La frontal y la difusa aplanan la textura.",
+  "temas": {
+   "sec-dibujo": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "DC13-N003",
+  "enunciado": "Las sombras arrojadas de la luz solar son:",
+  "opciones": {
+   "a": "divergentes desde el foco",
+   "b": "siempre circulares",
+   "c": "paralelas",
+   "d": "inexistentes al mediodía"
+  },
+  "correcta": "c",
+  "cita": "Tema 13, apdo. 3.4",
+  "explicacion": "Los rayos solares llegan prácticamente paralelos; un foco cercano produce sombras divergentes.",
+  "temas": {
+   "sec-dibujo": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "DC13-N004",
+  "enunciado": "La línea que separa la zona iluminada de la sombra propia de un cuerpo se llama:",
+  "opciones": {
+   "a": "luz reflejada",
+   "b": "separatriz",
+   "c": "penumbra",
+   "d": "brillo"
+  },
+  "correcta": "b",
+  "cita": "Tema 13, apdo. 3.5",
+  "explicacion": "La penumbra es la gradación del borde de la sombra arrojada; el brillo, el reflejo especular.",
+  "temas": {
+   "sec-dibujo": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "DC13-N005",
+  "enunciado": "La claridad débil que aparece dentro de la sombra propia se debe a:",
+  "opciones": {
+   "a": "la separatriz",
+   "b": "la luz reflejada por superficies cercanas",
+   "c": "el brillo especular",
+   "d": "la penumbra de la sombra arrojada"
+  },
+  "correcta": "b",
+  "cita": "Tema 13, apdo. 3.5",
+  "explicacion": "Por eso el borde de la sombra propia no es la zona más oscura.",
+  "temas": {
+   "sec-dibujo": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "DC13-N006",
+  "enunciado": "El sfumato, transiciones de luz sin contornos visibles, se asocia a:",
+  "opciones": {
+   "a": "Caravaggio",
+   "b": "Rembrandt",
+   "c": "Leonardo da Vinci",
+   "d": "Zurbarán"
+  },
+  "correcta": "c",
+  "cita": "Tema 13, apdo. 3.7",
+  "explicacion": "Caravaggio y Zurbarán: tenebrismo; Rembrandt: luz dorada surgida de la sombra.",
+  "temas": {
+   "sec-dibujo": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "DC13-N007",
+  "enunciado": "En fotografía y cine, la luz que separa la figura del fondo en el esquema de tres puntos es:",
+  "opciones": {
+   "a": "la luz frontal",
+   "b": "el contraluz",
+   "c": "la luz de relleno",
+   "d": "la luz principal"
+  },
+  "correcta": "b",
+  "cita": "Tema 13, apdo. 3.3",
+  "explicacion": "La principal define la forma; la de relleno suaviza las sombras.",
+  "temas": {
+   "sec-dibujo": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "DC13-N008",
+  "enunciado": "La perspectiva atmosférica representa los términos lejanos:",
+  "opciones": {
+   "a": "con más contraste",
+   "b": "más oscuros y saturados",
+   "c": "con colores cálidos",
+   "d": "más claros, azulados y desenfocados"
+  },
+  "correcta": "d",
+  "cita": "Tema 13, apdo. 3.6",
+  "explicacion": "Por la difusión del aire, los fondos pierden contraste y se azulan.",
+  "temas": {
+   "sec-dibujo": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "DC13-N009",
+  "enunciado": "El sistema de zonas de Ansel Adams y Fred Archer divide la escala tonal en:",
+  "opciones": {
+   "a": "7 zonas",
+   "b": "9 zonas (1 a 9)",
+   "c": "11 zonas (0 a X)",
+   "d": "3 claves"
+  },
+  "correcta": "c",
+  "cita": "Tema 13, apdo. 3.7",
+  "explicacion": "De 0 (negro puro) a X (blanco puro).",
+  "temas": {
+   "sec-dibujo": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "DC13-N010",
+  "enunciado": "Construir el volumen con cambios de temperatura de color en lugar de claroscuro es:",
+  "opciones": {
+   "a": "modelar",
+   "b": "modular (Cézanne)",
+   "c": "esfumar",
+   "d": "grisalla"
+  },
+  "correcta": "b",
+  "cita": "Tema 13, apdo. 3.6",
+  "explicacion": "Modelar es aclarar y oscurecer; la grisalla es pintura en grises.",
+  "temas": {
+   "sec-dibujo": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "DC14-N001",
+  "enunciado": "Las pautas WCAG 2.0 (nivel AA) piden para texto normal un contraste mínimo de:",
+  "opciones": {
+   "a": "4,5:1",
+   "b": "7:1 siempre",
+   "c": "1,5:1",
+   "d": "2:1"
+  },
+  "correcta": "a",
+  "cita": "Tema 14, apdo. 4.3",
+  "explicacion": "3:1 es para texto grande; 7:1 corresponde al nivel AAA.",
+  "temas": {
+   "sec-dibujo": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "DC14-N002",
+  "enunciado": "Un diseño destinado a imprenta en cuatricromía debe prepararse en modo:",
+  "opciones": {
+   "a": "sRGB",
+   "b": "HSB",
+   "c": "RGB",
+   "d": "CMYK"
+  },
+  "correcta": "d",
+  "cita": "Tema 14, apdo. 4.3",
+  "explicacion": "RGB y sRGB son para pantalla; HSB es un modelo de selección.",
+  "temas": {
+   "sec-dibujo": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "DC14-N003",
+  "enunciado": "El mapa esquemático del metro de Londres con un color por línea se debe a:",
+  "opciones": {
+   "a": "Otl Aicher (1972)",
+   "b": "Josef Müller-Brockmann",
+   "c": "Harry Beck (1933)",
+   "d": "Massimo Vignelli (1972)"
+  },
+  "correcta": "c",
+  "cita": "Tema 14, apdo. 4.5",
+  "explicacion": "Vignelli hizo el de Nueva York; Aicher, los pictogramas de Múnich.",
+  "temas": {
+   "sec-dibujo": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "DC14-N004",
+  "enunciado": "Las colecciones de color para muros Polychromie architecturale (1931 y 1959) son de:",
+  "opciones": {
+   "a": "Luis Barragán",
+   "b": "Tadao Ando",
+   "c": "Le Corbusier",
+   "d": "Louis Kahn"
+  },
+  "correcta": "c",
+  "cita": "Tema 14, apdo. 4.7",
+  "explicacion": "Diseñadas para la empresa Salubra.",
+  "temas": {
+   "sec-dibujo": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "DC14-N005",
+  "enunciado": "La luz como elemento expresivo de la escena frente al decorado pintado fue defendida por:",
+  "opciones": {
+   "a": "Moholy-Nagy y Gropius",
+   "b": "Appia y Craig",
+   "c": "Flavin y Turrell",
+   "d": "Lumière y Méliès"
+  },
+  "correcta": "b",
+  "cita": "Tema 14, apdo. 4.8",
+  "explicacion": "Adolphe Appia y Edward Gordon Craig, a finales del siglo XIX y principios del XX.",
+  "temas": {
+   "sec-dibujo": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "DC14-N006",
+  "enunciado": "La función del color que distingue una marca de sus competidoras es la:",
+  "opciones": {
+   "a": "denotativa",
+   "b": "ergonómica",
+   "c": "narrativa",
+   "d": "identificativa"
+  },
+  "correcta": "d",
+  "cita": "Tema 14, apdo. 4.2",
+  "explicacion": "La denotativa reproduce el aspecto real; la narrativa es propia del audiovisual.",
+  "temas": {
+   "sec-dibujo": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "DC14-N007",
+  "enunciado": "El primer largometraje rodado en Technicolor de tres bandas fue:",
+  "opciones": {
+   "a": "Flowers and Trees (1932)",
+   "b": "Becky Sharp (1935)",
+   "c": "El mago de Oz (1939)",
+   "d": "Fantasía (1940)"
+  },
+  "correcta": "b",
+  "cita": "Tema 14, apdo. 4.8",
+  "explicacion": "Flowers and Trees es un corto; El mago de Oz es posterior.",
+  "temas": {
+   "sec-dibujo": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "DC14-N008",
+  "enunciado": "Utiliza tubos fluorescentes comerciales como obra desde 1963:",
+  "opciones": {
+   "a": "Dan Flavin",
+   "b": "Olafur Eliasson",
+   "c": "James Turrell",
+   "d": "Lucio Fontana"
+  },
+  "correcta": "a",
+  "cita": "Tema 14, apdo. 4.9",
+  "explicacion": "Fontana usó neón en 1951; Turrell crea espacios de luz; Eliasson hizo The Weather Project (2003).",
+  "temas": {
+   "sec-dibujo": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "DC14-N009",
+  "enunciado": "Una norma de accesibilidad básica en el uso del color es:",
+  "opciones": {
+   "a": "usar siempre colores saturados",
+   "b": "evitar el negro",
+   "c": "usar solo colores fríos",
+   "d": "no transmitir información solo mediante el color"
+  },
+  "correcta": "d",
+  "cita": "Tema 14, apdo. 4.3",
+  "explicacion": "Hay que añadir forma, icono o texto para las personas con daltonismo.",
+  "temas": {
+   "sec-dibujo": 14
+  },
+  "probable": false
+ }
+]

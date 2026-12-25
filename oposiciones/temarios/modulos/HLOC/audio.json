@@ -1,0 +1,358 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Los ingresos del Ayuntamiento y las ordenanzas fiscales",
+   "temas": {
+    "ayto-aux": [
+     21
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy hablamos de dinero. De dónde saca el dinero el Ayuntamiento de Salamanca. Es el tema 21."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Supongo que de los impuestos."
+    },
+    {
+     "p": "A",
+     "t": "De los impuestos y de mucho más. Empecemos por la Constitución. El artículo 142 dice que las haciendas locales se nutren fundamentalmente de tributos propios y de participación en los del Estado y de las Comunidades Autónomas."
+    },
+    {
+     "p": "B",
+     "t": "Tributos propios y participación. Vale."
+    },
+    {
+     "p": "A",
+     "t": "Y la ley que lo desarrolla es el texto refundido de la Ley Reguladora de las Haciendas Locales, el Real Decreto Legislativo 2 de 2004."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué recursos enumera?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 2. Ingresos del patrimonio, tributos, participaciones en tributos del Estado y de la Comunidad, subvenciones, precios públicos, préstamos, multas y otras prestaciones de derecho público."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué es un ingreso de derecho privado?"
+    },
+    {
+     "p": "A",
+     "t": "El que sale del patrimonio del Ayuntamiento, como el alquiler de un local suyo, o una herencia o donación. Pero ojo: lo que se cobra por usar una calle o una plaza nunca es ingreso privado. Es una tasa."
+    },
+    {
+     "p": "B",
+     "t": "Ahora, los tributos. Tasas, contribuciones especiales e impuestos, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Exacto. La tasa se paga por dos cosas. Por usar de forma privativa o especial el dominio público, como la terraza de un bar en la acera. O por un servicio que no es voluntario o que no presta el sector privado, como la recogida de basuras o una licencia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y tiene límite?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. La tasa por un servicio no puede superar su coste real o previsible."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la contribución especial?"
+    },
+    {
+     "p": "A",
+     "t": "La pagas cuando una obra pública o un nuevo servicio te beneficia o aumenta el valor de tus bienes. Por ejemplo, urbanizan tu calle. Y como máximo se reparte el noventa por ciento del coste."
+    },
+    {
+     "p": "B",
+     "t": "Entonces, ¿un curso de pintura del Ayuntamiento es una tasa?"
+    },
+    {
+     "p": "A",
+     "t": "No. Es un precio público. Es voluntario y también lo ofrecen academias privadas. Y aquí el límite es al revés: el precio público debe cubrir como mínimo el coste, salvo razones sociales o culturales. Lo fija el Pleno."
+    },
+    {
+     "p": "B",
+     "t": "La tasa, no más del coste. El precio público, al menos el coste."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Ahora los impuestos, que es la pregunta de 2021. Hay tres obligatorios y dos potestativos."
+    },
+    {
+     "p": "B",
+     "t": "A ver si acierto: IBI, IAE e ICIO."
+    },
+    {
+     "p": "A",
+     "t": "Casi. El ICIO es potestativo. Los obligatorios son el IBI, el IAE y el impuesto de vehículos, el IVTM. Los potestativos, el ICIO y la plusvalía."
+    },
+    {
+     "p": "B",
+     "t": "¿Algún truco?"
+    },
+    {
+     "p": "A",
+     "t": "Los obligatorios son lo que tienes: un inmueble, una actividad, un coche. Los potestativos son lo que haces: una obra o vender un terreno urbano."
+    },
+    {
+     "p": "B",
+     "t": "Me gusta. ¿Datos de cada uno?"
+    },
+    {
+     "p": "A",
+     "t": "Pocos, los más preguntados. IBI urbano, entre el cero coma cuatro y el uno coma diez por ciento. En el IAE están exentas las personas físicas y las empresas que facturan menos de un millón de euros. El ICIO, tipo máximo del cuatro por ciento, y es un impuesto indirecto. La plusvalía, máximo del treinta por ciento."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la participación en los tributos del Estado?"
+    },
+    {
+     "p": "A",
+     "t": "A las capitales de provincia, como Salamanca, y a los municipios de setenta y cinco mil habitantes o más, el Estado les cede un porcentaje del IRPF, del IVA y de algunos impuestos especiales."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con las ordenanzas fiscales."
+    },
+    {
+     "p": "A",
+     "t": "Son las normas que regulan cada tributo. Las aprueba el Pleno. Para cobrar una tasa o el ICIO, hace falta acordar su imposición y aprobar la ordenanza."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para el IBI también?"
+    },
+    {
+     "p": "A",
+     "t": "El IBI se cobra aunque no haya ordenanza, porque es obligatorio. La ordenanza solo hace falta si el Ayuntamiento quiere subir el tipo o poner bonificaciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se aprueba una ordenanza fiscal?"
+    },
+    {
+     "p": "A",
+     "t": "Cuatro pasos. Aprobación provisional por el Pleno. Exposición en el tablón de anuncios durante treinta días como mínimo, con anuncio en el Boletín Oficial de la Provincia y, si el municipio tiene más de diez mil habitantes, también en un periódico de los de mayor difusión. Después, aprobación definitiva. Y publicación del texto íntegro en el Boletín."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si nadie reclama?"
+    },
+    {
+     "p": "A",
+     "t": "El acuerdo provisional se convierte en definitivo sin volver al Pleno."
+    },
+    {
+     "p": "B",
+     "t": "¿Y entra en vigor a los quince días, como las otras ordenanzas?"
+    },
+    {
+     "p": "A",
+     "t": "No, Marcos. Ese es el error típico. Las ordenanzas no fiscales necesitan publicarse y esperar quince días hábiles. Las fiscales entran en vigor con la publicación en el Boletín. Y contra ellas solo cabe recurso contencioso-administrativo."
+    },
+    {
+     "p": "B",
+     "t": "Uf, buena trampa. ¿Y si me llega un recibo del IBI que creo que está mal?"
+    },
+    {
+     "p": "A",
+     "t": "Contra los actos de gestión de los tributos locales cabe solo el recurso de reposición, en un mes. Aquí la reposición es obligatoria antes de ir al juzgado."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: impuestos obligatorios, IBI, IAE e IVTM; potestativos, ICIO y plusvalía. Dos: la tasa no puede superar el coste del servicio; el precio público debe cubrirlo como mínimo. Tres: la ordenanza fiscal se expone treinta días en el tablón, si no hay reclamaciones queda aprobada sola, y entra en vigor al publicarse en el Boletín."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Lo de tener y hacer no se me olvida."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "El presupuesto municipal: principios, estructura, elaboración y liquidación",
+   "temas": {
+    "ayto-aux": [
+     22
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy, el presupuesto municipal. Tema 22. Cayeron tres preguntas en 2021, así que atento."
+    },
+    {
+     "p": "B",
+     "t": "Hola. Primero, ¿qué es exactamente el presupuesto?"
+    },
+    {
+     "p": "A",
+     "t": "La ley lo define como la expresión cifrada, conjunta y sistemática de las obligaciones que, como máximo, puede reconocer la entidad, y de los derechos que prevé liquidar durante el año."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué lo de como máximo?"
+    },
+    {
+     "p": "A",
+     "t": "Porque en gastos el presupuesto es un techo. No se puede gastar más. En ingresos es una previsión: puede entrar más o menos dinero."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuántos presupuestos tiene un Ayuntamiento?"
+    },
+    {
+     "p": "A",
+     "t": "Uno general, que integra el de la propia entidad, los de sus organismos autónomos y las previsiones de sus sociedades mercantiles de capital íntegramente municipal. Se aprueban en un solo acuerdo."
+    },
+    {
+     "p": "B",
+     "t": "Los principios. Me suenan anualidad y unidad."
+    },
+    {
+     "p": "A",
+     "t": "Bien. Anualidad: el ejercicio es el año natural. Unidad: un presupuesto general. Universalidad: todo por su importe íntegro, sin compensar ingresos con gastos. No afectación: los ingresos pagan el conjunto de gastos, salvo los afectados, como una subvención finalista."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el equilibrio?"
+    },
+    {
+     "p": "A",
+     "t": "Cada presupuesto se aprueba sin déficit inicial. Y la especialidad: el dinero se gasta en lo que dice el crédito, no más del crédito, y en el año que toca. Si se compromete un gasto por encima del crédito, el acto es nulo de pleno derecho."
+    },
+    {
+     "p": "B",
+     "t": "Ahora la estructura, que siempre me lía."
+    },
+    {
+     "p": "A",
+     "t": "Piensa en dos preguntas. ¿Para qué se gasta? Clasificación por programas: área de gasto, política de gasto, grupo de programas. ¿En qué se gasta? Clasificación económica: capítulo, artículo, concepto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué hay en cada capítulo de gastos?"
+    },
+    {
+     "p": "A",
+     "t": "Uno, personal. Dos, bienes corrientes y servicios. Tres, gastos financieros. Cuatro, transferencias corrientes. Cinco, fondo de contingencia. Seis, inversiones reales. Siete, transferencias de capital. Ocho, activos financieros. Nueve, pasivos financieros."
+    },
+    {
+     "p": "B",
+     "t": "Mi nómina, capítulo uno. El papel de la oficina, capítulo dos. Un coche para la Policía Local, capítulo seis."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Ahora la elaboración. ¿Quién forma el presupuesto?"
+    },
+    {
+     "p": "B",
+     "t": "El Pleno."
+    },
+    {
+     "p": "A",
+     "t": "No. Lo forma el Alcalde, como Presidente. El Pleno lo aprueba. Es una diferencia clave."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Forma el Alcalde, aprueba el Pleno. ¿Qué documentos lleva?"
+    },
+    {
+     "p": "A",
+     "t": "Memoria, la liquidación del año anterior y el avance del corriente referido al menos a seis meses, anexo de personal, anexo de inversiones, anexo de beneficios fiscales, anexo de convenios de gasto social con la Comunidad e informe económico-financiero."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el inventario de bienes?"
+    },
+    {
+     "p": "A",
+     "t": "No. Esa fue la pregunta de 2021: qué anexo no se une. El de bienes inventariados. Y otra pregunta fue justo lo de la liquidación anterior y el avance de seis meses."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las fechas?"
+    },
+    {
+     "p": "A",
+     "t": "Organismos y sociedades mandan lo suyo antes del quince de septiembre. El Alcalde lo remite al Pleno antes del quince de octubre, con informe de la Intervención. El Pleno lo aprueba inicialmente. Quince días de exposición pública con anuncio en el Boletín de la Provincia. Si hay reclamaciones, el Pleno tiene un mes para resolverlas. Si no hay, queda aprobado definitivamente."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la fecha límite?"
+    },
+    {
+     "p": "A",
+     "t": "Aprobación definitiva antes del treinta y uno de diciembre del año anterior. Se publica resumido por capítulos en el Boletín y se manda copia al Estado y a la Comunidad."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el uno de enero no hay presupuesto?"
+    },
+    {
+     "p": "A",
+     "t": "Se prorroga automáticamente el anterior, con sus créditos iniciales, hasta que entre en vigor el nuevo."
+    },
+    {
+     "p": "B",
+     "t": "Por último, la liquidación."
+    },
+    {
+     "p": "A",
+     "t": "El presupuesto se cierra el treinta y uno de diciembre. La liquidación debe confeccionarse antes del día primero de marzo del año siguiente. La aprueba el Alcalde, con informe de la Intervención, y se da cuenta al Pleno en la primera sesión. Se manda copia al Estado y a la Comunidad antes de que termine marzo."
+    },
+    {
+     "p": "B",
+     "t": "¿El quince de marzo no era?"
+    },
+    {
+     "p": "A",
+     "t": "Esa era una opción falsa en 2021. La buena era ninguna de las anteriores, porque el plazo es antes del uno de marzo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué sale de la liquidación?"
+    },
+    {
+     "p": "A",
+     "t": "El resultado presupuestario, que es derechos liquidados menos obligaciones reconocidas. Los remanentes de crédito, lo que no se gastó. Y el remanente de tesorería: fondos líquidos, más lo pendiente de cobro, menos lo pendiente de pago."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el remanente sale negativo?"
+    },
+    {
+     "p": "A",
+     "t": "El Pleno debe reducir gastos del nuevo presupuesto por ese importe. Si no puede, pedir un préstamo con requisitos. Y si tampoco, aprobar el siguiente presupuesto con superávit."
+    },
+    {
+     "p": "B",
+     "t": "No confundo liquidación con cuenta general, ¿verdad?"
+    },
+    {
+     "p": "A",
+     "t": "La cuenta general la aprueba el Pleno antes del uno de octubre y va al Tribunal de Cuentas. La liquidación la aprueba el Alcalde."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: el presupuesto lo forma el Alcalde y lo aprueba el Pleno antes del treinta y uno de diciembre, con quince días de exposición. Dos: se le une la liquidación anterior y el avance de seis meses, pero no el inventario. Tres: la liquidación se confecciona antes del uno de marzo, la aprueba el Alcalde y se da cuenta al Pleno."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Ahora entiendo las fechas."
+    }
+   ]
+  }
+ ]
+}

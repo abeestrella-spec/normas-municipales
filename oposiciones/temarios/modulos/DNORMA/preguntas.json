@@ -1,0 +1,512 @@
+[
+ {
+  "id": "DN31-N001",
+  "enunciado": "Según la Ley 21/1992, de Industria, una norma es una especificación técnica:",
+  "opciones": {
+   "a": "de aplicación repetitiva, no obligatoria, aprobada por un organismo reconocido",
+   "b": "de observancia obligatoria aprobada por real decreto",
+   "c": "aprobada exclusivamente por la Unión Europea",
+   "d": "de aplicación única para un producto concreto"
+  },
+  "correcta": "a",
+  "cita": "art. 8.3 Ley 21/1992",
+  "explicacion": "La a reproduce la definición legal. La b describe un reglamento técnico (art. 8.4). La d contradice la «aplicación repetitiva». La c es falsa: la aprueba un organismo reconocido nacional o internacional.",
+  "temas": {
+   "sec-dibujo": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "DN31-N002",
+  "enunciado": "El código UNE-EN ISO 5457:2000 indica que la norma:",
+  "opciones": {
+   "a": "fue aprobada por ISO en el año 2000",
+   "b": "es la adopción española de una norma europea idéntica a la ISO 5457",
+   "c": "es una norma europea que España no ha adoptado",
+   "d": "es exclusivamente española y no tiene equivalente internacional"
+  },
+  "correcta": "b",
+  "cita": "UNE-EN ISO 5457:2000",
+  "explicacion": "La cadena ISO → EN → UNE indica adopción. El año es el de la edición UNE, no el de la ISO (1999), por eso falla la a. La d y la c contradicen el prefijo EN ISO.",
+  "temas": {
+   "sec-dibujo": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "DN31-N003",
+  "enunciado": "El formato A0 tiene:",
+  "opciones": {
+   "a": "841 × 1000 mm",
+   "b": "una superficie de 1 m² y lados en proporción 1:2",
+   "c": "una superficie de 1 m² y lados en proporción 1:√2",
+   "d": "lados en proporción áurea"
+  },
+  "correcta": "c",
+  "cita": "UNE-EN ISO 5457 / ISO 216",
+  "explicacion": "A0 = 841 × 1189 mm = 1 m², razón 1:√2. La b y la d confunden la proporción; la a da una medida falsa.",
+  "temas": {
+   "sec-dibujo": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "DN31-N004",
+  "enunciado": "La organización ISO se fundó en:",
+  "opciones": {
+   "a": "1926",
+   "b": "1917",
+   "c": "1986",
+   "d": "1947"
+  },
+  "correcta": "d",
+  "cita": "Historia de la normalización",
+  "explicacion": "1947 (Ginebra). 1917 es el origen del organismo alemán (DIN); 1926 la ISA, predecesora de ISO; 1986 la creación de AENOR.",
+  "temas": {
+   "sec-dibujo": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "DN31-N005",
+  "enunciado": "La norma alemana DIN 476 (1922) se refiere a:",
+  "opciones": {
+   "a": "los formatos de papel",
+   "b": "la acotación",
+   "c": "las escalas",
+   "d": "los tipos de línea"
+  },
+  "correcta": "a",
+  "cita": "DIN 476",
+  "explicacion": "Es la norma de formatos de W. Porstmann, origen de la serie A. Las demás materias tienen otras normas.",
+  "temas": {
+   "sec-dibujo": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "DN31-N006",
+  "enunciado": "¿Qué tipo de línea se emplea para los ejes de simetría?",
+  "opciones": {
+   "a": "Gruesa de trazo y punto",
+   "b": "Fina de trazo y punto",
+   "c": "De trazos fina",
+   "d": "Continua fina"
+  },
+  "correcta": "b",
+  "cita": "Serie UNE-EN ISO 128 (líneas)",
+  "explicacion": "Trazo y punto fina. La de trazos es para aristas ocultas; la continua fina, para cotas y rayados; la gruesa de trazo y punto indica superficies con tratamiento.",
+  "temas": {
+   "sec-dibujo": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "DN31-N007",
+  "enunciado": "En un plano dibujado a escala 1:2, una arista que mide 40 mm en el papel se acota con la cifra:",
+  "opciones": {
+   "a": "40",
+   "b": "20",
+   "c": "80",
+   "d": "40 × 2 = 80 precedida de E 1:2"
+  },
+  "correcta": "c",
+  "cita": "Principios de acotación (UNE-EN ISO 129-1)",
+  "explicacion": "Se acota siempre la medida real: 40 mm en el dibujo a 1:2 son 80 mm reales. La d inventa una notación inexistente.",
+  "temas": {
+   "sec-dibujo": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "DN31-N008",
+  "enunciado": "Una cota escrita entre paréntesis indica:",
+  "opciones": {
+   "a": "una medida fuera de escala",
+   "b": "una cota con tolerancia",
+   "c": "una medida en pulgadas",
+   "d": "una cota auxiliar, solo informativa"
+  },
+  "correcta": "d",
+  "cita": "UNE-EN ISO 129-1",
+  "explicacion": "Cota auxiliar. La medida fuera de escala se subraya (a); la unidad distinta se indica expresamente (c); las tolerancias se escriben tras la cifra (b).",
+  "temas": {
+   "sec-dibujo": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "DN31-N009",
+  "enunciado": "El sistema de acotación que acumula errores de fabricación es:",
+  "opciones": {
+   "a": "en serie",
+   "b": "por coordenadas",
+   "c": "progresivo",
+   "d": "en paralelo"
+  },
+  "correcta": "a",
+  "cita": "Tema 31, apdo. 1.6",
+  "explicacion": "En serie cada cota depende de la anterior. Paralelo, progresivo y coordenadas parten de una referencia común.",
+  "temas": {
+   "sec-dibujo": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "DN31-N010",
+  "enunciado": "El croquis se caracteriza por ser:",
+  "opciones": {
+   "a": "una perspectiva cónica a mano alzada",
+   "b": "un dibujo a mano alzada, proporcionado y con toda la información para definir la pieza",
+   "c": "un dibujo exploratorio sin intención de completud",
+   "d": "un dibujo delineado con instrumentos a escala normalizada"
+  },
+  "correcta": "b",
+  "cita": "Tema 31, apdo. 1.5",
+  "explicacion": "La d describe el plano; la c, el boceto; la a confunde croquis con perspectiva.",
+  "temas": {
+   "sec-dibujo": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "DN32-N001",
+  "enunciado": "En el sistema europeo de representación, el perfil izquierdo se sitúa:",
+  "opciones": {
+   "a": "encima del alzado",
+   "b": "debajo del alzado",
+   "c": "a la derecha del alzado",
+   "d": "a la izquierda del alzado"
+  },
+  "correcta": "c",
+  "cita": "UNE-EN ISO 128-3 / primer diedro",
+  "explicacion": "En el primer diedro la vista «sale» por el lado contrario: el perfil izquierdo va a la derecha. A la izquierda iría en el sistema americano; debajo va la planta.",
+  "temas": {
+   "sec-dibujo": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "DN32-N002",
+  "enunciado": "La diferencia entre corte y sección es que:",
+  "opciones": {
+   "a": "son sinónimos",
+   "b": "el corte solo se usa en arquitectura",
+   "c": "la sección incluye lo que hay detrás del plano y el corte no",
+   "d": "el corte incluye lo que se ve detrás del plano y la sección no"
+  },
+  "correcta": "d",
+  "cita": "Tema 32, apdo. 2.4",
+  "explicacion": "Sección = solo la superficie cortada. Corte = superficie cortada y lo que queda detrás. La c invierte los términos.",
+  "temas": {
+   "sec-dibujo": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "DN32-N003",
+  "enunciado": "En un semicorte, las dos mitades se separan:",
+  "opciones": {
+   "a": "con el eje de simetría (trazo y punto fino)",
+   "b": "con línea a mano alzada",
+   "c": "con línea continua gruesa",
+   "d": "con línea de trazos"
+  },
+  "correcta": "a",
+  "cita": "Tema 32, apdo. 2.5",
+  "explicacion": "Por el eje. La línea gruesa sugeriría una arista inexistente; la de trazos, una arista oculta; la mano alzada es de rotura.",
+  "temas": {
+   "sec-dibujo": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "DN32-N004",
+  "enunciado": "En un corte por planos paralelos (quebrado):",
+  "opciones": {
+   "a": "se dibujan las aristas de los escalones entre planos",
+   "b": "no se representa el cambio de plano en la vista cortada",
+   "c": "se raya cada tramo en una dirección distinta",
+   "d": "no es necesario indicar el recorrido del corte"
+  },
+  "correcta": "b",
+  "cita": "Tema 32, apdo. 2.5",
+  "explicacion": "Se representa como un único plano. El rayado es el mismo para toda la pieza; el recorrido sí se indica porque no es evidente.",
+  "temas": {
+   "sec-dibujo": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "DN32-N005",
+  "enunciado": "¿Cuál de estos elementos NO se raya cuando el plano de corte lo atraviesa longitudinalmente?",
+  "opciones": {
+   "a": "Una brida",
+   "b": "Una carcasa",
+   "c": "Un nervio de refuerzo",
+   "d": "Un cubo de rueda"
+  },
+  "correcta": "c",
+  "cita": "Tema 32, apdo. 2.7",
+  "explicacion": "Los nervios cortados longitudinalmente no se rayan para no sugerir una pieza maciza. Las demás piezas se rayan normalmente.",
+  "temas": {
+   "sec-dibujo": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "DN32-N006",
+  "enunciado": "El rayado de las secciones se hace, por norma general, con:",
+  "opciones": {
+   "a": "líneas de trazos a 45°",
+   "b": "líneas finas a 60°",
+   "c": "líneas gruesas a 30°",
+   "d": "líneas finas a 45°"
+  },
+  "correcta": "d",
+  "cita": "Serie UNE-EN ISO 128",
+  "explicacion": "Líneas finas a 45°. Las otras combinaciones de grosor, tipo o ángulo no son las generales.",
+  "temas": {
+   "sec-dibujo": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "DN32-N007",
+  "enunciado": "La sección abatida (sin desplazamiento) se dibuja:",
+  "opciones": {
+   "a": "sobre la propia vista con contorno fino",
+   "b": "fuera de la vista con contorno grueso",
+   "c": "en una hoja aparte",
+   "d": "en perspectiva"
+  },
+  "correcta": "a",
+  "cita": "Tema 32, apdo. 2.6",
+  "explicacion": "Abatida = girada sobre la vista y con contorno fino. La b describe la sección desplazada.",
+  "temas": {
+   "sec-dibujo": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "DN32-N008",
+  "enunciado": "En una vista interrumpida de un eje largo, la cota de longitud total expresa:",
+  "opciones": {
+   "a": "la longitud dibujada",
+   "b": "la longitud real",
+   "c": "la longitud del tramo eliminado",
+   "d": "la longitud a escala 1:1 solo si se indica"
+  },
+  "correcta": "b",
+  "cita": "Tema 32, apdo. 2.8",
+  "explicacion": "Siempre la real. Acotar lo dibujado es el error más frecuente.",
+  "temas": {
+   "sec-dibujo": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "DN32-N009",
+  "enunciado": "Las piezas adyacentes y las posiciones extremas de piezas móviles se dibujan con línea:",
+  "opciones": {
+   "a": "fina continua",
+   "b": "gruesa de trazos",
+   "c": "fina de trazo y doble punto",
+   "d": "fina de trazo y punto"
+  },
+  "correcta": "c",
+  "cita": "Serie UNE-EN ISO 128",
+  "explicacion": "Trazo y doble punto fina. Trazo y punto es para ejes; continua fina para cotas; trazos para ocultas.",
+  "temas": {
+   "sec-dibujo": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "DN32-N010",
+  "enunciado": "Un convencionalismo gráfico es:",
+  "opciones": {
+   "a": "una perspectiva simplificada",
+   "b": "un símbolo de soldadura",
+   "c": "un error de proyección tolerado por el tribunal",
+   "d": "una representación acordada por la norma que se aparta de la proyección exacta para ganar claridad"
+  },
+  "correcta": "d",
+  "cita": "Tema 32, apdo. 2.2",
+  "explicacion": "Es una convención normativa (roscas, nervios, simetrías). No es un error (c) ni se limita a perspectivas o símbolos concretos.",
+  "temas": {
+   "sec-dibujo": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "DN36-N001",
+  "enunciado": "La escala 5:1 es:",
+  "opciones": {
+   "a": "de ampliación",
+   "b": "natural",
+   "c": "de reducción",
+   "d": "no normalizada"
+  },
+  "correcta": "a",
+  "cita": "UNE-EN ISO 5455:1996",
+  "explicacion": "El primer término es el dibujo: 5:1 amplía cinco veces. Figura en la serie recomendada.",
+  "temas": {
+   "sec-dibujo": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "DN36-N002",
+  "enunciado": "¿Cuál de estas escalas NO pertenece a la serie recomendada por la UNE-EN ISO 5455?",
+  "opciones": {
+   "a": "1:50",
+   "b": "1:25",
+   "c": "1:20",
+   "d": "1:200"
+  },
+  "correcta": "b",
+  "cita": "UNE-EN ISO 5455:1996",
+  "explicacion": "La serie se basa en 1, 2 y 5 × 10ⁿ; 1:25 se usa por tradición en construcción pero no está en esa serie.",
+  "temas": {
+   "sec-dibujo": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "DN36-N003",
+  "enunciado": "Si una planta se dibuja a 1:100, 1 cm² del plano representa:",
+  "opciones": {
+   "a": "100 cm²",
+   "b": "10 m²",
+   "c": "1 m²",
+   "d": "100 m²"
+  },
+  "correcta": "c",
+  "cita": "Semejanza: áreas × razón²",
+  "explicacion": "1 cm × 1 cm a 1:100 son 1 m × 1 m = 1 m². Multiplicar solo por 100 (a) olvida que el área va al cuadrado.",
+  "temas": {
+   "sec-dibujo": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "DN36-N004",
+  "enunciado": "La principal ventaja de la escala gráfica frente a la numérica es que:",
+  "opciones": {
+   "a": "es obligatoria en todos los planos",
+   "b": "no necesita contraescala",
+   "c": "es más precisa",
+   "d": "sigue siendo válida si el plano se amplía o reduce"
+  },
+  "correcta": "d",
+  "cita": "Tema 36, apdo. 3.3",
+  "explicacion": "Se escala con el dibujo. No es más precisa por sí misma ni obligatoria siempre; muchas llevan contraescala.",
+  "temas": {
+   "sec-dibujo": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "DN36-N005",
+  "enunciado": "La contraescala o talón de una escala gráfica:",
+  "opciones": {
+   "a": "se sitúa a la izquierda del cero y permite leer fracciones de la unidad",
+   "b": "se sitúa a la derecha del cero y mide las unidades enteras",
+   "c": "es exclusiva de la escala transversal",
+   "d": "indica la escala numérica"
+  },
+  "correcta": "a",
+  "cita": "Tema 36, apdo. 3.5",
+  "explicacion": "Va a la izquierda del 0, subdividida. Las unidades enteras van a la derecha.",
+  "temas": {
+   "sec-dibujo": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "DN36-N006",
+  "enunciado": "Para una pieza cuyo cálculo de razón espacio/pieza da 0,35, la escala normalizada adecuada es:",
+  "opciones": {
+   "a": "1:3",
+   "b": "1:5",
+   "c": "1:2,5",
+   "d": "1:2"
+  },
+  "correcta": "b",
+  "cita": "Tema 36, apdo. 3.7",
+  "explicacion": "Se toma la normalizada inmediatamente inferior a 0,35: 1:5 (0,2). 1:2 (0,5) no cabe; 1:2,5 y 1:3 no son de la serie recomendada.",
+  "temas": {
+   "sec-dibujo": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "DN36-N007",
+  "enunciado": "El pantógrafo es la materialización mecánica de:",
+  "opciones": {
+   "a": "una simetría axial",
+   "b": "una homología",
+   "c": "una homotecia",
+   "d": "una inversión"
+  },
+  "correcta": "c",
+  "cita": "Tema 36, apdo. 3.6",
+  "explicacion": "Amplía o reduce desde un centro con razón constante: homotecia.",
+  "temas": {
+   "sec-dibujo": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "DN36-N008",
+  "enunciado": "El Mapa Topográfico Nacional clásico del IGN se publica a escala:",
+  "opciones": {
+   "a": "1:5.000",
+   "b": "1:5.000.000",
+   "c": "1:500.000",
+   "d": "1:50.000"
+  },
+  "correcta": "d",
+  "cita": "Tema 36, apdo. 3.8",
+  "explicacion": "1:50.000 (con la serie 1:25.000). Las demás son escalas urbanas o de mapas generales.",
+  "temas": {
+   "sec-dibujo": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "DN36-N009",
+  "enunciado": "Una figura dibujada a 1:2 debe pasarse a 1:5. Cada medida del dibujo original se multiplica por:",
+  "opciones": {
+   "a": "0,4",
+   "b": "2,5",
+   "c": "0,2",
+   "d": "5"
+  },
+  "correcta": "a",
+  "cita": "Tema 36, apdo. 3.8 bis",
+  "explicacion": "(1/5)/(1/2) = 2/5 = 0,4. Multiplicar por 2,5 haría crecer el dibujo, cuando la nueva escala es menor.",
+  "temas": {
+   "sec-dibujo": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "DN36-N010",
+  "enunciado": "En un mapa, 4,2 cm equivalen a 21 km. La escala es:",
+  "opciones": {
+   "a": "1:50.000",
+   "b": "1:500.000",
+   "c": "1:5.000.000",
+   "d": "1:200.000"
+  },
+  "correcta": "b",
+  "cita": "Tema 36, apdo. 3.8 bis",
+  "explicacion": "21 km = 2.100.000 cm; 4,2/2.100.000 = 1/500.000.",
+  "temas": {
+   "sec-dibujo": 36
+  },
+  "probable": false
+ }
+]

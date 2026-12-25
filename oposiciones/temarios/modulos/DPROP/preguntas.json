@@ -1,0 +1,512 @@
+[
+ {
+  "id": "DP08-N001",
+  "enunciado": "¿Cuántas redes regulares, formadas por un solo polígono regular, cubren el plano?",
+  "opciones": {
+   "a": "Cinco",
+   "b": "Tres",
+   "c": "Ocho",
+   "d": "Dos"
+  },
+  "correcta": "b",
+  "cita": "Tema 8, apdo. 1.5.1",
+  "explicacion": "Solo triángulo, cuadrado y hexágono. Cinco son los poliedros regulares; ocho, las teselaciones semirregulares; dos no corresponde a nada.",
+  "temas": {
+   "sec-dibujo": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "DP08-N002",
+  "enunciado": "En Vitruvio, el término symmetria significa:",
+  "opciones": {
+   "a": "Proporción áurea",
+   "b": "Conmensurabilidad de las partes con el todo mediante un módulo",
+   "c": "Equilibrio asimétrico de pesos visuales",
+   "d": "Reflejo especular respecto a un eje"
+  },
+  "correcta": "b",
+  "cita": "Tema 8, apdo. 1.2",
+  "explicacion": "Es acuerdo de medidas. El reflejo especular es el sentido moderno; el equilibrio asimétrico y φ no son el concepto vitruviano.",
+  "temas": {
+   "sec-dibujo": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "DP08-N003",
+  "enunciado": "El módulo de la arquitectura clásica según Vitruvio es:",
+  "opciones": {
+   "a": "La altura del entablamento",
+   "b": "El pie romano",
+   "c": "El codo real egipcio",
+   "d": "El diámetro o semidiámetro de la columna en su base"
+  },
+  "correcta": "d",
+  "cita": "Tema 8, apdo. 1.3",
+  "explicacion": "Vitruvio expresa todo en función del diámetro de la columna. El codo es egipcio; el pie es una unidad de longitud, no el módulo del orden; el entablamento se mide con el módulo.",
+  "temas": {
+   "sec-dibujo": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "DP08-N004",
+  "enunciado": "Según Vitruvio, la cabeza (de la barbilla a la coronilla) mide de la altura total:",
+  "opciones": {
+   "a": "1/10",
+   "b": "1/8",
+   "c": "1/7",
+   "d": "1/6"
+  },
+  "correcta": "b",
+  "cita": "Tema 8, apdo. 1.7.3",
+  "explicacion": "1/8. La cara (barbilla a nacimiento del pelo) es 1/10; el pie, 1/6; 1/7 corresponde al canon atribuido a Policleto.",
+  "temas": {
+   "sec-dibujo": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "DP08-N005",
+  "enunciado": "El canon de unas ocho cabezas con cabezas pequeñas y cuerpos esbeltos se asocia a:",
+  "opciones": {
+   "a": "Mirón",
+   "b": "Policleto",
+   "c": "Fidias",
+   "d": "Lisipo"
+  },
+  "correcta": "d",
+  "cita": "Tema 8, apdo. 1.7.2",
+  "explicacion": "Plinio atribuye a Lisipo cabezas más pequeñas y cuerpos más esbeltos. Policleto se asocia a unas siete; Fidias y Mirón no fijaron un canon escrito conocido.",
+  "temas": {
+   "sec-dibujo": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "DP08-N006",
+  "enunciado": "El rectángulo cuya mitad es semejante al rectángulo entero es el de razón:",
+  "opciones": {
+   "a": "√2",
+   "b": "√3",
+   "c": "φ",
+   "d": "2"
+  },
+  "correcta": "a",
+  "cita": "Tema 8, apdo. 1.6",
+  "explicacion": "Solo el √2 (base de la serie A). La mitad del áureo no es áurea; la del √3 y la del 1:2 tampoco son semejantes.",
+  "temas": {
+   "sec-dibujo": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "DP08-N007",
+  "enunciado": "En el Hombre de Vitruvio de Leonardo, el centro del círculo está en:",
+  "opciones": {
+   "a": "El pubis",
+   "b": "El ombligo",
+   "c": "El centro del cuadrado",
+   "d": "El esternón"
+  },
+  "correcta": "b",
+  "cita": "Tema 8, apdo. 1.7.3",
+  "explicacion": "Ombligo. El pubis es el centro del cuadrado (mitad de la altura), por eso no coinciden; el esternón no interviene.",
+  "temas": {
+   "sec-dibujo": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "DP08-N008",
+  "enunciado": "El Modulor de Le Corbusier se basa en una figura humana de:",
+  "opciones": {
+   "a": "1,83 m",
+   "b": "2,26 m",
+   "c": "1,90 m",
+   "d": "1,75 m"
+  },
+  "correcta": "a",
+  "cita": "Tema 8, apdo. 1.7.7",
+  "explicacion": "1,83 m. 2,26 m es la altura con el brazo levantado; 1,75 m fue la medida inicial abandonada; 1,90 no corresponde.",
+  "temas": {
+   "sec-dibujo": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "DP08-N009",
+  "enunciado": "Durero, en sus Cuatro libros de la proporción humana (1528), se distingue por:",
+  "opciones": {
+   "a": "Inventar la exempeda",
+   "b": "Estudiar varios tipos corporales y transformaciones geométricas",
+   "c": "Fijar un único canon ideal de ocho cabezas",
+   "d": "Usar la cuadrícula egipcia de 18 cuadrados"
+  },
+  "correcta": "b",
+  "cita": "Tema 8, apdo. 1.7.5",
+  "explicacion": "Estudia diversos tipos. La exempeda es de Alberti; la cuadrícula de 18, egipcia; el canon único académico es posterior.",
+  "temas": {
+   "sec-dibujo": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "DP08-N010",
+  "enunciado": "Una red obtenida desplazando filas alternas de una red cuadrada (como el aparejo a soga) es una red derivada por:",
+  "opciones": {
+   "a": "Deslizamiento",
+   "b": "Cambio de proporción",
+   "c": "Gradación",
+   "d": "Curvatura"
+  },
+  "correcta": "a",
+  "cita": "Tema 8, apdo. 1.5.2",
+  "explicacion": "Deslizamiento. Proporción cambia el formato de la celda; curvatura dobla las líneas; gradación varía el tamaño.",
+  "temas": {
+   "sec-dibujo": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "DP09-N001",
+  "enunciado": "La razón que se ha medido con fiabilidad en el Partenón es:",
+  "opciones": {
+   "a": "φ (1,618)",
+   "b": "3:5",
+   "c": "1:√2",
+   "d": "4:9"
+  },
+  "correcta": "d",
+  "cita": "Tema 9, apdo. 2.3.1",
+  "explicacion": "4:9 aparece en planta y alzado. La áurea no está probada (Markowsky); √2 es gótica; 3:5 es una de las plantas de Palladio.",
+  "temas": {
+   "sec-dibujo": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "DP09-N002",
+  "enunciado": "La éntasis es:",
+  "opciones": {
+   "a": "La inclinación de las columnas hacia dentro",
+   "b": "El engrosamiento de las columnas de esquina",
+   "c": "El ligero abombamiento del fuste de la columna",
+   "d": "La curvatura del estilóbato"
+  },
+  "correcta": "c",
+  "cita": "Tema 9, apdo. 2.3.1",
+  "explicacion": "Es el abombamiento del fuste. Las otras tres son también correcciones ópticas del Partenón, pero tienen otro nombre o descripción.",
+  "temas": {
+   "sec-dibujo": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "DP09-N003",
+  "enunciado": "Los métodos ad quadratum y ad triangulum son característicos de:",
+  "opciones": {
+   "a": "La arquitectura egipcia",
+   "b": "El Barroco",
+   "c": "El Gótico",
+   "d": "El Movimiento Moderno"
+  },
+  "correcta": "c",
+  "cita": "Tema 9, apdo. 2.3.3",
+  "explicacion": "Son trazados de las logias góticas (debate de Milán). Egipto usa el seked; el Barroco, óvalos; el Moderno, trazados reguladores y Modulor.",
+  "temas": {
+   "sec-dibujo": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "DP09-N004",
+  "enunciado": "Relacionar las proporciones arquitectónicas con los intervalos musicales (1:2, 2:3, 3:4) es propio de:",
+  "opciones": {
+   "a": "Le Corbusier",
+   "b": "Vitruvio y Policleto",
+   "c": "Alberti y Palladio",
+   "d": "Villard de Honnecourt"
+  },
+  "correcta": "c",
+  "cita": "Tema 9, apdo. 2.3.4",
+  "explicacion": "Alberti (1452) y Palladio (1570). Villard usa geometría; Le Corbusier, la serie áurea del Modulor; Policleto era escultor.",
+  "temas": {
+   "sec-dibujo": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "DP09-N005",
+  "enunciado": "¿Qué arquitecto, vinculado a la catedral nueva de Salamanca, dejó reglas de proporción recogidas por Simón García en 1681?",
+  "opciones": {
+   "a": "Juan de Álava",
+   "b": "Juan Bautista de Toledo",
+   "c": "Juan de Herrera",
+   "d": "Rodrigo Gil de Hontañón"
+  },
+  "correcta": "d",
+  "cita": "Tema 9, apdo. 2.3.5",
+  "explicacion": "Rodrigo Gil de Hontañón. Herrera y Juan Bautista de Toledo son El Escorial; Juan de Álava trabajó en Salamanca, pero las reglas del Compendio se atribuyen a Gil.",
+  "temas": {
+   "sec-dibujo": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "DP09-N006",
+  "enunciado": "Los 'trazados reguladores' como herramienta de proyecto fueron defendidos por:",
+  "opciones": {
+   "a": "Le Corbusier",
+   "b": "Palladio",
+   "c": "Mies van der Rohe",
+   "d": "Gaudí"
+  },
+  "correcta": "a",
+  "cita": "Tema 9, apdo. 2.3.6",
+  "explicacion": "Le Corbusier, Vers une architecture (1923). Palladio usa medias proporcionales; Gaudí, modelos funiculares; Mies, retículas.",
+  "temas": {
+   "sec-dibujo": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "DP09-N007",
+  "enunciado": "La obra de Ron Mueck es un buen ejemplo de:",
+  "opciones": {
+   "a": "Canon de nueve cabezas",
+   "b": "Proporción jerárquica",
+   "c": "Proporción alterada con escala natural",
+   "d": "Escala alterada con proporción exacta"
+  },
+  "correcta": "d",
+  "cita": "Tema 9, apdo. 2.4",
+  "explicacion": "Cambia el tamaño y mantiene las proporciones. No usa canon alargado ni jerarquía de tamaños por importancia.",
+  "temas": {
+   "sec-dibujo": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "DP09-N008",
+  "enunciado": "La proporción jerárquica consiste en:",
+  "opciones": {
+   "a": "Ordenar las figuras por el número de oro",
+   "b": "Usar la cabeza como módulo",
+   "c": "Dar mayor tamaño a la figura más importante",
+   "d": "Representar las figuras según su distancia"
+  },
+  "correcta": "c",
+  "cita": "Tema 9, apdo. 2.4",
+  "explicacion": "Tamaño según importancia (Pórtico de la Gloria). La distancia es perspectiva; el módulo cabeza es canon; φ no define la jerarquía.",
+  "temas": {
+   "sec-dibujo": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "DP09-N009",
+  "enunciado": "El grupo de la Section d'Or expuso en París en:",
+  "opciones": {
+   "a": "1912",
+   "b": "1907",
+   "c": "1925",
+   "d": "1948"
+  },
+  "correcta": "a",
+  "cita": "Tema 9, apdo. 2.5",
+  "explicacion": "1912. 1907 es Las señoritas de Avignon; 1925, la exposición de Artes Decorativas; 1948, el Modulor.",
+  "temas": {
+   "sec-dibujo": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "DP09-N010",
+  "enunciado": "¿Qué autor demostró, en 1992, que muchas atribuciones del número de oro eran infundadas?",
+  "opciones": {
+   "a": "Adolf Zeising",
+   "b": "George Markowsky",
+   "c": "Matila Ghyka",
+   "d": "Jay Hambidge"
+  },
+  "correcta": "b",
+  "cita": "Tema 9, apdo. 2.6",
+  "explicacion": "Markowsky. Ghyka, Zeising y Hambidge difundieron la proporción áurea, no la criticaron.",
+  "temas": {
+   "sec-dibujo": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "DP24-N001",
+  "enunciado": "On Growth and Form (1917), base del estudio geométrico de la forma viva, es obra de:",
+  "opciones": {
+   "a": "Benoît Mandelbrot",
+   "b": "Alan Turing",
+   "c": "D'Arcy W. Thompson",
+   "d": "Ernst Haeckel"
+  },
+  "correcta": "c",
+  "cita": "Tema 24, apdo. 3.2",
+  "explicacion": "Thompson. Haeckel publicó Kunstformen der Natur; Mandelbrot, los fractales; Turing, la morfogénesis (1952).",
+  "temas": {
+   "sec-dibujo": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "DP24-N002",
+  "enunciado": "En la filotaxis, cada nuevo primordio aparece girado respecto al anterior unos:",
+  "opciones": {
+   "a": "144°",
+   "b": "90°",
+   "c": "120°",
+   "d": "137,5°"
+  },
+  "correcta": "d",
+  "cita": "Tema 24, apdo. 3.3.2",
+  "explicacion": "137,5° (ángulo áureo). 120° daría tres filas rectas de hojas; 144° es el ángulo central del pentágono estrellado; 90° daría cuatro filas.",
+  "temas": {
+   "sec-dibujo": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "DP24-N003",
+  "enunciado": "La demostración de que el hexágono divide el plano en celdas iguales con menor perímetro se debe a:",
+  "opciones": {
+   "a": "Roger Penrose",
+   "b": "Johannes Kepler",
+   "c": "Pappus de Alejandría",
+   "d": "Thomas Hales"
+  },
+  "correcta": "d",
+  "cita": "Tema 24, apdo. 3.3.3",
+  "explicacion": "Hales (1999). Pappus solo elogió la economía de las abejas; Kepler estudió el copo de nieve; Penrose, teselas no periódicas.",
+  "temas": {
+   "sec-dibujo": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "DP24-N004",
+  "enunciado": "¿Cuántos sistemas cristalinos se distinguen?",
+  "opciones": {
+   "a": "Catorce",
+   "b": "Siete",
+   "c": "Treinta y dos",
+   "d": "Cinco"
+  },
+  "correcta": "b",
+  "cita": "Tema 24, apdo. 3.3.4",
+  "explicacion": "Siete. 14 son las redes de Bravais; 32 las clases cristalinas; 5 los sólidos platónicos.",
+  "temas": {
+   "sec-dibujo": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "DP24-N005",
+  "enunciado": "En el Timeo, Platón asocia el cubo con:",
+  "opciones": {
+   "a": "El agua",
+   "b": "El aire",
+   "c": "La tierra",
+   "d": "El fuego"
+  },
+  "correcta": "c",
+  "cita": "Tema 24, apdo. 3.5",
+  "explicacion": "Cubo-tierra (estabilidad). Fuego-tetraedro, aire-octaedro, agua-icosaedro.",
+  "temas": {
+   "sec-dibujo": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "DP24-N006",
+  "enunciado": "El término 'fractal' fue acuñado por:",
+  "opciones": {
+   "a": "Hales",
+   "b": "Mandelbrot",
+   "c": "Kepler",
+   "d": "Escher"
+  },
+  "correcta": "b",
+  "cita": "Tema 24, apdo. 3.3.6",
+  "explicacion": "Mandelbrot (1975). Escher trabajó teselaciones; Hales, el panal; Kepler, poliedros y copo de nieve.",
+  "temas": {
+   "sec-dibujo": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "DP24-N007",
+  "enunciado": "Gaudí obtuvo la forma de los arcos de la cripta de la Colonia Güell mediante:",
+  "opciones": {
+   "a": "Una maqueta funicular de cordeles y pesos",
+   "b": "Redes hexagonales",
+   "c": "El Modulor",
+   "d": "Trazados ad quadratum"
+  },
+  "correcta": "a",
+  "cita": "Tema 24, apdo. 3.4",
+  "explicacion": "La maqueta funicular invertida da arcos catenarios a compresión. Las otras opciones son sistemas de proporción o redes, no métodos estructurales de Gaudí.",
+  "temas": {
+   "sec-dibujo": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "DP24-N008",
+  "enunciado": "La frase sobre tratar la naturaleza 'por el cilindro, la esfera y el cono' procede de una carta de:",
+  "opciones": {
+   "a": "Cézanne a Émile Bernard",
+   "b": "Kandinsky a Klee",
+   "c": "Picasso a Braque",
+   "d": "Malévich a Tatlin"
+  },
+  "correcta": "a",
+  "cita": "Tema 24, apdo. 3.5",
+  "explicacion": "Cézanne a Bernard (1904). Las otras parejas son artistas de vanguardia sin esa cita.",
+  "temas": {
+   "sec-dibujo": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "DP24-N009",
+  "enunciado": "Sobre la concha del nautilo es correcto afirmar que:",
+  "opciones": {
+   "a": "Es una espiral logarítmica, no necesariamente áurea",
+   "b": "Es una espiral áurea exacta",
+   "c": "Es una espiral de Arquímedes",
+   "d": "Es un fractal"
+  },
+  "correcta": "a",
+  "cita": "Tema 24, apdo. 3.3.2",
+  "explicacion": "Logarítmica (crece sin cambiar de forma); su razón no suele ser la áurea. La de Arquímedes tiene paso constante; no es un fractal.",
+  "temas": {
+   "sec-dibujo": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "DP24-N010",
+  "enunciado": "La obra de Durero que incluye un poliedro truncado es:",
+  "opciones": {
+   "a": "Adán y Eva (1504)",
+   "b": "El rinoceronte (1515)",
+   "c": "Melancolía I (1514)",
+   "d": "Apocalipsis (1498)"
+  },
+  "correcta": "c",
+  "cita": "Tema 24, apdo. 3.5",
+  "explicacion": "Melancolía I. Las otras son obras de Durero sin ese poliedro.",
+  "temas": {
+   "sec-dibujo": 24
+  },
+  "probable": false
+ }
+]

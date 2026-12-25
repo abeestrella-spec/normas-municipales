@@ -1,0 +1,2164 @@
+[
+ {
+  "id": "OFI-N001",
+  "enunciado": "En el mostrador de un centro de salud hay un ordenador con su monitor, el teclado y una impresora de etiquetas. ¿Cuál de estos elementos NO es hardware?",
+  "opciones": {
+   "a": "El controlador (driver) de la impresora.",
+   "b": "La memoria RAM.",
+   "c": "La placa base.",
+   "d": "La impresora de etiquetas."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 1.2 (plantilla oficial Q1063)",
+  "explicacion": "El driver es un programa (software) que permite a Windows manejar la impresora. La impresora, la placa base y la RAM son componentes físicos: hardware.",
+  "temas": {
+   "sacyl-aux": 21,
+   "jcyl-aux": 25,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 1
+ },
+ {
+  "id": "OFI-N002",
+  "enunciado": "La memoria que pierde su contenido al apagar el ordenador es:",
+  "opciones": {
+   "a": "La memoria ROM.",
+   "b": "La memoria USB.",
+   "c": "El disco SSD.",
+   "d": "La memoria RAM."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 1.2",
+  "explicacion": "La RAM es volátil. La ROM, el SSD y el USB conservan los datos sin corriente.",
+  "temas": {
+   "sacyl-aux": 21,
+   "jcyl-aux": 25,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 1
+ },
+ {
+  "id": "OFI-N003",
+  "enunciado": "¿Cuántos megabytes tiene un gigabyte en la escala que usan los exámenes?",
+  "opciones": {
+   "a": "1.000",
+   "b": "1.024",
+   "c": "1.048.576",
+   "d": "8"
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 1.4 (plantilla oficial Q0273)",
+  "explicacion": "Cada unidad es 1.024 veces la anterior. 1.048.576 son los MB de un TB (o los GB de un PB). 8 son los bits de un byte.",
+  "temas": {
+   "sacyl-aux": 21,
+   "jcyl-aux": 25,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 1
+ },
+ {
+  "id": "OFI-N004",
+  "enunciado": "Un escáner que también imprime (impresora multifunción) es un periférico:",
+  "opciones": {
+   "a": "De almacenamiento.",
+   "b": "De entrada y salida.",
+   "c": "Solo de entrada.",
+   "d": "Solo de salida."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 1.3 (plantilla oficial Q0268)",
+  "explicacion": "Escanea (entrada) e imprime (salida). Igual que la pantalla táctil, que el tribunal califica de entrada y salida.",
+  "temas": {
+   "sacyl-aux": 21,
+   "jcyl-aux": 25,
+   "sacyl-adm": 32
+  },
+  "probable": false,
+  "seccion": 1
+ },
+ {
+  "id": "OFI-N005",
+  "enunciado": "Un programa que se puede probar gratis durante 30 días y después hay que pagar es:",
+  "opciones": {
+   "a": "Software libre.",
+   "b": "Firmware.",
+   "c": "Shareware.",
+   "d": "Freeware."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 1.5",
+  "explicacion": "Shareware = prueba y luego pago. Freeware es gratis sin plazo; software libre permite estudiar y modificar el código; firmware va grabado en el hardware.",
+  "temas": {
+   "sacyl-aux": 21,
+   "jcyl-aux": 25,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 1
+ },
+ {
+  "id": "OFI-N006",
+  "enunciado": "El 'cerebro' del ordenador, que ejecuta las instrucciones y tiene unidad de control y unidad aritmético-lógica, es:",
+  "opciones": {
+   "a": "El procesador (CPU).",
+   "b": "La tarjeta gráfica.",
+   "c": "La placa base.",
+   "d": "La fuente de alimentación."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 1.2",
+  "explicacion": "La CPU ejecuta las instrucciones. La placa base conecta los componentes; la gráfica genera la imagen; la fuente da corriente.",
+  "temas": {
+   "sacyl-aux": 21,
+   "jcyl-aux": 25,
+   "sacyl-adm": 32
+  },
+  "probable": false,
+  "seccion": 1
+ },
+ {
+  "id": "OFI-N007",
+  "enunciado": "En la oficina se hace una copia completa el domingo y, de lunes a sábado, se copia solo lo que ha cambiado desde la última copia completa. Es una copia:",
+  "opciones": {
+   "a": "Total.",
+   "b": "Diferencial.",
+   "c": "Incremental.",
+   "d": "Espejo."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 2.4",
+  "explicacion": "Diferencial = cambios desde la última completa. Incremental = cambios desde la última copia de cualquier tipo.",
+  "temas": {
+   "sacyl-aux": 21,
+   "jcyl-aux": 25,
+   "sacyl-adm": 32
+  },
+  "probable": false,
+  "seccion": 2
+ },
+ {
+  "id": "OFI-N008",
+  "enunciado": "En Microsoft Access, ¿cuál de estos NO es un objeto de la base de datos?",
+  "opciones": {
+   "a": "Formulario.",
+   "b": "Informe.",
+   "c": "Consulta.",
+   "d": "Libro."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 2.5 (plantilla oficial Q0868)",
+  "explicacion": "El libro es el archivo de Excel. Access trabaja con tablas, consultas, formularios, informes, macros y módulos.",
+  "temas": {
+   "sacyl-aux": 21,
+   "jcyl-aux": 25,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 2
+ },
+ {
+  "id": "OFI-N009",
+  "enunciado": "¿Cuál de los siguientes NO es un sistema operativo?",
+  "opciones": {
+   "a": "Ubuntu.",
+   "b": "Android.",
+   "c": "Outlook.",
+   "d": "MS-DOS."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 3.2 (plantilla oficial Q0753)",
+  "explicacion": "Outlook es un programa de correo. Android, Ubuntu (Linux) y MS-DOS son sistemas operativos.",
+  "temas": {
+   "sacyl-aux": 21,
+   "jcyl-aux": 25
+  },
+  "probable": true,
+  "seccion": 3
+ },
+ {
+  "id": "OFI-N010",
+  "enunciado": "Windows 11 es un sistema operativo:",
+  "opciones": {
+   "a": "De texto, sin interfaz gráfica.",
+   "b": "Multitarea y monousuario.",
+   "c": "Monotarea y monousuario.",
+   "d": "Multitarea y multiusuario."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 3.1",
+  "explicacion": "Windows, Linux y macOS son multitarea y multiusuario y tienen interfaz gráfica.",
+  "temas": {
+   "sacyl-aux": 21,
+   "jcyl-aux": 25
+  },
+  "probable": false,
+  "seccion": 3
+ },
+ {
+  "id": "OFI-N011",
+  "enunciado": "Una empresa recibe un correo que imita a su banco y pide teclear la clave en un enlace. Esto es:",
+  "opciones": {
+   "a": "Un cortafuegos.",
+   "b": "Ransomware.",
+   "c": "Phishing.",
+   "d": "Un gusano."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 4.1",
+  "explicacion": "Phishing = engaño para robar datos. El ransomware cifra archivos y pide rescate; el gusano se copia solo por la red; el cortafuegos es una protección.",
+  "temas": {
+   "sacyl-aux": 21,
+   "jcyl-aux": 25
+  },
+  "probable": true,
+  "seccion": 4
+ },
+ {
+  "id": "OFI-N012",
+  "enunciado": "Para proteger el contenido de una memoria USB con contraseña en Windows 11 Pro se usa:",
+  "opciones": {
+   "a": "El Bloc de notas.",
+   "b": "BitLocker.",
+   "c": "Windows Update.",
+   "d": "El Liberador de espacio en disco."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 4.2",
+  "explicacion": "BitLocker cifra discos y memorias USB. Windows Update actualiza el sistema; el Liberador borra temporales.",
+  "temas": {
+   "sacyl-aux": 21,
+   "jcyl-aux": 25
+  },
+  "probable": false,
+  "seccion": 4
+ },
+ {
+  "id": "OFI-N013",
+  "enunciado": "Vas a salir un momento de la consulta y quieres bloquear el equipo con el teclado. ¿Qué pulsas en Windows 11?",
+  "opciones": {
+   "a": "Windows + D",
+   "b": "Ctrl + Alt + L",
+   "c": "Windows + L",
+   "d": "Alt + F4"
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 5.7 (plantillas oficiales Q0720, Q0862, Q0152)",
+  "explicacion": "Windows + L bloquea. Windows + D muestra el escritorio; Alt + F4 cierra la ventana; Ctrl + Alt + L no es el atajo de bloqueo.",
+  "temas": {
+   "sacyl-aux": 22,
+   "jcyl-aux": 25
+  },
+  "probable": true,
+  "seccion": 5
+ },
+ {
+  "id": "OFI-N014",
+  "enunciado": "¿Qué atajo abre la Configuración de Windows 11?",
+  "opciones": {
+   "a": "Windows + X",
+   "b": "Windows + S",
+   "c": "Windows + C",
+   "d": "Windows + I"
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 5.7 [MS]",
+  "explicacion": "Windows + I abre Configuración. Windows + S abre la búsqueda; Windows + X el menú de vínculo rápido.",
+  "temas": {
+   "sacyl-aux": 22,
+   "jcyl-aux": 25
+  },
+  "probable": true,
+  "seccion": 5
+ },
+ {
+  "id": "OFI-N015",
+  "enunciado": "Quieres colocar la ventana de Word en la mitad derecha de la pantalla con el teclado. Pulsas:",
+  "opciones": {
+   "a": "Mayús + flecha derecha",
+   "b": "Windows + flecha derecha",
+   "c": "Ctrl + flecha derecha",
+   "d": "Alt + flecha derecha"
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 5.5 (plantilla oficial Q0738)",
+  "explicacion": "Windows + flecha acopla la ventana a ese lado. Alt + flecha izquierda/derecha navega atrás/adelante en el navegador o el Explorador.",
+  "temas": {
+   "sacyl-aux": 22,
+   "jcyl-aux": 25
+  },
+  "probable": true,
+  "seccion": 5
+ },
+ {
+  "id": "OFI-N016",
+  "enunciado": "¿Qué combinación crea un nuevo escritorio virtual en Windows 11?",
+  "opciones": {
+   "a": "Windows + Tab",
+   "b": "Windows + Ctrl + D",
+   "c": "Windows + Ctrl + F4",
+   "d": "Ctrl + Mayús + N"
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 5.6 [MS]",
+  "explicacion": "Windows + Ctrl + D crea el escritorio. Windows + Tab abre la Vista de tareas; Windows + Ctrl + F4 cierra el escritorio; Ctrl + Mayús + N crea una carpeta en el Explorador.",
+  "temas": {
+   "sacyl-aux": 22,
+   "jcyl-aux": 25
+  },
+  "probable": false,
+  "seccion": 5
+ },
+ {
+  "id": "OFI-N017",
+  "enunciado": "¿Dónde se activan o desactivan las notificaciones de las aplicaciones en Windows 11?",
+  "opciones": {
+   "a": "Configuración > Sistema > Notificaciones",
+   "b": "Configuración > Aplicaciones > Notificaciones",
+   "c": "Panel de control > Sonido",
+   "d": "Clic derecho en el botón Inicio > Notificaciones"
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 5.8 (plantilla oficial Q0474)",
+  "explicacion": "La ruta oficial es Configuración > Sistema > Notificaciones. Las demás no son la ruta de Windows 11.",
+  "temas": {
+   "sacyl-aux": 22,
+   "jcyl-aux": 25
+  },
+  "probable": true,
+  "seccion": 5
+ },
+ {
+  "id": "OFI-N018",
+  "enunciado": "El Historial del portapapeles de Windows 11, que guarda varios elementos copiados, se abre con:",
+  "opciones": {
+   "a": "Windows + V",
+   "b": "Alt + V",
+   "c": "Ctrl + Mayús + V",
+   "d": "Ctrl + V"
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 5.7 [MS]",
+  "explicacion": "Windows + V abre el historial. Ctrl + V solo pega lo último copiado.",
+  "temas": {
+   "sacyl-aux": 22,
+   "jcyl-aux": 25
+  },
+  "probable": false,
+  "seccion": 5
+ },
+ {
+  "id": "OFI-N019",
+  "enunciado": "¿Qué hace la combinación Alt + Tab?",
+  "opciones": {
+   "a": "Minimiza todas las ventanas.",
+   "b": "Abre el Administrador de tareas.",
+   "c": "Cierra la ventana activa.",
+   "d": "Cambia entre las ventanas abiertas."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 5.5 (plantilla oficial Q0875)",
+  "explicacion": "Alt + Tab cambia de ventana. Cerrar es Alt + F4; el Administrador de tareas, Ctrl + Mayús + Esc; minimizar todo, Windows + M.",
+  "temas": {
+   "sacyl-aux": 22,
+   "jcyl-aux": 25
+  },
+  "probable": true,
+  "seccion": 5
+ },
+ {
+  "id": "OFI-N020",
+  "enunciado": "La herramienta Snap de Windows 11 sirve para:",
+  "opciones": {
+   "a": "Sincronizar archivos con OneDrive.",
+   "b": "Hacer capturas de pantalla.",
+   "c": "Organizar y ajustar las ventanas en distintas zonas de la pantalla.",
+   "d": "Programar copias de seguridad."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 5.5 (plantilla oficial Q0472)",
+  "explicacion": "Snap (ajuste) coloca ventanas en mitades, tercios o cuartos. Las capturas son de Recortes (Windows + Mayús + S).",
+  "temas": {
+   "sacyl-aux": 22,
+   "jcyl-aux": 25
+  },
+  "probable": false,
+  "seccion": 5
+ },
+ {
+  "id": "OFI-N021",
+  "enunciado": "¿Cuál de estos elementos NO forma parte de Windows?",
+  "opciones": {
+   "a": "La barra de tareas.",
+   "b": "La BIOS.",
+   "c": "El menú Inicio.",
+   "d": "El Explorador de archivos."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 1.2 (plantilla oficial Q0863)",
+  "explicacion": "La BIOS/UEFI es firmware de la placa base y funciona antes de que arranque Windows.",
+  "temas": {
+   "sacyl-aux": 22,
+   "jcyl-aux": 25
+  },
+  "probable": false,
+  "seccion": 5
+ },
+ {
+  "id": "OFI-N022",
+  "enunciado": "Para personalizar el aspecto del menú Inicio en Windows 11 se va a:",
+  "opciones": {
+   "a": "Inicio > Configuración > Personalización",
+   "b": "Inicio > Configuración > Sistema > Pantalla",
+   "c": "Panel de control > Programas",
+   "d": "Explorador > Ver > Opciones"
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 5.4 (plantilla oficial Q0774)",
+  "explicacion": "El menú Inicio y la barra de tareas se personalizan en Personalización.",
+  "temas": {
+   "sacyl-aux": 22,
+   "jcyl-aux": 25
+  },
+  "probable": false,
+  "seccion": 5
+ },
+ {
+  "id": "OFI-N023",
+  "enunciado": "Si una aplicación se queda bloqueada y no responde, lo más rápido para cerrarla es abrir:",
+  "opciones": {
+   "a": "El Administrador de tareas con Ctrl + Mayús + Esc.",
+   "b": "El Explorador con Windows + E.",
+   "c": "El cuadro Ejecutar con Windows + R.",
+   "d": "Configuración con Windows + I."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 5.7 y 6.8 [MS]",
+  "explicacion": "Desde el Administrador de tareas se selecciona la app y se pulsa Finalizar tarea.",
+  "temas": {
+   "sacyl-aux": 22,
+   "jcyl-aux": 25
+  },
+  "probable": false,
+  "seccion": 5
+ },
+ {
+  "id": "OFI-N024",
+  "enunciado": "En el Explorador de archivos quieres eliminar 'Borrador.docx' definitivamente, sin que pase por la Papelera. Pulsas:",
+  "opciones": {
+   "a": "Supr",
+   "b": "Ctrl + Supr",
+   "c": "Alt + Supr",
+   "d": "Mayús + Supr"
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 6.4 (plantillas oficiales Q0275, Q0705)",
+  "explicacion": "Mayús + Supr borra definitivamente (pide confirmación). Supr manda a la Papelera; las otras combinaciones no hacen eso.",
+  "temas": {
+   "sacyl-aux": 23,
+   "jcyl-aux": 25
+  },
+  "probable": true,
+  "seccion": 6
+ },
+ {
+  "id": "OFI-N025",
+  "enunciado": "Para cambiar el nombre de un archivo seleccionado en el Explorador se pulsa:",
+  "opciones": {
+   "a": "F5",
+   "b": "F2",
+   "c": "F4",
+   "d": "F12"
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 6.4 (plantilla oficial Q0699)",
+  "explicacion": "F2 cambia el nombre. F4 va a la barra de direcciones; F5 actualiza; F12 es Guardar como en Office.",
+  "temas": {
+   "sacyl-aux": 23,
+   "jcyl-aux": 25
+  },
+  "probable": true,
+  "seccion": 6
+ },
+ {
+  "id": "OFI-N026",
+  "enunciado": "Necesitas seleccionar los archivos 2, 5 y 9 de una carpeta. ¿Cómo lo haces?",
+  "opciones": {
+   "a": "Doble clic en cada uno.",
+   "b": "Clic en el 2 y Mayús + clic en el 9.",
+   "c": "Manteniendo Ctrl y haciendo clic en cada uno.",
+   "d": "Manteniendo Alt y haciendo clic en cada uno."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 6.4 (plantilla oficial Q0703)",
+  "explicacion": "Ctrl + clic selecciona elementos sueltos. Mayús + clic selecciona todos los consecutivos entre el 2 y el 9. El doble clic abre.",
+  "temas": {
+   "sacyl-aux": 23,
+   "jcyl-aux": 25
+  },
+  "probable": true,
+  "seccion": 6
+ },
+ {
+  "id": "OFI-N027",
+  "enunciado": "¿Qué vista del Explorador muestra columnas con nombre, fecha de modificación, tipo y tamaño, y permite añadir más columnas?",
+  "opciones": {
+   "a": "Detalles.",
+   "b": "Lista.",
+   "c": "Mosaicos.",
+   "d": "Iconos grandes."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 6.2 (plantilla oficial Q0151)",
+  "explicacion": "Solo la vista Detalles muestra columnas y permite añadir otras con clic derecho en los encabezados.",
+  "temas": {
+   "sacyl-aux": 23,
+   "jcyl-aux": 25
+  },
+  "probable": true,
+  "seccion": 6
+ },
+ {
+  "id": "OFI-N028",
+  "enunciado": "En el Explorador de Windows 11, ¿qué combinación muestra el panel de vista previa?",
+  "opciones": {
+   "a": "Alt + Mayús + P",
+   "b": "Alt + P",
+   "c": "Ctrl + P",
+   "d": "Windows + P"
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 6.1 (plantilla oficial Q0473)",
+  "explicacion": "Alt + P = vista previa. Alt + Mayús + P = panel de detalles. Ctrl + P imprime. Windows + P elige pantalla (proyectar).",
+  "temas": {
+   "sacyl-aux": 23,
+   "jcyl-aux": 25
+  },
+  "probable": true,
+  "seccion": 6
+ },
+ {
+  "id": "OFI-N029",
+  "enunciado": "Buscas en una carpeta todos los archivos PDF. ¿Qué escribes en el cuadro de búsqueda?",
+  "opciones": {
+   "a": "?.pdf",
+   "b": "*.pdf",
+   "c": "pdf!",
+   "d": "#pdf"
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 6.5",
+  "explicacion": "El asterisco sustituye cualquier grupo de caracteres. La interrogación sustituye un solo carácter, así que ?.pdf solo encontraría nombres de una letra.",
+  "temas": {
+   "sacyl-aux": 23,
+   "jcyl-aux": 25
+  },
+  "probable": false,
+  "seccion": 6
+ },
+ {
+  "id": "OFI-N030",
+  "enunciado": "Arrastras con el ratón un archivo desde C: a una memoria USB (E:), sin pulsar ninguna tecla. ¿Qué ocurre?",
+  "opciones": {
+   "a": "Se mueve.",
+   "b": "Se copia.",
+   "c": "Se crea un acceso directo.",
+   "d": "Se borra del origen y no llega al destino."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 6.4 (no verificado)",
+  "explicacion": "Entre unidades distintas, arrastrar copia; dentro de la misma unidad, mueve.",
+  "temas": {
+   "sacyl-aux": 23,
+   "jcyl-aux": 25
+  },
+  "probable": false,
+  "seccion": 6
+ },
+ {
+  "id": "OFI-N031",
+  "enunciado": "Quieres que la carpeta compartida \\\\servidor\\prestaciones aparezca en Este equipo como la unidad S:. Usas:",
+  "opciones": {
+   "a": "Anclar al Inicio.",
+   "b": "Conectar a unidad de red.",
+   "c": "Comprimir en archivo ZIP.",
+   "d": "Crear acceso directo en el escritorio."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 6.6",
+  "explicacion": "Conectar a unidad de red asigna una letra a una carpeta de red. Las demás opciones no crean una unidad.",
+  "temas": {
+   "sacyl-aux": 23,
+   "jcyl-aux": 25
+  },
+  "probable": false,
+  "seccion": 6
+ },
+ {
+  "id": "OFI-N032",
+  "enunciado": "¿Qué herramienta de Windows borra archivos temporales para liberar espacio?",
+  "opciones": {
+   "a": "Desfragmentar y optimizar unidades.",
+   "b": "Monitor de recursos.",
+   "c": "Liberador de espacio en disco.",
+   "d": "Visor de eventos."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 6.8 (plantilla oficial Q0150)",
+  "explicacion": "El Liberador de espacio en disco (o el Sensor de almacenamiento) borra temporales. Desfragmentar reordena datos; el Visor de eventos muestra registros.",
+  "temas": {
+   "sacyl-aux": 23,
+   "jcyl-aux": 25
+  },
+  "probable": false,
+  "seccion": 6
+ },
+ {
+  "id": "OFI-N033",
+  "enunciado": "Si borras con Supr un archivo de la carpeta Documentos y te arrepientes, puedes:",
+  "opciones": {
+   "a": "No se puede recuperar.",
+   "b": "Recuperarlo con Ctrl + Y.",
+   "c": "Recuperarlo solo con un programa de pago.",
+   "d": "Recuperarlo con Restaurar desde la Papelera de reciclaje."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 5.2 y 6.4",
+  "explicacion": "Con Supr el archivo va a la Papelera y se restaura desde ella (también Ctrl + Z justo después). Ctrl + Y es Rehacer.",
+  "temas": {
+   "sacyl-aux": 23,
+   "jcyl-aux": 25
+  },
+  "probable": false,
+  "seccion": 6
+ },
+ {
+  "id": "OFI-N034",
+  "enunciado": "Debes poner la palabra BORRADOR de fondo en todas las páginas de un informe en Word para Microsoft 365. ¿En qué ficha está la opción?",
+  "opciones": {
+   "a": "Disposición.",
+   "b": "Diseño.",
+   "c": "Insertar.",
+   "d": "Revisar."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 7.3 (plantillas oficiales Q0700, Q0864)",
+  "explicacion": "Marca de agua está en Diseño > Fondo de página. Insertar tiene portadas, tablas e ilustraciones; Disposición, márgenes y columnas; Revisar, ortografía y comentarios.",
+  "temas": {
+   "sacyl-aux": 24,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 7
+ },
+ {
+  "id": "OFI-N035",
+  "enunciado": "En Word para Microsoft 365, los botones Márgenes, Orientación, Columnas y Saltos están en la ficha:",
+  "opciones": {
+   "a": "Vista.",
+   "b": "Disposición.",
+   "c": "Diseño.",
+   "d": "Referencias."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 7.3 (plantilla oficial Q0163, Word 2013 'Diseño de página')",
+  "explicacion": "En 365 la ficha se llama Disposición (en 2013, Diseño de página). La ficha Diseño es la de temas y marca de agua.",
+  "temas": {
+   "sacyl-aux": 24,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 7
+ },
+ {
+  "id": "OFI-N036",
+  "enunciado": "La ficha Archivo de Word, con Nuevo, Abrir, Guardar como, Imprimir y Opciones, se llama:",
+  "opciones": {
+   "a": "Barra de estado.",
+   "b": "Vista Backstage.",
+   "c": "Minibarra de herramientas.",
+   "d": "Panel de navegación."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 7.2",
+  "explicacion": "Es la vista Backstage. La minibarra aparece al seleccionar texto; la barra de estado está abajo; el panel de navegación sirve para buscar y ver títulos.",
+  "temas": {
+   "sacyl-aux": 24,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": false,
+  "seccion": 7
+ },
+ {
+  "id": "OFI-N037",
+  "enunciado": "Has borrado un párrafo por error y con Ctrl + Z lo recuperas. Luego decides que sí querías borrarlo. ¿Qué pulsas para rehacer?",
+  "opciones": {
+   "a": "Ctrl + R",
+   "b": "Ctrl + Mayús + Z",
+   "c": "Ctrl + Z",
+   "d": "Ctrl + Y"
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 8.4 (plantillas oficiales Q0712, Q0865, Q0170)",
+  "explicacion": "Ctrl + Y rehace. Ctrl + Z deshace. El tribunal suele invertir el orden en las opciones.",
+  "temas": {
+   "sacyl-aux": 24,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 8
+ },
+ {
+  "id": "OFI-N038",
+  "enunciado": "Has escrito un título en minúsculas y quieres pasarlo a mayúsculas sin volver a escribirlo. Seleccionas el texto y pulsas:",
+  "opciones": {
+   "a": "F3",
+   "b": "Ctrl + M",
+   "c": "Alt + F3",
+   "d": "Mayús + F3"
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 8.4 (plantilla oficial Q0717)",
+  "explicacion": "Mayús + F3 alterna minúsculas, mayúsculas y tipo título. Las demás no hacen ese cambio en la versión española de Word.",
+  "temas": {
+   "sacyl-aux": 24,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 8
+ },
+ {
+  "id": "OFI-N039",
+  "enunciado": "En Word aparece un subrayado ondulado rojo debajo de una palabra. Significa:",
+  "opciones": {
+   "a": "Que la palabra está en otro idioma y no se traducirá.",
+   "b": "Un posible error ortográfico.",
+   "c": "Que el texto es un comentario.",
+   "d": "Que la palabra tiene un hipervínculo."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 8.4 (plantilla oficial Q0713; pregunta oficial Q0576)",
+  "explicacion": "Rojo ondulado = posible error ortográfico. Los hipervínculos se subrayan en azul recto.",
+  "temas": {
+   "sacyl-aux": 24,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 8
+ },
+ {
+  "id": "OFI-N040",
+  "enunciado": "Quieres que un oficio terminado se abra como solo lectura y avise de que es la versión definitiva, sin poner contraseña. Usas:",
+  "opciones": {
+   "a": "Marcar como final.",
+   "b": "Agregar una firma digital.",
+   "c": "Restringir edición con contraseña.",
+   "d": "Cifrar con contraseña."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 8.6 (plantilla oficial Q0725)",
+  "explicacion": "Marcar como final informa de que es definitivo y lo pone de solo lectura, sin contraseña. Cifrar pide contraseña para abrir.",
+  "temas": {
+   "sacyl-aux": 24,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 8
+ },
+ {
+  "id": "OFI-N041",
+  "enunciado": "¿Cómo se activa con el ratón la zona de encabezado de un documento de Word?",
+  "opciones": {
+   "a": "Arrastrando la regla vertical.",
+   "b": "Triple clic en el título.",
+   "c": "Clic derecho en el centro de la página.",
+   "d": "Doble clic en el margen superior de la página."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 8.3 (plantilla oficial Q0707)",
+  "explicacion": "Doble clic en el margen superior (o inferior) abre el encabezado (o el pie).",
+  "temas": {
+   "sacyl-aux": 24,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 8
+ },
+ {
+  "id": "OFI-N042",
+  "enunciado": "En Word, Ctrl + Intro inserta:",
+  "opciones": {
+   "a": "Un salto de línea.",
+   "b": "Un salto de página.",
+   "c": "Un salto de sección continuo.",
+   "d": "Un salto de columna."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 8.2 [MS] (plantilla oficial Q0777: Insertar > Salto de página)",
+  "explicacion": "Ctrl + Intro = salto de página. Mayús + Intro = salto de línea; Ctrl + Mayús + Intro = salto de columna.",
+  "temas": {
+   "sacyl-aux": 24,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": false,
+  "seccion": 8
+ },
+ {
+  "id": "OFI-N043",
+  "enunciado": "Quieres saber cuántas palabras tiene un párrafo concreto. ¿Qué haces?",
+  "opciones": {
+   "a": "Vista > Estadísticas.",
+   "b": "Archivo > Información > Propiedades > Palabras del párrafo.",
+   "c": "Inicio > Párrafo > Contar.",
+   "d": "Seleccionar el párrafo > Revisar > Contar palabras."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 8.4 (plantilla oficial Q0477)",
+  "explicacion": "Se selecciona el texto y se usa Revisar > Contar palabras (también aparece en la barra de estado).",
+  "temas": {
+   "sacyl-aux": 24,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 8
+ },
+ {
+  "id": "OFI-N044",
+  "enunciado": "En el cuadro Imprimir de Word escribes en 'Páginas' lo siguiente: 1-3;5. ¿Qué se imprime?",
+  "opciones": {
+   "a": "Las páginas 1, 2, 3 y 5.",
+   "b": "Las páginas 1 y 3 y la 5.",
+   "c": "Las páginas de la 1 a la 5.",
+   "d": "Tres copias de la página 5."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 8.5",
+  "explicacion": "El guion indica intervalo (1 a 3) y el punto y coma separa páginas sueltas (5).",
+  "temas": {
+   "sacyl-aux": 24,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": false,
+  "seccion": 8
+ },
+ {
+  "id": "OFI-N045",
+  "enunciado": "Un documento de Word que contiene macros y debe conservarlas se guarda con extensión:",
+  "opciones": {
+   "a": ".dotx",
+   "b": ".docx",
+   "c": ".rtf",
+   "d": ".docm"
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 8.6",
+  "explicacion": ".docm = documento con macros. .docx no admite macros; .dotx es plantilla sin macros; .rtf es texto enriquecido.",
+  "temas": {
+   "sacyl-aux": 24,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": false,
+  "seccion": 8
+ },
+ {
+  "id": "OFI-N046",
+  "enunciado": "La primera letra de un párrafo debe ocupar tres líneas de alto, como en los libros antiguos. ¿Qué opción usas?",
+  "opciones": {
+   "a": "Diseño > Efectos.",
+   "b": "Insertar > Texto > Letra capital.",
+   "c": "Inicio > Fuente > Tamaño 36.",
+   "d": "Insertar > WordArt."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 9.7 (plantilla oficial Q0162)",
+  "explicacion": "Letra capital está en Insertar > Texto. Cambiar el tamaño no hace que el texto rodee la letra.",
+  "temas": {
+   "sacyl-aux": 25,
+   "jcyl-aux": 26
+  },
+  "probable": true,
+  "seccion": 9
+ },
+ {
+  "id": "OFI-N047",
+  "enunciado": "Debes añadir una aclaración numerada al final de la página donde aparece una cita. Usas:",
+  "opciones": {
+   "a": "Insertar > Pie de página.",
+   "b": "Revisar > Nuevo comentario.",
+   "c": "Insertar > Comentario.",
+   "d": "Referencias > Notas al pie > Insertar nota al pie."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 9.6 (plantilla oficial Q0164)",
+  "explicacion": "La nota al pie se inserta en Referencias. El pie de página se repite en todas las páginas; el comentario es una anotación al margen.",
+  "temas": {
+   "sacyl-aux": 25,
+   "jcyl-aux": 26
+  },
+  "probable": true,
+  "seccion": 9
+ },
+ {
+  "id": "OFI-N048",
+  "enunciado": "Para dibujar un diagrama de ciclo con las fases de un procedimiento usas:",
+  "opciones": {
+   "a": "Insertar > WordArt.",
+   "b": "Insertar > Formas > Flecha circular.",
+   "c": "Insertar > SmartArt > Ciclo.",
+   "d": "Diseño > Temas."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 9.7 (plantilla oficial Q0165)",
+  "explicacion": "SmartArt tiene diagramas de proceso, ciclo y jerarquía. Las formas sueltas no crean un diagrama de ciclo.",
+  "temas": {
+   "sacyl-aux": 25,
+   "jcyl-aux": 26
+  },
+  "probable": true,
+  "seccion": 9
+ },
+ {
+  "id": "OFI-N049",
+  "enunciado": "En una tabla de Word quieres que la última celda sume los valores de la columna. ¿Qué haces?",
+  "opciones": {
+   "a": "Insertar > Ecuación.",
+   "b": "Escribir =SUMA(B2:B10) como en Excel.",
+   "c": "No es posible calcular en una tabla de Word.",
+   "d": "Disposición (de tabla) > Datos > Fórmula > =SUM(ABOVE)."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 9.5 (plantilla oficial Q0166)",
+  "explicacion": "Word calcula con Fórmula de la ficha Disposición (Presentación en 2013), con =SUM(ABOVE). No admite referencias tipo Excel escritas a mano.",
+  "temas": {
+   "sacyl-aux": 25,
+   "jcyl-aux": 26
+  },
+  "probable": true,
+  "seccion": 9
+ },
+ {
+  "id": "OFI-N050",
+  "enunciado": "¿Se puede ordenar una tabla de Word por filas (de izquierda a derecha)?",
+  "opciones": {
+   "a": "No: Word solo ordena tablas por columnas.",
+   "b": "Solo si la tabla se ha creado desde Excel.",
+   "c": "Sí, con Inicio > Ordenar > Horizontal.",
+   "d": "Sí, con Disposición > Ordenar > Por filas."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 9.5 (plantilla oficial Q0172)",
+  "explicacion": "Word ordena solo por columnas; la opción 'por filas' no existe.",
+  "temas": {
+   "sacyl-aux": 25,
+   "jcyl-aux": 26
+  },
+  "probable": true,
+  "seccion": 9
+ },
+ {
+  "id": "OFI-N051",
+  "enunciado": "Para combinar correspondencia y crear 200 cartas personalizadas necesitas:",
+  "opciones": {
+   "a": "Un documento de Excel con las cartas escritas.",
+   "b": "Una plantilla .dotx y una macro.",
+   "c": "Una carta modelo y una base de datos (lista de destinatarios).",
+   "d": "200 documentos de Word."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 9.9 (plantilla oficial Q1153)",
+  "explicacion": "La combinación une el documento principal con el origen de datos.",
+  "temas": {
+   "sacyl-aux": 25,
+   "jcyl-aux": 26
+  },
+  "probable": true,
+  "seccion": 9
+ },
+ {
+  "id": "OFI-N052",
+  "enunciado": "Antes de terminar la combinación de correspondencia quieres comprobar que «Nombre» y «Dirección» se rellenan bien. Usas:",
+  "opciones": {
+   "a": "Archivo > Imprimir.",
+   "b": "Revisar > Comparar.",
+   "c": "Vista > Modo de lectura.",
+   "d": "Correspondencia > Vista previa de resultados."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 9.9 (plantilla oficial Q0176)",
+  "explicacion": "Vista previa de resultados muestra los datos reales de cada destinatario.",
+  "temas": {
+   "sacyl-aux": 25,
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 9
+ },
+ {
+  "id": "OFI-N053",
+  "enunciado": "Pegas en Word una tabla de Excel con 'Pegar vínculo'. Si después cambias el Excel:",
+  "opciones": {
+   "a": "El Word no cambia nunca.",
+   "b": "El Word se actualiza con los nuevos datos.",
+   "c": "El Word se convierte en PDF.",
+   "d": "El Excel se borra."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 9.8",
+  "explicacion": "Vincular guarda un enlace al original y se actualiza. Incrustar copia el objeto y no cambia.",
+  "temas": {
+   "sacyl-aux": 25,
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 9
+ },
+ {
+  "id": "OFI-N054",
+  "enunciado": "La tabla de contenido automática de Word se genera a partir de:",
+  "opciones": {
+   "a": "Las notas al pie.",
+   "b": "Los marcadores.",
+   "c": "Los estilos de título (Título 1, Título 2...).",
+   "d": "Las negritas del documento."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 9.4",
+  "explicacion": "Referencias > Tabla de contenido usa los estilos de título; por eso hay que aplicarlos antes.",
+  "temas": {
+   "sacyl-aux": 25,
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 9
+ },
+ {
+  "id": "OFI-N055",
+  "enunciado": "Quieres que una imagen quede detrás del texto, como un fondo. ¿Qué opción de Ajustar texto eliges?",
+  "opciones": {
+   "a": "Detrás del texto.",
+   "b": "En línea con el texto.",
+   "c": "Cuadrado.",
+   "d": "Arriba y abajo."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 9.7",
+  "explicacion": "Detrás del texto la convierte en fondo. En línea la trata como una letra; Cuadrado hace que el texto la rodee; Arriba y abajo deja texto solo encima y debajo.",
+  "temas": {
+   "sacyl-aux": 25,
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 9
+ },
+ {
+  "id": "OFI-N056",
+  "enunciado": "En un grupo de trabajo con Control de cambios, tus cambios aparecen con el nombre 'Usuario'. ¿Dónde pones tu nombre e iniciales?",
+  "opciones": {
+   "a": "Configuración de Windows > Cuentas.",
+   "b": "Revisar > Control de cambios > Cambiar nombre.",
+   "c": "Archivo > Información > Propiedades > Autor.",
+   "d": "Archivo > Opciones > General > Personalizar la copia de Microsoft Office."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 10 (plantilla oficial Q0070)",
+  "explicacion": "El nombre e iniciales de Office están en Opciones > General. Las propiedades del archivo cambian solo ese documento.",
+  "temas": {
+   "sacyl-aux": 26,
+   "jcyl-aux": 26
+  },
+  "probable": true,
+  "seccion": 10
+ },
+ {
+  "id": "OFI-N057",
+  "enunciado": "¿Dónde se habilitan o deshabilitan las macros en Word para Microsoft 365?",
+  "opciones": {
+   "a": "Archivo > Opciones > Avanzadas.",
+   "b": "Archivo > Opciones > Centro de confianza > Configuración del Centro de confianza.",
+   "c": "Vista > Macros > Seguridad.",
+   "d": "Revisar > Proteger > Macros."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 10 (plantillas oficiales Q0478, Q0171)",
+  "explicacion": "La configuración de macros está en el Centro de confianza.",
+  "temas": {
+   "sacyl-aux": 26,
+   "jcyl-aux": 26
+  },
+  "probable": true,
+  "seccion": 10
+ },
+ {
+  "id": "OFI-N058",
+  "enunciado": "Quieres que Word guarde los documentos por defecto en la carpeta 'S:\\Prestaciones'. ¿Dónde lo cambias?",
+  "opciones": {
+   "a": "Archivo > Opciones > General.",
+   "b": "Archivo > Opciones > Guardar.",
+   "c": "Archivo > Opciones > Avanzadas > Mostrar.",
+   "d": "Archivo > Cuenta."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 8.6 y 10 (plantilla oficial Q0187 para Excel)",
+  "explicacion": "La ubicación predeterminada y la autorrecuperación se configuran en Opciones > Guardar.",
+  "temas": {
+   "sacyl-aux": 26,
+   "jcyl-aux": 26
+  },
+  "probable": true,
+  "seccion": 10
+ },
+ {
+  "id": "OFI-N059",
+  "enunciado": "Para añadir el botón 'Impresión rápida' a la barra de herramientas de acceso rápido:",
+  "opciones": {
+   "a": "Inicio > Portapapeles > Agregar.",
+   "b": "Archivo > Imprimir > Anclar.",
+   "c": "Vista > Barras de herramientas.",
+   "d": "Clic derecho en la barra > Personalizar barra de herramientas de acceso rápido > Más comandos."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 10 (plantilla oficial Q0479)",
+  "explicacion": "Más comandos abre la lista completa para añadir cualquier comando.",
+  "temas": {
+   "sacyl-aux": 26,
+   "jcyl-aux": 26
+  },
+  "probable": true,
+  "seccion": 10
+ },
+ {
+  "id": "OFI-N060",
+  "enunciado": "La ficha Programador no aparece en la cinta. Para mostrarla vas a:",
+  "opciones": {
+   "a": "Vista > Mostrar > Programador.",
+   "b": "Archivo > Cuenta > Programador.",
+   "c": "Revisar > Más fichas.",
+   "d": "Archivo > Opciones > Personalizar cinta de opciones."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 7.3 y 10",
+  "explicacion": "Las fichas se muestran u ocultan en Personalizar cinta de opciones.",
+  "temas": {
+   "sacyl-aux": 26,
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 10
+ },
+ {
+  "id": "OFI-N061",
+  "enunciado": "Al escribir una oración, Word pone en mayúscula la primera letra. ¿Dónde se desactiva?",
+  "opciones": {
+   "a": "Inicio > Fuente > Mayúsculas.",
+   "b": "Revisar > Ortografía.",
+   "c": "Archivo > Opciones > Idioma.",
+   "d": "Archivo > Opciones > Revisión > Opciones de Autocorrección."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 8.4 y 10 (plantilla oficial Q0726)",
+  "explicacion": "Es una opción de Autocorrección, en Opciones > Revisión.",
+  "temas": {
+   "sacyl-aux": 26,
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 10
+ },
+ {
+  "id": "OFI-N062",
+  "enunciado": "Con la opción 'La escritura reemplaza el texto seleccionado' DESACTIVADA, si seleccionas una palabra y escribes:",
+  "opciones": {
+   "a": "Lo nuevo se inserta delante de la palabra sin borrarla.",
+   "b": "Se borra la palabra y queda lo nuevo.",
+   "c": "No pasa nada: Word no deja escribir.",
+   "d": "Se abre el cuadro Reemplazar."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 8.2 (plantilla oficial Q0719)",
+  "explicacion": "Desactivada, Word inserta lo escrito delante; activada, borra lo seleccionado.",
+  "temas": {
+   "sacyl-aux": 26,
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 10
+ },
+ {
+  "id": "OFI-N063",
+  "enunciado": "¿En qué ficha de Word para Microsoft 365 están 'Grabar macro' y 'Ver macros' (sin activar Programador)?",
+  "opciones": {
+   "a": "Vista.",
+   "b": "Insertar.",
+   "c": "Revisar.",
+   "d": "Referencias."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 7.3 y 10",
+  "explicacion": "El grupo Macros está en la ficha Vista.",
+  "temas": {
+   "sacyl-aux": 26,
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 10
+ },
+ {
+  "id": "OFI-N064",
+  "enunciado": "La ficha Correspondencia de Word sirve, entre otras cosas, para:",
+  "opciones": {
+   "a": "Configurar la cuenta de correo.",
+   "b": "Enviar el documento por Outlook como adjunto.",
+   "c": "Revisar la ortografía de los correos.",
+   "d": "Crear sobres y etiquetas y combinar correspondencia."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 7.3",
+  "explicacion": "Correspondencia agrupa Sobres, Etiquetas y la combinación de correspondencia.",
+  "temas": {
+   "sacyl-aux": 26,
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 10
+ },
+ {
+  "id": "OFI-N065",
+  "enunciado": "En la ficha Revisar de Word NO está:",
+  "opciones": {
+   "a": "Restringir edición.",
+   "b": "Marca de agua.",
+   "c": "Control de cambios.",
+   "d": "Contar palabras."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 7.3",
+  "explicacion": "La marca de agua está en Diseño. Las otras tres sí están en Revisar.",
+  "temas": {
+   "sacyl-aux": 26,
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 10
+ },
+ {
+  "id": "OFI-N066",
+  "enunciado": "En la celda D12 está el total de días de espera. En E2 quieres el porcentaje de D2 sobre el total y arrastrar la fórmula hasta E11. ¿Qué escribes?",
+  "opciones": {
+   "a": "=D2/D12",
+   "b": "=$D$2/D12",
+   "c": "=D2/$D$12",
+   "d": "=D2*D12/100"
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 12.2 (plantilla oficial Q0075)",
+  "explicacion": "El total debe quedar fijo al copiar: $D$12. Con =D2/D12, al arrastrar pasaría a D13 (vacía) y daría #¡DIV/0!.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 12
+ },
+ {
+  "id": "OFI-N067",
+  "enunciado": "Quieres contar cuántas celdas de la columna C contienen 'URGENTE'. ¿Qué fórmula es correcta en Excel en español?",
+  "opciones": {
+   "a": "=CONTAR(C:C;\"URGENTE\")",
+   "b": "=CONTAR.SI(C:C;\"URGENTE\")",
+   "c": "=CONTAR.SI(C:C,\"URGENTE\")",
+   "d": "=CONTAR.SI(C:C;'URGENTE')"
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 12.4 (plantilla oficial Q0795)",
+  "explicacion": "Argumentos separados por punto y coma y texto entre comillas dobles. CONTAR solo cuenta números; las comillas simples no valen.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 12
+ },
+ {
+  "id": "OFI-N068",
+  "enunciado": "¿Qué función calcula la media aritmética de B2:B20?",
+  "opciones": {
+   "a": "=SUMA(B2:B20)/CONTARA(A:A)",
+   "b": "=PROMEDIO(B2:B20)",
+   "c": "=MEDIA(B2:B20)",
+   "d": "=MEDIANA(B2:B20)"
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 12.4 (plantillas oficiales Q0704 y otras)",
+  "explicacion": "PROMEDIO es la media. MEDIA no existe (daría #¿NOMBRE?); MEDIANA es el valor central.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 12
+ },
+ {
+  "id": "OFI-N069",
+  "enunciado": "¿Cuántos pacientes tienen más de 65 años (columna H) y prioridad 'PREFERENTE' (columna J)?",
+  "opciones": {
+   "a": "=CONTAR.SI(H2:H50;\">65\";J2:J50;\"PREFERENTE\")",
+   "b": "=SUMAR.SI.CONJUNTO(H2:H50;\">65\";J2:J50;\"PREFERENTE\")",
+   "c": "=CONTAR.SI.CONJUNTO(H2:H50;>65;J2:J50;PREFERENTE)",
+   "d": "=CONTAR.SI.CONJUNTO(H2:H50;\">65\";J2:J50;\"PREFERENTE\")"
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 12.4 (plantilla oficial Q0807)",
+  "explicacion": "Para varias condiciones se usa CONTAR.SI.CONJUNTO con cada criterio entre comillas. CONTAR.SI solo admite una condición; SUMAR suma en vez de contar.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 12
+ },
+ {
+  "id": "OFI-N070",
+  "enunciado": "Quieres sumar los importes (F2:F30) solo de las facturas de 'Salamanca' (columna B) con importe superior a 500. ¿Qué fórmula es correcta?",
+  "opciones": {
+   "a": "=SUMAR.SI.CONJUNTO(B2:B30;\"Salamanca\";F2:F30;\">500\")",
+   "b": "=SUMAR.SI(F2:F30;\"Salamanca\";\">500\")",
+   "c": "=SUMAR.SI.CONJUNTO(F2:F30;B2:B30;\"Salamanca\";F2:F30;\">500\")",
+   "d": "=SUMA.SI.CONJUNTO(F2:F30;B2:B30;Salamanca)"
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 12.4 (plantilla oficial Q0183)",
+  "explicacion": "En SUMAR.SI.CONJUNTO el rango a sumar va primero y después cada pareja rango-criterio.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 12
+ },
+ {
+  "id": "OFI-N071",
+  "enunciado": "La fórmula =BUSCARV(\"Zamora\";A2:D10;3;FALSO) devuelve:",
+  "opciones": {
+   "a": "La posición de Zamora dentro de la lista.",
+   "b": "El valor de la fila 3 del rango.",
+   "c": "El valor de la columna C de la fila donde está Zamora en la columna A.",
+   "d": "El valor de la columna D, aunque no encuentre Zamora."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 12.6 (plantilla oficial Q0724)",
+  "explicacion": "BUSCARV busca en la primera columna (A) y devuelve la tercera columna del rango (C). Con FALSO exige coincidencia exacta; si no la encuentra da #N/A. La posición la da COINCIDIR.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 12
+ },
+ {
+  "id": "OFI-N072",
+  "enunciado": "En una celda aparece #¡VALOR! tras escribir =K2+G2. La causa más probable es:",
+  "opciones": {
+   "a": "Se ha dividido entre cero.",
+   "b": "La columna es demasiado estrecha.",
+   "c": "K2 o G2 contiene texto y no puede sumarse.",
+   "d": "La función está mal escrita."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 12.9 (plantillas oficiales Q0716, Q0077)",
+  "explicacion": "#¡VALOR! = tipo de argumento no válido. Columna estrecha = #####; división entre cero = #¡DIV/0!; función mal escrita = #¿NOMBRE?.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 12
+ },
+ {
+  "id": "OFI-N073",
+  "enunciado": "Para hacer referencia a la celda B5 de la hoja 'Datos' desde otra hoja del mismo libro se escribe:",
+  "opciones": {
+   "a": "=Datos:B5",
+   "b": "=Datos;B5",
+   "c": "=Datos!B5",
+   "d": "=[Datos]B5"
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 12.2 (plantilla oficial Q0186)",
+  "explicacion": "El nombre de la hoja va seguido de '!'. Los corchetes se usan para el nombre de otro libro.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 12
+ },
+ {
+  "id": "OFI-N074",
+  "enunciado": "En B2 está el DNI '12345678Z'. ¿Qué fórmula devuelve solo la letra?",
+  "opciones": {
+   "a": "=LARGO(B2)",
+   "b": "=EXTRAE(B2;1;8)",
+   "c": "=IZQUIERDA(B2;1)",
+   "d": "=DERECHA(B2;1)"
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 12.7",
+  "explicacion": "DERECHA toma caracteres del final. IZQUIERDA daría '1'; EXTRAE(B2;1;8) daría los números; LARGO da 9.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": false,
+  "seccion": 12
+ },
+ {
+  "id": "OFI-N075",
+  "enunciado": "¿Qué devuelve =SI.ERROR(A2/B2;0) si B2 vale 0?",
+  "opciones": {
+   "a": "#¡DIV/0!",
+   "b": "0",
+   "c": "VERDADERO",
+   "d": "El valor de A2"
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 12.5 (plantilla oficial Q0079)",
+  "explicacion": "SI.ERROR devuelve el segundo argumento cuando la fórmula da error.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": false,
+  "seccion": 12
+ },
+ {
+  "id": "OFI-N076",
+  "enunciado": "Quieres escribir dos líneas dentro de la misma celda de Excel. Al final de la primera pulsas:",
+  "opciones": {
+   "a": "Ctrl + Intro",
+   "b": "Intro",
+   "c": "Alt + Intro",
+   "d": "Mayús + Intro"
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 11.4 (plantillas oficiales Q0074, Q0179)",
+  "explicacion": "Alt + Intro crea una nueva línea en la celda. Intro baja a la celda siguiente; Ctrl + Intro rellena la selección.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 11
+ },
+ {
+  "id": "OFI-N077",
+  "enunciado": "Tienes una tabla con los servicios en filas y quieres pegarla con los servicios en columnas. Usas:",
+  "opciones": {
+   "a": "Inicio > Orientación > 90 grados.",
+   "b": "Insertar > Tabla dinámica.",
+   "c": "Datos > Texto en columnas.",
+   "d": "Pegado especial > Transponer."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 11.4 (plantilla oficial Q0793)",
+  "explicacion": "Transponer convierte filas en columnas al pegar. Texto en columnas separa el contenido de una celda.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 11
+ },
+ {
+  "id": "OFI-N078",
+  "enunciado": "Para que la fila 1 con los títulos se imprima en todas las páginas, en Disposición de página > Imprimir títulos > Hoja escribes en 'Repetir filas en extremo superior':",
+  "opciones": {
+   "a": "$1:$1",
+   "b": "$1;$1",
+   "c": "1-1",
+   "d": "A1"
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 11.6 (plantilla oficial Q0790)",
+  "explicacion": "El rango de filas se escribe con dos puntos: $1:$1.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 11
+ },
+ {
+  "id": "OFI-N079",
+  "enunciado": "Al insertar una hoja nueva con Mayús + F11 en un libro, la hoja aparece:",
+  "opciones": {
+   "a": "En un libro nuevo.",
+   "b": "A la izquierda de la hoja activa.",
+   "c": "A la derecha de la hoja activa.",
+   "d": "Al final del libro."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 11.3 (plantilla oficial Q0715)",
+  "explicacion": "Se inserta a la izquierda de la hoja activa.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": false,
+  "seccion": 11
+ },
+ {
+  "id": "OFI-N080",
+  "enunciado": "Para obtener la espera máxima por especialidad con Subtotales, ¿qué debes hacer ANTES de Datos > Esquema > Subtotal?",
+  "opciones": {
+   "a": "Inmovilizar la fila superior.",
+   "b": "Proteger la hoja.",
+   "c": "Crear una tabla dinámica.",
+   "d": "Ordenar los datos por especialidad."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 13.3 (plantillas oficiales Q0801, Q0805, Q0811)",
+  "explicacion": "Subtotal crea un grupo cada vez que cambia el valor; si no está ordenado, los grupos se repiten.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 13
+ },
+ {
+  "id": "OFI-N081",
+  "enunciado": "Para que la columna 'Zona' solo admita elegir entre 'UE', 'Resto de Europa' y 'Otros' desde una lista desplegable, usas:",
+  "opciones": {
+   "a": "Datos > Validación de datos > Permitir: Lista.",
+   "b": "Revisar > Proteger hoja.",
+   "c": "Fórmulas > Administrador de nombres.",
+   "d": "Inicio > Formato condicional > Lista."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 13.4 (plantilla oficial Q0178)",
+  "explicacion": "La lista desplegable se crea con Validación de datos, en la ficha Datos.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 13
+ },
+ {
+  "id": "OFI-N082",
+  "enunciado": "Quieres que las dos primeras filas de la hoja se vean siempre al desplazarte hacia abajo. ¿Qué haces?",
+  "opciones": {
+   "a": "Disposición de página > Imprimir títulos > $1:$2.",
+   "b": "Vista > Dividir.",
+   "c": "Seleccionar la fila 3 > Vista > Inmovilizar paneles.",
+   "d": "Seleccionar la fila 2 > Vista > Inmovilizar paneles."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 13.6 (plantilla oficial Q0194)",
+  "explicacion": "Inmovilizar fija lo que hay por encima de la fila seleccionada: hay que seleccionar la fila 3. Imprimir títulos afecta al papel, no a la pantalla.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 13
+ },
+ {
+  "id": "OFI-N083",
+  "enunciado": "Para proteger con contraseña un libro de Excel y que no se añadan ni eliminen hojas, usas:",
+  "opciones": {
+   "a": "Revisar > Proteger libro.",
+   "b": "Vista > Proteger.",
+   "c": "Datos > Proteger libro.",
+   "d": "Fórmulas > Proteger."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 13.7 (plantilla oficial Q0085)",
+  "explicacion": "Proteger hoja y Proteger libro están en la ficha Revisar.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26,
+   "sacyl-adm": 32
+  },
+  "probable": true,
+  "seccion": 13
+ },
+ {
+  "id": "OFI-N084",
+  "enunciado": "Has creado una tabla dinámica y quieres añadir un campo 'Coste por día' que divida dos campos de la tabla. ¿Dónde está la opción?",
+  "opciones": {
+   "a": "Configuración de campo de valor > Resumir valores por.",
+   "b": "Fórmulas > Insertar función.",
+   "c": "Diseño > Cálculos > Campo calculado.",
+   "d": "Análisis de tabla dinámica > Cálculos > Campos, elementos y conjuntos > Campo calculado."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 14.5 (plantilla oficial Q0181)",
+  "explicacion": "El campo calculado está en Analizar/Análisis de tabla dinámica > Cálculos. 'Resumir valores por' solo cambia suma, cuenta o promedio.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26
+  },
+  "probable": true,
+  "seccion": 14
+ },
+ {
+  "id": "OFI-N085",
+  "enunciado": "Quieres que en un gráfico de columnas aparezca el valor de cada columna encima de ella. Añades el elemento:",
+  "opciones": {
+   "a": "Líneas de cuadrícula.",
+   "b": "Etiquetas de datos.",
+   "c": "Leyenda.",
+   "d": "Tabla de datos."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 14.3 (plantilla oficial Q0190)",
+  "explicacion": "Las etiquetas de datos muestran el valor en cada columna. La tabla de datos pone una tabla debajo del gráfico.",
+  "temas": {
+   "sacyl-aux": 27,
+   "jcyl-aux": 26
+  },
+  "probable": true,
+  "seccion": 14
+ },
+ {
+  "id": "OFI-N086",
+  "enunciado": "El protocolo que traduce un nombre como saludcastillayleon.es a su dirección IP es:",
+  "opciones": {
+   "a": "DHCP",
+   "b": "HTTP",
+   "c": "SMTP",
+   "d": "DNS"
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 16.2 (pregunta oficial Q0579)",
+  "explicacion": "DNS traduce nombres a IP. DHCP asigna IP; HTTP transfiere páginas; SMTP envía correo.",
+  "temas": {
+   "sacyl-aux": 28,
+   "jcyl-aux": 27
+  },
+  "probable": true,
+  "seccion": 16
+ },
+ {
+  "id": "OFI-N087",
+  "enunciado": "En la red de un hospital, los ordenadores reciben su dirección IP automáticamente al encenderse. Lo hace un servidor:",
+  "opciones": {
+   "a": "POP3",
+   "b": "DNS",
+   "c": "DHCP",
+   "d": "FTP"
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 16.2 (plantilla oficial Q0271, pregunta Q0581)",
+  "explicacion": "DHCP asigna las IP dinámicas. El tribunal pone como falsa que las asigne el servidor SMTP.",
+  "temas": {
+   "sacyl-aux": 28,
+   "jcyl-aux": 27
+  },
+  "probable": true,
+  "seccion": 16
+ },
+ {
+  "id": "OFI-N088",
+  "enunciado": "La diferencia entre HTTP y HTTPS es que HTTPS:",
+  "opciones": {
+   "a": "Solo funciona en Microsoft Edge.",
+   "b": "Es más antiguo.",
+   "c": "Cifra los datos que se transmiten.",
+   "d": "Solo sirve para descargar archivos."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 16.3 (plantilla oficial Q0691)",
+  "explicacion": "HTTPS añade una capa de seguridad con cifrado (candado). Sirve en cualquier navegador.",
+  "temas": {
+   "sacyl-aux": 28,
+   "jcyl-aux": 27
+  },
+  "probable": true,
+  "seccion": 16
+ },
+ {
+  "id": "OFI-N089",
+  "enunciado": "¿Qué protocolo sirve principalmente para transferir archivos entre un cliente y un servidor?",
+  "opciones": {
+   "a": "ARP",
+   "b": "DNS",
+   "c": "SMTP",
+   "d": "FTP"
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 16.3 (plantilla oficial Q0480)",
+  "explicacion": "FTP = File Transfer Protocol. SMTP envía correo; DNS traduce nombres; ARP relaciona IP y dirección física.",
+  "temas": {
+   "sacyl-aux": 28,
+   "jcyl-aux": 27
+  },
+  "probable": true,
+  "seccion": 16
+ },
+ {
+  "id": "OFI-N090",
+  "enunciado": "¿Cuál de estas direcciones IPv4 está bien escrita?",
+  "opciones": {
+   "a": "192.168.1.25",
+   "b": "192,168,1,25",
+   "c": "192.168.1.300",
+   "d": "192.168.1"
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 16.2 (plantilla oficial Q0271)",
+  "explicacion": "Una IPv4 tiene cuatro números del 0 al 255 separados por puntos. 300 se pasa de 255; la tercera usa comas; la cuarta tiene solo tres números.",
+  "temas": {
+   "sacyl-aux": 28,
+   "jcyl-aux": 27
+  },
+  "probable": true,
+  "seccion": 16
+ },
+ {
+  "id": "OFI-N091",
+  "enunciado": "Quieres buscar en Internet solo hojas de cálculo de Excel sobre 'presupuesto municipal'. ¿Qué operador usas?",
+  "opciones": {
+   "a": "filetype:",
+   "b": "link:",
+   "c": "define:",
+   "d": "site:"
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 16.5 (plantilla oficial Q1156)",
+  "explicacion": "filetype:xlsx limita la búsqueda a archivos de Excel. site: limita a un sitio web.",
+  "temas": {
+   "sacyl-aux": 28,
+   "jcyl-aux": 27
+  },
+  "probable": false,
+  "seccion": 16
+ },
+ {
+  "id": "OFI-N092",
+  "enunciado": "La red privada de la Junta para sus empleados, que usa la tecnología de Internet pero solo es accesible desde dentro, es:",
+  "opciones": {
+   "a": "Una intranet.",
+   "b": "Un buscador.",
+   "c": "Una extranet.",
+   "d": "Una WAN pública."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 16.1",
+  "explicacion": "Intranet = red privada interna. La extranet abre parte de ella a usuarios externos autorizados.",
+  "temas": {
+   "sacyl-aux": 28,
+   "jcyl-aux": 27
+  },
+  "probable": false,
+  "seccion": 16
+ },
+ {
+  "id": "OFI-N093",
+  "enunciado": "Para acreditar tu identidad en la sede electrónica de un organismo desde el navegador se usa:",
+  "opciones": {
+   "a": "Una cookie.",
+   "b": "Una extensión de bloqueo de anuncios.",
+   "c": "El certificado digital.",
+   "d": "El historial."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 16.4 (plantilla oficial Q0722)",
+  "explicacion": "El certificado digital (o DNIe, Cl@ve) identifica al usuario. Las cookies guardan datos de navegación.",
+  "temas": {
+   "sacyl-aux": 28,
+   "jcyl-aux": 27
+  },
+  "probable": false,
+  "seccion": 16
+ },
+ {
+  "id": "OFI-N094",
+  "enunciado": "¿Cuál de los siguientes NO es un navegador web?",
+  "opciones": {
+   "a": "Google Chrome.",
+   "b": "Microsoft Outlook.",
+   "c": "Mozilla Firefox.",
+   "d": "Microsoft Edge."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 17.1 (plantillas oficiales Q0279, Q0780)",
+  "explicacion": "Outlook es un programa de correo. Edge, Firefox y Chrome son navegadores.",
+  "temas": {
+   "sacyl-aux": 28,
+   "jcyl-aux": 27
+  },
+  "probable": true,
+  "seccion": 17
+ },
+ {
+  "id": "OFI-N095",
+  "enunciado": "En Chrome, Edge y Firefox, ¿qué atajo guarda la página actual en favoritos o marcadores?",
+  "opciones": {
+   "a": "Ctrl + D",
+   "b": "Ctrl + B",
+   "c": "Ctrl + J",
+   "d": "Ctrl + H"
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 17.3 (no verificado)",
+  "explicacion": "Ctrl + D guarda la página. Ctrl + H abre el historial; Ctrl + J las descargas.",
+  "temas": {
+   "sacyl-aux": 28,
+   "jcyl-aux": 27
+  },
+  "probable": false,
+  "seccion": 17
+ },
+ {
+  "id": "OFI-N096",
+  "enunciado": "Cierras sin querer una pestaña del navegador. ¿Qué atajo la vuelve a abrir?",
+  "opciones": {
+   "a": "Ctrl + Mayús + T",
+   "b": "Ctrl + T",
+   "c": "Ctrl + W",
+   "d": "Ctrl + N"
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 17.3 (no verificado)",
+  "explicacion": "Ctrl + Mayús + T reabre la última pestaña cerrada. Ctrl + T abre una nueva; Ctrl + W la cierra; Ctrl + N abre una ventana.",
+  "temas": {
+   "sacyl-aux": 28,
+   "jcyl-aux": 27
+  },
+  "probable": false,
+  "seccion": 17
+ },
+ {
+  "id": "OFI-N097",
+  "enunciado": "Navegar en una ventana InPrivate (Edge) o de incógnito (Chrome):",
+  "opciones": {
+   "a": "Te hace anónimo ante las webs y tu empresa.",
+   "b": "Evita que se guarden en el equipo el historial y las cookies de esa sesión.",
+   "c": "Bloquea todos los virus.",
+   "d": "Cifra todo tu tráfico como una VPN."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 17.2",
+  "explicacion": "Solo evita guardar datos en el propio equipo; no te hace anónimo ni protege de virus.",
+  "temas": {
+   "sacyl-aux": 28,
+   "jcyl-aux": 27
+  },
+  "probable": false,
+  "seccion": 17
+ },
+ {
+  "id": "OFI-N098",
+  "enunciado": "Debes enviar el mismo aviso a 30 pacientes sin que ninguno vea la dirección de los demás. ¿Dónde pones las direcciones?",
+  "opciones": {
+   "a": "Todas en Para.",
+   "b": "Todas en CCO.",
+   "c": "Todas en CC.",
+   "d": "Una en Para y el resto en CC."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 18.2 (plantillas oficiales Q0274, Q0714)",
+  "explicacion": "En CCO nadie ve a los demás destinatarios. En Para y CC todos se ven, lo que además vulneraría la protección de datos.",
+  "temas": {
+   "sacyl-aux": 29,
+   "jcyl-aux": 27
+  },
+  "probable": true,
+  "seccion": 18
+ },
+ {
+  "id": "OFI-N099",
+  "enunciado": "El campo CC de un correo sirve para:",
+  "opciones": {
+   "a": "Pedir confirmación de lectura.",
+   "b": "Enviar copia a otros destinatarios y que todos lo vean.",
+   "c": "Cifrar el mensaje.",
+   "d": "Enviar copia sin que los demás lo sepan."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 18.2 (plantilla oficial Q0870)",
+  "explicacion": "CC = copia visible. La copia oculta es CCO.",
+  "temas": {
+   "sacyl-aux": 29,
+   "jcyl-aux": 27
+  },
+  "probable": true,
+  "seccion": 18
+ },
+ {
+  "id": "OFI-N100",
+  "enunciado": "¿Qué protocolo se usa para ENVIAR correo electrónico?",
+  "opciones": {
+   "a": "HTTP",
+   "b": "SMTP",
+   "c": "IMAP",
+   "d": "POP3"
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 18.1 (plantilla oficial Q0282)",
+  "explicacion": "SMTP envía. POP3 e IMAP sirven para recibir; HTTP para páginas web.",
+  "temas": {
+   "sacyl-aux": 29,
+   "jcyl-aux": 27
+  },
+  "probable": true,
+  "seccion": 18
+ },
+ {
+  "id": "OFI-N101",
+  "enunciado": "En Outlook quieres que todos los correos con la palabra 'viajes' en el asunto vayan solos a una carpeta. ¿Es posible?",
+  "opciones": {
+   "a": "Sí, con Reglas (Inicio > Mover > Reglas).",
+   "b": "No, Outlook solo filtra por remitente.",
+   "c": "Solo en el Outlook de la web.",
+   "d": "Solo instalando un programa externo."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 18.5 (plantillas oficiales Q0723, Q0153)",
+  "explicacion": "Las reglas pueden actuar por remitente, por palabras del asunto y por otras condiciones.",
+  "temas": {
+   "sacyl-aux": 29,
+   "jcyl-aux": 27
+  },
+  "probable": true,
+  "seccion": 18
+ },
+ {
+  "id": "OFI-N102",
+  "enunciado": "Quieres escribir hoy un correo y que Outlook lo envíe mañana a las 9:00. ¿Qué ruta usas en el mensaje?",
+  "opciones": {
+   "a": "Opciones > Retrasar entrega > No entregar antes de.",
+   "b": "No es posible en Outlook de escritorio.",
+   "c": "Archivo > Programar.",
+   "d": "Enviar y recibir > Enviar más tarde."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 18.5 (plantilla oficial Q0154)",
+  "explicacion": "Retrasar entrega está en la ficha Opciones del mensaje.",
+  "temas": {
+   "sacyl-aux": 29,
+   "jcyl-aux": 27
+  },
+  "probable": true,
+  "seccion": 18
+ },
+ {
+  "id": "OFI-N103",
+  "enunciado": "En Outlook, para convocar una reunión con otro servicio se usa:",
+  "opciones": {
+   "a": "Diario.",
+   "b": "Calendario.",
+   "c": "Notas.",
+   "d": "Tareas."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 18.5 (plantilla oficial Q0708)",
+  "explicacion": "Las reuniones se crean en el Calendario (Nueva reunión), invitando a los asistentes.",
+  "temas": {
+   "sacyl-aux": 29,
+   "jcyl-aux": 27
+  },
+  "probable": true,
+  "seccion": 18
+ },
+ {
+  "id": "OFI-N104",
+  "enunciado": "La diferencia principal entre POP3 e IMAP es que IMAP:",
+  "opciones": {
+   "a": "Borra siempre los mensajes del servidor.",
+   "b": "Envía correo y POP3 lo recibe.",
+   "c": "Solo funciona con Gmail.",
+   "d": "Mantiene el correo en el servidor sincronizado en todos tus dispositivos."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 16.3 y 18.1",
+  "explicacion": "IMAP sincroniza dejando el correo en el servidor; POP3 lo descarga al equipo (y suele borrarlo del servidor). Ninguno de los dos envía.",
+  "temas": {
+   "sacyl-aux": 29,
+   "jcyl-aux": 27
+  },
+  "probable": false,
+  "seccion": 18
+ },
+ {
+  "id": "OFI-N105",
+  "enunciado": "Respondes a un correo que traía un PDF adjunto usando 'Responder'. El PDF:",
+  "opciones": {
+   "a": "No se incluye en la respuesta.",
+   "b": "Se convierte en un enlace.",
+   "c": "Se borra del mensaje original.",
+   "d": "Se envía de nuevo automáticamente."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 18.2",
+  "explicacion": "Responder no incluye los adjuntos; Reenviar sí.",
+  "temas": {
+   "sacyl-aux": 29,
+   "jcyl-aux": 27
+  },
+  "probable": false,
+  "seccion": 18
+ },
+ {
+  "id": "OFI-N106",
+  "enunciado": "¿Cuál de estas es una buena práctica al escribir un correo profesional?",
+  "opciones": {
+   "a": "Poner un asunto descriptivo y un mensaje breve y organizado.",
+   "b": "Cuanto más largo, más completo y mejor.",
+   "c": "Usar siempre 'Responder a todos'.",
+   "d": "Escribir todo en mayúsculas para que se lea mejor."
+  },
+  "correcta": "a",
+  "cita": "Texto OFI 18.3 (plantilla oficial Q0784)",
+  "explicacion": "Asunto claro y contenido breve y ordenado. Las mayúsculas equivalen a gritar.",
+  "temas": {
+   "sacyl-aux": 29,
+   "jcyl-aux": 27
+  },
+  "probable": false,
+  "seccion": 18
+ },
+ {
+  "id": "OFI-N107",
+  "enunciado": "En Outlook, respecto a los contactos, se puede:",
+  "opciones": {
+   "a": "Solo crear contactos nuevos desde cero.",
+   "b": "Ver, crear y editar contactos y listas de contactos.",
+   "c": "Solo agregar contactos desde un mensaje recibido.",
+   "d": "Hacer de todo menos enviar correos a listas."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 18.5 (plantilla oficial Q0058)",
+  "explicacion": "Outlook permite gestionar contactos y listas y enviar correos a ellas.",
+  "temas": {
+   "sacyl-aux": 29,
+   "jcyl-aux": 27
+  },
+  "probable": false,
+  "seccion": 18
+ },
+ {
+  "id": "OFI-N108",
+  "enunciado": "En una dirección de correo como ana.garcia@saludcastillayleon.es, la parte que va detrás de la arroba es:",
+  "opciones": {
+   "a": "El protocolo.",
+   "b": "La contraseña.",
+   "c": "El dominio.",
+   "d": "El nombre del usuario."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 18.1",
+  "explicacion": "Detrás de @ va el dominio del servidor de correo; delante, el nombre del buzón.",
+  "temas": {
+   "sacyl-aux": 29,
+   "jcyl-aux": 27
+  },
+  "probable": false,
+  "seccion": 18
+ },
+ {
+  "id": "OFI-N109",
+  "enunciado": "Varias compañeras quieren editar a la vez la misma hoja de Excel desde sus ordenadores. ¿Qué hace falta?",
+  "opciones": {
+   "a": "Enviarla por correo a cada una.",
+   "b": "Protegerla con Proteger libro.",
+   "c": "Guardarla en OneDrive o SharePoint y compartirla con permiso de edición.",
+   "d": "Guardarla como .xlsm."
+  },
+  "correcta": "c",
+  "cita": "Texto OFI 15.3",
+  "explicacion": "La coautoría funciona con archivos en la nube compartidos con permiso de edición. Enviar copias crea versiones distintas.",
+  "temas": {
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 15
+ },
+ {
+  "id": "OFI-N110",
+  "enunciado": "En Microsoft 365, el almacenamiento en la nube personal de cada usuario es:",
+  "opciones": {
+   "a": "Teams.",
+   "b": "OneDrive.",
+   "c": "SharePoint.",
+   "d": "Forms."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 15.2",
+  "explicacion": "OneDrive es personal; SharePoint es para equipos y organizaciones; Teams es chat y reuniones; Forms, formularios.",
+  "temas": {
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 15
+ },
+ {
+  "id": "OFI-N111",
+  "enunciado": "En un comentario de Word quieres avisar a tu compañero Luis para que revise un párrafo. Lo más adecuado es:",
+  "opciones": {
+   "a": "Cambiar el nombre de usuario de Office.",
+   "b": "Activar Marcar como final.",
+   "c": "Escribir su nombre en mayúsculas.",
+   "d": "Mencionarlo con @ en el comentario."
+  },
+  "correcta": "d",
+  "cita": "Texto OFI 15.3",
+  "explicacion": "La @mención le envía un aviso. Marcar como final pone el documento en solo lectura.",
+  "temas": {
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 15
+ },
+ {
+  "id": "OFI-N112",
+  "enunciado": "¿Qué servicio de Microsoft 365 reúne chat, canales de equipo, reuniones y archivos compartidos?",
+  "opciones": {
+   "a": "Access.",
+   "b": "Teams.",
+   "c": "OneNote.",
+   "d": "Outlook."
+  },
+  "correcta": "b",
+  "cita": "Texto OFI 15.2",
+  "explicacion": "Teams. Outlook es correo y calendario; OneNote, notas; Access, bases de datos.",
+  "temas": {
+   "jcyl-aux": 26
+  },
+  "probable": false,
+  "seccion": 15
+ }
+]

@@ -152,7 +152,7 @@ El **PAPPS** (Programa de Actividades Preventivas y de Promoción de la Salud) d
 ¿Qué nivel de prevención es la rehabilitación tras un ictus? | Terciaria | Niveles de prevención | b
 [3]
 ¿Quiénes fijaron en 1968 los criterios de cribado? | Wilson y Jungner | Criterios de cribado | c
-¿Cómo debe ser la etapa inicial de una enfermedad para poder cribarla? | Asintomática y detectable | Examen de Sacyl de 15-11-2023 | t
+¿Cómo debe ser la etapa inicial de una enfermedad para poder cribarla? | Asintomática y detectable | Examen de Sacyl de 22-10-2023 | t
 ¿Qué valor tiene un resultado positivo de cribado? | De presunción, hay que confirmarlo | Criterios de cribado | b
 ¿Qué es el sobrediagnóstico? | Detectar una enfermedad que nunca habría dado problemas | Riesgos del cribado | c
 ¿Se invita al cribado de cérvix a una mujer con histerectomía total? | No | Examen de Sacyl de 16-4-2023 | c

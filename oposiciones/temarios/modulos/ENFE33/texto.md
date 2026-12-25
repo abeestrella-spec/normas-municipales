@@ -20,7 +20,7 @@
 
 | Acceso | Uso |
 |---|---|
-| **Nasogástrica** tipo **Levin** | De **una luz**, para **alimentar** (2023) |
+| **Nasogástrica** tipo **Levin** | De **una luz**, para **alimentar** (2025) |
 | **Salem** | **Dos luces**, para **aspirar**. Puede usarse para alimentar un tiempo corto |
 | **Nasoyeyunal** | Riesgo de aspiración, mal vaciado gástrico |
 | **Gastrostomía (PEG)** | Largo plazo |
@@ -101,7 +101,7 @@ Va por la vena e incluye **glucosa, aminoácidos, lípidos**, agua, electrolitos
 |---|---|
 | **Mecánicas** | Neumotórax, trombosis, **embolia** gaseosa |
 | **Infecciosas** | **Sepsis por catéter**, la más temida. *Staphylococcus* y *Candida* |
-| **Metabólicas** | **Hiperglucemia**, la más frecuente. También **acidosis láctica** (2023), **realimentación** |
+| **Metabólicas** | **Hiperglucemia**, la más frecuente. También **acidosis láctica** (2024), **realimentación** |
 | **Hepáticas** | Esteatosis, colestasis |
 
 > **Trampa típica:** la **diarrea** es de la **enteral**, no de la parenteral (2023).

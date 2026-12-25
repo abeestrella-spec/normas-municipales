@@ -13,7 +13,7 @@
 | Riñón | Más filtrado. Más infecciones |
 | Digestivo | Náuseas, **pirosis**, estreñimiento |
 | Piel | Cloasma, línea alba, estrías |
-| **Mamas** | Aréola oscura, **tubérculos de Montgomery** y **red venosa de Haller** (venas visibles bajo la piel, 2023) |
+| **Mamas** | Aréola oscura, **tubérculos de Montgomery** y **red venosa de Haller** (venas visibles bajo la piel, 2024) |
 
 **Signos:** Chadwick (cérvix y vagina violáceos), Hegar (istmo blando) y Goodell (cérvix blando).
 

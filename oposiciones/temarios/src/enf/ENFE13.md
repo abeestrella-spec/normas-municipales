@@ -158,7 +158,7 @@ La norma es el **[Decreto 204/1994, de 15 de septiembre](https://www.saludcastil
 ¿Qué microorganismo controla el autoclave? | Geobacillus stearothermophilus | Examen de Sacyl de 17-10-2026 | c
 ¿Qué comprueba el test de Bowie-Dick? | La penetración del vapor | Controles de esterilización | c
 ¿Qué material no admite el gas plasma? | Celulosa, líquidos y polvos | Métodos de esterilización | c
-¿Necesita guantes estériles una extracción de sangre? | No | Examen de Sacyl de 15-11-2023 | t
+¿Necesita guantes estériles una extracción de sangre? | No | Examen de Sacyl de 1-12-2024 | t
 [4]
 ¿Desde cuándo se considera nosocomial una infección? | Desde las 48-72 horas del ingreso, si no estaba presente ni incubándose | Examen de Sacyl de 19-12-2026 | b
 ¿Cuántos momentos de higiene de manos son antes y cuántos después? | Dos antes y tres después | OMS, cinco momentos | c

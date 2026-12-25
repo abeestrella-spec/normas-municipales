@@ -107,7 +107,7 @@ Vuelve a casa **el mismo día**. **Candidatos:** ASA I, II y **III estable**; ci
 
 ## 6. Suturas
 
-**Hilos.** **Absorbibles:** Vicryl, Dexon, Monocryl, PDS. **No absorbibles:** seda, nailon, polipropileno, acero. **Catgut:** **prohibido**, no se usa (2023). **Grosor:** cuantos **más ceros, más fino**.
+**Hilos.** **Absorbibles:** Vicryl, Dexon, Monocryl, PDS. **No absorbibles:** seda, nailon, polipropileno, acero. **Catgut:** **prohibido**, no se usa (2025). **Grosor:** cuantos **más ceros, más fino**.
 
 | Técnica | Rasgo |
 |---|---|
@@ -177,7 +177,7 @@ Vuelve a casa **el mismo día**. **Candidatos:** ASA I, II y **III estable**; ci
 ¿Dónde contraindica el examen el vasoconstrictor? | En dedos, nariz, oreja y pene | Examen de Sacyl de 22-10-2023 | b
 [6]
 ¿Qué sutura causa mayor isquemia? | La continua simple | Examen de Sacyl de 16-4-2023 | c
-¿Se usa el catgut en cirugía menor? | No, está prohibido | Examen de Sacyl de 15-11-2023 | t
+¿Se usa el catgut en cirugía menor? | No, está prohibido | Examen de Sacyl de 15-3-2025 | t
 ¿Cuándo se retiran los puntos de la cara? | A los 3-5 días | Suturas | b
 ¿Qué hilo es más fino, 2/0 o 5/0? | 5/0 | Suturas | t
 [7]

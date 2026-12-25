@@ -69,7 +69,7 @@ Según la OMS: hemoglobina menor de **13 g/dl** en hombres, **12** en mujeres y 
 | | **Hodgkin** | **No Hodgkin** |
 |---|---|---|
 | Célula | **Reed-Sternberg** (2023) | Varias |
-| Extensión | Ordenada. **Un solo grupo axial**, cervical o mediastínico (2023) | Muchos grupos, **fuera** del ganglio |
+| Extensión | Ordenada. **Un solo grupo axial**, cervical o mediastínico (2025) | Muchos grupos, **fuera** del ganglio |
 | Pronóstico | Mejor | Variable |
 
 **Síntomas B: fiebre, sudor nocturno y pérdida de más del 10 % del peso** en 6 meses.
@@ -128,7 +128,7 @@ Fuente práctica: [guía de transfusión del INGESA](https://ingesa.sanidad.gob.
 
 **Tardías:** hemólisis a los días, sobrecarga de **hierro** e infecciones.
 
-> **Trampa típica:** la **transmisión de infecciones no** es una complicación **aguda** (2019). La **septicemia no** es de causa **inmunológica** (2023).
+> **Trampa típica:** la **transmisión de infecciones no** es una complicación **aguda** (2019). La **septicemia no** es de causa **inmunológica** (2024).
 
 ## Para recordar
 
@@ -175,7 +175,7 @@ Fuente práctica: [guía de transfusión del INGESA](https://ingesa.sanidad.gob.
 ¿Qué reacción sube la temperatura 1 °C sin hemólisis ni hipotensión? | La febril no hemolítica | Examen de Sacyl de 17-10-2026 | b
 ¿Cómo se previene la sobrecarga en un cardiópata? | Unidad en 3-4 horas y diurético entre unidades | Examen de Sacyl de 19-12-2026 | c
 ¿Cómo está la tensión en la TACO y en la TRALI? | Alta en la TACO y baja en la TRALI | Reacciones transfusionales | c
-¿Es inmunológica la sepsis por transfusión? | No | Examen de Sacyl de 15-11-2023 | t
+¿Es inmunológica la sepsis por transfusión? | No | Examen de Sacyl de 1-12-2024 | t
 @@MAPA
 # Sangre
 ## Anemias

@@ -95,7 +95,7 @@ Tratamiento: **benzodiacepinas** (diazepam, o **lorazepam** si hay daño hepáti
 
 ## 5. Heroína y otros opioides
 
-**La tríada de la sobredosis:** **pupilas puntiformes (miosis), inconsciencia y depresión respiratoria** (2023). También **hipotermia**, bradicardia e hipotensión.
+**La tríada de la sobredosis:** **pupilas puntiformes (miosis), inconsciencia y depresión respiratoria** (2025). También **hipotermia**, bradicardia e hipotensión.
 
 > **Trampa típica:** la **meperidina** no da miosis (2019).
 
@@ -157,9 +157,9 @@ En orina se detecta hasta **30 días** o más en consumidores habituales. La coc
 ¿Qué droga ilegal se consume más en España? | El cannabis | EDADES 2026 | b
 ¿De qué año es el Plan Nacional sobre Drogas? | De 1985 | Plan Nacional sobre Drogas | c
 [3]
-¿Qué mide el test de Richmond? | La motivación para dejar de fumar | Examen de Sacyl de 15-11-2023 | b
+¿Qué mide el test de Richmond? | La motivación para dejar de fumar | Examen de Sacyl de 1-12-2024 | b
 ¿Qué mide el test de Fagerström? | La dependencia física a la nicotina | Examen de Sacyl de 22-10-2023 | b
-¿Qué mide el test de Glover-Nilsson? | La dependencia psicológica, social y gestual | Examen de Sacyl de 15-11-2023 | c
+¿Qué mide el test de Glover-Nilsson? | La dependencia psicológica, social y gestual | Examen de Sacyl de 15-3-2025 | c
 ¿Qué indica un Fagerström de 6? | Dependencia moderada | Examen de Sacyl de 22-10-2023 | c
 ¿En qué enfermedad se evita el bupropión? | En la epilepsia | Tratamiento del tabaquismo | c
 [4]
@@ -169,7 +169,7 @@ En orina se detecta hasta **30 días** o más en consumidores habituales. La coc
 ¿Cuándo aparece el delirium tremens? | Entre las 48 y las 96 horas de abstinencia | Abstinencia alcohólica | c
 ¿En qué se distingue la alucinosis del delirium tremens? | En la alucinosis la conciencia está clara | Examen de Sacyl de 12-5-2019 | t
 [5]
-¿Cuál es la tríada de la sobredosis de opioides? | Miosis, inconsciencia y depresión respiratoria | Examen de Sacyl de 15-11-2023 | b
+¿Cuál es la tríada de la sobredosis de opioides? | Miosis, inconsciencia y depresión respiratoria | Examen de Sacyl de 15-3-2025 | b
 ¿Por qué hay que observar tras dar naloxona? | Porque dura menos que el opioide | Naloxona | c
 ¿Cómo están las pupilas en la abstinencia de heroína? | Dilatadas | Abstinencia de opioides | t
 [6]

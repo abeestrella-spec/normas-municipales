@@ -78,7 +78,7 @@ Con 22,5 hay riesgo (2023). La versión corta tiene 14 puntos: 12-14, normal; 8-
 
 **Barthel:** menos de **20**, total; **20-35**, grave; **40-55**, moderada; **60 o más**, leve; **100**, independiente (90 si va en silla de ruedas).
 
-> **Trampa típica:** un Barthel de **30** se completa con **Lawton** para valorar las instrumentales (respuesta oficial de 2023). La primera función que se pierde es el **baño** y la última, **comer**.
+> **Trampa típica:** un Barthel de **30** se completa con **Lawton** para valorar las instrumentales (respuesta oficial de 2025). La primera función que se pierde es el **baño** y la última, **comer**.
 
 **Mental**
 

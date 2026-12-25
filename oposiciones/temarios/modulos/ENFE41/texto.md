@@ -67,7 +67,7 @@ Según la OMS: hemoglobina menor de **13 g/dl** en hombres, **12** en mujeres y 
 | | **Hodgkin** | **No Hodgkin** |
 |---|---|---|
 | Célula | **Reed-Sternberg** (2023) | Varias |
-| Extensión | Ordenada. **Un solo grupo axial**, cervical o mediastínico (2023) | Muchos grupos, **fuera** del ganglio |
+| Extensión | Ordenada. **Un solo grupo axial**, cervical o mediastínico (2025) | Muchos grupos, **fuera** del ganglio |
 | Pronóstico | Mejor | Variable |
 
 **Síntomas B: fiebre, sudor nocturno y pérdida de más del 10 % del peso** en 6 meses.
@@ -126,7 +126,7 @@ Fuente práctica: [guía de transfusión del INGESA](https://ingesa.sanidad.gob.
 
 **Tardías:** hemólisis a los días, sobrecarga de **hierro** e infecciones.
 
-> **Trampa típica:** la **transmisión de infecciones no** es una complicación **aguda** (2019). La **septicemia no** es de causa **inmunológica** (2023).
+> **Trampa típica:** la **transmisión de infecciones no** es una complicación **aguda** (2019). La **septicemia no** es de causa **inmunológica** (2024).
 
 ## Para recordar
 

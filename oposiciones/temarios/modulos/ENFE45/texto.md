@@ -76,7 +76,7 @@ Valorar **al ingreso** (primeras 8 horas o primera visita) y repetir con los cam
 
 | Puntos | Riesgo |
 |---|---|
-| **12 o menos** | **Alto** (un 10 se preguntó en 2023) |
+| **12 o menos** | **Alto** (un 10 se preguntó en 2024) |
 | 13-14 | Moderado |
 | **15-16** (15-18 si tiene más de 75 años) | **Bajo** (un 16, diciembre de 2026) |
 
@@ -86,7 +86,7 @@ La **sexta** subescala, roce y cizalla, puntúa de **1 a 3**; las demás, de 1 a
 
 **EMINA:** creada por el **Instituto Catalán de la Salud** (2026). 0, sin riesgo; **1-3, bajo; 4-7, medio; 8-15, alto**.
 
-> **Trampa típica:** **EMINA no** valora el **estado físico** (2023): ese es de Norton. Y puntúa **al revés**.
+> **Trampa típica:** **EMINA no** valora el **estado físico** (2025): ese es de Norton. Y puntúa **al revés**.
 
 ## 5. Prevención
 

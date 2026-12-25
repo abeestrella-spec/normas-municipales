@@ -15,7 +15,7 @@
 | Riñón | Más filtrado. Más infecciones |
 | Digestivo | Náuseas, **pirosis**, estreñimiento |
 | Piel | Cloasma, línea alba, estrías |
-| **Mamas** | Aréola oscura, **tubérculos de Montgomery** y **red venosa de Haller** (venas visibles bajo la piel, 2023) |
+| **Mamas** | Aréola oscura, **tubérculos de Montgomery** y **red venosa de Haller** (venas visibles bajo la piel, 2024) |
 
 **Signos:** Chadwick (cérvix y vagina violáceos), Hegar (istmo blando) y Goodell (cérvix blando).
 
@@ -167,7 +167,7 @@
 @@TARJETAS
 [1]
 ¿Cuánto pesa el útero a término? | Entre 1.000 y 1.100 gramos | Examen de Sacyl de 12-5-2019 | c
-¿Qué es la red venosa de Haller? | Las venas visibles bajo la piel de las mamas | Examen de Sacyl de 15-11-2023 | c
+¿Qué es la red venosa de Haller? | Las venas visibles bajo la piel de las mamas | Examen de Sacyl de 1-12-2024 | c
 ¿Qué postura evita la compresión de la cava? | El decúbito lateral izquierdo | Hipotensión supina | b
 ¿Qué busca la segunda maniobra de Leopold? | El dorso fetal | Maniobras de Leopold | c
 ¿En qué semanas se busca el estreptococo B? | Entre la 35 y la 37 | Control prenatal | c

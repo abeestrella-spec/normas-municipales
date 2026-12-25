@@ -84,7 +84,7 @@
 | Dolor | **Poco o ninguno** | **Mucho**, peor tumbado |
 | Sitio | **Zonas de presión**, planta | Dedos, bordes |
 
-> **Trampa típica:** el **dolor** frecuente que empeora tumbado es **isquémico**, no neuropático (2023).
+> **Trampa típica:** el **dolor** frecuente que empeora tumbado es **isquémico**, no neuropático (2024).
 
 **Clasificaciones:** **Wagner** (0-5) y **Texas**. Tratar: **descarga** de la presión, desbridar, infección y riego. **Charcot:** pie rojo, caliente y deformado, sin herida.
 
@@ -150,7 +150,7 @@
 ¿Qué se corrige antes de poner insulina en la cetoacidosis? | El volumen y el potasio bajo | Cetoacidosis | c
 [5]
 ¿Qué explora el monofilamento de Semmes-Weinstein? | La sensibilidad protectora del pie | Examen de Sacyl de 12-5-2019 | b
-¿Duele la úlcera neuropática? | Poco o nada | Examen de Sacyl de 15-11-2023 | t
+¿Duele la úlcera neuropática? | Poco o nada | Examen de Sacyl de 1-12-2024 | t
 ¿Se pone crema entre los dedos del pie? | No | Pie diabético | b
 ¿Cada cuánto se revisan los pies de un diabético sin riesgo? | Cada año | Pie diabético | b
 [6]

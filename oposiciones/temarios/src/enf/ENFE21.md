@@ -80,7 +80,7 @@ Con 22,5 hay riesgo (2023). La versión corta tiene 14 puntos: 12-14, normal; 8-
 
 **Barthel:** menos de **20**, total; **20-35**, grave; **40-55**, moderada; **60 o más**, leve; **100**, independiente (90 si va en silla de ruedas).
 
-> **Trampa típica:** un Barthel de **30** se completa con **Lawton** para valorar las instrumentales (respuesta oficial de 2023). La primera función que se pierde es el **baño** y la última, **comer**.
+> **Trampa típica:** un Barthel de **30** se completa con **Lawton** para valorar las instrumentales (respuesta oficial de 2025). La primera función que se pierde es el **baño** y la última, **comer**.
 
 **Mental**
 
@@ -143,7 +143,7 @@ Le siguieron el Plan de Acción para las Personas Mayores **2003-2007**, la **Le
 [2]
 ¿Qué valvulopatía es la más frecuente en mayores? | La estenosis aórtica | Envejecimiento cardiovascular | t
 ¿Qué sonidos se pierden en la presbiacusia? | Los agudos | Envejecimiento sensorial | c
-¿Qué es el arco senil? | Un anillo blanquecino alrededor del iris | Examen de Sacyl de 15-11-2023 | b
+¿Qué es el arco senil? | Un anillo blanquecino alrededor del iris | Examen de Sacyl de 15-3-2025 | b
 ¿Perciben más el calor las personas mayores? | No, lo perciben menos | Examen de Sacyl de 15-11-2023 | t
 ¿Puede haber infección grave sin fiebre en un mayor? | Sí | Presentación atípica | b
 [3]

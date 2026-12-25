@@ -98,7 +98,7 @@
 ## 5. Otras vías
 
 - **Intraósea.** Urgencia sin vena. **Tibia proximal** y húmero. Mismas dosis que IV. Menos de **24 horas**. No en hueso fracturado.
-- **Intratecal.** **En el líquido cefalorraquídeo**, por punción lumbar (2023): anestésicos, opioides, antibióticos o quimioterapia. En bolo o con catéter continuo. **Compresión medular aguda, contraindicada** (2023). **La vincristina intratecal es mortal.**
+- **Intratecal.** **En el líquido cefalorraquídeo**, por punción lumbar (2024): anestésicos, opioides, antibióticos o quimioterapia. En bolo o con catéter continuo. **Compresión medular aguda, contraindicada** (2023). **La vincristina intratecal es mortal.**
 - **Epidural.** Espacio epidural. Vigilar **bloqueo motor**, tensión y respiración.
 - **Punción lumbar:** L3-L4 o L4-L5, posición **fetal**. Descartar **hipertensión intracraneal**.
 - **Intraarterial, intraarticular, intraperitoneal**: técnica médica con asistencia de enfermería.
@@ -165,7 +165,7 @@ Citostáticos: véase el tema 43. **Después de administrar:** no reencapuchar, 
 ¿En qué postura se coloca una embolia gaseosa? | Lateral izquierdo con la cabeza baja | Complicaciones intravenosas | c
 ¿Qué catéter es más grueso, 16 G o 22 G? | El de 16 G | Vía venosa | t
 [5]
-¿Cómo se llama la vía que llega al líquido cefalorraquídeo? | Intratecal | Examen de Sacyl de 15-11-2023 | b
+¿Cómo se llama la vía que llega al líquido cefalorraquídeo? | Intratecal | Examen de Sacyl de 1-12-2024 | b
 ¿Se indica la vía intratecal en la compresión medular aguda? | No | Examen de Sacyl de 22-10-2023 | t
 ¿Dónde se coloca la vía intraósea de urgencia en el niño? | En la tibia proximal | Vía intraósea | b
 [6]

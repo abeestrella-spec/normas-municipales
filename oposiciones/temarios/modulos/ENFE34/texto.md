@@ -23,7 +23,7 @@
 
 ## 2. Ictus
 
-**Isquémico, 80-85 %** (trombótico, embólico por **fibrilación auricular**, lacunar) y **hemorrágico, 15-20 %**. El **principal factor de riesgo es la hipertensión** (2023). **Ataque isquémico transitorio:** clínica breve **sin infarto** en la imagen. Aviso de ictus.
+**Isquémico, 80-85 %** (trombótico, embólico por **fibrilación auricular**, lacunar) y **hemorrágico, 15-20 %**. El **principal factor de riesgo es la hipertensión** (2024). **Ataque isquémico transitorio:** clínica breve **sin infarto** en la imagen. Aviso de ictus.
 
 **Reconocer:** **FAST** o Cincinnati: **cara, brazo, habla** y tiempo. **RACE:** probabilidad de gran vaso (5 o más; el documento de Castilla y León deriva con **más de 4**). **NIHSS: de 0 a 42** (diciembre de 2026). **Rankin:** discapacidad, de 0 a 6.
 

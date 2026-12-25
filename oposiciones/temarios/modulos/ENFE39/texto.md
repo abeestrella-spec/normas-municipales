@@ -98,7 +98,7 @@ Lo más frecuente en el adulto son las **metástasis**: **mama, próstata, pulm�
 | **Sindactilia** | Dedo unido al de al lado |
 | **Robert-Jones** | Compresivo de rodilla y tobillo |
 
-**Vendaje funcional (tape):** esguinces leves, laxitud, roturas de fibras. **No en fracturas** (2023), roturas totales, heridas, edema o mala circulación.
+**Vendaje funcional (tape):** esguinces leves, laxitud, roturas de fibras. **No en fracturas** (2024), roturas totales, heridas, edema o mala circulación.
 
 **Bastón y muletas.** El bastón va en la mano **contraria** a la pierna enferma. **Subir:** primero la **sana**. **Bajar:** pasamanos, **ayuda**, pierna **enferma** y después **sana** (2023). «El sano sube al cielo y el malo baja al infierno.»
 

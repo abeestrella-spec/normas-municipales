@@ -100,7 +100,7 @@ Lo más frecuente en el adulto son las **metástasis**: **mama, próstata, pulm�
 | **Sindactilia** | Dedo unido al de al lado |
 | **Robert-Jones** | Compresivo de rodilla y tobillo |
 
-**Vendaje funcional (tape):** esguinces leves, laxitud, roturas de fibras. **No en fracturas** (2023), roturas totales, heridas, edema o mala circulación.
+**Vendaje funcional (tape):** esguinces leves, laxitud, roturas de fibras. **No en fracturas** (2024), roturas totales, heridas, edema o mala circulación.
 
 **Bastón y muletas.** El bastón va en la mano **contraria** a la pierna enferma. **Subir:** primero la **sana**. **Bajar:** pasamanos, **ayuda**, pierna **enferma** y después **sana** (2023). «El sano sube al cielo y el malo baja al infierno.»
 
@@ -146,7 +146,7 @@ Cite las 6 P del síndrome compartimental | Dolor, presión, falta de pulso, pal
 [7]
 ¿Qué vendaje se usa en la fractura de húmero proximal? | El de Velpeau | Examen de Sacyl de 22-10-2023 | b
 ¿En qué sentido se venda un miembro? | De distal a proximal | Examen de Sacyl de 19-12-2026 | b
-¿Se usa el vendaje funcional en las fracturas? | No | Examen de Sacyl de 15-11-2023 | t
+¿Se usa el vendaje funcional en las fracturas? | No | Examen de Sacyl de 1-12-2024 | t
 ¿Qué pierna baja primero la escalera? | La enferma, después de la ayuda | Examen de Sacyl de 16-4-2023 | b
 ¿En qué mano se lleva el bastón? | En la contraria a la pierna enferma | Ayudas para la marcha | t
 @@MAPA

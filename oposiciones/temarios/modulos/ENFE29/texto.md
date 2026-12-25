@@ -106,7 +106,7 @@ El proceso de 2015 usaba **CRG** como agrupador. Desde **2020** se usan los **GM
 5. **Situación crítica:** urgencias. La enfermera de triaje lo identifica como **G3**.
 6. **Alta:** informe médico y de **cuidados**, **conciliación** de la medicación y aviso a primaria.
 
-**La enfermera gestora de casos** hace de **enlace**: coordina el plan de cuidados con la enfermera de primaria **antes de la salida** del hospital (diciembre de 2026). El conocimiento de la **valoración integral** es una de sus competencias **científico-técnicas** (2023).
+**La enfermera gestora de casos** hace de **enlace**: coordina el plan de cuidados con la enfermera de primaria **antes de la salida** del hospital (diciembre de 2026). El conocimiento de la **valoración integral** es una de sus competencias **científico-técnicas** (2025).
 
 **Continuidad asistencial:** coordinación entre **profesionales, niveles y recursos** (diciembre de 2026).
 

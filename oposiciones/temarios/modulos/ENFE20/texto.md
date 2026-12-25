@@ -24,7 +24,7 @@
 
 *Vacunado:* solo **anti-HBs** positivo. *Pasó la enfermedad:* anti-HBs **y** anti-HBc positivos.
 
-**Clínica:** fase prodrómica (cansancio, náuseas), **ictérica** (orina oscura, heces claras, prurito) y convalecencia. Complicaciones: **fulminante** (encefalopatía y coagulopatía), **crónica**, cirrosis y hepatocarcinoma. La «eosinofílica» no es una complicación habitual (2023).
+**Clínica:** fase prodrómica (cansancio, náuseas), **ictérica** (orina oscura, heces claras, prurito) y convalecencia. Complicaciones: **fulminante** (encefalopatía y coagulopatía), **crónica**, cirrosis y hepatocarcinoma. La «eosinofílica» no es una complicación habitual (2024).
 
 **Tratamiento:** A, de soporte. B crónica, antivirales (tenofovir, entecavir). **C, antivirales de acción directa: 8-12 semanas y más del 95 % de curación**.
 
@@ -83,7 +83,7 @@ Complicaciones: hemoptisis, derrame, toxicidad y **resistencia**. El ictus no lo
 
 **Fases:** primoinfección (parecida a una mononucleosis), **latencia** larga y **sida**.
 
-**Sida:** VIH con **CD4 por debajo de 200/mm³** o una **enfermedad definitoria**: neumonía por ***Pneumocystis jirovecii***, tuberculosis, **sarcoma de Kaposi**, toxoplasmosis cerebral, citomegalovirus, candidiasis esofágica, criptococosis, linfoma o cáncer de cérvix invasivo. ***Plasmodium falciparum*** (paludismo) **no** está ligado al sida (2023).
+**Sida:** VIH con **CD4 por debajo de 200/mm³** o una **enfermedad definitoria**: neumonía por ***Pneumocystis jirovecii***, tuberculosis, **sarcoma de Kaposi**, toxoplasmosis cerebral, citomegalovirus, candidiasis esofágica, criptococosis, linfoma o cáncer de cérvix invasivo. ***Plasmodium falciparum*** (paludismo) **no** está ligado al sida (2024).
 
 **Diagnóstico:** **ELISA** de **cuarta generación** (anticuerpos y antígeno **p24**) y confirmación con inmunotransferencia (**Western blot**) o carga viral. **Periodo ventana:** tiempo entre la infección y la detección. Con cuarta generación, hasta **6 semanas**. Con pruebas rápidas o autotest, 3 meses.
 

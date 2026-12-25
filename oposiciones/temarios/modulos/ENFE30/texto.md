@@ -20,7 +20,7 @@
 
 **LADME: liberación, absorción, distribución, metabolismo y excreción.**
 
-- **Absorción.** Pasa a la sangre. **Biodisponibilidad:** **cantidad inalterada** que llega a la sangre y **velocidad** a la que lo hace (2023). La vía **IV es el 100 %**.
+- **Absorción.** Pasa a la sangre. **Biodisponibilidad:** **cantidad inalterada** que llega a la sangre y **velocidad** a la que lo hace (2025). La vía **IV es el 100 %**.
 - **Primer paso hepático:** el hígado destruye parte de lo tomado por vía **oral**. Se evita con la **sublingual**, la transdérmica o la parenteral.
 - **Distribución.** Unido a **albúmina** o libre. Solo actúa el **libre**. Con **poca albúmina**, más efecto. Barrera hematoencefálica y placenta.
 - **Metabolismo**, sobre todo en el **hígado**:
@@ -52,7 +52,7 @@
 | **Farmacocinéticas** | **Farmacodinámicas** |
 |---|---|
 | Cambian la **concentración** | Cambian el **efecto** |
-| **Quelación:** hierro, calcio o lácteos impiden absorber **quinolonas** y **tetraciclinas** (2023) | **Sinergia, suma** o antagonismo (2019) |
+| **Quelación:** hierro, calcio o lácteos impiden absorber **quinolonas** y **tetraciclinas** (2024) | **Sinergia, suma** o antagonismo (2019) |
 | **Inductores** (rifampicina, hierba de San Juan, tabaco): **menos** efecto | Alcohol y benzodiacepinas |
 | **Inhibidores** (**zumo de pomelo**, claritromicina, azoles): **más** efecto | AINE con anticoagulante: hemorragia |
 
@@ -67,7 +67,7 @@
 | **Efecto colateral** | Consecuencia **indirecta** de la acción principal (respuesta oficial de 2026) | |
 | **Efecto secundario** | Ligado a otra acción del fármaco | Boca seca con antihistamínicos |
 | **Toxicidad** | Por **exceso** de dosis o **acumulación** | **Digoxina** |
-| **Idiosincrasia** | Respuesta **anormal, cualitativamente distinta**, de origen **genético** (2019 y 2023) | Anemia hemolítica en déficit de G6PD |
+| **Idiosincrasia** | Respuesta **anormal, cualitativamente distinta**, de origen **genético** (2019 y 2025) | Anemia hemolítica en déficit de G6PD |
 | **Alergia o hipersensibilidad** | **Inmunológica**. No depende de la dosis | Penicilina |
 | **Teratogenia** | Malformación del feto | **Talidomida**, isotretinoína, valproato |
 
@@ -107,7 +107,7 @@ Detecta, evalúa y previene reacciones adversas tras la comercialización. Norma
 
 ## 7. Grupos frecuentes
 
-**Opioides.** Menores: **codeína y tramadol** (2023). Mayores: morfina, fentanilo. **Naturales:** morfina, codeína. **Semisintéticos: heroína**, oxicodona, buprenorfina (2023). **Sintéticos:** fentanilo, metadona, meperidina.
+**Opioides.** Menores: **codeína y tramadol** (2023). Mayores: morfina, fentanilo. **Naturales:** morfina, codeína. **Semisintéticos: heroína**, oxicodona, buprenorfina (2024). **Sintéticos:** fentanilo, metadona, meperidina.
 
 **Anticoagulantes y antiagregantes:**
 

@@ -25,7 +25,7 @@
 
 ## 2. Ictus
 
-**Isquémico, 80-85 %** (trombótico, embólico por **fibrilación auricular**, lacunar) y **hemorrágico, 15-20 %**. El **principal factor de riesgo es la hipertensión** (2023). **Ataque isquémico transitorio:** clínica breve **sin infarto** en la imagen. Aviso de ictus.
+**Isquémico, 80-85 %** (trombótico, embólico por **fibrilación auricular**, lacunar) y **hemorrágico, 15-20 %**. El **principal factor de riesgo es la hipertensión** (2024). **Ataque isquémico transitorio:** clínica breve **sin infarto** en la imagen. Aviso de ictus.
 
 **Reconocer:** **FAST** o Cincinnati: **cara, brazo, habla** y tiempo. **RACE:** probabilidad de gran vaso (5 o más; el documento de Castilla y León deriva con **más de 4**). **NIHSS: de 0 a 42** (diciembre de 2026). **Rankin:** discapacidad, de 0 a 6.
 
@@ -158,7 +158,7 @@ La [guía americana de 2026](https://professional.heart.org/en/science-news/2026
 ¿Cuál es la ventana estándar de la fibrinólisis en minutos? | 270 | Examen de Sacyl de 17-10-2026 | b
 ¿Hasta cuántas horas se activa el Código Ictus en Castilla y León? | Hasta 24 | Código Ictus de Castilla y León | c
 ¿Cada cuánto se toma la tensión las 2 primeras horas tras la fibrinólisis? | Cada 15 minutos | Examen de Sacyl de 16-4-2023 | c
-¿Cuál es el principal factor de riesgo del ictus? | La hipertensión arterial | Examen de Sacyl de 15-11-2023 | b
+¿Cuál es el principal factor de riesgo del ictus? | La hipertensión arterial | Examen de Sacyl de 1-12-2024 | b
 ¿Qué suero se evita en el ictus agudo? | El glucosado | Código Ictus | c
 [3]
 ¿Desde cuántos minutos se considera estado epiléptico una crisis tónico-clónica? | Desde cinco | Epilepsia | b

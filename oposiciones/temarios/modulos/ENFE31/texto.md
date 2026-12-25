@@ -96,7 +96,7 @@
 ## 5. Otras vías
 
 - **Intraósea.** Urgencia sin vena. **Tibia proximal** y húmero. Mismas dosis que IV. Menos de **24 horas**. No en hueso fracturado.
-- **Intratecal.** **En el líquido cefalorraquídeo**, por punción lumbar (2023): anestésicos, opioides, antibióticos o quimioterapia. En bolo o con catéter continuo. **Compresión medular aguda, contraindicada** (2023). **La vincristina intratecal es mortal.**
+- **Intratecal.** **En el líquido cefalorraquídeo**, por punción lumbar (2024): anestésicos, opioides, antibióticos o quimioterapia. En bolo o con catéter continuo. **Compresión medular aguda, contraindicada** (2023). **La vincristina intratecal es mortal.**
 - **Epidural.** Espacio epidural. Vigilar **bloqueo motor**, tensión y respiración.
 - **Punción lumbar:** L3-L4 o L4-L5, posición **fetal**. Descartar **hipertensión intracraneal**.
 - **Intraarterial, intraarticular, intraperitoneal**: técnica médica con asistencia de enfermería.

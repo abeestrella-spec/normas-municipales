@@ -44,7 +44,7 @@
 
 > **Trampa típica:** paráfrasis es contenido y reflejo es **sentimiento** (2026).
 
-**Conviene evitar:** falsas esperanzas («no se preocupe»), juzgar, dar consejos prematuros, preguntar «¿por qué?» con tono de reproche, cambiar de tema y centrar la conversación en los **sentimientos propios** del profesional (2023).
+**Conviene evitar:** falsas esperanzas («no se preocupe»), juzgar, dar consejos prematuros, preguntar «¿por qué?» con tono de reproche, cambiar de tema y centrar la conversación en los **sentimientos propios** del profesional (2024).
 
 ## 3. La entrevista clínica
 

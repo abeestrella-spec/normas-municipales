@@ -31,7 +31,7 @@
 | **Retinopatía** | Por **exceso de oxígeno** |
 | Hemorragia intraventricular, hipoglucemia, infección, ictericia | |
 
-> **Trampa típica:** **no** se busca una saturación del 99-100 %. El objetivo habitual con oxígeno es del **90-95 %** (2023).
+> **Trampa típica:** **no** se busca una saturación del 99-100 %. El objetivo habitual con oxígeno es del **90-95 %** (2024).
 
 **Cuidados centrados en el desarrollo (NIDCAP):** luz y ruido bajos, agrupar técnicas, posición de flexión o nido, **método canguro** y familia presente las 24 horas. **Sacarosa** o pecho antes de una técnica dolorosa.
 
@@ -174,10 +174,10 @@ El niño mayor pierde menos porcentaje para igual gravedad (3, 6 y 9 %).
 ¿Desde qué semana deja de ser prematuro un recién nacido? | Desde la 37 | Prematuridad | b
 ¿Qué es un gran prematuro? | El nacido antes de la semana 32 | Examen de Sacyl de 19-12-2026 | c
 ¿Desde qué semana se cuenta la edad corregida? | Desde la 40 | Examen de Sacyl de 12-5-2019 | b
-¿Qué mide el test de Silverman? | La dificultad respiratoria del recién nacido | Examen de Sacyl de 15-11-2023 | b
+¿Qué mide el test de Silverman? | La dificultad respiratoria del recién nacido | Examen de Sacyl de 15-3-2025 | b
 ¿Es mejor un Silverman alto o bajo? | Bajo | Test de Silverman-Andersen | t
 ¿Qué causa la enfermedad de membrana hialina? | La falta de surfactante | Distrés respiratorio neonatal | b
-¿Qué daño produce el exceso de oxígeno en el prematuro? | Retinopatía | Examen de Sacyl de 15-11-2023 | c
+¿Qué daño produce el exceso de oxígeno en el prematuro? | Retinopatía | Examen de Sacyl de 1-12-2024 | c
 [2]
 ¿Entre qué edades ocurre la convulsión febril? | Entre los 6 meses y los 5 años | Convulsión febril | b
 ¿Cuánto dura como máximo la convulsión febril simple? | Menos de 15 minutos | Convulsión febril | c

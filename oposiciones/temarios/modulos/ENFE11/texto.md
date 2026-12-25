@@ -38,7 +38,7 @@ La implementación local invita a los **ayuntamientos** a adherirse, con una mes
 | **6. Ejecución** | Captación, cronograma y difusión | Carteles y consulta |
 | **7. Evaluación** | Estructura, proceso y resultado | Asistencia y cambio de hábitos |
 
-> **Trampa típica:** explorar conocimientos y barreras **antes** de diseñar es el **diagnóstico educativo** (2026). «Medidas preventivas» no es un criterio para elaborar programas (2023).
+> **Trampa típica:** explorar conocimientos y barreras **antes** de diseñar es el **diagnóstico educativo** (2026). «Medidas preventivas» no es un criterio para elaborar programas (2024).
 
 **Los tres niveles de evaluación:**
 
@@ -73,7 +73,7 @@ La implementación local invita a los **ayuntamientos** a adherirse, con una mes
 
 ## 5. Participación comunitaria
 
-Según **María José Aguilar Idáñez**, es el **proceso social** por el que grupos de una **misma comunidad**, que comparten una necesidad o interés, **identifican** esas necesidades, **toman decisiones** y **establecen mecanismos** para atenderlas. La definición completa cayó en 2023.
+Según **María José Aguilar Idáñez**, es el **proceso social** por el que grupos de una **misma comunidad**, que comparten una necesidad o interés, **identifican** esas necesidades, **toman decisiones** y **establecen mecanismos** para atenderlas. La definición completa cayó en 2025.
 
 **Niveles, de menos a más:** información, consulta, decisión conjunta, actuación conjunta y **autogestión**.
 

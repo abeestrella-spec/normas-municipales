@@ -10,7 +10,7 @@
 4. Gran **impacto emocional** en paciente, familia y equipo.
 5. **Pronóstico de vida inferior a 6 meses**.
 
-> **Trampa típica:** «inferior a **doce** meses» es la opción falsa (2023).
+> **Trampa típica:** «inferior a **doce** meses» es la opción falsa (2024).
 
 **Cuidados paliativos (OMS):** mejoran la calidad de vida de pacientes y familias, alivian el sufrimiento físico, psicosocial y espiritual, y **ni aceleran ni retrasan la muerte**. Pueden empezar pronto, junto al tratamiento curativo.
 
@@ -18,7 +18,7 @@
 
 | Escala | Mide |
 |---|---|
-| **Karnofsky** (0-100) | **Estado general** y capacidad funcional (2023) |
+| **Karnofsky** (0-100) | **Estado general** y capacidad funcional (2025) |
 | **PPS** | Función en paliativos |
 | **ECOG** (0-5) | Actividad en oncología |
 | **ESAS** (Edmonton) | **Intensidad de los síntomas**, de 0 a 10 |
@@ -151,7 +151,7 @@ EVA: 1-3, leve; 4-6, moderado; 7-10, intenso.
 @@TARJETAS
 [1]
 ¿Qué pronóstico de vida define la enfermedad terminal según la SECPAL? | Inferior a 6 meses | SECPAL | b
-¿Qué escala mide el estado general del enfermo terminal? | La de Karnofsky | Examen de Sacyl de 15-11-2023 | b
+¿Qué escala mide el estado general del enfermo terminal? | La de Karnofsky | Examen de Sacyl de 15-3-2025 | b
 ¿Qué mide la escala ESAS? | La intensidad de los síntomas | ESAS de Edmonton | c
 ¿Sustituyen los equipos de soporte a la atención primaria? | No | Examen de Sacyl de 17-10-2026 | t
 [2]

@@ -29,7 +29,7 @@
 | **Retinopatía** | Por **exceso de oxígeno** |
 | Hemorragia intraventricular, hipoglucemia, infección, ictericia | |
 
-> **Trampa típica:** **no** se busca una saturación del 99-100 %. El objetivo habitual con oxígeno es del **90-95 %** (2023).
+> **Trampa típica:** **no** se busca una saturación del 99-100 %. El objetivo habitual con oxígeno es del **90-95 %** (2024).
 
 **Cuidados centrados en el desarrollo (NIDCAP):** luz y ruido bajos, agrupar técnicas, posición de flexión o nido, **método canguro** y familia presente las 24 horas. **Sacarosa** o pecho antes de una técnica dolorosa.
 

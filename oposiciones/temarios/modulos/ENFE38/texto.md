@@ -82,7 +82,7 @@
 | Dolor | **Poco o ninguno** | **Mucho**, peor tumbado |
 | Sitio | **Zonas de presión**, planta | Dedos, bordes |
 
-> **Trampa típica:** el **dolor** frecuente que empeora tumbado es **isquémico**, no neuropático (2023).
+> **Trampa típica:** el **dolor** frecuente que empeora tumbado es **isquémico**, no neuropático (2024).
 
 **Clasificaciones:** **Wagner** (0-5) y **Texas**. Tratar: **descarga** de la presión, desbridar, infección y riego. **Charcot:** pie rojo, caliente y deformado, sin herida.
 

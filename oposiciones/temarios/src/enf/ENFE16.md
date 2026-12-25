@@ -143,7 +143,7 @@ No es abortiva: retrasa la ovulación.
 ¿Qué hábito contraindica la píldora combinada desde los 35 años? | Fumar | Contraindicaciones de los anticonceptivos | c
 ¿Qué prueba confirma la eficacia de la vasectomía? | El seminograma | Anticoncepción quirúrgica | c
 [4]
-¿Qué ITS está causada por un protozoo? | La tricomoniasis | Examen de Sacyl de 15-11-2023 | b
+¿Qué ITS está causada por un protozoo? | La tricomoniasis | Examen de Sacyl de 15-3-2025 | b
 ¿Qué ITS bacteriana se notifica más en España? | La infección por Chlamydia trachomatis | Examen de Sacyl de 17-10-2026 | c
 ¿Cómo es el chancro de la sífilis? | Duro e indoloro | Sífilis primaria | b
 ¿Qué tratamiento tiene la sífilis? | Penicilina G benzatina | Sífilis | c

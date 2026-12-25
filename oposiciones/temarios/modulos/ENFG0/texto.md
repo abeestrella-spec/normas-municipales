@@ -50,7 +50,7 @@ Todos los requisitos deben cumplirse el **último día del plazo** y mantenerse 
 El banco del Centro reúne **770 preguntas oficiales** de ocho cuadernillos de Sacyl entre 2019 y 2026. Quitando las repetidas quedan 663.
 
 - El tribunal de 2019 publicó su criterio: **una pregunta por cada tema** y el resto al azar. Los exámenes posteriores se parecen mucho a ese reparto, así que **no se puede abandonar ningún tema**.
-- Los temas con más preguntas son **medicamentos de pluripatológicos y crónicos, salud mental, síndromes geriátricos, cardiovascular, investigación, epidemiología y endocrino**.
+- Los temas con más peso son el **paciente pluripatológico** (E29), **salud mental** (E24), **síndromes geriátricos** (E22), **cardiovascular** (E36), **metodología de investigación** (E2), **epidemiología** (E5) y **endocrino** (E38).
 - La parte general pesa poco, pero es muy agradecida: ley pura y pocas sorpresas. En ella mandan la **Ley 41/2002**, la **Ley 2/2007**, la **Ley 8/2010** y **calidad y seguridad**.
 - **Las preguntas se repiten.** Los dos exámenes de estabilización reutilizaron decenas de preguntas de 2019 y de 2023, a veces palabra por palabra. Hacer los exámenes oficiales es la inversión más rentable.
 - El estilo favorito es la **opción falsa**. Lea dos veces el enunciado y subraye «falsa», «incorrecta» o «no».

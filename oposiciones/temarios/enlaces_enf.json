@@ -1,0 +1,27 @@
+{
+ "nota": "Qué partes de los módulos comunes entran en cada tema general de Enfermería (sacyl-enf). Los temas.json de esos módulos no se tocan: son de otras convocatorias.",
+ "temas": {
+  "1": {"propio": "ENFG1", "comunes": [{"mod": "SALUD", "secciones": [1, 2, 3, 4, 5], "audio": ["ep1"], "preguntas": ["1-12"]}]},
+  "2": {"propio": "ENFG2", "comunes": [
+    {"mod": "ESTAT", "secciones": [1, 9, 10, 11], "audio": ["ep2"], "preguntas": ["18-29"]},
+    {"mod": "SALUD", "secciones": [6, 7, 8, 9, 10], "audio": ["ep2", "ep3"], "preguntas": ["13-40"]}]},
+  "3": {"propio": "ENFG3", "comunes": [{"mod": "SALUD", "secciones": [12, 13], "audio": ["ep4", "ep5"], "preguntas": ["49-63"]}]},
+  "4": {"propio": "ENFG4", "comunes": [
+    {"mod": "SALUD", "secciones": [11], "audio": ["ep4"], "preguntas": ["41-48", "64-68"]},
+    {"mod": "LOPD", "secciones": [2, 3, 4, 5, 6, 7, 8, 11], "audio": ["ep1", "ep2", "ep3", "ep5"], "preguntas": ["1-33", "46-55"]}]},
+  "7": {"propio": "ENFG7", "comunes": [{"mod": "PRL", "secciones": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], "audio": ["ep1", "ep2"], "preguntas": ["1-28"]}]},
+  "9": {"propio": "ENFG9", "comunes": [{"mod": "IGUAL", "secciones": [2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 14], "audio": ["ep1", "ep2", "ep3", "ep4", "ep5"], "preguntas": ["1-24", "27-42", "51-55", "57-58"]}]}
+ },
+ "bloques": [
+  ["La convocatoria", [0]],
+  ["Parte general: leyes, calidad y ética", [1, 2, 3, 4, 5, 6, 7, 8, 9]],
+  ["Método enfermero, investigación y salud pública", [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111]],
+  ["Comunicación, seguridad y adaptación", [112, 113, 114, 115]],
+  ["Mujer, infancia y vejez", [116, 117, 118, 119, 121, 122]],
+  ["Infecciones, final de la vida y salud mental", [120, 123, 124, 125, 126]],
+  ["Urgencias y paciente crónico", [127, 128, 129]],
+  ["Fármacos y nutrición", [130, 131, 132, 133]],
+  ["Cuidados por aparatos", [134, 135, 136, 137, 138, 139, 140, 141, 142]],
+  ["Cáncer, cirugía y piel", [143, 144, 145]]
+ ]
+}

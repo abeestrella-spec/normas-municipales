@@ -112,7 +112,7 @@ Extrae aire o líquido de la **pleura** y recupera la presión **negativa**.
 | **Burbujeo intermitente** | Sale aire del neumotórax |
 | **Burbujeo continuo** en el sello | **Fuga** |
 
-**Cuidar:** unidad **por debajo del tórax** (ponerla por encima es falso, 2023), en vertical, sin acodar, tubos sin ordeñar. **No pinzar de rutina**. **Si se desconecta:** meter el extremo en agua estéril o reconectar. **Si se sale:** gasa vaselinada fijada por tres lados. **Avisar:** más de **200 ml/h** o 1.500 de golpe, o enfisema subcutáneo. **Retirar** en apnea tras inspirar o con **Valsalva**, y radiografía. Evacuar un derrame **despacio** (1-1,5 l) por el edema de reexpansión.
+**Cuidar:** unidad **por debajo del tórax** (ponerla por encima es falso, 2024), en vertical, sin acodar, tubos sin ordeñar. **No pinzar de rutina**. **Si se desconecta:** meter el extremo en agua estéril o reconectar. **Si se sale:** gasa vaselinada fijada por tres lados. **Avisar:** más de **200 ml/h** o 1.500 de golpe, o enfisema subcutáneo. **Retirar** en apnea tras inspirar o con **Valsalva**, y radiografía. Evacuar un derrame **despacio** (1-1,5 l) por el edema de reexpansión.
 
 **Neumotórax espontáneo primario:** varón de **20-30 años, alto y delgado** (leptosómico) y **fumador**. El tipo **pícnico no** es de riesgo (2023).
 
@@ -128,7 +128,7 @@ Extrae aire o líquido de la **pleura** y recupera la presión **negativa**.
 
 **Neumonía Zero:** cabecero a **30-45°** (no por debajo de 20), higiene de boca, manos, presión del balón, aspiración subglótica y evitar sedación.
 
-**Traqueostomía.** Partes: cánula externa, interna, **obturador o fiador** (para **introducir** la externa sin dañar, 2023) y balón. **Fenestrada:** deja pasar aire a las cuerdas para **hablar** (2026).
+**Traqueostomía.** Partes: cánula externa, interna, **obturador o fiador** (para **introducir** la externa sin dañar, 2025) y balón. **Fenestrada:** deja pasar aire a las cuerdas para **hablar** (2026).
 
 **Cuidar:** estoma cada 8-12 horas, humedad, cánula de repuesto y **pinza trivalva** a mano. **Primer cambio:** 5-7 días, con médico. Nunca desatar la cinta sin sujetar la cánula.
 

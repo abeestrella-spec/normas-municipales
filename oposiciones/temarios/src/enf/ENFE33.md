@@ -22,7 +22,7 @@
 
 | Acceso | Uso |
 |---|---|
-| **Nasogástrica** tipo **Levin** | De **una luz**, para **alimentar** (2023) |
+| **Nasogástrica** tipo **Levin** | De **una luz**, para **alimentar** (2025) |
 | **Salem** | **Dos luces**, para **aspirar**. Puede usarse para alimentar un tiempo corto |
 | **Nasoyeyunal** | Riesgo de aspiración, mal vaciado gástrico |
 | **Gastrostomía (PEG)** | Largo plazo |
@@ -103,7 +103,7 @@ Va por la vena e incluye **glucosa, aminoácidos, lípidos**, agua, electrolitos
 |---|---|
 | **Mecánicas** | Neumotórax, trombosis, **embolia** gaseosa |
 | **Infecciosas** | **Sepsis por catéter**, la más temida. *Staphylococcus* y *Candida* |
-| **Metabólicas** | **Hiperglucemia**, la más frecuente. También **acidosis láctica** (2023), **realimentación** |
+| **Metabólicas** | **Hiperglucemia**, la más frecuente. También **acidosis láctica** (2024), **realimentación** |
 | **Hepáticas** | Esteatosis, colestasis |
 
 > **Trampa típica:** la **diarrea** es de la **enteral**, no de la parenteral (2023).
@@ -128,7 +128,7 @@ Va por la vena e incluye **glucosa, aminoácidos, lípidos**, agua, electrolitos
 Cite cuatro contraindicaciones de la nutrición enteral | Vómitos incontrolables, pancreatitis necrotizante, íleo y obstrucción | Examen de Sacyl de 22-10-2023 | c
 ¿Qué se exige para la nutrición enteral en casa? | Intestino funcionante, estabilidad y capacidad de cumplirla | Examen de Sacyl de 17-10-2026 | c
 [2]
-¿Qué sonda nasogástrica se usa para alimentar? | La de Levin | Examen de Sacyl de 15-11-2023 | b
+¿Qué sonda nasogástrica se usa para alimentar? | La de Levin | Examen de Sacyl de 15-3-2025 | b
 ¿Para qué sirve la sonda de Faucher? | Para el lavado gástrico | Examen de Sacyl de 22-10-2023 | t
 ¿Cómo se mide la sonda nasogástrica? | De la nariz a la oreja y de ahí al xifoides | Sondaje nasogástrico | b
 ¿Cuál es la prueba de referencia para comprobar la sonda? | La radiografía | Sondaje nasogástrico | b

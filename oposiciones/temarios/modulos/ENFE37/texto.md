@@ -10,7 +10,7 @@
 
 **Orina:** normal, 1.000-2.000 ml al día; **poliuria**, más de 2.500-3.000; **oliguria, menos de 400**; **anuria, menos de 100**.
 
-**Fases:** inicio, **oliguria** (sobrecarga, **hiperpotasemia**, **acidosis**), **poliuria** (deshidratación) y recuperación. La sobrecarga produce **insuficiencia cardiaca congestiva** (2023).
+**Fases:** inicio, **oliguria** (sobrecarga, **hiperpotasemia**, **acidosis**), **poliuria** (deshidratación) y recuperación. La sobrecarga produce **insuficiencia cardiaca congestiva** (2025).
 
 **Hiperpotasemia:** T **picudas**, QRS ancho, parada. Con cambios en el ECG: **gluconato cálcico**, después **insulina con glucosa** y salbutamol; eliminar con resinas, diurético o diálisis.
 
@@ -60,7 +60,7 @@ Alteración durante **más de 3 meses**. Causas principales: **diabetes** e **hi
 
 ## 4. Síndrome nefrótico y traumatismo renal
 
-**Nefrótico:** **proteinuria de más de 3,5 g al día**, **albúmina baja**, **edema** e **hiperlipidemia** (triglicéridos **altos**: «bajos» es la falsa de 2023). Riesgo de **trombosis** e infección. En niños, cambios mínimos y corticoides. **Nefrítico:** **hematuria**, hipertensión y oliguria.
+**Nefrótico:** **proteinuria de más de 3,5 g al día**, **albúmina baja**, **edema** e **hiperlipidemia** (triglicéridos **altos**: «bajos» es la falsa de 2025). Riesgo de **trombosis** e infección. En niños, cambios mínimos y corticoides. **Nefrítico:** **hematuria**, hipertensión y oliguria.
 
 **Traumatismo renal: escala AAST, 5 grados.** I, contusión; II, laceración menor de 1 cm; III, mayor de 1 cm; IV, llega al sistema colector; **V, riñón estallado o lesión del pedículo**, como la trombosis de la arteria renal (2019). **Hematuria** y dolor en el flanco. La mayoría, **reposo y vigilancia**.
 

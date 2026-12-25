@@ -59,7 +59,7 @@
 
 **Muestra conjuntival:** **antes** del antibiótico y sin anestésico si se puede. Torunda por el **fondo de saco inferior**, una por ojo, sin tocar pestañas.
 
-**Quemadura química:** lo primero, **lavar de inmediato** con **suero fisiológico o Ringer**, o agua si no hay (2023). Un mínimo de **30 minutos**, del lagrimal hacia fuera, con los párpados abiertos y evertidos, hasta un **pH de 7-7,4**. Después, analgesia, **ciclopléjico, antibiótico y corticoide** según médico, y oclusión. Los **álcalis** (cal, amoniaco) penetran más.
+**Quemadura química:** lo primero, **lavar de inmediato** con **suero fisiológico o Ringer**, o agua si no hay (2025). Un mínimo de **30 minutos**, del lagrimal hacia fuera, con los párpados abiertos y evertidos, hasta un **pH de 7-7,4**. Después, analgesia, **ciclopléjico, antibiótico y corticoide** según médico, y oclusión. Los **álcalis** (cal, amoniaco) penetran más.
 
 > **Trampa típica:** la causticación se deriva de forma **urgente**, **no programada** (2023).
 
@@ -88,7 +88,7 @@
 
 **Audiometría tonal:** mide el umbral en decibelios. **Oído derecho, rojo (círculo); izquierdo, azul (aspa).** Audición normal, hasta unos **20 dB**.
 
-> **Trampa típica:** «azul el derecho y rojo el izquierdo» está al revés (2023).
+> **Trampa típica:** «azul el derecho y rojo el izquierdo» está al revés (2025).
 
 **Gotas:** a temperatura **corporal**. **Adulto**, pabellón **arriba y atrás**; menor de **3 años**, **abajo y atrás**. De lado **5 minutos**.
 

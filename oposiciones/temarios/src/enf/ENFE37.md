@@ -12,7 +12,7 @@
 
 **Orina:** normal, 1.000-2.000 ml al día; **poliuria**, más de 2.500-3.000; **oliguria, menos de 400**; **anuria, menos de 100**.
 
-**Fases:** inicio, **oliguria** (sobrecarga, **hiperpotasemia**, **acidosis**), **poliuria** (deshidratación) y recuperación. La sobrecarga produce **insuficiencia cardiaca congestiva** (2023).
+**Fases:** inicio, **oliguria** (sobrecarga, **hiperpotasemia**, **acidosis**), **poliuria** (deshidratación) y recuperación. La sobrecarga produce **insuficiencia cardiaca congestiva** (2025).
 
 **Hiperpotasemia:** T **picudas**, QRS ancho, parada. Con cambios en el ECG: **gluconato cálcico**, después **insulina con glucosa** y salbutamol; eliminar con resinas, diurético o diálisis.
 
@@ -62,7 +62,7 @@ Alteración durante **más de 3 meses**. Causas principales: **diabetes** e **hi
 
 ## 4. Síndrome nefrótico y traumatismo renal
 
-**Nefrótico:** **proteinuria de más de 3,5 g al día**, **albúmina baja**, **edema** e **hiperlipidemia** (triglicéridos **altos**: «bajos» es la falsa de 2023). Riesgo de **trombosis** e infección. En niños, cambios mínimos y corticoides. **Nefrítico:** **hematuria**, hipertensión y oliguria.
+**Nefrótico:** **proteinuria de más de 3,5 g al día**, **albúmina baja**, **edema** e **hiperlipidemia** (triglicéridos **altos**: «bajos» es la falsa de 2025). Riesgo de **trombosis** e infección. En niños, cambios mínimos y corticoides. **Nefrítico:** **hematuria**, hipertensión y oliguria.
 
 **Traumatismo renal: escala AAST, 5 grados.** I, contusión; II, laceración menor de 1 cm; III, mayor de 1 cm; IV, llega al sistema colector; **V, riñón estallado o lesión del pedículo**, como la trombosis de la arteria renal (2019). **Hematuria** y dolor en el flanco. La mayoría, **reposo y vigilancia**.
 
@@ -120,7 +120,7 @@ Alteración durante **más de 3 meses**. Causas principales: **diabetes** e **hi
 [1]
 ¿Cuál es la causa más frecuente de fracaso renal agudo? | La prerrenal | Insuficiencia renal aguda | b
 ¿Desde qué volumen diario se habla de oliguria? | Menos de 400 ml | Diuresis | b
-¿Qué efecto cardiaco produce la insuficiencia renal aguda? | Insuficiencia cardiaca congestiva | Examen de Sacyl de 15-11-2023 | c
+¿Qué efecto cardiaco produce la insuficiencia renal aguda? | Insuficiencia cardiaca congestiva | Examen de Sacyl de 15-3-2025 | c
 ¿Qué fármaco protege el corazón en la hiperpotasemia grave? | El gluconato cálcico | Hiperpotasemia | c
 [2]
 ¿Existe el grado G0 en la enfermedad renal crónica? | No | Examen de Sacyl de 15-11-2023 | t
@@ -135,7 +135,7 @@ Alteración durante **más de 3 meses**. Causas principales: **diabetes** e **hi
 ¿Se retira el catéter peritoneal tras un trasplante con éxito? | Sí | Examen de Sacyl de 22-10-2023 | t
 ¿Qué describe la clasificación de Twardowski? | El orificio de salida del catéter peritoneal | Examen de Sacyl de 12-5-2019 | c
 [4]
-¿Cómo están los triglicéridos en el síndrome nefrótico? | Altos | Examen de Sacyl de 15-11-2023 | t
+¿Cómo están los triglicéridos en el síndrome nefrótico? | Altos | Examen de Sacyl de 15-3-2025 | t
 ¿Cuántos grados tiene la escala AAST del traumatismo renal? | Cinco | Examen de Sacyl de 12-5-2019 | c
 [5]
 ¿Qué bacteria causa la mayoría de infecciones urinarias? | Escherichia coli | Infección urinaria | b

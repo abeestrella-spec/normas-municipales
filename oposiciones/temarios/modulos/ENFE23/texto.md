@@ -8,7 +8,7 @@
 4. Gran **impacto emocional** en paciente, familia y equipo.
 5. **Pronóstico de vida inferior a 6 meses**.
 
-> **Trampa típica:** «inferior a **doce** meses» es la opción falsa (2023).
+> **Trampa típica:** «inferior a **doce** meses» es la opción falsa (2024).
 
 **Cuidados paliativos (OMS):** mejoran la calidad de vida de pacientes y familias, alivian el sufrimiento físico, psicosocial y espiritual, y **ni aceleran ni retrasan la muerte**. Pueden empezar pronto, junto al tratamiento curativo.
 
@@ -16,7 +16,7 @@
 
 | Escala | Mide |
 |---|---|
-| **Karnofsky** (0-100) | **Estado general** y capacidad funcional (2023) |
+| **Karnofsky** (0-100) | **Estado general** y capacidad funcional (2025) |
 | **PPS** | Función en paliativos |
 | **ECOG** (0-5) | Actividad en oncología |
 | **ESAS** (Edmonton) | **Intensidad de los síntomas**, de 0 a 10 |

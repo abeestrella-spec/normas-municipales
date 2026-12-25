@@ -50,7 +50,7 @@ Según el [Manual de Sacyl de asistencia en accidentes de múltiples víctimas](
 | **Socorro** | **Templada** o **amarilla** | **Clasificar, estabilizar y evacuar**. Aquí está el **Puesto Médico Avanzado** |
 | **Base** | **Fría** o **verde** | **Mando**, apoyo, logística y prensa |
 
-El área de **salvamento** cayó en 2023.
+El área de **salvamento** cayó en 2025.
 
 **En socorro:** **redil** (ilesos y leves), **nido de heridos** (agrupar a las víctimas en un lugar seguro) y **Puesto Médico Avanzado**. Se sitúa en terreno elevado, llano y visible, **con el viento a favor**, y accesible. **Noria de rescate:** del foco al puesto. **Noria de evacuación:** del puesto a los hospitales.
 
@@ -93,7 +93,7 @@ En el Puesto Médico, con más datos. **RTS** (*Revised Trauma Score*): **Glasgo
 | **3** | **Verde** | Fracturas, luxaciones, contusión, problemas psicológicos |
 | **4** | Desahuciados | Lesiones no compatibles con la vida |
 
-> **Trampa típica:** en el manual, un herido en **coma** es **prioridad 2, amarilla**. Cayó en 2019 y dos veces en 2023. No aplique START: allí quien no obedece es rojo. Mire qué método pide la pregunta.
+> **Trampa típica:** en el manual, un herido en **coma** es **prioridad 2, amarilla**. Cayó en 2019, 2023 y 2025. No aplique START: allí quien no obedece es rojo. Mire qué método pide la pregunta.
 
 **Tarjeta de triaje:** se fija al **cuello, muñeca o tobillo**, **nunca a la ropa**. Lleva número, sexo, hora, prioridad, lesiones, tratamiento y hora del **torniquete**. Es **dinámico**: se repite y puede cambiar.
 
@@ -130,7 +130,7 @@ En el Puesto Médico, con más datos. **RTS** (*Revised Trauma Score*): **Glasgo
 ¿Qué niveles de gravedad fija el PLANCAL? | 0, 1, 2 y 3 | Examen de Sacyl de 16-4-2023 | b
 ¿Qué es el nivel 3 del PLANCAL? | Una emergencia de interés nacional | Examen de Sacyl de 15-11-2023 | c
 [4]
-¿Qué área tiene límites imprecisos y agresión máxima? | La de salvamento | Examen de Sacyl de 15-11-2023 | b
+¿Qué área tiene límites imprecisos y agresión máxima? | La de salvamento | Examen de Sacyl de 15-3-2025 | b
 ¿En qué área está el Puesto Médico Avanzado? | En la de socorro | Manual de múltiples víctimas de Sacyl | b
 ¿En qué área se sitúa el mando? | En la base | Manual de múltiples víctimas de Sacyl | c
 ¿Qué es el redil? | El lugar donde se agrupa a ilesos y leves | Manual de múltiples víctimas de Sacyl | c

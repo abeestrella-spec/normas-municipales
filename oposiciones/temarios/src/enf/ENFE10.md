@@ -2,7 +2,7 @@
 @@TEXTO
 ## 1. Qué es la educación para la salud
 
-Definición de **Luis Salleras** (1985), preguntada de forma literal en 2023: «un proceso que **informa, motiva y ayuda** a la población a **adoptar y mantener** prácticas y estilos de vida saludables, propugna los **cambios ambientales** necesarios para facilitar esos objetivos y dirige la **formación profesional y la investigación** a los mismos objetivos».
+Definición de **Luis Salleras** (1985), preguntada de forma literal en 2024: «un proceso que **informa, motiva y ayuda** a la población a **adoptar y mantener** prácticas y estilos de vida saludables, propugna los **cambios ambientales** necesarios para facilitar esos objetivos y dirige la **formación profesional y la investigación** a los mismos objetivos».
 
 La **OMS** (1998) habla de oportunidades de **aprendizaje creadas conscientemente**, que mejoran la **alfabetización en salud**, los conocimientos y las habilidades.
 
@@ -74,7 +74,7 @@ La «injusticia percibida» no es una dimensión (2023).
 | **De análisis** | Estudio de casos, discusión, ejercicios | Reflexionar y desarrollar actitudes |
 | **Desarrollo de habilidades** | **Demostración con entrenamiento**, ***role playing***, **simulación operativa** | Aprender a hacer |
 
-> **Trampa típica:** *role playing* y **simulación operativa** desarrollan habilidades. **No** son de investigación en el aula. Salió dos veces en 2023.
+> **Trampa típica:** *role playing* y **simulación operativa** desarrollan habilidades. **No** son de investigación en el aula. Salió en 2023 y en 2024.
 
 **Cómo funcionan las más citadas:**
 
@@ -122,7 +122,7 @@ La «injusticia percibida» no es una dimensión (2023).
 - Objetivos medibles, centrados en el paciente.
 @@TARJETAS
 [1]
-Según Salleras, ¿qué hace la educación para la salud? | Informa, motiva y ayuda a adoptar y mantener estilos de vida saludables | Examen de Sacyl de 15-11-2023 | b
+Según Salleras, ¿qué hace la educación para la salud? | Informa, motiva y ayuda a adoptar y mantener estilos de vida saludables | Examen de Sacyl de 1-12-2024 | b
 ¿Qué tres áreas trabaja la educación para la salud? | Cognitiva, afectiva y psicomotora | Educación para la salud | b
 ¿Qué objetivo prioriza Orem? | Potenciar el autocuidado | Examen de Sacyl de 19-12-2026 | c
 [2]

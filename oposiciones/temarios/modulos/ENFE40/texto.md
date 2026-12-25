@@ -12,7 +12,7 @@ Proceso **intraabdominal reciente**, con **dolor**, **repercusión sistémica** 
 | **Fosa ilíaca izquierda** | Diverticulitis |
 | **Generalizado, «en tabla»** | Perforación, peritonitis |
 
-**Cuidar:** **dieta absoluta** (**la líquida no** está indicada, 2023), vía, sueros, constantes, **sonda nasogástrica** si vomita o hay obstrucción, diuresis y **ECG**. La **analgesia no enmascara** el diagnóstico. **No** laxantes, enemas ni calor. En mujer fértil, **prueba de embarazo**.
+**Cuidar:** **dieta absoluta** (**la líquida no** está indicada, 2025), vía, sueros, constantes, **sonda nasogástrica** si vomita o hay obstrucción, diuresis y **ECG**. La **analgesia no enmascara** el diagnóstico. **No** laxantes, enemas ni calor. En mujer fértil, **prueba de embarazo**.
 
 **Peritonitis:** quieto, vientre rígido, **Blumberg** (dolor al soltar), fiebre.
 
@@ -29,7 +29,7 @@ Proceso **intraabdominal reciente**, con **dolor**, **repercusión sistémica** 
 
 **Inhibidores de la bomba** (omeprazol): **30 minutos antes** del desayuno. **Sucralfato y antiácidos**, separados de otros fármacos.
 
-**Dieta blanda:** **mecánica, química, fisiológica y térmicamente no irritante** (2023). Hoy se individualiza. Sin tabaco ni alcohol.
+**Dieta blanda:** **mecánica, química, fisiológica y térmicamente no irritante** (2025). Hoy se individualiza. Sin tabaco ni alcohol.
 
 **Complicaciones:** **hemorragia** (la más frecuente), **perforación** (dolor brusco «en puñalada», aire bajo el diafragma) y estenosis.
 

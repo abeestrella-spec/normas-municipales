@@ -146,7 +146,7 @@ El **cuidador principal** suele ser mujer, esposa o hija.
 ¿Qué se pierde en la sarcopenia? | Masa, fuerza y función muscular | Examen de Sacyl de 15-11-2023 | b
 ¿Qué factor predice mejor los eventos adversos en mayores de la comunidad? | La fragilidad | Examen de Sacyl de 19-12-2026 | c
 [2]
-¿Qué valora la escala de Tinetti? | El equilibrio y la marcha | Examen de Sacyl de 15-11-2023 | b
+¿Qué valora la escala de Tinetti? | El equilibrio y la marcha | Examen de Sacyl de 1-12-2024 | b
 ¿Qué puntuación de Downton indica riesgo alto? | Tres o más | Escala de Downton | c
 ¿Qué es el síndrome poscaída? | El miedo a caer que lleva a moverse menos | Síndrome poscaída | b
 ¿Evitan caídas las sujeciones físicas? | No, y añaden daños | Cuidados sin sujeciones | t

@@ -61,7 +61,7 @@
 
 **Muestra conjuntival:** **antes** del antibiótico y sin anestésico si se puede. Torunda por el **fondo de saco inferior**, una por ojo, sin tocar pestañas.
 
-**Quemadura química:** lo primero, **lavar de inmediato** con **suero fisiológico o Ringer**, o agua si no hay (2023). Un mínimo de **30 minutos**, del lagrimal hacia fuera, con los párpados abiertos y evertidos, hasta un **pH de 7-7,4**. Después, analgesia, **ciclopléjico, antibiótico y corticoide** según médico, y oclusión. Los **álcalis** (cal, amoniaco) penetran más.
+**Quemadura química:** lo primero, **lavar de inmediato** con **suero fisiológico o Ringer**, o agua si no hay (2025). Un mínimo de **30 minutos**, del lagrimal hacia fuera, con los párpados abiertos y evertidos, hasta un **pH de 7-7,4**. Después, analgesia, **ciclopléjico, antibiótico y corticoide** según médico, y oclusión. Los **álcalis** (cal, amoniaco) penetran más.
 
 > **Trampa típica:** la causticación se deriva de forma **urgente**, **no programada** (2023).
 
@@ -90,7 +90,7 @@
 
 **Audiometría tonal:** mide el umbral en decibelios. **Oído derecho, rojo (círculo); izquierdo, azul (aspa).** Audición normal, hasta unos **20 dB**.
 
-> **Trampa típica:** «azul el derecho y rojo el izquierdo» está al revés (2023).
+> **Trampa típica:** «azul el derecho y rojo el izquierdo» está al revés (2025).
 
 **Gotas:** a temperatura **corporal**. **Adulto**, pabellón **arriba y atrás**; menor de **3 años**, **abajo y atrás**. De lado **5 minutos**.
 
@@ -138,12 +138,12 @@
 ¿Cuánto se espera entre dos colirios? | Cinco minutos | Examen de Sacyl de 16-4-2023 | b
 ¿Cuánto se presiona el conducto nasolagrimal? | De 30 a 60 segundos | Examen de Sacyl de 19-12-2026 | c
 ¿Dónde se pone la pomada oftálmica? | En el borde interno del párpado inferior, del ángulo interno al externo | Examen de Sacyl de 17-10-2026 | b
-¿Qué es lo primero ante una salpicadura química en el ojo? | Lavar de inmediato con suero o Ringer | Examen de Sacyl de 15-11-2023 | b
+¿Qué es lo primero ante una salpicadura química en el ojo? | Lavar de inmediato con suero o Ringer | Examen de Sacyl de 15-3-2025 | b
 ¿Cómo se deriva una causticación ocular? | De forma urgente | Examen de Sacyl de 22-10-2023 | t
 [5]
 ¿Qué frecuencias se pierden en la presbiacusia? | Las agudas | Examen de Sacyl de 19-12-2026 | b
 ¿Hacia qué oído va el Weber en una sordera de conducción? | Hacia el enfermo | Examen de Sacyl de 17-10-2026 | c
-¿De qué color se dibuja el oído derecho en un audiograma? | Rojo | Examen de Sacyl de 15-11-2023 | t
+¿De qué color se dibuja el oído derecho en un audiograma? | Rojo | Examen de Sacyl de 15-3-2025 | t
 ¿Qué tríada define la enfermedad de Ménière? | Vértigo, acúfenos e hipoacusia | Ménière | b
 ¿Cómo se tira del pabellón en un adulto para poner gotas? | Hacia arriba y atrás | Gotas óticas | b
 ¿Cuándo no se irriga un oído? | Con perforación, otitis, drenajes o cirugía | Irrigación ótica | b

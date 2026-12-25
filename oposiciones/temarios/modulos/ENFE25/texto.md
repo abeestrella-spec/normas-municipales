@@ -93,7 +93,7 @@ Tratamiento: **benzodiacepinas** (diazepam, o **lorazepam** si hay daño hepáti
 
 ## 5. Heroína y otros opioides
 
-**La tríada de la sobredosis:** **pupilas puntiformes (miosis), inconsciencia y depresión respiratoria** (2023). También **hipotermia**, bradicardia e hipotensión.
+**La tríada de la sobredosis:** **pupilas puntiformes (miosis), inconsciencia y depresión respiratoria** (2025). También **hipotermia**, bradicardia e hipotensión.
 
 > **Trampa típica:** la **meperidina** no da miosis (2019).
 

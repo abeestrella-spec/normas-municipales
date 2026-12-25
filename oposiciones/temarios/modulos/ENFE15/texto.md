@@ -20,7 +20,7 @@ Ingresar supone perder **intimidad, control, rutinas y rol social**. Las fuentes
 - **Modos:** **fisiológico**, **autoconcepto**, **función de rol** e **interdependencia**.
 - **Niveles de adaptación:** **integrado**, **compensatorio** y **comprometido**.
 
-> **Trampa típica:** «contextual» es un **estímulo**, no un nivel de adaptación. Ha caído en 2019 y en 2023.
+> **Trampa típica:** «contextual» es un **estímulo**, no un nivel de adaptación. Ha caído en 2019 y en 2025.
 
 **Lazarus y Folkman: modelo transaccional del estrés.** El estrés nace de la **valoración** que hace la persona:
 
@@ -47,7 +47,7 @@ Ingresar supone perder **intimidad, control, rutinas y rol social**. Las fuentes
 | **Pérdida o daño irreparable** | Resentimiento y depresión |
 | **Valor** | Oportunidad de crecer |
 
-> **Trampa típica:** «utilizar la enfermedad para conseguir atención» es **estrategia**, **no** pérdida. Cayó en 2019 y en 2023.
+> **Trampa típica:** «utilizar la enfermedad para conseguir atención» es **estrategia**, **no** pérdida. Cayó en 2019 y en 2025.
 
 **Mechanic: conducta de enfermedad.** Cada persona percibe, valora y actúa de forma distinta ante los síntomas. La explicó como **disposición** estable de la persona, como resultado de la **interacción** entre factores personales y del entorno, por la **organización sanitaria** y como un proceso de **atribución**. El «choque del locus de control» era la opción falsa.
 
@@ -116,7 +116,7 @@ Han preguntado desplazamiento (2023 y diciembre de 2026), regresión (diciembre 
 
 **NIC útiles:** disminución de la ansiedad (5820), **aumentar el afrontamiento** (5230), **apoyo emocional** (5270), escucha activa (4920) y potenciación de la autoestima (5400).
 
-> **Trampa típica:** para promover autocuidado e independencia en la adaptación a la enfermedad, la respuesta oficial de 2023 fue la NIC **«Enseñanza: proceso de enfermedad»**.
+> **Trampa típica:** para promover autocuidado e independencia en la adaptación a la enfermedad, la respuesta oficial de 2025 fue la NIC **«Enseñanza: proceso de enfermedad»**.
 
 **Alta:** prepararla **desde el ingreso**, con el informe de enfermería y el contacto con atención primaria.
 

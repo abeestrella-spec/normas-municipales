@@ -16,7 +16,7 @@ En España, en **2025** hubo **48** mujeres asesinadas por su pareja o expareja 
 
 **Protocolo sanitario** de Sacyl de **agosto de 2016** ([texto](https://www.saludcastillayleon.es/profesionales/es/coordinacion-sociosanitaria/procesos-atencion/maltrato-infantil-adolescencia)). Se aplica a los **menores de 18 años**.
 
-> **Trampa típica:** decir que la población diana son los menores de **14** años es falso (2023).
+> **Trampa típica:** decir que la población diana son los menores de **14** años es falso (2025).
 
 **Tipos:** **físico**, **emocional**, **negligencia** (dejar o abstenerse, de forma temporal o permanente, de atender las necesidades físicas, emocionales e intelectuales; 2023) y **abuso sexual**. También el prenatal, la **sumisión química**, el **síndrome de Munchausen por poderes** (el cuidador inventa o provoca síntomas) y el institucional.
 

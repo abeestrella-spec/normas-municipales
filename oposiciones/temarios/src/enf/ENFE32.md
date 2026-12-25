@@ -14,7 +14,7 @@
 | **Alcohol** | **7 kcal/g** | Ninguno necesario |
 | **Fibra** | 2 kcal/g | 25-30 g |
 
-**Aminoácidos esenciales (9):** **histidina**, isoleucina, **leucina**, lisina, metionina, fenilalanina, treonina, triptófano y valina. La **cisteína no** es esencial (2023).
+**Aminoácidos esenciales (9):** **histidina**, isoleucina, **leucina**, lisina, metionina, fenilalanina, treonina, triptófano y valina. La **cisteína no** es esencial (2025).
 
 **Vitaminas liposolubles: A, D, E y K.** Hidrosolubles: grupo B y C.
 
@@ -56,7 +56,7 @@
 | **35-39,9** | Obesidad **II** | Obesidad II |
 | **40 o más** | Obesidad **III** | III, mórbida; 50 o más, IV, extrema |
 
-Un **28** es **sobrepeso grado II** (2023) y un **38,9**, **obesidad grado II** (2026).
+Un **28** es **sobrepeso grado II** (2024) y un **38,9**, **obesidad grado II** (2026).
 
 **Cintura con riesgo alto:** más de **102 cm** en hombres y **88** en mujeres. **Pliegue tricipital**, perímetro del brazo, dinamometría. **Laboratorio:** **albúmina** (vida media de 20 días), **prealbúmina** (2 días) y linfocitos. La inflamación también las baja.
 
@@ -153,7 +153,7 @@ Tratar **sin estigma**.
 @@TARJETAS
 [1]
 ¿Cuántas kilocalorías da un gramo de grasa? | Nueve | Nutrientes | b
-¿Es esencial la cisteína? | No | Examen de Sacyl de 15-11-2023 | t
+¿Es esencial la cisteína? | No | Examen de Sacyl de 15-3-2025 | t
 ¿Cuáles son las vitaminas liposolubles? | A, D, E y K | Vitaminas | b
 ¿En qué condiciones se mide el metabolismo basal? | En reposo y despierto | Examen de Sacyl de 12-5-2019 | c
 ¿Qué diferencia hay entre alimentación y nutrición? | La alimentación es voluntaria y la nutrición, involuntaria | Conceptos de nutrición | b
@@ -162,7 +162,7 @@ Tratar **sin estigma**.
 ¿Es una regla de oro de la OMS evitar recalentar? | No, la regla es recalentar bien | Examen de Sacyl de 15-11-2023 | t
 ¿Cuánta sal al día aconseja la OMS? | Menos de 5 gramos | OMS | b
 [3]
-¿Qué indica un IMC de 28 según la SEEDO? | Sobrepeso de grado II | Examen de Sacyl de 15-11-2023 | c
+¿Qué indica un IMC de 28 según la SEEDO? | Sobrepeso de grado II | Examen de Sacyl de 1-12-2024 | c
 ¿Qué indica un IMC de 38,9? | Obesidad de grado II | Examen de Sacyl de 17-10-2026 | b
 ¿Qué herramienta criba la desnutrición en el hospital? | NRS-2002 | Cribado nutricional | c
 ¿Qué proteína detecta antes los cambios nutricionales, albúmina o prealbúmina? | La prealbúmina | Valoración nutricional | c

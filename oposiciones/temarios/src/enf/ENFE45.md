@@ -78,7 +78,7 @@ Valorar **al ingreso** (primeras 8 horas o primera visita) y repetir con los cam
 
 | Puntos | Riesgo |
 |---|---|
-| **12 o menos** | **Alto** (un 10 se preguntó en 2023) |
+| **12 o menos** | **Alto** (un 10 se preguntó en 2024) |
 | 13-14 | Moderado |
 | **15-16** (15-18 si tiene más de 75 años) | **Bajo** (un 16, diciembre de 2026) |
 
@@ -88,7 +88,7 @@ La **sexta** subescala, roce y cizalla, puntúa de **1 a 3**; las demás, de 1 a
 
 **EMINA:** creada por el **Instituto Catalán de la Salud** (2026). 0, sin riesgo; **1-3, bajo; 4-7, medio; 8-15, alto**.
 
-> **Trampa típica:** **EMINA no** valora el **estado físico** (2023): ese es de Norton. Y puntúa **al revés**.
+> **Trampa típica:** **EMINA no** valora el **estado físico** (2025): ese es de Norton. Y puntúa **al revés**.
 
 ## 5. Prevención
 
@@ -164,10 +164,10 @@ La **sexta** subescala, roce y cizalla, puntúa de **1 a 3**; las demás, de 1 a
 ¿Qué categoría STAR corresponde al colgajo ausente? | La 3 | Examen de Sacyl de 15-11-2023 | c
 ¿Pasa una lesión IV a III al mejorar? | No, es una IV en curación | GNEAUPP | t
 [4]
-¿Qué riesgo indica un Braden de 10? | Alto | Examen de Sacyl de 15-11-2023 | b
+¿Qué riesgo indica un Braden de 10? | Alto | Examen de Sacyl de 1-12-2024 | b
 ¿Qué riesgo indica un Braden de 16? | Bajo | Examen de Sacyl de 19-12-2026 | c
 ¿Cuántas subescalas tiene la de Braden? | Seis | Examen de Sacyl de 19-12-2026 | b
-¿Qué factor no incluye la escala EMINA? | El estado físico | Examen de Sacyl de 15-11-2023 | t
+¿Qué factor no incluye la escala EMINA? | El estado físico | Examen de Sacyl de 15-3-2025 | t
 ¿Quién creó la escala EMINA? | El Instituto Catalán de la Salud | Examen de Sacyl de 17-10-2026 | c
 ¿Qué indica una puntuación alta en EMINA? | Más riesgo | Escala EMINA | t
 [5]

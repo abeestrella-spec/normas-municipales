@@ -105,7 +105,7 @@ Vuelve a casa **el mismo día**. **Candidatos:** ASA I, II y **III estable**; ci
 
 ## 6. Suturas
 
-**Hilos.** **Absorbibles:** Vicryl, Dexon, Monocryl, PDS. **No absorbibles:** seda, nailon, polipropileno, acero. **Catgut:** **prohibido**, no se usa (2023). **Grosor:** cuantos **más ceros, más fino**.
+**Hilos.** **Absorbibles:** Vicryl, Dexon, Monocryl, PDS. **No absorbibles:** seda, nailon, polipropileno, acero. **Catgut:** **prohibido**, no se usa (2025). **Grosor:** cuantos **más ceros, más fino**.
 
 | Técnica | Rasgo |
 |---|---|

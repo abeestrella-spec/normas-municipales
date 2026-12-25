@@ -22,7 +22,7 @@
 
 **LADME: liberación, absorción, distribución, metabolismo y excreción.**
 
-- **Absorción.** Pasa a la sangre. **Biodisponibilidad:** **cantidad inalterada** que llega a la sangre y **velocidad** a la que lo hace (2023). La vía **IV es el 100 %**.
+- **Absorción.** Pasa a la sangre. **Biodisponibilidad:** **cantidad inalterada** que llega a la sangre y **velocidad** a la que lo hace (2025). La vía **IV es el 100 %**.
 - **Primer paso hepático:** el hígado destruye parte de lo tomado por vía **oral**. Se evita con la **sublingual**, la transdérmica o la parenteral.
 - **Distribución.** Unido a **albúmina** o libre. Solo actúa el **libre**. Con **poca albúmina**, más efecto. Barrera hematoencefálica y placenta.
 - **Metabolismo**, sobre todo en el **hígado**:
@@ -54,7 +54,7 @@
 | **Farmacocinéticas** | **Farmacodinámicas** |
 |---|---|
 | Cambian la **concentración** | Cambian el **efecto** |
-| **Quelación:** hierro, calcio o lácteos impiden absorber **quinolonas** y **tetraciclinas** (2023) | **Sinergia, suma** o antagonismo (2019) |
+| **Quelación:** hierro, calcio o lácteos impiden absorber **quinolonas** y **tetraciclinas** (2024) | **Sinergia, suma** o antagonismo (2019) |
 | **Inductores** (rifampicina, hierba de San Juan, tabaco): **menos** efecto | Alcohol y benzodiacepinas |
 | **Inhibidores** (**zumo de pomelo**, claritromicina, azoles): **más** efecto | AINE con anticoagulante: hemorragia |
 
@@ -69,7 +69,7 @@
 | **Efecto colateral** | Consecuencia **indirecta** de la acción principal (respuesta oficial de 2026) | |
 | **Efecto secundario** | Ligado a otra acción del fármaco | Boca seca con antihistamínicos |
 | **Toxicidad** | Por **exceso** de dosis o **acumulación** | **Digoxina** |
-| **Idiosincrasia** | Respuesta **anormal, cualitativamente distinta**, de origen **genético** (2019 y 2023) | Anemia hemolítica en déficit de G6PD |
+| **Idiosincrasia** | Respuesta **anormal, cualitativamente distinta**, de origen **genético** (2019 y 2025) | Anemia hemolítica en déficit de G6PD |
 | **Alergia o hipersensibilidad** | **Inmunológica**. No depende de la dosis | Penicilina |
 | **Teratogenia** | Malformación del feto | **Talidomida**, isotretinoína, valproato |
 
@@ -109,7 +109,7 @@ Detecta, evalúa y previene reacciones adversas tras la comercialización. Norma
 
 ## 7. Grupos frecuentes
 
-**Opioides.** Menores: **codeína y tramadol** (2023). Mayores: morfina, fentanilo. **Naturales:** morfina, codeína. **Semisintéticos: heroína**, oxicodona, buprenorfina (2023). **Sintéticos:** fentanilo, metadona, meperidina.
+**Opioides.** Menores: **codeína y tramadol** (2023). Mayores: morfina, fentanilo. **Naturales:** morfina, codeína. **Semisintéticos: heroína**, oxicodona, buprenorfina (2024). **Sintéticos:** fentanilo, metadona, meperidina.
 
 **Anticoagulantes y antiagregantes:**
 
@@ -170,16 +170,16 @@ Detecta, evalúa y previene reacciones adversas tras la comercialización. Norma
 ¿Qué es el efecto placebo? | La mejoría que produce una sustancia inocua por la expectativa | Examen de Sacyl de 16-4-2023 | b
 ¿Qué indica el triángulo negro invertido? | Que el medicamento tiene seguimiento adicional | Etiquetado | c
 [2]
-¿Qué indica la biodisponibilidad? | La cantidad inalterada que llega a la sangre y su velocidad | Examen de Sacyl de 15-11-2023 | b
+¿Qué indica la biodisponibilidad? | La cantidad inalterada que llega a la sangre y su velocidad | Examen de Sacyl de 15-3-2025 | b
 ¿Qué reacciones forman la fase II del metabolismo? | Las de conjugación | Examen de Sacyl de 12-5-2019 | c
 ¿En cuántas semividas se alcanza el estado estacionario? | En 4 o 5 | Farmacocinética | c
 ¿Cuándo se extrae el nivel valle? | Justo antes de la dosis siguiente | Monitorización de fármacos | b
 [3]
 ¿De qué tipo es una interacción sinérgica? | Farmacodinámica | Examen de Sacyl de 12-5-2019 | c
-¿Qué tipo de interacción es la quelación? | Farmacocinética, de absorción | Examen de Sacyl de 15-11-2023 | t
+¿Qué tipo de interacción es la quelación? | Farmacocinética, de absorción | Examen de Sacyl de 1-12-2024 | t
 ¿Qué hace un inductor enzimático? | Reduce el efecto del otro fármaco | Interacciones | c
 [4]
-¿Cómo se llama la respuesta anormal de origen genético? | Idiosincrasia | Examen de Sacyl de 15-11-2023 | b
+¿Cómo se llama la respuesta anormal de origen genético? | Idiosincrasia | Examen de Sacyl de 15-3-2025 | b
 ¿Qué síntoma visual sugiere intoxicación digitálica? | La visión amarilla o xantopsia | Examen de Sacyl de 19-12-2026 | c
 ¿Qué reacciones adversas son de tipo A? | Las predecibles y dependientes de la dosis | Clasificación de Rawlins y Thompson | c
 ¿Puede darse tobramicina a un alérgico a la penicilina? | Sí | Examen de Sacyl de 15-11-2023 | t
@@ -192,7 +192,7 @@ Detecta, evalúa y previene reacciones adversas tras la comercialización. Norma
 ¿Qué es la inestabilidad de un fármaco? | Una reacción química irreversible que lo deja sin efecto | Examen de Sacyl de 12-5-2019 | c
 [7]
 ¿Es anticoagulante el clopidogrel? | No, es antiagregante | Examen de Sacyl de 15-11-2023 | t
-¿Qué opioide es semisintético, la heroína o la morfina? | La heroína | Examen de Sacyl de 15-11-2023 | c
+¿Qué opioide es semisintético, la heroína o la morfina? | La heroína | Examen de Sacyl de 1-12-2024 | c
 ¿Con qué se revierte la heparina sódica? | Con protamina | Anticoagulantes | b
 [8]
 ¿Qué revierte la naloxona? | Los opioides | Examen de Sacyl de 22-10-2023 | b

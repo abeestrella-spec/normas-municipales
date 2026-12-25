@@ -54,7 +54,7 @@ El corazón no bombea lo que el cuerpo necesita. **Fracción de eyección:** red
 
 **Enseñar:** **peso diario**, en ayunas y tras orinar: avisar si sube **2 kg en 3 días**; poca sal; líquidos según indicación; no tomar **AINE**; ejercicio; vacunas; signos de alarma.
 
-**Edema agudo de pulmón.** Urgencia ligada a la **insuficiencia cardiaca** (2023): disnea brusca, esputo **rosado y espumoso**. **Sentar con las piernas colgando**, oxígeno si la saturación es menor de 90 %, **CPAP o BiPAP**, **furosemida** y **nitroglicerina** si la tensión lo permite. Morfina, no de rutina.
+**Edema agudo de pulmón.** Urgencia ligada a la **insuficiencia cardiaca** (2024): disnea brusca, esputo **rosado y espumoso**. **Sentar con las piernas colgando**, oxígeno si la saturación es menor de 90 %, **CPAP o BiPAP**, **furosemida** y **nitroglicerina** si la tensión lo permite. Morfina, no de rutina.
 
 ## 3. Síndrome coronario agudo
 
@@ -113,7 +113,7 @@ Diabetes con daño orgánico y sistólica de 160, en fase 2: **riesgo alto** (re
 | **Sin** daño agudo de órganos | **Con** daño: cerebro, corazón, riñón |
 | Vía **oral**, bajar en **24-48 horas** | Vía **IV**, en hospital. Bajar cerca del **20-25 %** en la primera hora |
 
-> **Trampa típica:** en **2019** la respuesta fue **210/120** y en **2023, 180/120**. La cifra vigente es **180/120**. **Falsa crisis:** por dolor, ansiedad o retención de orina.
+> **Trampa típica:** en **2019** la respuesta fue **210/120** y en **2024, 180/120**. La cifra vigente es **180/120**. **Falsa crisis:** por dolor, ansiedad o retención de orina.
 
 **No** dar nifedipino sublingual. Reposo 30 minutos y repetir la toma.
 

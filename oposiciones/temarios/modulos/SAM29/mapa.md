@@ -1,0 +1,23 @@
+# Emergencias cardiovasculares
+- Dolor cardiaco
+  - Opresivo, más de 20 minutos
+  - Cortejo vegetativo
+  - Mayores y diabéticos: atípico
+- Unidad básica
+  - Reposo, semisentado
+  - Desfibrilador al lado
+  - No da nitroglicerina
+- Código infarto
+  - ST elevado
+  - 12 horas
+  - Angioplastia en 120 minutos
+  - Parada recuperada
+- Código 16
+  - 16.1: 2 horas
+  - 16.2: 24 horas
+- Shock
+  - Tensión baja: tardía
+  - Pulso lento: médula
+- Código 33
+  - Esfuerzo, 45 años o menos
+  - Clínico San Carlos

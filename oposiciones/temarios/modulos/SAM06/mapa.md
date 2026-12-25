@@ -1,0 +1,21 @@
+# Procedimiento y transparencia
+- Ley 39/2015
+  - Art. 13: derechos de las personas
+  - Art. 16: registros
+- Ley 19/2013
+  - Publicidad activa: sin que nadie lo pida
+  - Acceso: a petición, un mes
+  - Silencio negativo
+- Ordenanza de Madrid (27-7-2016)
+  - Regula transparencia, acceso y lobbies
+  - Ámbito: Ayuntamiento y dependientes
+  - Sociedades: más del 50 %
+- Ocho principios
+  - Transparencia
+  - Facilidad de acceso
+  - No discriminación tecnológica
+  - Veracidad
+  - Simplicidad
+  - Gratuidad
+  - Reutilización
+  - Seguridad

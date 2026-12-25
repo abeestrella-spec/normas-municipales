@@ -1,0 +1,172 @@
+[
+ {
+  "id": "SAM30-N001",
+  "oficial": false,
+  "enunciado": "Abre los ojos a la voz, dice palabras inadecuadas y localiza el dolor. Su Glasgow es:",
+  "opciones": {
+   "a": "10",
+   "b": "11",
+   "c": "12"
+  },
+  "correcta": "b",
+  "cita": "Escala de Glasgow",
+  "explicacion": "Ojos 3, voz 3 y motor 5.",
+  "temas": {
+   "samur-tats": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM30-N002",
+  "oficial": false,
+  "enunciado": "En la escala Madrid-Direct NO puntúa:",
+  "opciones": {
+   "a": "La tensión arterial sistólica",
+   "b": "La desviación de la mirada",
+   "c": "La tensión arterial diastólica"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Posible ictus",
+  "explicacion": "La sistólica resta desde 180 y la mirada desviada suma un punto.",
+  "temas": {
+   "samur-tats": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM30-N003",
+  "oficial": false,
+  "enunciado": "Varón de 70 años: brazo y pierna sin vencer la gravedad, mirada desviada y sistólica de 185. Su puntuación es:",
+  "opciones": {
+   "a": "2",
+   "b": "3",
+   "c": "1"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Posible ictus",
+  "explicacion": "Suma tres y resta uno por la sistólica.",
+  "temas": {
+   "samur-tats": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM30-N004",
+  "oficial": false,
+  "enunciado": "Con 3 puntos en Madrid-Direct, el destino es:",
+  "opciones": {
+   "a": "Cualquier centro de salud próximo",
+   "b": "El domicilio con vigilancia",
+   "c": "Un centro con intervencionismo"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Posible ictus",
+  "explicacion": "Desde 2 puntos se sospecha obstrucción de un vaso grande.",
+  "temas": {
+   "samur-tats": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM30-N005",
+  "oficial": false,
+  "enunciado": "Paciente con ictus y saturación del 98 % sin oxígeno. Usted:",
+  "opciones": {
+   "a": "No le pone oxígeno",
+   "b": "Le pone reservorio a 12 litros",
+   "c": "Le pone gafas a 2 litros"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Posible ictus",
+  "explicacion": "Por encima del 96 % no aporta nada.",
+  "temas": {
+   "samur-tats": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM30-N006",
+  "oficial": false,
+  "enunciado": "Durante una convulsión, está indicado:",
+  "opciones": {
+   "a": "Sujetar con fuerza los brazos",
+   "b": "Apartar los objetos peligrosos",
+   "c": "Meter algo blando entre los dientes"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR 2016, Convulsiones",
+  "explicacion": "Sujetar o forzar la boca causa lesiones.",
+  "temas": {
+   "samur-tats": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM30-N007",
+  "oficial": false,
+  "enunciado": "¿Cuál de estas situaciones es un estatus epiléptico?",
+  "opciones": {
+   "a": "Una crisis de un minuto con recuperación completa",
+   "b": "Dos crisis seguidas sin recuperar la consciencia",
+   "c": "Un temblor de manos por frío"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Estatus epiléptico",
+  "explicacion": "La falta de recuperación entre crisis lo define.",
+  "temas": {
+   "samur-tats": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM30-N008",
+  "oficial": false,
+  "enunciado": "Mujer diabética, sudorosa y consciente, con glucemia de 52. Lo primero es:",
+  "opciones": {
+   "a": "Darle 15 gramos de azúcar",
+   "b": "Darle su insulina",
+   "c": "Esperar 30 minutos"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Alteración de la glucemia capilar",
+  "explicacion": "Se repite la medida a los 5 o 10 minutos.",
+  "temas": {
+   "samur-tats": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM30-N009",
+  "oficial": false,
+  "enunciado": "En un ictus con tensión normal, la cabecera se pone:",
+  "opciones": {
+   "a": "Más baja que los pies",
+   "b": "Totalmente horizontal",
+   "c": "Elevada unos 45 grados"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Posible ictus",
+  "explicacion": "Solo se evita elevarla si hay tensión baja.",
+  "temas": {
+   "samur-tats": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM30-N010",
+  "oficial": false,
+  "enunciado": "El código 13.1 corresponde a un NIHSS de:",
+  "opciones": {
+   "a": "10 o más",
+   "b": "Menos de 10",
+   "c": "4 o menos"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Códigos 13 y 13.1",
+  "explicacion": "Señala un ictus grave, candidato a intervención por catéter.",
+  "temas": {
+   "samur-tats": 30
+  },
+  "probable": true
+ }
+]

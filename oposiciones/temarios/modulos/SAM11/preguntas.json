@@ -1,0 +1,172 @@
+[
+ {
+  "id": "SAM11-N001",
+  "oficial": false,
+  "enunciado": "Una ambulancia destinada al traslado conjunto de enfermos sin urgencia es de clase:",
+  "opciones": {
+   "a": "A1",
+   "b": "A2",
+   "c": "B"
+  },
+  "correcta": "b",
+  "cita": "RD 836/2012, art. 2",
+  "explicacion": "La A1 es la convencional, para un paciente en camilla.",
+  "temas": {
+   "samur-tats": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM11-N002",
+  "oficial": false,
+  "enunciado": "En una ambulancia de clase B:",
+  "opciones": {
+   "a": "Basta con que lo sea el conductor",
+   "b": "Es obligatoria la presencia de una enfermera",
+   "c": "El conductor y el ayudante deben ser técnicos en emergencias sanitarias"
+  },
+  "correcta": "c",
+  "cita": "RD 836/2012, art. 4",
+  "explicacion": "La enfermera es obligatoria en la clase C.",
+  "temas": {
+   "samur-tats": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM11-N003",
+  "oficial": false,
+  "enunciado": "La Orden PRE/1435/2013 desarrolla:",
+  "opciones": {
+   "a": "El Reglamento de Transportes Terrestres en materia de transporte sanitario",
+   "b": "El currículo del técnico en emergencias",
+   "c": "La Ley de Tráfico para vehículos prioritarios"
+  },
+  "correcta": "a",
+  "cita": "Orden PRE/1435/2013",
+  "explicacion": "Regula las autorizaciones de transporte sanitario por carretera.",
+  "temas": {
+   "samur-tats": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM11-N004",
+  "oficial": false,
+  "enunciado": "Para obtener la autorización de transporte sanitario hace falta antes:",
+  "opciones": {
+   "a": "El informe del Ayuntamiento",
+   "b": "El visado de un hospital",
+   "c": "La certificación técnico-sanitaria"
+  },
+  "correcta": "c",
+  "cita": "Orden PRE/1435/2013",
+  "explicacion": "Primero sanidad certifica el vehículo y después transportes autoriza.",
+  "temas": {
+   "samur-tats": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM11-N005",
+  "oficial": false,
+  "enunciado": "Las ambulancias asistenciales son las de clase:",
+  "opciones": {
+   "a": "B y C",
+   "b": "A1 y A2",
+   "c": "A2 y B"
+  },
+  "correcta": "a",
+  "cita": "RD 836/2012, art. 2",
+  "explicacion": "Las de clase A no están acondicionadas para dar asistencia en ruta.",
+  "temas": {
+   "samur-tats": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM11-N006",
+  "oficial": false,
+  "enunciado": "Un paciente con tuberculosis bacilífera acude a una consulta programada. Debe ir en:",
+  "opciones": {
+   "a": "Una ambulancia A2 con mascarilla",
+   "b": "Una ambulancia A1",
+   "c": "Una ambulancia C obligatoriamente"
+  },
+  "correcta": "b",
+  "cita": "RD 836/2012, art. 2",
+  "explicacion": "La A2 excluye a los pacientes con enfermedades infectocontagiosas.",
+  "temas": {
+   "samur-tats": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM11-N007",
+  "oficial": false,
+  "enunciado": "El indicativo ALFA en SAMUR corresponde a:",
+  "opciones": {
+   "a": "Una USVA",
+   "b": "Una USVB",
+   "c": "Un coche de mando"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "explicacion": "La USVA es SAMUR y el coche de mando, MIKE.",
+  "temas": {
+   "samur-tats": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM11-N008",
+  "oficial": false,
+  "enunciado": "El traslado de un hospital a otro es un transporte:",
+  "opciones": {
+   "a": "Secundario",
+   "b": "Primario",
+   "c": "Terciario"
+  },
+  "correcta": "a",
+  "cita": "Clasificación asistencial del transporte sanitario",
+  "explicacion": "Primario es del lugar del suceso al hospital y terciario, dentro del mismo hospital.",
+  "temas": {
+   "samur-tats": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM11-N009",
+  "oficial": false,
+  "enunciado": "El transporte sanitario que hace una entidad para su propio servicio se llama:",
+  "opciones": {
+   "a": "Público discrecional",
+   "b": "Público regular",
+   "c": "Privado complementario"
+  },
+  "correcta": "c",
+  "cita": "Orden PRE/1435/2013",
+  "explicacion": "El público es el que se presta a terceros mediante pago.",
+  "temas": {
+   "samur-tats": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM11-N010",
+  "oficial": false,
+  "enunciado": "¿Quién valora la necesidad del transporte sanitario no urgente?",
+  "opciones": {
+   "a": "El facultativo responsable de la asistencia",
+   "b": "El propio paciente",
+   "c": "La empresa de ambulancias"
+  },
+  "correcta": "a",
+  "cita": "RD 1030/2006, anexo VIII",
+  "explicacion": "Atiende a causas estrictamente clínicas.",
+  "temas": {
+   "samur-tats": 11
+  },
+  "probable": true
+ }
+]

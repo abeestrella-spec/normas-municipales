@@ -1,0 +1,172 @@
+[
+ {
+  "id": "SAM16-N001",
+  "oficial": false,
+  "enunciado": "Un policía pide el informe mientras se atiende al herido. Se le entrega:",
+  "opciones": {
+   "a": "La hoja amarilla, en ese momento",
+   "b": "La hoja azul, al terminar la asistencia",
+   "c": "La hoja blanca, al llegar al hospital"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Cumplimentación de informes",
+  "explicacion": "La azul es la copia para la policía y el juez.",
+  "temas": {
+   "samur-tats": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM16-N002",
+  "oficial": false,
+  "enunciado": "En un traslado al hospital, el informe debe llevar como mínimo:",
+  "opciones": {
+   "a": "Una toma de constantes",
+   "b": "Cinco tomas de constantes",
+   "c": "Dos tomas de constantes"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Cumplimentación de informes",
+  "explicacion": "Sin traslado basta con una.",
+  "temas": {
+   "samur-tats": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM16-N003",
+  "oficial": false,
+  "enunciado": "El principio bioético que obliga a no causar daño es el de:",
+  "opciones": {
+   "a": "No maleficencia",
+   "b": "Justicia",
+   "c": "Autonomía"
+  },
+  "correcta": "a",
+  "cita": "Bioética",
+  "explicacion": "Beneficencia es buscar el bien; no maleficencia, no dañar.",
+  "temas": {
+   "samur-tats": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM16-N004",
+  "oficial": false,
+  "enunciado": "Un paciente orientado e informado rechaza ir al hospital. Lo correcto es:",
+  "opciones": {
+   "a": "Trasladarlo contra su voluntad",
+   "b": "Marcharse sin rellenar el informe",
+   "c": "Recoger su firma y su DNI en el informe"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Cumplimentación de informes",
+  "explicacion": "El paciente capaz puede negarse, y debe quedar escrito.",
+  "temas": {
+   "samur-tats": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM16-N005",
+  "oficial": false,
+  "enunciado": "Según la Ley 41/2002, el titular del derecho a la información es:",
+  "opciones": {
+   "a": "El paciente",
+   "b": "El familiar más cercano",
+   "c": "El médico"
+  },
+  "correcta": "a",
+  "cita": "Ley 41/2002, art. 5",
+  "explicacion": "A los familiares se les informa en la medida en que el paciente lo permita.",
+  "temas": {
+   "samur-tats": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM16-N006",
+  "oficial": false,
+  "enunciado": "El consentimiento debe ser por escrito en caso de:",
+  "opciones": {
+   "a": "Toma de la tensión arterial",
+   "b": "Intervención quirúrgica",
+   "c": "Traslado sentado"
+  },
+  "correcta": "b",
+  "cita": "Ley 41/2002, art. 8",
+  "explicacion": "La regla general es el consentimiento verbal.",
+  "temas": {
+   "samur-tats": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM16-N007",
+  "oficial": false,
+  "enunciado": "Se puede actuar sin consentimiento cuando:",
+  "opciones": {
+   "a": "El paciente es mayor de 65 años",
+   "b": "Hay riesgo inmediato y grave y no se puede obtener la autorización",
+   "c": "Lo pide la policía"
+  },
+  "correcta": "b",
+  "cita": "Ley 41/2002, art. 9",
+  "explicacion": "Si las circunstancias lo permiten, se consulta a la familia.",
+  "temas": {
+   "samur-tats": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM16-N008",
+  "oficial": false,
+  "enunciado": "La historia clínica se conserva, como mínimo:",
+  "opciones": {
+   "a": "Cinco años desde el alta",
+   "b": "Un año desde el alta",
+   "c": "Veinte años desde el alta"
+  },
+  "correcta": "a",
+  "cita": "Ley 41/2002, art. 17",
+  "explicacion": "Es el mínimo estatal, desde la fecha del alta de cada proceso.",
+  "temas": {
+   "samur-tats": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM16-N009",
+  "oficial": false,
+  "enunciado": "¿Quién rellena el informe de asistencia en una USVB?",
+  "opciones": {
+   "a": "El Jefe de Guardia",
+   "b": "La enfermera del hospital",
+   "c": "Los técnicos de la unidad"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Cumplimentación de informes",
+  "explicacion": "Son responsables de su contenido y custodia.",
+  "temas": {
+   "samur-tats": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM16-N010",
+  "oficial": false,
+  "enunciado": "En una emergencia con varias víctimas, los informes se numeran:",
+  "opciones": {
+   "a": "Un informe por paciente, del 1 a N",
+   "b": "Uno solo para todos",
+   "c": "Por orden alfabético"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Cumplimentación de informes",
+  "explicacion": "Cada víctima tiene su propio informe numerado.",
+  "temas": {
+   "samur-tats": 16
+  },
+  "probable": true
+ }
+]

@@ -1,0 +1,20 @@
+# Intoxicaciones
+- General
+  - Seguridad
+  - Función vital, no la droga
+  - Descartar otras causas
+- Cuadros
+  - Opiáceo: pupila puntiforme
+  - Estimulante: suda
+  - Anticolinérgico: seco
+  - Colinérgico: se moja todo
+- Humo
+  - Pulsioxímetro engaña
+  - 40 a 50 %: confusión
+  - Más del 50 %: coma
+- Alimentaria
+  - Colectivo y mixto: SEAM
+  - Código 3.6 múltiple
+- Alcohol
+  - Golpe, azúcar y frío
+  - Menos de 16: padres siempre

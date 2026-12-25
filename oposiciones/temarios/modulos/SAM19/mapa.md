@@ -1,0 +1,22 @@
+# IMV en SAMUR (2026)
+- Activación
+  - Más de un tercio de la guardia
+  - Directivo de Guardia
+  - No activa el PEMAM
+- Tres lugares
+  - Foco
+  - Central: Plan Rojo
+  - Oficina: Base Central
+- Primera unidad
+  - Informar antes que asistir
+  - A-CLA-RE
+- Zonas
+  - Caliente: nada sanitario
+  - Templada: PMA, PRV, PSA, PULE
+  - Fría: espera, social, prensa
+- Petos
+  - Rojo: jefe
+  - Morado: triaje 1 y 2
+  - Verde: PSA, filiación, evacuación
+  - Naranja: espera
+  - Azul: logística y comunicaciones

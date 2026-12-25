@@ -1,0 +1,79 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Qué ambulancia para cada paciente",
+   "temas": {
+    "summa-tes": [
+     10
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Caso de examen. Hombre con tuberculosis, camina, tose, va a hacerse una prueba programada. ¿Qué ambulancia?"
+    },
+    {
+     "p": "B",
+     "t": "Colectiva, la A2, que es para lo programado."
+    },
+    {
+     "p": "A",
+     "t": "Caíste. La A2 no admite enfermedades infectocontagiosas. Va en una A1."
+    },
+    {
+     "p": "B",
+     "t": "¿Y no hace falta una B, por si acaso?"
+    },
+    {
+     "p": "A",
+     "t": "No necesita asistencia en ruta. La B es para soporte vital básico."
+    },
+    {
+     "p": "B",
+     "t": "Entonces A1 individual, A2 colectiva, B básico, C avanzado."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. ¿Y el VIR?"
+    },
+    {
+     "p": "B",
+     "t": "Es como una UVI móvil, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Lleva el mismo material y el mismo equipo humano, pero no tiene camilla. No traslada. Si hay que llevar al paciente, se pide un soporte vital básico y el equipo sube con su material."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién decide que alguien va en ambulancia?"
+    },
+    {
+     "p": "A",
+     "t": "El facultativo, y por causa clínica. No porque viva lejos."
+    },
+    {
+     "p": "B",
+     "t": "Me liaba lo de los traslados entre comunidades."
+    },
+    {
+     "p": "A",
+     "t": "Dos reglas. Si llega en avión, desde el aeropuerto se encarga la comunidad que lo recibe. Si volvió de una urgencia en vacaciones, paga su comunidad de origen."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el acompañante?"
+    },
+    {
+     "p": "A",
+     "t": "Ni obligatorio ni prohibido. El equipo decide si viaja y dónde. Con un menor solo en la calle, primero se atiende y se traslada. A los padres se les llama."
+    }
+   ]
+  }
+ ]
+}

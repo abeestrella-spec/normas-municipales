@@ -1,0 +1,106 @@
+[
+ {
+  "id": "SAM37-001",
+  "pregunta": "¿Qué quemadura no duele y está seca?",
+  "respuesta": "La de tercer grado",
+  "cita": "Manual SAMUR 2016, Tratamiento inicial de las quemaduras",
+  "seccion": "1. Paciente quemado: profundidad",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM37-002",
+  "pregunta": "¿Cuánto vale la palma del paciente?",
+  "respuesta": "El 1 %",
+  "cita": "Manual SAMUR V2.0, Quemaduras",
+  "seccion": "2. Extensión",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM37-003",
+  "pregunta": "¿Cuenta el primer grado en la extensión?",
+  "respuesta": "No, solo segundo y tercero",
+  "cita": "Manual SAMUR V2.0, Paciente quemado",
+  "seccion": "2. Extensión",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM37-004",
+  "pregunta": "¿Cuánto vale la cabeza de un niño?",
+  "respuesta": "El 18 %",
+  "cita": "Manual SAMUR V2.0, Quemaduras",
+  "seccion": "2. Extensión",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM37-005",
+  "pregunta": "¿A partir de qué extensión no se irriga con agua?",
+  "respuesta": "Más del 10 %",
+  "cita": "Manual SAMUR 2016, Tratamiento inicial de las quemaduras",
+  "seccion": "3. Actuación con el quemado",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM37-006",
+  "pregunta": "¿Qué dos datos definen el golpe de calor?",
+  "respuesta": "Más de 40 grados y alteración neurológica",
+  "cita": "Manual SAMUR 2016, Urgencias por calor",
+  "seccion": "4. Urgencias por calor",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM37-007",
+  "pregunta": "¿Cuándo se deja de enfriar?",
+  "respuesta": "Por debajo de 38,5 grados",
+  "cita": "Manual SAMUR 2016, Urgencias por calor",
+  "seccion": "4. Urgencias por calor",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM37-008",
+  "pregunta": "¿Se dan antitérmicos en el golpe de calor?",
+  "respuesta": "No",
+  "cita": "Manual SAMUR 2016, Urgencias por calor",
+  "seccion": "4. Urgencias por calor",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM37-009",
+  "pregunta": "¿Qué temperatura es una hipotermia moderada?",
+  "respuesta": "De 28 a 32 grados",
+  "cita": "Manual SAMUR 2016, Hipotermia",
+  "seccion": "5. Hipotermia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM37-010",
+  "pregunta": "¿Por dónde se empieza a dar calor activo?",
+  "respuesta": "Por el tronco",
+  "cita": "Manual SAMUR 2016, Hipotermia",
+  "seccion": "5. Hipotermia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM37-011",
+  "pregunta": "¿Cómo se llama la lesión por rayo?",
+  "respuesta": "Fulguración",
+  "cita": "Manual SAMUR V2.0, Electrocución",
+  "seccion": "6. Electricidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM37-012",
+  "pregunta": "¿Qué es lo primero en la parada de un ahogado?",
+  "respuesta": "Las ventilaciones",
+  "cita": "Manual SAMUR V2.0, Ahogamiento",
+  "seccion": "7. Ahogamiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM37-013",
+  "pregunta": "¿Se deja en casa a un ahogado que ya está bien?",
+  "respuesta": "No, se traslada siempre",
+  "cita": "Manual SAMUR V2.0, Ahogamiento",
+  "seccion": "7. Ahogamiento",
+  "nivel": "trampa"
+ }
+]

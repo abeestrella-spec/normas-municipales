@@ -1,0 +1,19 @@
+# Ética, registros y Ley 41/2002
+- Bioética
+  - Autonomía
+  - Beneficencia
+  - No maleficencia
+  - Justicia
+- Informe SAMUR
+  - Amarilla: paciente
+  - Azul: policía o juez
+  - Blanca: archivo
+  - Una toma, dos si hay traslado
+- Rechazo
+  - Firma y DNI
+  - Si no firma: testigo
+- Ley 41/2002
+  - Información
+  - Intimidad
+  - Consentimiento verbal como regla
+  - Historia: acceso, art. 18

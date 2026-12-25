@@ -1,0 +1,172 @@
+[
+ {
+  "id": "SAM20-N001",
+  "oficial": false,
+  "enunciado": "Según STARS, un adulto que respira a 44 por minuto es:",
+  "opciones": {
+   "a": "Amarillo",
+   "b": "Rojo",
+   "c": "Verde"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "Más de 40 o menos de 10 respiraciones es criterio de rojo.",
+  "temas": {
+   "samur-tats": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM20-N002",
+  "oficial": false,
+  "enunciado": "Un paciente obedece órdenes, pulso 95, respiración 20 y no puede caminar por una fractura de pierna. Es:",
+  "opciones": {
+   "a": "Verde",
+   "b": "Rojo",
+   "c": "Amarillo"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "No camina y no tiene criterios de gravedad.",
+  "temas": {
+   "samur-tats": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM20-N003",
+  "oficial": false,
+  "enunciado": "En el segundo triaje, un paciente rojo se identifica como «quirúrgico» si presenta:",
+  "opciones": {
+   "a": "Una hemorragia que no se puede controlar",
+   "b": "Una crisis de ansiedad",
+   "c": "Una fractura cerrada de muñeca"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "STARS prioriza a quien necesita quirófano.",
+  "temas": {
+   "samur-tats": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM20-N004",
+  "oficial": false,
+  "enunciado": "Un fallecido encontrado en el primer triaje:",
+  "opciones": {
+   "a": "Se lleva al punto de reunión",
+   "b": "Se traslada al hospital",
+   "c": "No se mueve hasta orden judicial"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "Solo se movilizan los vivos.",
+  "temas": {
+   "samur-tats": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM20-N005",
+  "oficial": false,
+  "enunciado": "En el método START, una persona que no respira ni al abrirle la vía aérea es:",
+  "opciones": {
+   "a": "Negro",
+   "b": "Rojo",
+   "c": "Amarillo"
+  },
+  "correcta": "a",
+  "cita": "Método START",
+  "explicacion": "Si empieza a respirar al abrir la vía aérea, es rojo.",
+  "temas": {
+   "samur-tats": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM20-N006",
+  "oficial": false,
+  "enunciado": "La fase en la que los vecinos se ayudan entre sí, antes de que llegue el socorro, es la de:",
+  "opciones": {
+   "a": "Rehabilitación",
+   "b": "Aislamiento",
+   "c": "Preimpacto"
+  },
+  "correcta": "b",
+  "cita": "Fases de la catástrofe",
+  "explicacion": "Dura hasta que llega la ayuda organizada.",
+  "temas": {
+   "samur-tats": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM20-N007",
+  "oficial": false,
+  "enunciado": "Una explosión en una planta química es una catástrofe:",
+  "opciones": {
+   "a": "Natural",
+   "b": "Tecnológica",
+   "c": "Social"
+  },
+  "correcta": "b",
+  "cita": "Tipos de catástrofe",
+  "explicacion": "Procede de una actividad industrial humana.",
+  "temas": {
+   "samur-tats": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM20-N008",
+  "oficial": false,
+  "enunciado": "El tercer triaje de STARS sirve para decidir:",
+  "opciones": {
+   "a": "El orden de evacuación al hospital",
+   "b": "El orden de rescate de la zona caliente",
+   "c": "Quién sale andando"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "El primero es de rescate, el segundo de asistencia y el tercero de evacuación.",
+  "temas": {
+   "samur-tats": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM20-N009",
+  "oficial": false,
+  "enunciado": "Un niño con el triángulo de evaluación pediátrica alterado se clasifica como:",
+  "opciones": {
+   "a": "Amarillo",
+   "b": "Verde",
+   "c": "Rojo"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "Si necesita asistencia, pero el triángulo es normal, es amarillo.",
+  "temas": {
+   "samur-tats": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM20-N010",
+  "oficial": false,
+  "enunciado": "Pulso de 130 y tensión sistólica de 80 en el puesto de graves. Es un paciente:",
+  "opciones": {
+   "a": "Rojo quirúrgico, con traslado inmediato",
+   "b": "Amarillo, con traslado diferido",
+   "c": "Rojo que debe estabilizarse antes de salir"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "Pulso mayor de 120 con sistólica menor de 90 indica shock grado III o IV.",
+  "temas": {
+   "samur-tats": 20
+  },
+  "probable": true
+ }
+]

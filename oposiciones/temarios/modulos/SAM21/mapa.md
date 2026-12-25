@@ -1,0 +1,24 @@
+# NRBQ
+- Conceptos
+  - Irradiado no contamina
+  - Permeación: tiempo, tejido intacto
+  - Contaminación secundaria
+- Zonas
+  - Caliente: nivel III
+  - Templada: nivel II
+  - Fría: nivel I
+- Distancias
+  - Líquido 100, gas 300
+  - Incendio 600, explosión 1000
+  - Biológico: 25 y 50
+- Panel naranja
+  - Arriba: peligro
+  - Abajo: ONU
+  - X: no agua
+- Actuar
+  - Viento a la espalda
+  - No salir sin protección
+  - FÉNIX
+- Descontaminar
+  - Desvestir, neutralizar, aclarar, secar
+  - LIDERA: química rápida

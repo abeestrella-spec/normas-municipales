@@ -1,0 +1,82 @@
+[
+ {
+  "id": "SAM11-001",
+  "pregunta": "¿Qué norma fija las características de las ambulancias?",
+  "respuesta": "El Real Decreto 836/2012",
+  "cita": "RD 836/2012",
+  "seccion": "1. Tipos y características de las ambulancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM11-002",
+  "pregunta": "¿Qué ambulancia hace el traslado colectivo?",
+  "respuesta": "La A2",
+  "cita": "RD 836/2012, art. 2",
+  "seccion": "1. Tipos y características de las ambulancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM11-003",
+  "pregunta": "¿Puede ir un paciente infectocontagioso en la A2?",
+  "respuesta": "No",
+  "cita": "RD 836/2012, art. 2",
+  "seccion": "1. Tipos y características de las ambulancias",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM11-004",
+  "pregunta": "¿Qué personal lleva una ambulancia de clase B?",
+  "respuesta": "Conductor y ayudante, ambos técnicos en emergencias",
+  "cita": "RD 836/2012, art. 4",
+  "seccion": "1. Tipos y características de las ambulancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM11-005",
+  "pregunta": "¿Qué personal mínimo lleva una de clase C?",
+  "respuesta": "Conductor técnico y enfermera; médico si la asistencia lo requiere",
+  "cita": "RD 836/2012, art. 4",
+  "seccion": "1. Tipos y características de las ambulancias",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM11-006",
+  "pregunta": "¿Qué clase de ambulancia es la USVB de SAMUR?",
+  "respuesta": "Clase B, con indicativo ALFA",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "seccion": "1. Tipos y características de las ambulancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM11-007",
+  "pregunta": "¿Qué indicativo tiene la unidad psiquiátrica?",
+  "respuesta": "PAPA",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "seccion": "1. Tipos y características de las ambulancias",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM11-008",
+  "pregunta": "¿Dónde se define el transporte sanitario?",
+  "respuesta": "En el artículo 133 del Real Decreto 1211/1990",
+  "cita": "RD 1211/1990, art. 133",
+  "seccion": "2. La legislación del transporte sanitario",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM11-009",
+  "pregunta": "¿Qué dos permisos necesita una ambulancia?",
+  "respuesta": "La certificación técnico-sanitaria y la autorización de transporte sanitario",
+  "cita": "Orden PRE/1435/2013",
+  "seccion": "2. La legislación del transporte sanitario",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM11-010",
+  "pregunta": "¿Quién da la certificación técnico-sanitaria?",
+  "respuesta": "La autoridad sanitaria de la Comunidad Autónoma",
+  "cita": "Orden PRE/1435/2013",
+  "seccion": "2. La legislación del transporte sanitario",
+  "nivel": "trampa"
+ }
+]

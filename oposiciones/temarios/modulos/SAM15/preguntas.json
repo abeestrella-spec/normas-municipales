@@ -1,0 +1,172 @@
+[
+ {
+  "id": "SAM15-N001",
+  "oficial": false,
+  "enunciado": "La clave 4 significa:",
+  "opciones": {
+   "a": "Llegada al lugar",
+   "b": "Salida hacia el hospital",
+   "c": "Llegada al hospital"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "explicacion": "La 3 es llegada al lugar y la 5, llegada al hospital.",
+  "temas": {
+   "samur-tats": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM15-N002",
+  "oficial": false,
+  "enunciado": "Llega a un aviso y un familiar saca un cuchillo. La clave que pide policía con urgencia es la:",
+  "opciones": {
+   "a": "15",
+   "b": "16",
+   "c": "100"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "explicacion": "La 15 pide bomberos y la 16, apoyo de otra unidad.",
+  "temas": {
+   "samur-tats": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM15-N003",
+  "oficial": false,
+  "enunciado": "Un código 2.12.1 corresponde a:",
+  "opciones": {
+   "a": "Un atragantamiento",
+   "b": "Un ahogamiento",
+   "c": "Una quemadura"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "explicacion": "El ahogamiento es 2.12 y el quemado, 2.10.",
+  "temas": {
+   "samur-tats": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM15-N004",
+  "oficial": false,
+  "enunciado": "¿Cuál de estas prioridades se activa sin emergencia?",
+  "opciones": {
+   "a": "P1",
+   "b": "P2",
+   "c": "P3"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Gestión de recursos",
+  "explicacion": "P3 es preferente y P4, normal.",
+  "temas": {
+   "samur-tats": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM15-N005",
+  "oficial": false,
+  "enunciado": "«Tiene usted razón, hemos tardado» es un ejemplo de:",
+  "opciones": {
+   "a": "Banco de niebla",
+   "b": "Disco rayado",
+   "c": "Aplazamiento asertivo"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Comunicación",
+  "explicacion": "Se reconoce la parte cierta sin entrar en la discusión.",
+  "temas": {
+   "samur-tats": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM15-N006",
+  "oficial": false,
+  "enunciado": "El indicativo PAPA corresponde a la unidad de:",
+  "opciones": {
+   "a": "Apoyo psicológico",
+   "b": "Psiquiatría",
+   "c": "Mando"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "explicacion": "El psicólogo es ROMEO y el mando, MIKE.",
+  "temas": {
+   "samur-tats": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM15-N007",
+  "oficial": false,
+  "enunciado": "Al transmitir por radio, el micrófono se coloca a unos:",
+  "opciones": {
+   "a": "20 centímetros",
+   "b": "5 centímetros",
+   "c": "Pegado a los labios"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "explicacion": "Más cerca satura la voz y más lejos no se entiende.",
+  "temas": {
+   "samur-tats": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM15-N008",
+  "oficial": false,
+  "enunciado": "Un código 3.13 es una patología:",
+  "opciones": {
+   "a": "Neurológica",
+   "b": "Respiratoria",
+   "c": "Obstétrica"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "explicacion": "La respiratoria es 3.11 y la obstétrica, 3.15.",
+  "temas": {
+   "samur-tats": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM15-N009",
+  "oficial": false,
+  "enunciado": "El modelo de central en el que un solo centro atiende a sanidad, bomberos y policía se llama:",
+  "opciones": {
+   "a": "Sectorial",
+   "b": "Diferido",
+   "c": "Integrado"
+  },
+  "correcta": "c",
+  "cita": "Modelos de centrales de emergencias",
+  "explicacion": "En el sectorial, cada servicio tiene su propia central.",
+  "temas": {
+   "samur-tats": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM15-N010",
+  "oficial": false,
+  "enunciado": "Una unidad de soporte básico lleva 28 minutos de asistencia en el lugar. La central:",
+  "opciones": {
+   "a": "Se interesa por la causa de la demora",
+   "b": "La pasa a inoperativa",
+   "c": "No hace nada hasta los 60 minutos"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Gestión de recursos",
+  "explicacion": "El límite que se vigila es de 25 minutos en básico y 30 en avanzado.",
+  "temas": {
+   "samur-tats": 15
+  },
+  "probable": true
+ }
+]

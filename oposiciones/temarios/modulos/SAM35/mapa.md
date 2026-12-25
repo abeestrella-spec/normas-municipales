@@ -1,0 +1,18 @@
+# Tórax y abdomen
+- Tórax que mata
+  - Tensión: hueco y venas hinchadas
+  - Abierto: tres lados
+  - Hemotórax: mate y venas vacías
+  - Volet: se mueve al revés
+  - Taponamiento: tríada de Beck
+- Abdomen
+  - Bazo a la izquierda
+  - Hígado a la derecha
+  - Rodillas flexionadas
+- Evisceración
+  - No meter
+  - Gasas húmedas
+- Objeto clavado
+  - Fijar, no sacar
+- Pelvis
+  - Faja y rapidez

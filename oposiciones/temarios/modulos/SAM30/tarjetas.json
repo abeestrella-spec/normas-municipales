@@ -1,0 +1,114 @@
+[
+ {
+  "id": "SAM30-001",
+  "pregunta": "¿Glasgow de quien abre los ojos al dolor, hace sonidos y retira?",
+  "respuesta": "8",
+  "cita": "Escala de Glasgow",
+  "seccion": "1. Medir la consciencia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM30-002",
+  "pregunta": "¿Cuántos puntos es localizar el dolor?",
+  "respuesta": "5",
+  "cita": "Escala de Glasgow",
+  "seccion": "1. Medir la consciencia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM30-003",
+  "pregunta": "¿En qué hace pensar la miosis?",
+  "respuesta": "En opiáceos",
+  "cita": "Exploración pupilar",
+  "seccion": "1. Medir la consciencia",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM30-004",
+  "pregunta": "¿Qué prueba es obligada ante una alteración neurológica?",
+  "respuesta": "La glucemia capilar",
+  "cita": "Manual SAMUR V2.0, Alteración de la glucemia capilar",
+  "seccion": "2. Coma",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM30-005",
+  "pregunta": "¿Qué se hace con 60 de glucemia y consciente?",
+  "respuesta": "Dar 15 gramos de azúcar y repetir a los 5 o 10 minutos",
+  "cita": "Manual SAMUR V2.0, Alteración de la glucemia capilar",
+  "seccion": "3. Glucemia en la unidad básica",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM30-006",
+  "pregunta": "¿Con qué glucemia se avisa siempre al Jefe de Guardia y a la avanzada?",
+  "respuesta": "Con menos de 40",
+  "cita": "Manual SAMUR V2.0, Alteración de la glucemia capilar",
+  "seccion": "3. Glucemia en la unidad básica",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM30-007",
+  "pregunta": "¿Se sujeta a quien convulsiona?",
+  "respuesta": "No, se protege de golpes",
+  "cita": "Manual SAMUR 2016, Convulsiones",
+  "seccion": "4. Convulsiones",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM30-008",
+  "pregunta": "¿Desde cuándo es estatus una crisis generalizada?",
+  "respuesta": "Desde más de 5 minutos",
+  "cita": "Manual SAMUR V2.0, Estatus epiléptico",
+  "seccion": "4. Convulsiones",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM30-009",
+  "pregunta": "¿Qué se hace si repite la crisis delante de usted?",
+  "respuesta": "Pedir unidad avanzada",
+  "cita": "Manual SAMUR 2016, Convulsiones",
+  "seccion": "4. Convulsiones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM30-010",
+  "pregunta": "¿Con qué saturación no se da oxígeno en el ictus?",
+  "respuesta": "Por encima del 96 %",
+  "cita": "Manual SAMUR V2.0, Posible ictus",
+  "seccion": "5. Ictus",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM30-011",
+  "pregunta": "¿Qué tensión puntúa en Madrid-Direct?",
+  "respuesta": "Solo la sistólica",
+  "cita": "Manual SAMUR V2.0, Posible ictus",
+  "seccion": "6. Escala Madrid-Direct",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM30-012",
+  "pregunta": "¿Qué indican 2 o más puntos en Madrid-Direct?",
+  "respuesta": "Traslado a un centro de intervencionismo",
+  "cita": "Manual SAMUR V2.0, Posible ictus",
+  "seccion": "6. Escala Madrid-Direct",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM30-013",
+  "pregunta": "¿Qué separa el código 13 del 13.1?",
+  "respuesta": "Una puntuación NIHSS de 10",
+  "cita": "Manual SAMUR V2.0, Códigos 13 y 13.1",
+  "seccion": "7. Códigos 13 y 13.1",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM30-014",
+  "pregunta": "¿Qué grado de Rankin es la incapacidad moderadamente grave?",
+  "respuesta": "4",
+  "cita": "Escala de Rankin",
+  "seccion": "7. Códigos 13 y 13.1",
+  "nivel": "clave"
+ }
+]

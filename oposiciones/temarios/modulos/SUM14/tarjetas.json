@@ -1,0 +1,154 @@
+[
+ {
+  "id": "SUM14-001",
+  "pregunta": "Personal mínimo de una ambulancia de clase B",
+  "respuesta": "Conductor y ayudante, los dos técnicos en emergencias sanitarias",
+  "cita": "RD 836/2012, art. 4.1.b",
+  "seccion": "1. RD 836/2012: clases y personal",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM14-002",
+  "pregunta": "Personal mínimo de una ambulancia de clase C",
+  "respuesta": "Conductor técnico y profesional de enfermería; médico cuando la asistencia lo requiera",
+  "cita": "RD 836/2012, art. 4.1.c",
+  "seccion": "1. RD 836/2012: clases y personal",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM14-003",
+  "pregunta": "¿Qué norma cambió en 2024 la dotación de la clase C?",
+  "respuesta": "El Real Decreto 610/2024, de 2 de julio",
+  "cita": "RD 836/2012, art. 4.1.c",
+  "seccion": "1. RD 836/2012: clases y personal",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM14-004",
+  "pregunta": "¿Qué exige una A1 a su conductor?",
+  "respuesta": "El certificado de profesionalidad de transporte sanitario, como mínimo",
+  "cita": "RD 836/2012, art. 4.1.a",
+  "seccion": "1. RD 836/2012: clases y personal",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM14-005",
+  "pregunta": "¿Dónde va la palabra «Ambulancia»?",
+  "respuesta": "Detrás y delante. La de delante, invertida",
+  "cita": "RD 836/2012, art. 3.1",
+  "seccion": "2. Exigencias comunes a todas las ambulancias (art. 3)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM14-006",
+  "pregunta": "Dos documentos obligatorios de toda ambulancia",
+  "respuesta": "Registro de desinfecciones y libro de reclamaciones",
+  "cita": "RD 836/2012, art. 3.1",
+  "seccion": "2. Exigencias comunes a todas las ambulancias (art. 3)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM14-007",
+  "pregunta": "¿En qué meses hacen falta cadenas o neumáticos de invierno?",
+  "respuesta": "De noviembre a marzo, ambos incluidos",
+  "cita": "RD 836/2012, art. 3.1",
+  "seccion": "2. Exigencias comunes a todas las ambulancias (art. 3)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM14-008",
+  "pregunta": "Antigüedad máxima de una ambulancia",
+  "respuesta": "Diez años desde la primera matriculación",
+  "cita": "Orden PRE/1435/2013, art. 32",
+  "seccion": "2. Exigencias comunes a todas las ambulancias (art. 3)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM14-009",
+  "pregunta": "¿Qué es FEFO?",
+  "respuesta": "Sale primero lo que antes caduca",
+  "cita": "Gestión de almacén",
+  "seccion": "3. Material de la ambulancia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM14-010",
+  "pregunta": "¿Qué procedimiento elimina todos los microorganismos?",
+  "respuesta": "La esterilización",
+  "cita": "Higiene sanitaria",
+  "seccion": "4. Limpieza, desinfección y esterilización",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM14-011",
+  "pregunta": "¿Qué diferencia hay entre asepsia y antisepsia?",
+  "respuesta": "La asepsia impide que lleguen gérmenes; la antisepsia los elimina en tejidos vivos",
+  "cita": "Higiene sanitaria",
+  "seccion": "4. Limpieza, desinfección y esterilización",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM14-012",
+  "pregunta": "Material semicrítico: contacto y tratamiento",
+  "respuesta": "Mucosas o piel no intacta; desinfección de alto nivel como mínimo",
+  "cita": "Clasificación de Spaulding",
+  "seccion": "4. Limpieza, desinfección y esterilización",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM14-013",
+  "pregunta": "¿Con qué no se mezcla la lejía?",
+  "respuesta": "Con amoniaco ni ácidos",
+  "cita": "Higiene sanitaria",
+  "seccion": "4. Limpieza, desinfección y esterilización",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM14-014",
+  "pregunta": "¿Cuántas clases de residuos hay en el Decreto 83/1999?",
+  "respuesta": "Siete",
+  "cita": "Decreto 83/1999, art. 3",
+  "seccion": "5. Residuos sanitarios: Decreto 83/1999, artículo 3",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM14-015",
+  "pregunta": "¿En qué clase va una gasa usada?",
+  "respuesta": "En la II, asimilable a urbano",
+  "cita": "Decreto 83/1999, art. 3",
+  "seccion": "5. Residuos sanitarios: Decreto 83/1999, artículo 3",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM14-016",
+  "pregunta": "¿Y una aguja?",
+  "respuesta": "En la III, biosanitarios especiales",
+  "cita": "Decreto 83/1999, art. 3",
+  "seccion": "5. Residuos sanitarios: Decreto 83/1999, artículo 3",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM14-017",
+  "pregunta": "Clase de los residuos citotóxicos",
+  "respuesta": "La VI",
+  "cita": "Decreto 83/1999, art. 3",
+  "seccion": "5. Residuos sanitarios: Decreto 83/1999, artículo 3",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM14-018",
+  "pregunta": "¿Qué red de radio usa el SUMMA 112?",
+  "respuesta": "TETRA digital",
+  "cita": "Web del SUMMA 112",
+  "seccion": "6. Radio y equipos de comunicación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM14-019",
+  "pregunta": "¿Qué se hace antes de transmitir por radio?",
+  "respuesta": "Escuchar, para no pisar a otro",
+  "cita": "Radiocomunicaciones",
+  "seccion": "6. Radio y equipos de comunicación",
+  "nivel": "basico"
+ }
+]

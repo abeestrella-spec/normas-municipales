@@ -1,0 +1,114 @@
+[
+ {
+  "id": "SAM29-001",
+  "pregunta": "¿Qué es el cortejo vegetativo?",
+  "respuesta": "Sudor frío, náuseas y palidez",
+  "cita": "Dolor torácico",
+  "seccion": "1. El dolor en el pecho",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM29-002",
+  "pregunta": "¿Un electrocardiograma normal descarta el infarto?",
+  "respuesta": "No",
+  "cita": "Manual SAMUR V2.0, SCASEST",
+  "seccion": "2. Angina e infarto",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM29-003",
+  "pregunta": "¿Con qué tensión y pulso se desaconseja la nitroglicerina?",
+  "respuesta": "Sistólica menor de 90 o pulso menor de 50",
+  "cita": "Manual SAMUR 2016, Posible patología coronaria",
+  "seccion": "3. Qué hace la unidad básica",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM29-004",
+  "pregunta": "¿Plazo para el primer electrocardiograma?",
+  "respuesta": "10 minutos",
+  "cita": "Manual SAMUR V2.0, SCASEST",
+  "seccion": "3. Qué hace la unidad básica",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM29-005",
+  "pregunta": "¿Plazo desde los síntomas en el código infarto?",
+  "respuesta": "12 horas",
+  "cita": "Manual SAMUR V2.0, Código infarto",
+  "seccion": "4. Código infarto",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM29-006",
+  "pregunta": "¿Tratamiento preferido en el código infarto?",
+  "respuesta": "La angioplastia primaria",
+  "cita": "Manual SAMUR V2.0, Código infarto",
+  "seccion": "4. Código infarto",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM29-007",
+  "pregunta": "¿Qué demora máxima se acepta para la angioplastia?",
+  "respuesta": "120 minutos desde el primer contacto médico",
+  "cita": "Manual SAMUR V2.0, Código infarto",
+  "seccion": "4. Código infarto",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM29-008",
+  "pregunta": "¿Entra en código infarto una parada recuperada?",
+  "respuesta": "Sí, si tiene ST elevado",
+  "cita": "Manual SAMUR V2.0, Código infarto",
+  "seccion": "4. Código infarto",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM29-009",
+  "pregunta": "¿Qué es el código 16?",
+  "respuesta": "El síndrome coronario sin elevación del ST",
+  "cita": "Manual SAMUR V2.0, Código 16",
+  "seccion": "5. Código 16",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM29-010",
+  "pregunta": "¿Plazo del cateterismo en el 16.1?",
+  "respuesta": "Menos de 2 horas",
+  "cita": "Manual SAMUR V2.0, Código 16",
+  "seccion": "5. Código 16",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM29-011",
+  "pregunta": "¿Qué shock da tensión baja y pulso lento?",
+  "respuesta": "El neurogénico",
+  "cita": "Manual SAMUR V2.0, Shock",
+  "seccion": "6. Shock",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM29-012",
+  "pregunta": "¿Qué es el código 33?",
+  "respuesta": "El síncope tras un esfuerzo en personas de 45 años o menos",
+  "cita": "Manual SAMUR V2.0, Código 33",
+  "seccion": "7. Síncope y código 33",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM29-013",
+  "pregunta": "¿Hospital del código 33?",
+  "respuesta": "Clínico San Carlos",
+  "cita": "Manual SAMUR V2.0, Código 33",
+  "seccion": "7. Síncope y código 33",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM29-014",
+  "pregunta": "¿Qué tres datos forman el qSOFA?",
+  "respuesta": "Consciencia alterada, 22 respiraciones o más y sistólica de 100 o menos",
+  "cita": "Manual SAMUR V2.0, Código sepsis",
+  "seccion": "8. Anafilaxia y sepsis",
+  "nivel": "clave"
+ }
+]

@@ -1,0 +1,138 @@
+[
+ {
+  "id": "SUM26-001",
+  "pregunta": "¿Qué es un transporte primario?",
+  "respuesta": "El que va del lugar del suceso al hospital",
+  "cita": "Transporte sanitario",
+  "seccion": "1. Clasificar el transporte sanitario",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM26-002",
+  "pregunta": "¿Qué es un transporte secundario?",
+  "respuesta": "El que va de un hospital a otro",
+  "cita": "Transporte sanitario",
+  "seccion": "1. Clasificar el transporte sanitario",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM26-003",
+  "pregunta": "¿Qué ambulancia es de traslado colectivo?",
+  "respuesta": "La A2",
+  "cita": "Real Decreto 836/2012",
+  "seccion": "2. Las ambulancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM26-004",
+  "pregunta": "¿Qué ambulancia es para soporte vital avanzado?",
+  "respuesta": "La clase C",
+  "cita": "Real Decreto 836/2012",
+  "seccion": "2. Las ambulancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM26-005",
+  "pregunta": "¿Dónde se pone la ambulancia si nadie protege el accidente?",
+  "respuesta": "Antes del accidente, para proteger la zona",
+  "cita": "Posicionamiento",
+  "seccion": "3. Colocar el vehículo",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM26-006",
+  "pregunta": "Espacio libre detrás de cada vehículo sanitario",
+  "respuesta": "Al menos 5 metros",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "seccion": "3. Colocar el vehículo",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM26-007",
+  "pregunta": "Espacio libre en el costado derecho",
+  "respuesta": "Al menos 1,5 metros",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "seccion": "3. Colocar el vehículo",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM26-008",
+  "pregunta": "¿Dónde se aparca en un vertido químico?",
+  "respuesta": "A barlovento y en terreno más alto",
+  "cita": "Posicionamiento",
+  "seccion": "3. Colocar el vehículo",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM26-009",
+  "pregunta": "Zona para un helicóptero en carretera",
+  "respuesta": "Unos 35 metros, el doble del diámetro del rotor",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "seccion": "3. Colocar el vehículo",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM26-010",
+  "pregunta": "Distancia de señalización en una vía de 80 km/h",
+  "respuesta": "100 metros",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "seccion": "4. Señalizar",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM26-011",
+  "pregunta": "¿Cómo se camina al colocar los conos?",
+  "respuesta": "De cara al tráfico",
+  "cita": "Señalización",
+  "seccion": "4. Señalizar",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM26-012",
+  "pregunta": "¿Son los semáforos señales de balizamiento?",
+  "respuesta": "No",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "4. Señalizar",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM26-013",
+  "pregunta": "¿Desde cuándo es obligatoria la V-16 conectada?",
+  "respuesta": "Desde el 1 de enero de 2026",
+  "cita": "Reglamento General de Vehículos, anexos XI y XII",
+  "seccion": "5. De los triángulos a la baliza V-16",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM26-014",
+  "pregunta": "¿De qué color es la luz de la V-16?",
+  "respuesta": "Amarillo auto",
+  "cita": "Reglamento General de Vehículos, anexo XI",
+  "seccion": "5. De los triángulos a la baliza V-16",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM26-015",
+  "pregunta": "¿Cuánto debe durar encendida la V-16?",
+  "respuesta": "Al menos 30 minutos",
+  "cita": "Reglamento General de Vehículos, anexo XI",
+  "seccion": "5. De los triángulos a la baliza V-16",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM26-016",
+  "pregunta": "¿Dónde se coloca la V-16?",
+  "respuesta": "En la parte más alta posible del vehículo",
+  "cita": "Reglamento General de Vehículos, anexo XI",
+  "seccion": "5. De los triángulos a la baliza V-16",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM26-017",
+  "pregunta": "¿Vale una V-16 sin conexión?",
+  "respuesta": "No, desde el 1 de enero de 2026",
+  "cita": "Reglamento General de Vehículos, anexo XI",
+  "seccion": "5. De los triángulos a la baliza V-16",
+  "nivel": "trampa"
+ }
+]

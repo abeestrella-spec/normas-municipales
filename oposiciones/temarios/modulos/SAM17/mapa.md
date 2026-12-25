@@ -1,0 +1,22 @@
+# Seguridad
+- Actuación
+  - Proteger, avisar, socorrer
+  - Activa: conducta
+  - Pasiva: equipo
+- Protección
+  - Alta visibilidad
+  - Guantes, gafas, FFP3
+  - Humo o poco oxígeno: autónomo
+- Higiene
+  - Manos 20 s
+  - Alcohol 3 ml, 30 s
+  - No reencapsular
+- Seguridad clínica
+  - Casi error
+  - Evento adverso
+  - Centinela
+  - Notificar sin castigo
+- ISOBAR
+  - Identificación, situación
+  - Observación, antecedentes
+  - Acordar, releer

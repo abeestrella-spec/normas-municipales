@@ -1,0 +1,18 @@
+# Apoyo psicológico y comunicación
+- ROMEO
+  - Tras un recurso sanitario
+  - 2.13, 5.8, 5.9 y código 9 siempre
+  - Seguimiento en 7 días
+- Técnico
+  - Presentarse
+  - Escuchar
+  - Lo básico
+  - La verdad
+- Malas noticias
+  - Médico, jefe o supervisor
+  - Menor: familia
+  - ROMEO si lo piden
+- Especiales
+  - Agresivo: distancia y policía
+  - Agitado: causa física primero
+  - Estupor: oye, hablarle

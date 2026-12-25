@@ -1,0 +1,130 @@
+[
+ {
+  "id": "SAM15-001",
+  "pregunta": "¿Dónde está la central de SAMUR?",
+  "respuesta": "En el CISEM",
+  "cita": "Manual SAMUR V2.0",
+  "seccion": "1. La central: filosofía, objetivos y modelos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM15-002",
+  "pregunta": "¿Qué es lo primero que se pregunta en una llamada?",
+  "respuesta": "Dónde ocurre",
+  "cita": "Manual SAMUR V2.0, Atención de llamadas",
+  "seccion": "2. Distribución, despacho y regulación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM15-003",
+  "pregunta": "¿Qué prioridades se activan en emergencia?",
+  "respuesta": "P1 y P2",
+  "cita": "Manual SAMUR V2.0, Gestión de recursos",
+  "seccion": "2. Distribución, despacho y regulación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM15-004",
+  "pregunta": "¿Cuántas USVA libres marcan la situación 3?",
+  "respuesta": "Dos de mañana o tarde y una de noche",
+  "cita": "Manual SAMUR V2.0, Gestión de recursos",
+  "seccion": "2. Distribución, despacho y regulación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM15-005",
+  "pregunta": "¿Desde qué altura una caída requiere USVA?",
+  "respuesta": "Desde 3 metros",
+  "cita": "Manual SAMUR V2.0, Gestión de recursos",
+  "seccion": "2. Distribución, despacho y regulación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM15-006",
+  "pregunta": "¿Cuál es la falsa: pregunta, respuesta o aplazamiento asertivo?",
+  "respuesta": "Respuesta asertiva no existe en el manual",
+  "cita": "Manual SAMUR V2.0, Comunicación",
+  "seccion": "3. Atender la llamada",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM15-007",
+  "pregunta": "¿Qué técnica repite la misma frase con calma?",
+  "respuesta": "El disco rayado",
+  "cita": "Manual SAMUR V2.0, Comunicación",
+  "seccion": "3. Atender la llamada",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM15-008",
+  "pregunta": "¿Qué tipo de comunicación es el accidente de la propia unidad?",
+  "respuesta": "Urgente",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "seccion": "4. La radio",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM15-009",
+  "pregunta": "¿Qué significa la clave 16?",
+  "respuesta": "Apoyo de otra unidad",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "seccion": "5. Claves operativas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM15-010",
+  "pregunta": "¿Qué significa la clave 10?",
+  "respuesta": "Peligro inminente",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "seccion": "5. Claves operativas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM15-011",
+  "pregunta": "¿Qué significa la clave 3?",
+  "respuesta": "Llegada al lugar",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "seccion": "5. Claves operativas",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM15-012",
+  "pregunta": "¿Qué es un código 3.1?",
+  "respuesta": "Una parada cardiorrespiratoria",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "seccion": "6. Códigos de incidente",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM15-013",
+  "pregunta": "¿Qué es un código 1.4?",
+  "respuesta": "Un atropello",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "seccion": "6. Códigos de incidente",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM15-014",
+  "pregunta": "¿Qué es un código 2.7?",
+  "respuesta": "Un precipitado",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "seccion": "6. Códigos de incidente",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM15-015",
+  "pregunta": "¿En qué clasificación se basa la patología de SAMUR?",
+  "respuesta": "En la CIE-9 MC",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "seccion": "6. Códigos de incidente",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM15-016",
+  "pregunta": "¿Quién es CHARLY?",
+  "respuesta": "El Jefe de División de Guardia",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "seccion": "7. Indicativos",
+  "nivel": "clave"
+ }
+]

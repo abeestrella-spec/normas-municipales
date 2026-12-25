@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Centro de oposiciones</title>
-<meta name="claude:search" content="Aplicación de estudio para oposiciones de Auxiliar y Administrativo en Castilla y León, y de Bombero y Operador de sala en Salamanca y la Comunidad de Madrid. Se eligen convocatoria y modo, y se practican preguntas tipo test de exámenes oficiales con su corrección, penalización y explicación. Muestra el peso de cada tema y el acierto propio. Parecida a un simulador de exámenes o a una academia online.">
+<meta name="claude:search" content="Aplicación de estudio para oposiciones de Auxiliar y Administrativo en Castilla y León, de Bombero y Operador de sala en Salamanca y la Comunidad de Madrid, y de Técnico en Emergencias Sanitarias del SUMMA 112. Se eligen convocatoria y modo, y se practican preguntas tipo test de exámenes oficiales con su corrección, penalización y explicación. Muestra el peso de cada tema y el acierto propio. Parecida a un simulador de exámenes o a una academia online.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Libre+Franklin:wght@700;800&display=swap" rel="stylesheet">
 <style>
@@ -190,7 +190,7 @@ footer{color:var(--mute);font-size:14px}
 
 <script>
 {
-const GRUPOS=[{g:'aux',name:'Auxiliar y Administrativo'},{g:'pol',name:'Policía Local'},{g:'sec',name:'Secundaria Bellas Artes'},{g:'bom',name:'Bombero y Operador de sala'}];
+const GRUPOS=[{g:'aux',name:'Auxiliar y Administrativo'},{g:'pol',name:'Policía Local'},{g:'sec',name:'Secundaria Bellas Artes'},{g:'bom',name:'Bombero y Operador de sala'},{g:'eme',name:'Emergencias Sanitarias'}];
 const CONV=[
  {id:'sacyl-aux',g:'aux',name:'Sacyl · Auxiliar',title:'Sacyl · Auxiliar Administrativo',n:80,parts:[[60,null],[20,[21,29]]],pen:1/4,fmtNote:'Orden SAN/1378/2026: 60 preguntas de todo el programa y 20 de supuestos prácticos de los temas 21 a 29 (informática). Inscripción hasta el 14 de enero de 2027.'},
  {id:'jcyl-aux',g:'aux',name:'Junta · Auxiliar',title:'Junta de Castilla y León · Cuerpo Auxiliar',n:90,parts:[[60,[1,24]],[30,[25,28]]],pen:1/4,fmtNote:'Último examen (2026): 60 preguntas de teoría y 30 de ofimática sobre anexos Word y Excel, 110 minutos.'},
@@ -203,7 +203,8 @@ const CONV=[
  {id:'cam-bombero',g:'bom',name:'Comunidad de Madrid · Bombero',title:'Comunidad de Madrid · Bombero',n:140,parts:[[140,null]],pen:1/3,prof:'Bombero de la Comunidad de Madrid',src:'Texto preparado con el temario oficial de la Comunidad de Madrid. Si algo no cuadra, vale el documento oficial.',fmtNote:'Orden 877/2026: 140 preguntas del programa en 146 minutos, y antes 40 psicotécnicas, que se preparan en el tema 0. Hay que llegar al equivalente a 70 correctas, descontados los errores.'},
  {id:'cam-operador',g:'bom',name:'Comunidad de Madrid · Operador',title:'Comunidad de Madrid · Operador de sala',n:100,parts:[[100,null]],pen:1/3,prof:'Operador de sala de bomberos de la Comunidad de Madrid',src:'Texto preparado con el temario oficial de la Comunidad de Madrid. Si algo no cuadra, vale el documento oficial.',fmtNote:'Orden 1083/2025: 100 preguntas en 105 minutos. En 2025 cayeron cinco de cada tema.'},
  {id:'ayto-salamanca-bombero',g:'bom',name:'Ayto. Salamanca · Bombero',title:'Ayuntamiento de Salamanca · Bombero',n:50,parts:[[50,[1,40]]],pen:1/3,prof:'Bombero del Ayuntamiento de Salamanca',src:'Las bases solo dan epígrafes, sin temario oficial. Las leyes salen de su texto; parte de los datos técnicos, de guías y manuales.',fmtNote:'Bases de 2024: al menos 50 preguntas de los temas 1 a 40. El territorio (T1 a T5) tiene su propio ejercicio: practícalo tocando cada tema. La prueba psíquica se prepara en el tema 0.'},
- {id:'asturias-bombero',g:'bom',nuevas:true,name:'Principado de Asturias · Bombero',title:'Principado de Asturias · Bombero',n:80,parts:[[80,[1,37]]],pen:1/3,prof:'Bombero del Principado de Asturias',src:'Las bases dan el programa, sin temario oficial. Las leyes y los planes de Asturias salen de su texto en el BOPA o el BOE; parte de los datos técnicos, de guías y manuales. Donde un texto común dice que algo cayó en examen, se refiere a Salamanca o a la Comunidad de Madrid.',fmtNote:'Bases de 2026: 80 preguntas en 90 minutos, repartidas por igual entre los temas. No hemos encontrado exámenes anteriores, así que todas estas preguntas son nuevas. Requisitos, pruebas físicas y baremo están en el tema 0.',foot:'Fuente: bases publicadas en el BOPA el 11 de diciembre de 2026 y normas de su programa. Las preguntas son de práctica: ninguna procede de un examen oficial de Asturias.'}
+ {id:'asturias-bombero',g:'bom',nuevas:true,name:'Principado de Asturias · Bombero',title:'Principado de Asturias · Bombero',n:80,parts:[[80,[1,37]]],pen:1/3,prof:'Bombero del Principado de Asturias',src:'Las bases dan el programa, sin temario oficial. Las leyes y los planes de Asturias salen de su texto en el BOPA o el BOE; parte de los datos técnicos, de guías y manuales. Donde un texto común dice que algo cayó en examen, se refiere a Salamanca o a la Comunidad de Madrid.',fmtNote:'Bases de 2026: 80 preguntas en 90 minutos, repartidas por igual entre los temas. No hemos encontrado exámenes anteriores, así que todas estas preguntas son nuevas. Requisitos, pruebas físicas y baremo están en el tema 0.',foot:'Fuente: bases publicadas en el BOPA el 11 de diciembre de 2026 y normas de su programa. Las preguntas son de práctica: ninguna procede de un examen oficial de Asturias.'},
+ {id:'summa-tes',g:'eme',name:'SUMMA 112 · Técnico en Emergencias',title:'Comunidad de Madrid · SUMMA 112 · Técnico en Emergencias Sanitarias',n:90,parts:[[90,[1,30]]],pen:1/4,prof:'Técnico en Emergencias Sanitarias del SUMMA 112 de la Comunidad de Madrid',src:'La convocatoria da el programa, sin temario oficial. Las leyes salen de su texto y los procedimientos, de los documentos públicos del SUMMA 112; parte de los datos técnicos, de guías clínicas.',fmtNote:'Convocatoria de 2025 (139 plazas): 90 preguntas y 10 de reserva en 110 minutos; cada error resta un cuarto. El banco tiene los dos exámenes de 2024, turno libre y promoción interna, sin las 7 preguntas anuladas. La convocatoria, el baremo y el plan de estudio están en el tema 0.',foot:'Fuente: cuestionarios y plantillas del Servicio Madrileño de Salud (exámenes del 22 de marzo de 2024). Algunas preguntas antiguas pueden no estar al día: ante la duda, comprueba la norma o el procedimiento vigente.'}
 ];
 const $=id=>document.getElementById(id);
 const cut=(s,n)=>{s=String(s).replace(/^[\s–-]+/,'');return s.length<=n?s:s.slice(0,s.lastIndexOf(' ',n))+'…'};
@@ -304,11 +305,11 @@ function setConv(c){conv=c;{const tb=document.querySelector('#views button[data-
 function renderHome(){
  const P=pool(conv);
  $('hTitle').textContent=conv.title;
- $('hFmt').innerHTML=[[conv.n,'preguntas'],['4','respuestas'],[conv.pen===1/3?'−1/3':'−1/4','por error'],[P.length,conv.nuevas?'preguntas nuevas para practicar':'preguntas oficiales para practicar']].map(([b,s])=>`<div><b>${esc(b)}</b><small>${esc(s)}</small></div>`).join('');
+ $('hFmt').innerHTML=[[conv.n,'preguntas'],[conv.opts||'4','respuestas'],[conv.pen===1/3?'−1/3':'−1/4','por error'],[P.length,conv.nuevas?'preguntas nuevas para practicar':'preguntas oficiales para practicar']].map(([b,s])=>`<div><b>${esc(b)}</b><small>${esc(s)}</small></div>`).join('');
  $('mSimS').textContent=`${conv.n} preguntas con la estructura de la convocatoria`;
  const fails=P.filter(q=>hist[q.i]&&hist[q.i].u===0);
  $('mFailS').textContent=fails.length?`${fails.length} pendientes`:'Aún no tienes fallos guardados';
- $('hNote').textContent=conv.fmtNote+(conv.g==='bom'?'':' Las preguntas que dependen de una figura o anexo no se incluyen aquí todavía.');
+ $('hNote').textContent=conv.fmtNote+(conv.g==='bom'||conv.g==='eme'?'':' Las preguntas que dependen de una figura o anexo no se incluyen aquí todavía.');
 }
 function renderTemas(){
  const W=M.pesos[conv.id],prog=M.programas[conv.id],P=pool(conv);
@@ -411,8 +412,8 @@ function mapTree(md){
 }
 function stopAudio(){try{tts&&tts.stop()}catch(e){}}
 async function loadBlocks(){
- const own=conv,bk=conv.g==='bom'?conv.id:'aux';
- if(!BLS[bk]){try{if(bk==='aux')BLS.aux=await fetch('data/bloques.json').then(r=>r.json());else Object.assign(BLS,await fetch('data/bloques-bom.json').then(r=>r.json()))}catch(e){$('bList').innerHTML='<p class="note">No se han podido cargar.</p>';return}}
+ const own=conv,bk=conv.g==='bom'||conv.g==='eme'?conv.id:'aux';
+ if(!BLS[bk]){try{if(bk==='aux')BLS.aux=await fetch('data/bloques.json').then(r=>r.json());else Object.assign(BLS,await fetch(conv.g==='eme'?'data/bloques-eme.json':'data/bloques-bom.json').then(r=>r.json()))}catch(e){$('bList').innerHTML='<p class="note">No se han podido cargar.</p>';return}}
  if(own!==conv)return;
  const BL=BLS[bk].filter(b=>bk!=='aux'||(conv.g==='sec'?b.nombre.startsWith('Dibujo'):!b.nombre.startsWith('Dibujo')&&(conv.g==='pol'||!b.nombre.startsWith('Policía Local'))));
  $('bList').innerHTML=BL.map((b,i)=>`<details class="blk"><summary>${esc(b.nombre)}</summary><div class="in">${tts?`<div class="row" style="margin-top:0"><button class="pri" data-bp="${i}">▶ Escuchar el bloque</button><button class="ghost" data-stop>■ Parar</button></div>`:''}${b.mods.map(m=>`<h3 style="margin-top:18px">${esc(m.nombre)}</h3><div class="doc">${m.html}</div>`).join('')}</div></details>`).join('');
@@ -485,6 +486,7 @@ async function boot(){
  try{
   const [a,b,x]=await Promise.all(['preguntas','meta','bomberos'].map(f=>fetch('data/'+f+'.json').then(r=>r.json())));
   Q=a.concat(x.preguntas);M=b;M.examenes=Object.assign({},b.examenes,x.examenes);Object.assign(M.programas,x.programas);Object.assign(M.pesos,x.pesos);
+  try{const y=await fetch('data/emergencias.json').then(r=>r.json());Q=Q.concat(y.preguntas);Object.assign(M.examenes,y.examenes);Object.assign(M.programas,y.programas);Object.assign(M.pesos,y.pesos)}catch(e){CONV.splice(0,CONV.length,...CONV.filter(c=>c.g!=='eme'));GRUPOS.splice(0,GRUPOS.length,...GRUPOS.filter(g=>g.g!=='eme'))}
  }catch(e){$('hNote').textContent='No se han podido cargar las preguntas. Recarga la página.';return}
  try{const s=localStorage.getItem('opo-conv');if(s)conv=CONV.find(c=>c.id===s)||conv}catch(e){}
  renderTabs();renderHome();renderTemas();

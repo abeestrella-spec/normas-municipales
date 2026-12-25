@@ -1,0 +1,18 @@
+# Prevención y representación
+- Delegados de prevención (35 y 36)
+  - Escala: 2, 3, 4, 5, 6, 7, 8
+  - Hasta 30: delegado de personal
+  - Informe: 15 días
+- Comité de Seguridad y Salud (38 y 39)
+  - 50 o más trabajadores
+  - Paritario
+  - Trimestral
+- Ayuntamiento de Madrid
+  - Acuerdo-Convenio 2019-2022, prorrogado
+  - Comité único
+  - Servicio propio en Madrid Salud
+  - Plan revisado cada año
+- Representación
+  - Funcionarios: delegados y Juntas de Personal
+  - Laborales: delegados y comités de empresa
+  - Mandato: 4 años

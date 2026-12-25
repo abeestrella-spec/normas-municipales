@@ -1,0 +1,138 @@
+[
+ {
+  "id": "SUM12-001",
+  "pregunta": "¿Qué órgano aprobó el PLATERCAM?",
+  "respuesta": "El Consejo de Gobierno de la Comunidad de Madrid",
+  "cita": "Acuerdo de 30 de abril de 2019",
+  "seccion": "1. Qué es el PLATERCAM",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM12-002",
+  "pregunta": "¿Qué protege el PLATERCAM?",
+  "respuesta": "Las personas, los bienes y el medio ambiente",
+  "cita": "PLATERCAM, apartado 1.1",
+  "seccion": "1. Qué es el PLATERCAM",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM12-003",
+  "pregunta": "¿Dónde se aplica?",
+  "respuesta": "En todo el territorio de la Comunidad de Madrid",
+  "cita": "PLATERCAM, apartado 1.2",
+  "seccion": "1. Qué es el PLATERCAM",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM12-004",
+  "pregunta": "¿Cuáles son los cuatro fines del objeto?",
+  "respuesta": "Responder, coordinar, permitir la integración de planes y asegurar la primera respuesta",
+  "cita": "PLATERCAM, apartado 1.1",
+  "seccion": "2. El objeto: cuatro fines",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM12-005",
+  "pregunta": "¿Qué hace con los planes de ámbito inferior?",
+  "respuesta": "Permite su integración. Con los superiores garantiza el enlace",
+  "cita": "PLATERCAM, apartado 1.1",
+  "seccion": "2. El objeto: cuatro fines",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM12-006",
+  "pregunta": "Los seis pilares",
+  "respuesta": "Previsión, prevención, planificación, intervención, información y rehabilitación",
+  "cita": "PLATERCAM, apartado 1.1",
+  "seccion": "2. El objeto: cuatro fines",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM12-007",
+  "pregunta": "Los cuatro Grupos de Acción",
+  "respuesta": "Intervención, Seguridad, Sanitario y Apoyo Logístico",
+  "cita": "PLATERCAM, apartado 4.2.7",
+  "seccion": "3. Los cuatro Grupos de Acción",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM12-008",
+  "pregunta": "¿Existe el Grupo Operativo?",
+  "respuesta": "No. Es una respuesta falsa habitual",
+  "cita": "PLATERCAM, apartado 4.2.7",
+  "seccion": "3. Los cuatro Grupos de Acción",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM12-009",
+  "pregunta": "¿Quién aplica el confinamiento?",
+  "respuesta": "El Grupo de Seguridad",
+  "cita": "PLATERCAM, apartado 4.2.7",
+  "seccion": "3. Los cuatro Grupos de Acción",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM12-010",
+  "pregunta": "¿Quién hace el triaje inicial en zona no segura?",
+  "respuesta": "El Grupo de Intervención",
+  "cita": "PLATERCAM, apartado 4.2.7",
+  "seccion": "3. Los cuatro Grupos de Acción",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM12-011",
+  "pregunta": "¿Quién manda el Grupo Sanitario?",
+  "respuesta": "El Jefe de Guardia del SUMMA 112",
+  "cita": "PLATERCAM, apartado 4.2.7.3",
+  "seccion": "4. El Grupo Sanitario",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM12-012",
+  "pregunta": "¿Quién lo manda hasta que llega el Jefe de Guardia?",
+  "respuesta": "El médico del primer recurso avanzado",
+  "cita": "PLATERCAM, apartado 4.2.7.3",
+  "seccion": "4. El Grupo Sanitario",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM12-013",
+  "pregunta": "¿A quién atiende además de a los afectados?",
+  "respuesta": "A los integrantes de los Grupos de Acción y a los familiares",
+  "cita": "PLATERCAM, apartado 4.2.7.3",
+  "seccion": "4. El Grupo Sanitario",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM12-014",
+  "pregunta": "¿Quién autoriza al Grupo Sanitario a entrar en la zona de peligro?",
+  "respuesta": "El Jefe del Puesto de Mando Avanzado",
+  "cita": "PLATERCAM, apartado 4.2.7.3",
+  "seccion": "5. Funciones del Grupo Sanitario",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM12-015",
+  "pregunta": "¿Con quién colabora en la identificación de afectados?",
+  "respuesta": "Con el Grupo de Seguridad",
+  "cita": "PLATERCAM, apartado 4.2.7.3",
+  "seccion": "5. Funciones del Grupo Sanitario",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM12-016",
+  "pregunta": "¿Con quién determina las áreas de socorro y base?",
+  "respuesta": "Con el Grupo de Apoyo Logístico",
+  "cita": "PLATERCAM, apartado 4.2.7.3",
+  "seccion": "5. Funciones del Grupo Sanitario",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM12-017",
+  "pregunta": "¿Dónde está representada la consejería de Sanidad?",
+  "respuesta": "En el Comité Asesor",
+  "cita": "PLATERCAM, apartado 4.2",
+  "seccion": "6. La Consejería de Sanidad",
+  "nivel": "clave"
+ }
+]

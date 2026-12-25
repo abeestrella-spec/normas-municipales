@@ -1,0 +1,22 @@
+# Soporte vital en niños
+- Lactante, menos de 1 año
+  - Pulso braquial
+  - 4 cm
+  - Dos dedos o dos pulgares
+  - Guedel directa
+- Niño
+  - Pulso carotídeo
+  - 5 cm
+  - 15:2
+  - Menos de 60: comprimir
+- Desfibrilador
+  - 1 a 8 con atenuador
+  - Si no hay, estándar
+- Atragantamiento del lactante
+  - 5 golpes y 5 torácicas
+  - Nunca abdominales
+- Recién nacido
+  - Menos de 100: ventilar
+  - Menos de 60: 3:1
+  - Boca antes que nariz
+  - Apgar al 1 y al 5

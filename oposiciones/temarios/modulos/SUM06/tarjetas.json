@@ -1,0 +1,138 @@
+[
+ {
+  "id": "SUM06-001",
+  "pregunta": "Fecha y número de la ley orgánica de protección de datos",
+  "respuesta": "Ley Orgánica 3/2018, de 5 de diciembre",
+  "cita": "LO 3/2018",
+  "seccion": "1. Dos normas que van juntas",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM06-002",
+  "pregunta": "Dos objetos de la LO 3/2018",
+  "respuesta": "Adaptar el derecho español al reglamento europeo y garantizar los derechos digitales",
+  "cita": "LO 3/2018, art. 1",
+  "seccion": "1. Dos normas que van juntas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM06-003",
+  "pregunta": "¿Se aplica la ley a los datos de fallecidos?",
+  "respuesta": "No, pero sus allegados y herederos pueden pedir acceso, rectificación o supresión",
+  "cita": "LO 3/2018, art. 2 y 3",
+  "seccion": "2. Ámbito de aplicación y personas fallecidas (arts. 2 y 3)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM06-004",
+  "pregunta": "Fallecido menor de edad: ¿quién ejerce los derechos?",
+  "respuesta": "Sus representantes legales o el Ministerio Fiscal",
+  "cita": "LO 3/2018, art. 3.3",
+  "seccion": "2. Ámbito de aplicación y personas fallecidas (arts. 2 y 3)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM06-005",
+  "pregunta": "¿Quién decide los fines y medios del tratamiento?",
+  "respuesta": "El responsable",
+  "cita": "RGPD, art. 4",
+  "seccion": "3. Definiciones que se dan por sabidas (art. 4 del reglamento)",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM06-006",
+  "pregunta": "Cuatro notas del consentimiento",
+  "respuesta": "Libre, específico, informado e inequívoco",
+  "cita": "LO 3/2018, art. 6 y RGPD, art. 4",
+  "seccion": "3. Definiciones que se dan por sabidas (art. 4 del reglamento)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM06-007",
+  "pregunta": "¿Qué es la minimización?",
+  "respuesta": "Tratar solo los datos necesarios para el fin",
+  "cita": "RGPD, art. 5",
+  "seccion": "4. Principios de la protección de datos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM06-008",
+  "pregunta": "¿Hasta cuándo dura el deber de confidencialidad?",
+  "respuesta": "Se mantiene aunque acabe la relación con el responsable",
+  "cita": "LO 3/2018, art. 5.3",
+  "seccion": "4. Principios de la protección de datos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM06-009",
+  "pregunta": "Edad para consentir el tratamiento de datos",
+  "respuesta": "14 años",
+  "cita": "LO 3/2018, art. 7.1",
+  "seccion": "4. Principios de la protección de datos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM06-010",
+  "pregunta": "Seis datos para los que no basta el solo consentimiento",
+  "respuesta": "Ideología, afiliación sindical, religión, orientación sexual, creencias y origen racial o étnico",
+  "cita": "LO 3/2018, art. 9.1",
+  "seccion": "5. Categorías especiales y tratamiento de datos de salud (art. 9)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM06-011",
+  "pregunta": "¿Están los datos de salud en la lista del artículo 9.1?",
+  "respuesta": "No",
+  "cita": "LO 3/2018, art. 9.1",
+  "seccion": "5. Categorías especiales y tratamiento de datos de salud (art. 9)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM06-012",
+  "pregunta": "Seis derechos clásicos de la persona interesada",
+  "respuesta": "Acceso, rectificación, supresión, limitación, portabilidad y oposición",
+  "cita": "LO 3/2018, art. 13 a 18",
+  "seccion": "6. Derechos de las personas (arts. 11 a 18)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM06-013",
+  "pregunta": "¿Existe el derecho de conservación?",
+  "respuesta": "No",
+  "cita": "LO 3/2018, art. 13 a 18",
+  "seccion": "6. Derechos de las personas (arts. 11 a 18)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM06-014",
+  "pregunta": "Plazo para responder a un ejercicio de derechos",
+  "respuesta": "Un mes, prorrogable otros dos",
+  "cita": "RGPD, art. 12.3",
+  "seccion": "6. Derechos de las personas (arts. 11 a 18)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM06-015",
+  "pregunta": "¿Qué se hace con los datos al suprimirlos o rectificarlos?",
+  "respuesta": "Bloquearlos",
+  "cita": "LO 3/2018, art. 32",
+  "seccion": "7. Bloqueo de los datos (art. 32)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM06-016",
+  "pregunta": "¿Quién puede ver datos bloqueados?",
+  "respuesta": "Jueces, fiscales y Administraciones competentes, para exigir responsabilidades",
+  "cita": "LO 3/2018, art. 32.2",
+  "seccion": "7. Bloqueo de los datos (art. 32)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM06-017",
+  "pregunta": "Plazo para notificar una brecha a la autoridad",
+  "respuesta": "72 horas",
+  "cita": "RGPD, art. 33",
+  "seccion": "7. Bloqueo de los datos (art. 32)",
+  "nivel": "clave"
+ }
+]

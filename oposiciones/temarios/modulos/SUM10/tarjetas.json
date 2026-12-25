@@ -1,0 +1,130 @@
+[
+ {
+  "id": "SUM10-001",
+  "pregunta": "¿Dónde está la definición legal de transporte sanitario?",
+  "respuesta": "En el artículo 133 del Real Decreto 1211/1990",
+  "cita": "RD 1211/1990, art. 133",
+  "seccion": "1. Qué es el transporte sanitario",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM10-002",
+  "pregunta": "¿Por qué causas se facilita el transporte sanitario?",
+  "respuesta": "Por causas exclusivamente clínicas que impiden usar los medios ordinarios",
+  "cita": "RD 1030/2006, anexo VIII",
+  "seccion": "2. La prestación: objetivo y necesidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM10-003",
+  "pregunta": "¿Quién indica el transporte sanitario?",
+  "respuesta": "El facultativo responsable de la asistencia",
+  "cita": "RD 1030/2006, anexo VIII",
+  "seccion": "2. La prestación: objetivo y necesidad",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM10-004",
+  "pregunta": "¿Qué es el transporte asistido?",
+  "respuesta": "El de quien necesita asistencia técnico-sanitaria en ruta",
+  "cita": "RD 1030/2006, anexo VIII",
+  "seccion": "2. La prestación: objetivo y necesidad",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM10-005",
+  "pregunta": "Vuelo a otra comunidad: ¿quién traslada del aeropuerto al hospital?",
+  "respuesta": "La comunidad receptora",
+  "cita": "RD 1030/2006, anexo VIII, 4.1",
+  "seccion": "2. La prestación: objetivo y necesidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM10-006",
+  "pregunta": "¿Quién paga la vuelta tras una urgencia en otra comunidad?",
+  "respuesta": "La comunidad de origen del paciente",
+  "cita": "RD 1030/2006, anexo VIII, 4.3",
+  "seccion": "2. La prestación: objetivo y necesidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM10-007",
+  "pregunta": "¿Qué pacientes no pueden ir en una A2?",
+  "respuesta": "Los urgentes y los que tienen enfermedad infectocontagiosa",
+  "cita": "RD 836/2012, art. 2",
+  "seccion": "3. Las ambulancias (RD 836/2012)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM10-008",
+  "pregunta": "¿Qué ambulancia lleva a un paciente contagioso sin necesidad de asistencia?",
+  "respuesta": "Una A1",
+  "cita": "RD 836/2012, art. 2",
+  "seccion": "3. Las ambulancias (RD 836/2012)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM10-009",
+  "pregunta": "¿Cuántos pacientes lleva una A2 del SUMMA 112?",
+  "respuesta": "Hasta seis, con hasta dos en su silla",
+  "cita": "Web del SUMMA 112",
+  "seccion": "3. Las ambulancias (RD 836/2012)",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM10-010",
+  "pregunta": "Dotación de un VIR",
+  "respuesta": "Médico, enfermera y un técnico",
+  "cita": "Web del SUMMA 112",
+  "seccion": "4. Los recursos del SUMMA 112",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM10-011",
+  "pregunta": "¿Traslada un VIR?",
+  "respuesta": "No. No tiene camilla",
+  "cita": "Web del SUMMA 112",
+  "seccion": "4. Los recursos del SUMMA 112",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM10-012",
+  "pregunta": "Dotación de una UVI móvil del SUMMA 112",
+  "respuesta": "Médico, enfermera y dos técnicos",
+  "cita": "Web del SUMMA 112",
+  "seccion": "4. Los recursos del SUMMA 112",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM10-013",
+  "pregunta": "¿Dónde tienen base los helicópteros?",
+  "respuesta": "En Lozoyuela y Las Rozas",
+  "cita": "Web del SUMMA 112",
+  "seccion": "4. Los recursos del SUMMA 112",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM10-014",
+  "pregunta": "¿Cuál es el horario de los helicópteros?",
+  "respuesta": "De orto a ocaso",
+  "cita": "Web del SUMMA 112",
+  "seccion": "4. Los recursos del SUMMA 112",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM10-015",
+  "pregunta": "¿Quién justifica la necesidad de acompañante?",
+  "respuesta": "El facultativo",
+  "cita": "RD 1030/2006, anexo VIII, 3.3",
+  "seccion": "5. El acompañante",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM10-016",
+  "pregunta": "Menor accidentado sin familia: ¿qué prima?",
+  "respuesta": "Su atención y su traslado",
+  "cita": "Criterio de examen, 2024",
+  "seccion": "5. El acompañante",
+  "nivel": "trampa"
+ }
+]

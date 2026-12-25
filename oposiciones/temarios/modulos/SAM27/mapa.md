@@ -1,0 +1,21 @@
+# Apoyo al soporte avanzado
+- El técnico
+  - Prepara y acerca
+  - Repite la orden
+  - No medica por su cuenta
+- Cables
+  - Rojo: brazo derecho
+  - Amarillo: brazo izquierdo
+  - Verde: pierna izquierda
+  - V4 clavicular, V5 anterior, V6 media
+- Aparatos
+  - Monóxido engaña al pulsioxímetro
+  - ETCO2 menos de 10: mejorar
+- Vía aérea
+  - 30 segundos por intento
+  - Aspirar al retirar
+  - Pinza de Magill
+- Parada
+  - Adrenalina cada 3 a 5 minutos
+  - Doble descarga, menos de 1 segundo
+  - Después: 94 a 98 %

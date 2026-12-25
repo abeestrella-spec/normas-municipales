@@ -1,0 +1,71 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Estadística sin miedo",
+   "temas": {
+    "sacyl-enf": [
+     104
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Vamos con estadística. Pocas fórmulas y muchas ideas."
+    },
+    {
+     "p": "B",
+     "t": "Si en una planta un paciente está dieciocho días y los demás tres, ¿qué media doy?"
+    },
+    {
+     "p": "A",
+     "t": "Mejor la mediana. La media se deja arrastrar por los extremos."
+    },
+    {
+     "p": "B",
+     "t": "Y si el sesgo es a la izquierda, ¿quién queda primero?"
+    },
+    {
+     "p": "A",
+     "t": "La media, luego la mediana y al final la moda. La media siempre se va hacia la cola."
+    },
+    {
+     "p": "B",
+     "t": "Un intervalo de confianza del noventa y nueve por ciento es más estrecho, porque es más preciso."
+    },
+    {
+     "p": "A",
+     "t": "Al revés. Para estar más seguro necesita un intervalo más ancho. Lo preguntaron en diciembre de 2026."
+    },
+    {
+     "p": "B",
+     "t": "Error tipo uno y tipo dos, siempre los cambio."
+    },
+    {
+     "p": "A",
+     "t": "Tipo uno, ver un fantasma: rechaza la nula y era cierta. Tipo dos, no ver el coche que viene."
+    },
+    {
+     "p": "B",
+     "t": "Tengo cuatro grupos pequeños, sin normalidad."
+    },
+    {
+     "p": "A",
+     "t": "Kruskal-Wallis. Con normalidad, ANOVA. Con solo dos grupos, Mann-Whitney o t de Student."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas para llevarme."
+    },
+    {
+     "p": "A",
+     "t": "Más confianza, más ancho. Tipo uno, falso positivo. Y tres o más grupos, ANOVA o Kruskal-Wallis."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+[
+ {
+  "id": "ENFE02-N001",
+  "enunciado": "En un estudio se compara la tasa de flebitis antes y después de una sesión formativa en una misma unidad, sin asignación al azar. El diseño es:",
+  "opciones": {
+   "a": "Fenomenológico.",
+   "b": "Ensayo clínico aleatorizado.",
+   "c": "Cuasiexperimental.",
+   "d": "Casos y controles."
+  },
+  "correcta": "c",
+  "cita": "Diseños de investigación",
+  "explicacion": "Hay intervención, pero no aleatorización. En casos y controles no se interviene.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE02-N002",
+  "enunciado": "¿Qué tipo de muestreo es probabilístico?",
+  "opciones": {
+   "a": "De conveniencia.",
+   "b": "En bola de nieve.",
+   "c": "Por conglomerados.",
+   "d": "Por cuotas."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de muestreo",
+  "explicacion": "En los conglomerados se sortean grupos. Los otros tres no dan una probabilidad conocida de ser elegido.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE02-N003",
+  "enunciado": "La revisión bibliográfica y la formulación de objetivos pertenecen a la fase:",
+  "opciones": {
+   "a": "Analítica.",
+   "b": "De difusión.",
+   "c": "Empírica.",
+   "d": "Conceptual."
+  },
+  "correcta": "d",
+  "cita": "Fases del trabajo científico",
+  "explicacion": "En la empírica se recogen los datos, en la analítica se estudian y en la de difusión se comunican.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE02-N004",
+  "enunciado": "Un investigador vive seis meses en un barrio para describir cómo se cuidan sus habitantes. Utiliza el método:",
+  "opciones": {
+   "a": "Fenomenológico.",
+   "b": "Experimental.",
+   "c": "De teoría fundamentada.",
+   "d": "Etnográfico."
+  },
+  "correcta": "d",
+  "cita": "Métodos cualitativos",
+  "explicacion": "La etnografía estudia la cultura de un grupo desde dentro. La fenomenología se centra en la experiencia vivida.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-N005",
+  "enunciado": "Para buscar artículos que traten a la vez de caídas y de ancianos, se utiliza el operador:",
+  "opciones": {
+   "a": "NOT.",
+   "b": "OR.",
+   "c": "AND.",
+   "d": "NEAR sin términos."
+  },
+  "correcta": "c",
+  "cita": "Operadores booleanos",
+  "explicacion": "AND devuelve solo los que contienen ambos términos. OR devuelve los que tienen cualquiera de los dos.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-N006",
+  "enunciado": "Un cuestionario que da resultados muy parecidos al repetirlo en las mismas condiciones tiene:",
+  "opciones": {
+   "a": "Especificidad.",
+   "b": "Fiabilidad.",
+   "c": "Potencia estadística.",
+   "d": "Validez de contenido."
+  },
+  "correcta": "b",
+  "cita": "Propiedades de los instrumentos",
+  "explicacion": "La validez indica que mide lo que debe. La especificidad es de las pruebas diagnósticas y la potencia, del contraste.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-N007",
+  "enunciado": "La fase de un ensayo clínico que se realiza después de comercializar el medicamento es la:",
+  "opciones": {
+   "a": "IV.",
+   "b": "III.",
+   "c": "I.",
+   "d": "II."
+  },
+  "correcta": "a",
+  "cita": "Fases de los ensayos clínicos",
+  "explicacion": "La fase IV detecta reacciones raras o tardías en la población general.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE02-N008",
+  "enunciado": "¿Qué guía se utiliza para redactar un ensayo clínico aleatorizado?",
+  "opciones": {
+   "a": "COREQ.",
+   "b": "PRISMA.",
+   "c": "CONSORT.",
+   "d": "STROBE."
+  },
+  "correcta": "c",
+  "cita": "Guías de publicación",
+  "explicacion": "STROBE es de estudios observacionales, PRISMA de revisiones sistemáticas y COREQ de cualitativos.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-N009",
+  "enunciado": "En un artículo científico, la interpretación de los hallazgos y su comparación con otros estudios va en:",
+  "opciones": {
+   "a": "La introducción.",
+   "b": "La discusión.",
+   "c": "Los resultados.",
+   "d": "El material y métodos."
+  },
+  "correcta": "b",
+  "cita": "Estructura IMRyD",
+  "explicacion": "Los resultados se presentan sin interpretar.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-N010",
+  "enunciado": "En un estudio doble ciego desconocen la asignación:",
+  "opciones": {
+   "a": "El participante, el investigador y el estadístico.",
+   "b": "El participante y el investigador.",
+   "c": "Solo el participante.",
+   "d": "Solo el estadístico."
+  },
+  "correcta": "b",
+  "cita": "Enmascaramiento",
+  "explicacion": "Solo el participante es simple ciego y, si se añade quien analiza, triple ciego.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-N011",
+  "enunciado": "La base de datos especializada en cuidados de enfermería en el ámbito iberoamericano es:",
+  "opciones": {
+   "a": "ERIC.",
+   "b": "Cuiden.",
+   "c": "PsycINFO.",
+   "d": "Embase."
+  },
+  "correcta": "b",
+  "cita": "Fuentes documentales",
+  "explicacion": "Embase es biomédica, PsycINFO de psicología y ERIC de educación.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-N012",
+  "enunciado": "En investigación cualitativa, el tamaño de la muestra se decide por:",
+  "opciones": {
+   "a": "La saturación de los datos.",
+   "b": "El nivel de confianza del 95 %.",
+   "c": "El 10 % de la población.",
+   "d": "La fórmula de comparación de medias."
+  },
+  "correcta": "a",
+  "cita": "Rigor cualitativo",
+  "explicacion": "Se deja de incorporar participantes cuando no aportan información nueva.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ }
+]

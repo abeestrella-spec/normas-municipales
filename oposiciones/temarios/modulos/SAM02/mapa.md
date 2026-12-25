@@ -1,0 +1,21 @@
+# Constitución (II)
+- Principios
+  - Autonomía (137)
+  - Solidaridad (138)
+  - Igualdad y libre circulación (139)
+- Comunidades Autónomas
+  - Estatuto: ley orgánica
+  - 148: las que pueden asumir
+  - 149: exclusivas del Estado
+  - Federación prohibida (145)
+- Comunidad de Madrid
+  - LO 3/1983
+  - Asamblea, Gobierno, Presidente
+- Administración local
+  - Municipio (140)
+  - Provincia (141)
+  - Haciendas (142)
+- Ciudad de Madrid
+  - Ley 22/2006
+  - Pleno, Alcalde, Junta de Gobierno
+  - 21 distritos

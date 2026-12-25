@@ -1,0 +1,18 @@
+# Transporte sanitario
+- Definición
+  - RD 1211/1990, art. 133
+- Clases (RD 836/2012)
+  - A1: camilla
+  - A2: colectiva
+  - B: básico, dos técnicos
+  - C: avanzado, técnico y enfermera
+- Autorizaciones
+  - Certificación: sanidad
+  - Autorización: transportes
+- Prestación
+  - RD 1030/2006, anexo VIII
+  - Causas clínicas
+- En SAMUR
+  - ALFA: USVB
+  - SAMUR: USVA
+  - PAPA: UPSQ

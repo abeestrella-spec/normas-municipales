@@ -1,0 +1,21 @@
+# Constitución (I)
+- Art. 1
+  - Estado social y democrático de Derecho
+  - Valores: libertad, justicia, igualdad, pluralismo político
+  - Soberanía: pueblo español
+- Estructura
+  - 169 artículos
+  - Título Preliminar + 10 títulos
+- Derechos (Título I)
+  - 14: igualdad
+  - 15 a 29: fundamentales
+  - 30 a 38: Sección 2.ª
+  - 39 a 52: principios rectores (43, salud)
+- Garantías
+  - Ley orgánica (81)
+  - Amparo: 14 a 29 y objeción
+  - Defensor del Pueblo (54)
+- Suspensión
+  - Alarma: Gobierno, 15 días
+  - Excepción: Gobierno con autorización del Congreso
+  - Sitio: Congreso, mayoría absoluta

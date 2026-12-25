@@ -1,0 +1,172 @@
+[
+ {
+  "id": "ENFE33-N001",
+  "enunciado": "Paciente con ictus y disfagia que necesitará soporte nutricional más de dos meses, con intestino sano. El acceso de elección es:",
+  "opciones": {
+   "a": "Gastrostomía endoscópica percutánea.",
+   "b": "Vía venosa central.",
+   "c": "Vía venosa periférica.",
+   "d": "Sonda de Salem."
+  },
+  "correcta": "a",
+  "cita": "Accesos enterales",
+  "explicacion": "Por encima de 4 a 6 semanas se prefiere una ostomía. El intestino funciona, así que no procede la parenteral.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE33-N002",
+  "enunciado": "Durante la colocación de una sonda nasogástrica, el paciente tose, se pone cianótico y no puede hablar. Lo correcto es:",
+  "opciones": {
+   "a": "Inyectar aire para comprobar.",
+   "b": "Avanzar con rapidez.",
+   "c": "Dar un vaso de agua.",
+   "d": "Retirar la sonda de inmediato."
+  },
+  "correcta": "d",
+  "cita": "Sondaje nasogástrico",
+  "explicacion": "Indica paso a la vía aérea.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE33-N003",
+  "enunciado": "Un paciente con nutrición parenteral presenta fiebre de 39 °C y escalofríos al conectar la bolsa, sin otro foco. Se sospecha:",
+  "opciones": {
+   "a": "Hipoglucemia.",
+   "b": "Intolerancia digestiva.",
+   "c": "Síndrome de dumping.",
+   "d": "Bacteriemia por catéter."
+  },
+  "correcta": "d",
+  "cita": "Complicaciones de la nutrición parenteral",
+  "explicacion": "Se avisa, se sacan hemocultivos del catéter y de vena periférica y se valora retirarlo.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE33-N004",
+  "enunciado": "Un paciente con sonda en yeyuno recibe por error un bolo de 300 ml. Cabe esperar:",
+  "opciones": {
+   "a": "Diarrea y dolor abdominal.",
+   "b": "Retención urinaria.",
+   "c": "Hipotermia.",
+   "d": "Estreñimiento."
+  },
+  "correcta": "a",
+  "cita": "Nutrición enteral yeyunal",
+  "explicacion": "El yeyuno no tiene capacidad de reservorio, por eso se usa bomba continua.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-N005",
+  "enunciado": "Al administrar tres fármacos por la sonda, se debe:",
+  "opciones": {
+   "a": "Mezclar los tres en una jeringa.",
+   "b": "Mezclarlos con la fórmula.",
+   "c": "Darlos sin agua para no aportar volumen.",
+   "d": "Darlos por separado y lavar entre ellos."
+  },
+  "correcta": "d",
+  "cita": "Protocolo de Sacyl",
+  "explicacion": "La mezcla puede inactivar los fármacos y obstruir la sonda.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-N006",
+  "enunciado": "¿Qué hallazgo obliga a desechar una bolsa de parenteral?",
+  "opciones": {
+   "a": "Que esté fría.",
+   "b": "Una capa de grasa separada en la superficie.",
+   "c": "El color blanco lechoso uniforme.",
+   "d": "Que lleve vitaminas."
+  },
+  "correcta": "b",
+  "cita": "Nutrición parenteral",
+  "explicacion": "La separación de fases puede causar una embolia grasa. El aspecto lechoso es normal si lleva lípidos.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-N007",
+  "enunciado": "Una gastrostomía de dos años se ha salido hace media hora. La enfermera debe:",
+  "opciones": {
+   "a": "Poner una sonda nasal definitiva.",
+   "b": "Esperar una semana.",
+   "c": "Cerrar el orificio con una sutura.",
+   "d": "Colocar pronto una sonda de recambio para mantener el trayecto."
+  },
+  "correcta": "d",
+  "cita": "Cuidados de la gastrostomía",
+  "explicacion": "El estoma puede cerrarse en pocas horas.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-N008",
+  "enunciado": "¿Cuándo está indicada la nutrición parenteral?",
+  "opciones": {
+   "a": "Disfagia tras un ictus.",
+   "b": "Fístula intestinal de alto débito.",
+   "c": "Coma con intestino funcionante.",
+   "d": "Anorexia leve."
+  },
+  "correcta": "b",
+  "cita": "Indicaciones del soporte nutricional",
+  "explicacion": "En los otros casos el intestino puede utilizarse.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-N009",
+  "enunciado": "Para desobstruir una sonda de alimentación se empieza con:",
+  "opciones": {
+   "a": "Agua tibia y presión suave con jeringa grande.",
+   "b": "Alcohol.",
+   "c": "Suero a máxima presión con jeringa de 2 ml.",
+   "d": "Un fiador metálico."
+  },
+  "correcta": "a",
+  "cita": "Protocolo de Sacyl",
+  "explicacion": "El fiador y la presión excesiva pueden perforar la sonda.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-N010",
+  "enunciado": "La complicación metabólica más frecuente al iniciar la nutrición parenteral es:",
+  "opciones": {
+   "a": "La hipocalcemia.",
+   "b": "La alcalosis respiratoria.",
+   "c": "La hipoglucemia.",
+   "d": "La hiperglucemia."
+  },
+  "correcta": "d",
+  "cita": "Nutrición parenteral",
+  "explicacion": "La causa el aporte de glucosa. La hipoglucemia aparece si se suspende de golpe.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ }
+]

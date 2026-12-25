@@ -1,0 +1,202 @@
+[
+ {
+  "id": "ENFE05-001",
+  "pregunta": "¿Quién es el padre de la epidemiología moderna?",
+  "respuesta": "John Snow",
+  "cita": "Historia de la epidemiología",
+  "seccion": "1. Qué es la epidemiología y cómo trabaja",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE05-002",
+  "pregunta": "¿Qué es una endemia?",
+  "respuesta": "La presencia habitual de una enfermedad en una zona",
+  "cita": "Términos epidemiológicos",
+  "seccion": "1. Qué es la epidemiología y cómo trabaja",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE05-003",
+  "pregunta": "¿Qué indica un R₀ mayor que 1?",
+  "respuesta": "Que la epidemia crece",
+  "cita": "Dinámica de transmisión",
+  "seccion": "1. Qué es la epidemiología y cómo trabaja",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-004",
+  "pregunta": "¿Qué es la incidencia acumulada?",
+  "respuesta": "La proporción de personas que desarrollan la enfermedad en un periodo",
+  "cita": "Examen de Sacyl de 17-10-2026",
+  "seccion": "2. Medir la enfermedad",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE05-005",
+  "pregunta": "¿En qué se distinguen razón y proporción?",
+  "respuesta": "En la proporción, el numerador está incluido en el denominador",
+  "cita": "Medidas de frecuencia",
+  "seccion": "2. Medir la enfermedad",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-006",
+  "pregunta": "¿De qué depende la prevalencia, además de la incidencia?",
+  "respuesta": "De la duración de la enfermedad",
+  "cita": "Medidas de frecuencia",
+  "seccion": "2. Medir la enfermedad",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-007",
+  "pregunta": "¿De qué parte un estudio de casos y controles?",
+  "respuesta": "De la enfermedad",
+  "cita": "Diseños epidemiológicos",
+  "seccion": "3. Diseños epidemiológicos",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE05-008",
+  "pregunta": "¿Qué medida se calcula en casos y controles?",
+  "respuesta": "La odds ratio",
+  "cita": "Diseños epidemiológicos",
+  "seccion": "3. Diseños epidemiológicos",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-009",
+  "pregunta": "¿Permite calcular la incidencia un estudio de casos y controles?",
+  "respuesta": "No",
+  "cita": "Examen de Sacyl de 16-4-2023",
+  "seccion": "3. Diseños epidemiológicos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ENFE05-010",
+  "pregunta": "¿Qué diseño es mejor para una exposición rara?",
+  "respuesta": "El de cohortes",
+  "cita": "Diseños epidemiológicos",
+  "seccion": "3. Diseños epidemiológicos",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-011",
+  "pregunta": "¿Qué significa un riesgo relativo de 0,5?",
+  "respuesta": "Que la exposición protege",
+  "cita": "Medidas de asociación",
+  "seccion": "3. Diseños epidemiológicos",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-012",
+  "pregunta": "¿Cuál es el criterio de causalidad imprescindible?",
+  "respuesta": "La temporalidad",
+  "cita": "Criterios de Bradford Hill",
+  "seccion": "3. Diseños epidemiológicos",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-013",
+  "pregunta": "¿Qué sesgo aparece cuando el participante se sabe observado?",
+  "respuesta": "El de Hawthorne, de información",
+  "cita": "Examen de Sacyl de 15-11-2023",
+  "seccion": "4. Sesgos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ENFE05-014",
+  "pregunta": "¿Qué sesgo se comete al usar pacientes hospitalizados como controles?",
+  "respuesta": "El de Berkson",
+  "cita": "Sesgos de selección",
+  "seccion": "4. Sesgos",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-015",
+  "pregunta": "¿Qué es la sensibilidad?",
+  "respuesta": "La capacidad de dar positivo en los enfermos",
+  "cita": "Pruebas diagnósticas",
+  "seccion": "5. Pruebas diagnósticas",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE05-016",
+  "pregunta": "Con una especificidad del 97 %, ¿cuántos falsos positivos hay?",
+  "respuesta": "El 3 % de los sanos",
+  "cita": "Examen de Sacyl de 22-10-2023",
+  "seccion": "5. Pruebas diagnósticas",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-017",
+  "pregunta": "¿Qué valores cambian con la prevalencia?",
+  "respuesta": "Los valores predictivos",
+  "cita": "Pruebas diagnósticas",
+  "seccion": "5. Pruebas diagnósticas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ENFE05-018",
+  "pregunta": "¿Qué es SIVIRA?",
+  "respuesta": "El sistema centinela de vigilancia de infección respiratoria aguda",
+  "cita": "Examen de Sacyl de 17-10-2026",
+  "seccion": "6. Situación actual: gripe, VIH e infección nosocomial",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-019",
+  "pregunta": "¿Qué porcentaje de diagnósticos de VIH fue tardío en 2025?",
+  "respuesta": "El 49,9 %",
+  "cita": "Ministerio de Sanidad, informe de VIH de 2025",
+  "seccion": "6. Situación actual: gripe, VIH e infección nosocomial",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-020",
+  "pregunta": "¿Qué tipo de estudio es EPINE?",
+  "respuesta": "De prevalencia",
+  "cita": "EPINE",
+  "seccion": "6. Situación actual: gripe, VIH e infección nosocomial",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-021",
+  "pregunta": "¿Qué norma regula las EDO en Castilla y León?",
+  "respuesta": "La Orden SAN/2128/2006",
+  "cita": "Orden SAN/2128/2006",
+  "seccion": "7. Vigilancia epidemiológica y enfermedades de declaración obligatoria",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-022",
+  "pregunta": "¿En qué plazo se notifica una EDO urgente?",
+  "respuesta": "En las primeras 24 horas desde la sospecha",
+  "cita": "Orden SAN/2128/2006",
+  "seccion": "7. Vigilancia epidemiológica y enfermedades de declaración obligatoria",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE05-023",
+  "pregunta": "¿Es el sarampión de notificación urgente?",
+  "respuesta": "Sí",
+  "cita": "Examen de Sacyl de 12-5-2019",
+  "seccion": "7. Vigilancia epidemiológica y enfermedades de declaración obligatoria",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE05-024",
+  "pregunta": "¿Cómo se notifica la tuberculosis?",
+  "respuesta": "Por sistema especial",
+  "cita": "Orden SAN/2128/2006",
+  "seccion": "7. Vigilancia epidemiológica y enfermedades de declaración obligatoria",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ENFE05-025",
+  "pregunta": "¿A quién comunica una enfermera la sospecha de una EDO?",
+  "respuesta": "Al responsable asistencial de su centro",
+  "cita": "Portal de Salud de Castilla y León",
+  "seccion": "7. Vigilancia epidemiológica y enfermedades de declaración obligatoria",
+  "nivel": "clave"
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "id": "ENFE28-N001",
+  "enunciado": "Según START, una víctima que no camina, respira 24 veces por minuto, tiene relleno capilar de 1 segundo y obedece órdenes es:",
+  "opciones": {
+   "a": "Negra.",
+   "b": "Verde.",
+   "c": "Amarilla.",
+   "d": "Roja."
+  },
+  "correcta": "c",
+  "cita": "Método START",
+  "explicacion": "No camina, así que no es verde, y supera los tres criterios, así que no es roja.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE28-N002",
+  "enunciado": "Víctima que no respira y empieza a hacerlo al abrir la vía aérea. En START es:",
+  "opciones": {
+   "a": "Negra.",
+   "b": "Amarilla.",
+   "c": "Roja.",
+   "d": "Verde."
+  },
+  "correcta": "c",
+  "cita": "Método START",
+  "explicacion": "Sería negra solo si siguiera sin respirar tras la maniobra.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE28-N003",
+  "enunciado": "Según el Manual de Sacyl, un herido al que se ha aplicado un torniquete tiene prioridad:",
+  "opciones": {
+   "a": "0, negra.",
+   "b": "2, amarilla.",
+   "c": "1, roja.",
+   "d": "3, verde."
+  },
+  "correcta": "b",
+  "cita": "Manual de Asistencia Sanitaria en Accidentes de Múltiples Víctimas",
+  "explicacion": "El manual incluye en la prioridad 2 coma, TCE con focalidad, herida abdominal, dificultad respiratoria y torniquete.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE28-N004",
+  "enunciado": "La clasificación, estabilización y evacuación se realizan en el área de:",
+  "opciones": {
+   "a": "Salvamento.",
+   "b": "Prensa.",
+   "c": "Base.",
+   "d": "Socorro."
+  },
+  "correcta": "d",
+  "cita": "Sectorización",
+  "explicacion": "En la de salvamento predomina el rescate, y en la base, el mando y la logística.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-N005",
+  "enunciado": "Un paciente llega a urgencias con dolor abdominal, constantes normales y necesita analítica y ecografía. En el SET le corresponde el nivel:",
+  "opciones": {
+   "a": "V.",
+   "b": "III.",
+   "c": "I.",
+   "d": "II."
+  },
+  "correcta": "b",
+  "cita": "Sistema Español de Triaje",
+  "explicacion": "Está estable, con riesgo potencial y necesita varias exploraciones.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-N006",
+  "enunciado": "Para evitar la «evacuación salvaje» lo más útil es:",
+  "opciones": {
+   "a": "Señalizar un puesto médico visible y controlar las salidas.",
+   "b": "Dejar que cada herido decida.",
+   "c": "No usar tarjetas de triaje.",
+   "d": "Enviar a todos al hospital más cercano."
+  },
+  "correcta": "a",
+  "cita": "Manual de Sacyl",
+  "explicacion": "Trasladar sin control satura el centro más próximo con pacientes leves.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-N007",
+  "enunciado": "Ante un escape de cloro, el Puesto Médico Avanzado se instala:",
+  "opciones": {
+   "a": "En una hondonada.",
+   "b": "Con el viento hacia el puesto.",
+   "c": "De espaldas al viento, en zona elevada y segura.",
+   "d": "Dentro del área de salvamento."
+  },
+  "correcta": "c",
+  "cita": "Sectorización",
+  "explicacion": "El viento debe alejar el gas del puesto, y el cloro, más pesado que el aire, se acumula en zonas bajas.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-N008",
+  "enunciado": "En una catástrofe con pocos medios, una víctima en parada cardiaca sin presenciar se clasifica como:",
+  "opciones": {
+   "a": "Roja.",
+   "b": "Negra, sin iniciar reanimación.",
+   "c": "Amarilla.",
+   "d": "Verde."
+  },
+  "correcta": "b",
+  "cita": "Triaje en catástrofes",
+  "explicacion": "Dedicarle el equipo restaría opciones a víctimas que sí pueden salvarse.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-N009",
+  "enunciado": "El RTS de una víctima con Glasgow 15, sistólica de 120 y 16 respiraciones por minuto es:",
+  "opciones": {
+   "a": "15.",
+   "b": "8.",
+   "c": "12.",
+   "d": "10."
+  },
+  "correcta": "c",
+  "cita": "Revised Trauma Score",
+  "explicacion": "Son 4 puntos por cada uno de los tres parámetros, el máximo.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-N010",
+  "enunciado": "El triaje de una víctima amarilla que comienza con dificultad respiratoria grave:",
+  "opciones": {
+   "a": "Lo decide la familia.",
+   "b": "Se repite y puede pasar a roja.",
+   "c": "Solo se cambia en el hospital.",
+   "d": "No se modifica."
+  },
+  "correcta": "b",
+  "cita": "Triaje dinámico",
+  "explicacion": "La clasificación se revisa en cada punto y ante cualquier cambio.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ }
+]

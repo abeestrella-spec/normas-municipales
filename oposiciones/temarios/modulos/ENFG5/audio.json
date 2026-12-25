@@ -1,0 +1,87 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Calidad y seguridad: lo que pregunta Sacyl",
+   "temas": {
+    "sacyl-enf": [
+     5
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hoy, calidad y seguridad del paciente. Es de los temas de la parte general que más caen."
+    },
+    {
+     "p": "B",
+     "t": "Empiezo fuerte. El ciclo PDCA lo inventó Deming."
+    },
+    {
+     "p": "A",
+     "t": "Lo popularizó Deming. La idea original fue de Shewhart, y eso ya lo han preguntado."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y el modelo EFQM tiene nueve criterios?"
+    },
+    {
+     "p": "A",
+     "t": "Los tenía en 2013. El modelo de 2020 tiene siete. Es el marco del Plan de Sacyl."
+    },
+    {
+     "p": "B",
+     "t": "Distíngueme eficacia, efectividad y eficiencia."
+    },
+    {
+     "p": "A",
+     "t": "Eficacia es que funcione en el ensayo. Efectividad, que funcione en su planta un martes por la noche. Eficiencia, que lo haga sin derrochar."
+    },
+    {
+     "p": "B",
+     "t": "Si pongo una medicación equivocada y no pasa nada, ¿qué es?"
+    },
+    {
+     "p": "A",
+     "t": "Un incidente sin daño, porque llegó al paciente. Si lo detecta antes de administrarla, es un casi incidente. Los dos van a SISNOT."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si hay daño?"
+    },
+    {
+     "p": "A",
+     "t": "Entonces es un evento adverso y no va a SISNOT. Se activa el protocolo de su gerencia."
+    },
+    {
+     "p": "B",
+     "t": "¿Quiénes son las víctimas?"
+    },
+    {
+     "p": "A",
+     "t": "La primera es el paciente con su familia. La segunda, el profesional. La tercera, la organización."
+    },
+    {
+     "p": "B",
+     "t": "Me falta lo de los proyectos Zero."
+    },
+    {
+     "p": "A",
+     "t": "Bacteriemia Zero prefiere la subclavia y desinfecta con clorhexidina. Neumonía Zero pide el cabecero entre treinta y cuarenta y cinco grados y la boca limpia cada seis a ocho horas."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas para llevarme."
+    },
+    {
+     "p": "A",
+     "t": "EFQM 2020 tiene siete criterios. La medicación es la primera causa de eventos adversos en ENEAS. Y SISNOT es solo para incidentes sin daño."
+    }
+   ]
+  }
+ ]
+}

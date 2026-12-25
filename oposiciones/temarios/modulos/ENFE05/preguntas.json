@@ -1,0 +1,189 @@
+[
+ {
+  "id": "ENFE05-N001",
+  "enunciado": "Para estudiar la relación entre una exposición y una enfermedad muy poco frecuente con un largo periodo de latencia, el diseño más eficiente es:",
+  "opciones": {
+   "a": "Ensayo clínico.",
+   "b": "Transversal.",
+   "c": "Casos y controles.",
+   "d": "Cohortes prospectivo."
+  },
+  "correcta": "c",
+  "cita": "Diseños epidemiológicos",
+  "explicacion": "Con cohortes habría que seguir a muchísimas personas durante años para reunir pocos casos.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE05-N002",
+  "enunciado": "Un riesgo relativo de 3 significa que:",
+  "opciones": {
+   "a": "La exposición protege frente a la enfermedad.",
+   "b": "Los expuestos tienen el triple de riesgo que los no expuestos.",
+   "c": "El 3 % de los expuestos enferma.",
+   "d": "Hay 3 casos por cada 100 habitantes."
+  },
+  "correcta": "b",
+  "cita": "Medidas de asociación",
+  "explicacion": "El RR divide la incidencia en expuestos entre la incidencia en no expuestos. Protegería si fuera menor que 1.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE05-N003",
+  "enunciado": "Una prueba con muy alta sensibilidad es especialmente útil para:",
+  "opciones": {
+   "a": "Medir la gravedad.",
+   "b": "Descartar la enfermedad si el resultado es negativo.",
+   "c": "Calcular la incidencia.",
+   "d": "Confirmar la enfermedad si el resultado es positivo."
+  },
+  "correcta": "b",
+  "cita": "Pruebas diagnósticas",
+  "explicacion": "Si casi no hay falsos negativos, un resultado negativo da mucha seguridad. Para confirmar interesa la especificidad.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-N004",
+  "enunciado": "Según la Orden SAN/2128/2006, ¿cuál de las siguientes enfermedades se notifica de forma urgente?",
+  "opciones": {
+   "a": "Varicela.",
+   "b": "Enfermedad meningocócica.",
+   "c": "Brucelosis.",
+   "d": "Hepatitis C."
+  },
+  "correcta": "b",
+  "cita": "Orden SAN/2128/2006, anexo I",
+  "explicacion": "Las otras tres son de declaración individualizada, con periodicidad semanal.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE05-N005",
+  "enunciado": "Si aumenta la prevalencia de una enfermedad y la prueba es la misma:",
+  "opciones": {
+   "a": "Aumenta la sensibilidad.",
+   "b": "Aumenta el valor predictivo positivo.",
+   "c": "Aumenta el valor predictivo negativo.",
+   "d": "Disminuye la especificidad."
+  },
+  "correcta": "b",
+  "cita": "Pruebas diagnósticas",
+  "explicacion": "Sensibilidad y especificidad no cambian. El valor predictivo negativo disminuye.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-N006",
+  "enunciado": "El sesgo de Neyman se produce al:",
+  "opciones": {
+   "a": "Incluir solo casos prevalentes y perder los de curso rápido.",
+   "b": "Elegir controles entre pacientes hospitalizados.",
+   "c": "Cambiar la conducta por saberse observado.",
+   "d": "Recordar mejor la exposición los enfermos."
+  },
+  "correcta": "a",
+  "cita": "Sesgos de selección",
+  "explicacion": "La segunda opción es Berkson, la tercera Hawthorne y la cuarta, sesgo de memoria.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-N007",
+  "enunciado": "Un aumento de casos por encima de lo esperado en una zona y un tiempo determinados es una:",
+  "opciones": {
+   "a": "Endemia.",
+   "b": "Prevalencia.",
+   "c": "Zoonosis.",
+   "d": "Epidemia."
+  },
+  "correcta": "d",
+  "cita": "Términos epidemiológicos",
+  "explicacion": "La endemia es la presencia habitual y la zoonosis, una enfermedad transmitida desde animales.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-N008",
+  "enunciado": "La mitad aproximada de los nuevos diagnósticos de VIH en España en 2025 fueron:",
+  "opciones": {
+   "a": "Por uso de drogas inyectadas.",
+   "b": "Tardíos, con menos de 350 linfocitos CD4.",
+   "c": "En menores de 25 años.",
+   "d": "En mujeres."
+  },
+  "correcta": "b",
+  "cita": "Vigilancia epidemiológica del VIH en España 2025",
+  "explicacion": "El diagnóstico tardío fue del 49,9 %. Los hombres eran el 82,7 % y las drogas inyectadas, el 1,5 %.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE05-N009",
+  "enunciado": "En un colegio, 12 de 60 niños sanos al inicio de la semana enferman de gastroenteritis. La incidencia acumulada es del:",
+  "opciones": {
+   "a": "12 %.",
+   "b": "20 %.",
+   "c": "5 %.",
+   "d": "25 %."
+  },
+  "correcta": "b",
+  "cita": "Medidas de frecuencia",
+  "explicacion": "12 dividido entre 60 es 0,20. Si se dividiera entre los 48 que no enfermaron, se obtendría una razón.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-N010",
+  "enunciado": "¿Qué criterio de Bradford Hill es imprescindible para hablar de causalidad?",
+  "opciones": {
+   "a": "La analogía.",
+   "b": "La temporalidad.",
+   "c": "La coherencia.",
+   "d": "La especificidad."
+  },
+  "correcta": "b",
+  "cita": "Criterios de causalidad",
+  "explicacion": "La causa tiene que preceder al efecto. Los demás refuerzan la relación, pero pueden faltar.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-N011",
+  "enunciado": "El estudio EPINE mide la infección nosocomial mediante un diseño de:",
+  "opciones": {
+   "a": "Prevalencia.",
+   "b": "Ensayo comunitario.",
+   "c": "Cohortes.",
+   "d": "Casos y controles."
+  },
+  "correcta": "a",
+  "cita": "EPINE",
+  "explicacion": "Registra los pacientes con infección en un momento concreto.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ }
+]

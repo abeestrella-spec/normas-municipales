@@ -1,0 +1,206 @@
+[
+ {
+  "id": "ENFG5-N001",
+  "enunciado": "El Plan de Calidad y Seguridad del Paciente 2022-2026 de Sacyl utiliza como marco para la transformación y la mejora continua:",
+  "opciones": {
+   "a": "El Modelo Iberoamericano de Excelencia.",
+   "b": "La norma ISO 14001.",
+   "c": "La acreditación de la Joint Commission.",
+   "d": "El Modelo EFQM."
+  },
+  "correcta": "d",
+  "cita": "Plan de Calidad y Seguridad del Paciente 2022-2026",
+  "explicacion": "El Plan coloca el Modelo EFQM como eje y marco. La ISO 14001 trata de gestión ambiental, y los otros dos modelos existen, pero no son el marco elegido.",
+  "temas": {
+   "sacyl-enf": 5
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG5-N002",
+  "enunciado": "Una enfermera detecta que la medicación preparada corresponde a otro paciente antes de entrar en la habitación. ¿Qué ha ocurrido?",
+  "opciones": {
+   "a": "Un evento adverso.",
+   "b": "Un incidente sin daño.",
+   "c": "Un evento centinela.",
+   "d": "Un casi incidente."
+  },
+  "correcta": "d",
+  "cita": "Clasificación internacional de seguridad del paciente, OMS",
+  "explicacion": "El error se detectó antes de alcanzar al paciente. Si le hubiera llegado sin dañarle sería un incidente sin daño, y con daño, un evento adverso.",
+  "temas": {
+   "sacyl-enf": 5
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG5-N003",
+  "enunciado": "Respecto a SISNOT, señale la respuesta falsa:",
+  "opciones": {
+   "a": "La notificación es voluntaria.",
+   "b": "Puede notificar cualquier profesional del centro.",
+   "c": "La notificación es anónima.",
+   "d": "Se utiliza para notificar eventos adversos con daño grave."
+  },
+  "correcta": "d",
+  "cita": "Portal de Salud de Castilla y León, SISNOT",
+  "explicacion": "SISNOT solo recoge incidentes sin daño. Los que causan daño siguen el protocolo de eventos adversos de la gerencia.",
+  "temas": {
+   "sacyl-enf": 5
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG5-N004",
+  "enunciado": "El porcentaje de pacientes con riesgo de caídas valorado en las primeras 24 horas es un indicador de:",
+  "opciones": {
+   "a": "Resultado.",
+   "b": "Impacto.",
+   "c": "Proceso.",
+   "d": "Estructura."
+  },
+  "correcta": "c",
+  "cita": "Modelo de Donabedian",
+  "explicacion": "Mide algo que se hace. Sería de estructura contar el personal disponible y de resultado contar las caídas.",
+  "temas": {
+   "sacyl-enf": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG5-N005",
+  "enunciado": "¿Cuántos criterios tiene el Modelo EFQM 2020?",
+  "opciones": {
+   "a": "Nueve.",
+   "b": "Siete.",
+   "c": "Cinco.",
+   "d": "Doce."
+  },
+  "correcta": "b",
+  "cita": "Modelo EFQM 2020",
+  "explicacion": "Son siete criterios en tres bloques. Nueve tenía la versión de 2013.",
+  "temas": {
+   "sacyl-enf": 5
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG5-N006",
+  "enunciado": "¿Qué herramienta se utiliza de forma proactiva, antes de que ocurra el suceso?",
+  "opciones": {
+   "a": "La autopsia de caso.",
+   "b": "La revisión de reclamaciones.",
+   "c": "El análisis modal de fallos y efectos (AMFE).",
+   "d": "El análisis causa-raíz."
+  },
+  "correcta": "c",
+  "cita": "Gestión de riesgos sanitarios",
+  "explicacion": "El AMFE anticipa los fallos posibles. Las demás opciones estudian lo que ya ha pasado.",
+  "temas": {
+   "sacyl-enf": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG5-N007",
+  "enunciado": "Según el estudio ENEAS, la causa más frecuente de eventos adversos en los hospitales españoles es:",
+  "opciones": {
+   "a": "La infección nosocomial.",
+   "b": "Los problemas técnicos en procedimientos.",
+   "c": "La medicación.",
+   "d": "Los errores de diagnóstico."
+  },
+  "correcta": "c",
+  "cita": "ENEAS 2005",
+  "explicacion": "La medicación supuso el 37,4 %, la infección nosocomial el 25,3 % y los problemas técnicos el 25 %.",
+  "temas": {
+   "sacyl-enf": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG5-N008",
+  "enunciado": "Entre las medidas del proyecto Neumonía Zero figura:",
+  "opciones": {
+   "a": "La posición en decúbito supino a 0 grados.",
+   "b": "Mantener el neumotaponamiento por debajo de 10 cmH₂O.",
+   "c": "La higiene de la boca con clorhexidina al 0,12-0,20 % cada 6-8 horas.",
+   "d": "El cambio programado de las tubuladuras cada 24 horas."
+  },
+  "correcta": "c",
+  "cita": "Proyecto Neumonía Zero",
+  "explicacion": "Las otras tres son justo lo contrario de lo recomendado: cabecero a 30-45 grados, sin cambios programados y presión superior a 20 cmH₂O.",
+  "temas": {
+   "sacyl-enf": 5
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG5-N009",
+  "enunciado": "Un tratamiento que consigue en la práctica diaria los resultados previstos demuestra:",
+  "opciones": {
+   "a": "Eficacia.",
+   "b": "Efectividad.",
+   "c": "Equidad.",
+   "d": "Eficiencia."
+  },
+  "correcta": "b",
+  "cita": "Dimensiones de la calidad",
+  "explicacion": "La efectividad se mide en condiciones reales. La eficacia se mide en condiciones ideales y la eficiencia relaciona resultado y coste.",
+  "temas": {
+   "sacyl-enf": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG5-N010",
+  "enunciado": "En la seguridad del paciente, se denomina «segunda víctima» a:",
+  "opciones": {
+   "a": "El siguiente paciente que ocupa la cama.",
+   "b": "El profesional sanitario implicado en el evento adverso.",
+   "c": "La familia del paciente.",
+   "d": "La organización sanitaria."
+  },
+  "correcta": "b",
+  "cita": "Guía de recomendaciones de respuesta a eventos adversos",
+  "explicacion": "La primera víctima es el paciente con sus allegados y la tercera, la organización.",
+  "temas": {
+   "sacyl-enf": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG5-N011",
+  "enunciado": "La técnica SBAR se utiliza para:",
+  "opciones": {
+   "a": "Transmitir la información clínica de forma estructurada.",
+   "b": "Calcular la presión del neumotaponamiento.",
+   "c": "Valorar el riesgo de úlceras por presión.",
+   "d": "Clasificar los residuos sanitarios."
+  },
+  "correcta": "a",
+  "cita": "Prácticas seguras de comunicación",
+  "explicacion": "SBAR ordena la transferencia en situación, antecedentes, evaluación y recomendación.",
+  "temas": {
+   "sacyl-enf": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG5-N012",
+  "enunciado": "El primer reto mundial por la seguridad del paciente de la OMS, de 2005, fue:",
+  "opciones": {
+   "a": "Una atención limpia es una atención más segura.",
+   "b": "Pacientes en defensa de su seguridad.",
+   "c": "La cirugía segura salva vidas.",
+   "d": "Medicación sin daño."
+  },
+  "correcta": "a",
+  "cita": "OMS, retos mundiales por la seguridad del paciente",
+  "explicacion": "La cirugía segura es de 2008 y la medicación sin daño, de 2017. La cuarta opción es un programa, no un reto.",
+  "temas": {
+   "sacyl-enf": 5
+  },
+  "probable": false
+ }
+]

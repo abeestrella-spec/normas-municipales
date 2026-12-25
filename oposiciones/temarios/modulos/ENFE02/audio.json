@@ -1,0 +1,71 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Investigación: en qué fase va cada cosa",
+   "temas": {
+    "sacyl-enf": [
+     102
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Este tema cae todos los años, y casi siempre preguntan dónde encaja cada pieza."
+    },
+    {
+     "p": "B",
+     "t": "La hipótesis va en el diseño, con las variables."
+    },
+    {
+     "p": "A",
+     "t": "Ahí está la trampa. La hipótesis es de la fase conceptual. Las variables, de la metodológica."
+    },
+    {
+     "p": "B",
+     "t": "PICO lo llevo: paciente, intervención, coste y objetivo."
+    },
+    {
+     "p": "A",
+     "t": "La C es comparación y la O, resultados. Repítalo con un ejemplo: encamados, apósito de espuma, cambios posturales, úlceras."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo distingo un ensayo de un cuasiexperimental?"
+    },
+    {
+     "p": "A",
+     "t": "Por el azar. Los dos intervienen. Solo el ensayo sortea."
+    },
+    {
+     "p": "B",
+     "t": "El muestreo consecutivo suena a sistemático."
+    },
+    {
+     "p": "A",
+     "t": "Pero no lo es. Coger a todos los que llegan no da a cada persona una probabilidad conocida, así que es no probabilístico."
+    },
+    {
+     "p": "B",
+     "t": "¿Validez y fiabilidad?"
+    },
+    {
+     "p": "A",
+     "t": "Una báscula que siempre marca dos kilos de más es muy fiable y nada válida."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas para llevarme."
+    },
+    {
+     "p": "A",
+     "t": "Hipótesis, conceptual. Sin azar, cuasiexperimental. Y el factor de impacto es de la revista, no del autor."
+    }
+   ]
+  }
+ ]
+}

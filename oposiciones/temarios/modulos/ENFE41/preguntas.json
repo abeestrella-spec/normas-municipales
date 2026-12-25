@@ -1,0 +1,172 @@
+[
+ {
+  "id": "ENFE41-N001",
+  "enunciado": "A los 10 minutos de iniciar una transfusión, el paciente tiene dolor lumbar, fiebre, hipotensión y orina oscura. Lo primero es:",
+  "opciones": {
+   "a": "Dar paracetamol y continuar.",
+   "b": "Bajar el ritmo.",
+   "c": "Pedir una analítica y esperar.",
+   "d": "Detener la transfusión."
+  },
+  "correcta": "d",
+  "cita": "Reacción hemolítica aguda",
+  "explicacion": "Cada mililitro más de sangre incompatible agrava el cuadro. Después se mantiene la vía con suero y equipo nuevo.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE41-N002",
+  "enunciado": "¿Qué hematíes puede recibir un paciente del grupo A negativo?",
+  "opciones": {
+   "a": "B negativo y O negativo.",
+   "b": "A positivo y O positivo.",
+   "c": "AB negativo.",
+   "d": "A negativo y O negativo."
+  },
+  "correcta": "d",
+  "cita": "Compatibilidad ABO y Rh",
+  "explicacion": "Tiene anti-B y no debe recibir Rh positivo salvo urgencia vital.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE41-N003",
+  "enunciado": "Tras una transfusión, un paciente presenta disnea, 190/100, crepitantes e ingurgitación yugular. Se sospecha:",
+  "opciones": {
+   "a": "TACO.",
+   "b": "Púrpura postransfusional.",
+   "c": "TRALI.",
+   "d": "Reacción febril no hemolítica."
+  },
+  "correcta": "a",
+  "cita": "Sobrecarga circulatoria",
+  "explicacion": "En la TRALI no hay sobrecarga y la tensión suele bajar.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE41-N004",
+  "enunciado": "¿Qué consejo sobre el hierro oral es correcto?",
+  "opciones": {
+   "a": "Dejarlo en cuanto la hemoglobina sea normal.",
+   "b": "Suspenderlo si las heces son negras.",
+   "c": "Separarlo del café y de la leche.",
+   "d": "Tomarlo con un vaso de leche."
+  },
+  "correcta": "c",
+  "cita": "Tratamiento con hierro",
+  "explicacion": "Las heces negras son esperables y el tratamiento sigue para rellenar los depósitos.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-N005",
+  "enunciado": "Una paciente con anemia, VCM de 118, hormigueo en los pies y torpeza al andar tiene probablemente déficit de:",
+  "opciones": {
+   "a": "Hierro.",
+   "b": "Ácido fólico.",
+   "c": "Vitamina B12.",
+   "d": "Eritropoyetina."
+  },
+  "correcta": "c",
+  "cita": "Anemia megaloblástica",
+  "explicacion": "El de fólico también agranda el hematíe, pero no da clínica neurológica.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-N006",
+  "enunciado": "En un paciente con 300 neutrófilos/µl está desaconsejado:",
+  "opciones": {
+   "a": "Tomar la temperatura rectal.",
+   "b": "Lavarse las manos.",
+   "c": "Comer alimentos cocinados.",
+   "d": "Usar habitación individual."
+  },
+  "correcta": "a",
+  "cita": "Cuidados en la neutropenia",
+  "explicacion": "Puede lesionar la mucosa y provocar una bacteriemia.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-N007",
+  "enunciado": "Un paciente lleva 7 días con heparina. Las plaquetas bajan de 240.000 a 90.000 y tiene una trombosis. Se debe:",
+  "opciones": {
+   "a": "Aumentar la heparina.",
+   "b": "Cambiar a otra heparina de bajo peso.",
+   "c": "Suspender toda heparina y avisar.",
+   "d": "Transfundir plaquetas de rutina."
+  },
+  "correcta": "c",
+  "cita": "Trombopenia inducida por heparina",
+  "explicacion": "Es una reacción inmune y se sustituye por otro anticoagulante.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-N008",
+  "enunciado": "La bolsa de hematíes empezó a las 10:00. A las 14:00 queda un tercio. La enfermera debe:",
+  "opciones": {
+   "a": "Calentarla para que pase más deprisa.",
+   "b": "Desechar lo que queda según el protocolo.",
+   "c": "Terminarla en una hora.",
+   "d": "Guardarla en la nevera de la planta."
+  },
+  "correcta": "b",
+  "cita": "Seguridad transfusional",
+  "explicacion": "Pasadas cuatro horas aumenta el riesgo de contaminación bacteriana.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-N009",
+  "enunciado": "Un niño con hemofilia A se golpea la rodilla, que está hinchada y dolorosa. Lo prioritario es:",
+  "opciones": {
+   "a": "Administrar factor VIII cuanto antes.",
+   "b": "Hacer ejercicio con la rodilla.",
+   "c": "Aplicar calor.",
+   "d": "Dar ácido acetilsalicílico."
+  },
+  "correcta": "a",
+  "cita": "Hemartros",
+  "explicacion": "El factor precoz limita el daño articular. Se añaden frío y reposo.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-N010",
+  "enunciado": "¿Qué dato apoya el diagnóstico de mieloma múltiple?",
+  "opciones": {
+   "a": "Déficit de factor IX.",
+   "b": "Calcio alto, anemia, creatinina elevada y dolor óseo.",
+   "c": "Células de Reed-Sternberg.",
+   "d": "Cromosoma Filadelfia."
+  },
+  "correcta": "b",
+  "cita": "Mieloma múltiple",
+  "explicacion": "Son los cuatro elementos del acrónimo CRAB.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ }
+]

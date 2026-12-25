@@ -1,0 +1,155 @@
+[
+ {
+  "id": "ENFE06-N001",
+  "enunciado": "La tasa de mortalidad neonatal precoz se refiere a los fallecidos:",
+  "opciones": {
+   "a": "Antes de cumplir un año.",
+   "b": "Entre los 28 días y el año.",
+   "c": "En los primeros 27 días de vida.",
+   "d": "En los primeros 6 días de vida (menos de 7 días)."
+  },
+  "correcta": "d",
+  "cita": "Indicadores de mortalidad",
+  "explicacion": "Hasta los 27 días es la neonatal completa, después la posneonatal, y el total del año es la infantil.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE06-N002",
+  "enunciado": "Una pirámide de población con la base más estrecha que el centro es:",
+  "opciones": {
+   "a": "Expansiva.",
+   "b": "Regresiva.",
+   "c": "Estacionaria.",
+   "d": "Progresiva."
+  },
+  "correcta": "b",
+  "cita": "Pirámide de población",
+  "explicacion": "Indica pocos nacimientos y una población envejecida.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE06-N003",
+  "enunciado": "El número medio de hijos por mujer necesario para el reemplazo generacional es:",
+  "opciones": {
+   "a": "3,0.",
+   "b": "2,1.",
+   "c": "1,5.",
+   "d": "1,1."
+  },
+  "correcta": "b",
+  "cita": "Indicadores de fecundidad",
+  "explicacion": "En España el valor de 2025 fue 1,11, muy por debajo.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-N004",
+  "enunciado": "En una localidad nacen 40 niños y mueren 65 personas en un año, y llegan 50 inmigrantes y se van 10 vecinos. El crecimiento real es de:",
+  "opciones": {
+   "a": "65 personas.",
+   "b": "15 personas.",
+   "c": "40 personas.",
+   "d": "−25 personas."
+  },
+  "correcta": "b",
+  "cita": "Crecimiento de la población",
+  "explicacion": "Vegetativo: 40 − 65 = −25. Migratorio: 50 − 10 = 40. La suma es 15.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-N005",
+  "enunciado": "¿Cuál es el denominador de la tasa bruta de natalidad?",
+  "opciones": {
+   "a": "Las mujeres casadas.",
+   "b": "Las mujeres de 15 a 49 años.",
+   "c": "Los nacidos vivos.",
+   "d": "La población total a mitad de año."
+  },
+  "correcta": "d",
+  "cita": "Indicadores de natalidad",
+  "explicacion": "Las mujeres de 15 a 49 son el denominador de la fecundidad.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-N006",
+  "enunciado": "En la transición demográfica, el rápido crecimiento de la población se debe a que:",
+  "opciones": {
+   "a": "Aumentan a la vez natalidad y mortalidad.",
+   "b": "La natalidad desciende antes que la mortalidad.",
+   "c": "La mortalidad desciende antes que la natalidad.",
+   "d": "Desaparecen las migraciones."
+  },
+  "correcta": "c",
+  "cita": "Transición demográfica",
+  "explicacion": "Durante un tiempo nacen muchos y mueren pocos.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-N007",
+  "enunciado": "El índice de envejecimiento relaciona:",
+  "opciones": {
+   "a": "Mayores de 64 años con población activa.",
+   "b": "Mayores de 50 años fallecidos con el total de fallecidos.",
+   "c": "Mayores de 85 años con mayores de 64.",
+   "d": "Mayores de 64 años con menores de 16."
+  },
+  "correcta": "d",
+  "cita": "Índices de estructura",
+  "explicacion": "La segunda opción es parte del índice de dependencia, la tercera el sobreenvejecimiento y la cuarta, Swaroop.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE06-N008",
+  "enunciado": "La mortalidad materna se expresa habitualmente por cada:",
+  "opciones": {
+   "a": "1.000 defunciones.",
+   "b": "100.000 nacidos vivos.",
+   "c": "1.000 habitantes.",
+   "d": "100 mujeres."
+  },
+  "correcta": "b",
+  "cita": "Indicadores de mortalidad",
+  "explicacion": "Es un suceso poco frecuente, por eso se usa un multiplicador mayor.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-N009",
+  "enunciado": "En 2025, según el INE, España tuvo un crecimiento vegetativo:",
+  "opciones": {
+   "a": "Nulo.",
+   "b": "Positivo y creciente.",
+   "c": "Positivo solo por la natalidad.",
+   "d": "Negativo."
+  },
+  "correcta": "d",
+  "cita": "INE, Movimiento Natural de la Población 2025",
+  "explicacion": "Hubo más defunciones que nacimientos. La población crece por la inmigración.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ }
+]

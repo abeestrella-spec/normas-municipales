@@ -1,0 +1,79 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Digoxina, interacciones y antídotos",
+   "temas": {
+    "sacyl-enf": [
+     130
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Una mujer de ochenta años toma digoxina y furosemida. Tiene náuseas y dice que ve todo amarillo."
+    },
+    {
+     "p": "B",
+     "t": "Será de la vista."
+    },
+    {
+     "p": "A",
+     "t": "Intoxicación digitálica. Tome el pulso un minuto entero, no le dé la dosis y pida potasio y niveles."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué potasio?"
+    },
+    {
+     "p": "A",
+     "t": "La furosemida lo baja, y con poco potasio la digoxina es más tóxica."
+    },
+    {
+     "p": "B",
+     "t": "Ese efecto, ¿cómo se llama en el examen?"
+    },
+    {
+     "p": "A",
+     "t": "Toxicidad, por acumulación. Si fuera una respuesta rara y genética, idiosincrasia."
+    },
+    {
+     "p": "B",
+     "t": "Un paciente toma ciprofloxacino con el yogur del desayuno."
+    },
+    {
+     "p": "A",
+     "t": "Quelación. El calcio impide que se absorba. Es una interacción farmacocinética."
+    },
+    {
+     "p": "B",
+     "t": "Llega alguien dormido por diazepam. ¿Naloxona?"
+    },
+    {
+     "p": "A",
+     "t": "No, flumazenilo. La naloxona es para los opioides."
+    },
+    {
+     "p": "B",
+     "t": "Clopidogrel, anticoagulante oral."
+    },
+    {
+     "p": "A",
+     "t": "Falso, es antiagregante."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas para llevarme."
+    },
+    {
+     "p": "A",
+     "t": "Digoxina y pulso. Se notifica la sospecha. Y a cada tóxico, su antídoto."
+    }
+   ]
+  }
+ ]
+}

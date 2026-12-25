@@ -1,0 +1,189 @@
+[
+ {
+  "id": "ENFE09-N001",
+  "enunciado": "Según el calendario de Castilla y León de 2026, a una persona de 65 años no vacunada previamente frente al neumococo se le administra:",
+  "opciones": {
+   "a": "Una dosis de vacuna polisacárida 23-valente.",
+   "b": "Dos dosis de VNC20.",
+   "c": "Una dosis de VNC13.",
+   "d": "Una dosis de VNC21."
+  },
+  "correcta": "d",
+  "cita": "Orden SAN/209/2026, de 3 de marzo",
+  "explicacion": "La VNC21 sustituye a la VNC20 en adultos. En la infancia se mantiene la VNC20.",
+  "temas": {
+   "sacyl-enf": 109
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE09-N002",
+  "enunciado": "¿Qué vacunas corresponden a un niño sano de 12 meses en Castilla y León?",
+  "opciones": {
+   "a": "Triple vírica, meningococo B y meningococo ACWY.",
+   "b": "DTPa y polio.",
+   "c": "Hexavalente y neumococo.",
+   "d": "Varicela y triple vírica."
+  },
+  "correcta": "a",
+  "cita": "Orden SAN/209/2026, anexo",
+  "explicacion": "Hexavalente y neumococo son de los 11 meses, la varicela de los 15 y DTPa con polio, de los 6 años.",
+  "temas": {
+   "sacyl-enf": 109
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE09-N003",
+  "enunciado": "La vacunación frente al virus del papiloma humano a los 12 años consiste en:",
+  "opciones": {
+   "a": "Tres dosis en niños y niñas.",
+   "b": "Una dosis en niños y niñas.",
+   "c": "Dos dosis solo en niñas.",
+   "d": "Dos dosis en niños y niñas."
+  },
+  "correcta": "b",
+  "cita": "Orden SAN/209/2026",
+  "explicacion": "La pauta es de una dosis en ambos sexos. Las personas de grupos de riesgo tienen pautas propias.",
+  "temas": {
+   "sacyl-enf": 109
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE09-N004",
+  "enunciado": "¿Cuál de las siguientes es una vacuna viva atenuada?",
+  "opciones": {
+   "a": "Varicela.",
+   "b": "Hepatitis B.",
+   "c": "Polio inyectable.",
+   "d": "Tétanos."
+  },
+  "correcta": "a",
+  "cita": "Tipos de vacunas",
+  "explicacion": "La de hepatitis B es recombinante, la del tétanos un toxoide y la polio inyectable, inactivada.",
+  "temas": {
+   "sacyl-enf": 109
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE09-N005",
+  "enunciado": "Un lactante de 4 meses acude a vacunarse con rinorrea y 37,2 °C. Lo correcto es:",
+  "opciones": {
+   "a": "Administrar solo la mitad de la dosis.",
+   "b": "Pedir un hemograma antes de vacunar.",
+   "c": "Retrasar la vacunación dos semanas.",
+   "d": "Vacunar según calendario."
+  },
+  "correcta": "d",
+  "cita": "Falsas contraindicaciones",
+  "explicacion": "Una infección leve sin fiebre alta no contraindica. Retrasar deja al niño sin protección.",
+  "temas": {
+   "sacyl-enf": 109
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE09-N006",
+  "enunciado": "Se descubre que una caja de vacunas hexavalentes ha estado congelada. Lo adecuado es:",
+  "opciones": {
+   "a": "Usarla solo en adultos.",
+   "b": "No usarla, aislarla y comunicar la incidencia.",
+   "c": "Descongelarla y usarla el mismo día.",
+   "d": "Agitarla con fuerza y administrarla."
+  },
+  "correcta": "b",
+  "cita": "Conservación de vacunas",
+  "explicacion": "La congelación inactiva las vacunas con aluminio. Se inmoviliza y se consulta.",
+  "temas": {
+   "sacyl-enf": 109
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE09-N007",
+  "enunciado": "Paciente con herida contaminada con tierra que no recuerda haberse vacunado nunca. Se administra:",
+  "opciones": {
+   "a": "Vacuna antitetánica e inmunoglobulina, en lugares distintos.",
+   "b": "Solo inmunoglobulina.",
+   "c": "Solo vacuna antitetánica.",
+   "d": "Solo antibiótico."
+  },
+  "correcta": "a",
+  "cita": "Profilaxis antitetánica en heridas",
+  "explicacion": "La inmunoglobulina protege de inmediato y la vacuna crea defensas duraderas.",
+  "temas": {
+   "sacyl-enf": 109
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE09-N008",
+  "enunciado": "Si un niño recibió la segunda dosis de una vacuna un año más tarde de lo previsto:",
+  "opciones": {
+   "a": "Se da por terminada la vacunación.",
+   "b": "Se administran dos dosis a la vez.",
+   "c": "Se reinicia la pauta completa.",
+   "d": "Se continúa la pauta donde quedó."
+  },
+  "correcta": "d",
+  "cita": "Pautas correctoras",
+  "explicacion": "Dosis puesta es dosis que cuenta, siempre que se respetaran los intervalos mínimos.",
+  "temas": {
+   "sacyl-enf": 109
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE09-N009",
+  "enunciado": "El tratamiento de elección en una anafilaxia tras una vacuna es:",
+  "opciones": {
+   "a": "Antihistamínico oral.",
+   "b": "Corticoide intravenoso.",
+   "c": "Adrenalina intramuscular en la cara anterolateral del muslo.",
+   "d": "Salbutamol inhalado."
+  },
+  "correcta": "c",
+  "cita": "Tratamiento de la anafilaxia",
+  "explicacion": "Los demás son complementarios y nunca deben retrasar la adrenalina.",
+  "temas": {
+   "sacyl-enf": 109
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE09-N010",
+  "enunciado": "Si no se administran el mismo día, la triple vírica y la varicela deben separarse al menos:",
+  "opciones": {
+   "a": "2 semanas.",
+   "b": "7 días.",
+   "c": "4 semanas.",
+   "d": "6 meses."
+  },
+  "correcta": "c",
+  "cita": "Intervalos entre vacunas",
+  "explicacion": "Con dos vacunas vivas parenterales, la primera puede interferir en la respuesta a la segunda.",
+  "temas": {
+   "sacyl-enf": 109
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE09-N011",
+  "enunciado": "En la gestante, la vacuna frente a la tosferina se administra:",
+  "opciones": {
+   "a": "En el primer trimestre.",
+   "b": "Solo después del parto.",
+   "c": "En cada embarazo, a partir de la semana 27.",
+   "d": "Solo en el primer embarazo."
+  },
+  "correcta": "c",
+  "cita": "Orden SAN/209/2026",
+  "explicacion": "Se busca que pasen anticuerpos al feto para protegerlo en sus primeros meses.",
+  "temas": {
+   "sacyl-enf": 109
+  },
+  "probable": false
+ }
+]

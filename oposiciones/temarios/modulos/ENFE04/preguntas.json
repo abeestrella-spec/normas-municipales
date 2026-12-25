@@ -1,0 +1,189 @@
+[
+ {
+  "id": "ENFE04-N001",
+  "enunciado": "En una distribución con asimetría positiva o a la derecha se cumple que:",
+  "opciones": {
+   "a": "Media < mediana < moda.",
+   "b": "Mediana < moda < media.",
+   "c": "Moda < mediana < media.",
+   "d": "Media = mediana = moda."
+  },
+  "correcta": "c",
+  "cita": "Distribuciones de frecuencias",
+  "explicacion": "La media se desplaza hacia la cola, que está a la derecha. El segundo orden es el de la asimetría negativa.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-N002",
+  "enunciado": "El intervalo de confianza al 95 % de un riesgo relativo es 0,85-1,40. Se concluye que:",
+  "opciones": {
+   "a": "La exposición es un factor de riesgo significativo.",
+   "b": "La asociación no es estadísticamente significativa.",
+   "c": "El tamaño de la muestra es excesivo.",
+   "d": "La exposición es un factor protector significativo."
+  },
+  "correcta": "b",
+  "cita": "Intervalos de confianza",
+  "explicacion": "El intervalo incluye el 1, que indica ausencia de asociación.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-N003",
+  "enunciado": "Para comparar la tensión arterial media de los mismos pacientes antes y después de un programa de ejercicio, con distribución normal, se usa:",
+  "opciones": {
+   "a": "La U de Mann-Whitney.",
+   "b": "La t de Student para datos apareados.",
+   "c": "La prueba de chi-cuadrado.",
+   "d": "El ANOVA de un factor."
+  },
+  "correcta": "b",
+  "cita": "Pruebas estadísticas",
+  "explicacion": "Son dos medidas de las mismas personas. Mann-Whitney es para grupos independientes y chi-cuadrado, para cualitativas.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-N004",
+  "enunciado": "No detectar una diferencia que realmente existe es un error:",
+  "opciones": {
+   "a": "Sistemático.",
+   "b": "Tipo II.",
+   "c": "Tipo I.",
+   "d": "De confusión."
+  },
+  "correcta": "b",
+  "cita": "Contraste de hipótesis",
+  "explicacion": "Se acepta una hipótesis nula que es falsa. Su probabilidad es β.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-N005",
+  "enunciado": "Los días de ingreso de cinco pacientes son 1, 2, 2, 5 y 15. La mediana es:",
+  "opciones": {
+   "a": "2.",
+   "b": "15.",
+   "c": "3.",
+   "d": "5."
+  },
+  "correcta": "a",
+  "cita": "Medidas de tendencia central",
+  "explicacion": "Ordenados los datos, el valor central es el tercero, 2. La media es 5.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-N006",
+  "enunciado": "En una distribución normal, aproximadamente el 95 % de los valores está entre la media y:",
+  "opciones": {
+   "a": "± 0,5 desviaciones típicas.",
+   "b": "± 1,96 desviaciones típicas.",
+   "c": "± 1 desviación típica.",
+   "d": "± 3 desviaciones típicas."
+  },
+  "correcta": "b",
+  "cita": "Distribución normal",
+  "explicacion": "Con una desviación se abarca el 68 % y con tres, el 99,7 %.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-N007",
+  "enunciado": "El grupo sanguíneo es una variable:",
+  "opciones": {
+   "a": "Cuantitativa continua.",
+   "b": "Cualitativa ordinal.",
+   "c": "Cualitativa nominal.",
+   "d": "Cuantitativa discreta."
+  },
+  "correcta": "c",
+  "cita": "Tipos de variables",
+  "explicacion": "Son categorías sin orden entre ellas.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-N008",
+  "enunciado": "¿Qué coeficiente de correlación indica una relación lineal más fuerte?",
+  "opciones": {
+   "a": "+0,10.",
+   "b": "−0,30.",
+   "c": "+0,60.",
+   "d": "−0,90."
+  },
+  "correcta": "d",
+  "cita": "Correlación de Pearson",
+  "explicacion": "La fuerza la da el valor absoluto. El signo solo indica el sentido.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-N009",
+  "enunciado": "La desviación típica es:",
+  "opciones": {
+   "a": "El valor que más se repite.",
+   "b": "El cuadrado de la varianza.",
+   "c": "La raíz cuadrada de la varianza.",
+   "d": "La diferencia entre el máximo y el mínimo."
+  },
+  "correcta": "c",
+  "cita": "Medidas de dispersión",
+  "explicacion": "La diferencia entre extremos es el rango y el valor más repetido, la moda.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-N010",
+  "enunciado": "Para estudiar si existe relación entre ser fumador (sí o no) y tener flebitis (sí o no) se utiliza:",
+  "opciones": {
+   "a": "t de Student.",
+   "b": "Correlación de Pearson.",
+   "c": "Kruskal-Wallis.",
+   "d": "Chi-cuadrado."
+  },
+  "correcta": "d",
+  "cita": "Pruebas estadísticas",
+  "explicacion": "Son dos variables cualitativas. Las demás requieren al menos una cuantitativa u ordinal.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-N011",
+  "enunciado": "Aumentar el tamaño de la muestra reduce:",
+  "opciones": {
+   "a": "La variable de confusión.",
+   "b": "El sesgo de selección.",
+   "c": "El error aleatorio.",
+   "d": "El error sistemático."
+  },
+  "correcta": "c",
+  "cita": "Tipos de error",
+  "explicacion": "Los sesgos son fallos del diseño y persisten aunque haya más casos.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ }
+]

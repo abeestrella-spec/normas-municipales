@@ -1,0 +1,172 @@
+[
+ {
+  "id": "ENFE27-N001",
+  "enunciado": "Un paciente de 60 kg se quema a las 10:00 el 30 % de su superficie. Llega a las 12:00. Según Parkland, antes de las 18:00 debe recibir:",
+  "opciones": {
+   "a": "7.200 ml.",
+   "b": "1.800 ml.",
+   "c": "3.600 ml.",
+   "d": "2.700 ml."
+  },
+  "correcta": "c",
+  "cita": "Fórmula de Parkland",
+  "explicacion": "4 × 60 × 30 = 7.200 ml. La mitad se da en las 8 primeras horas desde la quemadura, no desde la llegada.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE27-N002",
+  "enunciado": "Paciente en asistolia con vía venosa. Tras iniciar la RCP se administra:",
+  "opciones": {
+   "a": "Amiodarona 300 mg.",
+   "b": "Una descarga de 200 J.",
+   "c": "Atropina 3 mg.",
+   "d": "Adrenalina 1 mg cuanto antes."
+  },
+  "correcta": "d",
+  "cita": "ERC 2025",
+  "explicacion": "La asistolia no se desfibrila, la amiodarona es para ritmos desfibrilables y la atropina ya no se recomienda.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE27-N003",
+  "enunciado": "Hipotensión, yugulares llenas y tonos cardiacos apagados tras una puñalada en el tórax sugieren:",
+  "opciones": {
+   "a": "Taponamiento cardiaco.",
+   "b": "Shock neurogénico.",
+   "c": "Shock hipovolémico.",
+   "d": "Shock séptico."
+  },
+  "correcta": "a",
+  "cita": "Tríada de Beck",
+  "explicacion": "En la hipovolemia las yugulares están vacías.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE27-N004",
+  "enunciado": "Durante la RCP con el paciente ya intubado:",
+  "opciones": {
+   "a": "Se comprime sin pausas y se ventila 10 veces por minuto.",
+   "b": "Se ventila 30 veces por minuto.",
+   "c": "Se detienen las compresiones en cada ventilación.",
+   "d": "Se mantiene la relación 30:2."
+  },
+  "correcta": "a",
+  "cita": "Soporte vital avanzado",
+  "explicacion": "La relación 30:2 se usa mientras no hay una vía aérea avanzada.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-N005",
+  "enunciado": "En un paciente rescatado de un garaje con humo, la saturación por pulsioximetría es del 99 %. La enfermera debe:",
+  "opciones": {
+   "a": "Administrar oxígeno al 100 % y medir la carboxihemoglobina.",
+   "b": "Descartar la intoxicación por el valor normal.",
+   "c": "Retirar el oxígeno.",
+   "d": "Dar carbón activado."
+  },
+  "correcta": "a",
+  "cita": "Intoxicación por monóxido de carbono",
+  "explicacion": "El pulsioxímetro confunde la carboxihemoglobina con oxihemoglobina.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-N006",
+  "enunciado": "Un paciente politraumatizado tiene hematoma detrás de la oreja y sale líquido claro por la nariz. Está contraindicada:",
+  "opciones": {
+   "a": "La vía orogástrica.",
+   "b": "La elevación de la cabeza a 30 grados.",
+   "c": "La medición de la glucemia.",
+   "d": "La sonda nasogástrica."
+  },
+  "correcta": "d",
+  "cita": "Fractura de base de cráneo",
+  "explicacion": "La sonda podría entrar en el cráneo. Se usa la vía orogástrica.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-N007",
+  "enunciado": "En una quemadura reciente por agua caliente en el antebrazo, lo primero es:",
+  "opciones": {
+   "a": "Romper las ampollas.",
+   "b": "Aplicar hielo.",
+   "c": "Poner una pomada.",
+   "d": "Enfriar con agua corriente 20 minutos."
+  },
+  "correcta": "d",
+  "cita": "Primera asistencia al quemado",
+  "explicacion": "El hielo produce más daño y la pomada dificulta la valoración.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-N008",
+  "enunciado": "Tras una picadura, un paciente presenta urticaria, estridor y tensión de 70/40. El primer fármaco es:",
+  "opciones": {
+   "a": "Dexclorfeniramina.",
+   "b": "Salbutamol.",
+   "c": "Adrenalina intramuscular.",
+   "d": "Metilprednisolona intravenosa."
+  },
+  "correcta": "c",
+  "cita": "Anafilaxia",
+  "explicacion": "Los demás son complementarios y no deben retrasarla.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-N009",
+  "enunciado": "Un adulto atragantado no puede toser ni hablar y está consciente. Se realizan:",
+  "opciones": {
+   "a": "Un barrido a ciegas con el dedo.",
+   "b": "Treinta compresiones torácicas.",
+   "c": "Cinco golpes en la espalda y cinco compresiones abdominales.",
+   "d": "Dos ventilaciones."
+  },
+  "correcta": "c",
+  "cita": "Obstrucción de la vía aérea",
+  "explicacion": "Las compresiones torácicas de RCP se inician si pierde la conciencia. El barrido a ciegas puede empeorar la obstrucción.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-N010",
+  "enunciado": "¿Qué tóxico NO se adsorbe con carbón activado?",
+  "opciones": {
+   "a": "El paracetamol.",
+   "b": "El diazepam.",
+   "c": "La aspirina.",
+   "d": "El litio."
+  },
+  "correcta": "d",
+  "cita": "Carbón activado",
+  "explicacion": "Tampoco adsorbe hierro, alcoholes ni cáusticos.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ }
+]

@@ -1,0 +1,194 @@
+[
+ {
+  "id": "ENFE04-001",
+  "pregunta": "¿Qué tipo de variable es el estadio de una úlcera?",
+  "respuesta": "Cualitativa ordinal",
+  "cita": "Tipos de variables",
+  "seccion": "1. Variables y escalas de medida",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE04-002",
+  "pregunta": "¿Cómo clasificó el tribunal la escala de Glasgow?",
+  "respuesta": "Como cuantitativa discreta",
+  "cita": "Examen de Sacyl de 1-12-2024",
+  "seccion": "1. Variables y escalas de medida",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ENFE04-003",
+  "pregunta": "¿Qué es una variable de confusión?",
+  "respuesta": "La que se relaciona con la exposición y con el efecto y falsea la asociación",
+  "cita": "Variables",
+  "seccion": "1. Variables y escalas de medida",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE04-004",
+  "pregunta": "¿A qué medida afectan más los valores extremos?",
+  "respuesta": "A la media",
+  "cita": "Tendencia central",
+  "seccion": "2. Medidas de tendencia central, posición y dispersión",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE04-005",
+  "pregunta": "¿Qué medida central sirve con variables nominales?",
+  "respuesta": "La moda",
+  "cita": "Tendencia central",
+  "seccion": "2. Medidas de tendencia central, posición y dispersión",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE04-006",
+  "pregunta": "¿Qué percentil coincide con la mediana?",
+  "respuesta": "El 50",
+  "cita": "Medidas de posición",
+  "seccion": "2. Medidas de tendencia central, posición y dispersión",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE04-007",
+  "pregunta": "¿Qué medida compara la dispersión de variables con unidades distintas?",
+  "respuesta": "El coeficiente de variación",
+  "cita": "Medidas de dispersión",
+  "seccion": "2. Medidas de tendencia central, posición y dispersión",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE04-008",
+  "pregunta": "¿Qué porcentaje queda entre la media ± 1 desviación típica?",
+  "respuesta": "El 68 %",
+  "cita": "Distribución normal",
+  "seccion": "3. Distribuciones: la normal y las demás",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE04-009",
+  "pregunta": "¿Qué orden tienen las medidas en un sesgo a la izquierda?",
+  "respuesta": "Media, mediana y moda, de menor a mayor",
+  "cita": "Examen de Sacyl de 12-5-2019",
+  "seccion": "3. Distribuciones: la normal y las demás",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE04-010",
+  "pregunta": "¿Coinciden media, mediana y moda en la distribución normal?",
+  "respuesta": "Sí",
+  "cita": "Distribución normal",
+  "seccion": "3. Distribuciones: la normal y las demás",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE04-011",
+  "pregunta": "¿Qué gráfico corresponde a una variable continua?",
+  "respuesta": "El histograma",
+  "cita": "Representación gráfica",
+  "seccion": "4. Representación gráfica",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE04-012",
+  "pregunta": "¿Qué representa el diagrama de caja y bigotes?",
+  "respuesta": "La mediana, los cuartiles y los valores extremos",
+  "cita": "Representación gráfica",
+  "seccion": "4. Representación gráfica",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE04-013",
+  "pregunta": "¿Qué ocurre con el intervalo si la confianza sube del 95 al 99 %?",
+  "respuesta": "Se hace más ancho",
+  "cita": "Examen de Sacyl de 19-12-2026",
+  "seccion": "5. Inferencia e intervalos de confianza",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE04-014",
+  "pregunta": "¿Qué ocurre con el intervalo si aumenta la muestra?",
+  "respuesta": "Se hace más estrecho",
+  "cita": "Intervalos de confianza",
+  "seccion": "5. Inferencia e intervalos de confianza",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE04-015",
+  "pregunta": "¿Es significativo un riesgo relativo con intervalo de 0,8 a 1,6?",
+  "respuesta": "No, porque incluye el 1",
+  "cita": "Intervalos de confianza",
+  "seccion": "5. Inferencia e intervalos de confianza",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ENFE04-016",
+  "pregunta": "¿Qué error se comete al rechazar una hipótesis nula cierta?",
+  "respuesta": "Error tipo I",
+  "cita": "Contraste de hipótesis",
+  "seccion": "6. Contraste de hipótesis",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE04-017",
+  "pregunta": "¿Qué es la potencia de un estudio?",
+  "respuesta": "La probabilidad de detectar una diferencia que existe, 1 − β",
+  "cita": "Contraste de hipótesis",
+  "seccion": "6. Contraste de hipótesis",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE04-018",
+  "pregunta": "¿Qué se concluye con p = 0,02 y α = 0,05?",
+  "respuesta": "Se rechaza la hipótesis nula",
+  "cita": "Examen de Sacyl de 17-10-2026",
+  "seccion": "6. Contraste de hipótesis",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE04-019",
+  "pregunta": "¿Disminuye el sesgo al aumentar la muestra?",
+  "respuesta": "No. Disminuye el error aleatorio",
+  "cita": "Tipos de error",
+  "seccion": "6. Contraste de hipótesis",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ENFE04-020",
+  "pregunta": "¿Qué prueba compara dos variables cualitativas?",
+  "respuesta": "Chi-cuadrado",
+  "cita": "Pruebas estadísticas",
+  "seccion": "7. Qué prueba elegir",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFE04-021",
+  "pregunta": "¿Qué prueba no paramétrica compara tres o más grupos independientes?",
+  "respuesta": "Kruskal-Wallis",
+  "cita": "Examen de Sacyl de 22-10-2023",
+  "seccion": "7. Qué prueba elegir",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE04-022",
+  "pregunta": "¿Qué prueba no paramétrica compara datos apareados?",
+  "respuesta": "Wilcoxon",
+  "cita": "Pruebas estadísticas",
+  "seccion": "7. Qué prueba elegir",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE04-023",
+  "pregunta": "¿Para qué sirve Kaplan-Meier?",
+  "respuesta": "Para analizar la supervivencia",
+  "cita": "Examen de Sacyl de 16-4-2023",
+  "seccion": "7. Qué prueba elegir",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFE04-024",
+  "pregunta": "¿Entre qué valores va la r de Pearson?",
+  "respuesta": "Entre −1 y +1",
+  "cita": "Correlación",
+  "seccion": "7. Qué prueba elegir",
+  "nivel": "basico"
+ }
+]

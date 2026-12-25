@@ -1,0 +1,172 @@
+[
+ {
+  "id": "ENFE31-N001",
+  "enunciado": "Hay que administrar 400 mg de un fármaco. La ampolla contiene 500 mg en 10 ml. Se cargan:",
+  "opciones": {
+   "a": "5 ml.",
+   "b": "12,5 ml.",
+   "c": "4 ml.",
+   "d": "8 ml."
+  },
+  "correcta": "d",
+  "cita": "Cálculo de dosis",
+  "explicacion": "400 × 10 / 500 = 8.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE31-N002",
+  "enunciado": "Se pautan 1.000 ml de suero en 8 horas con un sistema normal. El ritmo es de:",
+  "opciones": {
+   "a": "21 gotas por minuto.",
+   "b": "14 gotas por minuto.",
+   "c": "125 gotas por minuto.",
+   "d": "42 gotas por minuto."
+  },
+  "correcta": "d",
+  "cita": "Cálculo de goteo",
+  "explicacion": "Son 125 ml/h, y entre 3 da 41,7. Las 125 serían microgotas.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE31-N003",
+  "enunciado": "Paciente con catéter central que, al desconectarse el sistema, presenta disnea brusca y dolor torácico. Tras clampar, se coloca en:",
+  "opciones": {
+   "a": "Decúbito prono.",
+   "b": "Sedestación.",
+   "c": "Decúbito lateral izquierdo con la cabeza baja.",
+   "d": "Decúbito lateral derecho con la cabeza alta."
+  },
+  "correcta": "c",
+  "cita": "Embolia gaseosa",
+  "explicacion": "Así el aire queda atrapado en el ápex del ventrículo derecho y no pasa a la arteria pulmonar.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE31-N004",
+  "enunciado": "¿Qué volumen se carga para administrar 25 mg de una solución al 2 %?",
+  "opciones": {
+   "a": "12,5 ml.",
+   "b": "2,5 ml.",
+   "c": "0,5 ml.",
+   "d": "1,25 ml."
+  },
+  "correcta": "d",
+  "cita": "Cálculo de porcentajes",
+  "explicacion": "Al 2 % hay 20 mg por ml. 25 / 20 = 1,25.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-N005",
+  "enunciado": "Para lavar un catéter central, la jeringa debe ser de 10 ml o más porque:",
+  "opciones": {
+   "a": "Impide la flebitis.",
+   "b": "Así entra más aire.",
+   "c": "Genera menos presión y evita romper el catéter.",
+   "d": "Es más barata."
+  },
+  "correcta": "c",
+  "cita": "Cuidados del catéter",
+  "explicacion": "Las jeringas pequeñas generan una presión mayor.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-N006",
+  "enunciado": "¿En qué paciente NO se debe poner una inyección intramuscular?",
+  "opciones": {
+   "a": "Paciente con hipertensión controlada.",
+   "b": "Paciente con fiebre.",
+   "c": "Paciente anticoagulado con INR de 4.",
+   "d": "Paciente en ayunas."
+  },
+  "correcta": "c",
+  "cita": "Vía intramuscular",
+  "explicacion": "Puede producirse un hematoma grave.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-N007",
+  "enunciado": "Un paciente con sonda nasogástrica tiene pautado un comprimido de liberación prolongada. La enfermera debe:",
+  "opciones": {
+   "a": "Consultar para cambiarlo por otra forma farmacéutica.",
+   "b": "Partirlo por la mitad.",
+   "c": "Disolverlo en zumo.",
+   "d": "Triturarlo y pasarlo con agua."
+  },
+  "correcta": "a",
+  "cita": "Vía oral y por sonda",
+  "explicacion": "Al triturarlo se libera toda la dosis de golpe.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-N008",
+  "enunciado": "El calibre más apropiado para reanimar un shock hemorrágico es:",
+  "opciones": {
+   "a": "14-16 G.",
+   "b": "20 G.",
+   "c": "24 G.",
+   "d": "22 G."
+  },
+  "correcta": "a",
+  "cita": "Vía venosa periférica",
+  "explicacion": "A menor número, mayor grosor y más flujo.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-N009",
+  "enunciado": "¿Cuántos gramos de glucosa hay en 500 ml de suero glucosado al 10 %?",
+  "opciones": {
+   "a": "10.",
+   "b": "100.",
+   "c": "5.",
+   "d": "50."
+  },
+  "correcta": "d",
+  "cita": "Cálculo de porcentajes",
+  "explicacion": "Al 10 % hay 10 g en 100 ml.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-N010",
+  "enunciado": "Tras poner un corticoide inhalado, se aconseja enjuagarse la boca para evitar:",
+  "opciones": {
+   "a": "La candidiasis oral.",
+   "b": "La xerostomía.",
+   "c": "La caries.",
+   "d": "El broncoespasmo."
+  },
+  "correcta": "a",
+  "cita": "Vía inhalada",
+  "explicacion": "El fármaco depositado favorece el crecimiento de hongos y la ronquera.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ }
+]

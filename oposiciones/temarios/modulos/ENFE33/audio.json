@@ -1,0 +1,79 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Sondas, bombas y bolsas",
+   "temas": {
+    "sacyl-enf": [
+     133
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Acaba de poner una sonda nasogástrica. ¿Cómo sabe que está en el estómago?"
+    },
+    {
+     "p": "B",
+     "t": "Meto aire y escucho."
+    },
+    {
+     "p": "A",
+     "t": "No es fiable. Radiografía, y para el día a día, el pH y la marca."
+    },
+    {
+     "p": "B",
+     "t": "¿Y a qué altura pongo el cabecero?"
+    },
+    {
+     "p": "A",
+     "t": "Entre treinta y cuarenta y cinco grados. Evita la complicación más grave: la aspiración."
+    },
+    {
+     "p": "B",
+     "t": "Lleva dos días con diarrea."
+    },
+    {
+     "p": "A",
+     "t": "Es la más frecuente en la enteral. Baje el ritmo, mire si toma jarabes con sorbitol o antibióticos."
+    },
+    {
+     "p": "B",
+     "t": "En la cama de al lado hay una parenteral. Necesito una analítica. ¿La saco por esa luz?"
+    },
+    {
+     "p": "A",
+     "t": "Jamás. Luz exclusiva."
+    },
+    {
+     "p": "B",
+     "t": "Se ha acabado la bolsa y farmacia tarda una hora."
+    },
+    {
+     "p": "A",
+     "t": "Glucosado al diez por ciento. Si se corta de golpe, puede hacer hipoglucemia."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué sonda sirve para lavar el estómago?"
+    },
+    {
+     "p": "A",
+     "t": "La de Faucher. No es para alimentar."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas para llevarme."
+    },
+    {
+     "p": "A",
+     "t": "Radiografía para confirmar. Diarrea, enteral. Y la parenteral, sola en su luz."
+    }
+   ]
+  }
+ ]
+}

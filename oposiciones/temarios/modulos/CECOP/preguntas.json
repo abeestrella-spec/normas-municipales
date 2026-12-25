@@ -1,0 +1,218 @@
+[
+ {
+  "id": "CECOP-N001",
+  "oficial": false,
+  "enunciado": "Según el Documento de Organización del Centro de Coordinación de Bomberos, ¿a quién corresponde proceder al cierre de los Partes de Prestación de Servicio?",
+  "opciones": {
+   "a": "A la Jefatura de Sala.",
+   "b": "Al Operador de Comunicaciones.",
+   "c": "A la Coordinación de guardia (J2).",
+   "d": "Al mando interviniente."
+  },
+  "correcta": "c",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.1.m",
+  "explicacion": "J2 los cierra tras la cumplimentación por los mandos. El operador comprueba y requiere, y la Jefatura de Sala supervisa ese requerimiento.",
+  "temas": {
+   "cam-operador": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "CECOP-N002",
+  "oficial": false,
+  "enunciado": "Según el Documento de Organización del CECOP, ¿qué posición elabora el boletín diario de previsión de riesgos por incendios forestales?",
+  "opciones": {
+   "a": "El Técnico Forestal de Sala.",
+   "b": "El Operador de Comunicaciones.",
+   "c": "La Jefatura de Sala.",
+   "d": "La Coordinación de guardia (J2)."
+  },
+  "correcta": "a",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.4.f",
+  "explicacion": "Es función expresa del Técnico Forestal de Sala.",
+  "temas": {
+   "cam-operador": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "CECOP-N003",
+  "oficial": false,
+  "enunciado": "Si la Jefatura de Sala detecta que un fichero de gestión de emergencias no está actualizado, debe:",
+  "opciones": {
+   "a": "Corregirlo siempre por iniciativa propia, sin informar a nadie.",
+   "b": "Informar a JCECOP, quien podrá delegarle los cambios.",
+   "c": "Informar a J1.",
+   "d": "Ordenar su corrección al Técnico Forestal de Sala."
+  },
+  "correcta": "b",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.2.i",
+  "explicacion": "El documento remite a JCECOP, no a J1 ni a J2.",
+  "temas": {
+   "cam-operador": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "CECOP-N004",
+  "oficial": false,
+  "enunciado": "La activación de los recursos humanos en situación de alerta, o libres de servicio:",
+  "opciones": {
+   "a": "La decide el operador según la carga de trabajo.",
+   "b": "La ordena la Jefatura de Sala sin otra autorización.",
+   "c": "La propone la Jefatura de Sala a JCECOP.",
+   "d": "La propone J2 a la Jefatura de Guardia, si procede."
+  },
+  "correcta": "d",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.1.f",
+  "explicacion": "J2 propone a J1 y, en su caso, ordena a la Jefatura de Sala que coordine el llamamiento.",
+  "temas": {
+   "cam-operador": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "CECOP-N005",
+  "oficial": false,
+  "enunciado": "¿Cuál de las siguientes funciones corresponde al Operador de Comunicaciones según el Documento de Organización del CECOP?",
+  "opciones": {
+   "a": "Planificar los ajustes para la mejor cobertura del territorio.",
+   "b": "Asignar los puestos y descansos del personal de sala.",
+   "c": "Atender, catalogar y distribuir las llamadas recibidas.",
+   "d": "Elaborar el parte de relevo de Jefatura de guardia."
+  },
+  "correcta": "c",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.3.h",
+  "explicacion": "Planificar y elaborar el parte de relevo son de J2. Asignar puestos y descansos es de la Jefatura de Sala.",
+  "temas": {
+   "cam-operador": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "CECOP-N006",
+  "oficial": false,
+  "enunciado": "¿Qué recursos dependen del Centro de Coordinación de Bomberos según su documento de organización?",
+  "opciones": {
+   "a": "Los recursos móviles de apoyo al seguimiento, coordinación, dirección, control y mando de emergencias.",
+   "b": "Todos los vehículos de los parques de bomberos, sea cual sea la emergencia, y el personal que forma su dotación.",
+   "c": "Los medios aéreos de la Comunidad de Madrid.",
+   "d": "Los recursos sanitarios movilizados a la emergencia."
+  },
+  "correcta": "a",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 2",
+  "explicacion": "Son los que llevan las funciones del centro al lugar de la emergencia.",
+  "temas": {
+   "cam-operador": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "CECOP-N007",
+  "oficial": false,
+  "enunciado": "Los anexos del Documento de Organización del CECOP:",
+  "opciones": {
+   "a": "Tienen carácter meramente informativo y no forman parte del documento.",
+   "b": "Se unen al cuerpo principal como parte integral a medida que se aprueban.",
+   "c": "Sustituyen al cuerpo principal.",
+   "d": "Se aprueban una vez al año."
+  },
+  "correcta": "b",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 1",
+  "explicacion": "El documento no fija una periodicidad anual.",
+  "temas": {
+   "cam-operador": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "CECOP-N008",
+  "oficial": false,
+  "enunciado": "¿Quién ordena la activación de los recursos de apoyo al Centro de Coordinación en las emergencias que lo requieran?",
+  "opciones": {
+   "a": "El Operador de Comunicaciones.",
+   "b": "El Técnico Forestal de Sala.",
+   "c": "El jefe de intervención.",
+   "d": "La Coordinación de guardia (J2)."
+  },
+  "correcta": "d",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.1.g y 3.2.q",
+  "explicacion": "La Jefatura de Sala procede a la activación cuando lo ordena J2.",
+  "temas": {
+   "cam-operador": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "CECOP-N009",
+  "oficial": false,
+  "enunciado": "Con carácter general, la Sala de Operaciones de CECOP se ubica en:",
+  "opciones": {
+   "a": "Las Rozas, en la sede de la Dirección General de Emergencias.",
+   "b": "Alcobendas.",
+   "c": "Pozuelo de Alarcón, en el edificio de emergencias 112.",
+   "d": "Coslada."
+  },
+  "correcta": "c",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 2",
+  "explicacion": "Las Rozas acoge tareas descentralizadas.",
+  "temas": {
+   "cam-operador": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "CECOP-N010",
+  "oficial": false,
+  "enunciado": "En un incendio de vegetación, el Técnico Forestal de Sala:",
+  "opciones": {
+   "a": "Podrá cursar la solicitud de recursos ajenos al Cuerpo de Bomberos, de acuerdo con convenios, protocolos, planes o instrucciones.",
+   "b": "No puede solicitar en ningún caso recursos ajenos.",
+   "c": "Asume el mando del Centro de Coordinación.",
+   "d": "Solo puede corregir la tipificación del incendio y proponer recursos ajenos si antes lo autoriza J1 y lo confirma la Jefatura de Sala."
+  },
+  "correcta": "a",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.4.m",
+  "explicacion": "Es una facultad específica para los incendios de vegetación.",
+  "temas": {
+   "cam-operador": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "CECOP-N011",
+  "oficial": false,
+  "enunciado": "Señale la función que NO corresponde a la Coordinación de guardia (J2):",
+  "opciones": {
+   "a": "Asumir el mando del Centro de Coordinación.",
+   "b": "Organizar los descansos y relevos del personal de sala.",
+   "c": "Realizar el análisis permanente de la situación general del riesgo.",
+   "d": "Informar a J1 de las intervenciones de especial interés."
+  },
+  "correcta": "b",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.1 y 3.2.b",
+  "explicacion": "Los descansos y relevos los organiza la Jefatura de Sala.",
+  "temas": {
+   "cam-operador": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "CECOP-N012",
+  "oficial": false,
+  "enunciado": "Tras revisar los recursos de apoyo al Centro de Coordinación, el Operador de Comunicaciones comunica el resultado a:",
+  "opciones": {
+   "a": "J1.",
+   "b": "J2.",
+   "c": "JCECOP.",
+   "d": "La Jefatura de Sala."
+  },
+  "correcta": "d",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.3.d",
+  "explicacion": "El apartado 3.3.d señala a la Jefatura de Sala.",
+  "temas": {
+   "cam-operador": 8
+  },
+  "probable": true
+ }
+]

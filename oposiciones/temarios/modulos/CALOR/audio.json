@@ -1,0 +1,76 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "La viga que crece",
+   "temas": {
+    "ayto-salamanca-bombero": [
+     18,
+     19
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, ¿es lo mismo calor que temperatura?"
+    },
+    {
+     "p": "B",
+     "t": "No. El calor es energía. La temperatura es el nivel."
+    },
+    {
+     "p": "A",
+     "t": "El agua hierve a cien grados y sigue el fuego. ¿Sube más?"
+    },
+    {
+     "p": "B",
+     "t": "No. Gasta el calor en hacer vapor. Es el calor latente."
+    },
+    {
+     "p": "A",
+     "t": "Cayó en 2025. ¿Y por qué pulverizas el agua?"
+    },
+    {
+     "p": "B",
+     "t": "Porque se hace vapor antes y enfría mucho más."
+    },
+    {
+     "p": "A",
+     "t": "Una viga de acero se calienta. ¿Qué hace?"
+    },
+    {
+     "p": "B",
+     "t": "Se dilata y empuja el muro."
+    },
+    {
+     "p": "A",
+     "t": "¿Cómo llega el humo a la planta de arriba?"
+    },
+    {
+     "p": "B",
+     "t": "Por convección. Es un fluido que se mueve."
+    },
+    {
+     "p": "A",
+     "t": "¿Deflagración o detonación, cuál es más rápida?"
+    },
+    {
+     "p": "B",
+     "t": "La detonación. Supera al sonido."
+    },
+    {
+     "p": "A",
+     "t": "¿Cuándo hablamos de gran incendio forestal?"
+    },
+    {
+     "p": "B",
+     "t": "Cuando pasa de quinientas hectáreas."
+    }
+   ]
+  }
+ ]
+}

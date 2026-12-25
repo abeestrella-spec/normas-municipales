@@ -1,0 +1,230 @@
+[
+ {
+  "id": "ASCEN-N001",
+  "oficial": false,
+  "enunciado": "El contrapeso de un ascensor equivale al peso de la cabina más:",
+  "opciones": {
+   "a": "Toda la carga",
+   "b": "La mitad de la carga",
+   "c": "Un tercio de la carga",
+   "d": "El peso de los cables"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 31",
+  "explicacion": "Por eso la cabina casi vacía tiende a subir.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": true
+ },
+ {
+  "id": "ASCEN-N002",
+  "oficial": false,
+  "enunciado": "El ascensor que se mueve mediante un pistón con aceite es el:",
+  "opciones": {
+   "a": "Hidráulico",
+   "b": "Gearless",
+   "c": "Eléctrico con reductor",
+   "d": "De tambor"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 31",
+  "explicacion": "No lleva contrapeso.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": true
+ },
+ {
+  "id": "ASCEN-N003",
+  "oficial": false,
+  "enunciado": "En un ascensor con relación 2:1, si el pistón sube 3 metros, la cabina sube:",
+  "opciones": {
+   "a": "1,5 metros",
+   "b": "3 metros",
+   "c": "9 metros",
+   "d": "6 metros"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 31",
+  "explicacion": "La cabina recorre el doble.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": true
+ },
+ {
+  "id": "ASCEN-N004",
+  "oficial": false,
+  "enunciado": "Si se abre un contacto de la serie de seguridades, el ascensor:",
+  "opciones": {
+   "a": "Baja a la planta principal",
+   "b": "Avisa y continúa el viaje",
+   "c": "Se detiene",
+   "d": "Abre las puertas"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 31",
+  "explicacion": "Los contactos deben estar cerrados.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": true
+ },
+ {
+  "id": "ASCEN-N005",
+  "oficial": false,
+  "enunciado": "El dispositivo que frena la cabina contra las guías por exceso de velocidad es:",
+  "opciones": {
+   "a": "El amortiguador",
+   "b": "El paracaídas",
+   "c": "El pesacargas",
+   "d": "El enclavamiento"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 31",
+  "explicacion": "Lo activa el limitador.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": true
+ },
+ {
+  "id": "ASCEN-N006",
+  "oficial": false,
+  "enunciado": "Con un hueco de 600 mm, la barandilla del techo de cabina medirá:",
+  "opciones": {
+   "a": "500 mm",
+   "b": "700 mm",
+   "c": "900 mm",
+   "d": "1.100 mm"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 31",
+  "explicacion": "700 mm vale hasta 500 mm de hueco.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": true
+ },
+ {
+  "id": "ASCEN-N007",
+  "oficial": false,
+  "enunciado": "La llave de desbloqueo de puertas se busca en primer lugar en:",
+  "opciones": {
+   "a": "El cajetín de socorro",
+   "b": "El foso",
+   "c": "El techo de la cabina",
+   "d": "El dintel de la puerta más baja del edificio"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 31",
+  "explicacion": "Si no está, se miran los dinteles.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": true
+ },
+ {
+  "id": "ASCEN-N008",
+  "oficial": false,
+  "enunciado": "Ante una persona atrapada en una escalera mecánica hay que:",
+  "opciones": {
+   "a": "Invertir la marcha",
+   "b": "Pulsar el stop y tirar de la persona atrapada",
+   "c": "Cortar la corriente y desmontar",
+   "d": "Mover los peldaños a mano"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 31",
+  "explicacion": "La escalera no se mueve nunca, ni al revés.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": true
+ },
+ {
+  "id": "ASCEN-N009",
+  "oficial": false,
+  "enunciado": "La puerta con mayor resistencia es la:",
+  "opciones": {
+   "a": "Blindada",
+   "b": "Sencilla de seguridad",
+   "c": "Metálica",
+   "d": "Acorazada"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 31",
+  "explicacion": "Se usa en museos y para objetos de gran valor.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": true
+ },
+ {
+  "id": "ASCEN-N010",
+  "oficial": false,
+  "enunciado": "Una cerradura montada por dentro, encima de la puerta, es de:",
+  "opciones": {
+   "a": "Sobreponer",
+   "b": "Embutir",
+   "c": "Gorjas",
+   "d": "Cilindro europeo"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 31",
+  "explicacion": "La de embutir va dentro del canto.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": true
+ },
+ {
+  "id": "ASCEN-N011",
+  "oficial": false,
+  "enunciado": "La ventana que gira sobre un eje vertical central es la:",
+  "opciones": {
+   "a": "Basculante",
+   "b": "Pivotante",
+   "c": "Batiente",
+   "d": "Corredera"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 31",
+  "explicacion": "La basculante gira sobre un eje horizontal.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": true
+ },
+ {
+  "id": "ASCEN-N012",
+  "oficial": false,
+  "enunciado": "El vidrio que lleva una capa de PVB es el:",
+  "opciones": {
+   "a": "Templado",
+   "b": "Termoendurecido",
+   "c": "Laminado",
+   "d": "De cámara"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 31",
+  "explicacion": "El PVB mantiene unidos los trozos.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": true
+ }
+]

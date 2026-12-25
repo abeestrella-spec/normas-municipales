@@ -1,0 +1,202 @@
+[
+ {
+  "id": "GINFO-001",
+  "pregunta": "¿Qué posiciones de sala quedan fuera del procedimiento?",
+  "respuesta": "CECOP, Operadores, ITF y TEII. Se regulan en su propio manual.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 2",
+  "seccion": "1. Qué regula y qué deja fuera",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GINFO-002",
+  "pregunta": "¿Dónde están los cuadrantes horarios?",
+  "respuesta": "En el Manual INFOMA.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 2",
+  "seccion": "1. Qué regula y qué deja fuera",
+  "nivel": "basico"
+ },
+ {
+  "id": "GINFO-003",
+  "pregunta": "¿Qué código tienen el PIF y el PIR?",
+  "respuesta": "PIF: XY.25. PIR: XY.15.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.4 y 6.5",
+  "seccion": "1. Qué regula y qué deja fuera",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-004",
+  "pregunta": "¿Cuántos componentes debe tener un PIR?",
+  "respuesta": "5: uno JE o JD, y al menos 1 BC.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.2",
+  "seccion": "1. Qué regula y qué deja fuera",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-005",
+  "pregunta": "¿Quién selecciona las isócronas de la guardia?",
+  "respuesta": "J2, tras el relevo de Jefatura.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.2",
+  "seccion": "2. J2 en la campaña",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-006",
+  "pregunta": "¿Qué es el PRMF y quién lo entrega a J2?",
+  "respuesta": "El Parte Resumen de Medios Forestales. Lo entrega el ITF de Sala.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.2",
+  "seccion": "2. J2 en la campaña",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-007",
+  "pregunta": "Las tres horas para completar los PIF",
+  "respuesta": "10:15 aviso al Servicio Operativo, 12:00 resultado y 14:00 personal en el parque.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.2",
+  "seccion": "2. J2 en la campaña",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-008",
+  "pregunta": "Falta personal en un PIF. ¿Qué orden se sigue?",
+  "respuesta": "Parque base, otro parque, salir con 4 y, por último, no conformarlo.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.2",
+  "seccion": "2. J2 en la campaña",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-009",
+  "pregunta": "¿Qué parque suma más funcionarios en la tabla 2025?",
+  "respuesta": "P23, con 18.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, tabla de dotaciones",
+  "seccion": "3. La tabla de dotaciones 2025",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-010",
+  "pregunta": "¿Qué parques no tienen PIF ni PIR en 2025?",
+  "respuesta": "P30, P36 y P39.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, tabla de dotaciones",
+  "seccion": "3. La tabla de dotaciones 2025",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-011",
+  "pregunta": "¿Dónde y a qué hora empieza F1?",
+  "respuesta": "En CECOP, a las 8:00.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.3",
+  "seccion": "4. Técnicos forestales",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-012",
+  "pregunta": "¿Quién propone la configuración ordinaria o Sur?",
+  "respuesta": "F1, a la Jefatura de guardia.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.3",
+  "seccion": "4. Técnicos forestales",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-013",
+  "pregunta": "¿Quién sustituye a F1 en sus tareas de información y propuesta?",
+  "respuesta": "ITF Sala.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.3",
+  "seccion": "4. Técnicos forestales",
+  "nivel": "basico"
+ },
+ {
+  "id": "GINFO-014",
+  "pregunta": "¿Quién no puede ser responsable del PIF?",
+  "respuesta": "El \"sólo conductor\" y el BB o BC con menos de 24 meses.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.4",
+  "seccion": "5. El PIF",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GINFO-015",
+  "pregunta": "¿Qué funciones no hace el responsable del PIF?",
+  "respuesta": "Conducir el recurso y punta de lanza.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.4.20",
+  "seccion": "5. El PIF",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-016",
+  "pregunta": "¿Cuándo sale el PIF al punto?",
+  "respuesta": "No más de 30 minutos después de la entrada del personal laboral.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.4.21",
+  "seccion": "5. El PIF",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-017",
+  "pregunta": "¿Cuánto puede alejarse el PIF de su punto?",
+  "respuesta": "150 metros, con contacto visual y emisora.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.4.38",
+  "seccion": "5. El PIF",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-018",
+  "pregunta": "Velocidad máxima en pistas forestales",
+  "respuesta": "20 km/h, salvo intervención en circunstancias seguras.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.4.32",
+  "seccion": "5. El PIF",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-019",
+  "pregunta": "Dos BFP con menos de 8 personas entre ambas",
+  "respuesta": "Actúan como unidad de extinción indisoluble, salvo que una haga de G3.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.4.16",
+  "seccion": "5. El PIF",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-020",
+  "pregunta": "¿Hasta qué hora puede salir el PIR a su punto?",
+  "respuesta": "Nunca más tarde de las 10:00.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.5.13",
+  "seccion": "6. El PIR",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-021",
+  "pregunta": "¿Puede el PIR ir a hostelería?",
+  "respuesta": "Sí, para almorzar, comer o cenar, con aviso previo a CECOP.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.5.18",
+  "seccion": "6. El PIR",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GINFO-022",
+  "pregunta": "Horario de un retén",
+  "respuesta": "De 11:00 a 21:40.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.6",
+  "seccion": "7. Retenes, UFM y maquinaria",
+  "nivel": "basico"
+ },
+ {
+  "id": "GINFO-023",
+  "pregunta": "Condiciones para la ruta del capataz de maquinaria",
+  "respuesta": "Sin trabajos preventivos, índice 3 o inferior, primera hora y hasta 60 minutos de la base.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.8",
+  "seccion": "7. Retenes, UFM y maquinaria",
+  "nivel": "trampa"
+ },
+ {
+  "id": "GINFO-024",
+  "pregunta": "¿Quién autoriza pernoctar en la base a la tripulación aérea?",
+  "respuesta": "El Jefe de guardia, J1.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.10",
+  "seccion": "8. Medios aéreos y brigadas",
+  "nivel": "clave"
+ },
+ {
+  "id": "GINFO-025",
+  "pregunta": "¿Está operativa la brigada helitransportada el primer día de su turno?",
+  "respuesta": "Por tierra sí. Por aire no, hasta completar entrenamientos y briefings.",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.10",
+  "seccion": "8. Medios aéreos y brigadas",
+  "nivel": "trampa"
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "id": "COMEM-001",
+  "pregunta": "¿Quién puede autorizar canales distintos de los del PT.0151?",
+  "respuesta": "La jefatura del CBCM y la Jefatura de Sala de CECOP, de forma justificada.",
+  "cita": "Tema 16, PT.0151, ap. 2",
+  "seccion": "1. Objeto y a quién obliga",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-002",
+  "pregunta": "¿Cuándo se usa el teléfono con CECOP?",
+  "respuesta": "Si es imposible la radio, si la información no interesa al resto y ocuparía mucho la red, si es sensible o si lo manda otra norma.",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "seccion": "2. Radio primero, teléfono como excepción",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-003",
+  "pregunta": "¿Por qué canales se activan los recursos?",
+  "respuesta": "Por los Operativos de zona: 2, 3 y 4.",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "seccion": "3. Los canales",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-004",
+  "pregunta": "¿Con cuántos recursos se pasa al canal de Coordinación?",
+  "respuesta": "Con más de 6 recursos activados (G1 + G2 + G3 + UMJ).",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "seccion": "3. Los canales",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-005",
+  "pregunta": "¿Para qué sirve COORDINACIÓN 1?",
+  "respuesta": "Como segundo canal de coordinación en la misma zona.",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "seccion": "3. Los canales",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-006",
+  "pregunta": "¿Cuántos canales de sector hay por zona?",
+  "respuesta": "Tres. Si faltan, se usan los de la zona 1.",
+  "cita": "Tema 16, PT.0151, ap. 5.3",
+  "seccion": "3. Los canales",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-007",
+  "pregunta": "¿Quién es el único interlocutor con CECOP?",
+  "respuesta": "El Jefe de intervención o la persona en quien delegue.",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "seccion": "4. Quién habla con quién",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-008",
+  "pregunta": "¿Qué comunicación queda fuera de la interlocución única?",
+  "respuesta": "Las claves de estado de cada recurso.",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "seccion": "4. Quién habla con quién",
+  "nivel": "trampa"
+ },
+ {
+  "id": "COMEM-009",
+  "pregunta": "Una dotación en camino, ¿a quién pide información si ya hay recursos en el lugar?",
+  "respuesta": "Al Jefe de intervención.",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "seccion": "4. Quién habla con quién",
+  "nivel": "trampa"
+ },
+ {
+  "id": "COMEM-010",
+  "pregunta": "¿Cuántas emisoras portátiles lleva un Alfa o un JX?",
+  "respuesta": "Dos. El JX lleva además un equipo de Banda Aérea.",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "seccion": "4. Quién habla con quién",
+  "nivel": "basico"
+ },
+ {
+  "id": "COMEM-011",
+  "pregunta": "Canal con CECOP en intervención elemental y básica",
+  "respuesta": "OPERATIVO-X.",
+  "cita": "Tema 16, PT.0151, ap. 5.1 y 5.2",
+  "seccion": "5. Las cuatro estructuras de intervención",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-012",
+  "pregunta": "Canal con CECOP en intervención intermedia",
+  "respuesta": "COORDINACIÓN-X.",
+  "cita": "Tema 16, PT.0151, ap. 5.3, esquema",
+  "seccion": "5. Las cuatro estructuras de intervención",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-013",
+  "pregunta": "Canal con CECOP cuando hay PC/PCL",
+  "respuesta": "OPERATIVO de la zona, a través del Puesto de Mando.",
+  "cita": "Tema 16, PT.0151, ap. 5.4",
+  "seccion": "5. Las cuatro estructuras de intervención",
+  "nivel": "trampa"
+ },
+ {
+  "id": "COMEM-014",
+  "pregunta": "¿Por qué cada sector usa un DIRECTO diferente?",
+  "respuesta": "Para evitar interferencias entre sectores, por seguridad.",
+  "cita": "Tema 16, PT.0151, ap. 5.3",
+  "seccion": "5. Las cuatro estructuras de intervención",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-015",
+  "pregunta": "¿A partir de cuántos helicópteros se usa Banda Aérea?",
+  "respuesta": "Cuando hay más de 2 en el mismo incendio.",
+  "cita": "Tema 16, PT.0151, ap. 6",
+  "seccion": "6. Medios aéreos",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-016",
+  "pregunta": "¿Por qué canal hablan JOA y CMA?",
+  "respuesta": "AÉREO 1.",
+  "cita": "Tema 16, PT.0151, ap. 5.4",
+  "seccion": "6. Medios aéreos",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-017",
+  "pregunta": "Frecuencias de Banda Aérea en Madrid",
+  "respuesta": "Trabajo 122.475. Reserva 129.825.",
+  "cita": "Tema 16, PT.0151, ap. 6",
+  "seccion": "6. Medios aéreos",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-018",
+  "pregunta": "¿Quién comunica la C3 y la C5 de medios aéreos de otras administraciones?",
+  "respuesta": "El JOA o el CMA, por el canal de gestión.",
+  "cita": "Tema 16, PT.0151, ap. 6",
+  "seccion": "6. Medios aéreos",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-019",
+  "pregunta": "¿Qué requisitos tiene el enlace de otra administración?",
+  "respuesta": "Estar identificado, presente en el Puesto de Mando y con capacidad de mando sobre sus medios.",
+  "cita": "Tema 16, PT.0151, ap. 7",
+  "seccion": "7. Otras administraciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-020",
+  "pregunta": "¿Por qué canal se lanza un SOS?",
+  "respuesta": "Por el canal de gestión de la intervención.",
+  "cita": "Tema 16, PT.0151, ap. 8",
+  "seccion": "8. SOS y buenas prácticas",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-021",
+  "pregunta": "¿Quién responde a un mensaje de EMERGENCIA?",
+  "respuesta": "El inmediato superior; en su defecto, el Jefe de intervención; en su defecto, CECOP o PC-PCL.",
+  "cita": "Tema 16, PT.0151, ap. 8",
+  "seccion": "8. SOS y buenas prácticas",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMEM-022",
+  "pregunta": "¿Cuánto se espera tras pulsar el PTT?",
+  "respuesta": "2 segundos.",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "seccion": "8. SOS y buenas prácticas",
+  "nivel": "basico"
+ }
+]

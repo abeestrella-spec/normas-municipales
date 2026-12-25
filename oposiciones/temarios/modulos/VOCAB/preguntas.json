@@ -1,0 +1,218 @@
+[
+ {
+  "id": "VOCAB-N001",
+  "oficial": false,
+  "enunciado": "La transición rápida a un estado en el que arden todas las superficies combustibles de un recinto se llama:",
+  "opciones": {
+   "a": "Contracorriente o backdraft.",
+   "b": "Combustión latente.",
+   "c": "Combustión súbita generalizada.",
+   "d": "Deflagración de gases."
+  },
+  "correcta": "c",
+  "cita": "UNE-EN ISO 13943",
+  "explicacion": "La contracorriente depende de la entrada repentina de aire.",
+  "temas": {
+   "ayto-salamanca-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "VOCAB-N002",
+  "oficial": false,
+  "enunciado": "La temperatura mínima a la que un material se enciende con una llama pequeña y sigue ardiendo es el punto de:",
+  "opciones": {
+   "a": "Combustión.",
+   "b": "Inflamación.",
+   "c": "Autoignición.",
+   "d": "Ebullición."
+  },
+  "correcta": "a",
+  "cita": "UNE-EN ISO 13943",
+  "explicacion": "En el de inflamación hay solo un destello. En la autoignición no hace falta llama.",
+  "temas": {
+   "ayto-salamanca-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "VOCAB-N003",
+  "oficial": false,
+  "enunciado": "La descomposición química de un material por la acción del calor se llama:",
+  "opciones": {
+   "a": "Oxidación.",
+   "b": "Ignición.",
+   "c": "Convección.",
+   "d": "Pirólisis."
+  },
+  "correcta": "d",
+  "cita": "UNE-EN ISO 13943",
+  "explicacion": "Los gases de la pirólisis son los que arden después con llama.",
+  "temas": {
+   "ayto-salamanca-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "VOCAB-N004",
+  "oficial": false,
+  "enunciado": "Una onda de combustión que avanza a velocidad inferior a la del sonido es una:",
+  "opciones": {
+   "a": "Detonación.",
+   "b": "Deflagración.",
+   "c": "Contracorriente.",
+   "d": "Implosión."
+  },
+  "correcta": "b",
+  "cita": "UNE-EN ISO 13943",
+  "explicacion": "La detonación supera la velocidad del sonido.",
+  "temas": {
+   "ayto-salamanca-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "VOCAB-N005",
+  "oficial": false,
+  "enunciado": "El residuo mineral que queda tras una combustión completa es:",
+  "opciones": {
+   "a": "Residuo carbonoso.",
+   "b": "Ceniza.",
+   "c": "Escoria.",
+   "d": "Hollín."
+  },
+  "correcta": "b",
+  "cita": "UNE-EN ISO 13943",
+  "explicacion": "El residuo carbonoso aparece cuando la combustión es incompleta.",
+  "temas": {
+   "ayto-salamanca-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "VOCAB-N006",
+  "oficial": false,
+  "enunciado": "La parte visible del efluente de un incendio se llama:",
+  "opciones": {
+   "a": "Llama.",
+   "b": "Aerosol.",
+   "c": "Ceniza.",
+   "d": "Humo."
+  },
+  "correcta": "d",
+  "cita": "UNE-EN ISO 13943",
+  "explicacion": "El efluente incluye también los gases que no se ven.",
+  "temas": {
+   "ayto-salamanca-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "VOCAB-N007",
+  "oficial": false,
+  "enunciado": "La combustión lenta de un material, sin llama ni luz visible, se denomina:",
+  "opciones": {
+   "a": "Combustión latente.",
+   "b": "Combustión completa.",
+   "c": "Combustión con llama.",
+   "d": "Combustión espontánea."
+  },
+  "correcta": "a",
+  "cita": "UNE-EN ISO 13943",
+  "explicacion": "Es la del colchón que humea durante horas.",
+  "temas": {
+   "ayto-salamanca-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "VOCAB-N008",
+  "oficial": false,
+  "enunciado": "La cantidad de calor que puede dar cada unidad de masa de un material al arder es su:",
+  "opciones": {
+   "a": "Carga de fuego.",
+   "b": "Densidad de carga de fuego.",
+   "c": "Poder calorífico.",
+   "d": "Velocidad de liberación de calor."
+  },
+  "correcta": "c",
+  "cita": "UNE-EN ISO 13943",
+  "explicacion": "La carga de fuego es el calor de todo lo que hay en un volumen, no de un kilo.",
+  "temas": {
+   "ayto-salamanca-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "VOCAB-N009",
+  "oficial": false,
+  "enunciado": "La ignición que se produce por calentamiento, sin que una llama encienda el material, se llama:",
+  "opciones": {
+   "a": "Autoignición.",
+   "b": "Ignición pilotada.",
+   "c": "Pirólisis.",
+   "d": "Incandescencia."
+  },
+  "correcta": "a",
+  "cita": "UNE-EN ISO 13943",
+  "explicacion": "En la pilotada sí interviene una llama o una chispa.",
+  "temas": {
+   "ayto-salamanca-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "VOCAB-N010",
+  "oficial": false,
+  "enunciado": "En la clasificación REI, la letra E indica:",
+  "opciones": {
+   "a": "Capacidad de soportar carga.",
+   "b": "Aislamiento frente al calor.",
+   "c": "Estanquidad frente al agua.",
+   "d": "Integridad ante llamas y gases."
+  },
+  "correcta": "d",
+  "cita": "Clasificación europea de resistencia al fuego",
+  "explicacion": "R es la capacidad portante e I, el aislamiento.",
+  "temas": {
+   "ayto-salamanca-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "VOCAB-N011",
+  "oficial": false,
+  "enunciado": "Se abre la puerta de una sala cerrada, con poco oxígeno y muchos gases calientes sin quemar. Una llama violenta sale hacia fuera. Es una:",
+  "opciones": {
+   "a": "Detonación.",
+   "b": "Combustión latente.",
+   "c": "Contracorriente.",
+   "d": "Bola de fuego por derrame."
+  },
+  "correcta": "c",
+  "cita": "UNE-EN ISO 13943",
+  "explicacion": "La clave es la entrada repentina de aire en un sitio sin oxígeno.",
+  "temas": {
+   "ayto-salamanca-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "VOCAB-N012",
+  "oficial": false,
+  "enunciado": "La energía térmica que se libera por unidad de tiempo durante un incendio es:",
+  "opciones": {
+   "a": "La carga de fuego crítica.",
+   "b": "La velocidad de liberación de calor.",
+   "c": "La densidad de carga de fuego.",
+   "d": "El poder calorífico superior."
+  },
+  "correcta": "b",
+  "cita": "UNE-EN ISO 13943",
+  "explicacion": "Es la potencia del incendio, y se mide en kilovatios o megavatios.",
+  "temas": {
+   "ayto-salamanca-bombero": 17
+  },
+  "probable": true
+ }
+]

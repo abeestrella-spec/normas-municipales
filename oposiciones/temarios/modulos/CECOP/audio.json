@@ -1,0 +1,183 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "CECOP: quién hace qué en la guardia",
+   "temas": {
+    "cam-operador": [
+     8
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hoy vamos con el tema ocho, la organización de CECOP. Es una lista larga de funciones, y si la memorizas suelta te vas a hacer un lío."
+    },
+    {
+     "p": "B",
+     "t": "Ya me pasa. Leo \"supervisar\", \"coordinar\", \"comunicar\", y al final todos parecen hacer lo mismo."
+    },
+    {
+     "p": "A",
+     "t": "Por eso lo vamos a estudiar por verbos. Pero antes, el objeto. ¿Qué regula el documento?"
+    },
+    {
+     "p": "B",
+     "t": "La misión, las funciones y la organización de la sala."
+    },
+    {
+     "p": "A",
+     "t": "Durante la guardia. Esas dos palabras importan, porque la organización administrativa queda expresamente fuera. En el último examen de Operador lo preguntaron."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los anexos?"
+    },
+    {
+     "p": "A",
+     "t": "Son parte integral del documento, según se van aprobando. No esperan a ninguna revisión anual. El tema nueve, por ejemplo, es el anexo uno."
+    },
+    {
+     "p": "B",
+     "t": "La sala está en Pozuelo, ¿verdad?"
+    },
+    {
+     "p": "A",
+     "t": "En el edificio del ciento doce, en Pozuelo de Alarcón. Pero cuidado con \"exclusivamente\". CECOP también trabaja desde Las Rozas, desde los vehículos de puesto de mando y desde un centro de respaldo si hace falta."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Vamos a los verbos."
+    },
+    {
+     "p": "A",
+     "t": "Hay cuatro posiciones de guardia. J dos, Jefatura de Sala, Operador y Técnico Forestal. J dos planifica, propone, ordena y cierra. La Jefatura de Sala organiza, traslada y supervisa. El operador atiende, comunica, activa y registra."
+    },
+    {
+     "p": "B",
+     "t": "Ponme un ejemplo."
+    },
+    {
+     "p": "A",
+     "t": "Un parque se queda sin vehículos porque han salido todos. Hay que mover una dotación para cubrir la zona. ¿Quién lo decide?"
+    },
+    {
+     "p": "B",
+     "t": "J dos, que planifica."
+    },
+    {
+     "p": "A",
+     "t": "Bien. Se lo comunica a la Jefatura de Sala, que lo traslada y supervisa. ¿Y tú, como operador?"
+    },
+    {
+     "p": "B",
+     "t": "Llamo al parque y se lo comunico."
+    },
+    {
+     "p": "A",
+     "t": "Y compruebas que se ha hecho, a la mayor brevedad. Esa segunda parte se olvida mucho. En el examen la pregunta fue justo esa: la diferencia entre J dos y el operador en la cobertura. J dos planifica y el operador comunica a los centros de guardia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y con los partes? Siempre dudo con el PPS."
+    },
+    {
+     "p": "A",
+     "t": "El Parte de Prestación de Servicio. Lo rellena el mando que intervino. Tú compruebas que está. Si falta, ¿qué haces?"
+    },
+    {
+     "p": "B",
+     "t": "¿Aviso a J dos?"
+    },
+    {
+     "p": "A",
+     "t": "No. Se lo requieres directamente al mando. Ni lo rellenas tú ni das un rodeo por J dos. La Jefatura de Sala supervisa ese requerimiento, y J dos cierra el parte cuando ya está completo."
+    },
+    {
+     "p": "B",
+     "t": "Mando rellena, operador requiere, Jefatura supervisa, J dos cierra."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Con esa frase tienes dos preguntas del examen de dos mil veinticinco."
+    },
+    {
+     "p": "B",
+     "t": "¿De quién depende la Jefatura de Sala? Yo diría que del Jefe de Guardia."
+    },
+    {
+     "p": "A",
+     "t": "Ahí está la trampa. Depende de J dos o del jefe de CECOP, según proceda. No de J uno. Y es el enlace natural entre ellos y el personal de sala."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué hace que no haga nadie más?"
+    },
+    {
+     "p": "A",
+     "t": "Organiza los puestos, los descansos y los relevos. Y se asegura de que las bases de datos estén al día. Si no lo están, informa al jefe de CECOP, que puede delegarle los cambios."
+    },
+    {
+     "p": "B",
+     "t": "Entonces el análisis del riesgo, ¿de quién es?"
+    },
+    {
+     "p": "A",
+     "t": "De J dos. La Jefatura de Sala le reúne la información, pero el análisis permanente es suyo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si hace falta gente libre de servicio?"
+    },
+    {
+     "p": "A",
+     "t": "J dos lo propone a J uno. Y si procede, ordena a la Jefatura de Sala que coordine el llamamiento."
+    },
+    {
+     "p": "B",
+     "t": "Nos falta el Técnico Forestal."
+    },
+    {
+     "p": "A",
+     "t": "Asesora en incendios forestales. Elabora el boletín diario de previsión de riesgos, hace el pronóstico de evolución y corrige la tipificación y la ubicación de los incendios de vegetación. Y un detalle que sorprende: en incendios de vegetación puede cursar la solicitud de recursos ajenos."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que no es solo del operador."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. Vamos a repasar rápido. ¿Quién elabora el parte de relevo de Jefatura de guardia?"
+    },
+    {
+     "p": "B",
+     "t": "J dos."
+    },
+    {
+     "p": "A",
+     "t": "¿Quién recibe las alarmas de la red de vigilancia forestal?"
+    },
+    {
+     "p": "B",
+     "t": "El operador, que además las confirma y las transmite."
+    },
+    {
+     "p": "A",
+     "t": "¿Quién decide los descansos?"
+    },
+    {
+     "p": "B",
+     "t": "La Jefatura de Sala."
+    },
+    {
+     "p": "A",
+     "t": "Ya lo tienes. Cuando leas una función en el examen, fíjate en el verbo antes de mirar las opciones. Casi siempre te dice de quién es."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+[
+ {
+  "id": "GINFO-N001",
+  "oficial": false,
+  "enunciado": "Según el Procedimiento de Gestión de la Guardia INFOMA, ¿quién selecciona en SITREM las isócronas vigentes durante la guardia?",
+  "opciones": {
+   "a": "J1.",
+   "b": "El ITF de Sala.",
+   "c": "J2.",
+   "d": "La Jefatura de Sala."
+  },
+  "correcta": "c",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.2.2",
+  "explicacion": "J2 lo hace tras el relevo y lo comunica al personal de sala.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "GINFO-N002",
+  "oficial": false,
+  "enunciado": "Según la tabla de dotaciones INFOMA 2025, ¿cuál es el total de funcionarios del parque P39 cuando se conforman los PIF y PIR?",
+  "opciones": {
+   "a": "10.",
+   "b": "11.",
+   "c": "13.",
+   "d": "8."
+  },
+  "correcta": "a",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, tabla de dotaciones",
+  "explicacion": "P39 no tiene PIF ni PIR y mantiene sus 10 funcionarios.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "GINFO-N003",
+  "oficial": false,
+  "enunciado": "¿A más tardar, a qué hora debe contactar J2 con el alerta del Servicio Operativo si no puede dotar un PIF con 5 componentes?",
+  "opciones": {
+   "a": "Las 9:00.",
+   "b": "Las 12:00.",
+   "c": "Las 14:00.",
+   "d": "Las 10:15."
+  },
+  "correcta": "d",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.2.7",
+  "explicacion": "A las 12:00 debe estar el resultado y antes de las 14:00, el personal.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "GINFO-N004",
+  "oficial": false,
+  "enunciado": "El responsable del PIF:",
+  "opciones": {
+   "a": "Conducirá siempre el vehículo.",
+   "b": "No realizará la conducción ni funciones de punta de lanza.",
+   "c": "Será siempre personal laboral.",
+   "d": "Podrá ser un funcionario \"sólo conductor\" si es el más antiguo."
+  },
+  "correcta": "b",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.4.7 y 6.4.20",
+  "explicacion": "El \"sólo conductor\" no puede ser responsable en ningún caso.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "GINFO-N005",
+  "oficial": false,
+  "enunciado": "El personal del PIF no podrá alejarse del punto de estancia, en cualquier actividad, más de:",
+  "opciones": {
+   "a": "50 metros.",
+   "b": "300 metros.",
+   "c": "150 metros.",
+   "d": "500 metros."
+  },
+  "correcta": "c",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.4.38",
+  "explicacion": "Además se exige contacto visual directo y emisora.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "GINFO-N006",
+  "oficial": false,
+  "enunciado": "Sobre la asistencia del personal del PIR a zonas de hostelería, el procedimiento indica que:",
+  "opciones": {
+   "a": "Está permitida para almorzar, comer o cenar, previo aviso a CECOP.",
+   "b": "Está prohibida en todo caso.",
+   "c": "Está permitida sin necesidad de aviso.",
+   "d": "Solo está permitida con autorización de J1 y fuera de la jornada."
+  },
+  "correcta": "a",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.5.18",
+  "explicacion": "La prohibición de parar en hostelería se refiere a las rutas del PIF.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "GINFO-N007",
+  "oficial": false,
+  "enunciado": "En una jornada sin PIF conformado se activan a la vez XY.21 y XY.25 con 7 personas entre ambos. ¿Cómo actúan, con carácter general?",
+  "opciones": {
+   "a": "Como recursos independientes, cada uno con su mando.",
+   "b": "Solo sale el XY.21.",
+   "c": "Se fusionan en un único vehículo.",
+   "d": "Como una unidad de extinción indisoluble."
+  },
+  "correcta": "d",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.4.16",
+  "explicacion": "Con menos de 8 personas no se separan, salvo que uno actúe como G3 aportando agua.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "GINFO-N008",
+  "oficial": false,
+  "enunciado": "¿A qué hora y dónde comienza su guardia el técnico forestal F1, salvo instrucción en contrario?",
+  "opciones": {
+   "a": "A las 9:00, en la DGE.",
+   "b": "A las 8:00, en CECOP.",
+   "c": "A las 8:00, en la sede del SIF.",
+   "d": "A las 7:00, en CECOP."
+  },
+  "correcta": "b",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.3",
+  "explicacion": "F2 es quien comienza en las dependencias del SIF, en la DGE.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "GINFO-N009",
+  "oficial": false,
+  "enunciado": "El primer día de trabajo de cada turno, las brigadas helitransportadas:",
+  "opciones": {
+   "a": "No están operativas ni por aire ni por tierra.",
+   "b": "Están plenamente operativas.",
+   "c": "Están operativas por tierra, pero no por aire hasta completar entrenamientos y briefings.",
+   "d": "Están operativas por aire desde primera hora, pero no por tierra hasta terminar el briefing."
+  },
+  "correcta": "c",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.10",
+  "explicacion": "La limitación protege la seguridad de la operación aérea.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "GINFO-N010",
+  "oficial": false,
+  "enunciado": "El PIR saldrá hacia su punto de destino:",
+  "opciones": {
+   "a": "Nunca más tarde de las 10:00.",
+   "b": "Nunca más tarde de las 14:00.",
+   "c": "A los 30 minutos de la llegada del personal laboral.",
+   "d": "A las 11:00."
+  },
+  "correcta": "a",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.5.13",
+  "explicacion": "Los 30 minutos y las 14:00 son referencias del PIF.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "GINFO-N011",
+  "oficial": false,
+  "enunciado": "En peligro alto causa baja el vehículo XY.25 de un parque. ¿Qué indica el procedimiento?",
+  "opciones": {
+   "a": "El PIF no se conforma ese día.",
+   "b": "Se solicita un vehículo a la CODIF.",
+   "c": "El XY.25 se sustituye por el XY.11, que cambia de código de radio.",
+   "d": "El XY.21 lo sustituye y mantiene el código de radio XY.25."
+  },
+  "correcta": "d",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.4.6",
+  "explicacion": "Del 15 de junio al 30 de septiembre prevalece conformar el PIF sobre tener una BFP en el parque.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "GINFO-N012",
+  "oficial": false,
+  "enunciado": "¿Quién propone la cobertura de los puestos de vigilancia y quién la valida?",
+  "opciones": {
+   "a": "La propone J2 y la valida J0.",
+   "b": "La propone F1 y la valida la Jefatura de guardia.",
+   "c": "La propone la Jefatura de Sala y la valida F1.",
+   "d": "La propone el TEII y la valida J2."
+  },
+  "correcta": "b",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.2.9",
+  "explicacion": "J2 procede después a la cobertura.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "GINFO-N013",
+  "oficial": false,
+  "enunciado": "Un trabajador laboral del PIF que prolongue jornada por una intervención tiene derecho a un descanso de:",
+  "opciones": {
+   "a": "8 horas desde la C5.",
+   "b": "12 horas desde la C6.",
+   "c": "10 horas desde la C6 en el parque base.",
+   "d": "24 horas."
+  },
+  "correcta": "c",
+  "cita": "Tema 15, Procedimiento de gestión de la guardia INFOMA, ap. 6.4.45",
+  "explicacion": "Si la C6 no permite respetarlo, no debe incorporarse a la guardia siguiente.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": true
+ }
+]

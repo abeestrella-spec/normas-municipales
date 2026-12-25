@@ -1,0 +1,236 @@
+[
+ {
+  "id": "COMEM-N001",
+  "oficial": false,
+  "enunciado": "Según el PT.0151, el canal de gestión pasará a ser el de Coordinación correspondiente cuando en la intervención haya:",
+  "opciones": {
+   "a": "3 o más recursos activados.",
+   "b": "Más de 6 recursos activados.",
+   "c": "Más de 10 recursos activados.",
+   "d": "Un J3.X en el lugar, con independencia del número de recursos."
+  },
+  "correcta": "b",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "explicacion": "Se cuentan G1, G2, G3 y UMJ.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "COMEM-N002",
+  "oficial": false,
+  "enunciado": "Si se requiere un segundo canal de coordinación en la misma zona, se utilizará:",
+  "opciones": {
+   "a": "COORDINACIÓN 1.",
+   "b": "El canal OPERATIVO de la zona contigua.",
+   "c": "AÉREO 1.",
+   "d": "SECTOR 1.1."
+  },
+  "correcta": "a",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "explicacion": "Los canales de sector de la zona 1 son para ampliar sectores, no para coordinación.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "COMEM-N003",
+  "oficial": false,
+  "enunciado": "En una intervención intermedia, los Jefes de sector se comunican con el Jefe de intervención por:",
+  "opciones": {
+   "a": "El canal DIRECTO del sector.",
+   "b": "El canal SECTOR.",
+   "c": "El canal OPERATIVO de zona.",
+   "d": "El canal COORDINACIÓN-X."
+  },
+  "correcta": "d",
+  "cita": "Tema 16, PT.0151, ap. 5.3",
+  "explicacion": "Usan SECTOR hacia abajo y COORDINACIÓN-X hacia arriba.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "COMEM-N004",
+  "oficial": false,
+  "enunciado": "Según el PT.0151, la frecuencia de TRABAJO de Banda Aérea en la Comunidad de Madrid es:",
+  "opciones": {
+   "a": "129.825.",
+   "b": "112.475.",
+   "c": "122.475.",
+   "d": "122.825."
+  },
+  "correcta": "c",
+  "cita": "Tema 16, PT.0151, ap. 6",
+  "explicacion": "129.825 es la de reserva.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "COMEM-N005",
+  "oficial": false,
+  "enunciado": "Actúan 3 helicópteros en un incendio forestal. Desde tierra, la comunicación con ellos se realizará por:",
+  "opciones": {
+   "a": "TETRA, canal OPERATIVO X.",
+   "b": "Banda Aérea.",
+   "c": "TETRA, canal SECTOR.",
+   "d": "Teléfono, a través de CECOP."
+  },
+  "correcta": "b",
+  "cita": "Tema 16, PT.0151, ap. 6",
+  "explicacion": "Con más de 2 helicópteros, Banda Aérea por razones de seguridad.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "COMEM-N006",
+  "oficial": false,
+  "enunciado": "Una comunicación de EMERGENCIA (SOS) se realizará siempre por:",
+  "opciones": {
+   "a": "El canal DIRECTO de la dotación.",
+   "b": "Teléfono móvil con CECOP.",
+   "c": "AÉREO 1.",
+   "d": "El canal de gestión de la intervención."
+  },
+  "correcta": "d",
+  "cita": "Tema 16, PT.0151, ap. 8",
+  "explicacion": "Es el canal común a todos los recursos.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "COMEM-N007",
+  "oficial": false,
+  "enunciado": "Una dotación en camino sabe que ya hay otros recursos del CBCM en el lugar. Pedirá información o instrucciones:",
+  "opciones": {
+   "a": "Al Jefe de intervención.",
+   "b": "A CECOP, en todo caso.",
+   "c": "A J2.",
+   "d": "Al parque de procedencia."
+  },
+  "correcta": "a",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "explicacion": "El Jefe de intervención es quien dirige y conoce la situación.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "COMEM-N008",
+  "oficial": false,
+  "enunciado": "¿Qué comunicaciones con CECOP están exceptuadas del interlocutor único?",
+  "opciones": {
+   "a": "Las peticiones de más recursos.",
+   "b": "Las novedades de cada sector.",
+   "c": "Las claves de estado propias de cada recurso.",
+   "d": "Las consultas técnicas de los Alfa."
+  },
+  "correcta": "c",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "explicacion": "Es la única excepción que cita el procedimiento.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "COMEM-N009",
+  "oficial": false,
+  "enunciado": "En una intervención intermedia con el Sector 4.3, ¿qué canal DIRECTO propone el PT.0151 para ese sector?",
+  "opciones": {
+   "a": "DIRECTO 4.3.",
+   "b": "DIRECTO 1.3.",
+   "c": "DIRECTO 3.4.",
+   "d": "DIRECTO 1.1, común a todos."
+  },
+  "correcta": "b",
+  "cita": "Tema 16, PT.0151, ap. 5.3",
+  "explicacion": "El criterio es que el número del DIRECTO coincida con el del sector: 4.3 con 1.3.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "COMEM-N010",
+  "oficial": false,
+  "enunciado": "Ante un mensaje de EMERGENCIA, ¿quién debe dar la respuesta en primer lugar?",
+  "opciones": {
+   "a": "CECOP, en todo caso.",
+   "b": "El jefe de guardia (J1).",
+   "c": "La dotación más cercana.",
+   "d": "El inmediato superior al equipo o dotación que lo ha lanzado."
+  },
+  "correcta": "d",
+  "cita": "Tema 16, PT.0151, ap. 8",
+  "explicacion": "CECOP o PC-PCL responde en último lugar, si faltan los anteriores.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "COMEM-N011",
+  "oficial": false,
+  "enunciado": "El enlace de otra administración en el Puesto de Mando debe:",
+  "opciones": {
+   "a": "Tener capacidad de mando hacia los medios que represente.",
+   "b": "Pertenecer al CBCM.",
+   "c": "Comunicarse solo por Banda Aérea.",
+   "d": "Permanecer en la sala de CECOP."
+  },
+  "correcta": "a",
+  "cita": "Tema 16, PT.0151, ap. 7",
+  "explicacion": "Además debe estar identificado y presente físicamente en el Puesto de Mando.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "COMEM-N012",
+  "oficial": false,
+  "enunciado": "Cuando el JOA comunica con el CMA lo hace por:",
+  "opciones": {
+   "a": "COORDINACIÓN 1.",
+   "b": "OPERATIVO de zona.",
+   "c": "AÉREO 1.",
+   "d": "DIRECTO."
+  },
+  "correcta": "c",
+  "cita": "Tema 16, PT.0151, ap. 5.4",
+  "explicacion": "JOA con el Puesto de Mando usa COORDINACIÓN X. Con el CMA, AÉREO 1.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "COMEM-N013",
+  "oficial": false,
+  "enunciado": "Tras pulsar el PTT, el PT.0151 indica que se debe:",
+  "opciones": {
+   "a": "Hablar de inmediato.",
+   "b": "Esperar 2 segundos antes de comenzar a hablar.",
+   "c": "Esperar 5 segundos antes de comenzar a hablar.",
+   "d": "Repetir dos veces el indicativo."
+  },
+  "correcta": "b",
+  "cita": "Tema 16, PT.0151, ap. 4",
+  "explicacion": "Es una de las reglas de uso de la radio.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": true
+ }
+]

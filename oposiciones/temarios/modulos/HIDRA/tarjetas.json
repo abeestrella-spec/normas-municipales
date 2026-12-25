@@ -1,0 +1,242 @@
+[
+ {
+  "id": "HIDRA-001",
+  "pregunta": "¿Qué le pasa a la viscosidad de un líquido al calentarlo?",
+  "respuesta": "Disminuye",
+  "cita": "Temario oficial 2026, tema 15, ap. 1.3",
+  "seccion": "1. El agua: lo básico",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-002",
+  "pregunta": "¿Cuántos metros de columna de agua es un bar?",
+  "respuesta": "Unos 10",
+  "cita": "Temario oficial 2026, tema 15, ap. 1.5.1",
+  "seccion": "2. Presión, caudal y velocidad",
+  "nivel": "basico"
+ },
+ {
+  "id": "HIDRA-003",
+  "pregunta": "¿Dónde tiene su cero la presión relativa?",
+  "respuesta": "En la presión atmosférica",
+  "cita": "Temario oficial 2026, tema 15, ap. 1.5.2",
+  "seccion": "2. Presión, caudal y velocidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-004",
+  "pregunta": "¿Qué pasa con la velocidad en un tramo más estrecho?",
+  "respuesta": "Aumenta",
+  "cita": "Temario oficial 2026, tema 15, ap. 2.1",
+  "seccion": "3. Continuidad y Bernoulli",
+  "nivel": "basico"
+ },
+ {
+  "id": "HIDRA-005",
+  "pregunta": "¿Qué tres energías suma Bernoulli?",
+  "respuesta": "Altura, presión y velocidad",
+  "cita": "Temario oficial 2026, tema 15, ap. 2.2",
+  "seccion": "3. Continuidad y Bernoulli",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-006",
+  "pregunta": "¿Desde qué Reynolds el régimen es turbulento?",
+  "respuesta": "Desde 4.000",
+  "cita": "Temario oficial 2026, tema 15, ap. 2.4",
+  "seccion": "4. Laminar o turbulento",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-007",
+  "pregunta": "¿Qué Reynolds hay en nuestras mangueras?",
+  "respuesta": "De 40.000 a 600.000",
+  "cita": "Temario oficial 2026, tema 15, ap. 2.4",
+  "seccion": "4. Laminar o turbulento",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-008",
+  "pregunta": "¿Con qué potencia influye la velocidad en la pérdida de carga?",
+  "respuesta": "Al cuadrado",
+  "cita": "Temario oficial 2026, tema 15, ap. 2.5.1",
+  "seccion": "5. Pérdida de carga",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-009",
+  "pregunta": "¿Con qué potencia influye el diámetro?",
+  "respuesta": "Con la quinta, a la inversa",
+  "cita": "Temario oficial 2026, tema 15, ap. 2.5.1",
+  "seccion": "5. Pérdida de carga",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HIDRA-010",
+  "pregunta": "¿Cuánto se pierde en 20 m de 45 mm a 230 l/min?",
+  "respuesta": "0,3 bar",
+  "cita": "Temario oficial 2026, tema 15, ap. 7, figura 26",
+  "seccion": "5. Pérdida de carga",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-011",
+  "pregunta": "¿Cuánto se pierde en 20 m de 25 mm a 230 l/min?",
+  "respuesta": "3,8 bar",
+  "cita": "Temario oficial 2026, tema 15, ap. 7, figura 26",
+  "seccion": "5. Pérdida de carga",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-012",
+  "pregunta": "¿Qué es la ecuación de línea?",
+  "respuesta": "PB = PL + AG + PC",
+  "cita": "Temario oficial 2026, tema 15, ap. 7",
+  "seccion": "6. Ecuación de línea",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-013",
+  "pregunta": "¿Qué signo tiene AG si la lanza está más abajo?",
+  "respuesta": "Negativo",
+  "cita": "Temario oficial 2026, tema 15, ap. 7",
+  "seccion": "6. Ecuación de línea",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HIDRA-014",
+  "pregunta": "¿Qué bomba da poco caudal y mucha presión?",
+  "respuesta": "La volumétrica",
+  "cita": "Temario oficial 2026, tema 15, ap. 3.1.1",
+  "seccion": "7. Bombas",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-015",
+  "pregunta": "¿Hacia dónde sale el agua en una bomba centrífuga?",
+  "respuesta": "Perpendicular al eje",
+  "cita": "Temario oficial 2026, tema 15, ap. 3.1.2",
+  "seccion": "7. Bombas",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-016",
+  "pregunta": "¿Hasta cuánto llega la baja presión?",
+  "respuesta": "Hasta 12 a 16 bar",
+  "cita": "Temario oficial 2026, tema 15, ap. 3.4",
+  "seccion": "7. Bombas",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-017",
+  "pregunta": "¿Dónde se forman las burbujas de cavitación?",
+  "respuesta": "A la entrada del rodete",
+  "cita": "Temario oficial 2026, tema 15, ap. 3.6",
+  "seccion": "8. Cavitación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HIDRA-018",
+  "pregunta": "¿Qué haces si la bomba cavita?",
+  "respuesta": "Bajar revoluciones y reducir caudal",
+  "cita": "Temario oficial 2026, tema 15, ap. 3.6",
+  "seccion": "8. Cavitación",
+  "nivel": "basico"
+ },
+ {
+  "id": "HIDRA-019",
+  "pregunta": "¿Qué límite recomienda el CBCM en el manovacuómetro?",
+  "respuesta": "−0,7 bar",
+  "cita": "Temario oficial 2026, tema 15, ap. 3.8.3",
+  "seccion": "9. Aspiración y cebado",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HIDRA-020",
+  "pregunta": "¿Qué fuerza sube el agua al aspirar?",
+  "respuesta": "La presión atmosférica",
+  "cita": "Temario oficial 2026, tema 15, ap. 3.8",
+  "seccion": "9. Aspiración y cebado",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-021",
+  "pregunta": "¿Qué tipo de bomba es el cebador?",
+  "respuesta": "Volumétrica",
+  "cita": "Temario oficial 2026, tema 15, ap. 3.9",
+  "seccion": "9. Aspiración y cebado",
+  "nivel": "trampa"
+ },
+ {
+  "id": "HIDRA-022",
+  "pregunta": "¿Qué es el punto de funcionamiento?",
+  "respuesta": "El cruce de la curva de la bomba con la de la instalación",
+  "cita": "Temario oficial 2026, tema 15, ap. 5",
+  "seccion": "10. Curva de la instalación y bombeo en serie",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-023",
+  "pregunta": "¿Qué se suma con dos bombas en serie?",
+  "respuesta": "La presión. El caudal es el mismo",
+  "cita": "Temario oficial 2026, tema 15, ap. 8",
+  "seccion": "10. Curva de la instalación y bombeo en serie",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-024",
+  "pregunta": "¿Hacia dónde se abre el maneral de la lanza?",
+  "respuesta": "Hacia atrás",
+  "cita": "Temario oficial 2026, tema 15, ap. 9.1",
+  "seccion": "11. La lanza",
+  "nivel": "basico"
+ },
+ {
+  "id": "HIDRA-025",
+  "pregunta": "¿Cuál es la presión de referencia actual?",
+  "respuesta": "6 bar",
+  "cita": "Temario oficial 2026, tema 15, ap. 9.2",
+  "seccion": "11. La lanza",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-026",
+  "pregunta": "¿Qué tipo de lanza es la más frecuente?",
+  "respuesta": "La de tipo 3",
+  "cita": "Temario oficial 2026, tema 15, ap. 9.2",
+  "seccion": "11. La lanza",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-027",
+  "pregunta": "¿Qué ley explica la reacción en lanza?",
+  "respuesta": "La tercera de Newton",
+  "cita": "Temario oficial 2026, tema 15, ap. 9.3",
+  "seccion": "11. La lanza",
+  "nivel": "basico"
+ },
+ {
+  "id": "HIDRA-028",
+  "pregunta": "¿Qué tres cosas forman la espuma?",
+  "respuesta": "Agua, espumógeno y aire",
+  "cita": "Temario oficial 2026, tema 15, ap. 10.2",
+  "seccion": "12. Espumas",
+  "nivel": "basico"
+ },
+ {
+  "id": "HIDRA-029",
+  "pregunta": "¿Qué espumógeno sirve para el alcohol?",
+  "respuesta": "El AR",
+  "cita": "Temario oficial 2026, tema 15, ap. 10.2.2",
+  "seccion": "12. Espumas",
+  "nivel": "clave"
+ },
+ {
+  "id": "HIDRA-030",
+  "pregunta": "¿Qué relación tiene la media expansión?",
+  "respuesta": "De 20:1 a 200:1",
+  "cita": "Temario oficial 2026, tema 15, ap. 10.3.1",
+  "seccion": "12. Espumas",
+  "nivel": "clave"
+ }
+]

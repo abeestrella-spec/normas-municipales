@@ -1,0 +1,162 @@
+[
+ {
+  "id": "SUIC-001",
+  "pregunta": "¿A qué tentativas de suicidio se aplica este procedimiento?",
+  "respuesta": "A las que son por precipitación, desde cualquier entorno construido o posición elevada.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 2",
+  "seccion": "1. Qué regula este procedimiento y cuándo se aplica",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUIC-002",
+  "pregunta": "¿Con qué tipificación se registra?",
+  "respuesta": "Salvamento / Tentativa de suicidio.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 2",
+  "seccion": "1. Qué regula este procedimiento y cuándo se aplica",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUIC-003",
+  "pregunta": "¿Cuáles son las tres fases de la actuación de CECOP?",
+  "respuesta": "Interrogatorio inicial, instrucciones al llamante y activación de la alarma.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4",
+  "seccion": "2. Las tres fases: a la vez, no una detrás de otra",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUIC-004",
+  "pregunta": "¿Las fases son secuenciales?",
+  "respuesta": "No. Pueden y deben ser concurrentes, para activar antes y obtener información en paralelo.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4",
+  "seccion": "2. Las tres fases: a la vez, no una detrás de otra",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUIC-005",
+  "pregunta": "¿Qué tipo de preguntas se usan en el interrogatorio?",
+  "respuesta": "Preguntas abiertas.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.1",
+  "seccion": "3. El interrogatorio inicial",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUIC-006",
+  "pregunta": "¿Qué cuatro bloques ordenan la información?",
+  "respuesta": "Víctimas, riesgos, incidente y entorno.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.1",
+  "seccion": "3. El interrogatorio inicial",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUIC-007",
+  "pregunta": "¿Qué cuatro riesgos añadidos a la caída se exploran?",
+  "respuesta": "Atropello, incendio o explosión por gas, riesgo eléctrico y arrojamiento de objetos o uso de armas.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.1",
+  "seccion": "3. El interrogatorio inicial",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUIC-008",
+  "pregunta": "¿A qué distancia de la víctima debe quedarse el llamante?",
+  "respuesta": "A 5 metros como mínimo.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.2",
+  "seccion": "4. Las instrucciones al llamante",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUIC-009",
+  "pregunta": "¿Para qué se busca un interlocutor válido?",
+  "respuesta": "Para que espere a la dotación cuando llegue.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.2",
+  "seccion": "4. Las instrucciones al llamante",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUIC-010",
+  "pregunta": "¿Quién puede tener las llaves del punto de salto?",
+  "respuesta": "El portero, los vecinos o los familiares.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.2",
+  "seccion": "4. Las instrucciones al llamante",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUIC-011",
+  "pregunta": "¿Cuántos niveles de alarma tiene?",
+  "respuesta": "Dos. La columna de la tercera está vacía.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.3",
+  "seccion": "5. La activación: dos niveles de alarma",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUIC-012",
+  "pregunta": "¿Qué define la primera alarma?",
+  "respuesta": "Víctima con riesgo de caída por precipitación, interior o exterior.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.3",
+  "seccion": "5. La activación: dos niveles de alarma",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUIC-013",
+  "pregunta": "¿Qué añade la segunda alarma?",
+  "respuesta": "Movilidad activa y diferentes puntos de precipitación a su alcance.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.3",
+  "seccion": "5. La activación: dos niveles de alarma",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUIC-014",
+  "pregunta": "¿Qué recursos se activan en primera alarma?",
+  "respuesta": "BRP, AEA, VAT en configuración TS y J3.X.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, cuadro resumen",
+  "seccion": "5. La activación: dos niveles de alarma",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUIC-015",
+  "pregunta": "¿Qué recursos añade la segunda?",
+  "respuesta": "BRP, VAT y J2.1.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, cuadro resumen",
+  "seccion": "5. La activación: dos niveles de alarma",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUIC-016",
+  "pregunta": "¿A quién se avisa en cada alarma?",
+  "respuesta": "En primera a J2, sanitarios y empresas. En segunda a J1.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, cuadro resumen",
+  "seccion": "5. La activación: dos niveles de alarma",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUIC-017",
+  "pregunta": "¿A quién se comunica en segunda alarma?",
+  "respuesta": "Al Grupo Jefatura.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, cuadro resumen",
+  "seccion": "5. La activación: dos niveles de alarma",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUIC-018",
+  "pregunta": "¿Cuántos VAT acuden en segunda alarma y por qué?",
+  "respuesta": "Dos, porque un grado de alarma incluye los recursos de los anteriores.",
+  "cita": "PT.0137, ap. 5.4.3.2",
+  "seccion": "5. La activación: dos niveles de alarma",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUIC-019",
+  "pregunta": "¿Qué jefe supervisor corresponde a Coslada?",
+  "respuesta": "J3.2.",
+  "cita": "Tema 7, ap. 2.2.3",
+  "seccion": "5. La activación: dos niveles de alarma",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUIC-020",
+  "pregunta": "¿A quién se pide el psicólogo?",
+  "respuesta": "A SUMMA.",
+  "cita": "Tema 12, Procedimiento de activación en tentativa de suicidio V1, ap. 4.3",
+  "seccion": "6. A quién más se llama",
+  "nivel": "clave"
+ }
+]

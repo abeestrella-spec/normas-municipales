@@ -1,0 +1,218 @@
+[
+ {
+  "id": "ASPLAN-N001",
+  "oficial": false,
+  "enunciado": "El PLATERPA fue aprobado por:",
+  "opciones": {
+   "a": "Decreto 55/2016, de 28 de septiembre.",
+   "b": "Ley 1/2013, de 24 de mayo.",
+   "c": "Decreto 69/2014, de 16 de julio.",
+   "d": "Ley 9/2001, de 15 de octubre."
+  },
+  "correcta": "c",
+  "cita": "Decreto 69/2014 (BOPA 24-7-2014)",
+  "explicacion": "Las otras normas tratan del SEPA y de Bomberos.",
+  "temas": {
+   "asturias-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "ASPLAN-N002",
+  "oficial": false,
+  "enunciado": "En el PLATERPA, el riesgo se obtiene multiplicando:",
+  "opciones": {
+   "a": "Peligrosidad, exposición y vulnerabilidad.",
+   "b": "Probabilidad, daño y coste.",
+   "c": "Peligrosidad, extensión y duración.",
+   "d": "Intensidad, población y frecuencia."
+  },
+  "correcta": "a",
+  "cita": "PLATERPA, análisis del riesgo",
+  "explicacion": "Es la fórmula R = P × E × V.",
+  "temas": {
+   "asturias-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "ASPLAN-N003",
+  "oficial": false,
+  "enunciado": "La dirección del PLATERPA corresponde a:",
+  "opciones": {
+   "a": "La Gerencia del SEPA.",
+   "b": "La Delegación del Gobierno.",
+   "c": "La jefatura del Grupo de Intervención.",
+   "d": "La persona titular de la Consejería competente en protección civil."
+  },
+  "correcta": "d",
+  "cita": "PLATERPA, dirección del Plan",
+  "explicacion": "Puede delegar, y el Presidente puede asumirla.",
+  "temas": {
+   "asturias-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "ASPLAN-N004",
+  "oficial": false,
+  "enunciado": "El CECOP se constituye como CECOPI en todo caso:",
+  "opciones": {
+   "a": "A partir de la situación 0.",
+   "b": "A partir de la situación 2.",
+   "c": "A partir de la situación 1.",
+   "d": "Solo en la situación 3."
+  },
+  "correcta": "b",
+  "cita": "PLATERPA, CECOPI",
+  "explicacion": "En las situaciones 0 y 1 depende de que se solicite.",
+  "temas": {
+   "asturias-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "ASPLAN-N005",
+  "oficial": false,
+  "enunciado": "El Grupo de Intervención del PLATERPA lo manda:",
+  "opciones": {
+   "a": "La jefatura de la unidad del SAMU.",
+   "b": "El mando de mayor graduación de Bomberos del SEPA.",
+   "c": "El alcalde del concejo afectado.",
+   "d": "Un técnico de la Delegación del Gobierno."
+  },
+  "correcta": "b",
+  "cita": "PLATERPA, grupos de acción",
+  "explicacion": "La jefatura del SAMU dirige el Grupo Sanitario.",
+  "temas": {
+   "asturias-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "ASPLAN-N006",
+  "oficial": false,
+  "enunciado": "Una emergencia que se resuelve con medios del Plan ajenos a la zona afectada es de situación:",
+  "opciones": {
+   "a": "0.",
+   "b": "2.",
+   "c": "3.",
+   "d": "1."
+  },
+  "correcta": "d",
+  "cita": "PLATERPA, situaciones",
+  "explicacion": "En la 0 bastan los de la zona. En la 2 se piden medios no asignados al Plan.",
+  "temas": {
+   "asturias-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "ASPLAN-N007",
+  "oficial": false,
+  "enunciado": "El plan especial que cubre el transporte de mercancías peligrosas es:",
+  "opciones": {
+   "a": "PLAMERPA.",
+   "b": "PLAQUIMPA.",
+   "c": "PLACAMPA.",
+   "d": "INFOPA."
+  },
+  "correcta": "a",
+  "cita": "PLAMERPA",
+  "explicacion": "PLAQUIMPA se ocupa de las instalaciones químicas fijas.",
+  "temas": {
+   "asturias-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "ASPLAN-N008",
+  "oficial": false,
+  "enunciado": "Según el INFOPA, la época de peligro alto va:",
+  "opciones": {
+   "a": "Del 15 de julio al 15 de octubre.",
+   "b": "Del 1 de junio al 30 de septiembre.",
+   "c": "Del 15 de enero al 30 de abril.",
+   "d": "Del 1 de noviembre al 30 de abril."
+  },
+  "correcta": "c",
+  "cita": "INFOPA (BOPA 29-12-2017)",
+  "explicacion": "La de julio a octubre es de peligro medio. La de noviembre a abril es la campaña de nevadas.",
+  "temas": {
+   "asturias-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "ASPLAN-N009",
+  "oficial": false,
+  "enunciado": "El número de concejos asturianos declarados de alto riesgo de incendio es:",
+  "opciones": {
+   "a": "55.",
+   "b": "19.",
+   "c": "40.",
+   "d": "78."
+  },
+  "correcta": "a",
+  "cita": "INFOPA; Resolución de 12-4-2007",
+  "explicacion": "Son 55 de los 78 que hay.",
+  "temas": {
+   "asturias-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "ASPLAN-N010",
+  "oficial": false,
+  "enunciado": "En la Zona de Alerta del PLAMERPA, la medida general para la población es:",
+  "opciones": {
+   "a": "La evacuación inmediata.",
+   "b": "El confinamiento obligatorio.",
+   "c": "El reparto de equipos de protección.",
+   "d": "La información, salvo para los grupos críticos."
+  },
+  "correcta": "d",
+  "cita": "PLAMERPA, zonas de planificación",
+  "explicacion": "Las medidas inmediatas son de la Zona de Intervención.",
+  "temas": {
+   "asturias-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "ASPLAN-N011",
+  "oficial": false,
+  "enunciado": "La campaña del plan de nevadas 2026-2027 va:",
+  "opciones": {
+   "a": "Del 15 de enero al 30 de abril.",
+   "b": "Del 1 de diciembre al 31 de marzo.",
+   "c": "Del 1 de noviembre al 30 de abril.",
+   "d": "Del 15 de octubre al 14 de enero."
+  },
+  "correcta": "c",
+  "cita": "Plan de nevadas 2026-2027",
+  "explicacion": "Con especial atención por encima de 800 metros.",
+  "temas": {
+   "asturias-bombero": 10
+  },
+  "probable": true
+ },
+ {
+  "id": "ASPLAN-N012",
+  "oficial": false,
+  "enunciado": "Según el anexo de 2026 del INFOPA, un índice de gravedad potencial \"severo\" equivale ahora a:",
+  "opciones": {
+   "a": "0.",
+   "b": "2.",
+   "c": "1.",
+   "d": "3."
+  },
+  "correcta": "b",
+  "cita": "INFOPA, anexo de 2026",
+  "explicacion": "La escala nueva es 0, 1 y 2. El 3 es una situación, no un índice.",
+  "temas": {
+   "asturias-bombero": 10
+  },
+  "probable": true
+ }
+]

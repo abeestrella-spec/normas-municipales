@@ -1,0 +1,170 @@
+[
+ {
+  "id": "CECOP-001",
+  "pregunta": "¿Qué recoge el documento de organización de CECOP?",
+  "respuesta": "La misión, las funciones y la organización durante la guardia de la sala.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 1",
+  "seccion": "1. Qué es el documento y qué deja fuera",
+  "nivel": "clave"
+ },
+ {
+  "id": "CECOP-002",
+  "pregunta": "¿Qué queda expresamente fuera del documento?",
+  "respuesta": "La organización administrativa del centro.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 1",
+  "seccion": "1. Qué es el documento y qué deja fuera",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CECOP-003",
+  "pregunta": "¿Qué valor tienen los anexos?",
+  "respuesta": "Son parte integral del cuerpo principal, a medida que se aprueban.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 1",
+  "seccion": "1. Qué es el documento y qué deja fuera",
+  "nivel": "clave"
+ },
+ {
+  "id": "CECOP-004",
+  "pregunta": "¿Dónde está la Sala de Operaciones?",
+  "respuesta": "En el edificio de emergencias 112, en Pozuelo de Alarcón.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 2",
+  "seccion": "2. Misión y lugar",
+  "nivel": "basico"
+ },
+ {
+  "id": "CECOP-005",
+  "pregunta": "¿En qué otros lugares trabaja CECOP?",
+  "respuesta": "En la sede de la DGE en Las Rozas, en los vehículos PC / PCL y en el centro de respaldo.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 2",
+  "seccion": "2. Misión y lugar",
+  "nivel": "clave"
+ },
+ {
+  "id": "CECOP-006",
+  "pregunta": "¿Qué cobertura del territorio busca CECOP?",
+  "respuesta": "La más equilibrada y completa posible.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 2",
+  "seccion": "2. Misión y lugar",
+  "nivel": "basico"
+ },
+ {
+  "id": "CECOP-007",
+  "pregunta": "¿Cuántos grupos de funciones tiene el centro?",
+  "respuesta": "Cinco: coordinación y cobertura, vigilancia forestal, solicitudes de intervención, despacho de medios y seguimiento.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 2",
+  "seccion": "3. Los cinco grupos de funciones del centro",
+  "nivel": "basico"
+ },
+ {
+  "id": "CECOP-008",
+  "pregunta": "¿Cuáles son las cuatro posiciones de guardia propias del centro?",
+  "respuesta": "J2, Jefatura de Sala, Operador de Comunicaciones y Técnico Forestal de Sala.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3",
+  "seccion": "4. Las cuatro posiciones de guardia",
+  "nivel": "clave"
+ },
+ {
+  "id": "CECOP-009",
+  "pregunta": "¿Quién asume el mando de CECOP?",
+  "respuesta": "La Coordinación de guardia, J2.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.1",
+  "seccion": "5. Coordinación de guardia: J2",
+  "nivel": "clave"
+ },
+ {
+  "id": "CECOP-010",
+  "pregunta": "¿Quién hace el análisis permanente de la situación general del riesgo?",
+  "respuesta": "J2.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.1",
+  "seccion": "5. Coordinación de guardia: J2",
+  "nivel": "clave"
+ },
+ {
+  "id": "CECOP-011",
+  "pregunta": "¿Quién elabora el parte de relevo de Jefatura de guardia?",
+  "respuesta": "J2.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.1",
+  "seccion": "5. Coordinación de guardia: J2",
+  "nivel": "clave"
+ },
+ {
+  "id": "CECOP-012",
+  "pregunta": "¿A quién propone J2 activar personal en alerta o libre de servicio?",
+  "respuesta": "A la Jefatura de guardia, J1.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.1",
+  "seccion": "5. Coordinación de guardia: J2",
+  "nivel": "clave"
+ },
+ {
+  "id": "CECOP-013",
+  "pregunta": "¿Bajo qué mando está la Jefatura de Sala?",
+  "respuesta": "El de J2 o JCECOP, según proceda.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.2",
+  "seccion": "6. Jefatura de Sala",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CECOP-014",
+  "pregunta": "Si una base de datos no está actualizada, ¿a quién informa la Jefatura de Sala?",
+  "respuesta": "A JCECOP, que puede delegarle los cambios.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.2",
+  "seccion": "6. Jefatura de Sala",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CECOP-015",
+  "pregunta": "¿Quién asigna puestos, descansos y relevos?",
+  "respuesta": "La Jefatura de Sala.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.2",
+  "seccion": "6. Jefatura de Sala",
+  "nivel": "clave"
+ },
+ {
+  "id": "CECOP-016",
+  "pregunta": "¿Quién comprueba que los ajustes de cobertura se realizan?",
+  "respuesta": "El operador, a la mayor brevedad.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.3",
+  "seccion": "7. Operador de Comunicaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "CECOP-017",
+  "pregunta": "¿Quién recibe y confirma las alarmas de la red de vigilancia forestal?",
+  "respuesta": "El Operador de Comunicaciones.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.3",
+  "seccion": "7. Operador de Comunicaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "CECOP-018",
+  "pregunta": "¿Quién elabora el boletín diario de previsión de riesgos por incendio forestal?",
+  "respuesta": "El Técnico Forestal de Sala.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.4",
+  "seccion": "8. Técnico Forestal de Sala",
+  "nivel": "clave"
+ },
+ {
+  "id": "CECOP-019",
+  "pregunta": "¿Puede el Técnico Forestal solicitar recursos ajenos?",
+  "respuesta": "Sí, en el marco de los incendios de vegetación.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.4",
+  "seccion": "8. Técnico Forestal de Sala",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CECOP-020",
+  "pregunta": "La cadena del PPS",
+  "respuesta": "El mando lo cumplimenta, el operador comprueba y requiere, la Jefatura de Sala supervisa y J2 cierra.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.1 a 3.3",
+  "seccion": "9. Quién hace qué: las tres cadenas que se preguntan",
+  "nivel": "clave"
+ },
+ {
+  "id": "CECOP-021",
+  "pregunta": "La cadena de la cobertura",
+  "respuesta": "J2 planifica, la Jefatura de Sala traslada y supervisa, el operador comunica y comprueba.",
+  "cita": "Tema 8, Documento de organización de CECOP V0.0, ap. 3.1 a 3.3",
+  "seccion": "9. Quién hace qué: las tres cadenas que se preguntan",
+  "nivel": "clave"
+ }
+]

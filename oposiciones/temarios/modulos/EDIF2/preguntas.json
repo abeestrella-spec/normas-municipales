@@ -1,0 +1,242 @@
+[
+ {
+  "id": "EDIF2-N001",
+  "oficial": false,
+  "enunciado": "Un caudal que solo logra controlar la propagación, sin extinguir el incendio, se llama:",
+  "opciones": {
+   "a": "Óptimo",
+   "b": "Táctico",
+   "c": "Crítico",
+   "d": "Máximo disponible"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 18, ap. 2",
+  "explicacion": "El óptimo apaga con el mejor equilibrio entre agua y tiempo.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF2-N002",
+  "oficial": false,
+  "enunciado": "El caudal táctico estipulado por el Cuerpo para incendios en vivienda es de:",
+  "opciones": {
+   "a": "200 l/min",
+   "b": "400 l/min",
+   "c": "600 l/min",
+   "d": "750 l/min"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 18, ap. 2",
+  "explicacion": "200 l/min es lo que limita la manguera de 25 mm.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF2-N003",
+  "oficial": false,
+  "enunciado": "La VPP se considera ofensiva cuando:",
+  "opciones": {
+   "a": "El aire incide en el motor del incendio",
+   "b": "El ventilador se dirige hacia el exterior del edificio",
+   "c": "Se limpia de humo la escalera",
+   "d": "Se cierran puertas y ventanas"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 18, ap. 3.1",
+  "explicacion": "Si solo limpia vías de acceso, es defensiva.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF2-N004",
+  "oficial": false,
+  "enunciado": "El ataque ofensivo exterior tiene como objetivo:",
+  "opciones": {
+   "a": "La extinción total",
+   "b": "Proteger edificios vecinos",
+   "c": "Refrigerar la fachada",
+   "d": "Reducir la potencia del incendio"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 18, ap. 3.2",
+  "explicacion": "Mejora las condiciones interiores antes de entrar.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF2-N005",
+  "oficial": false,
+  "enunciado": "Los gases del colchón de humo se enfrían con:",
+  "opciones": {
+   "a": "Chorro sólido continuo",
+   "b": "Pulsaciones de pulverización estrecha",
+   "c": "Espuma de media expansión",
+   "d": "Chorro sólido contra el suelo"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 18, ap. 3.2",
+  "explicacion": "Hay que evitar que el agua toque las superficies calientes.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF2-N006",
+  "oficial": false,
+  "enunciado": "La manguera textil del Cuerpo tiene:",
+  "opciones": {
+   "a": "25 mm y 20 m",
+   "b": "45 mm y 20 m",
+   "c": "38 mm y 30 m",
+   "d": "70 mm y 30 m"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 18, ap. 4.1",
+  "explicacion": "Las de caucho miden 20 m.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF2-N007",
+  "oficial": false,
+  "enunciado": "¿Qué manguera tiene una presión de rotura de 50 bar?",
+  "opciones": {
+   "a": "La de 70 mm",
+   "b": "La de 45 mm",
+   "c": "La de 25 mm",
+   "d": "La de 38 mm textil"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 18, ap. 4.1",
+  "explicacion": "45: 60 bar. 38: 85 bar. 25: 120 bar.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF2-N008",
+  "oficial": false,
+  "enunciado": "En la instalación tipo para vivienda, el punto base es una bifurcación:",
+  "opciones": {
+   "a": "70/70",
+   "b": "70/45",
+   "c": "45/25",
+   "d": "45/45"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 18, ap. 4.2.1",
+  "explicacion": "La 70/45 es el punto de acometida.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF2-N009",
+  "oficial": false,
+  "enunciado": "El plegado en paquete circular, preparado para presurizar, se llama:",
+  "opciones": {
+   "a": "En doble",
+   "b": "Cleveland",
+   "c": "En zeta",
+   "d": "En devanadera"
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 18, ap. 4.3.2",
+  "explicacion": "El doble debe extenderse entero antes de cargarlo.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF2-N010",
+  "oficial": false,
+  "enunciado": "Según los estudios citados, una puerta cerrada mantiene condiciones de supervivencia:",
+  "opciones": {
+   "a": "Unos 3 minutos",
+   "b": "Unos 6 minutos",
+   "c": "Al menos 10 minutos",
+   "d": "De forma indefinida, sea cual sea el incendio"
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 18, ap. 6",
+  "explicacion": "Dos puertas las mantienen un tiempo casi indefinido.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF2-N011",
+  "oficial": false,
+  "enunciado": "En un chaquetón de intervención, la capa más externa aporta:",
+  "opciones": {
+   "a": "Protección mecánica y frente a la llama",
+   "b": "Confort y evacuación del sudor",
+   "c": "Impermeabilidad a fluidos",
+   "d": "Aislamiento mediante aire"
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 18, ap. 7.2",
+  "explicacion": "Las otras son, por orden: tejido interno, membrana y barrera térmica.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "EDIF2-N012",
+  "oficial": false,
+  "enunciado": "Beber una cantidad excesiva de agua puede causar:",
+  "opciones": {
+   "a": "Anhidrosis",
+   "b": "Hipotermia",
+   "c": "Aumento del potasio en sangre",
+   "d": "Hiponatremia"
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 18, ap. 7.4.2",
+  "explicacion": "Es la bajada del nivel de sodio.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ }
+]

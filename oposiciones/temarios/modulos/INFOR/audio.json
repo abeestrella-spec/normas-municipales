@@ -1,0 +1,127 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Informática sin miedo",
+   "temas": {
+    "cam-operador": [
+     18
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, tema dieciocho. Informática. Cinco preguntas que se pueden ganar enteras."
+    },
+    {
+     "p": "B",
+     "t": "Uso el ordenador todos los días. Pero las siglas me pierden."
+    },
+    {
+     "p": "A",
+     "t": "Pues vamos con una carta. Tú escribes un correo y lo echas al buzón. Ese buzón es SMTP."
+    },
+    {
+     "p": "B",
+     "t": "SMTP envía."
+    },
+    {
+     "p": "A",
+     "t": "Ahora te llega una carta. Si te la llevas a casa y el buzón se queda vacío, es POP tres."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si la leo en Correos y la dejo allí?"
+    },
+    {
+     "p": "A",
+     "t": "IMAP. Así la puedes leer también desde el móvil."
+    },
+    {
+     "p": "B",
+     "t": "Eso ya no se me olvida."
+    },
+    {
+     "p": "A",
+     "t": "Siguiente. La memoria RAM es una pizarra. Trabajas en ella y al irte se borra."
+    },
+    {
+     "p": "B",
+     "t": "Volátil. Y el disco es el cuaderno."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Ahora los bichos. Uno se disfraza de programa bueno."
+    },
+    {
+     "p": "B",
+     "t": "El troyano, como el caballo."
+    },
+    {
+     "p": "A",
+     "t": "Otro viaja solo de ordenador en ordenador."
+    },
+    {
+     "p": "B",
+     "t": "El gusano."
+    },
+    {
+     "p": "A",
+     "t": "Y otro te cierra los archivos con llave y pide dinero."
+    },
+    {
+     "p": "B",
+     "t": "Ransomware."
+    },
+    {
+     "p": "A",
+     "t": "En dos mil veinticinco preguntaron por las puertas traseras. ¿De quién eran?"
+    },
+    {
+     "p": "B",
+     "t": "Del troyano. Entra disfrazado y te deja la puerta abierta."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. ¿Y las tres patas de la seguridad?"
+    },
+    {
+     "p": "B",
+     "t": "Confidencialidad, integridad y disponibilidad."
+    },
+    {
+     "p": "A",
+     "t": "Hay una cuarta que cayó en dos mil dieciocho: irrefutabilidad. No puedes negar que lo hiciste tú."
+    },
+    {
+     "p": "B",
+     "t": "Apuntada. ¿Y las bases de datos?"
+    },
+    {
+     "p": "A",
+     "t": "Access, MySQL y PostgreSQL. Y ojo con los nombres inventados. Pusieron uno que sonaba muy bien y era falso."
+    },
+    {
+     "p": "B",
+     "t": "Leer despacio, vamos."
+    },
+    {
+     "p": "A",
+     "t": "Letra a letra. Una de las respuestas era TTHP en lugar de HTTP."
+    },
+    {
+     "p": "B",
+     "t": "Qué mala idea."
+    },
+    {
+     "p": "A",
+     "t": "O qué punto tan fácil, si lees bien."
+    }
+   ]
+  }
+ ]
+}

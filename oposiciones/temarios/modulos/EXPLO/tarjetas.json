@@ -1,0 +1,146 @@
+[
+ {
+  "id": "EXPLO-001",
+  "pregunta": "¿Qué diferencia hay entre explosión física y química?",
+  "respuesta": "En la química hay reacción; en la física, no",
+  "cita": "Técnica de explosiones",
+  "seccion": "1. Qué es una explosión",
+  "nivel": "clave"
+ },
+ {
+  "id": "EXPLO-002",
+  "pregunta": "¿Qué tipo de explosión es una BLEVE?",
+  "respuesta": "Física",
+  "cita": "Técnica de explosiones",
+  "seccion": "1. Qué es una explosión",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EXPLO-003",
+  "pregunta": "¿Cómo es la velocidad de una deflagración?",
+  "respuesta": "Menor que la del sonido",
+  "cita": "Técnica de explosiones",
+  "seccion": "2. Deflagración o detonación",
+  "nivel": "clave"
+ },
+ {
+  "id": "EXPLO-004",
+  "pregunta": "¿Y la de una detonación?",
+  "respuesta": "Mayor que la del sonido",
+  "cita": "Técnica de explosiones",
+  "seccion": "2. Deflagración o detonación",
+  "nivel": "clave"
+ },
+ {
+  "id": "EXPLO-005",
+  "pregunta": "¿Cómo se propaga una detonación?",
+  "respuesta": "Por onda de choque",
+  "cita": "Técnica de explosiones",
+  "seccion": "2. Deflagración o detonación",
+  "nivel": "clave"
+ },
+ {
+  "id": "EXPLO-006",
+  "pregunta": "¿Qué presión alcanza una deflagración cerrada?",
+  "respuesta": "Hasta unos 8 a 10 bar",
+  "cita": "Técnica de explosiones",
+  "seccion": "2. Deflagración o detonación",
+  "nivel": "clave"
+ },
+ {
+  "id": "EXPLO-007",
+  "pregunta": "¿Qué pasa por debajo del LIE?",
+  "respuesta": "La mezcla es pobre y no arde",
+  "cita": "Técnica de explosiones",
+  "seccion": "3. Gases y vapores",
+  "nivel": "basico"
+ },
+ {
+  "id": "EXPLO-008",
+  "pregunta": "¿Por qué es peligrosa una mezcla rica?",
+  "respuesta": "Porque arde si entra aire",
+  "cita": "Técnica de explosiones",
+  "seccion": "3. Gases y vapores",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EXPLO-009",
+  "pregunta": "¿Qué es una UVCE?",
+  "respuesta": "La explosión de una nube de vapor al aire libre",
+  "cita": "Técnica de explosiones",
+  "seccion": "3. Gases y vapores",
+  "nivel": "clave"
+ },
+ {
+  "id": "EXPLO-010",
+  "pregunta": "¿Qué mide el Kst?",
+  "respuesta": "La violencia de la explosión de un polvo",
+  "cita": "Técnica de explosiones",
+  "seccion": "4. Polvos",
+  "nivel": "clave"
+ },
+ {
+  "id": "EXPLO-011",
+  "pregunta": "¿Qué clase es un polvo con Kst de 250?",
+  "respuesta": "St 2",
+  "cita": "Técnica de explosiones",
+  "seccion": "4. Polvos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EXPLO-012",
+  "pregunta": "¿Qué explosión de polvo suele ser peor?",
+  "respuesta": "La segunda",
+  "cita": "Técnica de explosiones",
+  "seccion": "4. Polvos",
+  "nivel": "clave"
+ },
+ {
+  "id": "EXPLO-013",
+  "pregunta": "¿Qué es una mezcla híbrida?",
+  "respuesta": "Polvo combustible y gas inflamable juntos",
+  "cita": "Técnica de explosiones",
+  "seccion": "5. Nieblas, mezclas híbridas y fases condensadas",
+  "nivel": "clave"
+ },
+ {
+  "id": "EXPLO-014",
+  "pregunta": "¿Por qué no se sofoca un explosivo?",
+  "respuesta": "Porque lleva el oxígeno dentro",
+  "cita": "Técnica de explosiones",
+  "seccion": "5. Nieblas, mezclas híbridas y fases condensadas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EXPLO-015",
+  "pregunta": "¿Qué zona es la de gas presente siempre?",
+  "respuesta": "Zona 0",
+  "cita": "RD 681/2003",
+  "seccion": "6. Zonas con riesgo (ATEX)",
+  "nivel": "clave"
+ },
+ {
+  "id": "EXPLO-016",
+  "pregunta": "¿Y la de polvo que aparece rara vez?",
+  "respuesta": "Zona 22",
+  "cita": "RD 681/2003",
+  "seccion": "6. Zonas con riesgo (ATEX)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EXPLO-017",
+  "pregunta": "¿Qué es inertizar?",
+  "respuesta": "Quitar oxígeno con un gas como el nitrógeno",
+  "cita": "Técnica de explosiones",
+  "seccion": "7. Cómo se evitan y se frenan",
+  "nivel": "clave"
+ },
+ {
+  "id": "EXPLO-018",
+  "pregunta": "¿Qué hace un panel de venteo?",
+  "respuesta": "Suelta la presión a un lugar seguro",
+  "cita": "Técnica de explosiones",
+  "seccion": "7. Cómo se evitan y se frenan",
+  "nivel": "clave"
+ }
+]

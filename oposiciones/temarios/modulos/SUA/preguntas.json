@@ -1,0 +1,218 @@
+[
+ {
+  "id": "SUA-N001",
+  "oficial": false,
+  "enunciado": "Un suelo tiene un Rd de 40. Su clase es la:",
+  "opciones": {
+   "a": "0.",
+   "b": "1.",
+   "c": "2.",
+   "d": "3."
+  },
+  "correcta": "c",
+  "cita": "CTE, DB SUA 1, tabla 1.1",
+  "explicacion": "Entre 35 y 45 es clase 2.",
+  "temas": {
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "SUA-N002",
+  "oficial": false,
+  "enunciado": "El baño de un hotel, con el suelo llano, necesita como mínimo clase:",
+  "opciones": {
+   "a": "2.",
+   "b": "0.",
+   "c": "1.",
+   "d": "3."
+  },
+  "correcta": "a",
+  "cita": "CTE, DB SUA 1, tabla 1.2",
+  "explicacion": "Es una zona interior húmeda con pendiente menor del 6 %.",
+  "temas": {
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "SUA-N003",
+  "oficial": false,
+  "enunciado": "Un balcón está a 4 metros del suelo. Su barandilla debe medir, al menos:",
+  "opciones": {
+   "a": "0,70 m.",
+   "b": "1,10 m.",
+   "c": "1,20 m.",
+   "d": "0,90 m."
+  },
+  "correcta": "d",
+  "cita": "CTE, DB SUA 1",
+  "explicacion": "Pasa a 1,10 si el desnivel supera los 6 metros.",
+  "temas": {
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "SUA-N004",
+  "oficial": false,
+  "enunciado": "En una escalera de uso general, la huella mínima en un tramo recto es de:",
+  "opciones": {
+   "a": "22 cm.",
+   "b": "28 cm.",
+   "c": "25 cm.",
+   "d": "32 cm."
+  },
+  "correcta": "b",
+  "cita": "CTE, DB SUA 1",
+  "explicacion": "22 cm es la de uso restringido.",
+  "temas": {
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "SUA-N005",
+  "oficial": false,
+  "enunciado": "En una escalera, la contrahuella mide 17 cm y la huella 30. Dos contrahuellas y una huella suman:",
+  "opciones": {
+   "a": "47 cm, y no cumple.",
+   "b": "64 cm, y cumple.",
+   "c": "77 cm, y no cumple.",
+   "d": "81 cm, y no cumple."
+  },
+  "correcta": "b",
+  "cita": "CTE, DB SUA 1",
+  "explicacion": "Debe estar entre 54 y 70 cm.",
+  "temas": {
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "SUA-N006",
+  "oficial": false,
+  "enunciado": "Una rampa accesible de 2,5 metros puede tener una pendiente máxima del:",
+  "opciones": {
+   "a": "6 %.",
+   "b": "8 %.",
+   "c": "16 %.",
+   "d": "10 %."
+  },
+  "correcta": "d",
+  "cita": "CTE, DB SUA 1",
+  "explicacion": "Es el límite para las de menos de 3 metros.",
+  "temas": {
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "SUA-N007",
+  "oficial": false,
+  "enunciado": "¿Qué iluminación mínima debe tener la zona de paso de un garaje interior?",
+  "opciones": {
+   "a": "50 lux.",
+   "b": "20 lux.",
+   "c": "100 lux.",
+   "d": "5 lux."
+  },
+  "correcta": "a",
+  "cita": "CTE, DB SUA 4",
+  "explicacion": "20 es para el exterior y 100 para el resto del interior.",
+  "temas": {
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "SUA-N008",
+  "oficial": false,
+  "enunciado": "La luz de emergencia se pone en marcha cuando la tensión baja del:",
+  "opciones": {
+   "a": "50 %.",
+   "b": "90 %.",
+   "c": "70 %.",
+   "d": "10 %."
+  },
+  "correcta": "c",
+  "cita": "CTE, DB SUA 4",
+  "explicacion": "Se considera fallo por debajo del 70 % de su valor.",
+  "temas": {
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "SUA-N009",
+  "oficial": false,
+  "enunciado": "A los 60 segundos del fallo, la luz de emergencia debe dar:",
+  "opciones": {
+   "a": "El 100 % del nivel.",
+   "b": "El 50 % del nivel.",
+   "c": "El 70 % del nivel.",
+   "d": "El 40 % del nivel."
+  },
+  "correcta": "a",
+  "cita": "CTE, DB SUA 4",
+  "explicacion": "A los 5 segundos debe dar ya la mitad.",
+  "temas": {
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "SUA-N010",
+  "oficial": false,
+  "enunciado": "En una vivienda, la barandilla no debe dejar pasar una bola de:",
+  "opciones": {
+   "a": "5 cm.",
+   "b": "15 cm.",
+   "c": "20 cm.",
+   "d": "10 cm."
+  },
+  "correcta": "d",
+  "cita": "CTE, DB SUA 1",
+  "explicacion": "Es para que no quepa la cabeza de un niño.",
+  "temas": {
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "SUA-N011",
+  "oficial": false,
+  "enunciado": "¿A qué altura mínima se colocan las luces de emergencia?",
+  "opciones": {
+   "a": "1 metro.",
+   "b": "1,5 metros.",
+   "c": "2 metros.",
+   "d": "3 metros."
+  },
+  "correcta": "c",
+  "cita": "CTE, DB SUA 4",
+  "explicacion": "Se mide sobre el nivel del suelo.",
+  "temas": {
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "SUA-N012",
+  "oficial": false,
+  "enunciado": "¿Dónde se exige alumbrado de emergencia?",
+  "opciones": {
+   "a": "En una sala para 20 personas, siempre.",
+   "b": "En una sala para 150 personas.",
+   "c": "En un aparcamiento cerrado de 60 m².",
+   "d": "En el salón de cada vivienda."
+  },
+  "correcta": "b",
+  "cita": "CTE, DB SUA 4",
+  "explicacion": "El límite para un recinto es pasar de 100 personas. Para aparcamientos, de 100 m².",
+  "temas": {
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ }
+]

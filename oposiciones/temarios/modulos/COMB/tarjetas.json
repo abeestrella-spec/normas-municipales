@@ -1,0 +1,242 @@
+[
+ {
+  "id": "COMB-001",
+  "pregunta": "¿Qué sistema de radio usa el CBCM?",
+  "respuesta": "TETRA",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 6",
+  "seccion": "1. Por qué importan las comunicaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "COMB-002",
+  "pregunta": "¿Qué diferencia hay entre redundancia y resiliencia?",
+  "respuesta": "Redundancia es tener varios sistemas; resiliencia, que aguanten condiciones extremas",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 1.2",
+  "seccion": "1. Por qué importan las comunicaciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "COMB-003",
+  "pregunta": "¿Qué relación hay entre frecuencia y longitud de onda?",
+  "respuesta": "Inversa: onda larga, frecuencia baja",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 2.1",
+  "seccion": "2. Ondas: lo mínimo que hay que saber",
+  "nivel": "basico"
+ },
+ {
+  "id": "COMB-004",
+  "pregunta": "¿Cómo se llama la altura máxima de la onda?",
+  "respuesta": "Amplitud",
+  "cita": "Examen de Operador 2018",
+  "seccion": "2. Ondas: lo mínimo que hay que saber",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-005",
+  "pregunta": "¿A qué velocidad se propagan las ondas electromagnéticas en el vacío?",
+  "respuesta": "A unos 300.000 km/s",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 2.1",
+  "seccion": "2. Ondas: lo mínimo que hay que saber",
+  "nivel": "basico"
+ },
+ {
+  "id": "COMB-006",
+  "pregunta": "¿Qué frecuencias tiene la banda VHF?",
+  "respuesta": "De 30 a 300 MHz",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 2.2.1",
+  "seccion": "3. Bandas de radio",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-007",
+  "pregunta": "¿Qué frecuencias tiene la banda UHF?",
+  "respuesta": "De 300 MHz a 3 GHz",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 2.2.1",
+  "seccion": "3. Bandas de radio",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-008",
+  "pregunta": "¿Qué frecuencias tiene la banda VLF y para qué se usa?",
+  "respuesta": "De 3 a 30 kHz; comunicación con submarinos",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 2.2.1",
+  "seccion": "3. Bandas de radio",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-009",
+  "pregunta": "¿Qué frecuencias tiene la banda HF?",
+  "respuesta": "De 3 a 30 MHz",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 2.2.1",
+  "seccion": "3. Bandas de radio",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-010",
+  "pregunta": "¿Qué ventajas tiene la FM sobre la AM?",
+  "respuesta": "Mejor sonido y menos interferencias y ruido",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 2.2.2",
+  "seccion": "4. Modulación, interferencias y atenuación",
+  "nivel": "basico"
+ },
+ {
+  "id": "COMB-011",
+  "pregunta": "¿Qué es la atenuación?",
+  "respuesta": "La pérdida de intensidad de la señal al propagarse",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 2.2.3",
+  "seccion": "4. Modulación, interferencias y atenuación",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-012",
+  "pregunta": "¿Qué sistema es analógico: PMR, DMR o TETRA?",
+  "respuesta": "PMR",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 3.1",
+  "seccion": "5. PMR, DMR y TETRA",
+  "nivel": "trampa"
+ },
+ {
+  "id": "COMB-013",
+  "pregunta": "¿Para quién se desarrolló TETRA?",
+  "respuesta": "Para la seguridad pública y los servicios de emergencia",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 3.3",
+  "seccion": "5. PMR, DMR y TETRA",
+  "nivel": "basico"
+ },
+ {
+  "id": "COMB-014",
+  "pregunta": "¿Qué alcance tiene el modo directo?",
+  "respuesta": "Normalmente 1 km como máximo, sin obstáculos",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 4.2",
+  "seccion": "6. Modo repetidor y modo directo",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-015",
+  "pregunta": "¿Qué modo funciona en un túnel o en el metro?",
+  "respuesta": "Solo el directo, con otro equipo cerca",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 4.1",
+  "seccion": "6. Modo repetidor y modo directo",
+  "nivel": "trampa"
+ },
+ {
+  "id": "COMB-016",
+  "pregunta": "¿Cuántas frecuencias usa cada modo?",
+  "respuesta": "El directo, la misma; el repetidor, una para transmitir y otra para recibir",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 4.2",
+  "seccion": "6. Modo repetidor y modo directo",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-017",
+  "pregunta": "¿Qué son DMO y TMO?",
+  "respuesta": "DMO, modo directo; TMO, modo red",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 6.4",
+  "seccion": "6. Modo repetidor y modo directo",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-018",
+  "pregunta": "¿Qué sistema trajo el acceso a Internet móvil?",
+  "respuesta": "GPRS",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 5.1.2",
+  "seccion": "7. Telefonía móvil y satélite",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-019",
+  "pregunta": "¿Qué satélites tienen menos latencia?",
+  "respuesta": "Los de órbita baja, LEO",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 5.2.1",
+  "seccion": "7. Telefonía móvil y satélite",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-020",
+  "pregunta": "¿Qué es AVL?",
+  "respuesta": "La función que envía la posición GPS de un vehículo o persona a la central",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 6.2",
+  "seccion": "8. Equipos TETRA del CBCM",
+  "nivel": "basico"
+ },
+ {
+  "id": "COMB-021",
+  "pregunta": "¿Qué función TETRA envía las claves de estado?",
+  "respuesta": "SDS, mensaje de estado",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 6.2",
+  "seccion": "8. Equipos TETRA del CBCM",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-022",
+  "pregunta": "¿Cuándo se usa el PTT de cable rizado?",
+  "respuesta": "En incendios forestales y asistencias técnicas",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 6.5.1",
+  "seccion": "8. Equipos TETRA del CBCM",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-023",
+  "pregunta": "¿Cuánto se espera tras pulsar el PTT?",
+  "respuesta": "Dos segundos",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 7.2",
+  "seccion": "9. Cómo se habla por radio",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-024",
+  "pregunta": "¿Cómo se dice el 1304 por radio?",
+  "respuesta": "Primero, tercero, negativo, cuarto",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 7.2",
+  "seccion": "9. Cómo se habla por radio",
+  "nivel": "trampa"
+ },
+ {
+  "id": "COMB-025",
+  "pregunta": "¿A quién se nombra primero al llamar?",
+  "respuesta": "Al receptor: \"CECOP de 21.30\"",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 7.2",
+  "seccion": "9. Cómo se habla por radio",
+  "nivel": "trampa"
+ },
+ {
+  "id": "COMB-026",
+  "pregunta": "¿Qué palabra finaliza la comunicación?",
+  "respuesta": "Recibido",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 7.2",
+  "seccion": "9. Cómo se habla por radio",
+  "nivel": "basico"
+ },
+ {
+  "id": "COMB-027",
+  "pregunta": "¿Cómo se dice \"no\" y \"sí\"?",
+  "respuesta": "\"Negativo november\" y \"Afirmativo sierra\"",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 7.2",
+  "seccion": "9. Cómo se habla por radio",
+  "nivel": "clave"
+ },
+ {
+  "id": "COMB-028",
+  "pregunta": "¿Quién puede dar la clave 4?",
+  "respuesta": "Solo el jefe de intervención",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 7.2",
+  "seccion": "10. Claves de estado",
+  "nivel": "trampa"
+ },
+ {
+  "id": "COMB-029",
+  "pregunta": "¿Qué claves se envían con botón y no de voz?",
+  "respuesta": "La 2 y la 6",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 7.2",
+  "seccion": "10. Claves de estado",
+  "nivel": "trampa"
+ },
+ {
+  "id": "COMB-030",
+  "pregunta": "¿Cuándo se da la clave 1?",
+  "respuesta": "Solo después de una clave 0",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 7.2",
+  "seccion": "10. Claves de estado",
+  "nivel": "clave"
+ }
+]

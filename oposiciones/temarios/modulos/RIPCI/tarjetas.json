@@ -1,0 +1,242 @@
+[
+ {
+  "id": "RIPCI-001",
+  "pregunta": "¿Qué reglamento aprueba el RD 513/2017?",
+  "respuesta": "El de instalaciones de protección contra incendios (RIPCI)",
+  "cita": "RD 513/2017",
+  "seccion": "1. Qué es el RIPCI",
+  "nivel": "basico"
+ },
+ {
+  "id": "RIPCI-002",
+  "pregunta": "¿El RIPCI dice dónde poner los equipos o cómo deben ser?",
+  "respuesta": "Cómo deben ser",
+  "cita": "RD 513/2017",
+  "seccion": "1. Qué es el RIPCI",
+  "nivel": "trampa"
+ },
+ {
+  "id": "RIPCI-003",
+  "pregunta": "¿Una puerta cortafuegos es protección activa o pasiva?",
+  "respuesta": "Pasiva",
+  "cita": "RSCIEI, art. 3",
+  "seccion": "2. Activa y pasiva",
+  "nivel": "basico"
+ },
+ {
+  "id": "RIPCI-004",
+  "pregunta": "Distancia máxima hasta un pulsador de alarma",
+  "respuesta": "25 metros",
+  "cita": "RD 513/2017, anexo I, 1",
+  "seccion": "3. Detección y alarma",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-005",
+  "pregunta": "¿Con cuánto ruido hacen falta señales visuales de alarma?",
+  "respuesta": "Más de 60 dB(A)",
+  "cita": "RD 513/2017, anexo I, 1",
+  "seccion": "3. Detección y alarma",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-006",
+  "pregunta": "¿Qué tres partes tiene un abastecimiento de agua?",
+  "respuesta": "Fuentes, equipos de impulsión y red de tuberías",
+  "cita": "RD 513/2017, anexo I, 2",
+  "seccion": "4. Abastecimiento de agua",
+  "nivel": "basico"
+ },
+ {
+  "id": "RIPCI-007",
+  "pregunta": "Distancia máxima entre hidrantes en zona urbana",
+  "respuesta": "200 metros (cayó en 2025)",
+  "cita": "RD 513/2017, anexo I, 3",
+  "seccion": "5. Hidrantes",
+  "nivel": "trampa"
+ },
+ {
+  "id": "RIPCI-008",
+  "pregunta": "Distancia máxima entre hidrantes en zona no urbana",
+  "respuesta": "80 metros (cayó en 2025)",
+  "cita": "RD 513/2017, anexo I, 3",
+  "seccion": "5. Hidrantes",
+  "nivel": "trampa"
+ },
+ {
+  "id": "RIPCI-009",
+  "pregunta": "Caudal mínimo por boca de hidrante",
+  "respuesta": "500 litros por minuto",
+  "cita": "RD 513/2017, anexo I, 3",
+  "seccion": "5. Hidrantes",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-010",
+  "pregunta": "¿Qué hidrante de columna se pone si hay heladas?",
+  "respuesta": "El de tipo C",
+  "cita": "RD 513/2017, anexo I, 3",
+  "seccion": "5. Hidrantes",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-011",
+  "pregunta": "¿Qué llave abre un hidrante bajo tierra?",
+  "respuesta": "Cuadradillo de 25 mm",
+  "cita": "RD 513/2017, anexo I, 3",
+  "seccion": "5. Hidrantes",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-012",
+  "pregunta": "¿Hasta qué peso un extintor es portátil?",
+  "respuesta": "20 kg",
+  "cita": "RD 513/2017, anexo I, 4",
+  "seccion": "6. Extintores",
+  "nivel": "basico"
+ },
+ {
+  "id": "RIPCI-013",
+  "pregunta": "Recorrido máximo hasta un extintor",
+  "respuesta": "15 metros",
+  "cita": "RD 513/2017, anexo I, 4",
+  "seccion": "6. Extintores",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-014",
+  "pregunta": "¿Qué arde en un fuego de clase F?",
+  "respuesta": "Aceites y grasas de cocina",
+  "cita": "RD 513/2017, anexo I, 4",
+  "seccion": "6. Extintores",
+  "nivel": "basico"
+ },
+ {
+  "id": "RIPCI-015",
+  "pregunta": "¿Qué arde en un fuego de clase D?",
+  "respuesta": "Metales",
+  "cita": "RD 513/2017, anexo I, 4",
+  "seccion": "6. Extintores",
+  "nivel": "basico"
+ },
+ {
+  "id": "RIPCI-016",
+  "pregunta": "Caudal y presión mínimos de una BIE de 25 mm",
+  "respuesta": "85 l/min y 4 bar",
+  "cita": "RD 513/2017, anexo I, 5",
+  "seccion": "7. Bocas de incendio equipadas",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-017",
+  "pregunta": "Caudal y presión mínimos de una BIE de 45 mm",
+  "respuesta": "160 l/min y 3,5 bar",
+  "cita": "RD 513/2017, anexo I, 5",
+  "seccion": "7. Bocas de incendio equipadas",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-018",
+  "pregunta": "Longitud máxima de la manguera plana de una BIE",
+  "respuesta": "20 metros",
+  "cita": "RD 513/2017, anexo I, 5",
+  "seccion": "7. Bocas de incendio equipadas",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-019",
+  "pregunta": "¿Cómo se calcula el radio de acción de una BIE?",
+  "respuesta": "Longitud de la manguera más 5 metros",
+  "cita": "RD 513/2017, anexo I, 5",
+  "seccion": "7. Bocas de incendio equipadas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "RIPCI-020",
+  "pregunta": "Separación máxima entre dos BIE",
+  "respuesta": "50 metros",
+  "cita": "RD 513/2017, anexo I, 5",
+  "seccion": "7. Bocas de incendio equipadas",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-021",
+  "pregunta": "¿En qué plantas tiene salidas la columna seca ascendente?",
+  "respuesta": "Pares hasta la octava y todas a partir de ella (cayó en 2023)",
+  "cita": "RD 513/2017, anexo I, 6",
+  "seccion": "8. Columna seca",
+  "nivel": "trampa"
+ },
+ {
+  "id": "RIPCI-022",
+  "pregunta": "¿De cuánto son los racores de la toma en fachada?",
+  "respuesta": "De 70 mm",
+  "cita": "RD 513/2017, anexo I, 6",
+  "seccion": "8. Columna seca",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-023",
+  "pregunta": "¿De cuánto son los racores de las salidas en planta?",
+  "respuesta": "De 45 mm",
+  "cita": "RD 513/2017, anexo I, 6",
+  "seccion": "8. Columna seca",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-024",
+  "pregunta": "¿A qué altura están las bocas de la columna seca?",
+  "respuesta": "A 0,90 metros",
+  "cita": "RD 513/2017, anexo I, 6",
+  "seccion": "8. Columna seca",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-025",
+  "pregunta": "¿Cada cuántas plantas hay válvula de seccionamiento?",
+  "respuesta": "Cada cuatro, en la columna ascendente",
+  "cita": "RD 513/2017, anexo I, 6",
+  "seccion": "8. Columna seca",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-026",
+  "pregunta": "Recorrido máximo hasta una columna seca",
+  "respuesta": "Menos de 60 metros",
+  "cita": "RD 513/2017, anexo I, 6",
+  "seccion": "8. Columna seca",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-027",
+  "pregunta": "¿Por qué la extinción por gas tiene retardo?",
+  "respuesta": "Para que la gente evacue antes de la descarga",
+  "cita": "RD 513/2017, anexo I, 11",
+  "seccion": "9. Extinción automática",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-028",
+  "pregunta": "¿Cómo apaga una manta ignífuga?",
+  "respuesta": "Por sofocación",
+  "cita": "RD 513/2017, anexo I, 14",
+  "seccion": "10. Humo, mantas y luz",
+  "nivel": "basico"
+ },
+ {
+  "id": "RIPCI-029",
+  "pregunta": "¿Cada cuánto se timbra un extintor?",
+  "respuesta": "Cada 5 años, y se retimbra tres veces",
+  "cita": "RD 513/2017, anexo II",
+  "seccion": "11. Mantenimiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "RIPCI-030",
+  "pregunta": "¿Cada cuánto se prueba a presión la columna seca?",
+  "respuesta": "Cada 5 años",
+  "cita": "RD 513/2017, anexo II",
+  "seccion": "11. Mantenimiento",
+  "nivel": "clave"
+ }
+]

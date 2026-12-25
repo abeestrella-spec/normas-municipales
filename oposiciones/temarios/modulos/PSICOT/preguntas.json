@@ -1,0 +1,956 @@
+[
+ {
+  "id": "PSICOT-N001",
+  "oficial": false,
+  "enunciado": "Verbal. MANGUERA es a AGUA como CABLE es a:",
+  "opciones": {
+   "a": "Enchufe",
+   "b": "Cobre",
+   "c": "Electricidad",
+   "d": "Bombilla"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "La manguera conduce agua y el cable conduce electricidad.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N002",
+  "oficial": false,
+  "enunciado": "Verbal. ¿Qué palabra significa lo mismo que SOFOCAR?",
+  "opciones": {
+   "a": "Extinguir",
+   "b": "Avivar",
+   "c": "Propagar",
+   "d": "Advertir"
+  },
+  "correcta": "a",
+  "cita": "Ejercicio propio",
+  "explicacion": "Sofocar un fuego es apagarlo.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N003",
+  "oficial": false,
+  "enunciado": "Verbal. ¿Qué palabra es la contraria de NEGLIGENTE?",
+  "opciones": {
+   "a": "Descuidado",
+   "b": "Indolente",
+   "c": "Distraído",
+   "d": "Diligente"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "Negligente es quien descuida lo suyo. Diligente, quien pone cuidado.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N004",
+  "oficial": false,
+  "enunciado": "Verbal. ¿Qué palabra no pertenece al grupo?",
+  "opciones": {
+   "a": "Hacha",
+   "b": "Camilla",
+   "c": "Sierra",
+   "d": "Cizalla"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "Las otras tres cortan.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N005",
+  "oficial": false,
+  "enunciado": "Verbal. ¿Qué palabra significa lo mismo que INDEMNE?",
+  "opciones": {
+   "a": "Herido",
+   "b": "Ileso",
+   "c": "Inocente",
+   "d": "Indeciso"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "Salir indemne es salir sin daño.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N006",
+  "oficial": false,
+  "enunciado": "Verbal. PRÓLOGO es a LIBRO como OBERTURA es a:",
+  "opciones": {
+   "a": "Orquesta",
+   "b": "Teatro",
+   "c": "Partitura",
+   "d": "Ópera"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "El prólogo abre el libro y la obertura abre la ópera.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N007",
+  "oficial": false,
+  "enunciado": "Razonamiento. ¿Qué número sigue? 3, 6, 11, 18, 27, …",
+  "opciones": {
+   "a": "38",
+   "b": "36",
+   "c": "37",
+   "d": "40"
+  },
+  "correcta": "a",
+  "cita": "Ejercicio propio",
+  "explicacion": "Las diferencias son 3, 5, 7 y 9. La siguiente es 11.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N008",
+  "oficial": false,
+  "enunciado": "Razonamiento. ¿Qué número sigue? 2, 6, 4, 12, 10, 30, …",
+  "opciones": {
+   "a": "60",
+   "b": "32",
+   "c": "28",
+   "d": "90"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Se multiplica por 3 y se resta 2, por turnos.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N009",
+  "oficial": false,
+  "enunciado": "Numérica. Un depósito tiene 3.000 litros. Dos mangueras sacan 250 y 350 litros por minuto a la vez. ¿Cuánto tarda en vaciarse?",
+  "opciones": {
+   "a": "5 minutos",
+   "b": "6 minutos",
+   "c": "10 minutos",
+   "d": "12 minutos"
+  },
+  "correcta": "a",
+  "cita": "Ejercicio propio",
+  "explicacion": "Juntas sacan 600 litros por minuto. 3.000 entre 600 son 5.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N010",
+  "oficial": false,
+  "enunciado": "Numérica. Seis personas hacen un trabajo en 4 horas. ¿Cuánto tardan ocho al mismo ritmo?",
+  "opciones": {
+   "a": "2 horas",
+   "b": "5 horas y 20 minutos",
+   "c": "3 horas y 30 minutos",
+   "d": "3 horas"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "Son 24 horas de trabajo. Entre ocho personas, 3.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N011",
+  "oficial": false,
+  "enunciado": "Numérica. Un equipo cuesta 1.200 euros y tiene un 15 % de descuento. ¿Cuánto se paga?",
+  "opciones": {
+   "a": "1.080 euros",
+   "b": "1.185 euros",
+   "c": "1.020 euros",
+   "d": "980 euros"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "El 15 % de 1.200 es 180. 1.200 menos 180 son 1.020.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N012",
+  "oficial": false,
+  "enunciado": "Numérica. ¿Cuánto se tarda en recorrer 18 km a 72 km/h?",
+  "opciones": {
+   "a": "12 minutos",
+   "b": "15 minutos",
+   "c": "18 minutos",
+   "d": "25 minutos"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "A 72 km/h se hacen 1,2 km por minuto. 18 entre 1,2 son 15.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N013",
+  "oficial": false,
+  "enunciado": "Numérica. De 240 avisos, 3/8 son incendios, y la quinta parte de esos incendios son falsas alarmas. ¿Cuántas falsas alarmas de incendio hubo?",
+  "opciones": {
+   "a": "48",
+   "b": "90",
+   "c": "18",
+   "d": "30"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "3/8 de 240 son 90. La quinta parte de 90 son 18.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N014",
+  "oficial": false,
+  "enunciado": "Numérica. La media de cinco guardias es de 12 salidas. Las cuatro primeras suman 45. ¿Cuántas hubo en la quinta?",
+  "opciones": {
+   "a": "15",
+   "b": "12",
+   "c": "9",
+   "d": "17"
+  },
+  "correcta": "a",
+  "cita": "Ejercicio propio",
+  "explicacion": "Cinco por 12 son 60. 60 menos 45 son 15.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N015",
+  "oficial": false,
+  "enunciado": "Razonamiento. Todos los que están de guardia llevan radio. Luis no lleva radio. Por tanto:",
+  "opciones": {
+   "a": "Luis está de guardia sin radio",
+   "b": "Quien lleva radio está siempre de guardia",
+   "c": "No se puede saber nada de Luis",
+   "d": "Luis no está de guardia"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "Si estuviera de guardia, llevaría radio.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N016",
+  "oficial": false,
+  "enunciado": "Razonamiento. Ana llegó antes que Bea. Carla llegó después que Bea. Dani llegó antes que Ana. ¿Quién llegó en tercer lugar?",
+  "opciones": {
+   "a": "Ana",
+   "b": "Bea",
+   "c": "Carla",
+   "d": "Dani"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "El orden es Dani, Ana, Bea y Carla.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N017",
+  "oficial": false,
+  "enunciado": "Razonamiento. ¿Qué letra sigue, en el abecedario sin la eñe? B, D, G, K, …",
+  "opciones": {
+   "a": "O",
+   "b": "P",
+   "c": "N",
+   "d": "Q"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "Se avanza 2, 3, 4 y ahora 5 letras: de K a P.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N018",
+  "oficial": false,
+  "enunciado": "Razonamiento. Si suena la alarma, sale el vehículo. El vehículo no ha salido. Por tanto:",
+  "opciones": {
+   "a": "La alarma ha sonado tarde",
+   "b": "El vehículo está averiado",
+   "c": "La alarma puede haber sonado",
+   "d": "La alarma no ha sonado"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "Si hubiera sonado, el vehículo habría salido.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N019",
+  "oficial": false,
+  "enunciado": "Razonamiento. Algunos conductores son buceadores. Todos los buceadores saben nadar. Por tanto:",
+  "opciones": {
+   "a": "Algunos conductores saben nadar",
+   "b": "Todos los conductores saben nadar",
+   "c": "Ningún conductor sabe nadar",
+   "d": "Todos los que nadan son buceadores"
+  },
+  "correcta": "a",
+  "cita": "Ejercicio propio",
+  "explicacion": "Los conductores que bucean saben nadar. De los demás no se sabe nada.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N020",
+  "oficial": false,
+  "enunciado": "Razonamiento. Es falso que «todos los equipos están en buen estado». Entonces es seguro que:",
+  "opciones": {
+   "a": "Todos los equipos están mal",
+   "b": "Ningún equipo está bien",
+   "c": "Al menos un equipo está mal",
+   "d": "La mayoría de los equipos está mal"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Para que falle un «todos» basta con uno.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N021",
+  "oficial": false,
+  "enunciado": "Mecánica. Una rueda de 20 dientes gira a 60 vueltas por minuto y mueve otra de 40 dientes en contacto con ella. La segunda gira:",
+  "opciones": {
+   "a": "A 30 vueltas y en sentido contrario",
+   "b": "A 30 vueltas y en el mismo sentido",
+   "c": "A 120 vueltas y en sentido contrario",
+   "d": "A 120 vueltas y en el mismo sentido"
+  },
+  "correcta": "a",
+  "cita": "Ejercicio propio",
+  "explicacion": "El doble de dientes, la mitad de velocidad. Dos ruedas que se tocan giran al revés.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N022",
+  "oficial": false,
+  "enunciado": "Mecánica. Tres ruedas dentadas están en fila, cada una en contacto con la siguiente. La primera gira a la derecha. ¿Y la tercera?",
+  "opciones": {
+   "a": "A la izquierda",
+   "b": "No gira",
+   "c": "Depende de su tamaño",
+   "d": "A la derecha"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "La segunda gira a la izquierda y la tercera vuelve a la derecha.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N023",
+  "oficial": false,
+  "enunciado": "Mecánica. ¿Qué fuerza hace falta para subir un peso de 600 N con una polea móvil, sin contar rozamientos ni el peso de la polea?",
+  "opciones": {
+   "a": "600 N",
+   "b": "1.200 N",
+   "c": "300 N",
+   "d": "150 N"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "La polea móvil reparte el peso entre dos tramos de cuerda.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N024",
+  "oficial": false,
+  "enunciado": "Mecánica. En una palanca hay un peso de 800 N a 0,5 m del apoyo. ¿Qué fuerza lo equilibra a 2 m, al otro lado?",
+  "opciones": {
+   "a": "400 N",
+   "b": "200 N",
+   "c": "1.600 N",
+   "d": "3.200 N"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "800 por 0,5 son 400. 400 entre 2 son 200.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N025",
+  "oficial": false,
+  "enunciado": "Mecánica. Dos depósitos abiertos tienen agua a la misma altura, pero uno es más ancho. La presión en el fondo es:",
+  "opciones": {
+   "a": "Mayor en el ancho",
+   "b": "Mayor en el estrecho",
+   "c": "Igual en los dos",
+   "d": "Nula en los dos si no sale agua"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "La presión del agua depende de la altura, no de la anchura.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N026",
+  "oficial": false,
+  "enunciado": "Mecánica. Dos poleas están unidas por una correa cruzada. Si la primera gira a la derecha, la segunda gira:",
+  "opciones": {
+   "a": "A la izquierda",
+   "b": "A la derecha",
+   "c": "A la derecha, pero más despacio",
+   "d": "No puede girar"
+  },
+  "correcta": "a",
+  "cita": "Ejercicio propio",
+  "explicacion": "La correa cruzada cambia el sentido. La normal lo mantiene.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N027",
+  "oficial": false,
+  "enunciado": "Ortografía. ¿Qué frase está bien escrita?",
+  "opciones": {
+   "a": "El vehículo viró hacía la izquierda",
+   "b": "El veículo viró hacia la izquierda",
+   "c": "El vehículo biró hacia la izquierda",
+   "d": "El vehículo viró hacia la izquierda"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "«Hacia» sin tilde indica dirección. «Hacía» es del verbo hacer.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N028",
+  "oficial": false,
+  "enunciado": "Ortografía. ¿Qué frase está bien escrita?",
+  "opciones": {
+   "a": "Ha hechado agua sobre el foco",
+   "b": "Ha echado agua sobre el foco",
+   "c": "A echado agua sobre el foco",
+   "d": "Ha echado agua sobre el fóco"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "Echar se escribe sin hache. «Ha» del verbo haber, con hache.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N029",
+  "oficial": false,
+  "enunciado": "Ortografía. ¿Qué pareja está bien escrita?",
+  "opciones": {
+   "a": "Exámen, exámenes",
+   "b": "Examen, exámenes",
+   "c": "Examen, examenes",
+   "d": "Exámen, examenes"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "«Examen» es llana acabada en n: sin tilde. «Exámenes» es esdrújula: con tilde.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N030",
+  "oficial": false,
+  "enunciado": "Ortografía. ¿Qué frase está bien escrita?",
+  "opciones": {
+   "a": "No sabemos porque cayó el muro",
+   "b": "No sabemos porqué cayó el muro",
+   "c": "No sabemos por que cayó el muro",
+   "d": "No sabemos por qué cayó el muro"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "Es una pregunta indirecta: «por qué», separado y con tilde.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N031",
+  "oficial": false,
+  "enunciado": "Ortografía. ¿Qué palabra está bien escrita?",
+  "opciones": {
+   "a": "Absorber",
+   "b": "Absorver",
+   "c": "Habsorber",
+   "d": "Obsorber"
+  },
+  "correcta": "a",
+  "cita": "Ejercicio propio",
+  "explicacion": "Absorber lleva dos bes.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N032",
+  "oficial": false,
+  "enunciado": "Espacial. Miras al norte. Giras 90 grados a la derecha, luego media vuelta y luego 90 grados a la izquierda. ¿Hacia dónde miras?",
+  "opciones": {
+   "a": "Norte",
+   "b": "Este",
+   "c": "Sur",
+   "d": "Oeste"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Norte, este, oeste y sur.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N033",
+  "oficial": false,
+  "enunciado": "Espacial. Se pinta por fuera un cubo grande hecho con 27 cubitos (3 × 3 × 3). ¿Cuántos cubitos tienen exactamente dos caras pintadas?",
+  "opciones": {
+   "a": "12",
+   "b": "8",
+   "c": "6",
+   "d": "18"
+  },
+  "correcta": "a",
+  "cita": "Ejercicio propio",
+  "explicacion": "Son los del centro de cada arista, y un cubo tiene 12 aristas.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N034",
+  "oficial": false,
+  "enunciado": "Espacial. Caminas 3 km al norte y 4 km al este. ¿A qué distancia en línea recta estás del punto de salida?",
+  "opciones": {
+   "a": "7 km",
+   "b": "6 km",
+   "c": "3,5 km",
+   "d": "5 km"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "Triángulo de lados 3, 4 y 5.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N035",
+  "oficial": false,
+  "enunciado": "Atención. ¿Cuántas veces aparece el 7? 7 1 4 7 9 7 1 2 7 4 1 7 7 3 1 7",
+  "opciones": {
+   "a": "6",
+   "b": "8",
+   "c": "7",
+   "d": "5"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Cuenta en un solo sentido, sin volver atrás.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N036",
+  "oficial": false,
+  "enunciado": "Atención. ¿En qué pareja son iguales los dos códigos?",
+  "opciones": {
+   "a": "BR4017-XK / BR4071-XK",
+   "b": "BR4071-XK / BR4071-XK",
+   "c": "BR4071-XK / BR4071-KX",
+   "d": "BR4071-XK / 8R4071-XK"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "En las otras cambia el orden de dos cifras, el de dos letras, o hay un 8 en lugar de una B.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N037",
+  "oficial": false,
+  "enunciado": "Atención. ¿Cuántas letras A hay en esta frase? LA BRIGADA SALE A LA CALLE",
+  "opciones": {
+   "a": "8",
+   "b": "9",
+   "c": "7",
+   "d": "6"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Por palabras: 1, 2, 1, 1, 1, 1. En total, 7.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N038",
+  "oficial": false,
+  "enunciado": "En la oposición de Bombero de Salamanca de 2025, la aptitud mental general se superaba con un percentil igual o superior a:",
+  "opciones": {
+   "a": "50",
+   "b": "40",
+   "c": "56",
+   "d": "65"
+  },
+  "correcta": "a",
+  "cita": "Anuncio del Tribunal, 28-3-2025",
+  "explicacion": "Percentil 50, es decir, igual o mejor que la mitad del grupo de comparación.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N039",
+  "oficial": false,
+  "enunciado": "En Salamanca, en 2025, ¿qué puntuación T se pedía en responsabilidad?",
+  "opciones": {
+   "a": "50 o más",
+   "b": "50 o menos",
+   "c": "65 o más",
+   "d": "56 o más"
+  },
+  "correcta": "d",
+  "cita": "Anuncio del Tribunal, 28-3-2025",
+  "explicacion": "Es el listón más alto de los rasgos: 56 o más.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N040",
+  "oficial": false,
+  "enunciado": "En Salamanca, en 2025, ¿qué puntuación T se pedía en neuroticismo?",
+  "opciones": {
+   "a": "50 o más",
+   "b": "50 o menos",
+   "c": "56 o más",
+   "d": "36 o menos"
+  },
+  "correcta": "b",
+  "cita": "Anuncio del Tribunal, 28-3-2025",
+  "explicacion": "Neuroticismo es lo contrario de estabilidad emocional: interesa que sea bajo.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N041",
+  "oficial": false,
+  "enunciado": "El modelo de selección de 2025 en Salamanca era «no compensatorio». Significa que:",
+  "opciones": {
+   "a": "Una nota alta compensa otra baja",
+   "b": "Hay que superar todos los criterios",
+   "c": "Se hace la media de todas las pruebas",
+   "d": "Solo cuenta la prueba de aptitudes"
+  },
+  "correcta": "b",
+  "cita": "Anuncio del Tribunal, 28-3-2025",
+  "explicacion": "En la repetición de julio de 2025 de la oposición de 2022 se usó el modelo contrario, el compensatorio.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N042",
+  "oficial": false,
+  "enunciado": "En los tests de aptitudes de Salamanca de 2025, los errores:",
+  "opciones": {
+   "a": "Restaban un tercio",
+   "b": "Restaban un cuarto",
+   "c": "Anulaban la prueba si pasaban de diez",
+   "d": "No restaban"
+  },
+  "correcta": "d",
+  "cita": "Anuncio del Tribunal, 28-3-2025",
+  "explicacion": "Conviene contestar todo. En la Comunidad de Madrid ocurre lo contrario.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N043",
+  "oficial": false,
+  "enunciado": "¿Qué tipo de entrevista prevén las bases de Bombero de Salamanca de 2024?",
+  "opciones": {
+   "a": "Semiestructurada",
+   "b": "Libre",
+   "c": "Grupal",
+   "d": "Telefónica"
+  },
+  "correcta": "a",
+  "cita": "Bases de Salamanca, BOP 2-12-2024",
+  "explicacion": "Está basada en el perfil profesional del puesto.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N044",
+  "oficial": false,
+  "enunciado": "¿Qué plazo dan las bases de Salamanca de 2024 para alegar contra el resultado de la prueba de aptitud psíquica?",
+  "opciones": {
+   "a": "Cinco días hábiles",
+   "b": "Diez días hábiles",
+   "c": "Cinco días naturales",
+   "d": "Un mes"
+  },
+  "correcta": "c",
+  "cita": "Bases de Salamanca, BOP 2-12-2024",
+  "explicacion": "Ojo: para el reconocimiento médico son cinco días hábiles.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N045",
+  "oficial": false,
+  "enunciado": "En un test de personalidad, las escalas de validez sirven para:",
+  "opciones": {
+   "a": "Detectar respuestas falseadas",
+   "b": "Medir la inteligencia general",
+   "c": "Sumar puntos a la nota final",
+   "d": "Comprobar los conocimientos del temario"
+  },
+  "correcta": "a",
+  "cita": "Anuncio previo, 7-11-2023",
+  "explicacion": "Si aparece distorsión, el perfil puede no ser válido.",
+  "temas": {
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N046",
+  "oficial": false,
+  "enunciado": "¿Cuántas preguntas, sin contar las de reserva, tiene el cuestionario psicotécnico de Bombero de la Comunidad de Madrid de 2026?",
+  "opciones": {
+   "a": "33",
+   "b": "44",
+   "c": "50",
+   "d": "40"
+  },
+  "correcta": "d",
+  "cita": "Orden 877/2026, base octava",
+  "explicacion": "Son 40, más 4 de reserva, en 44 minutos. En 2019 eran 33.",
+  "temas": {
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N047",
+  "oficial": false,
+  "enunciado": "En el psicotécnico de Bombero de la Comunidad de Madrid, una respuesta errónea:",
+  "opciones": {
+   "a": "No resta",
+   "b": "Resta un cuarto",
+   "c": "Resta un tercio",
+   "d": "Resta la mitad"
+  },
+  "correcta": "c",
+  "cita": "Orden 877/2026, base octava",
+  "explicacion": "Un tercio del valor de una correcta. En blanco no resta.",
+  "temas": {
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N048",
+  "oficial": false,
+  "enunciado": "¿Cuál de estos parámetros no figura en el psicotécnico de Bombero de la Comunidad de Madrid de 2026?",
+  "opciones": {
+   "a": "Razonamiento espacial",
+   "b": "Ortografía",
+   "c": "Medición de la atención",
+   "d": "Razonamiento abstracto y concreto"
+  },
+  "correcta": "b",
+  "cita": "Orden 877/2026, base octava",
+  "explicacion": "La ortografía se mide en Salamanca.",
+  "temas": {
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N049",
+  "oficial": false,
+  "enunciado": "Según el Tribunal Supremo (sentencia 74/2022), si el perfil y los criterios de corrección de un psicotécnico no están en las bases:",
+  "opciones": {
+   "a": "Se publican con los resultados",
+   "b": "Se reservan por ser secretos técnicos",
+   "c": "Se publican antes de la prueba",
+   "d": "Se entregan solo a quien presente un recurso"
+  },
+  "correcta": "c",
+  "cita": "STS 74/2022, de 27 de enero (rec. 8179/2019)",
+  "explicacion": "Lo exigen la publicidad y la transparencia del proceso.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N050",
+  "oficial": false,
+  "enunciado": "Según el Tribunal Supremo (sentencia 705/2024), ¿qué debe contener, como mínimo, la motivación de un «no apto» en una entrevista personal?",
+  "opciones": {
+   "a": "Fuentes, criterios y porqué del resultado",
+   "b": "La firma del psicólogo y la fecha",
+   "c": "La nota numérica y la media del resto de aspirantes",
+   "d": "La referencia a la discrecionalidad técnica del tribunal"
+  },
+  "correcta": "a",
+  "cita": "STS 705/2024, de 25 de abril (rec. 4854/2022), FJ 4.º",
+  "explicacion": "Las tres cosas, referidas al aspirante concreto.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N051",
+  "oficial": false,
+  "enunciado": "Si un juez anula un «no apto» por falta de motivación, según el Tribunal Supremo (sentencia 942/2024):",
+  "opciones": {
+   "a": "Debe repetir siempre la entrevista",
+   "b": "Debe anular toda la oposición",
+   "c": "Solo puede dar una indemnización",
+   "d": "Puede declarar apto al aspirante"
+  },
+  "correcta": "d",
+  "cita": "STS 942/2024, de 29 de mayo (rec. 5721/2022)",
+  "explicacion": "Puede hacerlo si las pruebas del juicio, sobre todo una pericial, le convencen.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "PSICOT-N052",
+  "oficial": false,
+  "enunciado": "¿Qué plazo hay para presentar un recurso de alzada contra un acto expreso?",
+  "opciones": {
+   "a": "Diez días",
+   "b": "Un mes",
+   "c": "Quince días",
+   "d": "Tres meses"
+  },
+  "correcta": "b",
+  "cita": "Ley 39/2015, art. 122.1",
+  "explicacion": "Tres meses es el plazo que tiene la Administración para resolverlo.",
+  "temas": {
+   "ayto-salamanca-bombero": 0,
+   "cam-bombero": 0
+  },
+  "probable": true
+ }
+]

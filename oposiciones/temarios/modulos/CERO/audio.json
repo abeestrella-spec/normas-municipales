@@ -1,0 +1,191 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Las fichas de activación sin volverse loco",
+   "temas": {
+    "cam-operador": [
+     11
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema once, el Procedimiento CERO. Es el corazón del trabajo de sala, y también el tema con más tablas."
+    },
+    {
+     "p": "B",
+     "t": "He visto las fichas. Son más de sesenta. Me ha dado un ataque."
+    },
+    {
+     "p": "A",
+     "t": "Normal. Pero te doy un dato: en el examen de dos mil veinticinco las cinco preguntas de este tema salieron de las fichas. Así que hay que saberlas, pero con método."
+    },
+    {
+     "p": "B",
+     "t": "Dame el método."
+    },
+    {
+     "p": "A",
+     "t": "Primero la regla de quién activa. La primera alarma la activas tú, el operador. La segunda y la tercera las decide J dos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si es clarísimo que es una segunda?"
+    },
+    {
+     "p": "A",
+     "t": "El operador de radio activa y, a la vez, otro compañero avisa a J dos, que confirma o cambia. No se pierde tiempo."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y los recursos de la segunda sustituyen a los de la primera?"
+    },
+    {
+     "p": "A",
+     "t": "No, se suman. Activar un grado incluye los anteriores. Ahora sí, las fichas. Empezamos por la vivienda, contando con los dedos. Una vivienda, primera. Dos, segunda. Tres o más, tercera."
+    },
+    {
+     "p": "B",
+     "t": "Uno, dos, tres. Fácil."
+    },
+    {
+     "p": "A",
+     "t": "Pero hay cosas que suben una vivienda a segunda: que sea de noche, que haya que rescatar a alguien, que el bloque tenga más de cuatro alturas o que haya viento intenso."
+    },
+    {
+     "p": "B",
+     "t": "¿Y R más tres?"
+    },
+    {
+     "p": "A",
+     "t": "R más tres son justo cuatro alturas. Todavía es primera. En el examen preguntaron por un R más tres y la respuesta era el viento."
+    },
+    {
+     "p": "B",
+     "t": "Y si es de noche y encima hay dos viviendas..."
+    },
+    {
+     "p": "A",
+     "t": "Circunstancia de segunda más noche, tercera. Noche es de once a siete."
+    },
+    {
+     "p": "B",
+     "t": "Vamos al hospital."
+    },
+    {
+     "p": "A",
+     "t": "Cuarenta y cien. Menos de cuarenta camas, primera, si es de día y una sola habitación. De cuarenta a cien, segunda. Más de cien, tercera. Y la de examen: de cuarenta a cien, de noche, tercera."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en los demás edificios, los metros?"
+    },
+    {
+     "p": "A",
+     "t": "Administrativo y comercial, quinientos. Espectáculos, trescientos. Y el tope de dos mil para la tercera en administrativo y espectáculos."
+    },
+    {
+     "p": "B",
+     "t": "¿El colegio?"
+    },
+    {
+     "p": "A",
+     "t": "El colegio va por horario. No lectivo, primera. Lectivo, segunda. Y lectivo en un edificio de más de cuatro plantas, tercera."
+    },
+    {
+     "p": "B",
+     "t": "Tiene lógica. Hay niños dentro."
+    },
+    {
+     "p": "A",
+     "t": "Esa es la idea que quiero que te quedes. Las fichas suben cuando hay más gente en peligro o es más difícil sacarla. Por ejemplo, el garaje."
+    },
+    {
+     "p": "B",
+     "t": "Cuanto más abajo, peor."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Sótano uno, primera. Sótano dos, segunda. Sótano tres, tercera."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la galería?"
+    },
+    {
+     "p": "A",
+     "t": "Veinticinco metros. Más larga, segunda. También cayó. Y en los túneles, trescientos metros a la boca."
+    },
+    {
+     "p": "B",
+     "t": "Vamos a los rescates."
+    },
+    {
+     "p": "A",
+     "t": "Ascensor. Encerrado, primera. Atrapado entre la cabina y el hueco, segunda."
+    },
+    {
+     "p": "B",
+     "t": "Tren."
+    },
+    {
+     "p": "A",
+     "t": "Mercancías, primera. Viajeros, segunda, aunque no haya atrapados. Y si hay atrapados dentro del tren de viajeros, tercera."
+    },
+    {
+     "p": "B",
+     "t": "Un caballo en una zanja."
+    },
+    {
+     "p": "A",
+     "t": "Animal grande. Tercera, con el GERA. Parece raro, pero mover quinientos kilos asustados necesita técnica y equipo. También cayó."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el gas? Eso me va a tocar mucho."
+    },
+    {
+     "p": "A",
+     "t": "Huele a gas en un piso, primera. Huele en toda la calle o hay fuga en el exterior, segunda. Fuga en el interior, tercera."
+    },
+    {
+     "p": "B",
+     "t": "Qué curioso, olor en un piso es primera y fuga en el piso es tercera."
+    },
+    {
+     "p": "A",
+     "t": "Porque el olor hay que comprobarlo. La fuga dentro de un edificio puede explotar. Por eso preguntas bien en la llamada."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las mercancías peligrosas?"
+    },
+    {
+     "p": "A",
+     "t": "Doscientos y mil litros."
+    },
+    {
+     "p": "B",
+     "t": "Última duda. ¿Qué diferencia hay entre activar y avisar?"
+    },
+    {
+     "p": "A",
+     "t": "Activar es que salga hacia allí. Avisar es que lo sepa. En una vivienda, a J uno se le avisa en segunda. En un hospital, ya en primera."
+    },
+    {
+     "p": "B",
+     "t": "Donde la gente no puede salir sola, se avisa antes."
+    },
+    {
+     "p": "A",
+     "t": "Quédate con eso. Y un consejo: estudia cinco fichas al día y di en voz alta el número que cambia el grado. Ese número es la pregunta."
+    }
+   ]
+  }
+ ]
+}

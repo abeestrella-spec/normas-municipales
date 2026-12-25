@@ -1,0 +1,218 @@
+[
+ {
+  "id": "INFOR-N001",
+  "oficial": false,
+  "enunciado": "¿Cuál de los siguientes protocolos se utiliza para enviar correos electrónicos entre servidores?",
+  "opciones": {
+   "a": "POP3.",
+   "b": "SMTP.",
+   "c": "IMAP.",
+   "d": "DNS."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 8",
+  "explicacion": "POP3 e IMAP sirven para recibir y gestionar. DNS traduce dominios.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "INFOR-N002",
+  "oficial": false,
+  "enunciado": "Señale el malware que se replica automáticamente y se propaga a través de las redes:",
+  "opciones": {
+   "a": "Troyano.",
+   "b": "Ransomware.",
+   "c": "Phishing.",
+   "d": "Gusano."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 9",
+  "explicacion": "El troyano se disfraza y el ransomware cifra. El phishing es un engaño, no un programa.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "INFOR-N003",
+  "oficial": false,
+  "enunciado": "Según el temario, ¿qué dispositivo pertenece al almacenamiento terciario?",
+  "opciones": {
+   "a": "La cinta magnética.",
+   "b": "La memoria caché.",
+   "c": "El disco duro.",
+   "d": "La unidad SSD M.2."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 5",
+  "explicacion": "La caché es primaria; el disco duro y el M.2, secundarios.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "INFOR-N004",
+  "oficial": false,
+  "enunciado": "En el ciclo de desarrollo del software, la etapa que sigue inmediatamente a la implementación es:",
+  "opciones": {
+   "a": "El despliegue.",
+   "b": "El diseño.",
+   "c": "Las pruebas.",
+   "d": "El mantenimiento."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 3",
+  "explicacion": "Primero se prueba y después se despliega.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "INFOR-N005",
+  "oficial": false,
+  "enunciado": "La topología en la que cada dispositivo se conecta directamente con todos los demás es:",
+  "opciones": {
+   "a": "Estrella.",
+   "b": "Malla.",
+   "c": "Bus.",
+   "d": "Anillo."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 6",
+  "explicacion": "La malla ofrece rutas múltiples y redundancia.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "INFOR-N006",
+  "oficial": false,
+  "enunciado": "El dispositivo que conecta nodos dentro de una misma red local es:",
+  "opciones": {
+   "a": "El router.",
+   "b": "El gateway.",
+   "c": "El módem.",
+   "d": "El switch."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 6",
+  "explicacion": "El router conecta redes diferentes.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "INFOR-N007",
+  "oficial": false,
+  "enunciado": "Garantizar que la información es precisa y no ha sido alterada sin autorización corresponde al principio de:",
+  "opciones": {
+   "a": "Integridad.",
+   "b": "Confidencialidad.",
+   "c": "Disponibilidad.",
+   "d": "Accesibilidad."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 9",
+  "explicacion": "Se apoya en firmas digitales y sumas de verificación.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "INFOR-N008",
+  "oficial": false,
+  "enunciado": "¿Cuál de las siguientes afirmaciones sobre la SRAM es correcta?",
+  "opciones": {
+   "a": "Es la forma más común de RAM.",
+   "b": "Requiere un refresco periódico.",
+   "c": "Es más rápida y cara que la DRAM.",
+   "d": "Conserva los datos sin alimentación."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 2",
+  "explicacion": "El refresco y ser la más común son de la DRAM.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "INFOR-N009",
+  "oficial": false,
+  "enunciado": "¿Cuál de los siguientes programas es un gestor de bases de datos?",
+  "opciones": {
+   "a": "LibreOffice Calc.",
+   "b": "PostgreSQL.",
+   "c": "Google Slides.",
+   "d": "Mozilla Thunderbird."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 10",
+  "explicacion": "Calc es hoja de cálculo; Slides, presentaciones; Thunderbird, correo.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "INFOR-N010",
+  "oficial": false,
+  "enunciado": "La tecnología que establece una conexión segura y cifrada a través de una red pública se denomina:",
+  "opciones": {
+   "a": "FTP.",
+   "b": "LAN.",
+   "c": "DDoS.",
+   "d": "VPN."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 6 y 9",
+  "explicacion": "Son las siglas de red privada virtual.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "INFOR-N011",
+  "oficial": false,
+  "enunciado": "¿Qué unidad de la CPU realiza las operaciones AND, OR y NOT?",
+  "opciones": {
+   "a": "La unidad aritmético lógica.",
+   "b": "La unidad de control.",
+   "c": "Los registros.",
+   "d": "El chipset."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 2",
+  "explicacion": "La de control coordina. El chipset está en la placa base.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "INFOR-N012",
+  "oficial": false,
+  "enunciado": "El servicio en la nube que ofrece aplicaciones ya listas para usar por Internet es:",
+  "opciones": {
+   "a": "IaaS.",
+   "b": "PaaS.",
+   "c": "SaaS.",
+   "d": "IoT."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial CBCM, Fundamentos de informática, ap. 12",
+  "explicacion": "IaaS da infraestructura y PaaS, plataforma de desarrollo.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": true
+ }
+]

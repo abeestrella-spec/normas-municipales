@@ -1,0 +1,21 @@
+# Conducción, ley y ciudad
+- Sirena
+  - P1 y P2: sí
+  - P3 y P4: nunca, sin luces
+  - Noche: atenuada, nada en 200 m
+  - 50 m antes del cruce
+- Llegada
+  - Sin señalizar: barrera a más de 25 m
+  - Con policía: rebasar 5-10 m
+- Responsabilidad
+  - Penal: 195, 196, 199
+  - Patrimonial
+  - Disciplinaria
+- Madrid
+  - 21 distritos, 131 barrios
+  - 1 a 7: almendra central
+  - 8 a 21: anillo exterior
+- Hospitales
+  - La Paz y Ramón y Cajal: Fuencarral
+  - Marañón y Niño Jesús: Retiro
+  - 12 de Octubre: Usera

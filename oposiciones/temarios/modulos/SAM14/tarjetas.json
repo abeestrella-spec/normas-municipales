@@ -1,0 +1,106 @@
+[
+ {
+  "id": "SAM14-001",
+  "pregunta": "¿Cuántos distritos tiene Madrid?",
+  "respuesta": "21",
+  "cita": "Ayuntamiento de Madrid",
+  "seccion": "4. Los 21 distritos y sus barrios",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM14-002",
+  "pregunta": "¿Cuántos barrios tiene Madrid?",
+  "respuesta": "131",
+  "cita": "Ayuntamiento de Madrid",
+  "seccion": "4. Los 21 distritos y sus barrios",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM14-003",
+  "pregunta": "¿Cuál es el horario nocturno de conducción en SAMUR?",
+  "respuesta": "De 23 a 7 horas",
+  "cita": "Manual SAMUR V2.0, Conducción de vehículos",
+  "seccion": "2. Las normas de conducción de SAMUR",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM14-004",
+  "pregunta": "¿Se usan luces o sirena en prioridad 3 y 4?",
+  "respuesta": "No, ninguna, ni de día ni de noche",
+  "cita": "Manual SAMUR V2.0, Conducción de vehículos",
+  "seccion": "2. Las normas de conducción de SAMUR",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM14-005",
+  "pregunta": "¿Con cuánta antelación se enciende la sirena ante un cruce en rojo?",
+  "respuesta": "Al menos 50 metros",
+  "cita": "Manual SAMUR V2.0, Conducción de vehículos",
+  "seccion": "2. Las normas de conducción de SAMUR",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM14-006",
+  "pregunta": "¿A qué distancia hace barrera la ambulancia?",
+  "respuesta": "A más de 25 metros",
+  "cita": "Manual SAMUR V2.0, Conducción de vehículos",
+  "seccion": "2. Las normas de conducción de SAMUR",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM14-007",
+  "pregunta": "Si la policía ya protege el accidente, ¿dónde se para?",
+  "respuesta": "Rebasado, 5 o 10 metros por delante",
+  "cita": "Manual SAMUR V2.0, Conducción de vehículos",
+  "seccion": "2. Las normas de conducción de SAMUR",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM14-008",
+  "pregunta": "¿Qué lugar ocupa la unidad con el paciente en un convoy?",
+  "respuesta": "El segundo",
+  "cita": "Manual SAMUR V2.0, Convoy",
+  "seccion": "2. Las normas de conducción de SAMUR",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM14-009",
+  "pregunta": "¿Qué es el código 90?",
+  "respuesta": "El traslado escoltado por Policía Municipal a velocidad constante",
+  "cita": "Manual SAMUR V2.0",
+  "seccion": "2. Las normas de conducción de SAMUR",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM14-010",
+  "pregunta": "¿Qué artículo castiga la denegación de asistencia sanitaria?",
+  "respuesta": "El 196 del Código Penal",
+  "cita": "Código Penal, art. 196",
+  "seccion": "3. La responsabilidad legal en la asistencia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM14-011",
+  "pregunta": "¿Qué dos distritos llevan el nombre de Vallecas?",
+  "respuesta": "Puente de Vallecas (13) y Villa de Vallecas (18)",
+  "cita": "Ayuntamiento de Madrid",
+  "seccion": "4. Los 21 distritos y sus barrios",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM14-012",
+  "pregunta": "¿En qué distrito está el Hospital 12 de Octubre?",
+  "respuesta": "En Usera",
+  "cita": "Hospitales de Madrid",
+  "seccion": "6. Hospitales",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM14-013",
+  "pregunta": "¿En qué distrito está el Hospital La Paz?",
+  "respuesta": "En Fuencarral-El Pardo",
+  "cita": "Hospitales de Madrid",
+  "seccion": "6. Hospitales",
+  "nivel": "trampa"
+ }
+]

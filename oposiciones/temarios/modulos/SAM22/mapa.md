@@ -1,0 +1,21 @@
+# Situaciones difíciles
+- Antes de entrar
+  - Seguro
+  - Quién manda
+  - Lo mínimo
+- Rescate
+  - Bomberos rescata
+  - Mecánico, físico I, físico II
+  - Aplastamiento: peligro al liberar
+- Disturbios
+  - Equipo DEPA
+  - Roja: sin vehículos
+  - Naranja: con vehículos
+  - Asistencia: lejos
+- Violencia
+  - Clave 10 y clave 100
+  - No tocar armas
+  - Conservar pruebas
+- Mercancías
+  - Viento a la espalda
+  - Manda Bomberos

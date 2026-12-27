@@ -118,3 +118,10 @@ Es el límite entre la zona templada y la fría.
 **Diphoterine:** solución que se aplica en salpicaduras químicas. Sirve para **ácidos y bases**. Es **anfótera** e **hipertónica**, y se usa **todo** el envase de forma continua. En 2024 las dos frases eran correctas.
 
 **Orden:** primero las medidas que salvan la vida, después descontaminar y al final el tratamiento completo.
+
+## Para recordar
+
+- **Nivel III** es la protección máxima, para zona **caliente**.
+- Permeación: **tiempo** en atravesar un tejido intacto.
+- Panel **naranja**. Arriba el peligro, abajo la sustancia. **X**: nada de agua.
+- Viento a la **espalda** y zona **alta**.

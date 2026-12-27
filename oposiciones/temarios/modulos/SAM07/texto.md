@@ -55,3 +55,10 @@ El número total de delegados que fija el Acuerdo-Convenio sale de un resumen si
 **Cuántos delegados de personal funcionario:** **uno** hasta 30 funcionarios y **tres** de 31 a 49. El mandato es de **cuatro años**, reelegible.
 
 La **negociación colectiva** se hace en las **Mesas de Negociación**. Las materias comunes a funcionarios y laborales van a la **Mesa General**.
+
+## Para recordar
+
+- **3.900 trabajadores: siete** delegados de prevención. Más de 4.000, ocho.
+- Hasta **30** trabajadores, lo es el delegado de personal.
+- Comité de Seguridad y Salud desde **50**. Se reúne cada **trimestre**.
+- En el Ayuntamiento hay **un** Comité único.

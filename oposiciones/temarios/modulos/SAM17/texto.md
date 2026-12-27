@@ -79,3 +79,10 @@ La regla de oro es **proteger, avisar y socorrer**, en ese orden. **Si la escena
 > **Trampa típica:** cayó en 2024. La **R** final es **confirmar** que la transferencia ha sido eficaz. No es «recoger el material».
 
 Se hace **cara a cara**, junto al paciente, y se acompaña del informe **escrito**.
+
+## Para recordar
+
+- **Proteger, avisar y socorrer.**
+- El traje NBQ es seguridad **pasiva**.
+- El nitrilo **no** protege de hidrocarburos.
+- **R** de ISOBAR: releer y confirmar.

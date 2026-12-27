@@ -67,3 +67,10 @@ España sigue el modelo **medicalizado**, con envío escalonado.
 | **Columnas y vehículos especiales** | Múltiples víctimas y riesgo químico |
 
 **El alta en el lugar** la da **solo un facultativo**.
+
+## Para recordar
+
+- Decálogo prehospitalario: **diez** fases.
+- **Hospital útil:** el que resuelve el problema de ese paciente.
+- SAMUR es del **Ayuntamiento** y atiende la **vía pública** y los locales públicos.
+- El alta en el lugar la da **solo un facultativo**.

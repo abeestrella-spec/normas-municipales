@@ -1,0 +1,87 @@
+[
+ {
+  "id": "SAM00-N001",
+  "oficial": false,
+  "enunciado": "En el test de SAMUR, una respuesta en blanco:",
+  "opciones": {
+   "a": "Resta un tercio",
+   "b": "No resta",
+   "c": "Resta un cuarto"
+  },
+  "correcta": "b",
+  "cita": "BOAM 10.093, base 5.2.1",
+  "explicacion": "Solo penalizan las contestadas de forma errónea.",
+  "temas": {
+   "samur-tats": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM00-N002",
+  "oficial": false,
+  "enunciado": "La segunda prueba del segundo ejercicio se califica como:",
+  "opciones": {
+   "a": "De cero a diez puntos",
+   "b": "De cero a cinco puntos",
+   "c": "Apto o no apto"
+  },
+  "correcta": "c",
+  "cita": "BOAM 10.093, base 5.2.2.2",
+  "explicacion": "La nota numérica corresponde al test y al supuesto práctico.",
+  "temas": {
+   "samur-tats": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM00-N003",
+  "oficial": false,
+  "enunciado": "El curso selectivo dura como mínimo:",
+  "opciones": {
+   "a": "140 horas",
+   "b": "40 horas",
+   "c": "300 horas"
+  },
+  "correcta": "a",
+  "cita": "BOAM 10.093, base 4.2",
+  "explicacion": "Incluye dos guardias en el operativo y una en la central.",
+  "temas": {
+   "samur-tats": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM00-N004",
+  "oficial": false,
+  "enunciado": "En la prueba física, tras dejar la mochila hay que hacer:",
+  "opciones": {
+   "a": "Cinco minutos de compresiones",
+   "b": "Diez flexiones",
+   "c": "Dos minutos de compresiones"
+  },
+  "correcta": "c",
+  "cita": "BOAM 10.093, base 4.1.2.2",
+  "explicacion": "Después se mete la camilla en la ambulancia.",
+  "temas": {
+   "samur-tats": 0
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM00-N005",
+  "oficial": false,
+  "enunciado": "El supuesto práctico se resuelve sobre:",
+  "opciones": {
+   "a": "Un maniquí de simulación",
+   "b": "Un cuestionario escrito",
+   "c": "Un paciente real"
+  },
+  "correcta": "a",
+  "cita": "BOAM 10.093, base 4.1.2.1",
+  "explicacion": "El contenido sale del grupo II del programa.",
+  "temas": {
+   "samur-tats": 0
+  },
+  "probable": true
+ }
+]

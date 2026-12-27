@@ -104,6 +104,13 @@ El casco se **abre** hacia los lados y se **gira** un poco para salvar la **nari
 - **Desincarcerar:** quitar el **coche** de alrededor de la persona.
 - **Extricar:** sacar a la **persona** del coche.
 
-**Cuatro fases con Bomberos:** **accesibilidad, estabilización, liberación y extracción**.
+**Cinco pasos con Bomberos** (tema 18): **consolidación** del vehículo, **accesibilidad**, **estabilización** médica, **liberación** y **extracción**.
 
 **Maniobra de Rautek:** se saca solo, abrazándolo por detrás, sin material. Es para **peligro inmediato**. Un brazo sujeta el **mentón** contra el hombro y el otro, el **cinturón** o el brazo del herido.
+
+## Para recordar
+
+- Manda quien sujeta la **cabeza**.
+- Kendrick: **arnés, centrales, inferiores y superiores**.
+- Puente holandés: **cinco** personas.
+- Faja en los **trocánteres** y tobillos hacia **dentro**.

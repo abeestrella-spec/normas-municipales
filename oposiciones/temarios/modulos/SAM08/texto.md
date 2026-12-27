@@ -54,3 +54,10 @@ Los objetivos están resumidos con otras palabras. Para la redacción exacta, co
 > **Trampa típica:** institución, comunicación y personas. La formación y la conciliación están en **personas**, no en institución.
 
 Los apartados que siguen desarrollan la Ley Orgánica 3/2007 y la Ley 4/2023.
+
+## Para recordar
+
+- **Indirecta:** norma en apariencia neutra que perjudica a un sexo.
+- Trato desfavorable por **embarazo**: discriminación **directa**.
+- III Plan: del **1-1-2024 al 31-12-2027**.
+- **Tres líneas:** institución, comunicación y personas.

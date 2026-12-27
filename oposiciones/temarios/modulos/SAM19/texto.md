@@ -90,3 +90,10 @@ Su responsable hace de **Jefe del Dispositivo Sanitario** hasta que llega el man
 - Se **anulan** los descansos (claves **VÍCTOR**) y los relevos (claves **14**).
 
 **Para desactivar** deben cumplirse **las tres**: asistencia resuelta, sin riesgo que obligue a mantener medios extraordinarios y capacidad ordinaria recuperada.
+
+## Para recordar
+
+- IMV: hace falta más de **un tercio** de los recursos de la guardia.
+- Lo activa el **Directivo de Guardia**.
+- La primera unidad **informa y organiza**.
+- Peto **rojo**, jefe del dispositivo. **Morado**, segundo triaje. **Naranja**, espera de recursos.

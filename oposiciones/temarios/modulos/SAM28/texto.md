@@ -104,3 +104,10 @@ Un **coágulo**, casi siempre de las piernas, tapa una arteria del pulmón.
 - **Hiperventilación por ansiedad:** hormigueos en manos y boca. Hay que **descartar antes** lo grave. No se usa bolsa para respirar.
 - **Neumotórax espontáneo:** dolor en punta y disnea brusca, típico de joven alto y delgado.
 - **Anafilaxia:** ronchas, hinchazón y pitos tras un alimento, un fármaco o una picadura. La clave es la **adrenalina** intramuscular.
+
+## Para recordar
+
+- Saturación: **94 a 96 %**. En la EPOC, **88 a 92 %**.
+- Al EPOC grave **sí** se le da oxígeno.
+- Asma sin pitos: **parada inminente**.
+- Código 19: **Fundación Jiménez Díaz**.

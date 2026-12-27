@@ -98,3 +98,10 @@ No se aplican vendajes que aprieten **todo** el tórax. Impiden respirar.
 | **Shock** o sospecha de lesión de columna | **Boca arriba**, horizontal |
 
 **Unidad avanzada y preaviso** si hay dificultad para respirar, herida penetrante o shock. La herida **penetrante** en tronco es **código 15**.
+
+## Para recordar
+
+- Herida que sopla: **tres lados**.
+- Venas hinchadas y un lado mudo: **tensión**. Los dos suenan: **taponamiento**.
+- Evisceración: gasas **húmedas**, sin meter nada.
+- Abdomen: **rodillas flexionadas**.

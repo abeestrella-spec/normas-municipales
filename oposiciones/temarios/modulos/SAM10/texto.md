@@ -50,3 +50,10 @@ Se integra en el plan de la Comunidad, el **PLATERCAM**.
 Preguntaron una función del **Director de Operaciones** del plan autonómico. Entre las opciones, le corresponde la **clasificación y el proceso de la información recibida** sobre el suceso, su evolución y las operaciones en marcha. **Determinar y coordinar la información a la población** es del **Director del Plan**, y mantener la operatividad del plan también.
 
 Los apartados que siguen desarrollan el PLATERCAM.
+
+## Para recordar
+
+- El PEMAM lo dirige el **Alcalde**, salvo delegación.
+- Emergencia: **SOP 1, 2 y 3**. La SOP 0 es de alerta.
+- SOP 2, dirige la **Comunidad**. SOP 3, el **Ministerio del Interior**.
+- **Seis** grupos de acción.

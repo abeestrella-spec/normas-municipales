@@ -250,6 +250,357 @@
      "SUM30"
     ]
    }
+  ],
+  "samur-tats": [
+   {
+    "tema": 0,
+    "titulo": "La convocatoria, la prueba física y los supuestos prácticos",
+    "epigrafe": "No figura en el programa. Sale de las bases: Decreto de 23 de marzo de 2026 (BOAM 10.093), 233 plazas, y del análisis del examen de 6 de marzo de 2024.",
+    "modulos": [
+     "SAM00",
+     "SAMSUP"
+    ]
+   },
+   {
+    "tema": 1,
+    "titulo": "Constitución (I): estructura y derechos fundamentales",
+    "epigrafe": "La Constitución española de 1978 (I): Estructura y contenido. Derechos y deberes fundamentales. Su garantía y suspensión.",
+    "modulos": [
+     "SAM01",
+     "CE"
+    ]
+   },
+   {
+    "tema": 2,
+    "titulo": "Constitución (II): organización territorial",
+    "epigrafe": "La Constitución española de 1978 (II): La Organización territorial del Estado. Principios generales. La Administración Local. Las Comunidades Autónomas: los Estatutos de Autonomía.",
+    "modulos": [
+     "SAM02",
+     "CE",
+     "LOCAL"
+    ]
+   },
+   {
+    "tema": 3,
+    "titulo": "Áreas de Gobierno del Ayuntamiento de Madrid",
+    "epigrafe": "El Reglamento Orgánico del Gobierno y de la Administración del Ayuntamiento de Madrid (I): Las Áreas de Gobierno y su estructura interna. Órganos superiores de las Áreas de Gobierno; Órganos Centrales directivos. Número y denominación de las actuales Áreas de Gobierno.",
+    "modulos": [
+     "SAM03"
+    ]
+   },
+   {
+    "tema": 4,
+    "titulo": "Los distritos de Madrid",
+    "epigrafe": "El Reglamento Orgánico del Gobierno y de la Administración del Ayuntamiento de Madrid (II): Los Distritos: Disposiciones Generales. El Concejal Presidente. Estructura administrativa.",
+    "modulos": [
+     "SAM04"
+    ]
+   },
+   {
+    "tema": 5,
+    "titulo": "El empleo público: TREBEP",
+    "epigrafe": "El personal al servicio de la Administración Pública según el Texto Refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre: Clases de personal. Adquisición y pérdida de la condición de funcionario. Situaciones administrativas. Derechos de los empleados públicos. Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño. Derechos retributivos. Derechos a la jornada de trabajo, permisos y vacaciones. Régimen disciplinario.",
+    "modulos": [
+     "SAM05",
+     "TREBEP"
+    ]
+   },
+   {
+    "tema": 6,
+    "titulo": "Procedimiento administrativo y transparencia",
+    "epigrafe": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas: Derechos de los ciudadanos en sus relaciones con las Administraciones Públicas y Registros. Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública. Ordenanza de Transparencia de la Ciudad de Madrid, de 27 de julio de 2016: ámbito de aplicación y principios generales.",
+    "modulos": [
+     "SAM06",
+     "LPAC",
+     "TRANSP"
+    ]
+   },
+   {
+    "tema": 7,
+    "titulo": "Prevención de riesgos y representación",
+    "epigrafe": "Ley 31/1995, de 8 de noviembre de Prevención de Riesgos Laborales: delegados de prevención. Comités de seguridad y salud. Especial referencia a la prevención de riesgos laborales del Acuerdo Convenio en vigor sobre condiciones de trabajo comunes al personal funcionario y laboral del Ayuntamiento de Madrid y de sus Organismos Autónomos. Representación de los empleados públicos.",
+    "modulos": [
+     "SAM07",
+     "PRL"
+    ]
+   },
+   {
+    "tema": 8,
+    "titulo": "Igualdad, Ley trans y Plan de Igualdad",
+    "epigrafe": "Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres: objeto y ámbito de la ley. El principio de igualdad y la tutela contra la discriminación. Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI: objeto, ámbito de aplicación y definiciones. El Plan de Igualdad entre mujeres y hombres del Ayuntamiento de Madrid y sus Organismos Autónomos en vigor: ámbito municipal; estructura; objetivo general; líneas de intervención y objetivos específicos.",
+    "modulos": [
+     "SAM08",
+     "IGUAL",
+     "IGMAD"
+    ]
+   },
+   {
+    "tema": 9,
+    "titulo": "Protección civil y grupo sanitario",
+    "epigrafe": "Ley de Protección Civil. Norma Básica de Protección Civil. Planes de Emergencia: concepto. Tipos. Fases. Misión del Grupo sanitario.",
+    "modulos": [
+     "SAM09",
+     "SNPC",
+     "NORMB"
+    ]
+   },
+   {
+    "tema": 10,
+    "titulo": "PLATERCAM y PEMAM",
+    "epigrafe": "Plan Territorial de Protección Civil de la Comunidad de Madrid (PLATERCAM). Plan Territorial de Emergencia Municipal del Ayuntamiento de Madrid (PEMAM).",
+    "modulos": [
+     "SAM10",
+     "PLATER"
+    ]
+   },
+   {
+    "tema": 11,
+    "titulo": "El transporte sanitario",
+    "epigrafe": "El transporte sanitario. Concepto. Tipos y características. Legislación vigente en la Comunidad de Madrid y en el Estado Español.",
+    "modulos": [
+     "SAM11",
+     "SUM10",
+     "SUM26"
+    ]
+   },
+   {
+    "tema": 12,
+    "titulo": "Fisiopatología del transporte y posiciones",
+    "epigrafe": "Fisiopatología del transporte sanitario. Consideraciones especiales: Pacientes cardiacos, traumatizados, embarazada y paciente pediátrico.",
+    "modulos": [
+     "SAM12",
+     "SUM27"
+    ]
+   },
+   {
+    "tema": 13,
+    "titulo": "El sistema integral de emergencias y SAMUR",
+    "epigrafe": "Sistemas Integrales de Emergencias: concepto, composición y funcionamiento. Servicios de Emergencia Prehospitalarios: concepto, composición y funcionamiento.",
+    "modulos": [
+     "SAM13"
+    ]
+   },
+   {
+    "tema": 14,
+    "titulo": "Conducción, responsabilidad y callejero",
+    "epigrafe": "Conducción de vehículos de emergencia. Responsabilidad legal en la asistencia sanitaria. Orientación en el municipio de Madrid, sus distritos y barrios: principales calles y hospitales.",
+    "modulos": [
+     "SAM14"
+    ]
+   },
+   {
+    "tema": 15,
+    "titulo": "Central de comunicaciones, radio y claves",
+    "epigrafe": "Central de coordinación de emergencias. Aspectos organizativos: Filosofía de funcionamiento; Integración; Objetivos; Modelos. Aspectos técnicos: Distribución, despacho y regulación de las demandas; Sistemas de radiocomunicación; Aplicaciones informáticas. Lenguaje de Comunicaciones. Procedimientos radiotelefónicos SAMUR Protección Civil.",
+    "modulos": [
+     "SAM15"
+    ]
+   },
+   {
+    "tema": 16,
+    "titulo": "Ética, informe asistencial y Ley 41/2002",
+    "epigrafe": "Aspectos ético-legales de la asistencia de emergencias. Registros. El informe asistencial. Procedimiento de cumplimentación del informe de asistencia de SVB SAMUR-Protección Civil. Ley 41/2002, de 14 de noviembre básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica: Derecho a la información sanitaria. El derecho a la intimidad. El respeto de la autonomía del paciente. El consentimiento informado.",
+    "modulos": [
+     "SAM16",
+     "SUM01"
+    ]
+   },
+   {
+    "tema": 17,
+    "titulo": "Seguridad, higiene y calidad",
+    "epigrafe": "Seguridad en la actuación sanitaria: Concepto y tipos; Medidas de autoprotección; Seguridad pasiva y seguridad activa: concepto y características. Seguridad clínica en los servicios de emergencias: La práctica clínica segura; Herramientas para el abordaje de la seguridad del/la paciente.",
+    "modulos": [
+     "SAM17",
+     "SUM15"
+    ]
+   },
+   {
+    "tema": 18,
+    "titulo": "Trabajo con Bomberos, Policía, Metro y otros",
+    "epigrafe": "Coordinación con otros servicios y cuerpos intervinientes en la respuesta a las emergencias sanitarias y catástrofes. Procedimientos de SAMUR con Policía Nacional, Policías municipal, UAPMMM, Bomberos, SAMUR Social, RENFE y Metro. Procedimiento de incidentes complejos (PIC) del Ayuntamiento de Madrid.",
+    "modulos": [
+     "SAM18"
+    ]
+   },
+   {
+    "tema": 19,
+    "titulo": "Incidentes con múltiples víctimas",
+    "epigrafe": "Accidente con múltiples víctimas: concepto y manejo básico. Procedimiento de actuación en AMV en SAMUR-Protección Civil.",
+    "modulos": [
+     "SAM19"
+    ]
+   },
+   {
+    "tema": 20,
+    "titulo": "Catástrofes y triaje",
+    "epigrafe": "Catástrofes: concepto. Tipos. Fases. Tipos de triaje y clasificación. El Procedimiento de triaje de SAMUR. Los recursos móviles y materiales específicos de la catástrofe.",
+    "modulos": [
+     "SAM20"
+    ]
+   },
+   {
+    "tema": 21,
+    "titulo": "Incidentes NRBQ",
+    "epigrafe": "Incidentes N.R.B.Q. Conceptos y características. Zonificación, actuaciones en presencia de mercancías peligrosas, Protección del personal. Procedimiento de Actuación en SAMUR Protección Civil.",
+    "modulos": [
+     "SAM21"
+    ]
+   },
+   {
+    "tema": 22,
+    "titulo": "Situaciones difíciles: rescate y disturbios",
+    "epigrafe": "Atención del/la Técnico/a Auxiliar de Transporte Sanitario al/la paciente en situaciones difíciles. Rescate sanitario. Actuación en Disturbios Urbanos. Actuaciones en presencia de mercancías peligrosas. Procedimientos de actuación en SAMUR-Protección Civil.",
+    "modulos": [
+     "SAM22"
+    ]
+   },
+   {
+    "tema": 23,
+    "titulo": "Apoyo psicológico y comunicación",
+    "epigrafe": "Apoyo psicológico en situaciones de emergencia y desastre. Habilidades básicas para la primera relación de ayuda. Comunicación verbal y no verbal. Comunicación durante salvamentos y rescates. Comunicación durante los primeros auxilios psicológicos. Habilidades de comunicación con el/la paciente. Situaciones especiales de comunicación: pacientes agresivos/as, agitados/as y con estupor psicógeno.",
+    "modulos": [
+     "SAM23",
+     "SUM08",
+     "SUM28"
+    ]
+   },
+   {
+    "tema": 24,
+    "titulo": "Anatomía y fisiología",
+    "epigrafe": "Conceptos básicos de anatomía. Funciones vitales del organismo humano. Fisiología humana.",
+    "modulos": [
+     "SAM24",
+     "SUM19"
+    ]
+   },
+   {
+    "tema": 25,
+    "titulo": "Reanimación del adulto y código 9",
+    "epigrafe": "Soporte Vital Básico e Instrumental en el/la adulto/a. Recomendaciones internacionales. La donación en asistolia. Procedimiento de Actuación en SAMUR Protección Civil.",
+    "modulos": [
+     "SAM25"
+    ]
+   },
+   {
+    "tema": 26,
+    "titulo": "Reanimación pediátrica y neonatal",
+    "epigrafe": "Soporte Vital Pediátrico. Reanimación neonatal. Recomendaciones internacionales. Procedimiento de Actuación en SAMUR Protección Civil.",
+    "modulos": [
+     "SAM26"
+    ]
+   },
+   {
+    "tema": 27,
+    "titulo": "Apoyo al soporte vital avanzado",
+    "epigrafe": "Apoyo al Soporte Vital Avanzado. Apoyo a la monitorización en paciente grave: Tecnología sanitaria.",
+    "modulos": [
+     "SAM27"
+    ]
+   },
+   {
+    "tema": 28,
+    "titulo": "Urgencias respiratorias y código TEP",
+    "epigrafe": "Soporte vital básico ante las emergencias respiratorias. El código TEP. Procedimiento de Actuación en SAMUR Protección Civil.",
+    "modulos": [
+     "SAM28"
+    ]
+   },
+   {
+    "tema": 29,
+    "titulo": "Urgencias cardiovasculares y código Infarto",
+    "epigrafe": "Soporte vital básico ante las emergencias cardiovasculares. Dolor torácico. Shock. El código Infarto Procedimiento de Actuación en SAMUR Protección Civil.",
+    "modulos": [
+     "SAM29"
+    ]
+   },
+   {
+    "tema": 30,
+    "titulo": "Sistema nervioso, coma y código Ictus",
+    "epigrafe": "Soporte vital básico ante las emergencias del sistema nervioso. Coma. Convulsiones. El Código Ictus. Procedimiento de Actuación en SAMUR Protección Civil.",
+    "modulos": [
+     "SAM30"
+    ]
+   },
+   {
+    "tema": 31,
+    "titulo": "Intoxicaciones",
+    "epigrafe": "Soporte vital básico en pacientes intoxicados/as. Manejo general. Intoxicaciones específicas: humos, medicamentosas, alimentarias, alcohol y drogas de abuso. Procedimiento de Actuación en SAMUR Protección Civil.",
+    "modulos": [
+     "SAM31"
+    ]
+   },
+   {
+    "tema": 32,
+    "titulo": "El traumatizado y el código 15",
+    "epigrafe": "Soporte vital básico al/la paciente traumatizado/a. Mecanismos lesionales. Valoración y manejo. El Código 15. Procedimiento de actuación en SAMUR-Protección Civil.",
+    "modulos": [
+     "SAM32"
+    ]
+   },
+   {
+    "tema": 33,
+    "titulo": "Movilización, inmovilización y extricación",
+    "epigrafe": "Técnicas de movilización e inmovilización de pacientes traumatizados/as. Técnicas de desincarceración y extricación. Procedimiento de Actuación en SAMUR Protección Civil.",
+    "modulos": [
+     "SAM33"
+    ]
+   },
+   {
+    "tema": 34,
+    "titulo": "Traumatismo craneoencefálico",
+    "epigrafe": "Soporte vital básico ante el/la paciente con traumatismo craneoencefálico. Procedimiento de actuación en SAMUR-Protección Civil.",
+    "modulos": [
+     "SAM34"
+    ]
+   },
+   {
+    "tema": 35,
+    "titulo": "Traumatismo de tórax y abdomen",
+    "epigrafe": "Soporte vital básico ante el/la paciente con traumatismo torácico y abdominal. Procedimiento de actuación en SAMUR-Protección Civil.",
+    "modulos": [
+     "SAM35"
+    ]
+   },
+   {
+    "tema": 36,
+    "titulo": "Shock, hemorragias y fracturas",
+    "epigrafe": "Soporte Vital Básico en Shock hipovolémico de origen traumático. Control de hemorragias. Soporte vital básico ante el/la paciente con traumatismo ortopédico. Procedimiento de actuación en SAMUR Protección Civil.",
+    "modulos": [
+     "SAM36"
+    ]
+   },
+   {
+    "tema": 37,
+    "titulo": "Quemados, calor, frío, electricidad y agua",
+    "epigrafe": "Lesiones por agentes físicos: paciente quemado, urgencias por calor, paciente con hipotermia, lesiones por electricidad y patologías por inmersión. Procedimiento de actuación en SAMUR-Protección Civil.",
+    "modulos": [
+     "SAM37"
+    ]
+   },
+   {
+    "tema": 38,
+    "titulo": "Embarazo, parto y urgencias ginecológicas",
+    "epigrafe": "Soporte Vital básico en urgencias Ginecológicas y obstétricas. Parto. Procedimiento de actuación en SAMUR-Protección Civil.",
+    "modulos": [
+     "SAM38"
+    ]
+   },
+   {
+    "tema": 39,
+    "titulo": "El paciente psiquiátrico",
+    "epigrafe": "Atención al/la paciente psiquiátrico/a. Procedimiento de actuación en SAMUR-Protección Civil.",
+    "modulos": [
+     "SAM39"
+    ]
+   },
+   {
+    "tema": 40,
+    "titulo": "Víctimas de agresiones y personas vulnerables",
+    "epigrafe": "Atención a colectivos vulnerables y víctimas de agresiones: agresión sexual, maltrato infantil, violencia de género y mayores vulnerables. Procedimiento de Actuación en SAMUR-Protección Civil.",
+    "modulos": [
+     "SAM40"
+    ]
+   }
   ]
  }
 }

@@ -75,3 +75,10 @@ Preguntaron un **error del emisor**. Es **no pedir retroalimentación**, es deci
 **Si no habla español o no oye:** gestos, dibujos, el servicio de **traducción** (clave **23**) y hablar de cara.
 
 Los apartados que siguen desarrollan la comunicación, la crisis y el duelo.
+
+## Para recordar
+
+- Psicólogo de guardia: **ROMEO**. Llega después de un recurso sanitario.
+- Error del **emisor**: no pedir retroalimentación.
+- Al menor se lo dice un **familiar**. ROMEO, a petición de padres o tutores.
+- Ante la agitación, primero descartar una causa **física**.

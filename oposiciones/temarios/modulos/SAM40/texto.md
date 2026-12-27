@@ -119,3 +119,10 @@ El color es solo **orientativo**. La tabla cayó en 2024.
 > **Trampa típica:** el **EASI** no mide memoria ni soledad.
 
 **Aviso:** la central informa a **SAMUR Social**. El psicólogo **no** acude como norma. La unidad de calidad notifica antes de **72 horas**.
+
+## Para recordar
+
+- **2.13** agresión sexual, **5.7** género, **5.8** menor, **5.9** mayor.
+- **VISEM**: mujer desde 16. **VISNNA**: menor de 16 y varón de 16 y 17.
+- Muestras: **10** días vaginal, **3** anal y piel, **2** bucal.
+- Rojo púrpura: **5 a 7 días**. **EASI**: dos respuestas afirmativas.

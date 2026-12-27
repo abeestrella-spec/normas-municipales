@@ -59,3 +59,10 @@ Un registro sirve para **tres** cosas: dar **continuidad** a los cuidados, ser *
 **Lo que cayó en 2024:** el derecho de **acceso a la historia clínica** y a obtener copia está en el **artículo 18** de la Ley **41/2002**.
 
 Los apartados que siguen desarrollan la información, la intimidad, el consentimiento y la historia clínica.
+
+## Para recordar
+
+- **Autonomía, beneficencia, no maleficencia y justicia.**
+- Hoja **amarilla**, paciente. **Azul**, policía o juez. **Blanca**, SAMUR.
+- Acceso a la historia clínica: **artículo 18** de la Ley 41/2002.
+- El consentimiento es, por regla general, **verbal**.

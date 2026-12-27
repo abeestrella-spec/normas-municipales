@@ -113,3 +113,10 @@ El técnico **prepara, comprueba y acerca**. El médico **indica** y el enfermer
 | Temperatura | **32 a 36 grados** |
 
 > **Trampa típica:** en 2024 la falsa daba una saturación de **92 a 96 %**.
+
+## Para recordar
+
+- **V4**, línea clavicular media. **V5**, axilar anterior.
+- Brazo derecho, **rojo**. Pierna izquierda, **verde**.
+- Intubación: **30 segundos** por intento.
+- Adrenalina: **1 mg** cada 3 a 5 minutos.

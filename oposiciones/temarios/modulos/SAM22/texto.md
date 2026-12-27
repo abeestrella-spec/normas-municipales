@@ -101,3 +101,10 @@ Una situación es **difícil** cuando el **entorno** complica la asistencia: vio
 | **Pozo o sótano** | Falta de oxígeno | Solo con equipo autónomo |
 | **Agua** | Ahogamiento del rescatador | Lanzar algo **antes** que tirarse |
 | **Vía férrea o metro** | Trenes | Corte **confirmado** por la Central |
+
+## Para recordar
+
+- Rescata **Bomberos**, con apoyo sanitario de SAMUR.
+- Aplastamiento: el peligro llega al **liberar**.
+- En un disturbio **no** entran ambulancias en zona roja.
+- La ropa **no** se corta por el orificio de la herida.

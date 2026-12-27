@@ -98,3 +98,10 @@ Es el traslado de una persona en parada, **sin respuesta** a la RCP avanzada, co
 > **Trampa típica:** el código 9 **no** es dejar de reanimar. La RCP sigue **hasta el hospital**.
 
 En 2024 se preguntó la isquemia caliente con claves de radio. Con la definición actual, el reloj empieza con la **parada** y termina con la llegada al **hospital**. Esa pregunta no tiene plantilla publicada que hayamos localizado.
+
+## Para recordar
+
+- **100 a 120** por minuto, **5 a 6 cm**, relevo cada **2 minutos**.
+- Pulso, **10 segundos** como máximo. En la duda, comprimir.
+- Ventilar de más **baja** el retorno venoso y el gasto.
+- Código 9: de **16 a 60 años**, 90 minutos, **Clínico San Carlos**.

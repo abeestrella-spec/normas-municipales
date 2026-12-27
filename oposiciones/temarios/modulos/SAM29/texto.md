@@ -120,3 +120,10 @@ Los tres últimos son **distributivos**: el vaso se dilata.
 - **Consciencia** alterada.
 - **22** respiraciones o más.
 - Sistólica de **100** o menos.
+
+## Para recordar
+
+- Electrocardiograma en **10 minutos**.
+- Código infarto: **12 horas** desde los síntomas. Angioplastia en **120 minutos**.
+- Tensión baja y pulso **lento**: shock neurogénico.
+- Código 33: síncope de **esfuerzo**, 45 años o menos.

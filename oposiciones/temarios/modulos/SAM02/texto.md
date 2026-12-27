@@ -38,3 +38,11 @@ El Estado se organiza en **municipios, provincias y Comunidades Autónomas** que
 **Competencias municipales:** son **propias o atribuidas por delegación** (art. 7 de la Ley 7/1985). El examen de 2024 preguntó si eran propias o delegadas, y la opción que las reúne es la que encaja con la ley.
 
 **Administración pública (art. 103.1):** sirve con objetividad los intereses generales y actúa según **eficacia, jerarquía, descentralización, desconcentración y coordinación**.
+
+## Para recordar
+
+- El Estado se organiza en **municipios, provincias y Comunidades Autónomas**.
+- El Estatuto es **ley orgánica**. El de Madrid, **LO 3/1983**.
+- Las Comunidades **no** se pueden federar.
+- Madrid ciudad: **Ley 22/2006** de Capitalidad.
+- Competencias municipales: **propias** o por **delegación**.

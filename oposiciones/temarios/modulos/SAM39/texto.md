@@ -112,3 +112,10 @@ La orden de un médico de **SAMUR** lleva el **volante de traslado forzoso**.
 | **Depresión** | Lento, triste | Preguntar por el suicidio |
 
 **No** se respira en una **bolsa**. Puede faltar oxígeno si la causa era otra.
+
+## Para recordar
+
+- Quien **colabora** se traslada siempre.
+- Orden médica: **24 horas**.
+- Sin papeles y sin riesgo: **retirarse**.
+- Contención: **cuatro** personas, **una** voz, primero el **abdomen**.

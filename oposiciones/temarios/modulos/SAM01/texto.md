@@ -17,3 +17,9 @@ Este tema y el siguiente son la Constitución de 1978. En el examen de 2024 cay�
 **Tres fechas:** las Cortes la aprobaron el **31 de octubre de 1978**, el pueblo la ratificó en referéndum el **6 de diciembre** y se publicó en el BOE el **29 de diciembre**.
 
 Los apartados que siguen desarrollan los principios generales, los derechos, sus garantías y su suspensión.
+
+## Para recordar
+
+- **Cuatro valores superiores:** libertad, justicia, igualdad y pluralismo político.
+- La **democracia** no está en esa lista.
+- **169 artículos.** Referéndum, 6 de diciembre de 1978. BOE, 29 de diciembre.

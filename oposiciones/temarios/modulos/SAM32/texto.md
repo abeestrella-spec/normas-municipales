@@ -112,3 +112,29 @@ La **hemorragia que mata** en minutos se controla **lo primero**, a la vez que l
 **Si cumple el 15, no es 15.1.**
 
 **Más riesgo:** más de **65** o menos de **2** años, **anticoagulados** y embarazo de más de 20 semanas.
+
+## 7. Lesión de columna y médula
+
+**Sospechar** con caída, accidente de tráfico, golpe en la cabeza, inconsciencia o dolor de cuello.
+
+**Señales:** hormigueo, pérdida de **fuerza** o sensibilidad, erección mantenida y pérdida de **orina**.
+
+| Nivel | Zona de la piel |
+|---|---|
+| **C5** | Hombro |
+| **C8** | Meñique |
+| **T4** | Pezones |
+| **T10** | Ombligo |
+
+**Shock neurogénico:** tensión **baja**, pulso **lento** y piel **seca y caliente**.
+
+> **Trampa típica:** cayó en 2024. Tensión baja con pulso **rápido** apunta a **sangrado**, no a la médula.
+
+El lesionado medular **pierde calor** con facilidad. Se le abriga en el **tercer** grupo.
+
+## Para recordar
+
+- **Primero** aire, cuello y sangre. **Segundo** respiración y tensión. **Tercero** neurológico.
+- Código 15: tensión menor de **90**, pulso mayor de **120**, Glasgow menor de **12**.
+- Código 15.1: un criterio del **mecanismo** y otro del **cuerpo**.
+- **La Princesa no** es hospital del código 15.

@@ -116,3 +116,10 @@ Por encima de muñeca o tobillo es **código 15**. El reimplante va a **La Paz**
 | **Cabestrillo** | Brazo. La mano, algo **más alta** que el codo |
 
 **Demasiado apretado:** dedos fríos, morados o dormidos. Se **afloja**.
+
+## Para recordar
+
+- La tensión baja llega en la clase **III**.
+- Torniquete a **5 a 8 centímetros**, con la **hora** a la vista.
+- Amputación: bolsa dentro de bolsa. **Nunca** hielo directo.
+- Aplastamiento: líquidos **antes** de liberar.

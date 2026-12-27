@@ -88,3 +88,10 @@ Motorista sin casco. No abre los ojos (1), no habla (1) y **flexiona** de forma 
 - Collarín, **cabeza elevada 30 grados** y unidad avanzada.
 
 Cayó en 2024.
+
+## Para recordar
+
+- Leve **14 a 15**, moderado **9 a 13**, grave **3 a 8**.
+- Cushing: tensión **alta**, pulso **lento**, respiración **lenta**.
+- Tensión baja: **busca otra hemorragia**.
+- Cabeza elevada **30 grados**. Con shock, neutra.

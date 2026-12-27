@@ -120,3 +120,11 @@ El **monóxido** no se ve ni huele. Se une a la hemoglobina y **quita sitio** al
 - **Mezclas:** son lo habitual.
 
 **Hipertermia** más agitación es una emergencia: enfriar y pedir unidad avanzada.
+
+## Para recordar
+
+- Se busca la **función vital** que falla, no la droga.
+- Pupila **puntiforme**: opiáceo, naloxona. Quien **suda**: estimulante.
+- El pulsioxímetro **engaña** con el monóxido. Coma por encima del **50 %**.
+- Brote colectivo o mixto: **SEAM**, código **3.6 múltiple**.
+- Menor de **16** con alcohol: se informa siempre a los padres.

@@ -31,3 +31,10 @@ En 2024 salieron dos preguntas sobre la **Ley 17/2015, de 9 de julio, del Sistem
 **La Norma Básica** vigente es el **Real Decreto 524/2023, de 20 de junio**. Sustituyó al Real Decreto 407/1992. La Ley 2/1985 está derogada.
 
 Los apartados que siguen desarrollan la ley, la Norma Básica y los planes.
+
+## Para recordar
+
+- **Ley 17/2015** del Sistema Nacional de Protección Civil.
+- Interés nacional: la declara el **Ministro del Interior**.
+- Zona afectada gravemente: el **Consejo de Ministros**.
+- Norma Básica vigente: **RD 524/2023**.

@@ -154,3 +154,11 @@ El primer número dice el **grupo**:
 **De otros servicios:** BETA u 080, Bomberos. 092, Policía Municipal. 091, Policía Nacional. COTA, Guardia Civil.
 
 **Aplicaciones informáticas.** Dan soporte a la recogida de la llamada, el mapa, el estado de las unidades y el informe. La posición y los estados llegan por **datos**, y la voz se deja para lo importante.
+
+## Para recordar
+
+- Primera pregunta en una llamada: **dónde**.
+- **Clave 16:** apoyo. **Clave 10:** peligro. **Clave 3:** llegada.
+- **Situación 3:** dos avanzadas de día y una de noche.
+- Accidente de la propia unidad: comunicación **urgente**.
+- Patologías: **CIE-9 MC**.

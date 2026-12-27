@@ -103,3 +103,10 @@ Se mide al **minuto 1** y al **minuto 5**. Cinco signos de **0 a 2** puntos.
 
 - **7 a 10:** normal. **4 a 6:** depresión moderada. **0 a 3:** depresión grave.
 - **No se espera** al Apgar para empezar a reanimar.
+
+## Para recordar
+
+- Niños: **15:2** entre dos. Recién nacido: **3:1**.
+- Se empieza con **cinco insuflaciones**.
+- Pulso menor de **60** con mala perfusión: comprimir.
+- Lactante atragantado: **5** en la espalda y **5** en el tórax.

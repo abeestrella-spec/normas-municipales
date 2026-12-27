@@ -122,3 +122,10 @@ También se clasifican por su **extensión**, su **duración** y su **comienzo**
 **Material:** puestos sanitarios inflables o tiendas, camillas, mantas, bandas y tarjetas de triaje, iluminación, generadores, balizas y cuadernillos de **filiación y evacuación**.
 
 **Noria de evacuación:** circulación ordenada de ambulancias. Un solo sentido de entrada y otro de salida. Hay norias de **camilleo**, de **ambulancias** y de evacuación al hospital.
+
+## Para recordar
+
+- Durante el triaje, **dos gestos:** abrir la vía aérea y cortar hemorragias.
+- START: quien **camina** es verde. Más de **30** respiraciones, rojo.
+- STARS tiene **tres** triajes. Rojo con más de **40** o menos de **10** respiraciones.
+- Rojo **quirúrgico**: traslado inmediato.

@@ -155,3 +155,10 @@ Los activa la unidad avanzada con la escala **NIHSS**.
 | **4** | **Moderadamente grave**: no camina sin ayuda |
 | **5** | **Grave**: encamado |
 | **6** | Muerte |
+
+## Para recordar
+
+- Ojos al dolor 2, sonidos 2 y retira 4: Glasgow **8**.
+- **Glucemia** siempre.
+- Crisis de más de **5 minutos**: estatus.
+- Ictus: sin oxígeno por encima del **96 %**. Madrid-Direct **2 o más**: intervencionismo.

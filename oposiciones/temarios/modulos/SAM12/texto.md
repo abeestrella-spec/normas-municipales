@@ -27,3 +27,10 @@ El transporte **cambia el cuerpo** del paciente: aceleraciones, frenazos, vibrac
 5. Si la enfermedad lo aconseja, se **evitan** las señales acústicas.
 
 Los apartados que siguen desarrollan cada factor y las posiciones.
+
+## Para recordar
+
+- Vibraciones: **hiperventilación y taquicardia**.
+- Embarazada: lado **izquierdo**. La cuña, bajo el **derecho**.
+- El **colchón de vacío** reduce las vibraciones.
+- Conducción **suave** y constante con el paciente grave.

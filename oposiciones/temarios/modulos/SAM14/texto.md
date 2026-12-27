@@ -128,3 +128,10 @@ Madrid tiene **21 distritos** (pregunta de 2024) y **131 barrios**.
 | **Enfermera Isabel Zendal** | Valdebebas | Hortaleza |
 
 > **Aviso.** La lista de barrios coincide con una segunda lista consultada, con 131 barrios. Las direcciones de hospitales y la explicación de las calles son de conocimiento general y **no se han cotejado una a una** en fuente oficial.
+
+## Para recordar
+
+- **21 distritos** y **131 barrios**.
+- Prioridad 3 y 4: **sin luces ni sirena**, de día y de noche.
+- Horario nocturno: **de 23 a 7**.
+- Barrera a más de **25 metros**. Si ya está la policía, se rebasa el accidente.

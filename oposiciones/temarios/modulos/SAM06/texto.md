@@ -43,3 +43,10 @@
 **Quién puede ejercer los derechos (art. 5.2):** cualquier persona, física o jurídica, pública o privada. **No** se exige nacionalidad, ciudadanía, vecindad ni residencia.
 
 > **Trampa típica:** «simplicidad» es el lenguaje claro. «Facilidad de acceso» es encontrar la información. No son lo mismo.
+
+## Para recordar
+
+- Los empleados públicos **facilitan** el ejercicio de derechos y el cumplimiento de obligaciones (art. 13).
+- Ordenanza de Transparencia: sociedades con más del **50 %** municipal.
+- **Ocho** principios en el artículo 4.
+- Pedir información es **gratis** y no exige ser vecino.

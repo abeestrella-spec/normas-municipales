@@ -29,3 +29,10 @@ La norma es el **Real Decreto Legislativo 5/2015, de 30 de octubre** (TREBEP). E
 **Evaluación del desempeño (art. 20):** mide y valora la **conducta profesional** y el **rendimiento o los resultados**. Sigue criterios de **transparencia, objetividad, imparcialidad y no discriminación**. Puede tener efectos en la carrera, la formación, la provisión de puestos y las retribuciones complementarias.
 
 Los apartados que siguen desarrollan las clases de personal, los derechos, la adquisición y pérdida de la condición, las situaciones y el régimen disciplinario.
+
+## Para recordar
+
+- **Cuatro clases:** de carrera, interino, laboral y eventual.
+- La plaza de SAMUR es del subgrupo **C1**.
+- Promoción interna: **dos años** en el subgrupo inferior.
+- Carrera **horizontal**, mismo puesto. **Vertical**, otro puesto.

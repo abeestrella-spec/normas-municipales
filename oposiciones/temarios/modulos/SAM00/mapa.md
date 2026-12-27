@@ -1,0 +1,16 @@
+# La oposición de SAMUR
+- Plaza
+  - 233, grupo C1
+  - Título y permiso C
+- Test
+  - 90 y 5 de reserva
+  - Tres opciones
+  - Error: un tercio
+  - Las 10 primeras: temas 1 a 8
+- Después
+  - Supuesto: 15 minutos
+  - Física: mochila de 12 kilos
+  - Médico y curso
+- Pesos
+  - Temas 18 y 30: seis
+  - Sin méritos

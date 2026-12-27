@@ -39,3 +39,10 @@ El transporte puede ser **público** (para terceros, mediante pago) o **privado 
 **De la Comunidad de Madrid:** la competencia sanitaria y las certificaciones son de la **Consejería de Sanidad**. El programa pide además su legislación propia. No he podido cotejar en texto oficial qué decreto autonómico sigue vigente, así que aquí no se cita ninguno.
 
 Los apartados que siguen desarrollan la definición, la prestación, el acompañante y la clasificación del transporte.
+
+## Para recordar
+
+- Características de las ambulancias: **RD 836/2012**.
+- **A1** individual, **A2** colectivo, **B** soporte básico y **C** avanzado.
+- La A2 **no** lleva pacientes contagiosos.
+- La unidad básica de SAMUR es clase **B**, indicativo **ALFA**.

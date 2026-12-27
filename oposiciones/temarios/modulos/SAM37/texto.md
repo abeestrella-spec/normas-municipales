@@ -118,3 +118,10 @@ En la parada, RCP **prolongada**. Las pupilas dilatadas **no** indican mal pron�
 4. **Trasladar siempre**, aunque esté bien. Observación de **24 a 48 horas**.
 
 > **Trampa típica:** no se pierde tiempo en **sacar agua** del pulmón.
+
+## Para recordar
+
+- El primer grado **no cuenta**. La palma es el **1 %**.
+- Golpe de calor: más de **40** y confuso. Parar en **38,5**, sin antitérmicos.
+- Hipotermia: menos de **35**. Mover con cuidado.
+- Ahogado: **ventilar** primero y **trasladar** siempre.

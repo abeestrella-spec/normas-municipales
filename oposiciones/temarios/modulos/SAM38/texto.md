@@ -104,3 +104,10 @@ Tras la placenta, el útero debe quedar **duro**. Es el **globo de seguridad**.
 - **Dolor brusco en un lado:** quiste torcido o ectópico.
 
 **Regla:** toda mujer en edad fértil con dolor de abdomen **puede** estar embarazada.
+
+## Para recordar
+
+- Lado **izquierdo**. Cuña bajo el **derecho**.
+- Convulsión con tensión alta: **eclampsia**.
+- Útero duro y dolor: **desprendimiento**. Sangre roja sin dolor: **previa**.
+- Cordón: desde el **segundo minuto** o sin latido. **No** se tira.

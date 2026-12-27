@@ -113,3 +113,11 @@
 - La **zona caliente** la define el primer servicio que llega y la ajusta el jefe de operaciones.
 - **Filiación:** la de los **heridos**, SAMUR. La de los **ilesos**, SAMUR Social.
 - La **zona de espera** de vehículos la dirige Policía Municipal.
+
+## Para recordar
+
+- Con atrapados manda **Bomberos**.
+- **Cinco pasos:** consolidación, accesibilidad, estabilización, liberación y extracción.
+- **Menor** sin alojamiento: perfil **D**.
+- En el túnel del metro se camina **entre los raíles** de una vía.
+- **PAS**, social. **PSA**, sanitario.

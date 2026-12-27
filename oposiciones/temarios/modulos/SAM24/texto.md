@@ -111,3 +111,10 @@ El **hígado** está a la **derecha** y el **bazo** a la **izquierda**.
 - **Hipoxia:** poco oxígeno en los tejidos. **Hipercapnia:** exceso de dióxido de carbono.
 
 Los apartados siguientes amplían los huesos, los músculos, el corazón y el pulmón.
+
+## Para recordar
+
+- Par **VII**, facial. Par **X**, vago.
+- La vena cava llega a la aurícula **derecha**.
+- En la sístole se abren la **aórtica** y la **pulmonar**.
+- Respiración del adulto en SAMUR: **16 a 24**.

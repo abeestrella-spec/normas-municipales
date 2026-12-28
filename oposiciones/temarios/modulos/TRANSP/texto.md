@@ -170,7 +170,7 @@ El RD 366/2007 regula la accesibilidad y no discriminación de las personas con 
 
 ### Real Decreto 193/2023 (condiciones básicas de accesibilidad y no discriminación para el acceso a bienes y servicios)
 
-- **Atención personal** adecuada y respetuosa (art. 11), **atención preferente** cuando la situación lo requiera (art. 12) y acceso con **perros de asistencia** (art. 13).
+- **Atención personal** adecuada y respetuosa (art. 11), **atención preferente** a quienes precisen apoyos o asistencias intensos, siempre que la soliciten (art. 12) y acceso con **perros de asistencia** (art. 13).
 - **Información accesible** en formatos adecuados (art. 14).
 - **Administraciones Públicas** (art. 27): oficinas accesibles conforme al RD 366/2007; si la atención es telefónica, debe haber **alternativas** para quien no pueda usar la voz; atención **presencial** cuando la persona lo requiera; **formación** del personal.
 
@@ -182,7 +182,7 @@ El RD 366/2007 regula la accesibilidad y no discriminación de las personas con 
 
 ### Accesibilidad de las webs y aplicaciones (RD 1112/2018)
 
-- Contenidos **perceptibles, operables, comprensibles y robustos** (art. 5), según la norma **UNE-EN 301 549**.
+- Contenidos **perceptibles, operables, comprensibles y robustos** (art. 5); se presumen cumplidos con la norma **UNE-EN 301 549** (art. 6).
 - Cada sitio web publica una **declaración de accesibilidad**, actualizada **anualmente**, con un enlace "**Accesibilidad**" (art. 15).
 - Las **comunicaciones y solicitudes de información** sobre accesibilidad se contestan en **20 días hábiles** (art. 12); las **reclamaciones**, en **dos meses** (art. 13). (Algunos preceptos no son básicos para las Comunidades Autónomas tras la STC 100/2019.)
 

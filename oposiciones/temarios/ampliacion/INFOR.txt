@@ -1,0 +1,51 @@
+1 | ¿Qué componente se considera «el cerebro» del ordenador? | La CPU. | La RAM. | La placa base. | La GPU. | Tema 18, hardware | Ejecuta las instrucciones.
+1 | La memoria cuyo contenido se pierde al apagar el equipo es: | La RAM. | El SSD. | El HDD. | El DVD. | Tema 18, hardware | Es memoria volátil.
+1 | El ENIAC es, según el temario, el primer: | Ordenador electrónico programable. | Sistema operativo. | Ordenador personal. | Lenguaje de programación. | Tema 18, historia | De la década de 1940.
+1 | La memoria propia de la GPU se llama: | VRAM. | SRAM. | DRAM. | BIOS. | Tema 18, hardware | SRAM y DRAM son tipos de RAM.
+1 | ¿Qué tipo de RAM necesita refresco periódico? | DRAM. | SRAM. | Caché. | Flash. | Tema 18, hardware | Es la más común.
+1 | La memoria caché se construye habitualmente con: | SRAM. | DRAM. | Cinta magnética. | Memoria óptica. | Tema 18, hardware | Es más rápida y cara.
+1 | La comunicación entre CPU, memoria, buses y periféricos la gestiona: | El chipset. | El disco duro. | La VRAM. | El monitor. | Tema 18, hardware | Está en la placa base.
+1 | Las memorias muy pequeñas y rápidas situadas dentro de la CPU son: | Los registros. | Los slots. | Los clústeres. | Los buses. | Tema 18, hardware | Con la unidad de control y la aritmético lógica forman la CPU.
+1 | Las cuatro fases del ciclo de trabajo del ordenador son: | Entrada, procesamiento, almacenamiento y salida. | Encendido, carga, uso y apagado. | Lectura, copia, envío y borrado. | Análisis, diseño, pruebas y despliegue. | Tema 18, hardware | La última opción mezcla el ciclo del software.
+1 | La parte lógica del ordenador, formada por programas y datos, es: | El software. | El hardware. | El firmware de red. | El chipset. | Tema 18, conceptos | En 2018 se preguntó como «componente lógico».
+2 | Un controlador de dispositivo es software: | De sistema. | De aplicación. | De ofimática. | Malicioso. | Tema 18, software | Como el sistema operativo.
+2 | La primera fase del ciclo de desarrollo del software es: | El análisis de requisitos. | El diseño. | La implementación. | El despliegue. | Tema 18, software | Le siguen diseño, implementación, pruebas, despliegue y mantenimiento.
+2 | ¿Qué fase va justo después de las pruebas? | El despliegue. | El diseño. | El mantenimiento. | La implementación. | Tema 18, software | El mantenimiento cierra el ciclo.
+2 | Ubuntu está basado en el núcleo: | Linux. | Windows NT. | macOS. | Android. | Tema 18, sistemas operativos | Es una distribución de Linux.
+2 | Las siglas FOSS se refieren al software: | Libre y de código abierto. | De pago por uso. | Preinstalado de fábrica. | De seguridad en red. | Tema 18, software | Se puede usar, estudiar, modificar y distribuir.
+2 | ¿Cuál de estos es un sistema operativo para móviles? | Android. | PostgreSQL. | Thunderbird. | Ubuntu Server. | Tema 18, sistemas operativos | Junto con iOS y iPadOS.
+3 | El almacenamiento que no tiene partes móviles es: | El SSD. | El HDD. | La cinta magnética. | El disco óptico en su lector. | Tema 18, almacenamiento | Usa memoria flash y resiste mejor los golpes.
+3 | Según el temario, el almacenamiento en la nube es de nivel: | Terciario. | Primario. | Secundario. | Temporal. | Tema 18, almacenamiento | Con las cintas magnéticas.
+3 | El almacenamiento primario está formado por: | La RAM y la caché. | El HDD y el SSD. | Las cintas y la nube. | El CD y el DVD. | Tema 18, almacenamiento | Rápido y temporal.
+3 | La unidad SSD M.2 se conecta: | Directamente a la placa base. | Por un cable óptico. | Al monitor. | A través del router. | Tema 18, almacenamiento | Es almacenamiento secundario.
+3 | CD, DVD y Blu-ray utilizan para leer los datos: | Un láser. | Un cabezal magnético. | Memoria flash. | Ondas de radio. | Tema 18, almacenamiento | Son soportes ópticos.
+4 | Una red que abarca una ciudad es una: | MAN. | LAN. | WAN. | VPN. | Tema 18, redes | Metropolitana.
+4 | La topología en la que todos los equipos se conectan a un nodo central es: | Estrella. | Anillo. | Bus. | Malla. | Tema 18, redes | En malla se conectan todos con todos.
+4 | El dispositivo que conecta redes diferentes y dirige el tráfico es: | El router. | El switch. | El hub USB. | La tarjeta gráfica. | Tema 18, redes | El switch trabaja dentro de una misma red local.
+4 | El servicio que traduce nombres de dominio en direcciones IP es: | DNS. | FTP. | HTTP. | SMTP. | Tema 18, redes | Sin él habría que escribir la IP.
+4 | ¿Qué añade HTTPS respecto de HTTP? | Cifrado SSL/TLS. | Más velocidad. | Correo integrado. | Compresión de imágenes. | Tema 18, redes | La S es de seguridad.
+4 | Una red privada que abre parte de sus contenidos a proveedores y clientes es una: | Extranet. | Intranet. | Internet. | MAN. | Tema 18, redes | La intranet es solo interna.
+4 | El protocolo para subir y descargar archivos es: | FTP. | DNS. | IMAP. | TTHP. | Tema 18, redes | TTHP no existe: son siglas desordenadas.
+5 | La World Wide Web la desarrolló en 1989: | Tim Berners-Lee. | Ray Tomlinson. | Bill Gates. | Linus Torvalds. | Tema 18, Internet | Tomlinson creó el primer correo en red.
+5 | ARPANET nació en el año: | 1969. | 1971. | 1983. | 1989. | Tema 18, Internet | Del Departamento de Defensa de Estados Unidos.
+5 | El organismo que gestiona dominios y direcciones IP desde 1998 es: | ICANN. | ISP. | ARPA. | W3C. | Tema 18, Internet | Los ISP son los proveedores de acceso.
+5 | Las redes de alta capacidad que unen entre sí a los proveedores de Internet se llaman: | Backbones. | Gateways. | Firewalls. | Switches. | Tema 18, Internet | Son la columna vertebral de la red.
+6 | El protocolo que gestiona el correo en el servidor y sincroniza varios dispositivos es: | IMAP. | POP3. | SMTP. | FTP. | Tema 18, correo | POP3 lo descarga y suele borrarlo del servidor.
+6 | El protocolo que descarga el correo al dispositivo es: | POP3. | SMTP. | HTTP. | DNS. | Tema 18, correo | SMTP lo envía.
+6 | Un mensaje que suplanta a un banco para obtener contraseñas es un caso de: | Phishing. | Spam sin más. | Gusano. | Ransomware. | Tema 18, correo | Es ingeniería social.
+7 | ¿Qué amenaza cifra los archivos y pide un rescate? | Ransomware. | Troyano. | Gusano. | DoS. | Tema 18, seguridad | El rescate es el rasgo que lo identifica.
+7 | El programa dañino que se disfraza de programa legítimo es: | El troyano. | El gusano. | El ransomware. | El DDoS. | Tema 18, seguridad | Puede abrir una puerta trasera.
+7 | En la tríada CIA, la letra A corresponde a: | Disponibilidad. | Autenticación. | Autorización. | Auditoría. | Tema 18, seguridad | En inglés, availability.
+7 | Un ataque DDoS se diferencia de un DoS en que: | Procede de múltiples sistemas. | Cifra los archivos. | Solo afecta al correo. | Roba contraseñas. | Tema 18, seguridad | Los dos saturan el servicio.
+7 | El sistema que detecta intrusiones en la red, sin función de prevenirlas, es: | IDS. | IPS. | VPN. | ISP. | Tema 18, seguridad | El IPS las previene.
+8 | El programa de hoja de cálculo de LibreOffice es: | Calc. | Writer. | Impress. | Sheets. | Tema 18, ofimática | Sheets es el de Google.
+8 | El equivalente de PowerPoint en LibreOffice es: | Impress. | Calc. | Slides. | Writer. | Tema 18, ofimática | Slides es el de Google.
+8 | El lenguaje de consulta de las bases de datos relacionales es: | SQL. | HTML. | FTP. | BIOS. | Tema 18, bases de datos | Lo usan MySQL y PostgreSQL.
+9 | La copia de seguridad que guarda solo lo que ha cambiado es: | Incremental. | Completa. | Óptica. | Primaria. | Tema 18, mantenimiento | La completa guarda todos los datos importantes.
+9 | La limpieza con aire comprimido es mantenimiento: | Preventivo. | Correctivo. | Evolutivo. | Remoto. | Tema 18, mantenimiento | Se hace antes del fallo.
+9 | La desfragmentación tiene sentido en: | Los discos HDD. | Los discos SSD. | La memoria RAM. | Las cintas. | Tema 18, mantenimiento | En un SSD no hace falta.
+9 | El último paso del método de resolución de averías es: | Documentar. | Formular hipótesis. | Identificar el problema. | Reinstalar el sistema. | Tema 18, mantenimiento | Tras aplicar la solución.
+10 | El servicio en la nube que ofrece una plataforma para desarrollar es: | PaaS. | IaaS. | SaaS. | VPN. | Tema 18, tendencias | IaaS da infraestructura y SaaS, la aplicación hecha.
+10 | La unidad de información de la computación cuántica es: | El qubit. | El byte. | El píxel. | El hercio. | Tema 18, tendencias | Puede representar varios estados a la vez.
+10 | Un ataque sofisticado y prolongado contra una organización concreta se denomina: | APT. | IoT. | FOSS. | DNS. | Tema 18, tendencias | Amenaza persistente avanzada.
+10 | Los objetos conectados a Internet con sensores y actuadores son el ámbito de: | IoT. | SaaS. | SQL. | ICANN. | Tema 18, tendencias | Internet de las cosas.

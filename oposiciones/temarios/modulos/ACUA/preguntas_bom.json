@@ -1,0 +1,682 @@
+[
+ {
+  "id": "ACUA-B001",
+  "enunciado": "El procedimiento de activación en entorno acuático va dirigido a:",
+  "opciones": {
+   "a": "Los operadores y J2.",
+   "b": "Los jefes de parque.",
+   "c": "Los servicios sanitarios.",
+   "d": "Los buceadores del GERA."
+  },
+  "correcta": "a",
+  "cita": "Tema 13, objeto",
+  "explicacion": "Son quienes deciden y ejecutan la activación.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B002",
+  "enunciado": "La tipología «salvamento en entorno acuático» incluye:",
+  "opciones": {
+   "a": "Achiques e inundaciones.",
+   "b": "Búsqueda y rescate.",
+   "c": "Solo rescate.",
+   "d": "Rescate y accidentes de tráfico."
+  },
+  "correcta": "b",
+  "cita": "Tema 13, alcance",
+  "explicacion": "El accidente en zona inundada sigue su propio procedimiento.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B003",
+  "enunciado": "Las fases del procedimiento acuático son:",
+  "opciones": {
+   "a": "Secuenciales.",
+   "b": "Concurrentes.",
+   "c": "Alternativas.",
+   "d": "Opcionales."
+  },
+  "correcta": "b",
+  "cita": "Tema 13, fases",
+  "explicacion": "Igual que en la tentativa de suicidio.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B004",
+  "enunciado": "¿Cuáles son las tres fases del procedimiento de activación en entorno acuático?",
+  "opciones": {
+   "a": "Aviso, rescate y traslado.",
+   "b": "Localización, búsqueda y recuperación.",
+   "c": "Activación, seguimiento y cierre.",
+   "d": "Interrogatorio, instrucciones al llamante y aplicación de la alarma."
+  },
+  "correcta": "d",
+  "cita": "Tema 13, fases",
+  "explicacion": "La actuación en el agua no se regula aquí.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B005",
+  "enunciado": "En otros servicios donde el agua es un riesgo más, las pautas de este procedimiento:",
+  "opciones": {
+   "a": "No pueden aplicarse.",
+   "b": "Pueden completar el procedimiento propio.",
+   "c": "Lo sustituyen.",
+   "d": "Se aplican solo en verano."
+  },
+  "correcta": "b",
+  "cita": "Tema 13, alcance",
+  "explicacion": "Son complementarias.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B006",
+  "enunciado": "La idea que resume el interrogatorio en entorno acuático es saber:",
+  "opciones": {
+   "a": "Quién es el titular del embalse.",
+   "b": "Cómo está la víctima y desde cuándo.",
+   "c": "Quién llama y desde dónde.",
+   "d": "Qué profundidad tiene el agua."
+  },
+  "correcta": "b",
+  "cita": "Tema 13, interrogatorio",
+  "explicacion": "Es la frase del propio documento.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B007",
+  "enunciado": "En una laguna de zona baja, en agosto, el tiempo de supervivencia bajo el agua que toma el procedimiento es de:",
+  "opciones": {
+   "a": "15 minutos.",
+   "b": "30 minutos.",
+   "c": "60 minutos.",
+   "d": "90 minutos."
+  },
+  "correcta": "b",
+  "cita": "Tema 13, interrogatorio",
+  "explicacion": "Los 90 son solo para invierno y tramos altos de Guadarrama.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B008",
+  "enunciado": "En julio, en un tramo alto de la sierra de Guadarrama, el tiempo de supervivencia que se aplica es de:",
+  "opciones": {
+   "a": "30 minutos.",
+   "b": "45 minutos.",
+   "c": "60 minutos.",
+   "d": "90 minutos."
+  },
+  "correcta": "a",
+  "cita": "Tema 13, interrogatorio",
+  "explicacion": "Falta la condición de invierno.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B009",
+  "enunciado": "El tiempo de supervivencia bajo el agua se usa para distinguir:",
+  "opciones": {
+   "a": "Un rescate de una recuperación de cadáver.",
+   "b": "Una búsqueda urbana de una rural.",
+   "c": "Un río de un embalse.",
+   "d": "Una 1.ª de una 2.ª alarma."
+  },
+  "correcta": "a",
+  "cita": "Tema 13, interrogatorio",
+  "explicacion": "Se compara con el tiempo que lleva sumergida.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B010",
+  "enunciado": "¿De qué factor depende sobre todo el tiempo de supervivencia bajo el agua?",
+  "opciones": {
+   "a": "La edad de la víctima.",
+   "b": "La profundidad.",
+   "c": "La temperatura del agua.",
+   "d": "La turbidez."
+  },
+  "correcta": "c",
+  "cita": "Tema 13, interrogatorio",
+  "explicacion": "Por eso cuentan la época y el tramo.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B011",
+  "enunciado": "Preguntar si el agua arrastra objetos sirve para estimar:",
+  "opciones": {
+   "a": "La profundidad.",
+   "b": "La temperatura.",
+   "c": "La anchura entre orillas.",
+   "d": "La velocidad de la corriente."
+  },
+  "correcta": "d",
+  "cita": "Tema 13, interrogatorio",
+  "explicacion": "También el color del agua da pistas.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B012",
+  "enunciado": "Preguntar si el agua cubre un coche o un contenedor sirve para estimar:",
+  "opciones": {
+   "a": "La extensión.",
+   "b": "La profundidad.",
+   "c": "La velocidad.",
+   "d": "El caudal de la presa."
+  },
+  "correcta": "b",
+  "cita": "Tema 13, interrogatorio",
+  "explicacion": "Son referencias visuales que cualquiera reconoce.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B013",
+  "enunciado": "La anchura entre orillas se pregunta en el bloque de:",
+  "opciones": {
+   "a": "Entorno.",
+   "b": "Incidente.",
+   "c": "Riesgos.",
+   "d": "Víctimas."
+  },
+  "correcta": "a",
+  "cita": "Tema 13, interrogatorio",
+  "explicacion": "Con la localización y los accesos.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B014",
+  "enunciado": "En el bloque «incidente» se determina si se trata de:",
+  "opciones": {
+   "a": "Un río o un embalse.",
+   "b": "Una víctima o varias.",
+   "c": "Una riada o un ahogamiento.",
+   "d": "Una búsqueda, un rescate o una recuperación de cadáver."
+  },
+  "correcta": "d",
+  "cita": "Tema 13, interrogatorio",
+  "explicacion": "Ese dato se traslada luego a las fuerzas de seguridad.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B015",
+  "enunciado": "Las preguntas del interrogatorio en entorno acuático son:",
+  "opciones": {
+   "a": "Cerradas, de sí o no.",
+   "b": "Siempre por escrito.",
+   "c": "Las mismas para todos, en orden fijo.",
+   "d": "Abiertas."
+  },
+  "correcta": "d",
+  "cita": "Tema 13, interrogatorio",
+  "explicacion": "Como en la tentativa de suicidio.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B016",
+  "enunciado": "Que el nivel del agua suba o baje se pregunta para valorar:",
+  "opciones": {
+   "a": "La crecida.",
+   "b": "La ubicación de la víctima.",
+   "c": "La titularidad de la presa.",
+   "d": "El tiempo de supervivencia."
+  },
+  "correcta": "a",
+  "cita": "Tema 13, interrogatorio",
+  "explicacion": "Está en el bloque de riesgos.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B017",
+  "enunciado": "La primera indicación de seguridad para quien llama por una persona en el agua es:",
+  "opciones": {
+   "a": "Mantenerse alejado de la lámina de agua.",
+   "b": "Bajar a la orilla para no perderla de vista.",
+   "c": "Lanzarse si sabe nadar.",
+   "d": "Entrar atado con una cuerda."
+  },
+  "correcta": "a",
+  "cita": "Tema 13, instrucciones",
+  "explicacion": "Se evita una segunda víctima.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B018",
+  "enunciado": "Si el llamante está ya en un lugar seguro, se le aconseja:",
+  "opciones": {
+   "a": "Acercarse a la víctima.",
+   "b": "Valorar no moverse.",
+   "c": "Desplazarse a la carretera.",
+   "d": "Cruzar a la otra orilla."
+  },
+  "correcta": "b",
+  "cita": "Tema 13, instrucciones",
+  "explicacion": "Moverse puede ser más peligroso.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B019",
+  "enunciado": "Con corriente, el agua no debe superar en ningún momento la altura de:",
+  "opciones": {
+   "a": "La cintura.",
+   "b": "El tobillo.",
+   "c": "La rodilla.",
+   "d": "La cadera."
+  },
+  "correcta": "c",
+  "cita": "Tema 13, instrucciones",
+  "explicacion": "Es un dato literal del procedimiento.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B020",
+  "enunciado": "El «lugar seguro» en entorno acuático se define por:",
+  "opciones": {
+   "a": "La cota.",
+   "b": "La distancia a la víctima.",
+   "c": "La proximidad a un vehículo.",
+   "d": "La iluminación."
+  },
+  "correcta": "a",
+  "cita": "Tema 13, instrucciones",
+  "explicacion": "La más alta donde se estima que el agua no llegará.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B021",
+  "enunciado": "¿Para qué se busca un interlocutor válido en el lugar?",
+  "opciones": {
+   "a": "Para que dirija el rescate.",
+   "b": "Para que corte el tráfico.",
+   "c": "Para que firme el parte.",
+   "d": "Para que espere a la dotación."
+  },
+  "correcta": "d",
+  "cita": "Tema 13, instrucciones",
+  "explicacion": "Guía a los bomberos hasta el punto.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B022",
+  "enunciado": "Una víctima localizada a pocos metros del acceso al agua corresponde a:",
+  "opciones": {
+   "a": "3.ª alarma.",
+   "b": "2.ª alarma.",
+   "c": "1.ª alarma.",
+   "d": "Aviso sin activación."
+  },
+  "correcta": "c",
+  "cita": "Tema 13, grados de alarma",
+  "explicacion": "Accesible y localizada.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B023",
+  "enunciado": "Una persona cae a un río con fuerte corriente. Corresponde:",
+  "opciones": {
+   "a": "Solo aviso a GEAS.",
+   "b": "2.ª alarma.",
+   "c": "1.ª alarma.",
+   "d": "3.ª alarma."
+  },
+  "correcta": "b",
+  "cita": "Tema 13, grados de alarma",
+  "explicacion": "La corriente elevada basta para la 2.ª.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B024",
+  "enunciado": "La búsqueda de una víctima no localizada en un embalse corresponde a:",
+  "opciones": {
+   "a": "1.ª alarma.",
+   "b": "Tipología de montaña.",
+   "c": "2.ª alarma.",
+   "d": "3.ª alarma."
+  },
+  "correcta": "c",
+  "cita": "Tema 13, grados de alarma",
+  "explicacion": "«No localizada» y «gran superficie» son 2.ª.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B025",
+  "enunciado": "Una gran riada con multitud de intervenciones y personas implicadas corresponde a:",
+  "opciones": {
+   "a": "1.ª alarma.",
+   "b": "2.ª alarma.",
+   "c": "2.ª alarma ampliada.",
+   "d": "3.ª alarma."
+  },
+  "correcta": "d",
+  "cita": "Tema 13, grados de alarma",
+  "explicacion": "El cuadro resumen habla de múltiples víctimas.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B026",
+  "enunciado": "La 3.ª alarma en entorno acuático la autoriza:",
+  "opciones": {
+   "a": "J2.",
+   "b": "J0.",
+   "c": "El operador de radio.",
+   "d": "J1."
+  },
+  "correcta": "a",
+  "cita": "Tema 13, grados de alarma",
+  "explicacion": "A diferencia de la vegetación, donde decide J1.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B027",
+  "enunciado": "Los drones se activan en entorno acuático en la:",
+  "opciones": {
+   "a": "1.ª alarma.",
+   "b": "Fase de interrogatorio.",
+   "c": "2.ª alarma.",
+   "d": "3.ª alarma."
+  },
+  "correcta": "c",
+  "cita": "Tema 13, grados de alarma",
+  "explicacion": "Junto a VAT/VRA/HD.1, HD.0 y J2.1.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B028",
+  "enunciado": "El PC se activa en entorno acuático en la:",
+  "opciones": {
+   "a": "2.ª alarma.",
+   "b": "1.ª alarma.",
+   "c": "Primera hora del servicio.",
+   "d": "3.ª alarma."
+  },
+  "correcta": "d",
+  "cita": "Tema 13, grados de alarma",
+  "explicacion": "Con J1, varias BRP y varios VRA.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B029",
+  "enunciado": "¿A quién se avisa en la 1.ª alarma por salvamento en entorno acuático?",
+  "opciones": {
+   "a": "CHT y Canal de Isabel II.",
+   "b": "J0 y Cruz Roja.",
+   "c": "J2, sanitarios y prensa de ASEM112.",
+   "d": "J1, GEAS y Grupo Jefatura."
+  },
+  "correcta": "c",
+  "cita": "Tema 13, grados de alarma",
+  "explicacion": "GEAS y J1 son avisos de la 2.ª.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B030",
+  "enunciado": "El aviso a GEAS está previsto en la:",
+  "opciones": {
+   "a": "3.ª alarma.",
+   "b": "1.ª alarma.",
+   "c": "Recuperación de cadáver únicamente.",
+   "d": "2.ª alarma."
+  },
+  "correcta": "d",
+  "cita": "Tema 13, grados de alarma",
+  "explicacion": "Con J1 y el Grupo Jefatura.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B031",
+  "enunciado": "GEAS es un grupo de actividades subacuáticas de:",
+  "opciones": {
+   "a": "Cruz Roja.",
+   "b": "La Policía Nacional.",
+   "c": "La Guardia Civil.",
+   "d": "El Canal de Isabel II."
+  },
+  "correcta": "c",
+  "cita": "Tema 13, siglas",
+  "explicacion": "El documento usa la sigla sin desarrollarla.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B032",
+  "enunciado": "El código del vehículo de rescate acuático (VRA) es:",
+  "opciones": {
+   "a": "XX.37.",
+   "b": "XX.39.",
+   "c": "XX.32.",
+   "d": "XX.36."
+  },
+  "correcta": "b",
+  "cita": "Tema 13, siglas",
+  "explicacion": "XX.37 es el VAT.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B033",
+  "enunciado": "¿Cuál de estos parques dispone de VRA?",
+  "opciones": {
+   "a": "P12.",
+   "b": "P35, San Martín de Valdeiglesias.",
+   "c": "P46.",
+   "d": "P42."
+  },
+  "correcta": "b",
+  "cita": "Tema 13, siglas",
+  "explicacion": "Los otros son P23 y P33.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B034",
+  "enunciado": "En la 2.ª alarma, el vehículo específico que completa el tren de salida en un parque de nivel N2 es:",
+  "opciones": {
+   "a": "La BNP.",
+   "b": "El FSV.",
+   "c": "El VAT.",
+   "d": "El VRA."
+  },
+  "correcta": "c",
+  "cita": "Tema 13, notas al cuadro",
+  "explicacion": "El VRA es el de los parques N3.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B035",
+  "enunciado": "Enviar J2.2 en lugar de J2.1 en periodo alto INFOMA busca:",
+  "opciones": {
+   "a": "Dar descanso a J2.1.",
+   "b": "Aprovechar el helicóptero.",
+   "c": "Ahorrar desplazamientos.",
+   "d": "No dejar sin cobertura los incendios forestales."
+  },
+  "correcta": "d",
+  "cita": "Tema 13, notas al cuadro",
+  "explicacion": "Es una valoración, no una obligación.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B036",
+  "enunciado": "El plan de protección civil ante inundaciones de la Comunidad de Madrid es:",
+  "opciones": {
+   "a": "PLATERCAM.",
+   "b": "INFOMA.",
+   "c": "INUNCAM.",
+   "d": "SAIH."
+  },
+  "correcta": "c",
+  "cita": "Tema 13, siglas",
+  "explicacion": "Rige los avisos de la 3.ª alarma.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B037",
+  "enunciado": "Para abrir o cerrar una presa de abastecimiento, el operador contacta con:",
+  "opciones": {
+   "a": "El GEAS.",
+   "b": "El Canal de Isabel II.",
+   "c": "La CHT.",
+   "d": "La AEMET."
+  },
+  "correcta": "b",
+  "cita": "Tema 13, organismos",
+  "explicacion": "La CHT es para las de generación eléctrica.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B038",
+  "enunciado": "El centro de control del Canal de Isabel II atiende:",
+  "opciones": {
+   "a": "Solo en campaña de inundaciones.",
+   "b": "Solo días laborables.",
+   "c": "Las 24 horas, todos los días.",
+   "d": "De 8:00 a 20:00."
+  },
+  "correcta": "c",
+  "cita": "Tema 13, organismos",
+  "explicacion": "Igual que el SAIH de la CHT.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B039",
+  "enunciado": "El SAIH es el centro de control de:",
+  "opciones": {
+   "a": "La Guardia Civil.",
+   "b": "El SUMMA.",
+   "c": "El Canal de Isabel II.",
+   "d": "La CHT."
+  },
+  "correcta": "d",
+  "cita": "Tema 13, organismos",
+  "explicacion": "Confederación Hidrográfica del Tajo.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ },
+ {
+  "id": "ACUA-B040",
+  "enunciado": "A las fuerzas y cuerpos de seguridad se les indica:",
+  "opciones": {
+   "a": "Si es búsqueda, rescate o recuperación.",
+   "b": "El nivel del embalse.",
+   "c": "El número de bomberos activados.",
+   "d": "El coste del servicio."
+  },
+  "correcta": "a",
+  "cita": "Tema 13, organismos",
+  "explicacion": "Se les llama a través de su central.",
+  "temas": {
+   "cam-operador": 13
+  },
+  "probable": false
+ }
+]

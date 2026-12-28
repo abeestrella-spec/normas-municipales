@@ -1,0 +1,743 @@
+[
+ {
+  "id": "RAT2-B001",
+  "enunciado": "Las siglas GNC corresponden a:",
+  "opciones": {
+   "a": "Gas natural criogénico.",
+   "b": "Gas natural comprimido.",
+   "c": "Gas neutro comprimido.",
+   "d": "Gas no combustible."
+  },
+  "correcta": "b",
+  "cita": "Nuevos propulsores, ap. 1",
+  "explicacion": "GNL es el licuado.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B002",
+  "enunciado": "Un vehículo PHEV es un:",
+  "opciones": {
+   "a": "Eléctrico puro.",
+   "b": "Híbrido enchufable.",
+   "c": "Vehículo de GLP.",
+   "d": "Vehículo de hidrógeno."
+  },
+  "correcta": "b",
+  "cita": "Nuevos propulsores, ap. 1",
+  "explicacion": "VE es el eléctrico puro.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B003",
+  "enunciado": "La batería de alta tensión de un vehículo eléctrico trabaja habitualmente entre:",
+  "opciones": {
+   "a": "12 y 48 V.",
+   "b": "50 y 100 V.",
+   "c": "200 y 750 V.",
+   "d": "1.000 y 2.000 V."
+  },
+  "correcta": "c",
+  "cita": "Nuevos propulsores, ap. 2",
+  "explicacion": "Algún modelo llega a 900.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B004",
+  "enunciado": "Los condensadores del inversor pueden mantener tensión tras la desconexión hasta:",
+  "opciones": {
+   "a": "1 hora.",
+   "b": "10 minutos.",
+   "c": "10 segundos.",
+   "d": "24 horas."
+  },
+  "correcta": "b",
+  "cita": "Nuevos propulsores, ap. 2",
+  "explicacion": "Hay que esperar antes de cortar.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B005",
+  "enunciado": "En un autobús eléctrico, las baterías suelen ir en:",
+  "opciones": {
+   "a": "El techo.",
+   "b": "El motor delantero.",
+   "c": "El lateral.",
+   "d": "El maletero inferior."
+  },
+  "correcta": "a",
+  "cita": "Nuevos propulsores, ap. 2",
+  "explicacion": "En camiones, en el lateral.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B006",
+  "enunciado": "La batería de 12 V de un vehículo eléctrico alimenta:",
+  "opciones": {
+   "a": "El cargador externo.",
+   "b": "Los cables naranjas.",
+   "c": "El motor de tracción.",
+   "d": "Las luces, la radio y el control."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 2",
+  "explicacion": "Al desconectarla se corta el control de la alta tensión.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B007",
+  "enunciado": "Dentro de la batería de alta tensión, los cables:",
+  "opciones": {
+   "a": "Son siempre verdes.",
+   "b": "No existen.",
+   "c": "Son siempre naranjas.",
+   "d": "Pueden ser de otros colores."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 2",
+  "explicacion": "El naranja es seguro solo fuera de ella.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B008",
+  "enunciado": "El dispositivo de desconexión pensado para los bomberos es:",
+  "opciones": {
+   "a": "El inversor.",
+   "b": "El conector de carga.",
+   "c": "El plug service.",
+   "d": "El corte en 12 V o punto de rescate."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 3",
+  "explicacion": "El plug service es para el taller.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B009",
+  "enunciado": "La alta tensión se corta automáticamente si:",
+  "opciones": {
+   "a": "Se baja una ventanilla.",
+   "b": "Se encienden las luces.",
+   "c": "Se abre el maletero.",
+   "d": "Saltan los airbags o los pretensores."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 3",
+  "explicacion": "Mediante relés y fusibles.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B010",
+  "enunciado": "Un rasgo externo de un vehículo eléctrico puro es:",
+  "opciones": {
+   "a": "Llevar dos tubos de escape.",
+   "b": "Llevar parasol.",
+   "c": "Tener boca de GLP.",
+   "d": "No tener tubo de escape."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 4",
+  "explicacion": "También etiqueta ambiental y logotipos.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B011",
+  "enunciado": "La indicación «Ready» en el cuadro significa que el vehículo:",
+  "opciones": {
+   "a": "Puede moverse.",
+   "b": "Está apagado.",
+   "c": "Está cargando.",
+   "d": "Tiene una avería."
+  },
+  "correcta": "a",
+  "cita": "Nuevos propulsores, ap. 4",
+  "explicacion": "Es silencioso: nunca se supone apagado.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B012",
+  "enunciado": "El principal peligro de un vehículo eléctrico aparentemente parado es que:",
+  "opciones": {
+   "a": "Es silencioso y puede estar encendido.",
+   "b": "Pierde combustible.",
+   "c": "Emite humo tóxico.",
+   "d": "Tiene el motor caliente."
+  },
+  "correcta": "a",
+  "cita": "Nuevos propulsores, ap. 4",
+  "explicacion": "Hay que inmovilizarlo siempre.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B013",
+  "enunciado": "El primer paso en un accidente con vehículo eléctrico es:",
+  "opciones": {
+   "a": "Desconectar la batería.",
+   "b": "Cortar cables.",
+   "c": "Apagar el contacto.",
+   "d": "Identificar."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 5",
+  "explicacion": "Después, inmovilizar y apagar.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B014",
+  "enunciado": "Al desconectar la batería de 12 V se suelta el cable:",
+  "opciones": {
+   "a": "Positivo.",
+   "b": "Naranja.",
+   "c": "Negativo.",
+   "d": "Cualquiera."
+  },
+  "correcta": "c",
+  "cita": "Nuevos propulsores, ap. 5",
+  "explicacion": "Evita que salten los airbags.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B015",
+  "enunciado": "El documento que indica dónde están los elementos peligrosos del vehículo es:",
+  "opciones": {
+   "a": "La ficha técnica.",
+   "b": "El permiso de circulación.",
+   "c": "La hoja de rescate.",
+   "d": "La carta de porte."
+  },
+  "correcta": "c",
+  "cita": "Nuevos propulsores, ap. 5",
+  "explicacion": "Se consulta antes de desconectar.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B016",
+  "enunciado": "Para inmovilizar el vehículo se emplean:",
+  "opciones": {
+   "a": "Eslingas al camión.",
+   "b": "Solo el freno de mano.",
+   "c": "El RAM y la cizalla.",
+   "d": "Calzos, freno y posición P."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 5",
+  "explicacion": "Es el segundo paso.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B017",
+  "enunciado": "Tras inmovilizar el vehículo eléctrico, el paso siguiente es:",
+  "opciones": {
+   "a": "Apagarlo y alejar la llave.",
+   "b": "Conectarlo a tierra.",
+   "c": "Cortar el techo.",
+   "d": "Abrir la batería de alta tensión."
+  },
+  "correcta": "a",
+  "cita": "Nuevos propulsores, ap. 5",
+  "explicacion": "La llave se aleja unos 10 metros.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B018",
+  "enunciado": "El GLP de automoción se compone aproximadamente de:",
+  "opciones": {
+   "a": "Metano puro.",
+   "b": "Hidrógeno y metano.",
+   "c": "Butano puro.",
+   "d": "Propano y butano, 60-40."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 6",
+  "explicacion": "El gas natural es metano.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B019",
+  "enunciado": "Respecto al aire, el GLP es:",
+  "opciones": {
+   "a": "Más pesado.",
+   "b": "Más ligero en invierno.",
+   "c": "Más ligero.",
+   "d": "Igual de denso."
+  },
+  "correcta": "a",
+  "cita": "Nuevos propulsores, ap. 6",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B020",
+  "enunciado": "La temperatura del GNL en el depósito es de:",
+  "opciones": {
+   "a": "−20 a −40 °C.",
+   "b": "0 a 10 °C.",
+   "c": "−200 a −250 °C.",
+   "d": "−130 a −160 °C."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 6",
+  "explicacion": "Es metano líquido muy frío.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B021",
+  "enunciado": "El rango de inflamabilidad del gas natural es del:",
+  "opciones": {
+   "a": "15 al 30 %.",
+   "b": "2 al 9 %.",
+   "c": "1 al 5 %.",
+   "d": "5 al 15 %."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 6",
+  "explicacion": "2 a 9 es el del GLP.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B022",
+  "enunciado": "Un litro de GLP líquido genera al evaporarse unos:",
+  "opciones": {
+   "a": "25 litros de gas.",
+   "b": "250 litros de gas.",
+   "c": "600 litros de gas.",
+   "d": "1.700 litros de gas."
+  },
+  "correcta": "b",
+  "cita": "Nuevos propulsores, ap. 6",
+  "explicacion": "600 son los del GNL.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B023",
+  "enunciado": "La presión de trabajo de un depósito de GLP es de:",
+  "opciones": {
+   "a": "14 a 16 bar.",
+   "b": "200 bar.",
+   "c": "1 a 2 bar.",
+   "d": "6 a 10 bar."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 6",
+  "explicacion": "200 es la del GNC.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B024",
+  "enunciado": "El combustible habitual de los camiones de gas de largo recorrido es:",
+  "opciones": {
+   "a": "GLP.",
+   "b": "GNL.",
+   "c": "Biogás a baja presión.",
+   "d": "GNC."
+  },
+  "correcta": "b",
+  "cita": "Nuevos propulsores, ap. 6",
+  "explicacion": "El GNC es propio de autobuses urbanos.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B025",
+  "enunciado": "Un vehículo bifuel:",
+  "opciones": {
+   "a": "Usa dos motores diésel.",
+   "b": "Usa gasolina o gas, uno u otro.",
+   "c": "Es siempre eléctrico.",
+   "d": "Mezcla gas y gasoil."
+  },
+  "correcta": "b",
+  "cita": "Nuevos propulsores, ap. 6",
+  "explicacion": "El que mezcla es el dual fuel.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B026",
+  "enunciado": "¿Qué riesgo comparten el GLP, el GNC y el GNL?",
+  "opciones": {
+   "a": "La radiactividad.",
+   "b": "La corrosión de la piel.",
+   "c": "La toxicidad.",
+   "d": "La asfixia."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 6",
+  "explicacion": "Ninguno es tóxico.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B027",
+  "enunciado": "En una fuga de GNC al aire libre, el gas tiende a:",
+  "opciones": {
+   "a": "Subir y dispersarse.",
+   "b": "Acumularse en el suelo.",
+   "c": "Entrar en las alcantarillas.",
+   "d": "Congelar el suelo."
+  },
+  "correcta": "a",
+  "cita": "Nuevos propulsores, ap. 6",
+  "explicacion": "Es más ligero que el aire.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B028",
+  "enunciado": "El depósito de GLP se llena como máximo al:",
+  "opciones": {
+   "a": "50 %.",
+   "b": "80 %.",
+   "c": "95 %.",
+   "d": "100 %."
+  },
+  "correcta": "b",
+  "cita": "Nuevos propulsores, ap. 7",
+  "explicacion": "Deja sitio a la dilatación.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B029",
+  "enunciado": "La válvula de sobrepresión de un depósito de GNC abre a:",
+  "opciones": {
+   "a": "27 bar.",
+   "b": "110 bar.",
+   "c": "200 bar.",
+   "d": "300 bar."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 7",
+  "explicacion": "200 es la presión de trabajo.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B030",
+  "enunciado": "El termofusible del GNC actúa a:",
+  "opciones": {
+   "a": "300 ± 10 °C.",
+   "b": "110 ± 10 °C.",
+   "c": "60 ± 5 °C.",
+   "d": "200 ± 10 °C."
+  },
+  "correcta": "b",
+  "cita": "Nuevos propulsores, ap. 7",
+  "explicacion": "Vacía el depósito en 2 o 3 minutos.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B031",
+  "enunciado": "El depósito de GNL es de:",
+  "opciones": {
+   "a": "Cobre.",
+   "b": "Aluminio sin aislar.",
+   "c": "Doble capa de acero con vacío y perlita.",
+   "d": "Una capa de plástico."
+  },
+  "correcta": "c",
+  "cita": "Nuevos propulsores, ap. 7",
+  "explicacion": "Mantiene el frío.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B032",
+  "enunciado": "Si falla la válvula de sobrepresión de un depósito de GNL, existe riesgo de:",
+  "opciones": {
+   "a": "BLEVE.",
+   "b": "Implosión.",
+   "c": "Corrosión.",
+   "d": "Electrocución."
+  },
+  "correcta": "a",
+  "cita": "Nuevos propulsores, ap. 7",
+  "explicacion": "La termofusible no es obligatoria.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B033",
+  "enunciado": "La electroválvula de un vehículo de gas corta el paso cuando:",
+  "opciones": {
+   "a": "Se abre una puerta.",
+   "b": "Baja la temperatura.",
+   "c": "Se desconectan los 12 V.",
+   "d": "Se enciende el motor."
+  },
+  "correcta": "c",
+  "cita": "Nuevos propulsores, ap. 7",
+  "explicacion": "También al apagar o si saltan los airbags.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B034",
+  "enunciado": "Cuando se abre una válvula termofusible, el depósito se vacía en:",
+  "opciones": {
+   "a": "2 o 3 minutos.",
+   "b": "2 horas.",
+   "c": "10 segundos.",
+   "d": "30 minutos."
+  },
+  "correcta": "a",
+  "cita": "Nuevos propulsores, ap. 7",
+  "explicacion": "El gas sale de una vez.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B035",
+  "enunciado": "El último paso en un vehículo de gas es:",
+  "opciones": {
+   "a": "Cortar el depósito.",
+   "b": "Cerrar la válvula manual del depósito.",
+   "c": "Vaciar el depósito.",
+   "d": "Enfriar con espuma."
+  },
+  "correcta": "b",
+  "cita": "Nuevos propulsores, ap. 8",
+  "explicacion": "Los cinco anteriores son como en el eléctrico.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B036",
+  "enunciado": "La válvula manual del GNC se cierra girando:",
+  "opciones": {
+   "a": "Media vuelta en cualquier sentido.",
+   "b": "A izquierdas.",
+   "c": "No se gira, se pulsa.",
+   "d": "A derechas."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 8",
+  "explicacion": "A veces con una llave fija.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B037",
+  "enunciado": "Antes de desconectar la batería de un vehículo conviene:",
+  "opciones": {
+   "a": "Mojar el motor.",
+   "b": "Cerrar todas las puertas.",
+   "c": "Retirar los calzos.",
+   "d": "Bajar las ventanillas y abrir el maletero."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 8",
+  "explicacion": "Después puede que no funcionen.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B038",
+  "enunciado": "Para comprobar que se ha cortado la corriente se observan:",
+  "opciones": {
+   "a": "Los espejos.",
+   "b": "Los limpiaparabrisas.",
+   "c": "Los airbags.",
+   "d": "Las luces de emergencia."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 8",
+  "explicacion": "Son de las últimas en apagarse.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "RAT2-B039",
+  "enunciado": "Con una concentración crítica de gas en el ambiente, desconectar la batería:",
+  "opciones": {
+   "a": "Es obligatorio.",
+   "b": "Es indiferente.",
+   "c": "Solo se hace con guantes.",
+   "d": "Está contraindicado."
+  },
+  "correcta": "d",
+  "cita": "Nuevos propulsores, ap. 8",
+  "explicacion": "Una chispa podría inflamar el gas.",
+  "temas": {
+   "cam-bombero": 26,
+   "ayto-salamanca-bombero": 24,
+   "asturias-bombero": 22
+  },
+  "probable": false
+ }
+]

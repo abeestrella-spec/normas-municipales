@@ -1,0 +1,781 @@
+[
+ {
+  "id": "ELEC-B001",
+  "enunciado": "La unidad de intensidad de la corriente eléctrica es el:",
+  "opciones": {
+   "a": "Ohmio.",
+   "b": "Amperio.",
+   "c": "Vatio.",
+   "d": "Voltio."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, ap. 1",
+  "explicacion": "El voltio es de tensión.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B002",
+  "enunciado": "El amperímetro se conecta en el circuito en:",
+  "opciones": {
+   "a": "Paralelo.",
+   "b": "Serie.",
+   "c": "Triángulo.",
+   "d": "Estrella."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, ap. 1",
+  "explicacion": "El voltímetro, en paralelo.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B003",
+  "enunciado": "La ley de Ohm se expresa como:",
+  "opciones": {
+   "a": "I = V × R.",
+   "b": "I = V / R.",
+   "c": "R = I / V.",
+   "d": "P = V / I."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, ap. 1",
+  "explicacion": "A más resistencia, menos intensidad.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B004",
+  "enunciado": "Un circuito de 230 V con una resistencia de 46 Ω tiene una intensidad de:",
+  "opciones": {
+   "a": "0,2 A.",
+   "b": "5 A.",
+   "c": "10 A.",
+   "d": "46 A."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, ap. 1",
+  "explicacion": "230 dividido entre 46.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B005",
+  "enunciado": "Un aparato que consume 10 A a 230 V tiene una potencia de:",
+  "opciones": {
+   "a": "23 W.",
+   "b": "230 W.",
+   "c": "240 W.",
+   "d": "2.300 W."
+  },
+  "correcta": "d",
+  "cita": "Electricidad, ap. 1",
+  "explicacion": "Tensión por intensidad.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B006",
+  "enunciado": "La ley que explica el calentamiento de un conductor es la de:",
+  "opciones": {
+   "a": "Joule.",
+   "b": "Faraday.",
+   "c": "Ohm.",
+   "d": "Coulomb."
+  },
+  "correcta": "a",
+  "cita": "Electricidad, ap. 1",
+  "explicacion": "Es causa habitual de incendios.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B007",
+  "enunciado": "En un circuito en serie, la intensidad:",
+  "opciones": {
+   "a": "Es distinta en cada elemento.",
+   "b": "Es nula.",
+   "c": "Se reparte entre los elementos.",
+   "d": "Es la misma en todos los elementos."
+  },
+  "correcta": "d",
+  "cita": "Electricidad, ap. 2",
+  "explicacion": "Lo que se reparte es la tensión.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B008",
+  "enunciado": "En un circuito en paralelo, la magnitud común a todos los elementos es:",
+  "opciones": {
+   "a": "La resistencia.",
+   "b": "La potencia.",
+   "c": "La intensidad.",
+   "d": "La tensión."
+  },
+  "correcta": "d",
+  "cita": "Electricidad, ap. 2",
+  "explicacion": "Por eso las viviendas se conectan así.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B009",
+  "enunciado": "La frecuencia de la corriente alterna en España es de:",
+  "opciones": {
+   "a": "25 Hz.",
+   "b": "50 Hz.",
+   "c": "60 Hz.",
+   "d": "100 Hz."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, ap. 3",
+  "explicacion": "60 es la de otros países.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B010",
+  "enunciado": "El metro y el AVE se alimentan, según el temario, con corriente:",
+  "opciones": {
+   "a": "Alterna trifásica.",
+   "b": "Alterna monofásica.",
+   "c": "Estática.",
+   "d": "Continua."
+  },
+  "correcta": "d",
+  "cita": "Electricidad, ap. 3",
+  "explicacion": "Catenaria positivo y raíles negativo.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B011",
+  "enunciado": "Un sistema trifásico tiene:",
+  "opciones": {
+   "a": "Una fase y neutro.",
+   "b": "Tres fases, con neutro o sin él.",
+   "c": "Tres neutros.",
+   "d": "Dos fases."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, ap. 3",
+  "explicacion": "El monofásico, una fase y neutro.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B012",
+  "enunciado": "Para el bombero, es alta tensión en corriente alterna la superior a:",
+  "opciones": {
+   "a": "230 V.",
+   "b": "400 V.",
+   "c": "1.000 V.",
+   "d": "10.000 V."
+  },
+  "correcta": "c",
+  "cita": "Electricidad, ap. 4",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B013",
+  "enunciado": "Las líneas de 3.ª categoría trabajan entre:",
+  "opciones": {
+   "a": "45 y 66 kV.",
+   "b": "1 y 5 kV.",
+   "c": "10 y 30 kV.",
+   "d": "132 y 400 kV."
+  },
+  "correcta": "c",
+  "cita": "Electricidad, ap. 4",
+  "explicacion": "Es la llamada media tensión.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B014",
+  "enunciado": "Los conductores de las líneas aéreas de alta tensión son:",
+  "opciones": {
+   "a": "Aislados, de cobre.",
+   "b": "De fibra de vidrio.",
+   "c": "Desnudos, de aluminio con alma de acero.",
+   "d": "De acero macizo."
+  },
+  "correcta": "c",
+  "cita": "Electricidad, ap. 4",
+  "explicacion": "Van sin aislamiento y sin neutro.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B015",
+  "enunciado": "Los transformadores elevadores suben la tensión hasta:",
+  "opciones": {
+   "a": "45 a 66 kV.",
+   "b": "220 a 400 kV.",
+   "c": "1.000 a 2.000 kV.",
+   "d": "10 a 20 kV."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, ap. 4",
+  "explicacion": "Las centrales producen a 10-20 kV.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B016",
+  "enunciado": "Contar los aisladores para conocer la tensión de una línea es:",
+  "opciones": {
+   "a": "Un método poco fiable hoy.",
+   "b": "Válido solo en subterráneas.",
+   "c": "Un método exacto.",
+   "d": "Obligatorio."
+  },
+  "correcta": "a",
+  "cita": "Electricidad, ap. 4",
+  "explicacion": "Los sintéticos no siguen la regla.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B017",
+  "enunciado": "En una celda con SF₆, este gas sirve para:",
+  "opciones": {
+   "a": "Detectar fugas.",
+   "b": "Absorber el arco eléctrico.",
+   "c": "Refrigerar el aceite.",
+   "d": "Aumentar la tensión."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, centro de transformación",
+  "explicacion": "Es hexafluoruro de azufre.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B018",
+  "enunciado": "La celda que los bomberos nunca deben maniobrar es la de:",
+  "opciones": {
+   "a": "Baja tensión.",
+   "b": "Protección.",
+   "c": "Línea.",
+   "d": "Ninguna."
+  },
+  "correcta": "c",
+  "cita": "Electricidad, centro de transformación",
+  "explicacion": "Es de la compañía.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B019",
+  "enunciado": "El aceite mineral de un transformador se inflama a partir de:",
+  "opciones": {
+   "a": "60 °C.",
+   "b": "140 °C.",
+   "c": "300 °C.",
+   "d": "500 °C."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, centro de transformación",
+  "explicacion": "El de silicona, a más de 300.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B020",
+  "enunciado": "El aceite de silicona de un transformador se inflama por encima de:",
+  "opciones": {
+   "a": "100 °C.",
+   "b": "140 °C.",
+   "c": "200 °C.",
+   "d": "300 °C."
+  },
+  "correcta": "d",
+  "cita": "Electricidad, centro de transformación",
+  "explicacion": "Los dos datos cayeron en 2026.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B021",
+  "enunciado": "Abrir un seccionador con carga provoca:",
+  "opciones": {
+   "a": "Un arco eléctrico.",
+   "b": "Una subida de tensión en la red.",
+   "c": "La descarga a tierra.",
+   "d": "El corte seguro."
+  },
+  "correcta": "a",
+  "cita": "Electricidad, centro de transformación",
+  "explicacion": "Primero se abre el interruptor.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B022",
+  "enunciado": "A un centro de transformación entran tres fases y salen:",
+  "opciones": {
+   "a": "Una fase y neutro.",
+   "b": "Tres fases y neutro.",
+   "c": "Tres fases sin neutro.",
+   "d": "Dos fases y tierra."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, centro de transformación",
+  "explicacion": "El neutro nace en él.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B023",
+  "enunciado": "En un centro alimentado en antena, al cortar la línea:",
+  "opciones": {
+   "a": "El centro queda sin corriente.",
+   "b": "Solo se corta el neutro.",
+   "c": "Aumenta la tensión.",
+   "d": "Sigue alimentado por otro lado."
+  },
+  "correcta": "a",
+  "cita": "Electricidad, centro de transformación",
+  "explicacion": "En la mallada no se garantiza.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B024",
+  "enunciado": "El orden correcto de la instalación de baja tensión es:",
+  "opciones": {
+   "a": "LGA, CGP, acometida y contadores.",
+   "b": "Acometida, CGP, LGA y contadores.",
+   "c": "Acometida, contadores, CGP y LGA.",
+   "d": "CGP, acometida, contadores y LGA."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, baja tensión",
+  "explicacion": "Después, la derivación individual.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B025",
+  "enunciado": "En una línea aérea desnuda de baja tensión, el conductor inferior es:",
+  "opciones": {
+   "a": "El de alumbrado.",
+   "b": "Una fase.",
+   "c": "La tierra.",
+   "d": "El neutro."
+  },
+  "correcta": "d",
+  "cita": "Electricidad, baja tensión",
+  "explicacion": "En el haz trenzado es el más grueso.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B026",
+  "enunciado": "El elemento que marca el principio de la propiedad de los clientes es:",
+  "opciones": {
+   "a": "El IGA.",
+   "b": "El contador.",
+   "c": "La CGP.",
+   "d": "La acometida."
+  },
+  "correcta": "c",
+  "cita": "Electricidad, baja tensión",
+  "explicacion": "Hasta ella, la red es de la compañía.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B027",
+  "enunciado": "Las siglas LGA significan:",
+  "opciones": {
+   "a": "Línea general de alimentación.",
+   "b": "Línea de guarda aérea.",
+   "c": "Límite general de acometida.",
+   "d": "Línea de gran amperaje."
+  },
+  "correcta": "a",
+  "cita": "Electricidad, baja tensión",
+  "explicacion": "Va de la CGP a los contadores.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B028",
+  "enunciado": "La tensión normalizada en baja que da el temario es:",
+  "opciones": {
+   "a": "380/110 V.",
+   "b": "1.000/400 V.",
+   "c": "500/250 V.",
+   "d": "400/230 V."
+  },
+  "correcta": "d",
+  "cita": "Electricidad, baja tensión",
+  "explicacion": "Entre fases y entre fase y neutro.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B029",
+  "enunciado": "La altura de los contadores debe estar entre:",
+  "opciones": {
+   "a": "0,50 y 1,80 m.",
+   "b": "1,80 y 2,20 m.",
+   "c": "0,20 y 1 m.",
+   "d": "1 y 2,50 m."
+  },
+  "correcta": "a",
+  "cita": "Electricidad, contadores",
+  "explicacion": "Están precintados.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B030",
+  "enunciado": "El elemento que corta toda la centralización de contadores es:",
+  "opciones": {
+   "a": "El PIA general.",
+   "b": "El ICP.",
+   "c": "El diferencial.",
+   "d": "El interruptor de corte en carga."
+  },
+  "correcta": "d",
+  "cita": "Electricidad, contadores",
+  "explicacion": "Corta la corriente de todos los abonados.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B031",
+  "enunciado": "Del embarrado sale para cada abonado:",
+  "opciones": {
+   "a": "Un fusible en la fase.",
+   "b": "Un transformador.",
+   "c": "Un diferencial.",
+   "d": "Un seccionador."
+  },
+  "correcta": "a",
+  "cita": "Electricidad, contadores",
+  "explicacion": "Son cuatro barras metálicas.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B032",
+  "enunciado": "El dispositivo que protege a las personas frente a contactos es el:",
+  "opciones": {
+   "a": "IGA.",
+   "b": "PIA.",
+   "c": "Diferencial.",
+   "d": "DPS."
+  },
+  "correcta": "c",
+  "cita": "Electricidad, vivienda",
+  "explicacion": "Salta cuando hay una fuga.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B033",
+  "enunciado": "La sensibilidad del diferencial en viviendas es de:",
+  "opciones": {
+   "a": "3 mA.",
+   "b": "3 A.",
+   "c": "30 mA.",
+   "d": "300 mA."
+  },
+  "correcta": "c",
+  "cita": "Electricidad, vivienda",
+  "explicacion": "300 es de uso industrial.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B034",
+  "enunciado": "El PIA del circuito de enchufes de uso general es de:",
+  "opciones": {
+   "a": "10 A.",
+   "b": "16 A.",
+   "c": "20 A.",
+   "d": "25 A."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, vivienda",
+  "explicacion": "10 es el de alumbrado.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B035",
+  "enunciado": "El cable de toma de tierra es de color:",
+  "opciones": {
+   "a": "Marrón.",
+   "b": "Verde y amarillo.",
+   "c": "Azul.",
+   "d": "Rojo."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, vivienda",
+  "explicacion": "Llega hasta una pica.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B036",
+  "enunciado": "El elemento que limita el consumo contratado es el:",
+  "opciones": {
+   "a": "PIA.",
+   "b": "DPS.",
+   "c": "ICP.",
+   "d": "IGA."
+  },
+  "correcta": "c",
+  "cita": "Electricidad, vivienda",
+  "explicacion": "Es de la compañía y está desapareciendo.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B037",
+  "enunciado": "El PIA protege:",
+  "opciones": {
+   "a": "Toda la vivienda.",
+   "b": "Cada circuito.",
+   "c": "A las personas.",
+   "d": "De los rayos."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, vivienda",
+  "explicacion": "El IGA corta toda la vivienda.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B038",
+  "enunciado": "El circuito de lavadora y lavavajillas se protege con un PIA de:",
+  "opciones": {
+   "a": "10 A.",
+   "b": "16 A.",
+   "c": "20 A.",
+   "d": "25 A."
+  },
+  "correcta": "c",
+  "cita": "Electricidad, vivienda",
+  "explicacion": "25 es el de cocina y horno.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B039",
+  "enunciado": "El SAI forma parte de la instalación de:",
+  "opciones": {
+   "a": "Las farolas.",
+   "b": "El contador.",
+   "c": "La acometida.",
+   "d": "Los semáforos."
+  },
+  "correcta": "d",
+  "cita": "Electricidad, alumbrado y semáforos",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B040",
+  "enunciado": "Las farolas de una calle se conectan alternando las fases para que:",
+  "opciones": {
+   "a": "Un fallo no apague todas.",
+   "b": "No necesiten tierra.",
+   "c": "Consuman menos.",
+   "d": "Den más luz."
+  },
+  "correcta": "a",
+  "cita": "Electricidad, alumbrado y semáforos",
+  "explicacion": "Cada farola usa fase y neutro.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B041",
+  "enunciado": "Un semáforo puede seguir con tensión tras cortar la acometida debido a:",
+  "opciones": {
+   "a": "El SAI.",
+   "b": "La toma de tierra.",
+   "c": "El regulador.",
+   "d": "La luminaria."
+  },
+  "correcta": "a",
+  "cita": "Electricidad, alumbrado y semáforos",
+  "explicacion": "Lleva baterías.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ }
+]

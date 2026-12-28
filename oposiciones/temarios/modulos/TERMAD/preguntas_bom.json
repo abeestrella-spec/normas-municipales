@@ -1,0 +1,956 @@
+[
+ {
+  "id": "TERMAD-B001",
+  "enunciado": "¿Cuántos municipios tiene la Comunidad de Madrid?",
+  "opciones": {
+   "a": "159.",
+   "b": "179.",
+   "c": "187.",
+   "d": "202."
+  },
+  "correcta": "b",
+  "cita": "Territorio de la Comunidad de Madrid",
+  "explicacion": "De ellos, 97 tienen menos de 5.000 habitantes.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B002",
+  "enunciado": "El punto más bajo de la Comunidad de Madrid está en el cauce del río:",
+  "opciones": {
+   "a": "Tajo.",
+   "b": "Jarama.",
+   "c": "Guadarrama.",
+   "d": "Alberche."
+  },
+  "correcta": "d",
+  "cita": "Territorio, datos generales",
+  "explicacion": "En Villa del Prado, a 430 metros.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B003",
+  "enunciado": "Las pizarras y cuarcitas son características de:",
+  "opciones": {
+   "a": "Cuerda Larga.",
+   "b": "La Pedriza.",
+   "c": "Somosierra.",
+   "d": "Las campiñas."
+  },
+  "correcta": "c",
+  "cita": "Territorio, relieve",
+  "explicacion": "En el resto de la Sierra predominan granito y gneis.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B004",
+  "enunciado": "La unidad de relieve situada entre la Sierra y la depresión del Tajo es:",
+  "opciones": {
+   "a": "La Alcarria.",
+   "b": "El Páramo.",
+   "c": "La Vega.",
+   "d": "La Rampa."
+  },
+  "correcta": "d",
+  "cita": "Territorio, relieve",
+  "explicacion": "Es la zona de transición.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B005",
+  "enunciado": "La superficie aproximada de la Comunidad de Madrid es de:",
+  "opciones": {
+   "a": "5.500 km².",
+   "b": "8.022 km².",
+   "c": "10.600 km².",
+   "d": "12.350 km²."
+  },
+  "correcta": "b",
+  "cita": "Territorio, datos generales",
+  "explicacion": "Exactamente 8.021,80 km².",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B006",
+  "enunciado": "El pico más alto de la Comunidad de Madrid es:",
+  "opciones": {
+   "a": "Peñalara.",
+   "b": "La Maliciosa.",
+   "c": "Cerro Minguete.",
+   "d": "Cabeza de Hierro Mayor."
+  },
+  "correcta": "a",
+  "cita": "Territorio, sierras",
+  "explicacion": "2.428 metros.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B007",
+  "enunciado": "El pico más alto de la Cuerda Larga es:",
+  "opciones": {
+   "a": "Cabeza de Hierro Mayor.",
+   "b": "Bola del Mundo.",
+   "c": "Valdemartín.",
+   "d": "Najarra."
+  },
+  "correcta": "a",
+  "cita": "Territorio, sierras",
+  "explicacion": "2.381 metros.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B008",
+  "enunciado": "La cumbre más alta de Los Porrones es:",
+  "opciones": {
+   "a": "La Maliciosa.",
+   "b": "Cancho de las Porras.",
+   "c": "Peña Blanca.",
+   "d": "El Yelmo."
+  },
+  "correcta": "a",
+  "cita": "Territorio, sierras",
+  "explicacion": "2.227 metros.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B009",
+  "enunciado": "La Cuerda Larga se extiende entre los puertos de:",
+  "opciones": {
+   "a": "Cotos y Somosierra.",
+   "b": "Navacerrada y la Morcuera.",
+   "c": "Canencia y Navafría.",
+   "d": "Guadarrama y la Cruz Verde."
+  },
+  "correcta": "b",
+  "cita": "Territorio, sierras",
+  "explicacion": "Entre ella y la línea principal queda el valle del Lozoya.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B010",
+  "enunciado": "La alineación principal de Guadarrama separa las cuencas del:",
+  "opciones": {
+   "a": "Tajo y del Júcar.",
+   "b": "Tajo y del Guadiana.",
+   "c": "Duero y del Tajo.",
+   "d": "Duero y del Ebro."
+  },
+  "correcta": "c",
+  "cita": "Territorio, sierras",
+  "explicacion": "Mide unos 80 km.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B011",
+  "enunciado": "El pico más alto de la Sierra del Rincón es:",
+  "opciones": {
+   "a": "Alto del Porrejón.",
+   "b": "Peña de la Cabra.",
+   "c": "Centenera.",
+   "d": "La Tornera."
+  },
+  "correcta": "d",
+  "cita": "Territorio, sierras",
+  "explicacion": "1.865 metros, en Puebla de la Sierra.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B012",
+  "enunciado": "Peña Cebollera recibe también el nombre de:",
+  "opciones": {
+   "a": "Canto Hastial.",
+   "b": "Bola del Mundo.",
+   "c": "Tres Provincias.",
+   "d": "Pico de la Miel."
+  },
+  "correcta": "c",
+  "cita": "Territorio, sierras",
+  "explicacion": "Allí confluyen Madrid, Segovia y Guadalajara.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B013",
+  "enunciado": "El punto más alto de la sierra de La Cabrera es:",
+  "opciones": {
+   "a": "El Estepar.",
+   "b": "Mondalindo.",
+   "c": "Cancho Gordo.",
+   "d": "Pico de la Miel."
+  },
+  "correcta": "c",
+  "cita": "Territorio, sierras",
+  "explicacion": "1.563 metros; el Pico de la Miel tiene 1.392.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B014",
+  "enunciado": "En la sierra de Gredos madrileña, la mayor altitud corresponde a:",
+  "opciones": {
+   "a": "Altolamira.",
+   "b": "Cabeza Gorda.",
+   "c": "Lancharrasa.",
+   "d": "Peña de Cenicientos."
+  },
+  "correcta": "d",
+  "cita": "Territorio, sierras",
+  "explicacion": "1.252 metros.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B015",
+  "enunciado": "El pico más alto de la sierra de Hoyo de Manzanares es:",
+  "opciones": {
+   "a": "Machota Alta.",
+   "b": "El Estepar.",
+   "c": "Cerro de San Pedro.",
+   "d": "Canto Hastial."
+  },
+  "correcta": "b",
+  "cita": "Territorio, sierras",
+  "explicacion": "1.403 metros.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B016",
+  "enunciado": "¿Qué municipio NO forma parte de la Reserva de la Biosfera de la Sierra del Rincón?",
+  "opciones": {
+   "a": "Madarcos.",
+   "b": "La Hiruela.",
+   "c": "Rascafría.",
+   "d": "Montejo de la Sierra."
+  },
+  "correcta": "c",
+  "cita": "Territorio, sierras",
+  "explicacion": "Son La Hiruela, Horcajuelo, Madarcos, Montejo, Prádena y Puebla.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B017",
+  "enunciado": "La mayor altitud de La Pedriza posterior corresponde a:",
+  "opciones": {
+   "a": "El Espartal.",
+   "b": "Las Torres.",
+   "c": "El Yelmo.",
+   "d": "La Najarra."
+  },
+  "correcta": "b",
+  "cita": "Territorio, sierras",
+  "explicacion": "2.029 metros; El Yelmo está en la anterior.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B018",
+  "enunciado": "El afluente del Tajo más importante de la Comunidad de Madrid es:",
+  "opciones": {
+   "a": "El Tajuña.",
+   "b": "El Alberche.",
+   "c": "El Jarama.",
+   "d": "El Guadarrama."
+  },
+  "correcta": "c",
+  "cita": "Territorio, hidrografía",
+  "explicacion": "Recibe Lozoya, Guadalix, Manzanares, Henares y Tajuña.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B019",
+  "enunciado": "El río Jarama desemboca en el Tajo en:",
+  "opciones": {
+   "a": "Toledo.",
+   "b": "Talavera de la Reina.",
+   "c": "Titulcia.",
+   "d": "Aranjuez."
+  },
+  "correcta": "d",
+  "cita": "Territorio, hidrografía",
+  "explicacion": "En Titulcia recibe al Tajuña.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B020",
+  "enunciado": "El río Tajuña desemboca en el Jarama en:",
+  "opciones": {
+   "a": "Mejorada del Campo.",
+   "b": "Rivas-Vaciamadrid.",
+   "c": "Titulcia.",
+   "d": "Algete."
+  },
+  "correcta": "c",
+  "cita": "Territorio, hidrografía",
+  "explicacion": "En Mejorada lo hace el Henares y en Rivas, el Manzanares.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B021",
+  "enunciado": "El río Manzanares nace en:",
+  "opciones": {
+   "a": "El Puerto de la Cruz Verde.",
+   "b": "El Ventisquero de la Condesa.",
+   "c": "Siete Picos.",
+   "d": "Peña Cebollera."
+  },
+  "correcta": "b",
+  "cita": "Territorio, hidrografía",
+  "explicacion": "El Guadarrama nace en Siete Picos.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B022",
+  "enunciado": "El embalse de El Atazar pertenece a la cuenca del río:",
+  "opciones": {
+   "a": "Manzanares.",
+   "b": "Alberche.",
+   "c": "Guadalix.",
+   "d": "Lozoya."
+  },
+  "correcta": "d",
+  "cita": "Territorio, embalses",
+  "explicacion": "Con Pinilla, Riosequillo, Puentes Viejas y El Villar.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B023",
+  "enunciado": "El embalse de Santillana está en la cuenca del río:",
+  "opciones": {
+   "a": "Alberche.",
+   "b": "Manzanares.",
+   "c": "Guadarrama.",
+   "d": "Lozoya."
+  },
+  "correcta": "b",
+  "cita": "Territorio, embalses",
+  "explicacion": "Igual que Navacerrada y El Pardo.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B024",
+  "enunciado": "¿Qué embalse está en la cuenca del Alberche?",
+  "opciones": {
+   "a": "Pinilla.",
+   "b": "Valmayor.",
+   "c": "Picadas.",
+   "d": "Pedrezuela."
+  },
+  "correcta": "c",
+  "cita": "Territorio, embalses",
+  "explicacion": "Junto con San Juan.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B025",
+  "enunciado": "¿Cuál de estos embalses NO supera las 1.000 hectáreas?",
+  "opciones": {
+   "a": "San Juan.",
+   "b": "El Atazar.",
+   "c": "Santillana.",
+   "d": "Pinilla."
+  },
+  "correcta": "d",
+  "cita": "Territorio, embalses",
+  "explicacion": "El cuarto que las supera es El Pardo.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B026",
+  "enunciado": "El río Aulencia es afluente del:",
+  "opciones": {
+   "a": "Guadarrama.",
+   "b": "Lozoya.",
+   "c": "Jarama.",
+   "d": "Alberche."
+  },
+  "correcta": "a",
+  "cita": "Territorio, hidrografía",
+  "explicacion": "Desemboca entre Villanueva de la Cañada y Boadilla.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B027",
+  "enunciado": "El parque regional de mayor extensión de la Comunidad es:",
+  "opciones": {
+   "a": "Hayedo de Montejo.",
+   "b": "Cuenca Alta del Manzanares.",
+   "c": "Sureste.",
+   "d": "Curso Medio del Guadarrama."
+  },
+  "correcta": "b",
+  "cita": "Territorio, espacios protegidos",
+  "explicacion": "42.583 hectáreas.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B028",
+  "enunciado": "La Laguna de San Juan, refugio de fauna, está en:",
+  "opciones": {
+   "a": "Aranjuez.",
+   "b": "San Martín de Valdeiglesias.",
+   "c": "Rivas-Vaciamadrid.",
+   "d": "Chinchón."
+  },
+  "correcta": "d",
+  "cita": "Territorio, espacios protegidos",
+  "explicacion": "El embalse de San Juan es otro lugar.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B029",
+  "enunciado": "El porcentaje protegido del territorio madrileño es aproximadamente del:",
+  "opciones": {
+   "a": "19 %.",
+   "b": "30 %.",
+   "c": "49 %.",
+   "d": "65 %."
+  },
+  "correcta": "c",
+  "cita": "Territorio, espacios protegidos",
+  "explicacion": "El 49,13 %, casi la mitad.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B030",
+  "enunciado": "La Peña del Arcipreste de Hita está declarada:",
+  "opciones": {
+   "a": "Reserva Natural.",
+   "b": "Parque Regional.",
+   "c": "Paraje Pintoresco.",
+   "d": "Monumento Natural."
+  },
+  "correcta": "d",
+  "cita": "Territorio, espacios protegidos",
+  "explicacion": "Ocupa 2,65 hectáreas.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B031",
+  "enunciado": "El espacio El Regajal-Mar de Ontígola es:",
+  "opciones": {
+   "a": "Parque Nacional.",
+   "b": "Reserva Natural.",
+   "c": "Refugio de Fauna.",
+   "d": "Monumento Natural."
+  },
+  "correcta": "b",
+  "cita": "Territorio, espacios protegidos",
+  "explicacion": "Está en Aranjuez.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B032",
+  "enunciado": "Los humedales incluidos en el Convenio Ramsar son los del macizo de:",
+  "opciones": {
+   "a": "La Pedriza.",
+   "b": "La Cabrera.",
+   "c": "Peñalara.",
+   "d": "Somosierra."
+  },
+  "correcta": "c",
+  "cita": "Territorio, espacios protegidos",
+  "explicacion": "Desde 2005.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B033",
+  "enunciado": "Las siglas ZEPA se refieren a zonas de protección para:",
+  "opciones": {
+   "a": "Las aves.",
+   "b": "Los árboles.",
+   "c": "Los anfibios.",
+   "d": "Las aguas."
+  },
+  "correcta": "a",
+  "cita": "Territorio, Red Natura 2000",
+  "explicacion": "La Comunidad tiene 7 ZEC y 7 ZEPA.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B034",
+  "enunciado": "El pino de corteza color salmón en la parte alta del tronco es:",
+  "opciones": {
+   "a": "El pino carrasco.",
+   "b": "El pino laricio.",
+   "c": "El pino silvestre.",
+   "d": "El pino piñonero."
+  },
+  "correcta": "c",
+  "cita": "Territorio, ecosistemas",
+  "explicacion": "Es el del pinar de montaña, de 1.600 a 2.000 metros.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B035",
+  "enunciado": "El árbol que conserva las hojas secas en la rama durante el invierno es:",
+  "opciones": {
+   "a": "El rebollo.",
+   "b": "La encina.",
+   "c": "El aliso.",
+   "d": "El pino piñonero."
+  },
+  "correcta": "a",
+  "cita": "Territorio, ecosistemas",
+  "explicacion": "Su hoja es marcescente.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B036",
+  "enunciado": "El orden de los árboles de ribera desde el agua hacia fuera es:",
+  "opciones": {
+   "a": "Fresno, olmo, chopo, sauce y aliso.",
+   "b": "Aliso, sauce, chopo, olmo y fresno.",
+   "c": "Sauce, fresno, aliso, olmo y chopo.",
+   "d": "Chopo, aliso, fresno, sauce y olmo."
+  },
+  "correcta": "b",
+  "cita": "Territorio, ecosistemas",
+  "explicacion": "El fresno es el más alejado.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B037",
+  "enunciado": "El pinar de pino piñonero se localiza sobre todo en:",
+  "opciones": {
+   "a": "La alta montaña.",
+   "b": "El suroeste.",
+   "c": "El sureste yesífero.",
+   "d": "El noreste."
+  },
+  "correcta": "b",
+  "cita": "Territorio, ecosistemas",
+  "explicacion": "Hasta unos 1.200 metros.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B038",
+  "enunciado": "El esparto es propio de:",
+  "opciones": {
+   "a": "El piornal.",
+   "b": "Los sotos y riberas.",
+   "c": "El hayedo.",
+   "d": "Las cuestas y cortados yesíferos."
+  },
+  "correcta": "d",
+  "cita": "Territorio, ecosistemas",
+  "explicacion": "Colocarlo en la ribera es la trampa.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B039",
+  "enunciado": "Después de Madrid, el municipio más poblado de la Comunidad es:",
+  "opciones": {
+   "a": "Fuenlabrada.",
+   "b": "Alcalá de Henares.",
+   "c": "Getafe.",
+   "d": "Móstoles."
+  },
+  "correcta": "d",
+  "cita": "Territorio, municipios",
+  "explicacion": "El menos poblado es La Acebeda.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B040",
+  "enunciado": "¿Cuál de estos municipios tiene menos de 5.000 habitantes?",
+  "opciones": {
+   "a": "Torrejón de Velasco.",
+   "b": "Cercedilla.",
+   "c": "Torrejón de Ardoz.",
+   "d": "Torrejón de la Calzada."
+  },
+  "correcta": "a",
+  "cita": "Territorio, municipios",
+  "explicacion": "Los nombres parecidos son la trampa.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B041",
+  "enunciado": "¿Cuál de los siguientes municipios supera los 100.000 habitantes?",
+  "opciones": {
+   "a": "Aranjuez.",
+   "b": "Parla.",
+   "c": "Majadahonda.",
+   "d": "Valdemoro."
+  },
+  "correcta": "b",
+  "cita": "Territorio, municipios",
+  "explicacion": "Las otras tres pasan de 20.000, no de 100.000.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B042",
+  "enunciado": "La autovía que cruza Getafe, Pinto, Valdemoro, Ciempozuelos y Aranjuez es la:",
+  "opciones": {
+   "a": "A-5.",
+   "b": "A-3.",
+   "c": "A-42.",
+   "d": "A-4."
+  },
+  "correcta": "d",
+  "cita": "Territorio, carreteras del Estado",
+  "explicacion": "La A-42 va por Getafe, Fuenlabrada y Parla.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B043",
+  "enunciado": "¿Por cuál de estos municipios NO pasa la R-2?",
+  "opciones": {
+   "a": "Torrejón de Ardoz.",
+   "b": "Alcobendas.",
+   "c": "Paracuellos de Jarama.",
+   "d": "Meco."
+  },
+  "correcta": "a",
+  "cita": "Territorio, carreteras del Estado",
+  "explicacion": "La A-2 sí pasa por Torrejón.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B044",
+  "enunciado": "La radial R-5 empieza en:",
+  "opciones": {
+   "a": "Getafe.",
+   "b": "Madrid.",
+   "c": "Alcorcón.",
+   "d": "Leganés."
+  },
+  "correcta": "d",
+  "cita": "Territorio, carreteras del Estado",
+  "explicacion": "Sigue por Fuenlabrada, Móstoles y Navalcarnero.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B045",
+  "enunciado": "La autovía A-1 sale de la Comunidad por:",
+  "opciones": {
+   "a": "Somosierra.",
+   "b": "La Hiruela.",
+   "c": "Torrelaguna.",
+   "d": "Rascafría."
+  },
+  "correcta": "a",
+  "cita": "Territorio, carreteras del Estado",
+  "explicacion": "Es el último de sus 18 municipios.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B046",
+  "enunciado": "Una carretera con cartel de fondo naranja y letra negra es de la red:",
+  "opciones": {
+   "a": "Del Estado.",
+   "b": "Local.",
+   "c": "Principal.",
+   "d": "Secundaria."
+  },
+  "correcta": "c",
+  "cita": "Territorio, carreteras de la Comunidad",
+  "explicacion": "Verde, secundaria; amarillo, local.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B047",
+  "enunciado": "Una carretera M-3xx se sitúa entre las autovías:",
+  "opciones": {
+   "a": "A-3 y A-4.",
+   "b": "A-4 y A-5.",
+   "c": "A-2 y A-3.",
+   "d": "A-5 y A-6."
+  },
+  "correcta": "a",
+  "cita": "Territorio, carreteras de la Comunidad",
+  "explicacion": "La primera cifra indica el sector.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B048",
+  "enunciado": "Las carreteras M-8xx corresponden a:",
+  "opciones": {
+   "a": "Ramales de enlace.",
+   "b": "La red principal.",
+   "c": "Accesos a poblaciones.",
+   "d": "Vías pecuarias."
+  },
+  "correcta": "a",
+  "cita": "Territorio, carreteras de la Comunidad",
+  "explicacion": "Las M-9xx son los accesos.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B049",
+  "enunciado": "La carretera de Madrid (M-40) a Navacerrada por Colmenar Viejo es la:",
+  "opciones": {
+   "a": "M-607.",
+   "b": "M-608.",
+   "c": "M-609.",
+   "d": "M-601."
+  },
+  "correcta": "a",
+  "cita": "Territorio, red principal",
+  "explicacion": "La M-609 une Colmenar Viejo con Soto del Real.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B050",
+  "enunciado": "El acceso al Puerto de la Morcuera desde Soto del Real se hace por la:",
+  "opciones": {
+   "a": "M-614.",
+   "b": "M-604.",
+   "c": "M-611.",
+   "d": "M-610."
+  },
+  "correcta": "c",
+  "cita": "Territorio, red secundaria",
+  "explicacion": "Llega a Rascafría.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B051",
+  "enunciado": "La línea de Cercanías que une Cercedilla con Cotos es la:",
+  "opciones": {
+   "a": "C-10.",
+   "b": "C-1.",
+   "c": "C-8.",
+   "d": "C-9."
+  },
+  "correcta": "d",
+  "cita": "Territorio, Cercanías",
+  "explicacion": "La C-8 llega hasta Cercedilla.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B052",
+  "enunciado": "La línea 12 de Metro (Metrosur) es:",
+  "opciones": {
+   "a": "Circular, con todas sus estaciones en territorio del CBCM.",
+   "b": "Circular, con la mitad en Madrid capital.",
+   "c": "Lineal, con final en Aranjuez.",
+   "d": "Un tramo de la línea 10."
+  },
+  "correcta": "a",
+  "cita": "Territorio, Metro",
+  "explicacion": "Conecta con la línea 10 en Puerta del Sur.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "TERMAD-B053",
+  "enunciado": "La estación de La Fortuna pertenece a la línea:",
+  "opciones": {
+   "a": "7.",
+   "b": "9.",
+   "c": "10.",
+   "d": "11."
+  },
+  "correcta": "d",
+  "cita": "Territorio, Metro",
+  "explicacion": "Está en Leganés.",
+  "temas": {
+   "cam-operador": 6,
+   "cam-bombero": 8
+  },
+  "probable": false
+ }
+]

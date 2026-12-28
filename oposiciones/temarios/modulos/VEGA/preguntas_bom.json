@@ -1,0 +1,835 @@
+[
+ {
+  "id": "VEGA-B001",
+  "enunciado": "El PT.0117 define los protocolos de activación en:",
+  "opciones": {
+   "a": "Incendios de vegetación.",
+   "b": "Emergencias en medio acuático.",
+   "c": "Incendios industriales.",
+   "d": "Rescates en montaña."
+  },
+  "correcta": "a",
+  "cita": "PT.0117, objeto",
+  "explicacion": "Se lee junto con el PT.0137 y el Manual INFOMA.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B002",
+  "enunciado": "Las reglas generales que completa el PT.0117 están en el:",
+  "opciones": {
+   "a": "Manual de identidad corporativa.",
+   "b": "PT.0141 de tipificación.",
+   "c": "PT.0137, Procedimiento CERO.",
+   "d": "Anexo 1 del CECOP."
+  },
+  "correcta": "c",
+  "cita": "PT.0117, alcance",
+  "explicacion": "El CERO es el procedimiento general; el PT.0117 pone las reglas de vegetación.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B003",
+  "enunciado": "La época de peligro bajo (EPB) comprende:",
+  "opciones": {
+   "a": "Del 1 de noviembre al 30 de abril.",
+   "b": "Del 15 de octubre al 31 de mayo.",
+   "c": "Del 1 de octubre al 15 de mayo.",
+   "d": "Del 1 de noviembre al 15 de mayo."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, épocas de peligro",
+  "explicacion": "Octubre entero es peligro medio.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B004",
+  "enunciado": "¿En qué época de peligro se sitúa el 20 de mayo?",
+  "opciones": {
+   "a": "Alto.",
+   "b": "Bajo.",
+   "c": "Extremo.",
+   "d": "Medio."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, épocas de peligro",
+  "explicacion": "El peligro medio empieza el 16 de mayo y acaba el 14 de junio.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B005",
+  "enunciado": "El periodo otoñal de la época de peligro medio va:",
+  "opciones": {
+   "a": "Del 1 al 31 de octubre.",
+   "b": "Del 15 de septiembre al 31 de octubre.",
+   "c": "Del 1 de octubre al 15 de noviembre.",
+   "d": "Del 1 al 15 de octubre."
+  },
+  "correcta": "a",
+  "cita": "PT.0117, épocas de peligro",
+  "explicacion": "La opción del 15 de octubre ya se usó como trampa.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B006",
+  "enunciado": "La ficha de noche de la época de peligro alto se aplica:",
+  "opciones": {
+   "a": "Desde las 21:00 hasta las 9:00.",
+   "b": "Desde el ocaso hasta que se incorporan los medios aéreos.",
+   "c": "Desde el ocaso hasta el orto.",
+   "d": "De 22:00 a 8:00."
+  },
+  "correcta": "b",
+  "cita": "PT.0117, épocas de peligro",
+  "explicacion": "No va por hora fija, sino por la incorporación de los medios aéreos.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B007",
+  "enunciado": "El 15 de junio corresponde a la época de peligro:",
+  "opciones": {
+   "a": "Medio.",
+   "b": "Medio, salvo decisión de J1.",
+   "c": "Alto.",
+   "d": "Bajo."
+  },
+  "correcta": "c",
+  "cita": "PT.0117, épocas de peligro",
+  "explicacion": "Es el primer día del peligro alto.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B008",
+  "enunciado": "En el interrogatorio de un incendio de vegetación, las preguntas buscan sobre todo:",
+  "opciones": {
+   "a": "El valor de los bienes.",
+   "b": "La potencialidad del incendio.",
+   "c": "La identidad del causante.",
+   "d": "La titularidad del terreno."
+  },
+  "correcta": "b",
+  "cita": "PT.0117, interrogatorio",
+  "explicacion": "Por eso se pregunta por viento, pendiente y columna.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B009",
+  "enunciado": "¿Para qué se pregunta por la inclinación de la columna de humo?",
+  "opciones": {
+   "a": "Para conocer el tipo de vehículo que accede.",
+   "b": "Para identificar la causa.",
+   "c": "Para calcular la superficie quemada.",
+   "d": "Para estimar el viento."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, interrogatorio",
+  "explicacion": "Inclinación y dirección permiten estimar el viento.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B010",
+  "enunciado": "En el interrogatorio, «solana o umbría» se incluye en el bloque de:",
+  "opciones": {
+   "a": "Víctimas.",
+   "b": "Incidente.",
+   "c": "Riesgos.",
+   "d": "Entorno."
+  },
+  "correcta": "c",
+  "cita": "PT.0117, interrogatorio",
+  "explicacion": "Con la columna y la pendiente.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B011",
+  "enunciado": "La distancia del llamante a la columna de humo se pregunta dentro del bloque de:",
+  "opciones": {
+   "a": "Incidente.",
+   "b": "Riesgos.",
+   "c": "Víctimas.",
+   "d": "Entorno."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, interrogatorio",
+  "explicacion": "Junto a la superficie, los accesos y la meteorología.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B012",
+  "enunciado": "El color de la columna de humo se pregunta dentro del bloque de:",
+  "opciones": {
+   "a": "Entorno.",
+   "b": "Víctimas.",
+   "c": "Riesgos.",
+   "d": "Incidente."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, interrogatorio",
+  "explicacion": "Ayuda a saber qué está ardiendo.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B013",
+  "enunciado": "En un incendio de vegetación, «lugar seguro» es para el llamante el que está:",
+  "opciones": {
+   "a": "A más de 100 metros de las llamas.",
+   "b": "En la zona más alta.",
+   "c": "Dentro de cualquier edificio.",
+   "d": "Alejado de la posible propagación."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, instrucciones",
+  "explicacion": "Es una definición adaptada a la vegetación.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B014",
+  "enunciado": "La vivienda puede verse afectada por un incendio forestal y no hay orden de evacuar. Se aconseja:",
+  "opciones": {
+   "a": "Subir a la cubierta para vigilar.",
+   "b": "Salir a regar el monte.",
+   "c": "Quedarse dentro, cerrar puertas y ventanas y bajar persianas.",
+   "d": "Huir en coche en cualquier caso."
+  },
+  "correcta": "c",
+  "cita": "PT.0117, instrucciones",
+  "explicacion": "Salvo que evacuar sea seguro o lo ordenen las autoridades.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B015",
+  "enunciado": "Respecto a los toldos, ante un incendio forestal cercano se aconseja:",
+  "opciones": {
+   "a": "Extenderlos y mojarlos.",
+   "b": "Usarlos para tapar ventanas.",
+   "c": "Dejarlos como estén.",
+   "d": "Recogerlos."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, instrucciones",
+  "explicacion": "Son combustible expuesto.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B016",
+  "enunciado": "¿Para qué se indica llenar la bañera y los fregaderos?",
+  "opciones": {
+   "a": "Para enfriar el ambiente interior.",
+   "b": "Para abastecer a los bomberos.",
+   "c": "Para disponer de agua y mojar las zonas amenazadas.",
+   "d": "Para dejar sin presión la red."
+  },
+  "correcta": "c",
+  "cita": "PT.0117, instrucciones",
+  "explicacion": "Es una reserva propia de agua.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B017",
+  "enunciado": "A quien queda atrapado en su coche por un incendio de vegetación se le pide encender los faros para:",
+  "opciones": {
+   "a": "Avisar a otros de que no pasen.",
+   "b": "Descargar la batería.",
+   "c": "Ver entre el humo mientras avanza.",
+   "d": "Que lo localicen."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, instrucciones",
+  "explicacion": "No debe cruzar zonas con humo.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B018",
+  "enunciado": "En el coche rodeado por un incendio, la ventilación debe:",
+  "opciones": {
+   "a": "Dejarse en frío.",
+   "b": "Ponerse al máximo.",
+   "c": "Desconectarse.",
+   "d": "Ponerse en modo aire exterior."
+  },
+  "correcta": "c",
+  "cita": "PT.0117, instrucciones",
+  "explicacion": "Se evita meter humo en el habitáculo.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B019",
+  "enunciado": "En un incendio de vegetación, la primera propuesta de grado de alarma a J2 la hace:",
+  "opciones": {
+   "a": "El operador de radio.",
+   "b": "La Jefatura de Sala.",
+   "c": "F2.",
+   "d": "El ITF de sala."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, funciones",
+  "explicacion": "Su función prioritaria es confirmar ubicación y vegetación.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B020",
+  "enunciado": "La 2.ª alarma ampliada la activa:",
+  "opciones": {
+   "a": "El Director de Operaciones.",
+   "b": "J1.",
+   "c": "J0.",
+   "d": "J2."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, funciones",
+  "explicacion": "J1 decide la 3.ª.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B021",
+  "enunciado": "El operador de radio de la zona, en un incendio de vegetación:",
+  "opciones": {
+   "a": "Propone la 3.ª alarma.",
+   "b": "Triangula la columna.",
+   "c": "Crea la alarma en todos los casos.",
+   "d": "Activa el grado de alarma que corresponda."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, funciones",
+  "explicacion": "Crear la alarma es del despacho o de vigilancia.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B022",
+  "enunciado": "Si J1 es el Director de Operaciones y ve conveniente la 3.ª alarma:",
+  "opciones": {
+   "a": "Pide autorización a J0.",
+   "b": "La activa directamente.",
+   "c": "La solicita al MITECO.",
+   "d": "La propone a J2."
+  },
+  "correcta": "b",
+  "cita": "PT.0117, funciones",
+  "explicacion": "Si no lo es, el Director se lo propone a él.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B023",
+  "enunciado": "Cuando un aviso lo recibe el operador de despacho, este:",
+  "opciones": {
+   "a": "Decide si es quema controlada.",
+   "b": "Activa los medios aéreos.",
+   "c": "Avisa a la ECAF en todo caso.",
+   "d": "Crea la alarma."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, funciones",
+  "explicacion": "Radio activa después el grado.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B024",
+  "enunciado": "En peligro bajo, un incendio de 2 hectáreas sin viviendas cercanas y con un solo foco corresponde a:",
+  "opciones": {
+   "a": "1.ª alarma.",
+   "b": "2.ª alarma.",
+   "c": "2.ª alarma ampliada.",
+   "d": "3.ª alarma."
+  },
+  "correcta": "b",
+  "cita": "PT.0117, grados",
+  "explicacion": "En invierno el límite es 1 hectárea.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B025",
+  "enunciado": "La 2.ª alarma ampliada existe en la época de peligro:",
+  "opciones": {
+   "a": "Medio y alto.",
+   "b": "Alto.",
+   "c": "Bajo.",
+   "d": "Medio."
+  },
+  "correcta": "b",
+  "cita": "PT.0117, grados",
+  "explicacion": "Exige zona forestal con gravedad potencial.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B026",
+  "enunciado": "¿Qué tres factores valoran la gravedad potencial que lleva a la 2.ª ampliada?",
+  "opciones": {
+   "a": "Meteorología, combustible y topografía.",
+   "b": "Superficie, víctimas y accesos.",
+   "c": "Causa, titularidad y extensión.",
+   "d": "Viento, hora y distancia al parque."
+  },
+  "correcta": "a",
+  "cita": "PT.0117, grados",
+  "explicacion": "Son los tres factores del comportamiento del fuego.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B027",
+  "enunciado": "El 3 de julio se recibe un aviso de humo en vegetación no confirmada como forestal. Corresponde:",
+  "opciones": {
+   "a": "1.ª alarma.",
+   "b": "2.ª alarma.",
+   "c": "2.ª alarma ampliada.",
+   "d": "3.ª alarma."
+  },
+  "correcta": "a",
+  "cita": "PT.0117, grados",
+  "explicacion": "Si se confirma forestal pasa a 2.ª.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B028",
+  "enunciado": "En febrero, un incendio de vegetación amenaza una urbanización cercana. Corresponde:",
+  "opciones": {
+   "a": "1.ª alarma.",
+   "b": "2.ª alarma.",
+   "c": "2.ª alarma ampliada.",
+   "d": "3.ª alarma."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, grados",
+  "explicacion": "En peligro bajo, viviendas cercanas o varios focos son 3.ª.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B029",
+  "enunciado": "El criterio principal para graduar la alarma en peligro medio y alto es:",
+  "opciones": {
+   "a": "Que la zona sea forestal.",
+   "b": "Que se supere 1 hectárea.",
+   "c": "Que sea de día.",
+   "d": "Que haya más de un foco."
+  },
+  "correcta": "a",
+  "cita": "PT.0117, grados",
+  "explicacion": "La hectárea es el criterio del peligro bajo.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B030",
+  "enunciado": "En peligro bajo, la 1.ª alarma activa:",
+  "opciones": {
+   "a": "Un G2.",
+   "b": "Un HBRIF y un G2.",
+   "c": "Dos G2 y una BNP.",
+   "d": "Un G2 y J3.X."
+  },
+  "correcta": "a",
+  "cita": "PT.0117, ficha EPB",
+  "explicacion": "Y no se avisa a nadie.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B031",
+  "enunciado": "En peligro bajo, ¿a quién se avisa en la 2.ª alarma?",
+  "opciones": {
+   "a": "A J1.",
+   "b": "A la ECAF.",
+   "c": "A J2.",
+   "d": "A J0."
+  },
+  "correcta": "c",
+  "cita": "PT.0117, ficha EPB",
+  "explicacion": "A J1 se le avisa en la 3.ª.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B032",
+  "enunciado": "En peligro alto de día, la 1.ª alarma activa como medios aéreos:",
+  "opciones": {
+   "a": "HD.0 y HD.2.",
+   "b": "1 HBRIF y 1 HBOMB.",
+   "c": "2 HBOMB.",
+   "d": "1 HBRIF o 1 HBOMB."
+  },
+  "correcta": "b",
+  "cita": "PT.0117, ficha EPA día",
+  "explicacion": "Con «o» es la ficha de peligro medio.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B033",
+  "enunciado": "En peligro alto de noche, la 1.ª alarma activa:",
+  "opciones": {
+   "a": "1 G2.",
+   "b": "2 G2.",
+   "c": "2 G2 y BNP.",
+   "d": "2 G2 y J3.X."
+  },
+  "correcta": "b",
+  "cita": "PT.0117, ficha EPA noche",
+  "explicacion": "BNP, J3.X y drones llegan en la 2.ª.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B034",
+  "enunciado": "En peligro alto de noche, el PCL se activa en:",
+  "opciones": {
+   "a": "La 2.ª alarma ampliada.",
+   "b": "La 2.ª alarma.",
+   "c": "La 3.ª alarma.",
+   "d": "La 1.ª alarma."
+  },
+  "correcta": "a",
+  "cita": "PT.0117, ficha EPA noche",
+  "explicacion": "De día también va en la 2.ª ampliada.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B035",
+  "enunciado": "En peligro alto de noche, a J0 se le avisa en:",
+  "opciones": {
+   "a": "La 2.ª alarma.",
+   "b": "La 3.ª alarma.",
+   "c": "La 2.ª alarma ampliada.",
+   "d": "La 1.ª alarma."
+  },
+  "correcta": "b",
+  "cita": "PT.0117, ficha EPA noche",
+  "explicacion": "De día se le avisa ya en la 2.ª ampliada.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B036",
+  "enunciado": "¿Cuántos medios aéreos se han activado al llegar a la 2.ª alarma (sin ampliar) en peligro alto de día?",
+  "opciones": {
+   "a": "2.",
+   "b": "3.",
+   "c": "4.",
+   "d": "5."
+  },
+  "correcta": "c",
+  "cita": "PT.0117, ficha EPA día",
+  "explicacion": "HBRIF, HBOMB, HD.0 y HD.2.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B037",
+  "enunciado": "En peligro medio, el aviso al buldócer se hace en:",
+  "opciones": {
+   "a": "Ningún grado.",
+   "b": "La 1.ª alarma.",
+   "c": "La 3.ª alarma.",
+   "d": "La 2.ª alarma."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, ficha EPM",
+  "explicacion": "En la 3.ª ya se activa.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B038",
+  "enunciado": "En peligro medio, a quién se avisa en la 1.ª alarma:",
+  "opciones": {
+   "a": "Nadie.",
+   "b": "J2 y ECAF.",
+   "c": "J1 y F1.",
+   "d": "J0 y UMAP."
+  },
+  "correcta": "b",
+  "cita": "PT.0117, ficha EPM",
+  "explicacion": "J1 y F1 van en la 2.ª.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B039",
+  "enunciado": "Las siglas BNP designan:",
+  "opciones": {
+   "a": "Un buldócer sobre plataforma.",
+   "b": "Una brigada nocturna de prevención.",
+   "c": "Una base de medios aéreos.",
+   "d": "Una bomba nodriza pesada."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, siglas",
+  "explicacion": "Aporta agua a las autobombas.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B040",
+  "enunciado": "El helicóptero del CMA, la coordinación de medios aéreos, es:",
+  "opciones": {
+   "a": "HD.1.",
+   "b": "HD.2.",
+   "c": "HD.0.",
+   "d": "MD.1."
+  },
+  "correcta": "b",
+  "cita": "PT.0117, siglas",
+  "explicacion": "HD.0 y HD.1 son los de coordinación del Cuerpo.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B041",
+  "enunciado": "Por cercanía salen BRP a un incendio de vegetación. ¿Qué se hace?",
+  "opciones": {
+   "a": "Pasar a la alarma siguiente.",
+   "b": "Añadir los recursos forestales que falten para completar la ficha.",
+   "c": "Anular su salida.",
+   "d": "Darlas por equivalentes y no añadir nada."
+  },
+  "correcta": "b",
+  "cita": "PT.0117, notas a las fichas",
+  "explicacion": "Las BRP no sustituyen a los G2.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B042",
+  "enunciado": "El recurso más cercano a un incendio de vegetación es un retén. Además:",
+  "opciones": {
+   "a": "No hace falta activar nada más.",
+   "b": "Se avisa a J0.",
+   "c": "Se espera a que confirme el incendio.",
+   "d": "Se activa un segundo recurso con al menos un funcionario del Cuerpo."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, notas a las fichas",
+  "explicacion": "El retén no va solo.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B043",
+  "enunciado": "A J0, en primera instancia, le informa:",
+  "opciones": {
+   "a": "J2.",
+   "b": "El ITF de sala.",
+   "c": "El operador de radio.",
+   "d": "J1."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, notas a las fichas",
+  "explicacion": "Es la cadena de mando hacia arriba.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B044",
+  "enunciado": "El aviso a la ECAF, si la información no llega por M112 ni por V1 y V2, se hace en terreno forestal o a menos de:",
+  "opciones": {
+   "a": "100 metros de él.",
+   "b": "200 metros de él.",
+   "c": "400 metros de él.",
+   "d": "1.000 metros de él."
+  },
+  "correcta": "c",
+  "cita": "PT.0117, notas a las fichas",
+  "explicacion": "Es la franja de proximidad al terreno forestal.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B045",
+  "enunciado": "En la 3.ª alarma, los medios de extinción que figuran en la ficha:",
+  "opciones": {
+   "a": "Sustituyen a los anteriores.",
+   "b": "Son de movilización obligatoria.",
+   "c": "Son una propuesta.",
+   "d": "Los fija el MITECO."
+  },
+  "correcta": "c",
+  "cita": "PT.0117, notas a las fichas",
+  "explicacion": "El resto de lo previsto sí se moviliza necesariamente.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B046",
+  "enunciado": "Los medios se activan en el orden de la ficha:",
+  "opciones": {
+   "a": "De arriba abajo.",
+   "b": "De abajo arriba.",
+   "c": "Primero los terrestres y luego los aéreos.",
+   "d": "Según la antigüedad del parque."
+  },
+  "correcta": "a",
+  "cita": "PT.0117, movilización",
+  "explicacion": "El orden de la ficha es el orden de salida.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B047",
+  "enunciado": "Una dotación INFOMA recibe directamente un aviso de incendio. Debe:",
+  "opciones": {
+   "a": "Salir y comunicarlo al volver.",
+   "b": "Esperar la autorización de CECOP.",
+   "c": "Pedir que llamen al 112.",
+   "d": "Comunicarlo a CECOP y salir de inmediato."
+  },
+  "correcta": "d",
+  "cita": "PT.0117, movilización",
+  "explicacion": "CECOP confirma ese despacho y completa los medios.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B048",
+  "enunciado": "Para despachar medios a un incendio de vegetación se usan las isócronas:",
+  "opciones": {
+   "a": "Forestales.",
+   "b": "De invierno.",
+   "c": "Urbanas.",
+   "d": "Sanitarias."
+  },
+  "correcta": "a",
+  "cita": "PT.0117, movilización",
+  "explicacion": "Por eso el GIS de SITREM debe estar siempre abierto.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ },
+ {
+  "id": "VEGA-B049",
+  "enunciado": "Un recurso activado tarda en comunicar la clave 2. El operador:",
+  "opciones": {
+   "a": "Insiste por emisora.",
+   "b": "Cierra el servicio.",
+   "c": "Lo sustituye por otro parque.",
+   "d": "Avisa a J0."
+  },
+  "correcta": "a",
+  "cita": "PT.0117, movilización",
+  "explicacion": "Se asegura de que ha recibido la activación.",
+  "temas": {
+   "cam-operador": 14
+  },
+  "probable": false
+ }
+]

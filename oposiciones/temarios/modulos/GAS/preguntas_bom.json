@@ -1,0 +1,781 @@
+[
+ {
+  "id": "GAS-B001",
+  "enunciado": "El componente principal del gas natural es:",
+  "opciones": {
+   "a": "El metano.",
+   "b": "El propano.",
+   "c": "El butano.",
+   "d": "El etano."
+  },
+  "correcta": "a",
+  "cita": "Gases combustibles, ap. 1",
+  "explicacion": "Del 79 al 97 %.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B002",
+  "enunciado": "La densidad relativa del propano respecto al aire es de:",
+  "opciones": {
+   "a": "0,51.",
+   "b": "0,62.",
+   "c": "1,62.",
+   "d": "2,03."
+  },
+  "correcta": "c",
+  "cita": "Gases combustibles, ap. 1",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B003",
+  "enunciado": "La densidad relativa del gas natural respecto al aire es de:",
+  "opciones": {
+   "a": "0,62.",
+   "b": "1,00.",
+   "c": "1,62.",
+   "d": "2,03."
+  },
+  "correcta": "a",
+  "cita": "Gases combustibles, ap. 1",
+  "explicacion": "Por eso sube.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B004",
+  "enunciado": "El rango de inflamabilidad del propano es del:",
+  "opciones": {
+   "a": "5 al 15 %.",
+   "b": "2,2 al 9,5 %.",
+   "c": "1,8 al 8,5 %.",
+   "d": "4 al 75 %."
+  },
+  "correcta": "b",
+  "cita": "Gases combustibles, ap. 1",
+  "explicacion": "1,8 a 8,5 es el del butano.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B005",
+  "enunciado": "La presión de consumo del butano es de:",
+  "opciones": {
+   "a": "18 mbar.",
+   "b": "28 mbar.",
+   "c": "37 mbar.",
+   "d": "50 mbar."
+  },
+  "correcta": "b",
+  "cita": "Gases combustibles, ap. 1",
+  "explicacion": "37 y 50 son del propano.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B006",
+  "enunciado": "El gas que hierve a −0,5 °C es el:",
+  "opciones": {
+   "a": "Gas natural licuado.",
+   "b": "Metano.",
+   "c": "Propano.",
+   "d": "Butano."
+  },
+  "correcta": "d",
+  "cita": "Gases combustibles, ap. 1",
+  "explicacion": "Por eso funciona mal con frío.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B007",
+  "enunciado": "La temperatura de ebullición del gas natural es de:",
+  "opciones": {
+   "a": "−79 °C.",
+   "b": "−161 °C.",
+   "c": "−0,5 °C.",
+   "d": "−42 °C."
+  },
+  "correcta": "b",
+  "cita": "Gases combustibles, ap. 1",
+  "explicacion": "−42 es la del propano.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B008",
+  "enunciado": "La presión de consumo del gas natural en vivienda es de unos:",
+  "opciones": {
+   "a": "18 mbar.",
+   "b": "28 mbar.",
+   "c": "37 mbar.",
+   "d": "180 mbar."
+  },
+  "correcta": "a",
+  "cita": "Gases combustibles, ap. 1",
+  "explicacion": "Es la más baja de los tres.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B009",
+  "enunciado": "El olor característico de los gases combustibles se debe a:",
+  "opciones": {
+   "a": "Su composición natural.",
+   "b": "El material de la tubería.",
+   "c": "Un odorizante añadido.",
+   "d": "La combustión."
+  },
+  "correcta": "c",
+  "cita": "Gases combustibles, ap. 2",
+  "explicacion": "En origen no huelen.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B010",
+  "enunciado": "Percibir olor a gas significa que:",
+  "opciones": {
+   "a": "La mezcla está siempre en rango.",
+   "b": "No hay peligro.",
+   "c": "Hay una fuga, aunque puede no estar en rango.",
+   "d": "El gas es tóxico."
+  },
+  "correcta": "c",
+  "cita": "Gases combustibles, ap. 2",
+  "explicacion": "Hay que medir.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B011",
+  "enunciado": "En una fuga de butano en un sótano, el gas:",
+  "opciones": {
+   "a": "Se disuelve en el aire al instante.",
+   "b": "Se acumula en la parte baja.",
+   "c": "Se acumula en el techo.",
+   "d": "Se dispersa solo."
+  },
+  "correcta": "b",
+  "cita": "Gases combustibles, ap. 2",
+  "explicacion": "Es más denso que el aire.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B012",
+  "enunciado": "El GLP en fase líquida derramado sobre agua:",
+  "opciones": {
+   "a": "Se hunde.",
+   "b": "Flota.",
+   "c": "Se solidifica.",
+   "d": "Se disuelve."
+  },
+  "correcta": "b",
+  "cita": "Gases combustibles, ap. 2",
+  "explicacion": "Pesa menos que el agua.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B013",
+  "enunciado": "Una combustión incompleta de gas produce:",
+  "opciones": {
+   "a": "Metano.",
+   "b": "Ozono.",
+   "c": "Monóxido de carbono.",
+   "d": "Cloro."
+  },
+  "correcta": "c",
+  "cita": "Gases combustibles, ap. 2",
+  "explicacion": "Es tóxico.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B014",
+  "enunciado": "Los gases combustibles comerciales, respirados, producen:",
+  "opciones": {
+   "a": "Quemaduras ácidas.",
+   "b": "Intoxicación química directa.",
+   "c": "Ningún efecto.",
+   "d": "Asfixia por desplazar el oxígeno."
+  },
+  "correcta": "d",
+  "cita": "Gases combustibles, ap. 2",
+  "explicacion": "No son tóxicos en sí mismos.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B015",
+  "enunciado": "En una fuga de gas natural en una vivienda conviene ventilar:",
+  "opciones": {
+   "a": "Por el desagüe.",
+   "b": "Por la parte baja.",
+   "c": "Con agua pulverizada únicamente.",
+   "d": "Por la parte alta."
+  },
+  "correcta": "d",
+  "cita": "Gases combustibles, ap. 2",
+  "explicacion": "El gas natural sube.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B016",
+  "enunciado": "Se considera muy alta presión la superior a:",
+  "opciones": {
+   "a": "0,05 bar.",
+   "b": "5 bar.",
+   "c": "10 bar.",
+   "d": "16 bar."
+  },
+  "correcta": "d",
+  "cita": "Red de gas natural, ap. 3",
+  "explicacion": "Se usa acero.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B017",
+  "enunciado": "Las redes de media presión llegan hasta:",
+  "opciones": {
+   "a": "0,05 bar.",
+   "b": "5 bar.",
+   "c": "10 bar.",
+   "d": "16 bar."
+  },
+  "correcta": "b",
+  "cita": "Red de gas natural, ap. 3",
+  "explicacion": "Son de polietileno.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B018",
+  "enunciado": "En una red de alta presión a 12 bar, la tubería será de:",
+  "opciones": {
+   "a": "Polietileno.",
+   "b": "Acero.",
+   "c": "PVC.",
+   "d": "Cobre."
+  },
+  "correcta": "b",
+  "cita": "Red de gas natural, ap. 3",
+  "explicacion": "Por encima de 10 bar.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B019",
+  "enunciado": "El gas natural se transporta en barco en estado:",
+  "opciones": {
+   "a": "Disuelto.",
+   "b": "Líquido.",
+   "c": "Sólido.",
+   "d": "Gaseoso comprimido."
+  },
+  "correcta": "b",
+  "cita": "Red de gas natural, ap. 3",
+  "explicacion": "En metaneros.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B020",
+  "enunciado": "Para mantener la presión en los gasoductos existen estaciones de:",
+  "opciones": {
+   "a": "Bombeo.",
+   "b": "Odorización exclusiva.",
+   "c": "Compresión.",
+   "d": "Vaporización."
+  },
+  "correcta": "c",
+  "cita": "Red de gas natural, ap. 3",
+  "explicacion": "Las de bombeo son de oleoductos.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B021",
+  "enunciado": "Las tuberías de baja presión de gas son habitualmente de:",
+  "opciones": {
+   "a": "Acero.",
+   "b": "Cobre.",
+   "c": "Polietileno.",
+   "d": "Hormigón."
+  },
+  "correcta": "b",
+  "cita": "Red de gas natural, ap. 3",
+  "explicacion": "Menos de 0,05 bar.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B022",
+  "enunciado": "La función de una ERM es:",
+  "opciones": {
+   "a": "Producir gas.",
+   "b": "Almacenar gas.",
+   "c": "Comprimir el gas.",
+   "d": "Filtrar, reducir la presión y medir."
+  },
+  "correcta": "d",
+  "cita": "Red de gas natural, ap. 4",
+  "explicacion": "Estación de regulación y medida.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B023",
+  "enunciado": "Una ERM dispone de dos líneas porque:",
+  "opciones": {
+   "a": "Una es de servicio y otra de reserva.",
+   "b": "Trabajan a la vez siempre.",
+   "c": "Una es de agua.",
+   "d": "Transporta dos gases."
+  },
+  "correcta": "a",
+  "cita": "Red de gas natural, ap. 4",
+  "explicacion": "Permite mantener el suministro.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B024",
+  "enunciado": "Las válvulas de la red de distribución de gas natural se identifican por:",
+  "opciones": {
+   "a": "Una tapa roja.",
+   "b": "Un cartel naranja.",
+   "c": "Una banda verde.",
+   "d": "Una chapa blanca numerada."
+  },
+  "correcta": "d",
+  "cita": "Red de gas natural, ap. 4",
+  "explicacion": "No se accionan sin autorización.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B025",
+  "enunciado": "El armario de regulación de gas se abre con una llave:",
+  "opciones": {
+   "a": "Allen.",
+   "b": "De triángulo.",
+   "c": "De volante.",
+   "d": "En T."
+  },
+  "correcta": "b",
+  "cita": "Instalación de gas, ap. 5",
+  "explicacion": "La de T es para la arqueta.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B026",
+  "enunciado": "Las siglas IRC en una instalación de gas designan:",
+  "opciones": {
+   "a": "La instalación común del edificio.",
+   "b": "La instalación individual.",
+   "c": "El corte de red.",
+   "d": "El regulador central."
+  },
+  "correcta": "a",
+  "cita": "Instalación de gas, ap. 5",
+  "explicacion": "La individual es la IRI.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B027",
+  "enunciado": "El elemento que origina muchas intervenciones por pequeñas fugas en las juntas es:",
+  "opciones": {
+   "a": "El contador.",
+   "b": "La ERM.",
+   "c": "El gasoducto.",
+   "d": "El armario de regulación."
+  },
+  "correcta": "d",
+  "cita": "Instalación de gas, ap. 5",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B028",
+  "enunciado": "Las botellas de GLP se llenan hasta un máximo del:",
+  "opciones": {
+   "a": "50 %.",
+   "b": "85 %.",
+   "c": "95 %.",
+   "d": "100 %."
+  },
+  "correcta": "b",
+  "cita": "Botellas de GLP, ap. 6",
+  "explicacion": "Igual que los depósitos fijos.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B029",
+  "enunciado": "Una botella de GLP doméstica tiene un contenido máximo de:",
+  "opciones": {
+   "a": "5 kg.",
+   "b": "15 kg.",
+   "c": "25 kg.",
+   "d": "35 kg."
+  },
+  "correcta": "b",
+  "cita": "Botellas de GLP, ap. 6",
+  "explicacion": "Por encima es industrial.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B030",
+  "enunciado": "Las botellas industriales de GLP se colocan:",
+  "opciones": {
+   "a": "En cajas de escalera.",
+   "b": "En el interior.",
+   "c": "Siempre en el exterior.",
+   "d": "En sótanos."
+  },
+  "correcta": "c",
+  "cita": "Botellas de GLP, ap. 6",
+  "explicacion": "Más de 15 kg.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B031",
+  "enunciado": "En una conexión de botellas en serie:",
+  "opciones": {
+   "a": "No hay reguladores.",
+   "b": "Solo funciona una botella.",
+   "c": "Cada botella tiene su regulador.",
+   "d": "Hay un regulador común."
+  },
+  "correcta": "c",
+  "cita": "Botellas de GLP, ap. 6",
+  "explicacion": "El común es en paralelo.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B032",
+  "enunciado": "El dispositivo que pasa al grupo de botellas de reserva es el:",
+  "opciones": {
+   "a": "Tubo buzo.",
+   "b": "Limitador.",
+   "c": "Inversor automático.",
+   "d": "Vaporizador."
+  },
+  "correcta": "c",
+  "cita": "Botellas de GLP, ap. 6",
+  "explicacion": "Actúa cuando se agota el otro.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B033",
+  "enunciado": "Está prohibido colocar botellas de GLP en:",
+  "opciones": {
+   "a": "Los sótanos.",
+   "b": "Las cocinas ventiladas.",
+   "c": "Los patios abiertos.",
+   "d": "Las terrazas."
+  },
+  "correcta": "a",
+  "cita": "RD 919/2006",
+  "explicacion": "También en pasillos y cajas de escalera.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B034",
+  "enunciado": "La válvula de seguridad de un depósito fijo de GLP evita superar los:",
+  "opciones": {
+   "a": "5 bar.",
+   "b": "20 bar.",
+   "c": "26 bar.",
+   "d": "40 bar."
+  },
+  "correcta": "b",
+  "cita": "Depósitos de GLP, ap. 7",
+  "explicacion": "26 es la presión de prueba de las tuberías.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B035",
+  "enunciado": "El color de los depósitos de GLP de superficie es:",
+  "opciones": {
+   "a": "Blanco.",
+   "b": "Rojo.",
+   "c": "Naranja.",
+   "d": "Verde."
+  },
+  "correcta": "a",
+  "cita": "Depósitos de GLP, ap. 7",
+  "explicacion": "Refleja el calor.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B036",
+  "enunciado": "El 15 % libre de un depósito de GLP se reserva para:",
+  "opciones": {
+   "a": "La dilatación del líquido.",
+   "b": "El odorizante.",
+   "c": "La entrada de aire.",
+   "d": "El agua."
+  },
+  "correcta": "a",
+  "cita": "Depósitos de GLP, ap. 7",
+  "explicacion": "Evita la rotura por presión.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B037",
+  "enunciado": "En el tubo buzo de una cisterna, la salida de una nube blanca indica:",
+  "opciones": {
+   "a": "Que hay agua.",
+   "b": "El nivel del líquido.",
+   "c": "Una avería.",
+   "d": "Que está vacía."
+  },
+  "correcta": "b",
+  "cita": "Depósitos de GLP, ap. 7",
+  "explicacion": "Marca dónde acaba el líquido.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B038",
+  "enunciado": "El vaporizador de una instalación de GLP sirve para:",
+  "opciones": {
+   "a": "Enfriar el gas.",
+   "b": "Aportar calor al gas licuado.",
+   "c": "Reducir la presión de red.",
+   "d": "Medir el consumo."
+  },
+  "correcta": "b",
+  "cita": "Instalación de GLP, ap. 8",
+  "explicacion": "Con frío o mucho caudal.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B039",
+  "enunciado": "Un regulador pilotado, si se rompe el diafragma, queda:",
+  "opciones": {
+   "a": "Sin efecto.",
+   "b": "A media apertura.",
+   "c": "Cerrado.",
+   "d": "Abierto."
+  },
+  "correcta": "c",
+  "cita": "Instalación de GLP, ap. 8",
+  "explicacion": "El de acción directa queda abierto.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B040",
+  "enunciado": "La mejor llave de corte en una emergencia es la:",
+  "opciones": {
+   "a": "De volante.",
+   "b": "De asiento.",
+   "c": "De aguja.",
+   "d": "De un cuarto de vuelta."
+  },
+  "correcta": "d",
+  "cita": "Instalación de GLP, ap. 8",
+  "explicacion": "Se cierra con un solo gesto.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ },
+ {
+  "id": "GAS-B041",
+  "enunciado": "Una instalación estanca es aquella que:",
+  "opciones": {
+   "a": "Está enterrada.",
+   "b": "Resiste el fuego.",
+   "c": "No tiene fugas al exterior.",
+   "d": "No deja pasar gas al cerrarla."
+  },
+  "correcta": "c",
+  "cita": "Instalación de GLP, ap. 8",
+  "explicacion": "Lo otro es hermeticidad.",
+  "temas": {
+   "cam-bombero": 29,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 30
+  },
+  "probable": false
+ }
+]

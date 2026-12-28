@@ -38,7 +38,7 @@ def modulo(m):
         if cur:
             secs[cur] += linea
     return {'secs': secs, 'temas': cargar(d + 'temas.json', {}), 'tarj': cargar(d + 'tarjetas.json', []),
-            'preg': cargar(d + 'preguntas.json', []), 'mapa': open(d + 'mapa.md', encoding='utf-8').read()}
+            'preg': cargar(d + 'preguntas.json', []) + cargar(d + 'preguntas_bom.json', []), 'mapa': open(d + 'mapa.md', encoding='utf-8').read()}
 
 
 def md(s):

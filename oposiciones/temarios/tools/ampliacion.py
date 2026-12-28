@@ -1,8 +1,8 @@
 """Preguntas de ampliación de Emergencias Sanitarias: llevan cada tema a 50 entre oficiales y nuevas.
 
-temarios/ampliacion/reuso.txt   preguntas nuevas de módulos de otras oposiciones que sirven tal cual:
+temarios/ampliacion/emergencias/reuso.txt   preguntas nuevas de módulos de otras oposiciones que sirven tal cual:
     conv tema MODULO números y rangos (samur-tats 1 CE 1-4 6)
-temarios/ampliacion/*.txt       preguntas escritas para aquí, una por línea:
+temarios/ampliacion/emergencias/*.txt       preguntas escritas para aquí, una por línea:
     @ conv tema [conv tema]     a qué temas van las líneas siguientes
     # cita                      norma o documento de las líneas siguientes
     enunciado|correcta|falsa|falsa[|falsa]|explicación
@@ -49,7 +49,7 @@ def cargar_todo():
     """{(conv, tema): [preguntas]}"""
     sal = {}
     pon = lambda conv, t, *a, **k: sal.setdefault((conv, t), []).append(montar(conv, len(sal.get((conv, t), [])), *a, **k))
-    for li in open(f'{R}/temarios/ampliacion/reuso.txt', encoding='utf-8'):
+    for li in open(f'{R}/temarios/ampliacion/emergencias/reuso.txt', encoding='utf-8'):
         if not li.strip() or li.startswith('#'):
             continue
         conv, t, mod, ids = li.split(None, 3)
@@ -65,7 +65,7 @@ def cargar_todo():
                 pon(conv, int(t), q['enunciado'], None, None, q.get('cita', ''), q.get('explicacion', ''), q['id'], fijo=(ops, c))
             else:
                 pon(conv, int(t), q['enunciado'], ops[c], [o for i, o in enumerate(ops) if i != c], q.get('cita', ''), q.get('explicacion', ''), q['id'])
-    for f in sorted(glob.glob(f'{R}/temarios/ampliacion/*.txt')):
+    for f in sorted(glob.glob(f'{R}/temarios/ampliacion/emergencias/*.txt')):
         if f.endswith('reuso.txt'):
             continue
         dest, cita = [], ''

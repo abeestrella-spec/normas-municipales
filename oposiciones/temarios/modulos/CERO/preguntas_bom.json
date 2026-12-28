@@ -1,0 +1,852 @@
+[
+ {
+  "id": "CERO-B001",
+  "enunciado": "El criterio general de activación de recursos en el Procedimiento CERO es:",
+  "opciones": {
+   "a": "La división administrativa por municipios.",
+   "b": "La antigüedad del parque.",
+   "c": "La proximidad, medida con isócronas.",
+   "d": "El número de efectivos de cada parque."
+  },
+  "correcta": "c",
+  "cita": "PT.0137, objeto",
+  "explicacion": "Las isócronas miden tiempo de llegada, no distancia.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B002",
+  "enunciado": "¿Qué queda excluido del PT.0137?",
+  "opciones": {
+   "a": "El seguimiento y la gestión de los recursos ya activados.",
+   "b": "El aviso a la Jefatura.",
+   "c": "La petición de recursos ajenos.",
+   "d": "La coordinación con otros servicios."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, alcance",
+  "explicacion": "El procedimiento llega hasta la salida de los vehículos.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B003",
+  "enunciado": "El PT.0137 obliga:",
+  "opciones": {
+   "a": "Al personal de CECOP y al de los parques.",
+   "b": "A todos los servicios de emergencia de la Comunidad.",
+   "c": "Solo a la Jefatura de guardia.",
+   "d": "Solo al personal de CECOP."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, alcance",
+  "explicacion": "Los parques pueden recibir solicitudes directas.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B004",
+  "enunciado": "Según el PT.0137, «avisar» significa:",
+  "opciones": {
+   "a": "Informar de un servicio a posiciones de guardia u organismos, sin movilizarlos.",
+   "b": "Recibir la solicitud de intervención.",
+   "c": "Elevar el grado de alarma.",
+   "d": "Movilizar recursos a un servicio."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, definiciones",
+  "explicacion": "Movilizar es «activar».",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B005",
+  "enunciado": "En el PT.0137, el término «alarma» designa:",
+  "opciones": {
+   "a": "La solicitud de intervención.",
+   "b": "El número de recursos activados.",
+   "c": "La orden de salida del primer tren.",
+   "d": "La sirena del parque."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, definiciones",
+  "explicacion": "El escenario que fija los recursos es el «grado de alarma».",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B006",
+  "enunciado": "Un G1 está formado por un vehículo del grupo 1 y:",
+  "opciones": {
+   "a": "3 personas.",
+   "b": "4 personas.",
+   "c": "5 personas.",
+   "d": "6 personas."
+  },
+  "correcta": "c",
+  "cita": "PT.0137, definiciones",
+  "explicacion": "Un mando intermedio y cuatro más, uno al menos bombero conductor.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B007",
+  "enunciado": "La información que da un alertante cualificado:",
+  "opciones": {
+   "a": "No permite activar recursos.",
+   "b": "Debe contrastarse siempre con otros dos.",
+   "c": "Solo vale si es funcionario de servicio.",
+   "d": "Es preferente."
+  },
+  "correcta": "d",
+  "cita": "PT.0137, definiciones",
+  "explicacion": "Puede ser un bombero aunque no esté de servicio.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B008",
+  "enunciado": "Los recursos de un mismo parque que se activan a la vez forman:",
+  "opciones": {
+   "a": "Un tren de salida.",
+   "b": "Un sector.",
+   "c": "Un G2.",
+   "d": "Un grado de alarma."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, definiciones",
+  "explicacion": "El grado de alarma puede reunir recursos de varios parques.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B009",
+  "enunciado": "¿Qué es un servicio NO urgente según el PT.0137?",
+  "opciones": {
+   "a": "Una asistencia técnica sin inmediatez ni riesgo para terceros.",
+   "b": "El que se recibe directamente en un parque.",
+   "c": "Todo servicio sin víctimas.",
+   "d": "Cualquier servicio de 1.ª alarma."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, definiciones",
+  "explicacion": "Deben darse las dos ausencias: inmediatez y riesgo.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B010",
+  "enunciado": "Las tres fases de la activación según el PT.0137 se realizan:",
+  "opciones": {
+   "a": "Tras la confirmación de J2.",
+   "b": "De forma secuencial.",
+   "c": "Por operadores distintos y en salas distintas.",
+   "d": "De forma simultánea."
+  },
+  "correcta": "d",
+  "cita": "PT.0137, fases",
+  "explicacion": "Recepción, obtención de información y activación.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B011",
+  "enunciado": "¿Con qué datos imprescindibles se activan ya los primeros recursos?",
+  "opciones": {
+   "a": "Teléfono y nombre del alertante.",
+   "b": "Víctimas y accesos.",
+   "c": "Dónde y qué.",
+   "d": "Quién y cuándo."
+  },
+  "correcta": "c",
+  "cita": "PT.0137, fases",
+  "explicacion": "Localización y tipificación.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B012",
+  "enunciado": "Con alertantes no cualificados se intenta recabar información de al menos:",
+  "opciones": {
+   "a": "Cuatro.",
+   "b": "Uno.",
+   "c": "Dos.",
+   "d": "Tres."
+  },
+  "correcta": "c",
+  "cita": "PT.0137, interrogatorio",
+  "explicacion": "Con un alertante cualificado basta su información, que es preferente.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B013",
+  "enunciado": "Al alertante que teme que la llamada retrase la ayuda se le explica que:",
+  "opciones": {
+   "a": "Tiene que volver a llamar al 112.",
+   "b": "Ya hay recursos en camino y seguir hablando no los retrasa.",
+   "c": "Los recursos saldrán al terminar las preguntas.",
+   "d": "Debe colgar cuanto antes."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, interrogatorio",
+  "explicacion": "Así se mantiene la línea y se amplían los datos.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B014",
+  "enunciado": "Las instrucciones que se dan al alertante parten siempre de:",
+  "opciones": {
+   "a": "Identificar al responsable.",
+   "b": "Salvaguardar su propia seguridad.",
+   "c": "Conservar los bienes.",
+   "d": "Rescatar a las víctimas visibles."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, interrogatorio",
+  "explicacion": "Es el principio de partida de cualquier consejo.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B015",
+  "enunciado": "La fuente de información más importante durante la recepción de la alarma son:",
+  "opciones": {
+   "a": "Las cámaras viales.",
+   "b": "Los testigos.",
+   "c": "Los planes de autoprotección.",
+   "d": "Las bases de datos GIS."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, obtención de información",
+  "explicacion": "Las demás la completan.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B016",
+  "enunciado": "Una alarma que no llegó por M-112 se convierte en servicio con recursos. CECOP:",
+  "opciones": {
+   "a": "No tiene que informar a nadie.",
+   "b": "Pide autorización a M-112.",
+   "c": "La devuelve a M-112 para que la reenvíe.",
+   "d": "Informa a M-112."
+  },
+  "correcta": "d",
+  "cita": "PT.0137, recepción",
+  "explicacion": "Es informar, no pedir permiso.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B017",
+  "enunciado": "La activación de la 3.ª alarma, con carácter general, la decide:",
+  "opciones": {
+   "a": "El primer jefe de parque.",
+   "b": "J2.",
+   "c": "El operador de radio.",
+   "d": "La Jefatura de Sala."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, activación",
+  "explicacion": "En incendios de vegetación la 3.ª es de J1; es la excepción.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B018",
+  "enunciado": "Ante una 2.ª alarma directa y clara, el operador de radio:",
+  "opciones": {
+   "a": "Activa solo los recursos de la 1.ª.",
+   "b": "Activa, mientras otro operador o la Jefatura de Sala informa a J2.",
+   "c": "Espera la decisión de J2 para activar.",
+   "d": "Consulta a J1 por teléfono."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, activación",
+  "explicacion": "J2 confirma o cambia después.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B019",
+  "enunciado": "Se activa una 2.ª alarma. Los recursos movilizados son:",
+  "opciones": {
+   "a": "Los de la 1.ª más los de la 2.ª.",
+   "b": "Los de la 1.ª duplicados.",
+   "c": "Los que decida cada parque.",
+   "d": "Solo los de la 2.ª."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, grados de alarma",
+  "explicacion": "Los grados se suman.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B020",
+  "enunciado": "Si una emergencia no tiene ficha, procedimiento ni plan, los recursos los define:",
+  "opciones": {
+   "a": "M-112.",
+   "b": "J2.",
+   "c": "El alertante cualificado.",
+   "d": "El operador de radio."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, activación",
+  "explicacion": "Igual que cuando coinciden varias tipologías.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B021",
+  "enunciado": "De forma general, los recursos de los parques se activan por:",
+  "opciones": {
+   "a": "Radio.",
+   "b": "Teléfono móvil.",
+   "c": "Megafonía.",
+   "d": "Mensajería de SITREM."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, activación",
+  "explicacion": "El parque repite los datos.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B022",
+  "enunciado": "La Jefatura (J1, J2.X, J3.X) se activa por:",
+  "opciones": {
+   "a": "El canal de coordinación.",
+   "b": "Correo electrónico.",
+   "c": "Teléfono móvil.",
+   "d": "Radio."
+  },
+  "correcta": "c",
+  "cita": "PT.0137, activación",
+  "explicacion": "Si falla, se avisa al parque base, que usa la megafonía.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B023",
+  "enunciado": "Al recibir la C2 de los recursos, CECOP:",
+  "opciones": {
+   "a": "Reitera los datos y añade toda la información disponible.",
+   "b": "Pide el parte de servicio.",
+   "c": "Cierra la fase de información.",
+   "d": "Comunica el grado de alarma siguiente."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, activación",
+  "explicacion": "C2 es la salida hacia la intervención.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B024",
+  "enunciado": "En un parque quedan 3 efectivos y entra un incendio. ¿Quién decide qué vehículo sale?",
+  "opciones": {
+   "a": "El emisorista.",
+   "b": "El efectivo más antiguo.",
+   "c": "J2.",
+   "d": "El operador de despacho."
+  },
+  "correcta": "c",
+  "cita": "PT.0137, parques con poca dotación",
+  "explicacion": "En incendio, el primero debe llevar agua.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B025",
+  "enunciado": "Un parque recibe directamente una solicitud urgente y tiene dotación completa. Debe:",
+  "opciones": {
+   "a": "Activar su 1.ª alarma e informar de inmediato a CECOP.",
+   "b": "Esperar la activación de CECOP.",
+   "c": "Pedir al alertante que llame al 112.",
+   "d": "Informar a CECOP al volver del servicio."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, solicitud en parque",
+  "explicacion": "Recoge además teléfono, incidente y dirección.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B026",
+  "enunciado": "Servicio urgente en territorio de otra administración. J2:",
+  "opciones": {
+   "a": "Lo rechaza y avisa a M-112.",
+   "b": "Activa y después informa a J1.",
+   "c": "Pide autorización a la otra administración.",
+   "d": "Informa a J1 y espera su decisión."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, fuera del ámbito",
+  "explicacion": "Si no es urgente, decide J1.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B027",
+  "enunciado": "Las Asistencias Técnicas sin procedimiento propio se atienden, por defecto, con:",
+  "opciones": {
+   "a": "Un G1.",
+   "b": "Un G1 y una AEA.",
+   "c": "Un G2.",
+   "d": "Un VAT."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, activación por defecto",
+  "explicacion": "La misma regla vale para las Revisiones.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B028",
+  "enunciado": "Para reponer botellas de los equipos de respiración, el recurso es:",
+  "opciones": {
+   "a": "FSV (XY.34).",
+   "b": "VIA (XY.33).",
+   "c": "VAT (XY.37).",
+   "d": "FRA (XY.35)."
+  },
+  "correcta": "d",
+  "cita": "PT.0137, recursos adicionales",
+  "explicacion": "También Almacén Central y XY.RRA.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B029",
+  "enunciado": "Hace falta agua y no hay hidrantes. El recurso adicional es:",
+  "opciones": {
+   "a": "RBQ (XY.36).",
+   "b": "BNP (XY.32).",
+   "c": "FRA (XY.35).",
+   "d": "VRA (XY.39)."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, recursos adicionales",
+  "explicacion": "Es la bomba nodriza pesada.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B030",
+  "enunciado": "Los recursos adicionales que pide el Jefe de intervención los autoriza:",
+  "opciones": {
+   "a": "El operador de despacho.",
+   "b": "J0.",
+   "c": "J2.",
+   "d": "La Jefatura de Sala."
+  },
+  "correcta": "c",
+  "cita": "PT.0137, recursos adicionales",
+  "explicacion": "Se confirman antes con el Jefe de intervención.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B031",
+  "enunciado": "El rescate acuático de nivel N3 requiere el recurso:",
+  "opciones": {
+   "a": "VAT (XY.37).",
+   "b": "VRA (XY.39).",
+   "c": "XY.34.",
+   "d": "VIL (XY.33)."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, recursos adicionales",
+  "explicacion": "El VAT cubre los niveles N1 y N2.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B032",
+  "enunciado": "Un incendio de contenedores con más de 8 m³ afectados corresponde a:",
+  "opciones": {
+   "a": "1.ª alarma, con un G1.",
+   "b": "2.ª alarma, con BNP.",
+   "c": "2.ª alarma, con AEA.",
+   "d": "3.ª alarma, con J3.X."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "Esta ficha no tiene 3.ª alarma.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B033",
+  "enunciado": "Arde una acumulación industrial exterior de 90 m³ sin otros riesgos. Corresponde a:",
+  "opciones": {
+   "a": "1.ª alarma.",
+   "b": "2.ª alarma.",
+   "c": "3.ª alarma.",
+   "d": "Servicio de CECOP."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "El límite está en 125 m³.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B034",
+  "enunciado": "Incendio en una única vivienda de un bloque R+3, a las 16:00, sin viento ni rescates. Corresponde a:",
+  "opciones": {
+   "a": "1.ª alarma.",
+   "b": "2.ª alarma.",
+   "c": "2.ª alarma directa.",
+   "d": "3.ª alarma."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "R+3 todavía es 1.ª; más de R+3 es 2.ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B035",
+  "enunciado": "El mismo incendio de una vivienda en un bloque R+3, pero a las 02:00, corresponde a:",
+  "opciones": {
+   "a": "3.ª alarma.",
+   "b": "1.ª alarma.",
+   "c": "2.ª alarma.",
+   "d": "Revisión-Conato."
+  },
+  "correcta": "c",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "De 23:00 a 07:00 pasa a 2.ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B036",
+  "enunciado": "En un túnel carretero, un turismo arde a 200 metros de la boca, sin más circunstancias. Corresponde a:",
+  "opciones": {
+   "a": "3.ª alarma.",
+   "b": "Revisión de humo.",
+   "c": "1.ª alarma.",
+   "d": "2.ª alarma."
+  },
+  "correcta": "c",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "El límite son 300 m; en túnel urbano ya sería 2.ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B037",
+  "enunciado": "En los incendios de túnel, las BRP se envían:",
+  "opciones": {
+   "a": "Solo cuando lo pide el Centro de Control.",
+   "b": "Una a cada boca o acceso más cercano.",
+   "c": "Todas a la boca más próxima al foco.",
+   "d": "Todas a la boca contraria al viento."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "Permite atacar por los dos lados.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B038",
+  "enunciado": "Incendio de noche en un hospital de 60 camas. Corresponde a:",
+  "opciones": {
+   "a": "3.ª alarma.",
+   "b": "2.ª alarma.",
+   "c": "No está previsto en las fichas.",
+   "d": "1.ª alarma."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "De 40 a 100 camas es 2.ª, pero de noche sube a 3.ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B039",
+  "enunciado": "Un incendio en una galería de 40 metros de longitud corresponde a:",
+  "opciones": {
+   "a": "1.ª alarma.",
+   "b": "1.ª alarma con GERA.",
+   "c": "2.ª alarma.",
+   "d": "3.ª alarma."
+  },
+  "correcta": "c",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "El límite son 25 m y no hay 3.ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B040",
+  "enunciado": "Hay una víctima sepultada en una obra. Según la ficha corresponde a:",
+  "opciones": {
+   "a": "2.ª alarma.",
+   "b": "Asistencia técnica.",
+   "c": "3.ª alarma.",
+   "d": "1.ª alarma."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "Con más de una víctima sepultada, 3.ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B041",
+  "enunciado": "El rescate de un caballo caído en una zanja corresponde a:",
+  "opciones": {
+   "a": "3.ª alarma, con GERA.",
+   "b": "2.ª alarma, con AEA.",
+   "c": "1.ª alarma, con G1.",
+   "d": "2.ª alarma, con VAT."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "Los animales grandes son 3.ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B042",
+  "enunciado": "Un choque deja tres personas atrapadas, repartidas en dos turismos. Corresponde a:",
+  "opciones": {
+   "a": "3.ª alarma.",
+   "b": "Tráfico sin atrapados.",
+   "c": "2.ª alarma.",
+   "d": "1.ª alarma."
+  },
+  "correcta": "c",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "Más de dos turismos o un autocar serían 3.ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B043",
+  "enunciado": "Hay atrapados dentro de un tren de viajeros. Corresponde a:",
+  "opciones": {
+   "a": "1.ª alarma.",
+   "b": "2.ª alarma.",
+   "c": "2.ª alarma ampliada.",
+   "d": "3.ª alarma."
+  },
+  "correcta": "d",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "El tren de viajeros es 2.ª; con atrapados dentro, 3.ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B044",
+  "enunciado": "En la búsqueda en montaña, si concurre un solo factor de riesgo, corresponde:",
+  "opciones": {
+   "a": "Solo aviso a Cruz Roja.",
+   "b": "2.ª alarma.",
+   "c": "1.ª alarma.",
+   "d": "3.ª alarma."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "Más de un factor es 3.ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B045",
+  "enunciado": "Olor a gas en una única vivienda corresponde a:",
+  "opciones": {
+   "a": "3.ª alarma.",
+   "b": "2.ª alarma.",
+   "c": "Servicio de CECOP.",
+   "d": "1.ª alarma."
+  },
+  "correcta": "d",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "La fuga en exterior es 2.ª y en interior, 3.ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B046",
+  "enunciado": "En el traslado de una persona con obesidad mórbida, los bomberos no la mueven sin:",
+  "opciones": {
+   "a": "Personal sanitario presente.",
+   "b": "Presencia de J2.X.",
+   "c": "Autorización judicial.",
+   "d": "Consentimiento escrito de la familia."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "Se activa G1, XY.37 con lona y J3.X.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B047",
+  "enunciado": "En el aeropuerto de Barajas, la 2.ª alarma (Emergencia) supone movilizar hacia:",
+  "opciones": {
+   "a": "La terminal T4.",
+   "b": "El punto de reunión establecido.",
+   "c": "La pista afectada.",
+   "d": "El parque de aeropuerto."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, Anexo 2",
+  "explicacion": "La 1.ª, Alarma General, solo si AENA lo requiere.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B048",
+  "enunciado": "El aviso a la ECAF está previsto en las fichas de rescate de animales cuando se trata de:",
+  "opciones": {
+   "a": "Fauna silvestre.",
+   "b": "Animales de compañía exóticos.",
+   "c": "Animales domésticos.",
+   "d": "Ganado bovino."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, avisos",
+  "explicacion": "Es el organismo al que se avisa por fauna silvestre.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B049",
+  "enunciado": "En un incendio en un hotel, el aviso a J0 está previsto en:",
+  "opciones": {
+   "a": "1.ª alarma.",
+   "b": "2.ª alarma.",
+   "c": "3.ª alarma.",
+   "d": "Ningún grado."
+  },
+  "correcta": "b",
+  "cita": "PT.0137, avisos",
+  "explicacion": "En hoteles J1 va en 1.ª y J0 en 2.ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ },
+ {
+  "id": "CERO-B050",
+  "enunciado": "En un incendio en vivienda, a J1 se le avisa normalmente en:",
+  "opciones": {
+   "a": "2.ª alarma.",
+   "b": "Solo si hay fallecidos.",
+   "c": "1.ª alarma.",
+   "d": "3.ª alarma."
+  },
+  "correcta": "a",
+  "cita": "PT.0137, avisos",
+  "explicacion": "La 1.ª se reserva a hoteles, hospitales, túneles y similares.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": false
+ }
+]

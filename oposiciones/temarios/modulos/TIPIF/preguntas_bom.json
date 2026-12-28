@@ -1,0 +1,784 @@
+[
+ {
+  "id": "TIPIF-B001",
+  "enunciado": "La tipificación que se usa después para explotar la información es:",
+  "opciones": {
+   "a": "La inicial, en todos los casos.",
+   "b": "La que comunica el solicitante.",
+   "c": "La definitiva, asignada al cerrar el servicio.",
+   "d": "La que asigna por defecto la pasarela."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, objeto",
+  "explicacion": "La inicial sirve para asignar recursos y gravedad.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B002",
+  "enunciado": "Al recibir la solicitud, de la tipificación depende:",
+  "opciones": {
+   "a": "Qué recursos se asignan y la gravedad de la alarma.",
+   "b": "La cuantía de la tasa.",
+   "c": "El turno que atenderá el servicio.",
+   "d": "El tipo de informe que emitirá el parque."
+  },
+  "correcta": "a",
+  "cita": "IT.0141, objeto",
+  "explicacion": "Gravedad: 1.ª, 2.ª o 3.ª alarma.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B003",
+  "enunciado": "La IT.0141 afecta a los servicios creados desde:",
+  "opciones": {
+   "a": "La aplicación de la Policía Local.",
+   "b": "La centralita de cada parque.",
+   "c": "El registro general de la Comunidad de Madrid.",
+   "d": "La aplicación de gestión, actualmente SITREM."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, alcance",
+  "explicacion": "El nombre de la aplicación puede cambiar; hoy es SITREM.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B004",
+  "enunciado": "Un servicio llega desde M112. La tipificación por defecto la asigna:",
+  "opciones": {
+   "a": "La pasarela M112-SITREM.",
+   "b": "El primer mando que llega.",
+   "c": "El Técnico Forestal de Sala.",
+   "d": "J2."
+  },
+  "correcta": "a",
+  "cita": "IT.0141, proceso",
+  "explicacion": "Luego el operador la detalla, modifica o confirma.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B005",
+  "enunciado": "Al cerrar el servicio, ¿quién mantiene o cambia la tipificación según el contenido del PPS?",
+  "opciones": {
+   "a": "M112.",
+   "b": "El operador de radio.",
+   "c": "J2.",
+   "d": "El mando interviniente."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, proceso",
+  "explicacion": "Tipificar es de los operadores; cerrar, de J2.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B006",
+  "enunciado": "Como regla general, la tipología definitiva responde a:",
+  "opciones": {
+   "a": "La gravedad estimada al inicio.",
+   "b": "Lo que pidió el solicitante.",
+   "c": "El trabajo que realmente se realiza.",
+   "d": "El recurso que llegó primero."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, tipología definitiva",
+  "explicacion": "La solicitada solo coincide a veces.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B007",
+  "enunciado": "Las tipologías «General» de SITREM son:",
+  "opciones": {
+   "a": "Tipologías puente que no permiten cerrar el servicio.",
+   "b": "Las que se usan cuando no cabe ninguna específica.",
+   "c": "Las propias del grupo CECOP.",
+   "d": "Las que asigna J2 al cierre."
+  },
+  "correcta": "a",
+  "cita": "IT.0141, tipologías",
+  "explicacion": "Para lo que no cabe en ninguna está OTROS.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B008",
+  "enunciado": "Para un servicio que no encaja en ninguna tipología específica, al cierre se usa:",
+  "opciones": {
+   "a": "Consulta.",
+   "b": "OTROS.",
+   "c": "Anulado.",
+   "d": "General."
+  },
+  "correcta": "b",
+  "cita": "IT.0141, tipologías",
+  "explicacion": "OTROS sí permite cerrar.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B009",
+  "enunciado": "¿En cuántos grupos se organizan las tipificaciones de la IT.0141?",
+  "opciones": {
+   "a": "4.",
+   "b": "5.",
+   "c": "7.",
+   "d": "9."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, estructura",
+  "explicacion": "Son 7 grupos con hasta 4 niveles.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B010",
+  "enunciado": "¿Cuál es el número máximo de niveles de detalle de una tipificación?",
+  "opciones": {
+   "a": "2.",
+   "b": "3.",
+   "c": "4.",
+   "d": "7."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, estructura",
+  "explicacion": "Siete son los grupos.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B011",
+  "enunciado": "«Falsa alarma» es una rama del grupo:",
+  "opciones": {
+   "a": "Asistencia técnica.",
+   "b": "Prevención-Divulgación.",
+   "c": "CECOP.",
+   "d": "Otros."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, grupo Otros",
+  "explicacion": "Junto a Colaboración, Emergencia Aeropuerto y OTROS.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B012",
+  "enunciado": "La intervención con abejas se incluye en el grupo:",
+  "opciones": {
+   "a": "Salvamento.",
+   "b": "Otros.",
+   "c": "Prevención-Divulgación.",
+   "d": "Asistencia técnica."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, grupo Asistencia técnica",
+  "explicacion": "No es un rescate de animales.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B013",
+  "enunciado": "«Columna de humo» es una rama del grupo:",
+  "opciones": {
+   "a": "Asistencia técnica.",
+   "b": "Otros.",
+   "c": "CECOP.",
+   "d": "Incendio."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, grupo CECOP",
+  "explicacion": "Se resuelve sin asignar recursos.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B014",
+  "enunciado": "Un servicio pertenece al grupo CECOP cuando:",
+  "opciones": {
+   "a": "Lo dirige J2 desde la sala.",
+   "b": "Se activa más de un parque.",
+   "c": "Lo solicita otro organismo.",
+   "d": "Lo resuelve el personal de CECOP sin asignar recursos."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, grupo CECOP",
+  "explicacion": "Si sale un recurso, deja de ser de este grupo.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B015",
+  "enunciado": "¿Cuáles son las dos ramas de segundo nivel del grupo Salvamento?",
+  "opciones": {
+   "a": "Exterior e Interior.",
+   "b": "Tráfico y Montaña.",
+   "c": "Rescate y Búsqueda.",
+   "d": "Personas y Animales."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, grupo Salvamento",
+  "explicacion": "Exterior e Interior son las del grupo Incendio.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B016",
+  "enunciado": "«Alarma incendio» figura dentro de:",
+  "opciones": {
+   "a": "Asistencia técnica / Revisión.",
+   "b": "Incendio / Interior.",
+   "c": "CECOP / Consulta.",
+   "d": "Otros / Falsa alarma."
+  },
+  "correcta": "a",
+  "cita": "IT.0141, grupo Asistencia técnica",
+  "explicacion": "Revisión incluye elemento constructivo, alarma incendio y olor alarmante.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B017",
+  "enunciado": "En una intervención única, el grupo se elige por:",
+  "opciones": {
+   "a": "La duración del servicio.",
+   "b": "El recurso de mayor porte.",
+   "c": "El número de víctimas.",
+   "d": "El evento que da origen a la emergencia."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, árbol de decisión",
+  "explicacion": "Solo si no está claro se aplica el orden de prioridad.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B018",
+  "enunciado": "En una intervención múltiple resuelta con recursos del mismo tipo, se tipifica por:",
+  "opciones": {
+   "a": "La primera que se atendió.",
+   "b": "La de mayor gravedad.",
+   "c": "La última que se cerró.",
+   "d": "La que tuvo más recursos en C3."
+  },
+  "correcta": "b",
+  "cita": "IT.0141, intervención múltiple",
+  "explicacion": "El recuento en C3 es para recursos de distinto tipo.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B019",
+  "enunciado": "En una intervención múltiple, la gravedad se valora por este orden:",
+  "opciones": {
+   "a": "Bienes, personas y semovientes.",
+   "b": "Personas, bienes y semovientes.",
+   "c": "Personas, semovientes y bienes.",
+   "d": "Personas, medio ambiente y bienes."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, intervención múltiple",
+  "explicacion": "Entre bienes decide su valor.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B020",
+  "enunciado": "Un incendio en la interfaz urbano-forestal se atiende con 3 BFP, 4 BRP y 1 AEA en C3 y afecta a viviendas. Se cierra como:",
+  "opciones": {
+   "a": "Vegetación / Pasto.",
+   "b": "Vivienda.",
+   "c": "Interior / OTROS.",
+   "d": "Vegetación / Forestal."
+  },
+  "correcta": "b",
+  "cita": "IT.0141, intervención múltiple",
+  "explicacion": "Hay más recursos urbanos que forestales.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B021",
+  "enunciado": "Un contenedor arde, el fuego pasa a un coche y de este a una vivienda, que queda gravemente dañada. Se cierra como:",
+  "opciones": {
+   "a": "Hundimiento-Derrumbamiento.",
+   "b": "Vehículo ligero.",
+   "c": "Vivienda.",
+   "d": "Elementos en exterior."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, ejemplos",
+  "explicacion": "Si solo ardiera el toldo, seguiría siendo vehículo ligero.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B022",
+  "enunciado": "La tipificación debe concretarse:",
+  "opciones": {
+   "a": "Solo en el grupo.",
+   "b": "Hasta el nivel que pida M112.",
+   "c": "Hasta el último nivel posible.",
+   "d": "Hasta el segundo nivel."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, árbol de decisión",
+  "explicacion": "Según el trabajo realizado.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B023",
+  "enunciado": "Un incendio quema superficie forestal y, en mayor extensión, terreno agrícola. Se tipifica como:",
+  "opciones": {
+   "a": "Vegetación / Agrícola.",
+   "b": "Exterior / OTROS.",
+   "c": "El suelo con mayor superficie.",
+   "d": "Vegetación / Forestal."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, vegetación",
+  "explicacion": "Si hay forestal quemado, siempre Forestal.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B024",
+  "enunciado": "En un incendio de vegetación sin superficie forestal afectada, manda:",
+  "opciones": {
+   "a": "El tipo de suelo con mayor superficie quemada.",
+   "b": "El suelo más cercano a viviendas.",
+   "c": "El criterio del solicitante.",
+   "d": "El tipo de suelo donde se inició."
+  },
+  "correcta": "a",
+  "cita": "IT.0141, vegetación",
+  "explicacion": "La regla solo opera si no hay forestal.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B025",
+  "enunciado": "Una búsqueda de una persona fuera de montaña y fuera del agua se tipifica como:",
+  "opciones": {
+   "a": "Salvamento / Rescate / OTROS.",
+   "b": "CECOP / Salvamento.",
+   "c": "Salvamento / Búsqueda / OTROS.",
+   "d": "Otros / Colaboración con otros organismos."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, búsquedas",
+  "explicacion": "Búsqueda solo tiene medio acuático, montaña y OTROS.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B026",
+  "enunciado": "El GERA resuelve por teléfono la búsqueda de unos senderistas, sin activar recursos. Se tipifica en:",
+  "opciones": {
+   "a": "CECOP / Salvamento.",
+   "b": "Salvamento / Búsqueda.",
+   "c": "CECOP / Consulta.",
+   "d": "Otros / Colaboración."
+  },
+  "correcta": "b",
+  "cita": "IT.0141, búsquedas",
+  "explicacion": "Es la excepción a la regla de «sin recursos, CECOP».",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B027",
+  "enunciado": "La recuperación del cuerpo de una persona fallecida se tipifica como:",
+  "opciones": {
+   "a": "Otros / Colaboración con otros organismos.",
+   "b": "Asistencia técnica / OTROS.",
+   "c": "Salvamento / Rescate / Recuperación de cadáver.",
+   "d": "Salvamento / Búsqueda / OTROS."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, suicidio",
+  "explicacion": "Tiene etiqueta propia dentro de Rescate.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B028",
+  "enunciado": "La activación de un ERIC se tipifica:",
+  "opciones": {
+   "a": "Como Otros / Colaboración.",
+   "b": "Por la emergencia a la que se desplaza, anotándola en Observaciones.",
+   "c": "Siempre como Maniobra / ERIC.",
+   "d": "Como CECOP / Asistencia técnica."
+  },
+  "correcta": "b",
+  "cita": "IT.0141, ERIC",
+  "explicacion": "Maniobra / ERIC es para el ejercicio, no para la emergencia real.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B029",
+  "enunciado": "¿Quién puede constatar una falsa alarma?",
+  "opciones": {
+   "a": "Solo J2 desde la sala.",
+   "b": "Solo el solicitante, por escrito.",
+   "c": "Solo los recursos del CBCM en el lugar.",
+   "d": "Terceros, como la Policía, o los propios recursos en el lugar."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, falsa alarma",
+  "explicacion": "También puede hacerlo el propio solicitante.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B030",
+  "enunciado": "Un avión se estrella y hay que rescatar a los pasajeros. La tipificación será:",
+  "opciones": {
+   "a": "Asistencia técnica / Accidente sin atrapados.",
+   "b": "Rescate / OTROS.",
+   "c": "Otros / Emergencia Aeropuerto.",
+   "d": "Rescate / Accidente de tráfico / Aéreo."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, Emergencia Aeropuerto",
+  "explicacion": "Con rescate de personas, deja de ser Emergencia Aeropuerto.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B031",
+  "enunciado": "Se considera vehículo pesado de mercancías el que supera una MMA de:",
+  "opciones": {
+   "a": "2.500 kg.",
+   "b": "3.500 kg.",
+   "c": "5.000 kg.",
+   "d": "7.500 kg."
+  },
+  "correcta": "b",
+  "cita": "IT.0141, definiciones",
+  "explicacion": "Hasta 3.500 kg es ligero.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B032",
+  "enunciado": "Un microbús de 8 plazas además del conductor es, a efectos de la IT.0141:",
+  "opciones": {
+   "a": "Transporte especial.",
+   "b": "Maquinaria.",
+   "c": "Vehículo ligero.",
+   "d": "Vehículo pesado."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, definiciones",
+  "explicacion": "Pesado es el de más de 8 plazas además del conductor.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B033",
+  "enunciado": "Un gimnasio se clasifica, a efectos de tipificación, como edificio de uso:",
+  "opciones": {
+   "a": "Espectáculos y reunión.",
+   "b": "Comercial.",
+   "c": "Administrativo.",
+   "d": "Cultural y docente."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, usos de los edificios",
+  "explicacion": "Junto a colegios, bibliotecas y museos.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B034",
+  "enunciado": "Una peluquería se clasifica como edificio de uso:",
+  "opciones": {
+   "a": "Administrativo.",
+   "b": "Espectáculos y reunión.",
+   "c": "Residencial.",
+   "d": "Comercial."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, usos de los edificios",
+  "explicacion": "Igual que las lavanderías.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B035",
+  "enunciado": "Un bar se clasifica como edificio de uso:",
+  "opciones": {
+   "a": "Comercial.",
+   "b": "Espectáculos y reunión.",
+   "c": "Residencial.",
+   "d": "Administrativo."
+  },
+  "correcta": "b",
+  "cita": "IT.0141, usos de los edificios",
+  "explicacion": "Comparte uso con cines, discotecas y centros religiosos.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B036",
+  "enunciado": "«Ajeno CM» se aplica a un aviso:",
+  "opciones": {
+   "a": "Recibido por un canal distinto de M112.",
+   "b": "Fuera del ámbito del CBCM, sin activar recursos.",
+   "c": "De otra comunidad, con recursos activados.",
+   "d": "De un municipio sin parque propio."
+  },
+  "correcta": "b",
+  "cita": "IT.0141, definiciones",
+  "explicacion": "Es una rama del grupo CECOP.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B037",
+  "enunciado": "La quema vegetal controlada, a efectos de la IT.0141, es la atendida por personal que evita la propagación:",
+  "opciones": {
+   "a": "Esté o no autorizada.",
+   "b": "Siempre que esté autorizada.",
+   "c": "Solo si es agrícola.",
+   "d": "Solo fuera de época de peligro."
+  },
+  "correcta": "a",
+  "cita": "IT.0141, definiciones",
+  "explicacion": "Si no hay nadie a cargo, es incendio de vegetación.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B038",
+  "enunciado": "Comida olvidada al fuego en una vivienda, sin más daños:",
+  "opciones": {
+   "a": "Incendio / Interior / Revisión-Conato.",
+   "b": "Incendio / Interior / Vivienda.",
+   "c": "Asistencia técnica / Entrada en domicilio.",
+   "d": "Otros / Falsa alarma."
+  },
+  "correcta": "a",
+  "cita": "IT.0141, Anexo 3",
+  "explicacion": "Si además hay que abrir la puerta por las llaves, cambia a Entrada en domicilio.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B039",
+  "enunciado": "Un ciclista herido en Batres, a menos de 1.000 metros de altitud, se rescata en el campo. Se tipifica:",
+  "opciones": {
+   "a": "Asistencia técnica / OTROS.",
+   "b": "Salvamento / Rescate / En montaña.",
+   "c": "Salvamento / Búsqueda / En montaña.",
+   "d": "Salvamento / Rescate / OTROS."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, Anexo 3",
+  "explicacion": "En La Pedriza, a más de 1.000 m, sería en montaña.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B040",
+  "enunciado": "La policía pide abrir una puerta solo para poder entrar. Se tipifica:",
+  "opciones": {
+   "a": "CECOP / Consulta.",
+   "b": "Asistencia técnica / Entrada en domicilio.",
+   "c": "Salvamento / Rescate / En domicilio.",
+   "d": "Otros / Colaboración con otros organismos."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, Anexo 3",
+  "explicacion": "El trabajo es de apoyo a otro organismo.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B041",
+  "enunciado": "Arde el cuarto de contadores de un bloque de pisos. Se tipifica:",
+  "opciones": {
+   "a": "Asistencia técnica / Revisión.",
+   "b": "Incendio / Interior / Vivienda / Interior.",
+   "c": "Incendio / Interior / OTROS.",
+   "d": "Incendio / Interior / Instalación-Equipo eléctrico."
+  },
+  "correcta": "b",
+  "cita": "IT.0141, Anexo 3",
+  "explicacion": "La instalación eléctrica se reserva a casos como el centro de transformación.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B042",
+  "enunciado": "Arde un edificio abandonado. Se tipifica:",
+  "opciones": {
+   "a": "Incendio / Exterior / OTROS.",
+   "b": "Incendio / Interior / Vivienda.",
+   "c": "Incendio / Interior / Revisión-Conato.",
+   "d": "Incendio / Interior / OTROS."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, Anexo 3",
+  "explicacion": "Igual que un edificio en obras.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B043",
+  "enunciado": "Retirar un anillo que aprieta el dedo de una persona se tipifica como:",
+  "opciones": {
+   "a": "CECOP / Asistencia técnica.",
+   "b": "Asistencia técnica / OTROS.",
+   "c": "Otros / Colaboración con otros organismos.",
+   "d": "Salvamento / Rescate / Otros."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, Anexo 3",
+  "explicacion": "Sorprende, por eso se pregunta.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B044",
+  "enunciado": "Retirar unas tejas sueltas con riesgo de caída se tipifica como:",
+  "opciones": {
+   "a": "Otros / Colaboración.",
+   "b": "Asistencia técnica / Revisión.",
+   "c": "Asistencia técnica / Saneamiento / Otros.",
+   "d": "Asistencia técnica / Hundimiento."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, Anexo 3",
+  "explicacion": "Se sanea un elemento, no se revisa.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B045",
+  "enunciado": "CECOP recibe un aviso de humo y confirma por teléfono, sin mandar recursos, que es una quema vegetal controlada. Se tipifica:",
+  "opciones": {
+   "a": "Otros / Falsa alarma.",
+   "b": "CECOP / Columna de humo.",
+   "c": "Incendio / Exterior / Vegetación.",
+   "d": "CECOP / Incendio / Quema vegetal controlada."
+  },
+  "correcta": "d",
+  "cita": "IT.0141, Anexo 3",
+  "explicacion": "Si un recurso lo comprueba en el lugar, es Otros / Falsa alarma.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "TIPIF-B046",
+  "enunciado": "Accidente de tráfico con el conductor atrapado; el incendio posterior quema 200 ha de zona forestal. Se tipifica:",
+  "opciones": {
+   "a": "Asistencia técnica / Accidente de tráfico.",
+   "b": "Incendio / Exterior / Vehículo ligero.",
+   "c": "Incendio / Exterior / Vegetación / Forestal.",
+   "d": "Salvamento / Rescate / Accidente de tráfico."
+  },
+  "correcta": "c",
+  "cita": "IT.0141, Anexo 3",
+  "explicacion": "Participan más recursos de incendio.",
+  "temas": {
+   "cam-operador": 10
+  },
+  "probable": false
+ }
+]

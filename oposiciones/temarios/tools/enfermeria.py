@@ -173,6 +173,7 @@ def pdf(salida, solo):
 
 
 def audio(salida):
+    """Textos fuente de los audios largos. Las preguntas del banco (id con -B) quedan fuera: alargarían la fuente sin añadir temario."""
     os.makedirs(salida, exist_ok=True)
     indice = []
     for t, x in montar().items():
@@ -181,7 +182,7 @@ def audio(salida):
         partes = [f"Enfermería de Sacyl. {rotulo(t)}: {x['tit']}", 'QUÉ PIDE EL PROGRAMA', x['epi'], 'EL TEMA', texto, 'DATOS PARA MEMORIZAR']
         partes += [f"{c['pregunta']} {c['respuesta']}." for c in x['tarj']]
         partes.append('PREGUNTAS DE PRÁCTICA EXPLICADAS')
-        partes += [f"{q['enunciado']}\nRespuesta: {q['opciones'][q['correcta']]}\nPor qué: {q.get('explicacion', '')} ({q.get('cita', '')})" for q in x['preg']]
+        partes += [f"{q['enunciado']}\nRespuesta: {q['opciones'][q['correcta']]}\nPor qué: {q.get('explicacion', '')} ({q.get('cita', '')})" for q in x['preg'] if '-B' not in q['id']]
         nombre = f'{CONV}-{t:03d}.txt'
         texto = '\n\n'.join(partes) + '\n'
         with open(f'{salida}/{nombre}', 'w', encoding='utf-8') as f:

@@ -168,5 +168,464 @@
    "sacyl-enf": 133
   },
   "probable": false
+ },
+ {
+  "id": "ENFE33-B001",
+  "enunciado": "Un paciente con cáncer de esófago no puede tragar, pero su intestino funciona. El soporte de elección es:",
+  "opciones": {
+   "a": "Dieta absoluta.",
+   "b": "Nutrición enteral.",
+   "c": "Sueroterapia con glucosa.",
+   "d": "Nutrición parenteral total."
+  },
+  "correcta": "b",
+  "cita": "Elegir el soporte",
+  "explicacion": "Si el intestino funciona, hay que usarlo.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE33-B002",
+  "enunciado": "Una ventaja de la nutrición enteral sobre la parenteral es que:",
+  "opciones": {
+   "a": "Conserva la mucosa intestinal.",
+   "b": "Es útil en la obstrucción intestinal.",
+   "c": "Evita el riesgo de aspiración.",
+   "d": "No requiere cuidados."
+  },
+  "correcta": "a",
+  "cita": "Elegir el soporte",
+  "explicacion": "Además tiene menos infecciones y menor coste.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B003",
+  "enunciado": "¿En cuál de estas situaciones está contraindicada la nutrición enteral?",
+  "opciones": {
+   "a": "Coma.",
+   "b": "Quemaduras extensas.",
+   "c": "Perforación intestinal.",
+   "d": "Ictus con disfagia."
+  },
+  "correcta": "c",
+  "cita": "Elegir el soporte",
+  "explicacion": "Tampoco se usa en isquemia intestinal o shock.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B004",
+  "enunciado": "La prueba de referencia para comprobar la colocación de una sonda nasogástrica es:",
+  "opciones": {
+   "a": "La salida de burbujas en agua.",
+   "b": "La ausencia de tos.",
+   "c": "La auscultación del aire.",
+   "d": "La radiografía."
+  },
+  "correcta": "d",
+  "cita": "Accesos enterales",
+  "explicacion": "El soplo de aire no es fiable.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE33-B005",
+  "enunciado": "La longitud de una sonda nasogástrica que se va a introducir se mide:",
+  "opciones": {
+   "a": "De la oreja a la sínfisis púbica.",
+   "b": "De la nariz al ombligo.",
+   "c": "De la boca al ombligo.",
+   "d": "De la nariz a la oreja y al apéndice xifoides."
+  },
+  "correcta": "d",
+  "cita": "Accesos enterales",
+  "explicacion": "Se marca la sonda antes de introducirla.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B006",
+  "enunciado": "Un pH de 4 en el aspirado de una sonda nasogástrica sugiere que la punta está en:",
+  "opciones": {
+   "a": "La tráquea.",
+   "b": "El estómago.",
+   "c": "El yeyuno.",
+   "d": "El esófago superior."
+  },
+  "correcta": "b",
+  "cita": "Accesos enterales",
+  "explicacion": "El punto de corte es 5,5 o menos.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B007",
+  "enunciado": "La sonda de Salem tiene dos luces y se utiliza sobre todo para:",
+  "opciones": {
+   "a": "Alimentar a largo plazo.",
+   "b": "Aspirar el contenido gástrico.",
+   "c": "Lavar la vejiga.",
+   "d": "Drenar la pleura."
+  },
+  "correcta": "b",
+  "cita": "Accesos enterales",
+  "explicacion": "La sonda de Levin tiene una sola luz.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B008",
+  "enunciado": "Tras colocar una gastrostomía endoscópica, puede empezar a utilizarse a las:",
+  "opciones": {
+   "a": "4 semanas.",
+   "b": "48-72 horas.",
+   "c": "7 días.",
+   "d": "4-6 horas."
+  },
+  "correcta": "d",
+  "cita": "Accesos enterales",
+  "explicacion": "No es necesario esperar un día completo.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B009",
+  "enunciado": "El síndrome del tope enterrado se previene:",
+  "opciones": {
+   "a": "Girando y moviendo la sonda de gastrostomía.",
+   "b": "Apretando el disco externo.",
+   "c": "Dejando fija la sonda.",
+   "d": "Aplicando pomada antibiótica."
+  },
+  "correcta": "a",
+  "cita": "Accesos enterales",
+  "explicacion": "La de yeyuno, en cambio, no se gira.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B010",
+  "enunciado": "Durante la colocación de una sonda nasogástrica, cuando esta llega a la faringe se pide al paciente que:",
+  "opciones": {
+   "a": "Flexione la cabeza y trague.",
+   "b": "Extienda el cuello y contenga la respiración.",
+   "c": "Se tumbe.",
+   "d": "Tosa con fuerza."
+  },
+  "correcta": "a",
+  "cita": "Accesos enterales",
+  "explicacion": "Facilita el paso hacia el esófago.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B011",
+  "enunciado": "Un paciente con digestión normal necesita una fórmula enteral. La más adecuada es:",
+  "opciones": {
+   "a": "Peptídica.",
+   "b": "Elemental.",
+   "c": "Oligomérica.",
+   "d": "Polimérica."
+  },
+  "correcta": "d",
+  "cita": "Fórmulas y formas de pasarla",
+  "explicacion": "Contiene la proteína entera.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE33-B012",
+  "enunciado": "Una fórmula enteral de 2 kcal/ml se considera:",
+  "opciones": {
+   "a": "Elemental.",
+   "b": "Hipercalórica.",
+   "c": "Normocalórica.",
+   "d": "Hipocalórica."
+  },
+  "correcta": "b",
+  "cita": "Fórmulas y formas de pasarla",
+  "explicacion": "La normocalórica aporta 1 kcal/ml.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B013",
+  "enunciado": "La administración en el yeyuno se hace:",
+  "opciones": {
+   "a": "En infusión continua con bomba.",
+   "b": "En bolos de 400 ml.",
+   "c": "Con jeringa cada 6 horas.",
+   "d": "Por gravedad en 15 minutos."
+  },
+  "correcta": "a",
+  "cita": "Fórmulas y formas de pasarla",
+  "explicacion": "Los bolos provocan diarrea y dumping.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B014",
+  "enunciado": "Un paciente debe recibir 1.500 kcal con una fórmula de 1,5 kcal/ml en 20 horas. El ritmo de la bomba es de:",
+  "opciones": {
+   "a": "100 ml/h.",
+   "b": "50 ml/h.",
+   "c": "75 ml/h.",
+   "d": "150 ml/h."
+  },
+  "correcta": "b",
+  "cita": "Fórmulas y formas de pasarla",
+  "explicacion": "Son 1.000 ml repartidos en 20 horas.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B015",
+  "enunciado": "Durante la administración de la nutrición enteral, el cabecero debe estar a:",
+  "opciones": {
+   "a": "10-15°.",
+   "b": "0°.",
+   "c": "30-45°.",
+   "d": "90° de forma obligada."
+  },
+  "correcta": "c",
+  "cita": "Cuidados de la enteral",
+  "explicacion": "Se mantiene así una hora después.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE33-B016",
+  "enunciado": "En la nutrición enteral continua, la sonda se lava con agua cada:",
+  "opciones": {
+   "a": "30 minutos.",
+   "b": "4-6 horas.",
+   "c": "12 horas.",
+   "d": "24 horas."
+  },
+  "correcta": "b",
+  "cita": "Cuidados de la enteral",
+  "explicacion": "Con 20-30 ml.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B017",
+  "enunciado": "La complicación más grave de la nutrición enteral es:",
+  "opciones": {
+   "a": "El estreñimiento.",
+   "b": "La aspiración.",
+   "c": "La obstrucción de la sonda.",
+   "d": "La diarrea."
+  },
+  "correcta": "b",
+  "cita": "Cuidados de la enteral",
+  "explicacion": "La diarrea es la más frecuente.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B018",
+  "enunciado": "Un paciente con enteral tiene diarrea desde que toma varios jarabes. Una causa probable es:",
+  "opciones": {
+   "a": "La posición del cabecero.",
+   "b": "El sorbitol de los medicamentos.",
+   "c": "El calibre de la sonda.",
+   "d": "El exceso de fibra."
+  },
+  "correcta": "b",
+  "cita": "Cuidados de la enteral",
+  "explicacion": "Conviene revisar la medicación antes de suspender la nutrición.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B019",
+  "enunciado": "Un envase de fórmula enteral abierto se puede guardar en la nevera hasta:",
+  "opciones": {
+   "a": "72 horas.",
+   "b": "7 días.",
+   "c": "1 mes.",
+   "d": "24 horas."
+  },
+  "correcta": "d",
+  "cita": "Cuidados de la enteral",
+  "explicacion": "Se administra a temperatura ambiente.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B020",
+  "enunciado": "Una nutrición parenteral de 1.200 mOsm/l se administra por:",
+  "opciones": {
+   "a": "Una vía central.",
+   "b": "Vía subcutánea.",
+   "c": "Una sonda nasoyeyunal.",
+   "d": "Una vía periférica."
+  },
+  "correcta": "a",
+  "cita": "Nutrición parenteral",
+  "explicacion": "La periférica admite menos de 800-900 mOsm/l.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE33-B021",
+  "enunciado": "Se acaba la bolsa de parenteral y no hay otra disponible. Lo adecuado es infundir:",
+  "opciones": {
+   "a": "Salino al 0,9 %.",
+   "b": "Bicarbonato.",
+   "c": "Glucosado al 10 %.",
+   "d": "Agua destilada."
+  },
+  "correcta": "c",
+  "cita": "Nutrición parenteral",
+  "explicacion": "Evita la hipoglucemia de rebote.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B022",
+  "enunciado": "La parenteral lleva dos horas de retraso. La enfermera debe:",
+  "opciones": {
+   "a": "Mantener el ritmo pautado.",
+   "b": "Pasar lo que falta en bolo.",
+   "c": "Duplicar la velocidad.",
+   "d": "Desechar la bolsa sin avisar."
+  },
+  "correcta": "a",
+  "cita": "Nutrición parenteral",
+  "explicacion": "Acelerarla causa hiperglucemia y sobrecarga.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B023",
+  "enunciado": "El filtro que se utiliza en una parenteral con lípidos es de:",
+  "opciones": {
+   "a": "0,22 micras.",
+   "b": "10 micras.",
+   "c": "5 micras.",
+   "d": "1,2 micras."
+  },
+  "correcta": "d",
+  "cita": "Nutrición parenteral",
+  "explicacion": "El de 0,22 se usa si no lleva lípidos.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B024",
+  "enunciado": "La bolsa de nutrición parenteral se conserva a:",
+  "opciones": {
+   "a": "2-8 °C.",
+   "b": "15-20 °C.",
+   "c": "−20 °C.",
+   "d": "25-30 °C."
+  },
+  "correcta": "a",
+  "cita": "Nutrición parenteral",
+  "explicacion": "Se saca de la nevera 30-60 minutos antes.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B025",
+  "enunciado": "Una complicación mecánica de la canalización de la vía central para la parenteral es:",
+  "opciones": {
+   "a": "La esteatosis.",
+   "b": "El neumotórax.",
+   "c": "La hiperglucemia.",
+   "d": "La colestasis."
+  },
+  "correcta": "b",
+  "cita": "Nutrición parenteral",
+  "explicacion": "También la embolia gaseosa y la trombosis.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B026",
+  "enunciado": "El objetivo habitual de glucemia en un paciente con nutrición parenteral es de:",
+  "opciones": {
+   "a": "60-80 mg/dl.",
+   "b": "80-100 mg/dl.",
+   "c": "220-260 mg/dl.",
+   "d": "140-180 mg/dl."
+  },
+  "correcta": "d",
+  "cita": "Nutrición parenteral",
+  "explicacion": "Al inicio se mide cada 6 horas.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE33-B027",
+  "enunciado": "La parenteral se puede retirar cuando la vía oral o enteral cubre aproximadamente:",
+  "opciones": {
+   "a": "El 25 % de las necesidades.",
+   "b": "El 10 % de las necesidades.",
+   "c": "El 60 % de las necesidades.",
+   "d": "El 100 % de las necesidades."
+  },
+  "correcta": "c",
+  "cita": "Nutrición parenteral",
+  "explicacion": "El paso se hace de forma progresiva.",
+  "temas": {
+   "sacyl-enf": 133
+  },
+  "probable": false
  }
 ]

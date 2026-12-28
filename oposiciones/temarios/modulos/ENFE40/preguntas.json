@@ -168,5 +168,515 @@
    "sacyl-enf": 140
   },
   "probable": false
+ },
+ {
+  "id": "ENFE40-B001",
+  "enunciado": "El orden correcto en la exploración del abdomen es:",
+  "opciones": {
+   "a": "Inspección, auscultación, percusión y palpación.",
+   "b": "Auscultación, palpación, inspección y percusión.",
+   "c": "Percusión, inspección, palpación y auscultación.",
+   "d": "Palpación, percusión, auscultación e inspección."
+  },
+  "correcta": "a",
+  "cita": "Abdomen agudo",
+  "explicacion": "La palpación puede alterar los ruidos.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE40-B002",
+  "enunciado": "En un paciente con abdomen agudo sin diagnóstico, está contraindicado:",
+  "opciones": {
+   "a": "Dar analgesia pautada.",
+   "b": "Canalizar una vía.",
+   "c": "Administrar un laxante.",
+   "d": "Tomar constantes."
+  },
+  "correcta": "c",
+  "cita": "Abdomen agudo",
+  "explicacion": "Tampoco se ponen enemas ni calor.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B003",
+  "enunciado": "Mujer de 25 años con dolor en la fosa ilíaca derecha y retraso de la regla. Hay que solicitar:",
+  "opciones": {
+   "a": "Una gasometría.",
+   "b": "Un test del aliento.",
+   "c": "Una prueba de embarazo.",
+   "d": "Una colonoscopia."
+  },
+  "correcta": "c",
+  "cita": "Abdomen agudo",
+  "explicacion": "Debe descartarse un embarazo ectópico.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B004",
+  "enunciado": "Un vientre rígido en tabla, con dolor generalizado y paciente inmóvil, indica:",
+  "opciones": {
+   "a": "Peritonitis.",
+   "b": "Cólico biliar.",
+   "c": "Gastroenteritis.",
+   "d": "Estreñimiento."
+  },
+  "correcta": "a",
+  "cita": "Abdomen agudo",
+  "explicacion": "Es una urgencia quirúrgica.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B005",
+  "enunciado": "El dolor de la úlcera duodenal se caracteriza porque:",
+  "opciones": {
+   "a": "Empeora siempre con la comida.",
+   "b": "Aparece solo al defecar.",
+   "c": "Mejora al comer y despierta por la noche.",
+   "d": "Se alivia al tumbarse."
+  },
+  "correcta": "c",
+  "cita": "Úlcera y gastritis",
+  "explicacion": "La gástrica suele empeorar o no mejorar con la comida.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE40-B006",
+  "enunciado": "Antes de la prueba del aliento para Helicobacter pylori, los inhibidores de la bomba de protones se suspenden:",
+  "opciones": {
+   "a": "3 meses.",
+   "b": "3 días.",
+   "c": "2 semanas.",
+   "d": "1 día."
+  },
+  "correcta": "c",
+  "cita": "Úlcera y gastritis",
+  "explicacion": "Los antibióticos, 4 semanas.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B007",
+  "enunciado": "La complicación más frecuente de la úlcera péptica es:",
+  "opciones": {
+   "a": "La perforación.",
+   "b": "El cáncer.",
+   "c": "La hemorragia.",
+   "d": "La estenosis."
+  },
+  "correcta": "c",
+  "cita": "Úlcera y gastritis",
+  "explicacion": "La perforación causa un dolor brusco en puñalada.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B008",
+  "enunciado": "Las dos causas principales de úlcera péptica son:",
+  "opciones": {
+   "a": "Café y picantes.",
+   "b": "Alcohol y grasas.",
+   "c": "Estrés y ayuno.",
+   "d": "Helicobacter pylori y AINE."
+  },
+  "correcta": "d",
+  "cita": "Úlcera y gastritis",
+  "explicacion": "El tabaco dificulta la cicatrización.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B009",
+  "enunciado": "Una gastritis crónica autoinmune puede producir déficit de:",
+  "opciones": {
+   "a": "Vitamina C.",
+   "b": "Vitamina D.",
+   "c": "Vitamina B12.",
+   "d": "Yodo."
+  },
+  "correcta": "c",
+  "cita": "Úlcera y gastritis",
+  "explicacion": "Falta el factor intrínseco.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B010",
+  "enunciado": "El límite anatómico entre la hemorragia digestiva alta y la baja es:",
+  "opciones": {
+   "a": "El píloro.",
+   "b": "La válvula ileocecal.",
+   "c": "El ángulo de Treitz.",
+   "d": "El ángulo hepático del colon."
+  },
+  "correcta": "c",
+  "cita": "Hemorragia digestiva",
+  "explicacion": "Separa el duodeno del yeyuno.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE40-B011",
+  "enunciado": "Un vómito en posos de café indica:",
+  "opciones": {
+   "a": "Reflujo de bilis.",
+   "b": "Obstrucción intestinal.",
+   "c": "Sangre digerida por el ácido.",
+   "d": "Intoxicación por hierro."
+  },
+  "correcta": "c",
+  "cita": "Hemorragia digestiva",
+  "explicacion": "Es propio de la hemorragia digestiva alta.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B012",
+  "enunciado": "En una hemorragia digestiva sin cardiopatía, se transfunde en general con hemoglobina inferior a:",
+  "opciones": {
+   "a": "10 g/dl.",
+   "b": "7 g/dl.",
+   "c": "12 g/dl.",
+   "d": "9 g/dl."
+  },
+  "correcta": "b",
+  "cita": "Hemorragia digestiva",
+  "explicacion": "El umbral sube a 8 en el paciente cardiópata.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B013",
+  "enunciado": "El balón de Sengstaken-Blakemore se mantiene como máximo:",
+  "opciones": {
+   "a": "72 horas.",
+   "b": "24 horas.",
+   "c": "7 días.",
+   "d": "2 horas."
+  },
+  "correcta": "b",
+  "cita": "Hemorragia digestiva",
+  "explicacion": "Es una medida puente hasta el tratamiento definitivo.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B014",
+  "enunciado": "La causa más frecuente de obstrucción mecánica del intestino delgado es:",
+  "opciones": {
+   "a": "El cáncer de colon.",
+   "b": "La impactación fecal.",
+   "c": "Las adherencias.",
+   "d": "La hipopotasemia."
+  },
+  "correcta": "c",
+  "cita": "Obstrucción, apendicitis y cáncer colorrectal",
+  "explicacion": "Suelen deberse a cirugías previas.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE40-B015",
+  "enunciado": "Un abdomen distendido y silencioso a las 48 horas de una cirugía sugiere:",
+  "opciones": {
+   "a": "Colecistitis.",
+   "b": "Íleo paralítico.",
+   "c": "Obstrucción mecánica inicial.",
+   "d": "Apendicitis."
+  },
+  "correcta": "b",
+  "cita": "Obstrucción, apendicitis y cáncer colorrectal",
+  "explicacion": "En la mecánica los ruidos son metálicos.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B016",
+  "enunciado": "El dolor en la fosa ilíaca derecha al presionar la izquierda es el signo de:",
+  "opciones": {
+   "a": "Blumberg.",
+   "b": "Cullen.",
+   "c": "Murphy.",
+   "d": "Rovsing."
+  },
+  "correcta": "d",
+  "cita": "Obstrucción, apendicitis y cáncer colorrectal",
+  "explicacion": "Aparece en la apendicitis.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B017",
+  "enunciado": "En una apendicitis, el dolor cede de golpe y después el paciente empeora. Hay que sospechar:",
+  "opciones": {
+   "a": "Cólico renal.",
+   "b": "Curación espontánea.",
+   "c": "Error diagnóstico.",
+   "d": "Perforación."
+  },
+  "correcta": "d",
+  "cita": "Obstrucción, apendicitis y cáncer colorrectal",
+  "explicacion": "Evoluciona a peritonitis.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B018",
+  "enunciado": "El cribado poblacional del cáncer colorrectal se realiza con:",
+  "opciones": {
+   "a": "CEA cada 6 meses.",
+   "b": "Colonoscopia anual.",
+   "c": "Sangre oculta en heces cada 2 años.",
+   "d": "Ecografía abdominal cada año."
+  },
+  "correcta": "c",
+  "cita": "Obstrucción, apendicitis y cáncer colorrectal",
+  "explicacion": "Si es positiva se indica una colonoscopia.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B019",
+  "enunciado": "Dolor, fiebre e ictericia forman la tríada de:",
+  "opciones": {
+   "a": "Whipple.",
+   "b": "Charcot.",
+   "c": "Beck.",
+   "d": "Virchow."
+  },
+  "correcta": "b",
+  "cita": "Vesícula, páncreas, hígado e intestino",
+  "explicacion": "Es propia de la colangitis.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE40-B020",
+  "enunciado": "La prueba analítica más útil para diagnosticar una pancreatitis aguda es:",
+  "opciones": {
+   "a": "La bilirrubina.",
+   "b": "La lipasa.",
+   "c": "La GGT.",
+   "d": "La urea."
+  },
+  "correcta": "b",
+  "cita": "Vesícula, páncreas, hígado e intestino",
+  "explicacion": "Se eleva al menos tres veces sobre lo normal.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B021",
+  "enunciado": "En un paciente con encefalopatía hepática, la lactulosa se ajusta para lograr:",
+  "opciones": {
+   "a": "2-3 deposiciones blandas al día.",
+   "b": "Una deposición por semana.",
+   "c": "Más de 10 deposiciones al día.",
+   "d": "Heces duras."
+  },
+  "correcta": "a",
+  "cita": "Vesícula, páncreas, hígado e intestino",
+  "explicacion": "Reduce la absorción de amonio.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B022",
+  "enunciado": "Una inflamación continua limitada a colon y recto, con diarrea sanguinolenta, es:",
+  "opciones": {
+   "a": "Colon irritable.",
+   "b": "Enfermedad de Crohn.",
+   "c": "Colitis ulcerosa.",
+   "d": "Diverticulosis."
+  },
+  "correcta": "c",
+  "cita": "Vesícula, páncreas, hígado e intestino",
+  "explicacion": "El Crohn puede afectar de la boca al ano y a tramos.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B023",
+  "enunciado": "Tras extraer 7 litros de líquido ascítico, se debe reponer:",
+  "opciones": {
+   "a": "Plasma fresco.",
+   "b": "Suero glucosado.",
+   "c": "Albúmina.",
+   "d": "Hierro."
+  },
+  "correcta": "c",
+  "cita": "Vesícula, páncreas, hígado e intestino",
+  "explicacion": "Se indica cuando se extraen más de 5 litros.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B024",
+  "enunciado": "El lavado gástrico está contraindicado tras la ingesta de:",
+  "opciones": {
+   "a": "Paracetamol.",
+   "b": "Un betabloqueante.",
+   "c": "Un cáustico.",
+   "d": "Un antidepresivo."
+  },
+  "correcta": "c",
+  "cita": "Sonda nasogástrica y lavado gástrico",
+  "explicacion": "Puede causar perforación.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE40-B025",
+  "enunciado": "La posición para realizar un lavado gástrico es:",
+  "opciones": {
+   "a": "Decúbito supino con la cabeza alta.",
+   "b": "Sentado con las piernas colgando.",
+   "c": "Decúbito lateral izquierdo con la cabeza baja.",
+   "d": "Decúbito prono."
+  },
+  "correcta": "c",
+  "cita": "Sonda nasogástrica y lavado gástrico",
+  "explicacion": "Disminuye el riesgo de aspiración.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B026",
+  "enunciado": "Una sonda nasogástrica está contraindicada en un paciente con:",
+  "opciones": {
+   "a": "Fractura de la base del cráneo.",
+   "b": "Vómitos repetidos.",
+   "c": "Ventilación mecánica.",
+   "d": "Íleo paralítico."
+  },
+  "correcta": "a",
+  "cita": "Sonda nasogástrica y lavado gástrico",
+  "explicacion": "Podría introducirse en el cráneo.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B027",
+  "enunciado": "La abertura del dispositivo de ostomía debe recortarse:",
+  "opciones": {
+   "a": "2-3 mm mayor que el estoma.",
+   "b": "2 cm mayor que el estoma.",
+   "c": "Igual que el estoma.",
+   "d": "2-3 mm menor que el estoma."
+  },
+  "correcta": "a",
+  "cita": "Ostomías y enemas",
+  "explicacion": "Protege la piel sin comprimir el estoma.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE40-B028",
+  "enunciado": "La bolsa de ostomía se debe vaciar cuando está llena en:",
+  "opciones": {
+   "a": "Su totalidad.",
+   "b": "Un tercio o la mitad.",
+   "c": "Tres cuartos o más.",
+   "d": "Un décimo."
+  },
+  "correcta": "b",
+  "cita": "Ostomías y enemas",
+  "explicacion": "El peso puede despegar el dispositivo.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B029",
+  "enunciado": "Las heces de una ileostomía son:",
+  "opciones": {
+   "a": "Blancas y grasas.",
+   "b": "Líquidas e irritantes para la piel.",
+   "c": "Negras y pegajosas.",
+   "d": "Formadas y secas."
+  },
+  "correcta": "b",
+  "cita": "Ostomías y enemas",
+  "explicacion": "Por eso el estoma debe sobresalir.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE40-B030",
+  "enunciado": "La cánula del enema se introduce en el adulto:",
+  "opciones": {
+   "a": "7-10 cm.",
+   "b": "1-2 cm.",
+   "c": "25-30 cm.",
+   "d": "15-20 cm."
+  },
+  "correcta": "a",
+  "cita": "Ostomías y enemas",
+  "explicacion": "Con el paciente en posición de Sims.",
+  "temas": {
+   "sacyl-enf": 140
+  },
+  "probable": false
  }
 ]

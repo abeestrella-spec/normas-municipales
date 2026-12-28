@@ -168,5 +168,515 @@
    "sacyl-enf": 139
   },
   "probable": false
+ },
+ {
+  "id": "ENFE39-B001",
+  "enunciado": "El diagnóstico densitométrico de osteoporosis se establece con un T-score de:",
+  "opciones": {
+   "a": "Entre −1 y −2,4.",
+   "b": "−2,5 o menos.",
+   "c": "−1 o más.",
+   "d": "+2,5 o más."
+  },
+  "correcta": "b",
+  "cita": "Osteoporosis",
+  "explicacion": "Entre −1 y −2,5 se habla de osteopenia.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE39-B002",
+  "enunciado": "Una mujer va a empezar con alendronato. Se le explica que debe tomarlo:",
+  "opciones": {
+   "a": "Con la comida principal.",
+   "b": "Al acostarse.",
+   "c": "Con un vaso de leche.",
+   "d": "En ayunas y sin tumbarse 30 minutos después."
+  },
+  "correcta": "d",
+  "cita": "Osteoporosis",
+  "explicacion": "Previene la esofagitis.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B003",
+  "enunciado": "Antes de iniciar un bifosfonato es recomendable una revisión:",
+  "opciones": {
+   "a": "Pulmonar.",
+   "b": "Auditiva.",
+   "c": "Ocular.",
+   "d": "Dental."
+  },
+  "correcta": "d",
+  "cita": "Osteoporosis",
+  "explicacion": "Por el riesgo de osteonecrosis de mandíbula.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B004",
+  "enunciado": "La herramienta FRAX calcula:",
+  "opciones": {
+   "a": "La ingesta de calcio.",
+   "b": "La densidad mineral ósea.",
+   "c": "El riesgo de fractura a 10 años.",
+   "d": "El riesgo de caída a un mes."
+  },
+  "correcta": "c",
+  "cita": "Osteoporosis",
+  "explicacion": "Combina varios factores clínicos.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B005",
+  "enunciado": "La osteoporosis senil o tipo II se asocia sobre todo a la fractura de:",
+  "opciones": {
+   "a": "Cadera.",
+   "b": "Muñeca.",
+   "c": "Tobillo.",
+   "d": "Clavícula."
+  },
+  "correcta": "a",
+  "cita": "Osteoporosis",
+  "explicacion": "La tipo I se asocia a la vertebral y a la de Colles.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B006",
+  "enunciado": "Un dolor de rodilla que empeora al caminar y mejora con el reposo es de tipo:",
+  "opciones": {
+   "a": "Neuropático.",
+   "b": "Inflamatorio.",
+   "c": "Visceral.",
+   "d": "Mecánico."
+  },
+  "correcta": "d",
+  "cita": "Artrosis y artritis reumatoide",
+  "explicacion": "Es propio de la artrosis.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE39-B007",
+  "enunciado": "Los nódulos de Heberden se localizan en:",
+  "opciones": {
+   "a": "Las interfalángicas proximales.",
+   "b": "Las metacarpofalángicas.",
+   "c": "La muñeca.",
+   "d": "Las interfalángicas distales."
+  },
+  "correcta": "d",
+  "cita": "Artrosis y artritis reumatoide",
+  "explicacion": "Los de Bouchard son los proximales.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B008",
+  "enunciado": "¿Qué análisis es característico de la artritis reumatoide?",
+  "opciones": {
+   "a": "CK muy alta.",
+   "b": "Anticuerpos anti-CCP.",
+   "c": "Ácido úrico elevado.",
+   "d": "Troponina elevada."
+  },
+  "correcta": "b",
+  "cita": "Artrosis y artritis reumatoide",
+  "explicacion": "También el factor reumatoide.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B009",
+  "enunciado": "Dolor brusco, rojo y muy intenso en el dedo gordo del pie sugiere:",
+  "opciones": {
+   "a": "Esguince.",
+   "b": "Artritis reumatoide.",
+   "c": "Artrosis.",
+   "d": "Gota."
+  },
+  "correcta": "d",
+  "cita": "Artrosis y artritis reumatoide",
+  "explicacion": "Se trata con colchicina o AINE.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B010",
+  "enunciado": "En un brote inflamatorio de artritis reumatoide, el dolor se alivia mejor con:",
+  "opciones": {
+   "a": "Masaje enérgico.",
+   "b": "Ejercicio intenso.",
+   "c": "Frío local.",
+   "d": "Calor profundo."
+  },
+  "correcta": "c",
+  "cita": "Artrosis y artritis reumatoide",
+  "explicacion": "El calor se reserva para la rigidez.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B011",
+  "enunciado": "Una pierna acortada y en rotación externa tras una caída en un anciano sugiere fractura de:",
+  "opciones": {
+   "a": "Tobillo.",
+   "b": "Cadera.",
+   "c": "Tibia.",
+   "d": "Rótula."
+  },
+  "correcta": "b",
+  "cita": "Fracturas",
+  "explicacion": "Es muy frecuente en personas mayores con osteoporosis.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE39-B012",
+  "enunciado": "La deformidad en dorso de tenedor es típica de la fractura de:",
+  "opciones": {
+   "a": "Clavícula.",
+   "b": "Húmero.",
+   "c": "Colles.",
+   "d": "Escafoides."
+  },
+  "correcta": "c",
+  "cita": "Fracturas",
+  "explicacion": "El radio distal se desplaza hacia dorsal.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B013",
+  "enunciado": "Dolor en la tabaquera anatómica tras caer sobre la mano obliga a pensar en fractura de:",
+  "opciones": {
+   "a": "Escafoides.",
+   "b": "Cúbito.",
+   "c": "Falange.",
+   "d": "Radio proximal."
+  },
+  "correcta": "a",
+  "cita": "Fracturas",
+  "explicacion": "Tiene riesgo de necrosis.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B014",
+  "enunciado": "Una fractura con varios fragmentos se denomina:",
+  "opciones": {
+   "a": "Transversal.",
+   "b": "Conminuta.",
+   "c": "En tallo verde.",
+   "d": "Espiroidea."
+  },
+  "correcta": "b",
+  "cita": "Fracturas",
+  "explicacion": "La de tallo verde es propia de los niños.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B015",
+  "enunciado": "Al inmovilizar una fractura de antebrazo hay que incluir:",
+  "opciones": {
+   "a": "El hombro y el codo.",
+   "b": "Solo el foco de fractura.",
+   "c": "Solo la muñeca.",
+   "d": "La muñeca y el codo."
+  },
+  "correcta": "d",
+  "cita": "Fracturas",
+  "explicacion": "Se inmovilizan las articulaciones superior e inferior.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B016",
+  "enunciado": "Un paciente con un yeso en la pierna nota picor. Se le aconseja:",
+  "opciones": {
+   "a": "Recortar el borde.",
+   "b": "Mojar el yeso.",
+   "c": "Rascarse con una aguja de punto.",
+   "d": "No introducir objetos."
+  },
+  "correcta": "d",
+  "cita": "Fracturas",
+  "explicacion": "Puede causar heridas e infección.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B017",
+  "enunciado": "En un paciente con tracción, las pesas deben:",
+  "opciones": {
+   "a": "Colgar libremente.",
+   "b": "Retirarse por la noche.",
+   "c": "Descansar sobre la cama.",
+   "d": "Apoyarse en el suelo."
+  },
+  "correcta": "a",
+  "cita": "Fracturas",
+  "explicacion": "Mantienen la fuerza constante.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B018",
+  "enunciado": "El signo más precoz del síndrome compartimental es:",
+  "opciones": {
+   "a": "La parálisis.",
+   "b": "La ausencia de pulso.",
+   "c": "La palidez.",
+   "d": "El dolor desproporcionado."
+  },
+  "correcta": "d",
+  "cita": "Complicaciones",
+  "explicacion": "Aumenta al estirar de forma pasiva los dedos.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE39-B019",
+  "enunciado": "Ante la sospecha de síndrome compartimental en un miembro con yeso se debe:",
+  "opciones": {
+   "a": "Abrir el yeso por completo y avisar.",
+   "b": "Elevar mucho el miembro.",
+   "c": "Aplicar hielo y esperar.",
+   "d": "Poner otro vendaje encima."
+  },
+  "correcta": "a",
+  "cita": "Complicaciones",
+  "explicacion": "El miembro se mantiene a la altura del corazón.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B020",
+  "enunciado": "Un hombre atrapado varias horas presenta orina oscura, CK muy alta y potasio elevado. Es:",
+  "opciones": {
+   "a": "Osteomielitis.",
+   "b": "Embolia grasa.",
+   "c": "Rabdomiólisis.",
+   "d": "Gota."
+  },
+  "correcta": "c",
+  "cita": "Complicaciones",
+  "explicacion": "Requiere mucho aporte de líquidos.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B021",
+  "enunciado": "La retracción de los músculos del antebrazo como secuela de un síndrome compartimental se llama contractura de:",
+  "opciones": {
+   "a": "Volkmann.",
+   "b": "Bouchard.",
+   "c": "Dupuytren.",
+   "d": "Colles."
+  },
+  "correcta": "a",
+  "cita": "Complicaciones",
+  "explicacion": "Se debe a la isquemia mantenida.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B022",
+  "enunciado": "El ligamento que se lesiona con más frecuencia en el esguince de tobillo es:",
+  "opciones": {
+   "a": "El cruzado anterior.",
+   "b": "El rotuliano.",
+   "c": "El deltoideo.",
+   "d": "El peroneoastragalino anterior."
+  },
+  "correcta": "d",
+  "cita": "Esguince, luxación y amputación",
+  "explicacion": "El mecanismo habitual es la inversión.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE39-B023",
+  "enunciado": "Las reglas de Ottawa sirven para decidir:",
+  "opciones": {
+   "a": "Si se necesita una radiografía.",
+   "b": "La dosis de analgesia.",
+   "c": "El tipo de vendaje.",
+   "d": "El momento de operar."
+  },
+  "correcta": "a",
+  "cita": "Esguince, luxación y amputación",
+  "explicacion": "Evitan radiografías innecesarias.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B024",
+  "enunciado": "En la luxación anterior de hombro se debe explorar el nervio:",
+  "opciones": {
+   "a": "Axilar.",
+   "b": "Ciático.",
+   "c": "Mediano.",
+   "d": "Cubital."
+  },
+  "correcta": "a",
+  "cita": "Esguince, luxación y amputación",
+  "explicacion": "También se llama circunflejo.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B025",
+  "enunciado": "Un paciente amputado siente dolor en el pie que ya no tiene. Es:",
+  "opciones": {
+   "a": "Una infección del muñón.",
+   "b": "Una simulación.",
+   "c": "Dolor fantasma.",
+   "d": "Sensación normal sin tratamiento."
+  },
+  "correcta": "c",
+  "cita": "Esguince, luxación y amputación",
+  "explicacion": "Se trata con gabapentina o terapia de espejo, entre otras medidas.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B026",
+  "enunciado": "El tumor óseo más frecuente en el adulto es:",
+  "opciones": {
+   "a": "El condrosarcoma.",
+   "b": "El osteosarcoma.",
+   "c": "La metástasis.",
+   "d": "El sarcoma de Ewing."
+  },
+  "correcta": "c",
+  "cita": "Tumores óseos",
+  "explicacion": "Suele proceder de mama, próstata, pulmón, riñón o tiroides.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE39-B027",
+  "enunciado": "Un tumor maligno en la metáfisis de la rodilla de un chico de 15 años será con mayor probabilidad:",
+  "opciones": {
+   "a": "Un condrosarcoma.",
+   "b": "Un osteosarcoma.",
+   "c": "Una metástasis.",
+   "d": "Un mieloma."
+  },
+  "correcta": "b",
+  "cita": "Tumores óseos",
+  "explicacion": "Aparece entre los 10 y los 20 años.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B028",
+  "enunciado": "El vendaje indicado en una articulación, como el tobillo, es en:",
+  "opciones": {
+   "a": "Ocho.",
+   "b": "Recurrente.",
+   "c": "Espiral abierta.",
+   "d": "Circular simple."
+  },
+  "correcta": "a",
+  "cita": "Vendajes",
+  "explicacion": "Permite adaptarse al movimiento.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE39-B029",
+  "enunciado": "El vendaje que une un dedo lesionado al de al lado se denomina:",
+  "opciones": {
+   "a": "Capelina.",
+   "b": "Velpeau.",
+   "c": "Robert-Jones.",
+   "d": "Sindactilia."
+  },
+  "correcta": "d",
+  "cita": "Vendajes",
+  "explicacion": "Sirve para lesiones leves de los dedos.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE39-B030",
+  "enunciado": "El vendaje circular se utiliza para:",
+  "opciones": {
+   "a": "Cubrir un muñón.",
+   "b": "Comprimir la rodilla.",
+   "c": "Iniciar y terminar un vendaje.",
+   "d": "Inmovilizar el hombro."
+  },
+  "correcta": "c",
+  "cita": "Vendajes",
+  "explicacion": "Fija el resto de las vueltas.",
+  "temas": {
+   "sacyl-enf": 139
+  },
+  "probable": false
  }
 ]

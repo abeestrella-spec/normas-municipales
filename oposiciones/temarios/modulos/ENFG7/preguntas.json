@@ -168,5 +168,107 @@
    "sacyl-enf": 7
   },
   "probable": false
+ },
+ {
+  "id": "ENFG7-B001",
+  "enunciado": "El sistema que clasifica la calidad de la evidencia y la fuerza de las recomendaciones es:",
+  "opciones": {
+   "a": "GRADE.",
+   "b": "PICO.",
+   "c": "AGREE II.",
+   "d": "SBAR."
+  },
+  "correcta": "a",
+  "cita": "Programas de salud, guías, procesos y protocolos",
+  "explicacion": "AGREE II valora la calidad de la guía.",
+  "temas": {
+   "sacyl-enf": 7
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG7-B002",
+  "enunciado": "La biblioteca de guías de práctica clínica del Sistema Nacional de Salud es:",
+  "opciones": {
+   "a": "Cochrane.",
+   "b": "MEDLINE.",
+   "c": "GuíaSalud.",
+   "d": "Localiza Salud."
+  },
+  "correcta": "c",
+  "cita": "Programas de salud, guías, procesos y protocolos",
+  "explicacion": "Reúne guías elaboradas en España.",
+  "temas": {
+   "sacyl-enf": 7
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG7-B003",
+  "enunciado": "Una mujer de 48 años con prueba de VPH negativa debe repetirla, en Castilla y León, a los:",
+  "opciones": {
+   "a": "2 años.",
+   "b": "1 año.",
+   "c": "3 años.",
+   "d": "5 años."
+  },
+  "correcta": "d",
+  "cita": "Los cribados de Castilla y León en 2026",
+  "explicacion": "La citología cada 3 años corresponde a las de 25 a 29.",
+  "temas": {
+   "sacyl-enf": 7
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG7-B004",
+  "enunciado": "Una prueba de VPH positiva para el genotipo 16 obliga a:",
+  "opciones": {
+   "a": "Administrar antibiótico.",
+   "b": "Repetirla en 5 años.",
+   "c": "Hacer una mamografía.",
+   "d": "Realizar una colposcopia."
+  },
+  "correcta": "d",
+  "cita": "Los cribados de Castilla y León en 2026",
+  "explicacion": "Con otros genotipos de alto riesgo se hace antes una citología.",
+  "temas": {
+   "sacyl-enf": 7
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG7-B005",
+  "enunciado": "El Código Sepsis de Castilla y León se conoce como:",
+  "opciones": {
+   "a": "PLANCAL.",
+   "b": "SISNOT.",
+   "c": "SIVIRA.",
+   "d": "SEPCYL."
+  },
+  "correcta": "d",
+  "cita": "Los códigos de atención urgente",
+  "explicacion": "Busca un tratamiento precoz de la sepsis.",
+  "temas": {
+   "sacyl-enf": 7
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG7-B006",
+  "enunciado": "El virus con mayor riesgo de contagio tras un pinchazo en una persona no protegida es el de:",
+  "opciones": {
+   "a": "La hepatitis B.",
+   "b": "La hepatitis C.",
+   "c": "El VIH.",
+   "d": "La hepatitis A."
+  },
+  "correcta": "a",
+  "cita": "Prevención de riesgos en el trabajo sanitario",
+  "explicacion": "Puede llegar al 30 %.",
+  "temas": {
+   "sacyl-enf": 7
+  },
+  "probable": true
  }
 ]

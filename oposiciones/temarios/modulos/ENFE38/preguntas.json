@@ -168,5 +168,430 @@
    "sacyl-enf": 138
   },
   "probable": false
+ },
+ {
+  "id": "ENFE38-B001",
+  "enunciado": "Una persona sin síntomas tiene glucemias en ayunas de 131 y 134 mg/dl en dos días distintos. El diagnóstico es:",
+  "opciones": {
+   "a": "Prediabetes.",
+   "b": "Intolerancia a la glucosa.",
+   "c": "Diabetes.",
+   "d": "Normalidad."
+  },
+  "correcta": "c",
+  "cita": "Diabetes: tipos y diagnóstico",
+  "explicacion": "El criterio es de 126 mg/dl o más, confirmado.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE38-B002",
+  "enunciado": "Una HbA1c del 6,1 % corresponde a:",
+  "opciones": {
+   "a": "Normalidad.",
+   "b": "Prediabetes.",
+   "c": "Hipoglucemia crónica.",
+   "d": "Diabetes."
+  },
+  "correcta": "b",
+  "cita": "Diabetes: tipos y diagnóstico",
+  "explicacion": "El intervalo de la ADA es de 5,7 a 6,4 %.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B003",
+  "enunciado": "La diabetes tipo 1 se caracteriza por:",
+  "opciones": {
+   "a": "Destrucción autoinmune de las células beta.",
+   "b": "Inicio lento sin síntomas.",
+   "c": "Tratamiento inicial solo con dieta.",
+   "d": "Resistencia a la insulina en adultos obesos."
+  },
+  "correcta": "a",
+  "cita": "Diabetes: tipos y diagnóstico",
+  "explicacion": "Precisa insulina desde el diagnóstico.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B004",
+  "enunciado": "¿Qué fármaco puede producir hipoglucemia por sí solo?",
+  "opciones": {
+   "a": "Empagliflozina.",
+   "b": "Glibenclamida.",
+   "c": "Semaglutida.",
+   "d": "Metformina."
+  },
+  "correcta": "b",
+  "cita": "Tratamiento y autocontrol",
+  "explicacion": "Es una sulfonilurea.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE38-B005",
+  "enunciado": "La metformina está contraindicada con un filtrado glomerular inferior a:",
+  "opciones": {
+   "a": "90 ml/min.",
+   "b": "45 ml/min.",
+   "c": "30 ml/min.",
+   "d": "60 ml/min."
+  },
+  "correcta": "c",
+  "cita": "Tratamiento y autocontrol",
+  "explicacion": "Aumenta el riesgo de acidosis láctica.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B006",
+  "enunciado": "Al mezclar insulina rápida y NPH en la misma jeringa, se carga primero:",
+  "opciones": {
+   "a": "Es indiferente.",
+   "b": "La de mayor dosis.",
+   "c": "La turbia.",
+   "d": "La transparente."
+  },
+  "correcta": "d",
+  "cita": "Tratamiento y autocontrol",
+  "explicacion": "Evita contaminar el vial de la rápida.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B007",
+  "enunciado": "La absorción de la insulina es más rápida en:",
+  "opciones": {
+   "a": "El glúteo.",
+   "b": "La pantorrilla.",
+   "c": "El abdomen.",
+   "d": "El muslo."
+  },
+  "correcta": "c",
+  "cita": "Tratamiento y autocontrol",
+  "explicacion": "En el muslo y el glúteo es más lenta.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B008",
+  "enunciado": "Una ración de hidratos de carbono equivale a:",
+  "opciones": {
+   "a": "1 g.",
+   "b": "50 g.",
+   "c": "25 g.",
+   "d": "10 g."
+  },
+  "correcta": "d",
+  "cita": "Tratamiento y autocontrol",
+  "explicacion": "Es la unidad usada en las dietas por raciones.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B009",
+  "enunciado": "Un paciente con diabetes tipo 1 tiene glucemia de 290 y cetonas positivas. Respecto al ejercicio, debe:",
+  "opciones": {
+   "a": "Aplazarlo.",
+   "b": "Hacerlo sin cambios.",
+   "c": "Hacerlo más intenso.",
+   "d": "Hacerlo tras comer hidratos."
+  },
+  "correcta": "a",
+  "cita": "Tratamiento y autocontrol",
+  "explicacion": "Puede empeorar la cetosis.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B010",
+  "enunciado": "Un paciente con diabetes tipo 1 tiene gastroenteritis y apenas come. Se le indica:",
+  "opciones": {
+   "a": "Doblar la insulina rápida.",
+   "b": "No beber líquidos.",
+   "c": "Suspender la insulina hasta que coma.",
+   "d": "No suspender la insulina y medir más la glucemia."
+  },
+  "correcta": "d",
+  "cita": "Tratamiento y autocontrol",
+  "explicacion": "También hay que controlar las cetonas.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B011",
+  "enunciado": "El objetivo general de HbA1c en un adulto con diabetes es:",
+  "opciones": {
+   "a": "Menor del 10 %.",
+   "b": "Entre el 8 y el 9 %.",
+   "c": "Menor del 7 %.",
+   "d": "Menor del 5 %."
+  },
+  "correcta": "c",
+  "cita": "Tratamiento y autocontrol",
+  "explicacion": "En personas frágiles se acepta un valor más alto.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B012",
+  "enunciado": "Se considera hipoglucemia clínicamente importante la inferior a:",
+  "opciones": {
+   "a": "90 mg/dl.",
+   "b": "54 mg/dl.",
+   "c": "80 mg/dl.",
+   "d": "100 mg/dl."
+  },
+  "correcta": "b",
+  "cita": "Hipoglucemia",
+  "explicacion": "El valor de alerta es de menos de 70 mg/dl.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE38-B013",
+  "enunciado": "¿Cuál es un síntoma neuroglucopénico?",
+  "opciones": {
+   "a": "La sudoración.",
+   "b": "Las palpitaciones.",
+   "c": "La confusión.",
+   "d": "El temblor."
+  },
+  "correcta": "c",
+  "cita": "Hipoglucemia",
+  "explicacion": "Los otros tres son síntomas vegetativos.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B014",
+  "enunciado": "Un paciente en tratamiento con acarbosa tiene una hipoglucemia leve. Debe tomar:",
+  "opciones": {
+   "a": "Azúcar de mesa.",
+   "b": "Pan.",
+   "c": "Glucosa pura.",
+   "d": "Leche."
+  },
+  "correcta": "c",
+  "cita": "Hipoglucemia",
+  "explicacion": "La acarbosa retrasa la digestión de otros azúcares.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B015",
+  "enunciado": "En la cetoacidosis diabética, el primer paso del tratamiento es:",
+  "opciones": {
+   "a": "Administrar glucagón.",
+   "b": "Reponer líquidos con suero fisiológico.",
+   "c": "Dar bicarbonato a todos los pacientes.",
+   "d": "Administrar insulina subcutánea lenta."
+  },
+  "correcta": "b",
+  "cita": "Urgencias por hiperglucemia",
+  "explicacion": "Después se valoran el potasio y la insulina intravenosa.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE38-B016",
+  "enunciado": "La respiración profunda y rápida de la cetoacidosis se denomina:",
+  "opciones": {
+   "a": "Kussmaul.",
+   "b": "Apnéustica.",
+   "c": "Biot.",
+   "d": "Cheyne-Stokes."
+  },
+  "correcta": "a",
+  "cita": "Urgencias por hiperglucemia",
+  "explicacion": "Es una compensación de la acidosis metabólica.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B017",
+  "enunciado": "Durante el tratamiento de una cetoacidosis, la glucemia baja a 240 mg/dl. Se debe:",
+  "opciones": {
+   "a": "Suspender la insulina.",
+   "b": "Añadir suero glucosado y mantener la insulina.",
+   "c": "Suspender todos los sueros.",
+   "d": "Aumentar la insulina al doble."
+  },
+  "correcta": "b",
+  "cita": "Urgencias por hiperglucemia",
+  "explicacion": "Evita la hipoglucemia mientras se corrige la cetosis.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B018",
+  "enunciado": "El monofilamento de Semmes-Weinstein se utiliza para explorar:",
+  "opciones": {
+   "a": "La sensibilidad protectora del pie.",
+   "b": "La fuerza muscular.",
+   "c": "La temperatura de la piel.",
+   "d": "La circulación arterial."
+  },
+  "correcta": "a",
+  "cita": "Complicaciones crónicas y pie",
+  "explicacion": "Ejerce una presión de 10 g.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE38-B019",
+  "enunciado": "Una úlcera en la planta, en zona de presión, indolora y con pulsos presentes es de tipo:",
+  "opciones": {
+   "a": "Isquémico.",
+   "b": "Neuropático.",
+   "c": "Venoso.",
+   "d": "Infeccioso primario."
+  },
+  "correcta": "b",
+  "cita": "Complicaciones crónicas y pie",
+  "explicacion": "Su tratamiento básico es la descarga.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B020",
+  "enunciado": "Pie rojo, caliente, deformado y sin herida en un paciente con diabetes y neuropatía sugiere:",
+  "opciones": {
+   "a": "Gota.",
+   "b": "Trombosis arterial.",
+   "c": "Neuroartropatía de Charcot.",
+   "d": "Isquemia aguda."
+  },
+  "correcta": "c",
+  "cita": "Complicaciones crónicas y pie",
+  "explicacion": "Requiere descarga urgente.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B021",
+  "enunciado": "¿Cuál es una complicación macrovascular de la diabetes?",
+  "opciones": {
+   "a": "El ictus.",
+   "b": "La neuropatía.",
+   "c": "La nefropatía.",
+   "d": "La retinopatía."
+  },
+  "correcta": "a",
+  "cita": "Complicaciones crónicas y pie",
+  "explicacion": "Las otras tres se incluyen en las microvasculares.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B022",
+  "enunciado": "Una TSH baja con T4 alta indica:",
+  "opciones": {
+   "a": "Enfermedad de Addison.",
+   "b": "Hipertiroidismo.",
+   "c": "Hipotiroidismo.",
+   "d": "Bocio eutiroideo."
+  },
+  "correcta": "b",
+  "cita": "Tiroides y otras glándulas",
+  "explicacion": "La causa más frecuente es la enfermedad de Graves-Basedow.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE38-B023",
+  "enunciado": "La levotiroxina se toma:",
+  "opciones": {
+   "a": "Junto con el hierro.",
+   "b": "En ayunas, 30-60 minutos antes del desayuno.",
+   "c": "Con el desayuno y leche.",
+   "d": "Después de cenar."
+  },
+  "correcta": "b",
+  "cita": "Tiroides y otras glándulas",
+  "explicacion": "Los alimentos y otros fármacos reducen su absorción.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B024",
+  "enunciado": "Hipotensión, piel oscura, sodio bajo y potasio alto son propios de:",
+  "opciones": {
+   "a": "Feocromocitoma.",
+   "b": "Síndrome de Cushing.",
+   "c": "Enfermedad de Addison.",
+   "d": "Hipertiroidismo."
+  },
+  "correcta": "c",
+  "cita": "Tiroides y otras glándulas",
+  "explicacion": "Se debe a la falta de cortisol y aldosterona.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE38-B025",
+  "enunciado": "La diabetes insípida central se trata con:",
+  "opciones": {
+   "a": "Hidrocortisona.",
+   "b": "Metformina.",
+   "c": "Desmopresina.",
+   "d": "Insulina."
+  },
+  "correcta": "c",
+  "cita": "Tiroides y otras glándulas",
+  "explicacion": "Falta la hormona antidiurética.",
+  "temas": {
+   "sacyl-enf": 138
+  },
+  "probable": false
  }
 ]

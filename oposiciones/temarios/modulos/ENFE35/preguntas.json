@@ -168,5 +168,464 @@
    "sacyl-enf": 135
   },
   "probable": false
+ },
+ {
+  "id": "ENFE35-B001",
+  "enunciado": "Gasometría con pH 7,25, PaCO₂ 38 mmHg y HCO₃ 15 mEq/l. El trastorno es:",
+  "opciones": {
+   "a": "Alcalosis respiratoria.",
+   "b": "Alcalosis metabólica.",
+   "c": "Acidosis metabólica.",
+   "d": "Acidosis respiratoria."
+  },
+  "correcta": "c",
+  "cita": "Valoración y gasometría",
+  "explicacion": "El dato alterado es el bicarbonato.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE35-B002",
+  "enunciado": "Un paciente con vómitos prolongados tiene pH 7,52 y HCO₃ 35 mEq/l. Presenta:",
+  "opciones": {
+   "a": "Alcalosis respiratoria.",
+   "b": "Acidosis metabólica.",
+   "c": "Alcalosis metabólica.",
+   "d": "Acidosis mixta."
+  },
+  "correcta": "c",
+  "cita": "Valoración y gasometría",
+  "explicacion": "Pierde ácido con el contenido gástrico.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B003",
+  "enunciado": "Antes de puncionar la arteria radial se realiza:",
+  "opciones": {
+   "a": "La prueba de Homans.",
+   "b": "La prueba de Schirmer.",
+   "c": "El test de Allen.",
+   "d": "La maniobra de Valsalva."
+  },
+  "correcta": "c",
+  "cita": "Valoración y gasometría",
+  "explicacion": "Comprueba la circulación colateral de la mano.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B004",
+  "enunciado": "Tras una gasometría arterial radial, la zona se comprime al menos:",
+  "opciones": {
+   "a": "5 minutos.",
+   "b": "30 minutos.",
+   "c": "30 segundos.",
+   "d": "1 minuto."
+  },
+  "correcta": "a",
+  "cita": "Valoración y gasometría",
+  "explicacion": "Más tiempo si está anticoagulado.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B005",
+  "enunciado": "¿Qué volumen pulmonar no se puede medir con una espirometría?",
+  "opciones": {
+   "a": "El corriente.",
+   "b": "El de reserva inspiratoria.",
+   "c": "El de reserva espiratoria.",
+   "d": "El residual."
+  },
+  "correcta": "d",
+  "cita": "Valoración y gasometría",
+  "explicacion": "Es el aire que queda tras una espiración máxima.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B006",
+  "enunciado": "Una sangre roja y espumosa, expulsada con tos, es propia de:",
+  "opciones": {
+   "a": "Epistaxis.",
+   "b": "Hemoptisis.",
+   "c": "Hematemesis.",
+   "d": "Melena."
+  },
+  "correcta": "b",
+  "cita": "Valoración y gasometría",
+  "explicacion": "La hematemesis es oscura y sale con el vómito.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B007",
+  "enunciado": "Se define insuficiencia respiratoria como una PaO₂ inferior a:",
+  "opciones": {
+   "a": "70 mmHg.",
+   "b": "60 mmHg.",
+   "c": "80 mmHg.",
+   "d": "95 mmHg."
+  },
+  "correcta": "b",
+  "cita": "Insuficiencia respiratoria y oxigenoterapia",
+  "explicacion": "Es de tipo II si además la PaCO₂ supera 45.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE35-B008",
+  "enunciado": "El dispositivo que administra una FiO₂ exacta es:",
+  "opciones": {
+   "a": "La mascarilla simple.",
+   "b": "La mascarilla Venturi.",
+   "c": "Las gafas nasales.",
+   "d": "La mascarilla con reservorio."
+  },
+  "correcta": "b",
+  "cita": "Insuficiencia respiratoria y oxigenoterapia",
+  "explicacion": "Es la de elección si hay riesgo de retener CO₂.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B009",
+  "enunciado": "El objetivo de saturación en un paciente con EPOC retenedor es de:",
+  "opciones": {
+   "a": "80-85 %.",
+   "b": "94-98 %.",
+   "c": "88-92 %.",
+   "d": "99-100 %."
+  },
+  "correcta": "c",
+  "cita": "Insuficiencia respiratoria y oxigenoterapia",
+  "explicacion": "El exceso de oxígeno puede aumentar el CO₂.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B010",
+  "enunciado": "La oxigenoterapia domiciliaria en la EPOC debe mantenerse al día al menos:",
+  "opciones": {
+   "a": "10 horas.",
+   "b": "2 horas.",
+   "c": "15-16 horas.",
+   "d": "6 horas."
+  },
+  "correcta": "c",
+  "cita": "Insuficiencia respiratoria y oxigenoterapia",
+  "explicacion": "Mejora la supervivencia en la insuficiencia crónica.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B011",
+  "enunciado": "Un paciente con oxígeno en casa debe evitar:",
+  "opciones": {
+   "a": "Salir a caminar.",
+   "b": "Dormir con las gafas nasales.",
+   "c": "Beber agua.",
+   "d": "Fumar y usar grasas en la cara."
+  },
+  "correcta": "d",
+  "cita": "Insuficiencia respiratoria y oxigenoterapia",
+  "explicacion": "Existe riesgo de incendio.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B012",
+  "enunciado": "La ventilación no invasiva está contraindicada en:",
+  "opciones": {
+   "a": "El edema agudo de pulmón.",
+   "b": "El paciente consciente y colaborador.",
+   "c": "La EPOC con acidosis respiratoria.",
+   "d": "El paciente en coma sin protección de la vía aérea."
+  },
+  "correcta": "d",
+  "cita": "Insuficiencia respiratoria y oxigenoterapia",
+  "explicacion": "Hay riesgo de aspiración.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B013",
+  "enunciado": "Un paciente con EPOC tiene un FEV1 del 42 %. Según GOLD, su gravedad es:",
+  "opciones": {
+   "a": "3.",
+   "b": "1.",
+   "c": "2.",
+   "d": "4."
+  },
+  "correcta": "a",
+  "cita": "EPOC",
+  "explicacion": "El grado 3 va del 30 al 49 %.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE35-B014",
+  "enunciado": "El diagnóstico de EPOC se confirma con una relación FEV1/FVC tras broncodilatador inferior a:",
+  "opciones": {
+   "a": "0,80.",
+   "b": "0,70.",
+   "c": "0,50.",
+   "d": "0,90."
+  },
+  "correcta": "b",
+  "cita": "EPOC",
+  "explicacion": "Se mide con espirometría.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B015",
+  "enunciado": "La medida que más modifica la evolución de la EPOC es:",
+  "opciones": {
+   "a": "Dejar de fumar.",
+   "b": "Tomar mucolíticos.",
+   "c": "Reposo en cama.",
+   "d": "Tomar antibióticos cada mes."
+  },
+  "correcta": "a",
+  "cita": "EPOC",
+  "explicacion": "Frena la pérdida de función pulmonar.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B016",
+  "enunciado": "En una crisis de asma, un signo de riesgo vital es:",
+  "opciones": {
+   "a": "La frecuencia de 22 por minuto.",
+   "b": "La presencia de sibilancias.",
+   "c": "La tos seca.",
+   "d": "El silencio auscultatorio."
+  },
+  "correcta": "d",
+  "cita": "Asma",
+  "explicacion": "Indica que apenas entra aire.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE35-B017",
+  "enunciado": "El tratamiento de base del asma es:",
+  "opciones": {
+   "a": "La codeína.",
+   "b": "El antibiótico.",
+   "c": "El salbutamol a demanda aislado.",
+   "d": "El corticoide inhalado."
+  },
+  "correcta": "d",
+  "cita": "Asma",
+  "explicacion": "Controla la inflamación.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B018",
+  "enunciado": "La tríada de Virchow está formada por:",
+  "opciones": {
+   "a": "Hipotensión, yugulares llenas y tonos apagados.",
+   "b": "Estasis, lesión vascular e hipercoagulabilidad.",
+   "c": "Hipertensión, bradicardia y respiración irregular.",
+   "d": "Fiebre, dolor e ictericia."
+  },
+  "correcta": "b",
+  "cita": "Tromboembolismo pulmonar",
+  "explicacion": "Explica la formación de trombos.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE35-B019",
+  "enunciado": "Un dímero D normal en un paciente con baja sospecha de tromboembolismo sirve para:",
+  "opciones": {
+   "a": "Medir su gravedad.",
+   "b": "Iniciar la fibrinólisis.",
+   "c": "Descartarlo.",
+   "d": "Confirmarlo."
+  },
+  "correcta": "c",
+  "cita": "Tromboembolismo pulmonar",
+  "explicacion": "Un valor elevado no lo confirma.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B020",
+  "enunciado": "En el sello de agua de un drenaje torácico hay burbujeo continuo. Indica:",
+  "opciones": {
+   "a": "La obstrucción del tubo.",
+   "b": "Una fuga de aire.",
+   "c": "Un funcionamiento normal.",
+   "d": "La reexpansión completa."
+  },
+  "correcta": "b",
+  "cita": "Drenaje torácico",
+  "explicacion": "El burbujeo intermitente aparece en el neumotórax.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE35-B021",
+  "enunciado": "Un paciente con drenaje torácico va a levantarse. La unidad debe ir:",
+  "opciones": {
+   "a": "Sobre la cama.",
+   "b": "Con el tubo pinzado.",
+   "c": "Por debajo del nivel del tórax.",
+   "d": "A la altura del hombro."
+  },
+  "correcta": "c",
+  "cita": "Drenaje torácico",
+  "explicacion": "Evita el reflujo a la pleura.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B022",
+  "enunciado": "La cámara del sello de agua se llena hasta:",
+  "opciones": {
+   "a": "20 cm.",
+   "b": "50 cm.",
+   "c": "10 cm.",
+   "d": "2 cm."
+  },
+  "correcta": "d",
+  "cita": "Drenaje torácico",
+  "explicacion": "La aspiración suele fijarse en −20 cm de agua.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B023",
+  "enunciado": "La evacuación rápida de un derrame pleural grande puede producir:",
+  "opciones": {
+   "a": "Edema pulmonar de reexpansión.",
+   "b": "Embolia grasa.",
+   "c": "Hemoptisis masiva.",
+   "d": "Alcalosis metabólica."
+  },
+  "correcta": "a",
+  "cita": "Drenaje torácico",
+  "explicacion": "Se recomienda no pasar de 1-1,5 litros.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B024",
+  "enunciado": "La presión del neumotaponamiento debe mantenerse entre:",
+  "opciones": {
+   "a": "20 y 30 cm H₂O.",
+   "b": "5 y 10 cm H₂O.",
+   "c": "60 y 80 cm H₂O.",
+   "d": "40 y 50 cm H₂O."
+  },
+  "correcta": "a",
+  "cita": "Broncoscopia, aerosoles y vía aérea artificial",
+  "explicacion": "Una presión mayor lesiona la tráquea.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE35-B025",
+  "enunciado": "El método más fiable para confirmar de inmediato la intubación traqueal es:",
+  "opciones": {
+   "a": "La palpación del cuello.",
+   "b": "La radiografía de tórax.",
+   "c": "La capnografía.",
+   "d": "La saturación de oxígeno."
+  },
+  "correcta": "c",
+  "cita": "Broncoscopia, aerosoles y vía aérea artificial",
+  "explicacion": "La radiografía informa de la profundidad.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B026",
+  "enunciado": "Un paciente con traqueostomía reciente se decanula de forma accidental. ¿Qué debe haber junto a la cama?",
+  "opciones": {
+   "a": "Un collarín cervical.",
+   "b": "Un equipo de sutura.",
+   "c": "Una cánula de repuesto y una pinza trivalva.",
+   "d": "Una sonda vesical."
+  },
+  "correcta": "c",
+  "cita": "Broncoscopia, aerosoles y vía aérea artificial",
+  "explicacion": "Permiten mantener abierto el estoma.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE35-B027",
+  "enunciado": "La duración máxima de cada aspiración traqueal es de:",
+  "opciones": {
+   "a": "5 minutos.",
+   "b": "30 segundos.",
+   "c": "60 segundos.",
+   "d": "15 segundos."
+  },
+  "correcta": "d",
+  "cita": "Broncoscopia, aerosoles y vía aérea artificial",
+  "explicacion": "Se aspira solo al retirar la sonda.",
+  "temas": {
+   "sacyl-enf": 135
+  },
+  "probable": false
  }
 ]

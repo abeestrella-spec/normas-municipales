@@ -168,5 +168,413 @@
    "sacyl-enf": 130
   },
   "probable": false
+ },
+ {
+  "id": "ENFE30-B001",
+  "enunciado": "La sustancia que da forma, sabor o estabilidad a un medicamento es:",
+  "opciones": {
+   "a": "El principio activo.",
+   "b": "El metabolito.",
+   "c": "El excipiente.",
+   "d": "El antagonista."
+  },
+  "correcta": "c",
+  "cita": "Conceptos y clasificación",
+  "explicacion": "No tiene efecto terapéutico propio.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE30-B002",
+  "enunciado": "En la clasificación ATC, la letra C corresponde a fármacos:",
+  "opciones": {
+   "a": "Cardiovasculares.",
+   "b": "Digestivos.",
+   "c": "Antiinfecciosos.",
+   "d": "Del sistema nervioso."
+  },
+  "correcta": "a",
+  "cita": "Conceptos y clasificación",
+  "explicacion": "J son antiinfecciosos, N sistema nervioso y A digestivo.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B003",
+  "enunciado": "Un medicamento con un triángulo negro invertido en el envase está sujeto a:",
+  "opciones": {
+   "a": "Receta de estupefacientes.",
+   "b": "Conservación en nevera.",
+   "c": "Caducidad inferior a 5 años.",
+   "d": "Seguimiento adicional."
+  },
+  "correcta": "d",
+  "cita": "Conceptos y clasificación",
+  "explicacion": "Es prioritario notificar sus reacciones adversas.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B004",
+  "enunciado": "Un círculo negro completo en el envase identifica:",
+  "opciones": {
+   "a": "Un estupefaciente.",
+   "b": "Un medicamento termolábil.",
+   "c": "Un genérico.",
+   "d": "Un psicótropo."
+  },
+  "correcta": "a",
+  "cita": "Conceptos y clasificación",
+  "explicacion": "El psicótropo lleva el círculo medio relleno.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B005",
+  "enunciado": "¿Qué vía de administración tiene una biodisponibilidad del 100 %?",
+  "opciones": {
+   "a": "Intravenosa.",
+   "b": "Oral.",
+   "c": "Intramuscular.",
+   "d": "Rectal."
+  },
+  "correcta": "a",
+  "cita": "Farmacocinética: qué hace el cuerpo con el fármaco",
+  "explicacion": "El fármaco llega directamente a la sangre.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE30-B006",
+  "enunciado": "La muestra para determinar el nivel valle de vancomicina se extrae:",
+  "opciones": {
+   "a": "Una hora después de la dosis.",
+   "b": "Al terminar la infusión.",
+   "c": "A mitad de la infusión.",
+   "d": "Justo antes de la dosis siguiente."
+  },
+  "correcta": "d",
+  "cita": "Farmacocinética: qué hace el cuerpo con el fármaco",
+  "explicacion": "El nivel pico se mide después de la administración.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B007",
+  "enunciado": "¿Cuál de los siguientes fármacos tiene un margen terapéutico estrecho?",
+  "opciones": {
+   "a": "Omeprazol.",
+   "b": "Amoxicilina.",
+   "c": "Paracetamol.",
+   "d": "Digoxina."
+  },
+  "correcta": "d",
+  "cita": "Farmacocinética: qué hace el cuerpo con el fármaco",
+  "explicacion": "Exige controlar niveles en sangre.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B008",
+  "enunciado": "La dosis de carga se utiliza para:",
+  "opciones": {
+   "a": "Evitar el estado estacionario.",
+   "b": "Reducir la excreción.",
+   "c": "Alcanzar antes el efecto terapéutico.",
+   "d": "Disminuir la semivida."
+  },
+  "correcta": "c",
+  "cita": "Farmacocinética: qué hace el cuerpo con el fármaco",
+  "explicacion": "Es más alta que la de mantenimiento.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B009",
+  "enunciado": "Un fármaco que se une a un receptor y lo bloquea sin activarlo es:",
+  "opciones": {
+   "a": "Un antagonista.",
+   "b": "Un inductor.",
+   "c": "Un agonista.",
+   "d": "Un profármaco."
+  },
+  "correcta": "a",
+  "cita": "Farmacodinamia: qué hace el fármaco en el cuerpo",
+  "explicacion": "La naloxona es un ejemplo.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE30-B010",
+  "enunciado": "La pérdida muy rápida del efecto de un fármaco con dosis repetidas se llama:",
+  "opciones": {
+   "a": "Potenciación.",
+   "b": "Taquifilaxia.",
+   "c": "Idiosincrasia.",
+   "d": "Sinergia."
+  },
+  "correcta": "b",
+  "cita": "Farmacodinamia: qué hace el fármaco en el cuerpo",
+  "explicacion": "La tolerancia aparece de forma más lenta.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B011",
+  "enunciado": "El zumo de pomelo puede aumentar el efecto de algunos fármacos porque:",
+  "opciones": {
+   "a": "Acelera su excreción.",
+   "b": "Impide su absorción.",
+   "c": "Inhibe su metabolismo.",
+   "d": "Induce el citocromo P450."
+  },
+  "correcta": "c",
+  "cita": "Farmacodinamia: qué hace el fármaco en el cuerpo",
+  "explicacion": "Los inductores, como la rifampicina, reducen el efecto.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B012",
+  "enunciado": "Una reacción alérgica a la penicilina se clasifica, según Rawlins y Thompson, como tipo:",
+  "opciones": {
+   "a": "B.",
+   "b": "C.",
+   "c": "A.",
+   "d": "E."
+  },
+  "correcta": "a",
+  "cita": "Efectos no deseados",
+  "explicacion": "No es predecible ni depende de la dosis.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE30-B013",
+  "enunciado": "Un paciente toma aminoglucósidos. Los órganos que se deben vigilar son:",
+  "opciones": {
+   "a": "El páncreas y el tiroides.",
+   "b": "El corazón y el ojo.",
+   "c": "El riñón y el oído.",
+   "d": "El hígado y la piel."
+  },
+  "correcta": "c",
+  "cita": "Efectos no deseados",
+  "explicacion": "Son nefrotóxicos y ototóxicos.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B014",
+  "enunciado": "¿Qué alteración favorece la intoxicación digitálica?",
+  "opciones": {
+   "a": "La hiperpotasemia.",
+   "b": "La hiponatremia.",
+   "c": "La hipopotasemia.",
+   "d": "La hiperglucemia."
+  },
+  "correcta": "c",
+  "cita": "Efectos no deseados",
+  "explicacion": "Es frecuente si toma además diuréticos de asa.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B015",
+  "enunciado": "Las sospechas de reacciones adversas a medicamentos se notifican:",
+  "opciones": {
+   "a": "Al juzgado de guardia.",
+   "b": "Al laboratorio en exclusiva.",
+   "c": "Al colegio profesional.",
+   "d": "Al Centro Autonómico de Farmacovigilancia."
+  },
+  "correcta": "d",
+  "cita": "Farmacovigilancia",
+  "explicacion": "Con la tarjeta amarilla o en notificaRAM.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE30-B016",
+  "enunciado": "En los ensayos clínicos, la fase que se realiza tras la comercialización es la:",
+  "opciones": {
+   "a": "II.",
+   "b": "IV.",
+   "c": "III.",
+   "d": "I."
+  },
+  "correcta": "b",
+  "cita": "Farmacovigilancia",
+  "explicacion": "Detecta reacciones poco frecuentes.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B017",
+  "enunciado": "¿Qué medicamento debe protegerse de la luz durante su administración?",
+  "opciones": {
+   "a": "Paracetamol.",
+   "b": "Heparina.",
+   "c": "Nitroprusiato.",
+   "d": "Suero fisiológico."
+  },
+  "correcta": "c",
+  "cita": "Conservación",
+  "explicacion": "También furosemida y amiodarona.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE30-B018",
+  "enunciado": "La insulina en uso puede conservarse a temperatura ambiente hasta:",
+  "opciones": {
+   "a": "28 días, según ficha técnica.",
+   "b": "90 días.",
+   "c": "3 días.",
+   "d": "1 año."
+  },
+  "correcta": "a",
+  "cita": "Conservación",
+  "explicacion": "La que no se ha abierto se guarda en la nevera.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B019",
+  "enunciado": "Al mezclar dos fármacos en un suero aparece un precipitado. Es un ejemplo de:",
+  "opciones": {
+   "a": "Incompatibilidad.",
+   "b": "Inducción.",
+   "c": "Tolerancia.",
+   "d": "Idiosincrasia."
+  },
+  "correcta": "a",
+  "cita": "Conservación",
+  "explicacion": "No se debe administrar la mezcla.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B020",
+  "enunciado": "El efecto de la heparina sódica intravenosa se controla con:",
+  "opciones": {
+   "a": "El INR.",
+   "b": "La hemoglobina.",
+   "c": "El TTPa.",
+   "d": "El tiempo de sangría."
+  },
+  "correcta": "c",
+  "cita": "Grupos frecuentes",
+  "explicacion": "El INR controla los antivitamina K.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE30-B021",
+  "enunciado": "El anticoagulante que se revierte con idarucizumab es:",
+  "opciones": {
+   "a": "Apixabán.",
+   "b": "Enoxaparina.",
+   "c": "Dabigatrán.",
+   "d": "Acenocumarol."
+  },
+  "correcta": "c",
+  "cita": "Grupos frecuentes",
+  "explicacion": "El acenocumarol se revierte con vitamina K.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B022",
+  "enunciado": "¿Qué diurético ahorra potasio?",
+  "opciones": {
+   "a": "Espironolactona.",
+   "b": "Hidroclorotiazida.",
+   "c": "Torasemida.",
+   "d": "Furosemida."
+  },
+  "correcta": "a",
+  "cita": "Grupos frecuentes",
+  "explicacion": "Los otros tres aumentan su pérdida.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B023",
+  "enunciado": "Un paciente toma corticoides desde hace seis meses. Se le debe indicar que:",
+  "opciones": {
+   "a": "No los suspenda de golpe.",
+   "b": "Los tome por la noche.",
+   "c": "Los tome en ayunas.",
+   "d": "Deje de tomarlos si engorda."
+  },
+  "correcta": "a",
+  "cita": "Grupos frecuentes",
+  "explicacion": "La retirada brusca puede causar insuficiencia suprarrenal.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE30-B024",
+  "enunciado": "La adenosina en la taquicardia supraventricular se administra:",
+  "opciones": {
+   "a": "Por vía subcutánea.",
+   "b": "En infusión de 30 minutos.",
+   "c": "Por vía intramuscular.",
+   "d": "En bolo muy rápido seguido de suero."
+  },
+  "correcta": "d",
+  "cita": "Fármacos de urgencia",
+  "explicacion": "Su semivida es de segundos.",
+  "temas": {
+   "sacyl-enf": 130
+  },
+  "probable": true
  }
 ]

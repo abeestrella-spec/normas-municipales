@@ -168,5 +168,549 @@
    "sacyl-enf": 128
   },
   "probable": false
+ },
+ {
+  "id": "ENFE28-B001",
+  "enunciado": "En una catástrofe, el principio que guía el triaje es:",
+  "opciones": {
+   "a": "Atender primero a los niños en todo caso.",
+   "b": "Atender por orden de llegada.",
+   "c": "Atender primero a los más graves en todo caso.",
+   "d": "El mayor bien para el mayor número de víctimas."
+  },
+  "correcta": "d",
+  "cita": "Qué es el triaje",
+  "explicacion": "Los medios son insuficientes.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE28-B002",
+  "enunciado": "La diferencia principal entre un accidente de múltiples víctimas y una catástrofe es que en el primero:",
+  "opciones": {
+   "a": "No interviene el 112.",
+   "b": "No hay fallecidos.",
+   "c": "Se destruye la infraestructura.",
+   "d": "Los medios se desbordan solo de forma temporal."
+  },
+  "correcta": "d",
+  "cita": "Qué es el triaje",
+  "explicacion": "En la catástrofe los medios son insuficientes aun con apoyo.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B003",
+  "enunciado": "En el sistema Manchester, el color naranja corresponde a un tiempo máximo de atención de:",
+  "opciones": {
+   "a": "120 minutos.",
+   "b": "60 minutos.",
+   "c": "Atención inmediata.",
+   "d": "10 minutos."
+  },
+  "correcta": "d",
+  "cita": "Triaje en urgencias hospitalarias",
+  "explicacion": "Rojo es inmediato, amarillo 60, verde 120 y azul 240.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE28-B004",
+  "enunciado": "El Sistema Español de Triaje tiene:",
+  "opciones": {
+   "a": "3 niveles.",
+   "b": "4 niveles.",
+   "c": "5 niveles.",
+   "d": "7 niveles."
+  },
+  "correcta": "c",
+  "cita": "Triaje en urgencias hospitalarias",
+  "explicacion": "Deriva del modelo andorrano.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B005",
+  "enunciado": "Un paciente llega a urgencias en parada cardiorrespiratoria. En el SET le corresponde el nivel:",
+  "opciones": {
+   "a": "V.",
+   "b": "I.",
+   "c": "III.",
+   "d": "II."
+  },
+  "correcta": "b",
+  "cita": "Triaje en urgencias hospitalarias",
+  "explicacion": "Es el nivel de reanimación.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B006",
+  "enunciado": "El triaje de urgencias debe iniciarse desde la llegada en menos de:",
+  "opciones": {
+   "a": "60 minutos.",
+   "b": "30 minutos.",
+   "c": "10 minutos.",
+   "d": "2 horas."
+  },
+  "correcta": "c",
+  "cita": "Triaje en urgencias hospitalarias",
+  "explicacion": "Su duración debe ser inferior a 5 minutos.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B007",
+  "enunciado": "En el sistema Manchester, la enfermera decide la prioridad a partir de:",
+  "opciones": {
+   "a": "Un diagrama por motivo de consulta y sus discriminadores.",
+   "b": "El orden de llegada.",
+   "c": "La edad del paciente.",
+   "d": "El diagnóstico médico previo."
+  },
+  "correcta": "a",
+  "cita": "Triaje en urgencias hospitalarias",
+  "explicacion": "No necesita un diagnóstico.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B008",
+  "enunciado": "Un paciente clasificado como nivel IV lleva dos horas en la sala de espera y dice que está peor. La enfermera debe:",
+  "opciones": {
+   "a": "Repetir el triaje.",
+   "b": "Pedirle que espere su turno.",
+   "c": "Mantener el nivel asignado.",
+   "d": "Enviarlo a su casa."
+  },
+  "correcta": "a",
+  "cita": "Triaje en urgencias hospitalarias",
+  "explicacion": "El triaje es dinámico.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B009",
+  "enunciado": "El color azul del sistema Manchester corresponde a una situación:",
+  "opciones": {
+   "a": "No urgente.",
+   "b": "De riesgo vital.",
+   "c": "Muy urgente.",
+   "d": "Urgente."
+  },
+  "correcta": "a",
+  "cita": "Triaje en urgencias hospitalarias",
+  "explicacion": "El tiempo máximo es de 240 minutos.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B010",
+  "enunciado": "El nivel 0 del PLANCAL corresponde a emergencias que:",
+  "opciones": {
+   "a": "Requieren todos los medios de la Comunidad.",
+   "b": "Se controlan con medios locales.",
+   "c": "Son de interés nacional.",
+   "d": "Necesitan ayuda del Estado."
+  },
+  "correcta": "b",
+  "cita": "Planes de emergencia",
+  "explicacion": "La de interés nacional es el nivel 3.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE28-B011",
+  "enunciado": "El primer equipo sanitario que llega a un accidente con múltiples víctimas debe, en primer lugar:",
+  "opciones": {
+   "a": "Montar el hospital de campaña.",
+   "b": "Evacuar a los leves.",
+   "c": "Atender al primer herido que vea.",
+   "d": "Valorar la seguridad e informar."
+  },
+  "correcta": "d",
+  "cita": "Planes de emergencia",
+  "explicacion": "Sin información no se movilizan los recursos adecuados.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B012",
+  "enunciado": "En el mensaje METHANE, la letra N se refiere a:",
+  "opciones": {
+   "a": "Nivel de triaje.",
+   "b": "Número de víctimas.",
+   "c": "Necesidad de ropa.",
+   "d": "Nombre del mando."
+  },
+  "correcta": "b",
+  "cita": "Planes de emergencia",
+  "explicacion": "La H recoge los riesgos y la A, los accesos.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B013",
+  "enunciado": "El Puesto Médico Avanzado se sitúa en el área de:",
+  "opciones": {
+   "a": "Socorro.",
+   "b": "Salvamento.",
+   "c": "Rescate.",
+   "d": "Base."
+  },
+  "correcta": "a",
+  "cita": "Las áreas",
+  "explicacion": "Es la zona templada o amarilla.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE28-B014",
+  "enunciado": "En el área de salvamento trabajan principalmente:",
+  "opciones": {
+   "a": "Los periodistas.",
+   "b": "Los psicólogos.",
+   "c": "Los bomberos y equipos de rescate.",
+   "d": "Los administrativos."
+  },
+  "correcta": "c",
+  "cita": "Las áreas",
+  "explicacion": "Es la zona caliente, de máxima agresión.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B015",
+  "enunciado": "El lugar seguro donde se agrupa a las víctimas al sacarlas del foco se llama:",
+  "opciones": {
+   "a": "Noria.",
+   "b": "Área base.",
+   "c": "Redil.",
+   "d": "Nido de heridos."
+  },
+  "correcta": "d",
+  "cita": "Las áreas",
+  "explicacion": "El redil acoge a ilesos y leves.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B016",
+  "enunciado": "La noria de evacuación traslada a las víctimas:",
+  "opciones": {
+   "a": "De un hospital a otro.",
+   "b": "Del Puesto Médico Avanzado a los hospitales.",
+   "c": "Del hospital a su domicilio.",
+   "d": "Del foco al puesto médico."
+  },
+  "correcta": "b",
+  "cita": "Las áreas",
+  "explicacion": "La noria de rescate va del foco al puesto.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B017",
+  "enunciado": "El mando, la logística y la atención a la prensa se sitúan en el área:",
+  "opciones": {
+   "a": "Caliente.",
+   "b": "De salvamento.",
+   "c": "Base.",
+   "d": "De socorro."
+  },
+  "correcta": "c",
+  "cita": "Las áreas",
+  "explicacion": "Es la zona fría o verde.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B018",
+  "enunciado": "Según START, una víctima que respira 36 veces por minuto se clasifica con color:",
+  "opciones": {
+   "a": "Rojo.",
+   "b": "Verde.",
+   "c": "Amarillo.",
+   "d": "Negro."
+  },
+  "correcta": "a",
+  "cita": "Primer triaje: START",
+  "explicacion": "El límite es de 30 respiraciones por minuto.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE28-B019",
+  "enunciado": "Una víctima no respira, y tampoco lo hace tras abrirle la vía aérea. Según START su color es:",
+  "opciones": {
+   "a": "Negro.",
+   "b": "Amarillo.",
+   "c": "Rojo.",
+   "d": "Verde."
+  },
+  "correcta": "a",
+  "cita": "Primer triaje: START",
+  "explicacion": "Si respirase al abrirla, sería rojo.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B020",
+  "enunciado": "Según START, una víctima que respira 20 veces por minuto y tiene pulso radial, pero no obedece órdenes, es:",
+  "opciones": {
+   "a": "Amarilla.",
+   "b": "Negra.",
+   "c": "Verde.",
+   "d": "Roja."
+  },
+  "correcta": "d",
+  "cita": "Primer triaje: START",
+  "explicacion": "El último criterio es el estado mental.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B021",
+  "enunciado": "Los únicos gestos terapéuticos permitidos durante el START son:",
+  "opciones": {
+   "a": "Abrir la vía aérea y controlar hemorragias.",
+   "b": "Dar analgesia y sondar.",
+   "c": "Inmovilizar fracturas y suturar.",
+   "d": "Canalizar una vía e intubar."
+  },
+  "correcta": "a",
+  "cita": "Primer triaje: START",
+  "explicacion": "Se debe tardar menos de un minuto por víctima.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B022",
+  "enunciado": "¿Qué método de triaje está pensado para personal no sanitario?",
+  "opciones": {
+   "a": "META.",
+   "b": "SHORT.",
+   "c": "RTS.",
+   "d": "Manchester."
+  },
+  "correcta": "b",
+  "cita": "Primer triaje: START",
+  "explicacion": "Lo pueden aplicar bomberos o policías.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B023",
+  "enunciado": "El método JumpSTART es una adaptación para:",
+  "opciones": {
+   "a": "Embarazadas.",
+   "b": "Ancianos.",
+   "c": "Niños.",
+   "d": "Quemados."
+  },
+  "correcta": "c",
+  "cita": "Primer triaje: START",
+  "explicacion": "Tiene en cuenta que la parada infantil suele ser respiratoria.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B024",
+  "enunciado": "El RTS (Revised Trauma Score) valora:",
+  "opciones": {
+   "a": "Pupilas, pulso y color de la piel.",
+   "b": "Edad, pulso y temperatura.",
+   "c": "Saturación, glucemia y dolor.",
+   "d": "Glasgow, tensión sistólica y frecuencia respiratoria."
+  },
+  "correcta": "d",
+  "cita": "Segundo triaje y prioridades",
+  "explicacion": "Su puntuación máxima es 12.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE28-B025",
+  "enunciado": "Según el Manual de Sacyl, una quemadura de más del 20 % de la superficie corporal tiene prioridad:",
+  "opciones": {
+   "a": "2.",
+   "b": "1.",
+   "c": "3.",
+   "d": "4."
+  },
+  "correcta": "b",
+  "cita": "Segundo triaje y prioridades",
+  "explicacion": "Se identifica con tarjeta roja.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B026",
+  "enunciado": "Según el Manual de Sacyl, una fractura cerrada de antebrazo corresponde a prioridad:",
+  "opciones": {
+   "a": "3.",
+   "b": "2.",
+   "c": "1.",
+   "d": "0."
+  },
+  "correcta": "a",
+  "cita": "Segundo triaje y prioridades",
+  "explicacion": "Su tarjeta es verde.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B027",
+  "enunciado": "Según el Manual de Sacyl, una herida abdominal corresponde a la tarjeta:",
+  "opciones": {
+   "a": "Verde.",
+   "b": "Amarilla.",
+   "c": "Roja.",
+   "d": "Negra."
+  },
+  "correcta": "b",
+  "cita": "Segundo triaje y prioridades",
+  "explicacion": "Es prioridad 2.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B028",
+  "enunciado": "La tarjeta de triaje NO debe colocarse en:",
+  "opciones": {
+   "a": "El tobillo.",
+   "b": "La ropa.",
+   "c": "La muñeca.",
+   "d": "El cuello."
+  },
+  "correcta": "b",
+  "cita": "Segundo triaje y prioridades",
+  "explicacion": "Se perdería al desnudar a la víctima.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B029",
+  "enunciado": "¿Qué dato es imprescindible en la tarjeta de un herido con torniquete?",
+  "opciones": {
+   "a": "La hora de colocación.",
+   "b": "La marca del torniquete.",
+   "c": "El nombre del hospital.",
+   "d": "El color de la ropa."
+  },
+  "correcta": "a",
+  "cita": "Segundo triaje y prioridades",
+  "explicacion": "Permite valorar el tiempo de isquemia.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B030",
+  "enunciado": "El orden de evacuación desde el Puesto Médico Avanzado es:",
+  "opciones": {
+   "a": "Verdes, amarillos y rojos.",
+   "b": "Negros, rojos y verdes.",
+   "c": "Rojos, amarillos y verdes.",
+   "d": "Amarillos, verdes y rojos."
+  },
+  "correcta": "c",
+  "cita": "Evacuación y apoyo",
+  "explicacion": "Los verdes pueden ir en transporte colectivo.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE28-B031",
+  "enunciado": "En una víctima de un accidente químico, la medida que elimina la mayor parte del contaminante es:",
+  "opciones": {
+   "a": "Quitar la ropa.",
+   "b": "Aplicar una crema.",
+   "c": "Cubrir con una manta.",
+   "d": "Dar agua para beber."
+  },
+  "correcta": "a",
+  "cita": "Evacuación y apoyo",
+  "explicacion": "Se hace antes de la evacuación.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE28-B032",
+  "enunciado": "Los primeros auxilios psicológicos a las familias incluyen:",
+  "opciones": {
+   "a": "Dar información veraz y facilitar el reencuentro.",
+   "b": "Evitar que se reúnan.",
+   "c": "Administrar sedantes a todos.",
+   "d": "Ocultar los datos graves."
+  },
+  "correcta": "a",
+  "cita": "Evacuación y apoyo",
+  "explicacion": "También hay que apoyar después al equipo.",
+  "temas": {
+   "sacyl-enf": 128
+  },
+  "probable": false
  }
 ]

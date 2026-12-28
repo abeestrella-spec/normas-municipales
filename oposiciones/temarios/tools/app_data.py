@@ -32,7 +32,7 @@ for conv,lst in mapa['convocatorias'].items():
             for q in MOD[mo]['pre']:
                 tv=(q.get('temas') or {}).get(SRC.get(conv,conv))
                 if tv==t or str(tv)==str(t) or (isinstance(tv,list) and t in tv):
-                    o=q['opciones']; pre.append({'q':q['enunciado'],'o':[o.get(k,'') for k in 'abcd'],'c':'abcd'.index(q['correcta']),'cita':q.get('cita',''),'ex':q.get('explicacion',''),'p':bool(q.get('probable')),'of':0})
+                    o=q['opciones']; pre.append({'q':q['enunciado'],'o':[o.get(k,'') for k in 'abcd'],'c':'abcd'.index(q['correcta']),'cita':q.get('cita',''),'ex':q.get('explicacion',''),'p':bool(q.get('probable')),'of':0,**({'url':q['url']} if q.get('url','').startswith('https://') else {})})
         for mo in mods:
             for q in MOD[mo]['cortas']:
                 tv=(q.get('temas') or {}).get(SRC.get(conv,conv))

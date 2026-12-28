@@ -886,7 +886,7 @@
   "cita": "Modelo EFQM (no verificado)",
   "explicacion": "Los resultados reflejan lo que logra.",
   "temas": {
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
   "probable": false
  },
@@ -903,7 +903,7 @@
   "cita": "Modelo CAF (no verificado)",
   "explicacion": "Pensado para Administraciones.",
   "temas": {
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
   "probable": false
  },
@@ -920,7 +920,7 @@
   "cita": "ISO 9001 (no verificado)",
   "explicacion": "ISO 9001 se certifica.",
   "temas": {
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
   "probable": false
  },
@@ -937,7 +937,7 @@
   "cita": "art. 3.1.g Ley 40/2015",
   "explicacion": "Literal de la letra g).",
   "temas": {
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
   "probable": false
  },
@@ -954,7 +954,7 @@
   "cita": "art. 10.4 RD 951/2005",
   "explicacion": "Marco de la AGE.",
   "temas": {
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
   "probable": false
  },
@@ -971,7 +971,7 @@
   "cita": "art. 19 RD 951/2005",
   "explicacion": "Art. 19.",
   "temas": {
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
   "probable": false
  },
@@ -988,7 +988,7 @@
   "cita": "Doctrina (no verificado)",
   "explicacion": "Fortalezas y debilidades son internas.",
   "temas": {
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
   "probable": false
  },
@@ -1005,7 +1005,7 @@
   "cita": "Doctrina (no verificado)",
   "explicacion": "Misión: para qué existimos; valores: cómo nos comportamos.",
   "temas": {
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
   "probable": false
  },
@@ -1022,7 +1022,7 @@
   "cita": "Ciclo de Deming (no verificado)",
   "explicacion": "PHVA.",
   "temas": {
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
   "probable": false
  },
@@ -1039,7 +1039,7 @@
   "cita": "Doctrina (no verificado)",
   "explicacion": "Objetivos pactados y evaluación.",
   "temas": {
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
   "probable": false
  },
@@ -1056,7 +1056,7 @@
   "cita": "art. 20.2 TREBEP",
   "explicacion": "Literal.",
   "temas": {
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
   "probable": false
  },
@@ -1077,7 +1077,8 @@
   "temas": {
    "ayto-aux": 30
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: modelo EFQM/CAF, no publicado en BOE (no verificado)"
  },
  {
   "id": "CAL-B002",
@@ -1096,7 +1097,8 @@
   "temas": {
    "ayto-aux": 30
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B003",
@@ -1115,7 +1117,9 @@
   "temas": {
    "ayto-aux": 30
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14836#a1",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B004",
@@ -1134,7 +1138,9 @@
   "temas": {
    "ayto-aux": 30
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a3",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B005",
@@ -1153,7 +1159,9 @@
   "temas": {
    "ayto-aux": 30
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a1",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B006",
@@ -1172,7 +1180,9 @@
   "temas": {
    "ayto-aux": 30
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a20",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B007",
@@ -1190,9 +1200,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B008",
@@ -1210,9 +1221,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B009",
@@ -1230,9 +1242,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B010",
@@ -1250,9 +1263,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B011",
@@ -1270,9 +1284,11 @@
   "probable": true,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a3",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B012",
@@ -1290,9 +1306,11 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a3",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B013",
@@ -1310,9 +1328,11 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a3",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B014",
@@ -1330,9 +1350,11 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a3",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B015",
@@ -1350,9 +1372,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B016",
@@ -1370,9 +1393,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B017",
@@ -1390,9 +1414,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B018",
@@ -1410,9 +1435,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B019",
@@ -1430,9 +1456,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B020",
@@ -1450,29 +1477,32 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B021",
   "enunciado": "Según el artículo 4 del Real Decreto 951/2005, su ámbito de aplicación es:",
   "opciones": {
-   "a": "La Administración General del Estado y sus organismos dependientes.",
+   "a": "La Administración General del Estado, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social.",
    "b": "Solo los ministerios, excluidos sus organismos públicos.",
    "c": "Las comunidades autónomas que se adhieran por convenio.",
    "d": "Todas las Administraciones públicas, incluidas las locales."
   },
   "correcta": "a",
   "cita": "art. 4 RD 951/2005",
-  "explicacion": "El RD 951/2005 se limita a la AGE y sus organismos; no se aplica directamente a ayuntamientos ni comunidades autónomas, aunque lo hayan tomado como referencia.",
+  "explicacion": "El art. 4 del RD 951/2005 limita su aplicación a la AGE, sus organismos autónomos y las entidades gestoras y servicios comunes de la Seguridad Social; no se aplica directamente a ayuntamientos ni comunidades autónomas, aunque lo hayan tomado como referencia.",
   "seccion": "2. Nociones básicas de calidad",
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14836#a4",
+  "revision": "BOE 2026-12-28: corregida"
  },
  {
   "id": "CAL-B022",
@@ -1484,15 +1514,17 @@
    "d": "Los procedimientos sancionadores en curso y su estado."
   },
   "correcta": "b",
-  "cita": "art. 8 RD 951/2005",
+  "cita": "art. 8.1 RD 951/2005",
   "explicacion": "Las cartas de servicios recogen servicios, derechos y compromisos de calidad; no son documentos presupuestarios ni de personal.",
   "seccion": "2. Nociones básicas de calidad",
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14836#a8",
+  "revision": "BOE 2026-12-28: corregida"
  },
  {
   "id": "CAL-B023",
@@ -1510,9 +1542,11 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-14836#a16",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B024",
@@ -1530,9 +1564,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: modelo EFQM/CAF, no publicado en BOE (no verificado)"
  },
  {
   "id": "CAL-B025",
@@ -1550,9 +1585,10 @@
   "probable": true,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: modelo EFQM/CAF, no publicado en BOE (no verificado)"
  },
  {
   "id": "CAL-B026",
@@ -1570,9 +1606,10 @@
   "probable": true,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: modelo EFQM/CAF, no publicado en BOE (no verificado)"
  },
  {
   "id": "CAL-B027",
@@ -1590,9 +1627,10 @@
   "probable": true,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: modelo EFQM/CAF, no publicado en BOE (no verificado)"
  },
  {
   "id": "CAL-B028",
@@ -1610,9 +1648,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: modelo EFQM/CAF, no publicado en BOE (no verificado)"
  },
  {
   "id": "CAL-B029",
@@ -1630,9 +1669,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: modelo EFQM/CAF, no publicado en BOE (no verificado)"
  },
  {
   "id": "CAL-B030",
@@ -1650,9 +1690,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: modelo EFQM/CAF, no publicado en BOE (no verificado)"
  },
  {
   "id": "CAL-B031",
@@ -1670,9 +1711,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: modelo EFQM/CAF, no publicado en BOE (no verificado)"
  },
  {
   "id": "CAL-B032",
@@ -1690,9 +1732,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: modelo EFQM/CAF, no publicado en BOE (no verificado)"
  },
  {
   "id": "CAL-B033",
@@ -1710,9 +1753,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: modelo EFQM/CAF, no publicado en BOE (no verificado)"
  },
  {
   "id": "CAL-B034",
@@ -1730,9 +1774,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B035",
@@ -1750,9 +1795,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B036",
@@ -1770,9 +1816,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B037",
@@ -1790,9 +1837,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B038",
@@ -1810,9 +1858,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B039",
@@ -1830,9 +1879,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B040",
@@ -1850,9 +1900,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B041",
@@ -1870,13 +1921,14 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B042",
-  "enunciado": "En un análisis DAFO, el aumento previsto de la demanda por jubilaciones masivas de la plantilla se clasifica como:",
+  "enunciado": "En un análisis DAFO de un servicio municipal, el aumento previsto de la demanda del servicio por el envejecimiento de la población se clasifica como:",
   "opciones": {
    "a": "Debilidad.",
    "b": "Amenaza.",
@@ -1885,14 +1937,15 @@
   },
   "correcta": "b",
   "cita": "Análisis DAFO, doctrina (no verificado)",
-  "explicacion": "El texto lo trata como factor del entorno y negativo: amenaza. Las aplicaciones informáticas antiguas, en cambio, serían una debilidad (interna).",
+  "explicacion": "Es un factor del entorno (externo) y negativo para el servicio: amenaza. Las aplicaciones informáticas antiguas, en cambio, serían una debilidad (interna).",
   "seccion": "4. Planificación estratégica: misión, visión y valores",
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B043",
@@ -1910,9 +1963,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 30,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B044",
@@ -1931,7 +1985,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B045",
@@ -1950,7 +2005,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B046",
@@ -1969,7 +2025,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B047",
@@ -1988,7 +2045,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B048",
@@ -2007,7 +2065,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B049",
@@ -2026,7 +2085,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B050",
@@ -2045,7 +2105,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B051",
@@ -2064,7 +2125,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B052",
@@ -2083,7 +2145,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B053",
@@ -2102,7 +2165,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B054",
@@ -2121,7 +2185,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B055",
@@ -2140,7 +2205,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B056",
@@ -2159,7 +2225,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B057",
@@ -2178,7 +2245,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B058",
@@ -2197,7 +2265,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B059",
@@ -2216,7 +2285,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B060",
@@ -2235,7 +2305,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B061",
@@ -2254,7 +2325,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B062",
@@ -2273,7 +2345,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B063",
@@ -2292,7 +2365,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B064",
@@ -2311,7 +2385,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B065",
@@ -2330,7 +2405,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B066",
@@ -2349,7 +2425,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B067",
@@ -2368,7 +2445,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B068",
@@ -2387,7 +2465,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B069",
@@ -2406,7 +2485,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B070",
@@ -2425,7 +2505,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B071",
@@ -2444,7 +2525,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B072",
@@ -2463,7 +2545,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B073",
@@ -2482,7 +2565,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B074",
@@ -2501,7 +2585,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B075",
@@ -2520,7 +2605,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B076",
@@ -2539,7 +2625,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B077",
@@ -2558,7 +2645,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B078",
@@ -2577,7 +2665,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B079",
@@ -2596,7 +2685,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B080",
@@ -2615,7 +2705,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B081",
@@ -2634,7 +2725,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B082",
@@ -2653,7 +2745,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B083",
@@ -2672,7 +2765,8 @@
   "temas": {
    "ayto-aux": 31
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma técnica ISO, no publicada en BOE (no verificado)"
  },
  {
   "id": "CAL-B084",
@@ -2690,9 +2784,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B085",
@@ -2710,9 +2805,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B086",
@@ -2730,9 +2826,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B087",
@@ -2750,9 +2847,11 @@
   "probable": true,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a3",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B088",
@@ -2770,9 +2869,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B089",
@@ -2790,9 +2890,10 @@
   "probable": true,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B090",
@@ -2810,9 +2911,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B091",
@@ -2830,9 +2932,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B092",
@@ -2850,9 +2953,10 @@
   "probable": true,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B093",
@@ -2870,9 +2974,10 @@
   "probable": true,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión; el concepto aparece en el examen oficial del Ayto. de Salamanca de 16-10-2021, pregunta 47"
  },
  {
   "id": "CAL-B094",
@@ -2890,9 +2995,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B095",
@@ -2910,9 +3016,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B096",
@@ -2930,9 +3037,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B097",
@@ -2950,9 +3058,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B098",
@@ -2970,9 +3079,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B099",
@@ -2990,9 +3100,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B100",
@@ -3010,9 +3121,10 @@
   "probable": false,
   "temas": {
    "ayto-aux": 32,
-   "pl-ayto": 49
+   "pl-ayto": 48
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B101",
@@ -3031,7 +3143,9 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a20",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B102",
@@ -3050,7 +3164,8 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B103",
@@ -3069,7 +3184,9 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a20",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B104",
@@ -3088,7 +3205,9 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a20",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B105",
@@ -3107,7 +3226,9 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a20",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B106",
@@ -3126,7 +3247,9 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a20",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B107",
@@ -3145,7 +3268,9 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a20",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B108",
@@ -3164,7 +3289,9 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a20",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B109",
@@ -3183,7 +3310,9 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a20",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B110",
@@ -3202,7 +3331,9 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a20",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B111",
@@ -3221,7 +3352,9 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a24",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B112",
@@ -3240,7 +3373,9 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a20",
+  "revision": "BOE 2026-12-28: correcta"
  },
  {
   "id": "CAL-B113",
@@ -3259,7 +3394,8 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B114",
@@ -3278,7 +3414,8 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B115",
@@ -3297,7 +3434,8 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B116",
@@ -3316,7 +3454,8 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B117",
@@ -3335,7 +3474,8 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B118",
@@ -3354,7 +3494,8 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B119",
@@ -3373,7 +3514,8 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B120",
@@ -3392,7 +3534,8 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B121",
@@ -3411,7 +3554,8 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B122",
@@ -3430,7 +3574,8 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B123",
@@ -3449,7 +3594,8 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B124",
@@ -3468,7 +3614,8 @@
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "revision": "sin fuente BOE: doctrina de gestión (no verificado)"
  },
  {
   "id": "CAL-B125",
@@ -3480,13 +3627,15 @@
    "d": "El Decreto 4/2021, de calidad e innovación de los servicios públicos."
   },
   "correcta": "b",
-  "cita": "Ley 7/2005, de la Función Pública de Castilla y León",
+  "cita": "art. 66.1 Ley 7/2005, de la Función Pública de Castilla y León",
   "explicacion": "El texto remite a la Ley 7/2005; el Decreto 4/2021 regula la calidad y las quejas, y el RD 951/2005 es estatal.",
   "seccion": "9. La evaluación del desempeño y del rendimiento",
   "probable": false,
   "temas": {
    "ayto-aux": 32
   },
-  "origen": "nueva"
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2005-11757#a6-8",
+  "revision": "BOE 2026-12-28: corregida"
  }
 ]

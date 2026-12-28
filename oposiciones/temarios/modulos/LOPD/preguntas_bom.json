@@ -1,0 +1,596 @@
+[
+ {
+  "id": "LOPD-B001",
+  "enunciado": "El Reglamento General de Protección de Datos es el Reglamento (UE):",
+  "opciones": {
+   "a": "2016/679.",
+   "b": "2016/425.",
+   "c": "2016/680.",
+   "d": "1995/46."
+  },
+  "correcta": "a",
+  "cita": "RGPD",
+  "explicacion": "La Directiva 2016/680 es la policial.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B002",
+  "enunciado": "La LO 3/2018 está en vigor desde el:",
+  "opciones": {
+   "a": "1 de enero de 2019.",
+   "b": "25 de mayo de 2018.",
+   "c": "7 de diciembre de 2018.",
+   "d": "27 de abril de 2016."
+  },
+  "correcta": "c",
+  "cita": "LO 3/2018",
+  "explicacion": "El RGPD se aplica desde mayo de ese año.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B003",
+  "enunciado": "El artículo de la Constitución que limita el uso de la informática es el:",
+  "opciones": {
+   "a": "14.",
+   "b": "18.4.",
+   "c": "20.1.",
+   "d": "24.2."
+  },
+  "correcta": "b",
+  "cita": "CE, art. 18.4",
+  "explicacion": "De él nace este derecho.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B004",
+  "enunciado": "Los datos personales son los relativos a:",
+  "opciones": {
+   "a": "Personas físicas identificadas o identificables.",
+   "b": "Empresas.",
+   "c": "Cualquier persona jurídica.",
+   "d": "Solo personas mayores de edad."
+  },
+  "correcta": "a",
+  "cita": "RGPD, art. 4",
+  "explicacion": "Las empresas quedan fuera.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B005",
+  "enunciado": "Quien determina los fines y medios del tratamiento es el:",
+  "opciones": {
+   "a": "Destinatario.",
+   "b": "Responsable.",
+   "c": "Interesado.",
+   "d": "Encargado."
+  },
+  "correcta": "b",
+  "cita": "RGPD, art. 4",
+  "explicacion": "El encargado actúa por su cuenta.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B006",
+  "enunciado": "Sustituir el nombre por un código que se guarda aparte es:",
+  "opciones": {
+   "a": "Portabilidad.",
+   "b": "Anonimización.",
+   "c": "Supresión.",
+   "d": "Seudonimización."
+  },
+  "correcta": "d",
+  "cita": "RGPD, art. 4",
+  "explicacion": "El dato sigue siendo personal.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B007",
+  "enunciado": "¿Qué tratamiento queda fuera de la normativa de protección de datos?",
+  "opciones": {
+   "a": "La nómina del personal.",
+   "b": "El registro de avisos del parque.",
+   "c": "La agenda doméstica de una persona.",
+   "d": "El archivo en papel por apellidos."
+  },
+  "correcta": "c",
+  "cita": "RGPD, art. 2",
+  "explicacion": "Es actividad personal o doméstica.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B008",
+  "enunciado": "Marcar los datos conservados para limitar su uso futuro es:",
+  "opciones": {
+   "a": "Seudonimización.",
+   "b": "Elaboración de perfiles.",
+   "c": "Portabilidad.",
+   "d": "Limitación del tratamiento."
+  },
+  "correcta": "d",
+  "cita": "RGPD, art. 4",
+  "explicacion": "Es una de las definiciones.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B009",
+  "enunciado": "Usar los datos solo para el fin con que se recogieron es el principio de:",
+  "opciones": {
+   "a": "Integridad.",
+   "b": "Minimización.",
+   "c": "Limitación de la finalidad.",
+   "d": "Exactitud."
+  },
+  "correcta": "c",
+  "cita": "RGPD, art. 5",
+  "explicacion": "No se pueden usar para fines incompatibles.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B010",
+  "enunciado": "Pedir solo los datos necesarios responde al principio de:",
+  "opciones": {
+   "a": "Minimización.",
+   "b": "Transparencia.",
+   "c": "Exactitud.",
+   "d": "Conservación."
+  },
+  "correcta": "a",
+  "cita": "RGPD, art. 5",
+  "explicacion": "Adecuados, pertinentes y limitados.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B011",
+  "enunciado": "Destruir datos cuando ya no hacen falta aplica el principio de:",
+  "opciones": {
+   "a": "Licitud.",
+   "b": "Limitación de la finalidad.",
+   "c": "Limitación del plazo de conservación.",
+   "d": "Exactitud."
+  },
+  "correcta": "c",
+  "cita": "RGPD, art. 5",
+  "explicacion": "No se guardan más tiempo del necesario.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B012",
+  "enunciado": "Las bases de licitud del tratamiento en el RGPD son:",
+  "opciones": {
+   "a": "Diez.",
+   "b": "Tres.",
+   "c": "Cuatro.",
+   "d": "Seis."
+  },
+  "correcta": "d",
+  "cita": "RGPD, art. 6",
+  "explicacion": "Basta con una.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B013",
+  "enunciado": "Un bombero trata datos de salud de un herido inconsciente. La base más clara es:",
+  "opciones": {
+   "a": "La mercadotecnia.",
+   "b": "La protección de intereses vitales.",
+   "c": "El interés legítimo.",
+   "d": "El contrato."
+  },
+  "correcta": "b",
+  "cita": "RGPD, art. 6",
+  "explicacion": "La persona no puede consentir.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B014",
+  "enunciado": "El deber de confidencialidad, al dejar el puesto:",
+  "opciones": {
+   "a": "Termina.",
+   "b": "Se mantiene.",
+   "c": "Dura un mes.",
+   "d": "Dura un año."
+  },
+  "correcta": "b",
+  "cita": "LO 3/2018, art. 5",
+  "explicacion": "Sigue aunque acabe la relación.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B015",
+  "enunciado": "La información básica al interesado, con enlace al resto, se llama información:",
+  "opciones": {
+   "a": "Simplificada de oficio.",
+   "b": "Por capas.",
+   "c": "Reservada.",
+   "d": "Por turnos."
+  },
+  "correcta": "b",
+  "cita": "LO 3/2018, art. 11",
+  "explicacion": "Se admite expresamente.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B016",
+  "enunciado": "Corregir un domicilio equivocado en un expediente aplica el principio de:",
+  "opciones": {
+   "a": "Minimización.",
+   "b": "Lealtad.",
+   "c": "Conservación.",
+   "d": "Exactitud."
+  },
+  "correcta": "d",
+  "cita": "RGPD, art. 5",
+  "explicacion": "Los datos deben estar al día.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B017",
+  "enunciado": "La edad a partir de la cual un menor consiente por sí mismo en España es de:",
+  "opciones": {
+   "a": "12 años.",
+   "b": "13 años.",
+   "c": "14 años.",
+   "d": "16 años."
+  },
+  "correcta": "c",
+  "cita": "LO 3/2018, art. 7",
+  "explicacion": "El RGPD permite bajar hasta 13.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B018",
+  "enunciado": "El consentimiento para tratar datos se puede retirar:",
+  "opciones": {
+   "a": "Una vez al año.",
+   "b": "Solo el primer mes.",
+   "c": "Nunca.",
+   "d": "En cualquier momento."
+  },
+  "correcta": "d",
+  "cita": "RGPD, art. 7",
+  "explicacion": "Tan fácil como darlo.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B019",
+  "enunciado": "Al retirar el consentimiento, lo tratado antes:",
+  "opciones": {
+   "a": "Se devuelve.",
+   "b": "Sigue siendo válido.",
+   "c": "Es nulo.",
+   "d": "Se sanciona."
+  },
+  "correcta": "b",
+  "cita": "RGPD, art. 7",
+  "explicacion": "La retirada no tiene efecto hacia atrás.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B020",
+  "enunciado": "¿Cuál es una categoría especial de datos?",
+  "opciones": {
+   "a": "El teléfono.",
+   "b": "El domicilio.",
+   "c": "La afiliación sindical.",
+   "d": "La matrícula."
+  },
+  "correcta": "c",
+  "cita": "RGPD, art. 9",
+  "explicacion": "También la salud y la religión.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B021",
+  "enunciado": "Una casilla ya marcada en un formulario web:",
+  "opciones": {
+   "a": "No es consentimiento válido.",
+   "b": "Vale para fines públicos.",
+   "c": "Vale para menores.",
+   "d": "Es consentimiento expreso."
+  },
+  "correcta": "a",
+  "cita": "RGPD, art. 4",
+  "explicacion": "Falta una acción afirmativa.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B022",
+  "enunciado": "Si la persona fallecida era menor, también puede actuar:",
+  "opciones": {
+   "a": "El Defensor del Pueblo.",
+   "b": "La Policía.",
+   "c": "El Ministerio Fiscal.",
+   "d": "El colegio."
+  },
+  "correcta": "c",
+  "cita": "LO 3/2018, art. 3",
+  "explicacion": "Y sus representantes legales.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B023",
+  "enunciado": "Los datos de salud, como regla general:",
+  "opciones": {
+   "a": "No se pueden tratar, salvo excepciones.",
+   "b": "Se tratan libremente.",
+   "c": "Son públicos.",
+   "d": "No son datos personales."
+  },
+  "correcta": "a",
+  "cita": "RGPD, art. 9",
+  "explicacion": "La asistencia sanitaria es una excepción.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B024",
+  "enunciado": "Que dejen de tratar mis datos por mi situación particular es el derecho de:",
+  "opciones": {
+   "a": "Rectificación.",
+   "b": "Oposición.",
+   "c": "Portabilidad.",
+   "d": "Acceso."
+  },
+  "correcta": "b",
+  "cita": "RGPD, art. 21",
+  "explicacion": "En mercadotecnia procede siempre.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B025",
+  "enunciado": "Obtener copia de los datos que se tratan de mí es el derecho de:",
+  "opciones": {
+   "a": "Limitación.",
+   "b": "Acceso.",
+   "c": "Oposición.",
+   "d": "Supresión."
+  },
+  "correcta": "b",
+  "cita": "RGPD, art. 15",
+  "explicacion": "Incluye información sobre el tratamiento.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B026",
+  "enunciado": "El derecho al olvido se corresponde con el de:",
+  "opciones": {
+   "a": "Oposición.",
+   "b": "Rectificación.",
+   "c": "Supresión.",
+   "d": "Portabilidad."
+  },
+  "correcta": "c",
+  "cita": "RGPD, art. 17",
+  "explicacion": "Se borran los datos.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B027",
+  "enunciado": "El plazo ordinario para responder al ejercicio de un derecho es de:",
+  "opciones": {
+   "a": "Tres meses.",
+   "b": "Seis meses.",
+   "c": "Un mes.",
+   "d": "Diez días."
+  },
+  "correcta": "c",
+  "cita": "RGPD, art. 12",
+  "explicacion": "Prorrogable otros dos meses.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B028",
+  "enunciado": "Recibir los datos en formato de lectura mecánica es el derecho a la:",
+  "opciones": {
+   "a": "Portabilidad.",
+   "b": "Oposición.",
+   "c": "Limitación.",
+   "d": "Rectificación."
+  },
+  "correcta": "a",
+  "cita": "RGPD, art. 20",
+  "explicacion": "Para llevarlos a otro responsable.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B029",
+  "enunciado": "El ejercicio de los derechos de protección de datos es, como regla general:",
+  "opciones": {
+   "a": "Solo presencial.",
+   "b": "Solo por abogado.",
+   "c": "De pago.",
+   "d": "Gratuito."
+  },
+  "correcta": "d",
+  "cita": "LO 3/2018, art. 12",
+  "explicacion": "Salvo solicitudes infundadas o excesivas.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B030",
+  "enunciado": "¿Cuál NO es un derecho del interesado?",
+  "opciones": {
+   "a": "Suspensión.",
+   "b": "Limitación.",
+   "c": "Acceso.",
+   "d": "Portabilidad."
+  },
+  "correcta": "a",
+  "cita": "RGPD, arts. 15 a 22",
+  "explicacion": "Es un término inventado en los exámenes.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B031",
+  "enunciado": "Los derechos de protección de datos se pueden ejercer:",
+  "opciones": {
+   "a": "Solo ante notario.",
+   "b": "Directamente o por representante.",
+   "c": "Solo por vía judicial.",
+   "d": "Solo en persona."
+  },
+  "correcta": "b",
+  "cita": "LO 3/2018, art. 12",
+  "explicacion": "El representante puede ser legal o voluntario.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B032",
+  "enunciado": "El plazo para responder a un derecho se puede prorrogar:",
+  "opciones": {
+   "a": "Un año más.",
+   "b": "Dos meses más.",
+   "c": "Seis meses más.",
+   "d": "Quince días más."
+  },
+  "correcta": "b",
+  "cita": "RGPD, art. 12",
+  "explicacion": "Por complejidad o número de solicitudes.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "LOPD-B033",
+  "enunciado": "Completar datos incompletos forma parte del derecho de:",
+  "opciones": {
+   "a": "Supresión.",
+   "b": "Oposición.",
+   "c": "Rectificación.",
+   "d": "Acceso."
+  },
+  "correcta": "c",
+  "cita": "RGPD, art. 16",
+  "explicacion": "También corregir los inexactos.",
+  "temas": {
+   "ayto-salamanca-bombero": 8,
+   "asturias-bombero": 4
+  },
+  "probable": false
+ }
+]

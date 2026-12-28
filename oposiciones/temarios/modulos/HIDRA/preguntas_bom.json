@@ -1738,5 +1738,252 @@
    "asturias-bombero": 25
   },
   "probable": false
+ },
+ {
+  "id": "HIDRA-B093",
+  "enunciado": "En una bomba axial, el agua sale respecto al eje:",
+  "opciones": {
+   "a": "En perpendicular.",
+   "b": "En sentido contrario.",
+   "c": "En paralelo.",
+   "d": "En ángulo recto."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ap. 7",
+  "explicacion": "La centrífuga la expulsa perpendicular.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-B094",
+  "enunciado": "La bomba habitual de los vehículos de bomberos es la:",
+  "opciones": {
+   "a": "De membrana.",
+   "b": "De pistón.",
+   "c": "Axial.",
+   "d": "Centrífuga."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 7",
+  "explicacion": "Es rotodinámica.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-B095",
+  "enunciado": "La alta presión de una bomba, frente a la baja, da un caudal:",
+  "opciones": {
+   "a": "Más pequeño.",
+   "b": "Nulo.",
+   "c": "Igual.",
+   "d": "Mayor."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 7",
+  "explicacion": "Se gana presión y se pierde caudal.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-B096",
+  "enunciado": "¿Cuál de estas es una bomba rotodinámica?",
+  "opciones": {
+   "a": "La de membrana.",
+   "b": "La de engranajes.",
+   "c": "La de pistón.",
+   "d": "La axial."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 7",
+  "explicacion": "Las otras son volumétricas.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-B097",
+  "enunciado": "Las curvas de una bomba son varias porque hay una por cada:",
+  "opciones": {
+   "a": "Litro de agua.",
+   "b": "Tipo de lanza.",
+   "c": "Manguera.",
+   "d": "Régimen de giro."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 7",
+  "explicacion": "Cambian con las revoluciones.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-B098",
+  "enunciado": "El daño típico de la cavitación en el metal son:",
+  "opciones": {
+   "a": "Las manchas de cal.",
+   "b": "Las soldaduras.",
+   "c": "Las quemaduras.",
+   "d": "Los bocados."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 8",
+  "explicacion": "Por el estallido de las burbujas.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-B099",
+  "enunciado": "Una entrada de aspiración obstruida aumenta el riesgo de:",
+  "opciones": {
+   "a": "Cavitación.",
+   "b": "Congelación.",
+   "c": "Sobrepresión en la lanza.",
+   "d": "Golpe de ariete."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 8",
+  "explicacion": "Baja la presión en la entrada.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-B100",
+  "enunciado": "El CBCM recomienda que el manovacuómetro no baje de:",
+  "opciones": {
+   "a": "−0,8 bar.",
+   "b": "−1 bar.",
+   "c": "−0,2 bar.",
+   "d": "−0,7 bar."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 9",
+  "explicacion": "−0,8 es la norma general.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-B101",
+  "enunciado": "Para favorecer la aspiración, el mangote debe ser:",
+  "opciones": {
+   "a": "Más largo.",
+   "b": "Más ancho.",
+   "c": "Más estrecho.",
+   "d": "Más rugoso."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, ap. 9",
+  "explicacion": "La longitud y la rugosidad perjudican.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-B102",
+  "enunciado": "El dispositivo que extrae el aire de la bomba centrífuga es el:",
+  "opciones": {
+   "a": "Rodete.",
+   "b": "Proporcionador.",
+   "c": "Eyector de humo.",
+   "d": "Cebador."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 9",
+  "explicacion": "Es una bomba volumétrica.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-B103",
+  "enunciado": "Una instalación exigente tiene una curva que:",
+  "opciones": {
+   "a": "Es plana.",
+   "b": "Sube despacio.",
+   "c": "Baja.",
+   "d": "Sube rápido."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 10",
+  "explicacion": "Pide más presión para el mismo caudal.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-B104",
+  "enunciado": "Tres bombas en serie de 5 bar cada una, con 400 l/min, entregan:",
+  "opciones": {
+   "a": "15 bar y 400 l/min.",
+   "b": "5 bar y 1.200 l/min.",
+   "c": "15 bar y 1.200 l/min.",
+   "d": "5 bar y 400 l/min."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 10",
+  "explicacion": "Se suman las presiones.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-B105",
+  "enunciado": "Al alargar la instalación, el punto de funcionamiento:",
+  "opciones": {
+   "a": "No varía.",
+   "b": "Desaparece.",
+   "c": "Cambia.",
+   "d": "Depende solo del motor."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ap. 10",
+  "explicacion": "Cambia la curva de la instalación.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
  }
 ]

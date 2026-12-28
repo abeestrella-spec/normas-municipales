@@ -1094,5 +1094,41 @@
    "asturias-bombero": 37
   },
   "probable": false
+ },
+ {
+  "id": "MECA-B062",
+  "enunciado": "El motor de un vehículo diésel enciende el combustible por:",
+  "opciones": {
+   "a": "Contacto con el agua.",
+   "b": "Chispa de bujía.",
+   "c": "Compresión.",
+   "d": "Una llama piloto."
+  },
+  "correcta": "c",
+  "cita": "Mecánica, ap. 2",
+  "explicacion": "No lleva bujías de encendido.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-B063",
+  "enunciado": "En un motor de cuatro tiempos, el orden es admisión, compresión, explosión y:",
+  "opciones": {
+   "a": "Barrido.",
+   "b": "Admisión.",
+   "c": "Escape.",
+   "d": "Refrigeración."
+  },
+  "correcta": "c",
+  "cita": "Mecánica, ap. 3",
+  "explicacion": "Salen los gases quemados.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
  }
 ]

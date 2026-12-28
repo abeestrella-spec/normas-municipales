@@ -451,7 +451,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -470,7 +470,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -489,7 +489,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -508,7 +508,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -527,7 +527,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -546,7 +546,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -565,7 +565,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -584,7 +584,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -603,7 +603,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -622,7 +622,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -641,7 +641,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -660,7 +660,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -679,7 +679,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -698,7 +698,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -717,7 +717,7 @@
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,
-   "asturias-bombero": 27
+   "asturias-bombero": 28
   },
   "probable": false
  },
@@ -771,6 +771,234 @@
   "correcta": "a",
   "cita": "Electricidad, alumbrado y semáforos",
   "explicacion": "Lleva baterías.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B042",
+  "enunciado": "El óhmetro mide:",
+  "opciones": {
+   "a": "La potencia.",
+   "b": "La resistencia.",
+   "c": "La intensidad.",
+   "d": "La tensión."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, ap. 1",
+  "explicacion": "Se conecta en paralelo.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B043",
+  "enunciado": "El voltímetro se conecta al circuito en:",
+  "opciones": {
+   "a": "Serie.",
+   "b": "Triángulo.",
+   "c": "Paralelo.",
+   "d": "Estrella."
+  },
+  "correcta": "c",
+  "cita": "Electricidad, ap. 1",
+  "explicacion": "El amperímetro, en serie.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B044",
+  "enunciado": "Si se mantiene la tensión y sube la resistencia, la intensidad:",
+  "opciones": {
+   "a": "Se anula siempre.",
+   "b": "Disminuye.",
+   "c": "Aumenta.",
+   "d": "No varía."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, ap. 1",
+  "explicacion": "Ley de Ohm.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B045",
+  "enunciado": "En un circuito en serie, si falla un elemento:",
+  "opciones": {
+   "a": "El resto sigue.",
+   "b": "Sube la tensión.",
+   "c": "Baja la resistencia.",
+   "d": "Se corta todo."
+  },
+  "correcta": "d",
+  "cita": "Electricidad, ap. 2",
+  "explicacion": "En paralelo, el resto sigue.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B046",
+  "enunciado": "En un circuito en serie, la tensión:",
+  "opciones": {
+   "a": "Es la misma en todos.",
+   "b": "Es nula.",
+   "c": "Se duplica.",
+   "d": "Se reparte."
+  },
+  "correcta": "d",
+  "cita": "Electricidad, ap. 2",
+  "explicacion": "La total es la suma.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B047",
+  "enunciado": "El conductor positivo de la corriente continua se identifica con el color:",
+  "opciones": {
+   "a": "Azul.",
+   "b": "Rojo.",
+   "c": "Negro.",
+   "d": "Verde."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, ap. 3",
+  "explicacion": "El negativo, negro.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B048",
+  "enunciado": "En el metro, el negativo de la corriente son:",
+  "opciones": {
+   "a": "La catenaria.",
+   "b": "Las farolas.",
+   "c": "Los raíles.",
+   "d": "Los andenes."
+  },
+  "correcta": "c",
+  "cita": "Electricidad, ap. 3",
+  "explicacion": "La catenaria es el positivo.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B049",
+  "enunciado": "En baja tensión, entre fase y neutro hay:",
+  "opciones": {
+   "a": "45 kV.",
+   "b": "230 V.",
+   "c": "400 V.",
+   "d": "1.000 V."
+  },
+  "correcta": "b",
+  "cita": "Electricidad, ap. 4",
+  "explicacion": "Entre fases, 400.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B050",
+  "enunciado": "Una línea de 132 a 400 kV es de categoría:",
+  "opciones": {
+   "a": "Cuarta.",
+   "b": "Tercera.",
+   "c": "Segunda.",
+   "d": "Primera."
+  },
+  "correcta": "d",
+  "cita": "Electricidad, ap. 4",
+  "explicacion": "La segunda trabaja a 66 o 45 kV.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B051",
+  "enunciado": "Las centrales producen la electricidad a una tensión de:",
+  "opciones": {
+   "a": "400 V.",
+   "b": "220 a 400 kV.",
+   "c": "10 a 20 kV.",
+   "d": "66 a 132 kV."
+  },
+  "correcta": "c",
+  "cita": "Electricidad, ap. 4",
+  "explicacion": "Después se eleva.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B052",
+  "enunciado": "El neutro de la red de baja tensión nace en:",
+  "opciones": {
+   "a": "La central.",
+   "b": "El cuadro de la vivienda.",
+   "c": "La catenaria.",
+   "d": "El centro de transformación."
+  },
+  "correcta": "d",
+  "cita": "Electricidad, ap. 5",
+  "explicacion": "Va unido a tierra.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ELEC-B053",
+  "enunciado": "En un centro de transformación aéreo se abre primero:",
+  "opciones": {
+   "a": "El interruptor.",
+   "b": "El fusible.",
+   "c": "El seccionador.",
+   "d": "La puesta a tierra."
+  },
+  "correcta": "a",
+  "cita": "Electricidad, ap. 5",
+  "explicacion": "El seccionador nunca se abre con carga.",
   "temas": {
    "cam-bombero": 28,
    "ayto-salamanca-bombero": 31,

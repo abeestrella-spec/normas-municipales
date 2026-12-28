@@ -13,6 +13,7 @@ import subprocess
 import sys
 from collections import Counter
 
+import ampliacion
 from build_bomberos import E, R, T, cargar, mapa_html, md, modulo, preguntas
 
 NOMBRES = {'summa-tes': 'SUMMA 112 · Técnico en Emergencias Sanitarias · convocatoria de 2025',
@@ -71,6 +72,9 @@ BLOQUES = {
                   ('Vehículo, material y logística', [14, 16, 17, 18]), ('Múltiples víctimas y planes de emergencia', [12, 13, 20, 29]),
                   ('Apoyo psicológico', [28])],
 }
+
+
+AMPLIA = ampliacion.cargar_todo()
 
 
 def es_repaso(s):
@@ -139,6 +143,7 @@ def tema(conv, t, mods):
         a = cargar(f'{R}/temarios/modulos/{m}/audio.json', {})
         audio += [{'titulo': e['titulo'], 'pers': a['personajes'], 'l': [[l['p'], l['t']] for l in e['lineas']]}
                   for e in a.get('episodios', []) if e['id'] in eps]
+    nuevas += AMPLIA.get((conv, t), [])
     return {'cuerpo': cuerpo + '## Para recordar\n\n' + repaso, 'cards': cards, 'nuevas': nuevas, 'mapas': mapas, 'audio': audio}
 
 

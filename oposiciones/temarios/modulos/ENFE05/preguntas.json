@@ -185,5 +185,430 @@
    "sacyl-enf": 105
   },
   "probable": false
+ },
+ {
+  "id": "ENFE05-B001",
+  "enunciado": "En una comarca hay siempre un número parecido de casos de brucelosis. Esta situación se denomina:",
+  "opciones": {
+   "a": "Epidemia.",
+   "b": "Brote.",
+   "c": "Pandemia.",
+   "d": "Endemia."
+  },
+  "correcta": "d",
+  "cita": "Concepto y método epidemiológico",
+  "explicacion": "Es la presencia habitual de una enfermedad en una zona.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE05-B002",
+  "enunciado": "John Snow es considerado padre de la epidemiología moderna por su estudio sobre:",
+  "opciones": {
+   "a": "La viruela en Boston.",
+   "b": "El cólera en Londres.",
+   "c": "La peste en Marsella.",
+   "d": "La gripe en Madrid."
+  },
+  "correcta": "b",
+  "cita": "Concepto y método epidemiológico",
+  "explicacion": "Relacionó los casos con el agua de una fuente en 1854.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B003",
+  "enunciado": "La primera etapa del método epidemiológico es:",
+  "opciones": {
+   "a": "Aplicar medidas de control.",
+   "b": "Observar y describir el fenómeno.",
+   "c": "Verificar la hipótesis.",
+   "d": "Elaborar el informe."
+  },
+  "correcta": "b",
+  "cita": "Concepto y método epidemiológico",
+  "explicacion": "Se describe según persona, lugar y tiempo.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B004",
+  "enunciado": "En la cadena epidemiológica, la higiene de manos actúa principalmente sobre:",
+  "opciones": {
+   "a": "El reservorio natural.",
+   "b": "El mecanismo de transmisión.",
+   "c": "El huésped susceptible.",
+   "d": "La virulencia del agente."
+  },
+  "correcta": "b",
+  "cita": "Concepto y método epidemiológico",
+  "explicacion": "La vacunación, en cambio, actúa sobre el huésped.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B005",
+  "enunciado": "Un número básico de reproducción (R₀) de 3 significa que:",
+  "opciones": {
+   "a": "Tres de cada cien personas son inmunes.",
+   "b": "La epidemia durará tres semanas.",
+   "c": "Uno de cada tres contagiados fallece.",
+   "d": "Cada caso contagia de media a tres personas en una población sin inmunidad."
+  },
+  "correcta": "d",
+  "cita": "Concepto y método epidemiológico",
+  "explicacion": "Si es mayor de 1, la epidemia crece.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B006",
+  "enunciado": "En un pueblo de 2.000 habitantes hay 100 personas con diabetes. El dato 5 % expresa:",
+  "opciones": {
+   "a": "La prevalencia.",
+   "b": "La letalidad.",
+   "c": "La densidad de incidencia.",
+   "d": "La incidencia acumulada."
+  },
+  "correcta": "a",
+  "cita": "Medidas de frecuencia",
+  "explicacion": "Relaciona los casos existentes con la población.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE05-B007",
+  "enunciado": "Una medida cuyo numerador no está incluido en el denominador es:",
+  "opciones": {
+   "a": "Una proporción.",
+   "b": "Una incidencia acumulada.",
+   "c": "Una prevalencia.",
+   "d": "Una razón."
+  },
+  "correcta": "d",
+  "cita": "Medidas de frecuencia",
+  "explicacion": "Por ejemplo, el número de hombres por cada mujer.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B008",
+  "enunciado": "Un tratamiento nuevo alarga la vida de enfermos crónicos sin curarlos. Si la incidencia no cambia, la prevalencia:",
+  "opciones": {
+   "a": "No varía.",
+   "b": "Se iguala a la letalidad.",
+   "c": "Aumenta.",
+   "d": "Disminuye."
+  },
+  "correcta": "c",
+  "cita": "Medidas de frecuencia",
+  "explicacion": "La prevalencia depende de la incidencia y de la duración.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B009",
+  "enunciado": "La densidad de incidencia utiliza como denominador:",
+  "opciones": {
+   "a": "La población total a mitad de año.",
+   "b": "La suma de los tiempos de seguimiento en riesgo.",
+   "c": "El número de enfermos.",
+   "d": "El número de fallecidos."
+  },
+  "correcta": "b",
+  "cita": "Medidas de frecuencia",
+  "explicacion": "Se expresa en personas-tiempo y mide velocidad.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B010",
+  "enunciado": "Para estudiar una enfermedad muy rara, el diseño más eficiente es:",
+  "opciones": {
+   "a": "Ensayo comunitario.",
+   "b": "Transversal.",
+   "c": "Cohortes.",
+   "d": "Casos y controles."
+  },
+  "correcta": "d",
+  "cita": "Diseños epidemiológicos y medidas de asociación",
+  "explicacion": "Parte de los enfermos, por lo que no hay que esperar a que aparezcan.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE05-B011",
+  "enunciado": "Se sigue durante diez años a trabajadores expuestos y no expuestos a un disolvente. El diseño es:",
+  "opciones": {
+   "a": "De serie de casos.",
+   "b": "De casos y controles.",
+   "c": "De cohortes.",
+   "d": "Transversal."
+  },
+  "correcta": "c",
+  "cita": "Diseños epidemiológicos y medidas de asociación",
+  "explicacion": "Parte de la exposición y sigue a los grupos.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B012",
+  "enunciado": "La medida de asociación propia de los estudios de casos y controles es:",
+  "opciones": {
+   "a": "La odds ratio.",
+   "b": "El riesgo atribuible.",
+   "c": "El riesgo relativo.",
+   "d": "La incidencia acumulada."
+  },
+  "correcta": "a",
+  "cita": "Diseños epidemiológicos y medidas de asociación",
+  "explicacion": "No permiten calcular la incidencia ni, por tanto, el riesgo relativo directo.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B013",
+  "enunciado": "Un riesgo relativo de 0,4 indica que la exposición es:",
+  "opciones": {
+   "a": "Un factor sin efecto.",
+   "b": "Un factor protector.",
+   "c": "Un factor de riesgo.",
+   "d": "Un factor de confusión."
+  },
+  "correcta": "b",
+  "cita": "Diseños epidemiológicos y medidas de asociación",
+  "explicacion": "Los valores por debajo de 1 indican protección.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B014",
+  "enunciado": "Enferman 30 de cada 100 expuestos y 10 de cada 100 no expuestos. El riesgo relativo es:",
+  "opciones": {
+   "a": "40.",
+   "b": "0,33.",
+   "c": "20.",
+   "d": "3."
+  },
+  "correcta": "d",
+  "cita": "Diseños epidemiológicos y medidas de asociación",
+  "explicacion": "Se divide 30 entre 10; el riesgo atribuible es 20 por cada 100.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B015",
+  "enunciado": "Un fármaco reduce los infartos del 10 % al 5 %. El número necesario a tratar es:",
+  "opciones": {
+   "a": "20.",
+   "b": "5.",
+   "c": "50.",
+   "d": "10."
+  },
+  "correcta": "a",
+  "cita": "Diseños epidemiológicos y medidas de asociación",
+  "explicacion": "Es 1 dividido entre 0,05.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B016",
+  "enunciado": "Los pacientes con una enfermedad recuerdan mejor sus exposiciones pasadas que los sanos. Es un sesgo:",
+  "opciones": {
+   "a": "De Berkson.",
+   "b": "De Neyman.",
+   "c": "De memoria.",
+   "d": "De membresía."
+  },
+  "correcta": "c",
+  "cita": "Sesgos y confusión",
+  "explicacion": "Es un sesgo de información, típico de casos y controles.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE05-B017",
+  "enunciado": "Utilizar como controles solo a pacientes hospitalizados puede producir un sesgo:",
+  "opciones": {
+   "a": "De Berkson.",
+   "b": "De memoria.",
+   "c": "Del entrevistador.",
+   "d": "De Hawthorne."
+  },
+  "correcta": "a",
+  "cita": "Sesgos y confusión",
+  "explicacion": "Es un sesgo de selección.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B018",
+  "enunciado": "¿Qué medida controla la confusión en la fase de diseño?",
+  "opciones": {
+   "a": "La publicación de los resultados.",
+   "b": "El uso de encuestas telefónicas.",
+   "c": "La aleatorización.",
+   "d": "El aumento del nivel de confianza."
+  },
+  "correcta": "c",
+  "cita": "Sesgos y confusión",
+  "explicacion": "También la restricción y el emparejamiento.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B019",
+  "enunciado": "Una prueba detecta a 80 de 100 enfermos. Su sensibilidad es del:",
+  "opciones": {
+   "a": "8 %.",
+   "b": "100 %.",
+   "c": "20 %.",
+   "d": "80 %."
+  },
+  "correcta": "d",
+  "cita": "Pruebas diagnósticas",
+  "explicacion": "Los otros 20 enfermos son falsos negativos.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE05-B020",
+  "enunciado": "La proporción de sanos con resultado negativo en la prueba es:",
+  "opciones": {
+   "a": "El valor predictivo negativo.",
+   "b": "La prevalencia.",
+   "c": "La sensibilidad.",
+   "d": "La especificidad."
+  },
+  "correcta": "d",
+  "cita": "Pruebas diagnósticas",
+  "explicacion": "El valor predictivo negativo parte de los resultados negativos, no de los sanos.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B021",
+  "enunciado": "Una prueba da positivo en 50 personas, y 40 están enfermas. El valor predictivo positivo es del:",
+  "opciones": {
+   "a": "20 %.",
+   "b": "50 %.",
+   "c": "80 %.",
+   "d": "40 %."
+  },
+  "correcta": "c",
+  "cita": "Pruebas diagnósticas",
+  "explicacion": "Se dividen los verdaderos positivos entre todos los positivos.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B022",
+  "enunciado": "En Castilla y León, una enfermedad de declaración obligatoria se notifica:",
+  "opciones": {
+   "a": "Tras el alta del paciente.",
+   "b": "Solo con confirmación de laboratorio.",
+   "c": "Ante la sospecha clínica.",
+   "d": "Cuando hay al menos tres casos."
+  },
+  "correcta": "c",
+  "cita": "Vigilancia epidemiológica. Orden SAN/2128/2006",
+  "explicacion": "Esperar a la confirmación retrasaría las medidas.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE05-B023",
+  "enunciado": "¿Cuál de las siguientes enfermedades es de declaración urgente en las primeras 24 horas?",
+  "opciones": {
+   "a": "Hepatitis C.",
+   "b": "Varicela.",
+   "c": "Sífilis.",
+   "d": "Enfermedad meningocócica."
+  },
+  "correcta": "d",
+  "cita": "Vigilancia epidemiológica. Orden SAN/2128/2006",
+  "explicacion": "Las otras tres son de declaración individualizada semanal.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B024",
+  "enunciado": "La tuberculosis se vigila en Castilla y León mediante:",
+  "opciones": {
+   "a": "Ningún sistema de declaración.",
+   "b": "Declaración urgente en 24 horas.",
+   "c": "Un sistema especial.",
+   "d": "Declaración numérica anual."
+  },
+  "correcta": "c",
+  "cita": "Vigilancia epidemiológica. Orden SAN/2128/2006",
+  "explicacion": "También van por sistema especial el VIH, la lepra y la hidatidosis.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE05-B025",
+  "enunciado": "La vigilancia en la que una muestra de profesionales informa de los casos se denomina:",
+  "opciones": {
+   "a": "Pasiva.",
+   "b": "Universal.",
+   "c": "Centinela.",
+   "d": "Activa."
+  },
+  "correcta": "c",
+  "cita": "Vigilancia epidemiológica. Orden SAN/2128/2006",
+  "explicacion": "Es el sistema que se usa para la gripe y otros virus respiratorios.",
+  "temas": {
+   "sacyl-enf": 105
+  },
+  "probable": false
  }
 ]

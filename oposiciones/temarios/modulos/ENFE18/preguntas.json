@@ -185,5 +185,464 @@
    "sacyl-enf": 118
   },
   "probable": false
+ },
+ {
+  "id": "ENFE18-B001",
+  "enunciado": "Recién nacido con frecuencia cardiaca de 90, respiración irregular, algo de flexión, mueca al estímulo y manos azules. Su Apgar es:",
+  "opciones": {
+   "a": "5.",
+   "b": "7.",
+   "c": "3.",
+   "d": "9."
+  },
+  "correcta": "a",
+  "cita": "El recién nacido",
+  "explicacion": "Cada uno de los cinco signos suma 1 punto.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE18-B002",
+  "enunciado": "La vitamina K se administra al recién nacido para prevenir:",
+  "opciones": {
+   "a": "La ictericia.",
+   "b": "El raquitismo.",
+   "c": "La enfermedad hemorrágica.",
+   "d": "La anemia."
+  },
+  "correcta": "c",
+  "cita": "El recién nacido",
+  "explicacion": "La dosis es de 1 mg intramuscular.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B003",
+  "enunciado": "Una tumefacción de la cabeza del recién nacido que no cruza las suturas es:",
+  "opciones": {
+   "a": "Un milium.",
+   "b": "Un cefalohematoma.",
+   "c": "Un caput succedaneum.",
+   "d": "Una fontanela tensa."
+  },
+  "correcta": "b",
+  "cita": "El recién nacido",
+  "explicacion": "El caput sí las cruza.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B004",
+  "enunciado": "La fontanela anterior se cierra habitualmente entre:",
+  "opciones": {
+   "a": "24 y 36 meses.",
+   "b": "12 y 18 meses.",
+   "c": "2 y 3 meses.",
+   "d": "6 y 8 meses."
+  },
+  "correcta": "b",
+  "cita": "El recién nacido",
+  "explicacion": "La posterior lo hace a los 2-3 meses.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B005",
+  "enunciado": "Un recién nacido pesó 3.400 g y a los 4 días pesa 3.160 g. Lo correcto es:",
+  "opciones": {
+   "a": "Considerarlo una pérdida fisiológica y vigilar las tomas.",
+   "b": "Dar suero glucosado entre tomas.",
+   "c": "Solicitar ingreso urgente.",
+   "d": "Suspender la lactancia materna."
+  },
+  "correcta": "a",
+  "cita": "El recién nacido",
+  "explicacion": "Ha perdido un 7 % y se admite hasta un 10 %.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B006",
+  "enunciado": "La expulsión del primer meconio se espera en las primeras:",
+  "opciones": {
+   "a": "24-48 horas.",
+   "b": "72-96 horas.",
+   "c": "5-7 días.",
+   "d": "2-4 horas."
+  },
+  "correcta": "a",
+  "cita": "El recién nacido",
+  "explicacion": "Su retraso obliga a estudiar la causa.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B007",
+  "enunciado": "La frecuencia cardiaca normal de un recién nacido en reposo es de:",
+  "opciones": {
+   "a": "120-160 latidos por minuto.",
+   "b": "180-220 latidos por minuto.",
+   "c": "80-100 latidos por minuto.",
+   "d": "60-80 latidos por minuto."
+  },
+  "correcta": "a",
+  "cita": "El recién nacido",
+  "explicacion": "La respiratoria es de 40-60 por minuto.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B008",
+  "enunciado": "La prueba del talón se realiza en Castilla y León entre:",
+  "opciones": {
+   "a": "El 5.º y el 7.º día de vida.",
+   "b": "El 10.º y el 15.º día de vida.",
+   "c": "Las 12 y las 24 horas de vida.",
+   "d": "Las 48 y las 72 horas de vida."
+  },
+  "correcta": "d",
+  "cita": "Pruebas metabólicas: la prueba del talón",
+  "explicacion": "Sea cual sea el peso y la edad gestacional.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE18-B009",
+  "enunciado": "¿En qué recién nacido hay que tomar una segunda muestra a los 15 días?",
+  "opciones": {
+   "a": "Nacido con 40 semanas.",
+   "b": "Nacido con 1.300 g.",
+   "c": "Alimentado con fórmula.",
+   "d": "Nacido por cesárea."
+  },
+  "correcta": "b",
+  "cita": "Pruebas metabólicas: la prueba del talón",
+  "explicacion": "Se repite si pesa menos de 1.500 g o nace con 32 semanas o menos.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B010",
+  "enunciado": "La punción del talón debe hacerse en:",
+  "opciones": {
+   "a": "Los laterales de la planta.",
+   "b": "El arco plantar.",
+   "c": "La cara posterior del talón.",
+   "d": "El centro del talón."
+  },
+  "correcta": "a",
+  "cita": "Pruebas metabólicas: la prueba del talón",
+  "explicacion": "Evita lesionar el hueso calcáneo.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B011",
+  "enunciado": "En el cribado neonatal, la fibrosis quística se detecta midiendo:",
+  "opciones": {
+   "a": "La 17-hidroxiprogesterona.",
+   "b": "La TSH.",
+   "c": "La fenilalanina.",
+   "d": "La tripsina inmunorreactiva."
+  },
+  "correcta": "d",
+  "cita": "Pruebas metabólicas: la prueba del talón",
+  "explicacion": "La TSH corresponde al hipotiroidismo.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B012",
+  "enunciado": "Un lactante coge una miga con el pulgar y el índice. Este hito es propio de los:",
+  "opciones": {
+   "a": "4-5 meses.",
+   "b": "2-3 meses.",
+   "c": "15-18 meses.",
+   "d": "9-10 meses."
+  },
+  "correcta": "d",
+  "cita": "Crecimiento y etapas del desarrollo",
+  "explicacion": "A los 4-5 meses coge con la mano entera.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE18-B013",
+  "enunciado": "La sonrisa social aparece hacia:",
+  "opciones": {
+   "a": "Los 4-5 meses.",
+   "b": "El nacimiento.",
+   "c": "Los 6-7 meses.",
+   "d": "Los 1-2 meses."
+  },
+  "correcta": "d",
+  "cita": "Crecimiento y etapas del desarrollo",
+  "explicacion": "El sostén cefálico llega a los 3 meses.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B014",
+  "enunciado": "El reflejo de Moro desaparece a los:",
+  "opciones": {
+   "a": "12-24 meses.",
+   "b": "2-3 semanas.",
+   "c": "9-10 meses.",
+   "d": "4-6 meses."
+  },
+  "correcta": "d",
+  "cita": "Crecimiento y etapas del desarrollo",
+  "explicacion": "El de Babinski es normal hasta los 12-24 meses.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B015",
+  "enunciado": "El primer signo de pubertad en el niño suele ser:",
+  "opciones": {
+   "a": "El cambio de voz.",
+   "b": "El aumento del volumen testicular.",
+   "c": "La primera eyaculación.",
+   "d": "La aparición de barba."
+  },
+  "correcta": "b",
+  "cita": "Crecimiento y etapas del desarrollo",
+  "explicacion": "En la niña es el botón mamario.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B016",
+  "enunciado": "El cuestionario M-CHAT se utiliza para detectar:",
+  "opciones": {
+   "a": "Trastornos de la alimentación.",
+   "b": "Hipoacusia.",
+   "c": "Retraso del crecimiento.",
+   "d": "Trastornos del espectro autista."
+  },
+  "correcta": "d",
+  "cita": "Crecimiento y etapas del desarrollo",
+  "explicacion": "Se aplica a los 18 y 24 meses.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B017",
+  "enunciado": "El suplemento de vitamina D recomendado en el primer año es de:",
+  "opciones": {
+   "a": "4.000 UI al día.",
+   "b": "40 UI al día.",
+   "c": "400 UI al día.",
+   "d": "1.000 UI a la semana."
+  },
+  "correcta": "c",
+  "cita": "Promover la salud en cada etapa",
+  "explicacion": "Previene el raquitismo.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE18-B018",
+  "enunciado": "La concentración de flúor recomendada en la pasta desde los 6 años es de:",
+  "opciones": {
+   "a": "500 ppm.",
+   "b": "250 ppm.",
+   "c": "5.000 ppm.",
+   "d": "1.450 ppm."
+  },
+  "correcta": "d",
+  "cita": "Promover la salud en cada etapa",
+  "explicacion": "Hasta esa edad se usan 1.000 ppm.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B019",
+  "enunciado": "El primer molar definitivo aparece hacia los:",
+  "opciones": {
+   "a": "3 años.",
+   "b": "12 años.",
+   "c": "6 años.",
+   "d": "9 años."
+  },
+  "correcta": "c",
+  "cita": "Promover la salud en cada etapa",
+  "explicacion": "Sale detrás de los molares de leche.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B020",
+  "enunciado": "¿Cuál es un factor de riesgo del síndrome de muerte súbita del lactante?",
+  "opciones": {
+   "a": "La lactancia materna.",
+   "b": "El tabaquismo materno.",
+   "c": "El uso de chupete al dormir.",
+   "d": "El colchón firme."
+  },
+  "correcta": "b",
+  "cita": "Promover la salud en cada etapa",
+  "explicacion": "La medida clave es dormir boca arriba.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B021",
+  "enunciado": "Los frutos secos enteros se deben evitar hasta los:",
+  "opciones": {
+   "a": "5-6 años.",
+   "b": "12 meses.",
+   "c": "10 años.",
+   "d": "2 años."
+  },
+  "correcta": "a",
+  "cita": "Promover la salud en cada etapa",
+  "explicacion": "Por el riesgo de atragantamiento.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B022",
+  "enunciado": "La dosis de adrenalina en la parada cardiaca pediátrica es de:",
+  "opciones": {
+   "a": "0,1 mg/kg.",
+   "b": "1 mg/kg.",
+   "c": "0,001 mg/kg.",
+   "d": "0,01 mg/kg."
+  },
+  "correcta": "d",
+  "cita": "Urgencias pediátricas",
+  "explicacion": "Con un máximo de 1 mg por dosis.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE18-B023",
+  "enunciado": "En la parada infantil, tras comprobar que no respira, lo primero es:",
+  "opciones": {
+   "a": "Administrar amiodarona.",
+   "b": "Buscar una vía venosa.",
+   "c": "Dar 30 compresiones.",
+   "d": "Dar 5 ventilaciones de rescate."
+  },
+  "correcta": "d",
+  "cita": "Urgencias pediátricas",
+  "explicacion": "La causa suele ser respiratoria.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B024",
+  "enunciado": "La energía recomendada para desfibrilar a un niño es de:",
+  "opciones": {
+   "a": "1 J/kg.",
+   "b": "10 J/kg.",
+   "c": "40 J/kg.",
+   "d": "4 J/kg."
+  },
+  "correcta": "d",
+  "cita": "Urgencias pediátricas",
+  "explicacion": "Se usa en ritmos desfibrilables.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B025",
+  "enunciado": "En un lactante, el pulso central se comprueba en la arteria:",
+  "opciones": {
+   "a": "Carótida.",
+   "b": "Radial.",
+   "c": "Braquial.",
+   "d": "Pedia."
+  },
+  "correcta": "c",
+  "cita": "Urgencias pediátricas",
+  "explicacion": "El cuello corto dificulta palpar la carótida.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B026",
+  "enunciado": "Si no se consigue un acceso venoso en un minuto en una parada pediátrica, se recurre a la vía:",
+  "opciones": {
+   "a": "Intramuscular.",
+   "b": "Subcutánea.",
+   "c": "Intraósea.",
+   "d": "Rectal."
+  },
+  "correcta": "c",
+  "cita": "Urgencias pediátricas",
+  "explicacion": "El lugar habitual es la tibia proximal.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE18-B027",
+  "enunciado": "Un niño de 4 años se atraganta, pero tose con fuerza. Lo correcto es:",
+  "opciones": {
+   "a": "Animarle a toser.",
+   "b": "Hacer compresiones abdominales.",
+   "c": "Extraer el objeto a ciegas.",
+   "d": "Dar 5 golpes en la espalda."
+  },
+  "correcta": "a",
+  "cita": "Urgencias pediátricas",
+  "explicacion": "La tos eficaz es la mejor maniobra.",
+  "temas": {
+   "sacyl-enf": 118
+  },
+  "probable": false
  }
 ]

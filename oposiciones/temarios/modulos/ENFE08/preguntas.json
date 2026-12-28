@@ -168,5 +168,430 @@
    "sacyl-enf": 108
   },
   "probable": false
+ },
+ {
+  "id": "ENFE08-B001",
+  "enunciado": "Según la Carta de Ottawa, la promoción de la salud es el proceso que:",
+  "opciones": {
+   "a": "Reduce las secuelas de la enfermedad.",
+   "b": "Evita la aparición de una enfermedad concreta.",
+   "c": "Permite a las personas aumentar el control sobre su salud para mejorarla.",
+   "d": "Detecta enfermedades en fase inicial."
+  },
+  "correcta": "c",
+  "cita": "Promoción de la salud",
+  "explicacion": "Las otras opciones definen niveles de prevención.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE08-B002",
+  "enunciado": "La Declaración de Alma-Ata, de 1978, se centró en:",
+  "opciones": {
+   "a": "La salud en todas las políticas.",
+   "b": "La atención primaria de salud.",
+   "c": "Los determinantes digitales.",
+   "d": "Las ciudades saludables."
+  },
+  "correcta": "b",
+  "cita": "Promoción de la salud",
+  "explicacion": "Fue anterior a la Carta de Ottawa, de 1986.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B003",
+  "enunciado": "«Salud en todas las políticas» fue el lema de la conferencia de:",
+  "opciones": {
+   "a": "Sundsvall.",
+   "b": "Adelaida.",
+   "c": "Yakarta.",
+   "d": "Helsinki."
+  },
+  "correcta": "d",
+  "cita": "Promoción de la salud",
+  "explicacion": "En Adelaida se trataron las políticas públicas favorables a la salud.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B004",
+  "enunciado": "Un ayuntamiento crea carriles bici y zonas verdes. ¿Qué línea de la Carta de Ottawa desarrolla?",
+  "opciones": {
+   "a": "Diagnosticar de forma precoz.",
+   "b": "Desarrollar aptitudes personales.",
+   "c": "Reorientar los servicios sanitarios.",
+   "d": "Crear entornos favorables."
+  },
+  "correcta": "d",
+  "cita": "Promoción de la salud",
+  "explicacion": "Cambia el entorno para facilitar conductas saludables.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B005",
+  "enunciado": "Una asociación vecinal organiza, con apoyo de la enfermera, grupos de paseo. La línea de Ottawa que se trabaja es:",
+  "opciones": {
+   "a": "Elaborar políticas públicas.",
+   "b": "Realizar cribado poblacional.",
+   "c": "Reorientar los servicios sanitarios.",
+   "d": "Reforzar la acción comunitaria."
+  },
+  "correcta": "d",
+  "cita": "Promoción de la salud",
+  "explicacion": "La comunidad participa en las decisiones y actividades.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B006",
+  "enunciado": "La diferencia principal entre promoción y prevención es que la promoción:",
+  "opciones": {
+   "a": "Busca reducir una enfermedad concreta.",
+   "b": "Se dirige a mejorar la salud de toda la población.",
+   "c": "Se dirige solo a personas enfermas.",
+   "d": "Se realiza solo en hospitales."
+  },
+  "correcta": "b",
+  "cita": "Promoción de la salud",
+  "explicacion": "La prevención actúa frente a enfermedades o riesgos concretos.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B007",
+  "enunciado": "La rehabilitación tras un ictus es una actividad de prevención:",
+  "opciones": {
+   "a": "Terciaria.",
+   "b": "Primaria.",
+   "c": "Cuaternaria.",
+   "d": "Secundaria."
+  },
+  "correcta": "a",
+  "cita": "Niveles de prevención",
+  "explicacion": "La enfermedad está establecida y se busca reducir la discapacidad.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE08-B008",
+  "enunciado": "Una ley que evita que los jóvenes empiecen a fumar es prevención:",
+  "opciones": {
+   "a": "Cuaternaria.",
+   "b": "Terciaria.",
+   "c": "Secundaria.",
+   "d": "Primordial."
+  },
+  "correcta": "d",
+  "cita": "Niveles de prevención",
+  "explicacion": "Actúa antes de que aparezca el factor de riesgo.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B009",
+  "enunciado": "La citología de cérvix en una mujer sin síntomas es prevención:",
+  "opciones": {
+   "a": "Primaria.",
+   "b": "Secundaria.",
+   "c": "Primordial.",
+   "d": "Terciaria."
+  },
+  "correcta": "b",
+  "cita": "Niveles de prevención",
+  "explicacion": "Busca lesiones en fase preclínica.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B010",
+  "enunciado": "La prevención primaria tiene como objetivo reducir:",
+  "opciones": {
+   "a": "El sobrediagnóstico.",
+   "b": "Las secuelas.",
+   "c": "La incidencia.",
+   "d": "La letalidad."
+  },
+  "correcta": "c",
+  "cita": "Niveles de prevención",
+  "explicacion": "Evita que aparezcan casos nuevos.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B011",
+  "enunciado": "El concepto de prevención cuaternaria fue propuesto por:",
+  "opciones": {
+   "a": "Marc Lalonde.",
+   "b": "Geoffrey Rose.",
+   "c": "Aaron Antonovsky.",
+   "d": "Marc Jamoulle."
+  },
+  "correcta": "d",
+  "cita": "Niveles de prevención",
+  "explicacion": "Protege del exceso de intervenciones médicas.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B012",
+  "enunciado": "Un programa de prevención del suicidio dirigido a personas con ideación suicida ya detectada es prevención:",
+  "opciones": {
+   "a": "Universal.",
+   "b": "Selectiva.",
+   "c": "Primordial.",
+   "d": "Indicada."
+  },
+  "correcta": "d",
+  "cita": "Niveles de prevención",
+  "explicacion": "La selectiva se dirige a grupos de riesgo y la universal, a todos.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B013",
+  "enunciado": "Según Geoffrey Rose, la estrategia poblacional consiste en:",
+  "opciones": {
+   "a": "Tratar solo a los de mayor riesgo.",
+   "b": "Rehabilitar a los enfermos crónicos.",
+   "c": "Reducir un poco el riesgo de toda la población.",
+   "d": "Cribar a los pacientes ingresados."
+  },
+  "correcta": "c",
+  "cita": "Niveles de prevención",
+  "explicacion": "La otra estrategia es la de alto riesgo.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B014",
+  "enunciado": "Señale la opción falsa respecto a los criterios para implantar un cribado:",
+  "opciones": {
+   "a": "La prueba debe ser aceptable para la población.",
+   "b": "La enfermedad debe ser rara y leve.",
+   "c": "Debe conocerse la historia natural de la enfermedad.",
+   "d": "Debe existir un tratamiento eficaz."
+  },
+  "correcta": "b",
+  "cita": "Detección precoz",
+  "explicacion": "Ha de ser un problema importante por frecuencia o gravedad.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE08-B015",
+  "enunciado": "Ofrecer la toma de tensión a quien acude a la consulta por otro motivo es un cribado:",
+  "opciones": {
+   "a": "Poblacional.",
+   "b": "Terciario.",
+   "c": "Genético.",
+   "d": "Oportunista."
+  },
+  "correcta": "d",
+  "cita": "Detección precoz",
+  "explicacion": "En el poblacional se invita a toda la población diana.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B016",
+  "enunciado": "El sesgo de duración en un cribado se debe a que:",
+  "opciones": {
+   "a": "El diagnóstico se adelanta sin cambiar la muerte.",
+   "b": "Los participantes olvidan acudir.",
+   "c": "La prueba tiene poca sensibilidad.",
+   "d": "Se detectan con más facilidad los tumores de crecimiento lento."
+  },
+  "correcta": "d",
+  "cita": "Detección precoz",
+  "explicacion": "Los tumores rápidos dan síntomas entre dos pruebas.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B017",
+  "enunciado": "Diagnosticar un tumor que nunca habría dado síntomas se denomina:",
+  "opciones": {
+   "a": "Falso positivo.",
+   "b": "Sesgo de memoria.",
+   "c": "Sobrediagnóstico.",
+   "d": "Falso negativo."
+  },
+  "correcta": "c",
+  "cita": "Detección precoz",
+  "explicacion": "El tumor existe, a diferencia del falso positivo.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B018",
+  "enunciado": "Un resultado positivo en una prueba de cribado indica:",
+  "opciones": {
+   "a": "Una sospecha que hay que confirmar.",
+   "b": "La necesidad de tratamiento inmediato.",
+   "c": "La ausencia de enfermedad.",
+   "d": "Un diagnóstico definitivo."
+  },
+  "correcta": "a",
+  "cita": "Detección precoz",
+  "explicacion": "El cribado es de presunción.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE08-B019",
+  "enunciado": "En el programa de Castilla y León de 2026, la detección precoz del cáncer colorrectal se dirige a personas de:",
+  "opciones": {
+   "a": "40 a 65 años.",
+   "b": "60 a 79 años.",
+   "c": "50 a 74 años.",
+   "d": "45 a 80 años."
+  },
+  "correcta": "c",
+  "cita": "Detección precoz",
+  "explicacion": "Se busca sangre oculta en heces cada dos años.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B020",
+  "enunciado": "En el programa de cribado de cáncer de cérvix de Castilla y León, a una mujer de 40 años se le ofrece:",
+  "opciones": {
+   "a": "Citología cada 3 años.",
+   "b": "Mamografía cada 2 años.",
+   "c": "Citología cada año.",
+   "d": "Prueba de VPH cada 5 años."
+  },
+  "correcta": "d",
+  "cita": "Detección precoz",
+  "explicacion": "La citología cada 3 años es para las de 25 a 29.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B021",
+  "enunciado": "¿Qué consejo previene la muerte súbita del lactante?",
+  "opciones": {
+   "a": "Ponerle una almohada blanda.",
+   "b": "Abrigarlo mucho durante la noche.",
+   "c": "Colocarlo boca arriba en un colchón firme.",
+   "d": "Dormir boca abajo tras las tomas."
+  },
+  "correcta": "c",
+  "cita": "Factores de riesgo y actividades preventivas",
+  "explicacion": "También se evita el humo del tabaco.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE08-B022",
+  "enunciado": "A una persona adulta sana se le recomienda a la semana:",
+  "opciones": {
+   "a": "Entre 150 y 300 minutos de actividad moderada.",
+   "b": "30 minutos de actividad intensa.",
+   "c": "60 minutos de actividad ligera.",
+   "d": "Más de 600 minutos de actividad intensa."
+  },
+  "correcta": "a",
+  "cita": "Factores de riesgo y actividades preventivas",
+  "explicacion": "Se completa con ejercicios de fuerza.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B023",
+  "enunciado": "Las tablas SCORE2 estiman:",
+  "opciones": {
+   "a": "El riesgo de sufrir un episodio cardiovascular en 10 años.",
+   "b": "La probabilidad de diabetes gestacional.",
+   "c": "El riesgo de caídas en un año.",
+   "d": "La esperanza de vida al nacer."
+  },
+  "correcta": "a",
+  "cita": "Factores de riesgo y actividades preventivas",
+  "explicacion": "Se aplican de los 40 a los 69 años. Desde los 70 se usa SCORE2-OP.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B024",
+  "enunciado": "¿Cuál de las siguientes no es una de las 5 A del consejo breve sobre tabaco?",
+  "opciones": {
+   "a": "Aconsejar.",
+   "b": "Averiguar.",
+   "c": "Amonestar.",
+   "d": "Ayudar."
+  },
+  "correcta": "c",
+  "cita": "Factores de riesgo y actividades preventivas",
+  "explicacion": "Son averiguar, aconsejar, apreciar, ayudar y acordar.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE08-B025",
+  "enunciado": "En una mujer de 82 años con ocho fármacos, la actividad preventiva prioritaria sobre la medicación es:",
+  "opciones": {
+   "a": "Revisar los tratamientos para detectar los innecesarios.",
+   "b": "Añadir un protector para cada fármaco.",
+   "c": "Duplicar las dosis olvidadas.",
+   "d": "Suspenderlos todos."
+  },
+  "correcta": "a",
+  "cita": "Factores de riesgo y actividades preventivas",
+  "explicacion": "La polimedicación aumenta caídas, interacciones e ingresos.",
+  "temas": {
+   "sacyl-enf": 108
+  },
+  "probable": false
  }
 ]

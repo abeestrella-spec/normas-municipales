@@ -202,5 +202,413 @@
    "sacyl-enf": 102
   },
   "probable": false
+ },
+ {
+  "id": "ENFE02-B001",
+  "enunciado": "La investigación cualitativa se caracteriza por:",
+  "opciones": {
+   "a": "Un razonamiento inductivo y un diseño flexible.",
+   "b": "Muestras grandes y representativas.",
+   "c": "La búsqueda de relaciones numéricas entre variables.",
+   "d": "Un razonamiento deductivo y un diseño cerrado."
+  },
+  "correcta": "a",
+  "cita": "Enfoques cuantitativo y cualitativo",
+  "explicacion": "Va de lo particular a lo general y trabaja con palabras y significados.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE02-B002",
+  "enunciado": "Contrastar un mismo hallazgo mediante varios métodos, fuentes o investigadores se denomina:",
+  "opciones": {
+   "a": "Aleatorización.",
+   "b": "Triangulación.",
+   "c": "Saturación.",
+   "d": "Enmascaramiento."
+  },
+  "correcta": "b",
+  "cita": "Enfoques cuantitativo y cualitativo",
+  "explicacion": "La saturación es el punto en que los nuevos datos no aportan información distinta.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B003",
+  "enunciado": "Un estudio pretende comprender cómo viven las mujeres el diagnóstico de cáncer de mama. ¿Qué método es más adecuado?",
+  "opciones": {
+   "a": "Fenomenología.",
+   "b": "Ensayo clínico.",
+   "c": "Estudio ecológico.",
+   "d": "Estudio de casos y controles."
+  },
+  "correcta": "a",
+  "cita": "Enfoques cuantitativo y cualitativo",
+  "explicacion": "La fenomenología estudia la experiencia vivida.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B004",
+  "enunciado": "La teoría fundamentada, de Glaser y Strauss, tiene como finalidad:",
+  "opciones": {
+   "a": "Contrastar una hipótesis previa.",
+   "b": "Generar teoría a partir de los datos.",
+   "c": "Medir la eficacia de una intervención.",
+   "d": "Describir la cultura de un grupo."
+  },
+  "correcta": "b",
+  "cita": "Enfoques cuantitativo y cualitativo",
+  "explicacion": "Describir la cultura corresponde a la etnografía.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B005",
+  "enunciado": "¿Qué actividad corresponde a la fase empírica de una investigación?",
+  "opciones": {
+   "a": "La publicación de los resultados.",
+   "b": "La elección del diseño.",
+   "c": "La recogida de los datos.",
+   "d": "La formulación de la hipótesis."
+  },
+  "correcta": "c",
+  "cita": "Fases de un trabajo científico",
+  "explicacion": "La hipótesis es de la fase conceptual y el diseño, de la metodológica.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE02-B006",
+  "enunciado": "Elegir la población y calcular la muestra son tareas de la fase:",
+  "opciones": {
+   "a": "De difusión.",
+   "b": "Analítica.",
+   "c": "Metodológica o de diseño.",
+   "d": "Conceptual."
+  },
+  "correcta": "c",
+  "cita": "Fases de un trabajo científico",
+  "explicacion": "En ella se decide cómo se hará el estudio.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B007",
+  "enunciado": "En la pregunta «en mayores encamados, ¿el colchón de aire reduce las úlceras más que el de espuma?», el colchón de espuma es:",
+  "opciones": {
+   "a": "El resultado.",
+   "b": "La comparación.",
+   "c": "El paciente.",
+   "d": "La intervención."
+  },
+  "correcta": "b",
+  "cita": "Fases de un trabajo científico",
+  "explicacion": "En PICO, la intervención es el colchón de aire y el resultado, las úlceras.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B008",
+  "enunciado": "La hipótesis nula de un estudio afirma que:",
+  "opciones": {
+   "a": "El tratamiento nuevo es mejor.",
+   "b": "El tratamiento nuevo es peor.",
+   "c": "La muestra es insuficiente.",
+   "d": "No hay diferencias entre los grupos."
+  },
+  "correcta": "d",
+  "cita": "Fases de un trabajo científico",
+  "explicacion": "La alternativa es la que sostiene que hay diferencias.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B009",
+  "enunciado": "Para ampliar una búsqueda con dos términos sinónimos se utiliza el operador:",
+  "opciones": {
+   "a": "AND.",
+   "b": "NOT.",
+   "c": "NEAR.",
+   "d": "OR."
+  },
+  "correcta": "d",
+  "cita": "Búsqueda bibliográfica",
+  "explicacion": "OR suma los resultados, AND los reduce a los comunes y NOT excluye.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE02-B010",
+  "enunciado": "¿Cuál de las siguientes es una fuente primaria?",
+  "opciones": {
+   "a": "Un artículo original.",
+   "b": "Un índice bibliográfico.",
+   "c": "Una base de datos.",
+   "d": "Una revisión sistemática."
+  },
+  "correcta": "a",
+  "cita": "Búsqueda bibliográfica",
+  "explicacion": "Las otras tres recopilan información ya publicada.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B011",
+  "enunciado": "El tesauro que utiliza MEDLINE para indexar sus documentos es:",
+  "opciones": {
+   "a": "CINAHL.",
+   "b": "DeCS.",
+   "c": "Cuiden.",
+   "d": "MeSH."
+  },
+  "correcta": "d",
+  "cita": "Búsqueda bibliográfica",
+  "explicacion": "Los DeCS son los descriptores en español y portugués; CINAHL y Cuiden son bases de datos.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B012",
+  "enunciado": "Un autor con índice h de 10 tiene:",
+  "opciones": {
+   "a": "Diez trabajos publicados en total.",
+   "b": "Diez trabajos en revistas del primer cuartil.",
+   "c": "Diez trabajos con al menos diez citas cada uno.",
+   "d": "Diez citas en su mejor trabajo."
+  },
+  "correcta": "c",
+  "cita": "Búsqueda bibliográfica",
+  "explicacion": "El índice h mide al autor y el factor de impacto, a la revista.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B013",
+  "enunciado": "Un estudio en el que el investigador asigna al azar a los participantes a un grupo de intervención o de control es:",
+  "opciones": {
+   "a": "Un ensayo clínico aleatorizado.",
+   "b": "Un estudio transversal.",
+   "c": "Un estudio de cohortes.",
+   "d": "Un estudio cuasiexperimental."
+  },
+  "correcta": "a",
+  "cita": "Diseños de investigación",
+  "explicacion": "Intervención, grupo control y azar son sus tres rasgos.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE02-B014",
+  "enunciado": "En un estudio triple ciego desconocen la asignación:",
+  "opciones": {
+   "a": "Solo el participante y su familia.",
+   "b": "Solo el participante y el investigador.",
+   "c": "El investigador, el promotor y el comité de ética.",
+   "d": "El participante, el investigador y quien analiza los datos."
+  },
+  "correcta": "d",
+  "cita": "Diseños de investigación",
+  "explicacion": "En el doble ciego la conoce quien analiza los datos.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B015",
+  "enunciado": "Según el número de mediciones, los estudios se clasifican en:",
+  "opciones": {
+   "a": "Descriptivos y analíticos.",
+   "b": "Observacionales y experimentales.",
+   "c": "Prospectivos y retrospectivos.",
+   "d": "Transversales y longitudinales."
+  },
+  "correcta": "d",
+  "cita": "Diseños de investigación",
+  "explicacion": "La finalidad separa descriptivos y analíticos; la intervención, observacionales y experimentales.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B016",
+  "enunciado": "En la fase I de un ensayo clínico se estudia principalmente:",
+  "opciones": {
+   "a": "La seguridad y la dosis en voluntarios sanos.",
+   "b": "Los efectos adversos raros tras la venta.",
+   "c": "La eficacia frente al tratamiento habitual.",
+   "d": "La relación entre coste y eficacia."
+  },
+  "correcta": "a",
+  "cita": "Diseños de investigación",
+  "explicacion": "La comparación es de la fase III y la farmacovigilancia, de la IV.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B017",
+  "enunciado": "Se numeran los pacientes de una lista y se elige uno de cada cinco. El muestreo es:",
+  "opciones": {
+   "a": "Por cuotas.",
+   "b": "Por conglomerados.",
+   "c": "Sistemático.",
+   "d": "Estratificado."
+  },
+  "correcta": "c",
+  "cita": "Población, muestra y muestreo",
+  "explicacion": "Se elige uno de cada k tras un arranque al azar.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE02-B018",
+  "enunciado": "Para estudiar a personas sin hogar se pide a cada participante que presente a otros. Es un muestreo:",
+  "opciones": {
+   "a": "Aleatorio simple.",
+   "b": "De bola de nieve.",
+   "c": "Por conglomerados.",
+   "d": "Consecutivo."
+  },
+  "correcta": "b",
+  "cita": "Población, muestra y muestreo",
+  "explicacion": "Es útil en poblaciones ocultas o de difícil acceso.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B019",
+  "enunciado": "Se eligen por sorteo seis colegios y se estudia a todo su alumnado. El muestreo es:",
+  "opciones": {
+   "a": "Sistemático.",
+   "b": "Estratificado.",
+   "c": "Por conglomerados.",
+   "d": "Por cuotas."
+  },
+  "correcta": "c",
+  "cita": "Población, muestra y muestreo",
+  "explicacion": "Se sortean grupos naturales completos.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B020",
+  "enunciado": "Señale qué muestreo es no probabilístico:",
+  "opciones": {
+   "a": "Por conglomerados.",
+   "b": "Estratificado.",
+   "c": "Aleatorio simple.",
+   "d": "Por cuotas."
+  },
+  "correcta": "d",
+  "cita": "Población, muestra y muestreo",
+  "explicacion": "En el muestreo por cuotas no interviene el azar.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B021",
+  "enunciado": "Una báscula que siempre marca dos kilos de más es:",
+  "opciones": {
+   "a": "Válida, pero no fiable.",
+   "b": "Fiable y válida.",
+   "c": "Ni fiable ni válida.",
+   "d": "Fiable, pero no válida."
+  },
+  "correcta": "d",
+  "cita": "Recogida de datos, análisis y difusión",
+  "explicacion": "Repite el mismo resultado, pero no mide el peso verdadero.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B022",
+  "enunciado": "El alfa de Cronbach se utiliza para valorar de un cuestionario:",
+  "opciones": {
+   "a": "Su sensibilidad al cambio.",
+   "b": "La concordancia entre dos observadores.",
+   "c": "Su consistencia interna.",
+   "d": "Su factibilidad."
+  },
+  "correcta": "c",
+  "cita": "Recogida de datos, análisis y difusión",
+  "explicacion": "La concordancia entre observadores se mide con el índice kappa.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE02-B023",
+  "enunciado": "¿Qué guía de publicación corresponde a las revisiones sistemáticas?",
+  "opciones": {
+   "a": "COREQ.",
+   "b": "PRISMA.",
+   "c": "STROBE.",
+   "d": "CONSORT."
+  },
+  "correcta": "b",
+  "cita": "Recogida de datos, análisis y difusión",
+  "explicacion": "CONSORT es para ensayos, STROBE para observacionales y COREQ para cualitativos.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE02-B024",
+  "enunciado": "El apartado de un artículo que debe permitir a otros repetir el estudio es:",
+  "opciones": {
+   "a": "Material y métodos.",
+   "b": "Introducción.",
+   "c": "Discusión.",
+   "d": "Conclusiones."
+  },
+  "correcta": "a",
+  "cita": "Recogida de datos, análisis y difusión",
+  "explicacion": "Describe el diseño, la muestra, las variables y el análisis.",
+  "temas": {
+   "sacyl-enf": 102
+  },
+  "probable": false
  }
 ]

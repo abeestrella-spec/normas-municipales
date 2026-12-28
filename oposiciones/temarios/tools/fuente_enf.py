@@ -8,6 +8,9 @@ Cada fuente reúne en un solo archivo lo que el resto del proyecto guarda por se
   @@MAPA           Markdown para markmap
   @@AUDIO título   líneas «A: ...» y «B: ...»
   @@PREG           «Q: enunciado» (Q! = probable), «+ buena», tres «- mala», «C: cita», «E: explicación»
+El banco ampliado de cada módulo está en temarios/src/enf/banco/<MÓDULO>.txt, una pregunta por línea:
+  «#C cita» fija la cita de las líneas siguientes
+  «enunciado | buena | mala | mala | mala | explicación» («!» al principio = probable)
 """
 import glob
 import json
@@ -60,6 +63,27 @@ def preguntas(mod, cuerpo, tema):
     return salida
 
 
+def banco(mod, tema):
+    ruta, salida, cita = f'{R}/src/enf/banco/{mod}.txt', [], None
+    if not os.path.exists(ruta):
+        return salida
+    for linea in filter(None, map(str.strip, open(ruta, encoding='utf-8'))):
+        if linea.startswith('#C '):
+            cita = linea[3:].strip()
+            continue
+        campos = [c.strip() for c in linea.lstrip('!').split(' | ')]
+        campos[1:] = [c if c[-1:] in '.?!»…' and not c.endswith('»') else c + '.' for c in campos[1:]]
+        assert len(campos) == 6 and all(campos) and cita, f'{mod}: línea del banco mal escrita: {linea}'
+        opciones = campos[1:5]
+        assert len(set(opciones)) == 4, f'{mod}: opciones repetidas: {linea}'
+        ident = f'{mod}-B{len(salida) + 1:03d}'
+        random.Random(ident).shuffle(opciones)
+        salida.append({'id': ident, 'enunciado': campos[0], 'opciones': dict(zip('abcd', opciones)),
+                       'correcta': 'abcd'[opciones.index(campos[1])], 'cita': cita, 'explicacion': campos[5],
+                       'temas': {CONV: tema}, 'probable': linea.startswith('!')})
+    return salida
+
+
 def modulo(ruta):
     mod = os.path.basename(ruta)[:-3]
     p = partes(open(ruta, encoding='utf-8').read())
@@ -73,7 +97,7 @@ def modulo(ruta):
         'tarjetas.json': tarjetas(mod, p['TARJETAS'][1], secciones),
         'audio.json': {'personajes': {'A': 'Lucía, preparadora', 'B': 'Marcos, opositor'},
                        'episodios': [{'id': 'ep1', 'titulo': p['AUDIO'][0], 'temas': {CONV: [int(tema)]}, 'lineas': lineas}]},
-        'preguntas.json': preguntas(mod, p['PREG'][1], int(tema)),
+        'preguntas.json': preguntas(mod, p['PREG'][1], int(tema)) + banco(mod, int(tema)),
     }
     destino = f'{R}/modulos/{mod}'
     os.makedirs(destino, exist_ok=True)

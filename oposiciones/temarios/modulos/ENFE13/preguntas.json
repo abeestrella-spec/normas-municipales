@@ -185,5 +185,481 @@
    "sacyl-enf": 113
   },
   "probable": false
+ },
+ {
+  "id": "ENFE13-B001",
+  "enunciado": "El proceso que destruye todas las formas de vida microbiana, incluidas las esporas, es:",
+  "opciones": {
+   "a": "La desinfección de alto nivel.",
+   "b": "La esterilización.",
+   "c": "La antisepsia.",
+   "d": "La limpieza."
+  },
+  "correcta": "b",
+  "cita": "Limpieza, desinfección y esterilización",
+  "explicacion": "La desinfección no garantiza la eliminación de todas las esporas.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE13-B002",
+  "enunciado": "El primer paso antes de desinfectar o esterilizar cualquier material es:",
+  "opciones": {
+   "a": "El lubricado.",
+   "b": "La limpieza.",
+   "c": "El empaquetado.",
+   "d": "El control biológico."
+  },
+  "correcta": "b",
+  "cita": "Limpieza, desinfección y esterilización",
+  "explicacion": "La materia orgánica impide que actúen los demás procesos.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B003",
+  "enunciado": "Según Spaulding, un fonendoscopio es un material:",
+  "opciones": {
+   "a": "Estéril.",
+   "b": "No crítico.",
+   "c": "Crítico.",
+   "d": "Semicrítico."
+  },
+  "correcta": "b",
+  "cita": "Limpieza, desinfección y esterilización",
+  "explicacion": "Solo toca piel intacta y basta una desinfección de bajo nivel.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B004",
+  "enunciado": "Según la clasificación de Spaulding, una sonda vesical es un material:",
+  "opciones": {
+   "a": "Semicrítico.",
+   "b": "Crítico.",
+   "c": "De bajo nivel.",
+   "d": "No crítico."
+  },
+  "correcta": "b",
+  "cita": "Limpieza, desinfección y esterilización",
+  "explicacion": "Accede a una cavidad estéril y debe ser estéril.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B005",
+  "enunciado": "El método de esterilización de elección para el instrumental metálico resistente al calor es:",
+  "opciones": {
+   "a": "El óxido de etileno.",
+   "b": "La radiación gamma.",
+   "c": "El calor seco.",
+   "d": "El vapor en autoclave."
+  },
+  "correcta": "d",
+  "cita": "Limpieza, desinfección y esterilización",
+  "explicacion": "Es rápido, eficaz y no deja residuos tóxicos.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B006",
+  "enunciado": "Un ciclo habitual de autoclave es:",
+  "opciones": {
+   "a": "134 °C durante 3 a 7 minutos.",
+   "b": "60 °C durante 1 hora.",
+   "c": "100 °C durante 20 minutos.",
+   "d": "160 °C durante 15 minutos."
+  },
+  "correcta": "a",
+  "cita": "Limpieza, desinfección y esterilización",
+  "explicacion": "También 121 °C durante 15-20 minutos.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B007",
+  "enunciado": "¿Qué material no puede esterilizarse con gas plasma de peróxido de hidrógeno?",
+  "opciones": {
+   "a": "Ópticas rígidas.",
+   "b": "Instrumental termosensible.",
+   "c": "Cables eléctricos.",
+   "d": "Gasas de algodón."
+  },
+  "correcta": "d",
+  "cita": "Limpieza, desinfección y esterilización",
+  "explicacion": "No admite celulosa, líquidos ni polvos.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE13-B008",
+  "enunciado": "Un inconveniente del óxido de etileno es que:",
+  "opciones": {
+   "a": "Necesita más de 160 °C.",
+   "b": "Solo sirve para metales.",
+   "c": "Es tóxico y exige una aireación larga.",
+   "d": "No penetra en los envases."
+  },
+  "correcta": "c",
+  "cita": "Limpieza, desinfección y esterilización",
+  "explicacion": "Además es carcinógeno.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B009",
+  "enunciado": "El test de Bowie-Dick comprueba:",
+  "opciones": {
+   "a": "La eficacia del antiséptico.",
+   "b": "La penetración del vapor en el autoclave.",
+   "c": "La limpieza de las manos.",
+   "d": "La caducidad del envase."
+  },
+  "correcta": "b",
+  "cita": "Limpieza, desinfección y esterilización",
+  "explicacion": "Se realiza cada día.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B010",
+  "enunciado": "Para el control biológico del autoclave se utilizan esporas de:",
+  "opciones": {
+   "a": "Clostridium tetani.",
+   "b": "Clostridioides difficile.",
+   "c": "Bacillus atrophaeus.",
+   "d": "Geobacillus stearothermophilus."
+  },
+  "correcta": "d",
+  "cita": "Limpieza, desinfección y esterilización",
+  "explicacion": "Bacillus atrophaeus se usa con óxido de etileno y calor seco.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B011",
+  "enunciado": "Un paquete estéril se considera contaminado si:",
+  "opciones": {
+   "a": "Lleva la cinta virada.",
+   "b": "Se esterilizó hace dos días.",
+   "c": "Está húmedo.",
+   "d": "Se guardó a 20 °C."
+  },
+  "correcta": "c",
+  "cita": "Limpieza, desinfección y esterilización",
+  "explicacion": "Tampoco sirve si está roto, abierto o caducado.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B012",
+  "enunciado": "El antiséptico de primera elección para la piel antes de insertar un catéter venoso central es:",
+  "opciones": {
+   "a": "Alcohol de 96°.",
+   "b": "Clorhexidina alcohólica al 2 %.",
+   "c": "Povidona yodada al 1 %.",
+   "d": "Agua oxigenada al 3 %."
+  },
+  "correcta": "b",
+  "cita": "Antisépticos",
+  "explicacion": "Combina rapidez y efecto residual prolongado.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE13-B013",
+  "enunciado": "La povidona yodada debe evitarse en:",
+  "opciones": {
+   "a": "Pacientes hipertensos.",
+   "b": "Pacientes con asma.",
+   "c": "Pacientes con enfermedad tiroidea.",
+   "d": "Pacientes con artrosis."
+  },
+  "correcta": "c",
+  "cita": "Antisépticos",
+  "explicacion": "También en embarazo, lactancia y recién nacidos.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B014",
+  "enunciado": "¿Qué producto es adecuado para desinfectar superficies ante Clostridioides difficile?",
+  "opciones": {
+   "a": "Alcohol de 70°.",
+   "b": "Clorhexidina acuosa.",
+   "c": "Amonio cuaternario.",
+   "d": "Hipoclorito sódico."
+  },
+  "correcta": "d",
+  "cita": "Antisépticos",
+  "explicacion": "El alcohol no destruye sus esporas.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B015",
+  "enunciado": "La duración recomendada del lavado de manos con agua y jabón es de:",
+  "opciones": {
+   "a": "5 a 10 segundos.",
+   "b": "40 a 60 segundos.",
+   "c": "3 a 5 minutos.",
+   "d": "15 a 20 segundos."
+  },
+  "correcta": "b",
+  "cita": "Infección nosocomial e higiene de manos",
+  "explicacion": "Con solución hidroalcohólica bastan 20-30 segundos.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE13-B016",
+  "enunciado": "Las infecciones de una herida quirúrgica con implante se vigilan durante:",
+  "opciones": {
+   "a": "30 días.",
+   "b": "90 días.",
+   "c": "1 año.",
+   "d": "7 días."
+  },
+  "correcta": "b",
+  "cita": "Infección nosocomial e higiene de manos",
+  "explicacion": "Sin implante, el plazo es de 30 días.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B017",
+  "enunciado": "Según el EPINE 2025, la localización más frecuente de las infecciones relacionadas con la asistencia fue:",
+  "opciones": {
+   "a": "La digestiva.",
+   "b": "La cutánea.",
+   "c": "La respiratoria.",
+   "d": "La urinaria."
+  },
+  "correcta": "c",
+  "cita": "Infección nosocomial e higiene de manos",
+  "explicacion": "Supuso el 22,8 %, seguida de la quirúrgica, 20,9 %.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B018",
+  "enunciado": "Señale un factor de riesgo intrínseco de infección hospitalaria:",
+  "opciones": {
+   "a": "El catéter venoso.",
+   "b": "La diabetes.",
+   "c": "La sonda vesical.",
+   "d": "La ventilación mecánica."
+  },
+  "correcta": "b",
+  "cita": "Infección nosocomial e higiene de manos",
+  "explicacion": "Es propio del paciente; los otros proceden de la asistencia.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B019",
+  "enunciado": "Un paciente con meningitis meningocócica requiere precauciones:",
+  "opciones": {
+   "a": "Aéreas.",
+   "b": "Solo de contacto.",
+   "c": "Por gotas.",
+   "d": "De aislamiento inverso."
+  },
+  "correcta": "c",
+  "cita": "Aislamiento hospitalario",
+  "explicacion": "Las gotas miden más de 5 micras y llegan hasta 1-2 metros.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE13-B020",
+  "enunciado": "La habitación de un paciente con tuberculosis bacilífera debe tener:",
+  "opciones": {
+   "a": "Cama compartida con otro paciente.",
+   "b": "Presión positiva y puerta cerrada.",
+   "c": "Presión negativa y puerta cerrada.",
+   "d": "Puerta abierta y ventilador."
+  },
+  "correcta": "c",
+  "cita": "Aislamiento hospitalario",
+  "explicacion": "La presión negativa evita que el aire salga al pasillo.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B021",
+  "enunciado": "¿Cuál de las siguientes requiere precauciones de contacto?",
+  "opciones": {
+   "a": "Tosferina.",
+   "b": "Tuberculosis.",
+   "c": "Parotiditis.",
+   "d": "Sarna."
+  },
+  "correcta": "d",
+  "cita": "Aislamiento hospitalario",
+  "explicacion": "La tuberculosis es aérea y las otras dos, por gotas.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B022",
+  "enunciado": "El orden correcto para ponerse el equipo de protección es:",
+  "opciones": {
+   "a": "Mascarilla, guantes, bata y gafas.",
+   "b": "Gafas, guantes, mascarilla y bata.",
+   "c": "Guantes, bata, mascarilla y gafas.",
+   "d": "Bata, mascarilla, gafas y guantes."
+  },
+  "correcta": "d",
+  "cita": "Aislamiento hospitalario",
+  "explicacion": "Los guantes, al final, cubren el puño de la bata.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B023",
+  "enunciado": "Un profesional con alergia al látex debe tener precaución con:",
+  "opciones": {
+   "a": "La naranja.",
+   "b": "La manzana.",
+   "c": "El arroz.",
+   "d": "El plátano."
+  },
+  "correcta": "d",
+  "cita": "Aislamiento hospitalario",
+  "explicacion": "El síndrome látex-fruta incluye también aguacate, kiwi y castaña.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B024",
+  "enunciado": "Una gasa manchada procedente de una cura no infecciosa se elimina en el grupo:",
+  "opciones": {
+   "a": "I.",
+   "b": "III.",
+   "c": "IV.",
+   "d": "II."
+  },
+  "correcta": "d",
+  "cita": "Residuos sanitarios. Decreto 204/1994",
+  "explicacion": "Son residuos sanitarios no específicos, en bolsa verde.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE13-B025",
+  "enunciado": "Las agujas usadas pertenecen al grupo:",
+  "opciones": {
+   "a": "I.",
+   "b": "II.",
+   "c": "IV.",
+   "d": "III."
+  },
+  "correcta": "d",
+  "cita": "Residuos sanitarios. Decreto 204/1994",
+  "explicacion": "Van en contenedor rígido.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B026",
+  "enunciado": "El contenedor de punzantes se debe cerrar cuando está lleno en:",
+  "opciones": {
+   "a": "Tres cuartas partes.",
+   "b": "Su totalidad.",
+   "c": "Una cuarta parte.",
+   "d": "Un tercio."
+  },
+  "correcta": "a",
+  "cita": "Residuos sanitarios. Decreto 204/1994",
+  "explicacion": "Evita pinchazos al introducir más material.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B027",
+  "enunciado": "En Castilla y León, los residuos del grupo III se retiran de la unidad, una vez cerrados, como máximo cada:",
+  "opciones": {
+   "a": "7 días.",
+   "b": "12 horas.",
+   "c": "72 horas.",
+   "d": "24 horas."
+  },
+  "correcta": "b",
+  "cita": "Residuos sanitarios. Decreto 204/1994",
+  "explicacion": "Las 72 horas son para el almacén central.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE13-B028",
+  "enunciado": "Un medicamento caducado se clasifica en el grupo:",
+  "opciones": {
+   "a": "I.",
+   "b": "II.",
+   "c": "IV.",
+   "d": "III."
+  },
+  "correcta": "c",
+  "cita": "Residuos sanitarios. Decreto 204/1994",
+  "explicacion": "Tiene normativa específica, igual que los citostáticos.",
+  "temas": {
+   "sacyl-enf": 113
+  },
+  "probable": false
  }
 ]

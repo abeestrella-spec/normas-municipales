@@ -1,0 +1,914 @@
+[
+ {
+  "id": "EDIF2-B001",
+  "enunciado": "La técnica 3DWF busca principalmente:",
+  "opciones": {
+   "a": "Proteger la fachada.",
+   "b": "Enfriar los gases para avanzar con seguridad.",
+   "c": "Apagar un incendio ventilado.",
+   "d": "Extraer el humo."
+  },
+  "correcta": "b",
+  "cita": "Técnicas de extinción, ap. 1",
+  "explicacion": "Usa gotas finas.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B002",
+  "enunciado": "¿Quiénes pusieron en práctica el 3DWF en los años 80?",
+  "opciones": {
+   "a": "Gisselson y Rosander.",
+   "b": "Robles y Medina.",
+   "c": "Grimwood y Hartin.",
+   "d": "Elvira y Hernando."
+  },
+  "correcta": "a",
+  "cita": "Técnicas de extinción, ap. 1",
+  "explicacion": "Dos bomberos de Estocolmo.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B003",
+  "enunciado": "Los estudios de UL y NIST concluyen que en los incendios actuales hace falta:",
+  "opciones": {
+   "a": "Solo ventilación.",
+   "b": "Solo espuma.",
+   "c": "Más caudal.",
+   "d": "Menos caudal."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 1",
+  "explicacion": "Por los materiales sintéticos y su mayor potencia.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B004",
+  "enunciado": "Con el caudal adecuado, el agua total empleada:",
+  "opciones": {
+   "a": "Es menor.",
+   "b": "Es mayor.",
+   "c": "Se duplica.",
+   "d": "No cambia."
+  },
+  "correcta": "a",
+  "cita": "Técnicas de extinción, ap. 1",
+  "explicacion": "Mucho caudal y poca agua.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B005",
+  "enunciado": "El caudal que apaga con el mejor equilibrio entre agua y tiempo es el:",
+  "opciones": {
+   "a": "Máximo disponible.",
+   "b": "Óptimo.",
+   "c": "Máximo manejable.",
+   "d": "Crítico."
+  },
+  "correcta": "b",
+  "cita": "Técnicas de extinción, ap. 2",
+  "explicacion": "El crítico solo controla.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B006",
+  "enunciado": "El caudal táctico es aquel que:",
+  "opciones": {
+   "a": "Está disponible y puede manejarse.",
+   "b": "Solo controla la propagación.",
+   "c": "Usa la línea de 25 mm.",
+   "d": "Da la bomba como máximo."
+  },
+  "correcta": "a",
+  "cita": "Técnicas de extinción, ap. 2",
+  "explicacion": "En vivienda, 400 l/min.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B007",
+  "enunciado": "El enfriamiento teórico del agua es de:",
+  "opciones": {
+   "a": "0,26 MJ por litro.",
+   "b": "2,6 MJ por litro.",
+   "c": "4,3 MJ por litro.",
+   "d": "26 MJ por litro."
+  },
+  "correcta": "b",
+  "cita": "Técnicas de extinción, ap. 2",
+  "explicacion": "4,32 MW por cada 100 l/min.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B008",
+  "enunciado": "Con 200 l/min, la capacidad teórica de enfriamiento es de unos:",
+  "opciones": {
+   "a": "2,6 MW.",
+   "b": "4,3 MW.",
+   "c": "8,6 MW.",
+   "d": "17,3 MW."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 2",
+  "explicacion": "4,32 por cada 100 l/min.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B009",
+  "enunciado": "Cerrar puertas o colocar cortinas para quitar aire al incendio es:",
+  "opciones": {
+   "a": "VPN.",
+   "b": "VPP ofensiva.",
+   "c": "Antiventilación.",
+   "d": "Ventilación natural."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 3",
+  "explicacion": "Baja la potencia del incendio limitado por ventilación.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B010",
+  "enunciado": "En la ventilación por presión negativa (VPN), el ventilador:",
+  "opciones": {
+   "a": "Se coloca junto al hidrante.",
+   "b": "Mete aire en el edificio.",
+   "c": "Arrastra el humo hacia fuera.",
+   "d": "Enfría los gases."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 3",
+  "explicacion": "La VPP es la que mete aire.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B011",
+  "enunciado": "En la VPP defensiva, el aire:",
+  "opciones": {
+   "a": "Incide en el fuego.",
+   "b": "Se mezcla con agua.",
+   "c": "No llega al fuego.",
+   "d": "Sale por la misma puerta."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 3",
+  "explicacion": "Protege, por ejemplo, la escalera.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B012",
+  "enunciado": "La extinción directa se realiza con chorro:",
+  "opciones": {
+   "a": "En pulsaciones.",
+   "b": "De cortina.",
+   "c": "Sólido.",
+   "d": "Pulverizado ancho."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 4",
+  "explicacion": "Dirigido al combustible.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B013",
+  "enunciado": "Si el chorro sólido rebota en una pared para alcanzar el fuego, el ataque es:",
+  "opciones": {
+   "a": "Ofensivo 2D.",
+   "b": "Indirecto.",
+   "c": "Exterior.",
+   "d": "De rociado."
+  },
+  "correcta": "b",
+  "cita": "Técnicas de extinción, ap. 4",
+  "explicacion": "Es una variante de la extinción directa.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B014",
+  "enunciado": "El rociado de superficies pretende evitar:",
+  "opciones": {
+   "a": "La pirólisis.",
+   "b": "La cavitación.",
+   "c": "La hiponatremia.",
+   "d": "El efecto Venturi."
+  },
+  "correcta": "a",
+  "cita": "Técnicas de extinción, ap. 4",
+  "explicacion": "Enfría materiales que aún no arden.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B015",
+  "enunciado": "La extinción indirecta (2D) consiste en:",
+  "opciones": {
+   "a": "Atacar desde la calle.",
+   "b": "Lanzar espuma al techo.",
+   "c": "Enfriar gases con pulsaciones.",
+   "d": "Crear vapor en superficies calientes y cerrar."
+  },
+  "correcta": "d",
+  "cita": "Técnicas de extinción, ap. 4",
+  "explicacion": "Con chorro pulverizado estrecho.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B016",
+  "enunciado": "La técnica de atenuación de llamas sirve para frenar:",
+  "opciones": {
+   "a": "La brasa.",
+   "b": "El plano neutro.",
+   "c": "La ventilación.",
+   "d": "El rollover."
+  },
+  "correcta": "d",
+  "cita": "Técnicas de extinción, ap. 4",
+  "explicacion": "Se aplica pulverizado en barridos.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B017",
+  "enunciado": "El ataque ofensivo exterior se realiza:",
+  "opciones": {
+   "a": "Desde el tejado, con espuma.",
+   "b": "Desde la calle, con chorro sólido al techo.",
+   "c": "Desde el pasillo, con pulsaciones.",
+   "d": "Desde la escalera, con pulverizado."
+  },
+  "correcta": "b",
+  "cita": "Técnicas de extinción, ap. 4",
+  "explicacion": "También llamado ablandado.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B018",
+  "enunciado": "El objetivo de enfriar los gases es:",
+  "opciones": {
+   "a": "Apagar la brasa.",
+   "b": "Sacarlos del rango de inflamabilidad.",
+   "c": "Subir la presión del recinto.",
+   "d": "Aumentar la visibilidad exterior."
+  },
+  "correcta": "b",
+  "cita": "Técnicas de extinción, ap. 4",
+  "explicacion": "Mediante pulsaciones.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B019",
+  "enunciado": "La VPN hidráulica consiste en:",
+  "opciones": {
+   "a": "Inundar el recinto.",
+   "b": "Arrastrar el humo con un chorro abierto hacia fuera.",
+   "c": "Cerrar la puerta.",
+   "d": "Meter aire con un ventilador."
+  },
+  "correcta": "b",
+  "cita": "Técnicas de extinción, ap. 4",
+  "explicacion": "Se hace desde dentro, por una ventana.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B020",
+  "enunciado": "Las Emergencias ERA se activan cuando:",
+  "opciones": {
+   "a": "Hay que evacuar el edificio.",
+   "b": "Falta agua en la bomba.",
+   "c": "Se detecta gas.",
+   "d": "Alguien con equipo de respiración queda atrapado, perdido o accidentado."
+  },
+  "correcta": "d",
+  "cita": "Técnicas de extinción, ap. 5",
+  "explicacion": "Conocidas como May Day.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B021",
+  "enunciado": "La presión de rotura de la manguera de 25 mm es de:",
+  "opciones": {
+   "a": "40 bar.",
+   "b": "60 bar.",
+   "c": "85 bar.",
+   "d": "120 bar."
+  },
+  "correcta": "d",
+  "cita": "Técnicas de extinción, ap. 6",
+  "explicacion": "40 es la de trabajo.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B022",
+  "enunciado": "La presión de trabajo de la manguera de 25 mm es de:",
+  "opciones": {
+   "a": "16 bar.",
+   "b": "21 bar.",
+   "c": "40 bar.",
+   "d": "120 bar."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 6",
+  "explicacion": "Se usa en alta presión.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B023",
+  "enunciado": "La manguera de 38 mm del Cuerpo es de material:",
+  "opciones": {
+   "a": "Metálico.",
+   "b": "Polietileno rígido.",
+   "c": "Caucho.",
+   "d": "Textil."
+  },
+  "correcta": "d",
+  "cita": "Técnicas de extinción, ap. 6",
+  "explicacion": "Mide 30 metros y tiene dos capas.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B024",
+  "enunciado": "La presión de rotura de la manguera de 45 mm es de:",
+  "opciones": {
+   "a": "21 bar.",
+   "b": "50 bar.",
+   "c": "60 bar.",
+   "d": "120 bar."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 6",
+  "explicacion": "La de 70 rompe a 50.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B025",
+  "enunciado": "La presión de rotura de la manguera de 38 mm es de:",
+  "opciones": {
+   "a": "50 bar.",
+   "b": "60 bar.",
+   "c": "85 bar.",
+   "d": "120 bar."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 6",
+  "explicacion": "Trabaja a 21 bar.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B026",
+  "enunciado": "La longitud de los tramos de manguera de caucho es de:",
+  "opciones": {
+   "a": "10 m.",
+   "b": "15 m.",
+   "c": "20 m.",
+   "d": "30 m."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 6",
+  "explicacion": "30 metros es la textil de 38.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B027",
+  "enunciado": "Una ventaja de la manguera textil frente a la de caucho es que:",
+  "opciones": {
+   "a": "Gira en poco espacio sin doblarse.",
+   "b": "Aguanta mejor los pinchazos.",
+   "c": "Resiste mejor los roces.",
+   "d": "Pesa más."
+  },
+  "correcta": "a",
+  "cita": "Técnicas de extinción, ap. 6",
+  "explicacion": "Gira en 50 centímetros.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B028",
+  "enunciado": "Entre las mangueras de caucho, a mayor diámetro:",
+  "opciones": {
+   "a": "Menor peso.",
+   "b": "Igual presión de rotura.",
+   "c": "Menor presión de rotura.",
+   "d": "Mayor presión de rotura."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 6",
+  "explicacion": "120, 60 y 50 bar.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B029",
+  "enunciado": "Una ventaja de la manguera de caucho es su mayor:",
+  "opciones": {
+   "a": "Resistencia.",
+   "b": "Longitud por tramo.",
+   "c": "Facilidad para deslizarse.",
+   "d": "Ligereza."
+  },
+  "correcta": "a",
+  "cita": "Técnicas de extinción, ap. 6",
+  "explicacion": "A cambio, pesa más.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B030",
+  "enunciado": "En la IHT, la línea de abastecimiento va:",
+  "opciones": {
+   "a": "De la autobomba al portal, con 45 mm.",
+   "b": "Del hidrante a la autobomba, con 70 mm.",
+   "c": "Del portal al punto base, con 38 mm.",
+   "d": "Del punto base al fuego, con 25 mm."
+  },
+  "correcta": "b",
+  "cita": "Técnicas de extinción, IHT",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B031",
+  "enunciado": "La bifurcación 70/45 de la IHT se coloca en:",
+  "opciones": {
+   "a": "El punto base.",
+   "b": "La autobomba.",
+   "c": "La calle, junto a la puerta.",
+   "d": "El rellano del fuego."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, IHT",
+  "explicacion": "Es el punto de acometida.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B032",
+  "enunciado": "La línea de transporte que sube por la escalera en la IHT es de:",
+  "opciones": {
+   "a": "25 mm.",
+   "b": "38 mm.",
+   "c": "45 mm.",
+   "d": "70 mm."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, IHT",
+  "explicacion": "La acometida es de 70 y la extinción, de 38.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B033",
+  "enunciado": "La línea de extinción de la IHT es de:",
+  "opciones": {
+   "a": "25 mm.",
+   "b": "38 mm.",
+   "c": "45 mm.",
+   "d": "70 mm."
+  },
+  "correcta": "b",
+  "cita": "Técnicas de extinción, IHT",
+  "explicacion": "Sale del punto base.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B034",
+  "enunciado": "El punto base de la IHT debe estar en un lugar:",
+  "opciones": {
+   "a": "Seguro y sin humo.",
+   "b": "En la cubierta.",
+   "c": "Junto al fuego.",
+   "d": "En la calle."
+  },
+  "correcta": "a",
+  "cita": "Técnicas de extinción, IHT",
+  "explicacion": "Es una bifurcación 45/45.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B035",
+  "enunciado": "El plegado que se lanza y hay que extender entero antes de dar agua es el:",
+  "opciones": {
+   "a": "Zeta.",
+   "b": "Cleveland.",
+   "c": "Doble.",
+   "d": "De bolsa."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 8",
+  "explicacion": "El Cleveland puede cargarse plegado.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B036",
+  "enunciado": "Las devanaderas se utilizan para la manguera de:",
+  "opciones": {
+   "a": "25 mm.",
+   "b": "38 mm.",
+   "c": "45 mm.",
+   "d": "70 mm."
+  },
+  "correcta": "a",
+  "cita": "Técnicas de extinción, ap. 8",
+  "explicacion": "Pesan de 12 a 16 kg.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B037",
+  "enunciado": "La bolsa que incorpora un codo es la:",
+  "opciones": {
+   "a": "SOS.",
+   "b": "De transporte.",
+   "c": "Cleveland.",
+   "d": "De ataque."
+  },
+  "correcta": "a",
+  "cita": "Técnicas de extinción, ap. 8",
+  "explicacion": "La de ataque lleva bifurcación.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B038",
+  "enunciado": "El esfuerzo de arrastre máximo recomendado para quien lleva la lanza es de:",
+  "opciones": {
+   "a": "20 a 25 kg.",
+   "b": "12 a 14 kg.",
+   "c": "5 a 7 kg.",
+   "d": "30 a 35 kg."
+  },
+  "correcta": "b",
+  "cita": "Técnicas de extinción, ap. 9",
+  "explicacion": "Se alcanza antes con mangueras gruesas.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B039",
+  "enunciado": "Con manguera de 45 mm en recto, el esfuerzo máximo se alcanza a los:",
+  "opciones": {
+   "a": "8 a 10 m.",
+   "b": "15 a 18 m.",
+   "c": "2 a 3 m.",
+   "d": "25 a 30 m."
+  },
+  "correcta": "a",
+  "cita": "Técnicas de extinción, ap. 9",
+  "explicacion": "Con 38 mm, a los 15 a 18.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B040",
+  "enunciado": "La causa principal de muerte en los incendios es:",
+  "opciones": {
+   "a": "La deshidratación.",
+   "b": "Los derrumbes.",
+   "c": "Respirar los gases.",
+   "d": "Las quemaduras."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 10",
+  "explicacion": "El CO se une a la hemoglobina.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B041",
+  "enunciado": "El CO₂ y el HCN provocan que la víctima:",
+  "opciones": {
+   "a": "Respire más despacio.",
+   "b": "Respire más deprisa.",
+   "c": "Pierda el olfato.",
+   "d": "Baje su temperatura."
+  },
+  "correcta": "b",
+  "cita": "Técnicas de extinción, ap. 10",
+  "explicacion": "Así inhala más tóxicos.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B042",
+  "enunciado": "La visibilidad límite para evacuar con seguridad es de:",
+  "opciones": {
+   "a": "1 metro.",
+   "b": "3 metros.",
+   "c": "10 metros.",
+   "d": "25 metros."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 10",
+  "explicacion": "Por debajo la gente se desorienta.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B043",
+  "enunciado": "En la habitación de un incendio desarrollado, el límite de supervivencia llega:",
+  "opciones": {
+   "a": "A los 10 minutos.",
+   "b": "A los 20 minutos.",
+   "c": "Al cabo de una hora.",
+   "d": "Antes de 6 minutos."
+  },
+  "correcta": "d",
+  "cita": "Técnicas de extinción, ap. 10",
+  "explicacion": "Tras una puerta cerrada, al menos 10 minutos.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B044",
+  "enunciado": "De dentro afuera, la primera capa del chaquetón de intervención es:",
+  "opciones": {
+   "a": "El tejido exterior.",
+   "b": "El tejido interno.",
+   "c": "La membrana impermeable.",
+   "d": "La barrera térmica."
+  },
+  "correcta": "b",
+  "cita": "Técnicas de extinción, ap. 11",
+  "explicacion": "Le siguen membrana, barrera térmica y tejido exterior.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B045",
+  "enunciado": "El verdugo exigido en incendios de interior es de:",
+  "opciones": {
+   "a": "Neopreno.",
+   "b": "Dos capas.",
+   "c": "Una capa.",
+   "d": "Tres capas."
+  },
+  "correcta": "b",
+  "cita": "Técnicas de extinción, ap. 11",
+  "explicacion": "El forestal, de una capa, no vale.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B046",
+  "enunciado": "La temperatura central normal del cuerpo es de:",
+  "opciones": {
+   "a": "39 ± 1 °C.",
+   "b": "36 ± 2 °C.",
+   "c": "37 ± 1 °C.",
+   "d": "35 ± 1 °C."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 12",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B047",
+  "enunciado": "El órgano que controla la temperatura corporal es:",
+  "opciones": {
+   "a": "El hígado.",
+   "b": "El páncreas.",
+   "c": "El hipotálamo.",
+   "d": "El cerebelo."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 12",
+  "explicacion": "La sed no es un buen indicador del estrés térmico.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF2-B048",
+  "enunciado": "Una forma rápida de bajar la temperatura tras la intervención es:",
+  "opciones": {
+   "a": "Mantener puesto el equipo.",
+   "b": "Correr suavemente.",
+   "c": "Meter manos y brazos en agua fría.",
+   "d": "Beber alcohol."
+  },
+  "correcta": "c",
+  "cita": "Técnicas de extinción, ap. 12",
+  "explicacion": "Es la inmersión de antebrazos.",
+  "temas": {
+   "cam-bombero": 18,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ }
+]

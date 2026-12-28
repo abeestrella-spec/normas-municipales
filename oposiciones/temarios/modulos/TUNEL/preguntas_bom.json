@@ -1,0 +1,716 @@
+[
+ {
+  "id": "TUNEL-B001",
+  "enunciado": "¿Qué factor agrava los incendios en túneles?",
+  "opciones": {
+   "a": "La falta de tráfico.",
+   "b": "Los pocos accesos.",
+   "c": "La abundancia de luz.",
+   "d": "La dispersión del calor."
+  },
+  "correcta": "b",
+  "cita": "Túneles, ap. 1",
+  "explicacion": "También el recorrido largo.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B002",
+  "enunciado": "En un incendio en túnel, la temperatura:",
+  "opciones": {
+   "a": "Sube despacio.",
+   "b": "Baja por la ventilación natural.",
+   "c": "Sube muy rápido.",
+   "d": "Se mantiene estable."
+  },
+  "correcta": "c",
+  "cita": "Túneles, ap. 1",
+  "explicacion": "El calor no se escapa.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B003",
+  "enunciado": "Un problema habitual de comunicaciones en un túnel es que:",
+  "opciones": {
+   "a": "No existen cámaras.",
+   "b": "El teléfono de emergencia está prohibido.",
+   "c": "La radio puede fallar.",
+   "d": "Hay demasiada cobertura."
+  },
+  "correcta": "c",
+  "cita": "Túneles, ap. 1",
+  "explicacion": "Hay que prever alternativas.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B004",
+  "enunciado": "En un túnel con pendiente, el aire caliente tiende a ir hacia:",
+  "opciones": {
+   "a": "El centro.",
+   "b": "La boca baja.",
+   "c": "La boca alta.",
+   "d": "Los puestos de emergencia."
+  },
+  "correcta": "c",
+  "cita": "Túneles, ap. 2",
+  "explicacion": "Como en una chimenea.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B005",
+  "enunciado": "La separación en capas de humo arriba y aire limpio abajo se llama:",
+  "opciones": {
+   "a": "Backlayering.",
+   "b": "Estratificación.",
+   "c": "Efecto pistón.",
+   "d": "Turbulencia."
+  },
+  "correcta": "b",
+  "cita": "Túneles, ap. 2",
+  "explicacion": "Se da al empezar el fuego.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B006",
+  "enunciado": "Un aire demasiado rápido sobre las capas de humo:",
+  "opciones": {
+   "a": "Las comprime en el techo.",
+   "b": "Las rompe.",
+   "c": "Las mantiene.",
+   "d": "Las enfría sin moverlas."
+  },
+  "correcta": "b",
+  "cita": "Túneles, ap. 2",
+  "explicacion": "El humo llena toda la sección.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B007",
+  "enunciado": "Al alejarse del foco, el humo:",
+  "opciones": {
+   "a": "Se vuelve inodoro.",
+   "b": "Desaparece.",
+   "c": "Se enfría y baja.",
+   "d": "Se calienta y sube."
+  },
+  "correcta": "c",
+  "cita": "Túneles, ap. 2",
+  "explicacion": "Acaba llenando la sección.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B008",
+  "enunciado": "La diferencia de presión entre las bocas de un túnel se debe sobre todo a:",
+  "opciones": {
+   "a": "El viento.",
+   "b": "Los extintores.",
+   "c": "El asfalto.",
+   "d": "La iluminación."
+  },
+  "correcta": "a",
+  "cita": "Túneles, ap. 2",
+  "explicacion": "Empuja el aire hacia una boca.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B009",
+  "enunciado": "La ventilación natural es propia de túneles:",
+  "opciones": {
+   "a": "Largos.",
+   "b": "Submarinos.",
+   "c": "De doble tubo.",
+   "d": "Cortos."
+  },
+  "correcta": "d",
+  "cita": "Túneles, ap. 3",
+  "explicacion": "No usa ventiladores.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B010",
+  "enunciado": "El sistema que empuja el aire a lo largo del túnel con ventiladores en el techo es:",
+  "opciones": {
+   "a": "Transversal.",
+   "b": "Natural.",
+   "c": "Semitransversal.",
+   "d": "Longitudinal."
+  },
+  "correcta": "d",
+  "cita": "Túneles, ap. 3",
+  "explicacion": "Lo lleva hacia una boca.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B011",
+  "enunciado": "El sistema que mete o saca aire por un solo conducto es:",
+  "opciones": {
+   "a": "Natural.",
+   "b": "Semitransversal.",
+   "c": "Transversal.",
+   "d": "Longitudinal."
+  },
+  "correcta": "b",
+  "cita": "Túneles, ap. 3",
+  "explicacion": "El transversal usa dos.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B012",
+  "enunciado": "El término backlayering designa:",
+  "opciones": {
+   "a": "El retroceso del humo contra la corriente.",
+   "b": "La salida de vehículos marcha atrás.",
+   "c": "La rotura de la bóveda.",
+   "d": "La evacuación por la galería."
+  },
+  "correcta": "a",
+  "cita": "Túneles, ap. 3",
+  "explicacion": "Lo evita la velocidad crítica.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B013",
+  "enunciado": "La velocidad crítica del aire suele rondar los:",
+  "opciones": {
+   "a": "0,3 m/s.",
+   "b": "3 m/s.",
+   "c": "10 m/s.",
+   "d": "30 m/s."
+  },
+  "correcta": "b",
+  "cita": "Túneles, ap. 3",
+  "explicacion": "Es un valor orientativo.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B014",
+  "enunciado": "En un túnel de un solo sentido y sin atasco, el humo se empuja:",
+  "opciones": {
+   "a": "Hacia delante.",
+   "b": "Hacia atrás.",
+   "c": "Hacia los dos lados.",
+   "d": "Hacia el suelo."
+  },
+  "correcta": "a",
+  "cita": "Túneles, ap. 3",
+  "explicacion": "Los coches de delante ya han salido.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B015",
+  "enunciado": "En un túnel de doble sentido, lo primero respecto al humo es:",
+  "opciones": {
+   "a": "Apagar todos los sistemas.",
+   "b": "Echar agua al techo.",
+   "c": "Empujarlo a máxima potencia.",
+   "d": "Mantener las capas y extraerlo."
+  },
+  "correcta": "d",
+  "cita": "Túneles, ap. 3",
+  "explicacion": "Hay personas a los dos lados.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B016",
+  "enunciado": "Aumentar mucho el aire de la ventilación puede:",
+  "opciones": {
+   "a": "Enfriar la bóveda siempre.",
+   "b": "Eliminar el humo de ambos lados.",
+   "c": "Apagar el fuego.",
+   "d": "Avivar el fuego."
+  },
+  "correcta": "d",
+  "cita": "Túneles, ap. 3",
+  "explicacion": "Limpia un lado y ahúma el otro.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B017",
+  "enunciado": "La seguridad de los túneles de carreteras del Estado se regula en el Real Decreto:",
+  "opciones": {
+   "a": "513/2017.",
+   "b": "39/1997.",
+   "c": "635/2006.",
+   "d": "681/2003."
+  },
+  "correcta": "c",
+  "cita": "RD 635/2006",
+  "explicacion": "Se aplica a la red estatal.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B018",
+  "enunciado": "En los túneles existentes, los puestos de emergencia se separan como máximo:",
+  "opciones": {
+   "a": "100 metros.",
+   "b": "150 metros.",
+   "c": "250 metros.",
+   "d": "400 metros."
+  },
+  "correcta": "c",
+  "cita": "RD 635/2006",
+  "explicacion": "En los nuevos, 150.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B019",
+  "enunciado": "La iluminación de emergencia para salir a pie se coloca a una altura máxima de:",
+  "opciones": {
+   "a": "0,5 metros.",
+   "b": "1,5 metros.",
+   "c": "2,5 metros.",
+   "d": "4 metros."
+  },
+  "correcta": "b",
+  "cita": "RD 635/2006",
+  "explicacion": "Se ve por debajo del humo.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B020",
+  "enunciado": "El puesto de emergencia de un túnel:",
+  "opciones": {
+   "a": "No protege del fuego.",
+   "b": "Es un refugio de 2 horas.",
+   "c": "Es solo para bomberos.",
+   "d": "Lleva hidrante propio."
+  },
+  "correcta": "a",
+  "cita": "RD 635/2006",
+  "explicacion": "Sirve para avisar y coger un extintor.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B021",
+  "enunciado": "El cierre del túnel al tráfico se hace con:",
+  "opciones": {
+   "a": "Semáforos y barreras.",
+   "b": "La iluminación.",
+   "c": "Conos en el interior.",
+   "d": "Los extintores."
+  },
+  "correcta": "a",
+  "cita": "RD 635/2006",
+  "explicacion": "Antes de las bocas.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B022",
+  "enunciado": "La ventilación longitudinal en un túnel de doble sentido se admite si:",
+  "opciones": {
+   "a": "Mide menos de 5 km.",
+   "b": "Lo pide el concejo.",
+   "c": "Hay arcén.",
+   "d": "Lo acepta un análisis de riesgo."
+  },
+  "correcta": "d",
+  "cita": "RD 635/2006",
+  "explicacion": "O con medidas especiales.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B023",
+  "enunciado": "El centro de control de un túnel dispone de:",
+  "opciones": {
+   "a": "Una cisterna propia.",
+   "b": "Una dotación de bomberos fija.",
+   "c": "Cámaras y detección automática.",
+   "d": "Un hospital de campaña."
+  },
+  "correcta": "c",
+  "cita": "RD 635/2006",
+  "explicacion": "Recoge toda la información.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B024",
+  "enunciado": "En un túnel urbano de doble sentido, las salidas de emergencia se sitúan cada:",
+  "opciones": {
+   "a": "150 m.",
+   "b": "200 m.",
+   "c": "400 m.",
+   "d": "500 m."
+  },
+  "correcta": "a",
+  "cita": "RD 635/2006",
+  "explicacion": "De un solo sentido, 200.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B025",
+  "enunciado": "En un túnel urbano de un solo sentido, las salidas se sitúan cada:",
+  "opciones": {
+   "a": "100 m.",
+   "b": "150 m.",
+   "c": "200 m.",
+   "d": "400 m."
+  },
+  "correcta": "c",
+  "cita": "RD 635/2006",
+  "explicacion": "Interurbano sin atascos, 400.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B026",
+  "enunciado": "El paso para vehículos de emergencia entre dos tubos se dispone como máximo cada:",
+  "opciones": {
+   "a": "400 m.",
+   "b": "800 m.",
+   "c": "1.200 m.",
+   "d": "3.000 m."
+  },
+  "correcta": "c",
+  "cita": "RD 635/2006",
+  "explicacion": "Si están a la misma altura.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B027",
+  "enunciado": "El conductor que abandona su coche en un incendio de túnel debe:",
+  "opciones": {
+   "a": "Dar la vuelta.",
+   "b": "Dejar el motor en marcha.",
+   "c": "Dejar las llaves puestas.",
+   "d": "Cerrar con llave."
+  },
+  "correcta": "c",
+  "cita": "Túneles, ap. 5",
+  "explicacion": "Así se puede retirar el vehículo.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B028",
+  "enunciado": "Las salidas de emergencia de un túnel pueden dar a:",
+  "opciones": {
+   "a": "La sala de ventiladores.",
+   "b": "El otro tubo.",
+   "c": "Un puesto de emergencia.",
+   "d": "Un aparcamiento del túnel."
+  },
+  "correcta": "b",
+  "cita": "RD 635/2006",
+  "explicacion": "O al exterior o a una galería.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B029",
+  "enunciado": "El conductor detenido por un incendio en un túnel debe:",
+  "opciones": {
+   "a": "Esperar dentro del coche.",
+   "b": "Salir a pie por la salida más cercana.",
+   "c": "Ir a la boca por la que entró en coche.",
+   "d": "Avanzar hacia el fuego."
+  },
+  "correcta": "b",
+  "cita": "Túneles, ap. 5",
+  "explicacion": "Tras apagar el motor y avisar.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B030",
+  "enunciado": "El responsable de seguridad de un túnel, en sus funciones:",
+  "opciones": {
+   "a": "No recibe órdenes del gestor.",
+   "b": "Depende del concejo.",
+   "c": "Sustituye al gestor.",
+   "d": "Es el jefe de bomberos."
+  },
+  "correcta": "a",
+  "cita": "RD 635/2006",
+  "explicacion": "Coordina las medidas.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B031",
+  "enunciado": "Los años sin simulacro a escala real se hacen:",
+  "opciones": {
+   "a": "Cierres totales.",
+   "b": "Nada.",
+   "c": "Auditorías.",
+   "d": "Ejercicios parciales."
+  },
+  "correcta": "d",
+  "cita": "RD 635/2006",
+  "explicacion": "El real es cada 4 años.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B032",
+  "enunciado": "El plan de emergencia de un túnel forma parte de:",
+  "opciones": {
+   "a": "El código técnico.",
+   "b": "La señalización.",
+   "c": "El plan territorial.",
+   "d": "El manual de explotación."
+  },
+  "correcta": "d",
+  "cita": "RD 635/2006",
+  "explicacion": "Cada túnel tiene el suyo.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B033",
+  "enunciado": "El paso de mercancías peligrosas por los túneles está:",
+  "opciones": {
+   "a": "Limitado.",
+   "b": "Reservado a la noche.",
+   "c": "Permitido sin condiciones.",
+   "d": "Siempre prohibido."
+  },
+  "correcta": "a",
+  "cita": "Túneles, ap. 6",
+  "explicacion": "Es una medida de prevención.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B034",
+  "enunciado": "Lo primero que se confirma antes de entrar en un túnel es que está:",
+  "opciones": {
+   "a": "Asfaltado.",
+   "b": "Cerrado en los dos sentidos.",
+   "c": "Iluminado.",
+   "d": "Vacío de vehículos."
+  },
+  "correcta": "b",
+  "cita": "Túneles, ap. 7",
+  "explicacion": "Con ayuda del centro de control.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B035",
+  "enunciado": "Si el túnel tiene dos tubos, el acceso se hace preferentemente por:",
+  "opciones": {
+   "a": "La sala de control.",
+   "b": "El otro tubo.",
+   "c": "El tubo incendiado contra el humo.",
+   "d": "La bóveda."
+  },
+  "correcta": "b",
+  "cita": "Túneles, ap. 7",
+  "explicacion": "Es el lado limpio.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B036",
+  "enunciado": "El cambio de la ventilación durante la intervención se acuerda con:",
+  "opciones": {
+   "a": "La empresa del camión.",
+   "b": "El centro de control.",
+   "c": "Los conductores.",
+   "d": "La prensa."
+  },
+  "correcta": "b",
+  "cita": "Túneles, ap. 7",
+  "explicacion": "Nunca se cambia por cuenta propia.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B037",
+  "enunciado": "El desprendimiento de trozos de hormigón por el calor afecta sobre todo a:",
+  "opciones": {
+   "a": "La señalización exterior.",
+   "b": "Los hidrantes.",
+   "c": "El asfalto.",
+   "d": "La bóveda."
+  },
+  "correcta": "d",
+  "cita": "Túneles, ap. 7",
+  "explicacion": "Hay que vigilarla.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B038",
+  "enunciado": "La organización de los equipos en un túnel requiere:",
+  "opciones": {
+   "a": "Un mando por vehículo.",
+   "b": "Un equipo sin mando.",
+   "c": "Equipos en una boca y dos mandos.",
+   "d": "Equipos en las dos bocas y un mando único."
+  },
+  "correcta": "d",
+  "cita": "Túneles, ap. 7",
+  "explicacion": "Evita órdenes contradictorias.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B039",
+  "enunciado": "La autonomía orientativa de un ERA de una botella es de:",
+  "opciones": {
+   "a": "2 horas.",
+   "b": "4 horas.",
+   "c": "10 minutos.",
+   "d": "30 minutos."
+  },
+  "correcta": "d",
+  "cita": "Túneles, ap. 8",
+  "explicacion": "El de dos, cerca de una hora.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B040",
+  "enunciado": "El equipo de circuito cerrado:",
+  "opciones": {
+   "a": "Toma aire del exterior.",
+   "b": "Limpia el aire espirado y añade oxígeno.",
+   "c": "Usa dos botellas de aire.",
+   "d": "Es solo para víctimas."
+  },
+  "correcta": "b",
+  "cita": "Túneles, ap. 8",
+  "explicacion": "Dura de 2 a 4 horas.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B041",
+  "enunciado": "Un inconveniente del equipo de circuito cerrado es que el aire sale:",
+  "opciones": {
+   "a": "Con olor.",
+   "b": "Caliente.",
+   "c": "Frío.",
+   "d": "Seco y tóxico."
+  },
+  "correcta": "b",
+  "cita": "Túneles, ap. 8",
+  "explicacion": "Por la reacción que lo limpia.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "TUNEL-B042",
+  "enunciado": "Las mascarillas de escape se destinan a:",
+  "opciones": {
+   "a": "El conductor del camión.",
+   "b": "Las víctimas.",
+   "c": "El mando.",
+   "d": "Los sanitarios del exterior."
+  },
+  "correcta": "b",
+  "cita": "Túneles, ap. 8",
+  "explicacion": "Facilitan su salida.",
+  "temas": {
+   "asturias-bombero": 16
+  },
+  "probable": false
+ }
+]

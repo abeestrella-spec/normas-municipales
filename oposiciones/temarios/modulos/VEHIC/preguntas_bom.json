@@ -1,0 +1,868 @@
+[
+ {
+  "id": "VEHIC-B001",
+  "enunciado": "La norma que fija las clases y la designación de los vehículos contra incendios es la:",
+  "opciones": {
+   "a": "UNE-EN 1846-1.",
+   "b": "UNE-EN 1846-3.",
+   "c": "UNE-EN 15182.",
+   "d": "UNE-EN 1846-2."
+  },
+  "correcta": "a",
+  "cita": "Vehículos, ap. 1",
+  "explicacion": "La 2 fija los requisitos comunes.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B002",
+  "enunciado": "Los equipos instalados de forma fija en el vehículo se regulan en la:",
+  "opciones": {
+   "a": "UNE-EN 1846-3.",
+   "b": "UNE-EN 1846-2.",
+   "c": "UNE-EN 443.",
+   "d": "UNE-EN 1846-1."
+  },
+  "correcta": "a",
+  "cita": "Vehículos, ap. 1",
+  "explicacion": "La 1 trata de nombres y clases.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B003",
+  "enunciado": "Un vehículo de 18 toneladas pertenece a la clase:",
+  "opciones": {
+   "a": "L.",
+   "b": "S.",
+   "c": "XL.",
+   "d": "M."
+  },
+  "correcta": "b",
+  "cita": "UNE-EN 1846-1",
+  "explicacion": "Más de 16.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B004",
+  "enunciado": "La clase L llega hasta una masa de:",
+  "opciones": {
+   "a": "3,5 toneladas.",
+   "b": "7,5 toneladas.",
+   "c": "12 toneladas.",
+   "d": "16 toneladas."
+  },
+  "correcta": "b",
+  "cita": "UNE-EN 1846-1",
+  "explicacion": "L es ligera.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B005",
+  "enunciado": "La categoría de un vehículo de uso urbano es la:",
+  "opciones": {
+   "a": "1.",
+   "b": "2.",
+   "c": "3.",
+   "d": "4."
+  },
+  "correcta": "a",
+  "cita": "UNE-EN 1846-1",
+  "explicacion": "Circula por carreteras normales.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B006",
+  "enunciado": "El vehículo que puede ir campo a través es de categoría:",
+  "opciones": {
+   "a": "1.",
+   "b": "2.",
+   "c": "3.",
+   "d": "4."
+  },
+  "correcta": "c",
+  "cita": "UNE-EN 1846-1",
+  "explicacion": "Cayó en 2023.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B007",
+  "enunciado": "Las siglas BNP corresponden a una bomba:",
+  "opciones": {
+   "a": "De nieve pesada.",
+   "b": "Nodriza portátil.",
+   "c": "Nodriza pesada.",
+   "d": "Normal portátil."
+  },
+  "correcta": "c",
+  "cita": "Vehículos, ap. 4",
+  "explicacion": "Lleva mucha agua.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B008",
+  "enunciado": "Un vehículo identificado como BRL es una bomba:",
+  "opciones": {
+   "a": "Rápida ligera.",
+   "b": "Rural ligera.",
+   "c": "Rural de larga distancia.",
+   "d": "De rescate ligera."
+  },
+  "correcta": "b",
+  "cita": "Vehículos, ap. 4",
+  "explicacion": "La R indica el terreno.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B009",
+  "enunciado": "La autoescala automática se identifica con las siglas:",
+  "opciones": {
+   "a": "UMJ.",
+   "b": "AEA.",
+   "c": "ABA.",
+   "d": "FSV."
+  },
+  "correcta": "b",
+  "cita": "Vehículos, ap. 4",
+  "explicacion": "ABA es el brazo articulado.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B010",
+  "enunciado": "El vehículo FSV se destina a:",
+  "opciones": {
+   "a": "Transporte de agua.",
+   "b": "Incendio forestal.",
+   "c": "Mando y jefatura.",
+   "d": "Salvamentos varios."
+  },
+  "correcta": "d",
+  "cita": "Vehículos, ap. 4",
+  "explicacion": "Rescate y tráfico.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B011",
+  "enunciado": "La toma de fuerza de una autobomba:",
+  "opciones": {
+   "a": "Aspira el agua.",
+   "b": "Alimenta la sirena.",
+   "c": "Frena la cisterna.",
+   "d": "Lleva el giro del motor a la bomba."
+  },
+  "correcta": "d",
+  "cita": "Vehículos, ap. 5",
+  "explicacion": "Conecta motor y bomba.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B012",
+  "enunciado": "El cebador de una bomba centrífuga sirve para:",
+  "opciones": {
+   "a": "Poder aspirar.",
+   "b": "Enfriar el motor.",
+   "c": "Mezclar la espuma.",
+   "d": "Dar más caudal."
+  },
+  "correcta": "a",
+  "cita": "Vehículos, ap. 5",
+  "explicacion": "Saca el aire del mangote.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B013",
+  "enunciado": "Una cisterna medio llena, en una curva, es:",
+  "opciones": {
+   "a": "Más estable que una llena.",
+   "b": "Igual que una vacía.",
+   "c": "Más ligera y segura.",
+   "d": "Más inestable que una llena."
+  },
+  "correcta": "d",
+  "cita": "Vehículos, ap. 5",
+  "explicacion": "El agua se desplaza.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B014",
+  "enunciado": "En cada relevo se comprueban, entre otras cosas:",
+  "opciones": {
+   "a": "Las facturas.",
+   "b": "El seguro.",
+   "c": "La pintura.",
+   "d": "Luces, sirena y frenos."
+  },
+  "correcta": "d",
+  "cita": "Vehículos, ap. 6",
+  "explicacion": "También niveles, neumáticos y material.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B015",
+  "enunciado": "El humo negro en el escape indica:",
+  "opciones": {
+   "a": "Exceso de combustible o falta de aire.",
+   "b": "Que quema aceite.",
+   "c": "Entrada de agua.",
+   "d": "Funcionamiento normal."
+  },
+  "correcta": "a",
+  "cita": "Vehículos, ap. 6",
+  "explicacion": "El azul es de aceite.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B016",
+  "enunciado": "El humo blanco continuo puede significar:",
+  "opciones": {
+   "a": "Frenos gastados.",
+   "b": "Entrada de agua en el motor.",
+   "c": "Falta de aceite.",
+   "d": "Exceso de aire."
+  },
+  "correcta": "b",
+  "cita": "Vehículos, ap. 6",
+  "explicacion": "Hay que revisarlo.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B017",
+  "enunciado": "Un vehículo con un fallo de seguridad:",
+  "opciones": {
+   "a": "Sale si es urgente.",
+   "b": "No sale.",
+   "c": "Sale solo de día.",
+   "d": "Sale con un conductor experto."
+  },
+  "correcta": "b",
+  "cita": "Vehículos, ap. 6",
+  "explicacion": "La avería se anota y se comunica.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B018",
+  "enunciado": "El mantenimiento periódico del vehículo se hace según:",
+  "opciones": {
+   "a": "La época del año.",
+   "b": "Lo que indique el fabricante.",
+   "c": "El criterio del conductor.",
+   "d": "El kilometraje de otro vehículo."
+  },
+  "correcta": "b",
+  "cita": "Vehículos, ap. 6",
+  "explicacion": "Con sus plazos.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B019",
+  "enunciado": "Después de cada servicio, el vehículo se:",
+  "opciones": {
+   "a": "Pinta.",
+   "b": "Limpia, repone y se anota.",
+   "c": "Guarda sin tocar.",
+   "d": "Lleva al taller."
+  },
+  "correcta": "b",
+  "cita": "Vehículos, ap. 6",
+  "explicacion": "Queda listo para la salida siguiente.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B020",
+  "enunciado": "La norma de las lanzas de manguera manuales es la:",
+  "opciones": {
+   "a": "UNE-EN 443.",
+   "b": "UNE-EN 137.",
+   "c": "UNE-EN 15182.",
+   "d": "UNE-EN 1846."
+  },
+  "correcta": "c",
+  "cita": "Lanzas y mangueras, ap. 7",
+  "explicacion": "La parte 2 trata las combinadas.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B021",
+  "enunciado": "El ángulo mínimo del chorro de pulverización ancha es de:",
+  "opciones": {
+   "a": "30°.",
+   "b": "45°.",
+   "c": "100°.",
+   "d": "180°."
+  },
+  "correcta": "c",
+  "cita": "UNE-EN 15182",
+  "explicacion": "Cayó en 2025.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B022",
+  "enunciado": "Los diámetros habituales de las mangueras son:",
+  "opciones": {
+   "a": "10, 20 y 30 mm.",
+   "b": "50, 75 y 125 mm.",
+   "c": "32, 52 y 90 mm.",
+   "d": "25, 45 y 70 mm."
+  },
+  "correcta": "d",
+  "cita": "Lanzas y mangueras, ap. 7",
+  "explicacion": "Con racor Barcelona.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B023",
+  "enunciado": "El racor utilizado en España para las mangueras es el:",
+  "opciones": {
+   "a": "Storz.",
+   "b": "Guillemin.",
+   "c": "Madrid.",
+   "d": "Barcelona."
+  },
+  "correcta": "d",
+  "cita": "Lanzas y mangueras, ap. 7",
+  "explicacion": "Une mangueras y piezas.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B024",
+  "enunciado": "La pieza que saca dos líneas de una es la:",
+  "opciones": {
+   "a": "Bifurcación.",
+   "b": "Reducción.",
+   "c": "Tapa ciega.",
+   "d": "Válvula de pie."
+  },
+  "correcta": "a",
+  "cita": "Lanzas y mangueras, ap. 7",
+  "explicacion": "La reducción une diámetros distintos.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B025",
+  "enunciado": "La pieza que une una manguera de 70 con otra de 45 es la:",
+  "opciones": {
+   "a": "Reducción.",
+   "b": "Llave de racor.",
+   "c": "Bifurcación.",
+   "d": "Válvula de pie."
+  },
+  "correcta": "a",
+  "cita": "Lanzas y mangueras, ap. 7",
+  "explicacion": "Cambia de diámetro.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B026",
+  "enunciado": "El mangote es una manguera:",
+  "opciones": {
+   "a": "Rígida, para aspirar.",
+   "b": "De primer socorro.",
+   "c": "Flexible, para impulsar.",
+   "d": "De alta presión."
+  },
+  "correcta": "a",
+  "cita": "Lanzas y mangueras, ap. 7",
+  "explicacion": "No se aplasta con el vacío.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B027",
+  "enunciado": "La válvula de pie se coloca en:",
+  "opciones": {
+   "a": "El hidrante.",
+   "b": "La salida de la bomba.",
+   "c": "La lanza.",
+   "d": "El extremo del mangote de aspiración."
+  },
+  "correcta": "d",
+  "cita": "Lanzas y mangueras, ap. 7",
+  "explicacion": "Evita que se vacíe.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B028",
+  "enunciado": "Una línea de 70 mm que acaba en dos de 45 necesita:",
+  "opciones": {
+   "a": "Un proporcionador.",
+   "b": "Un mangote.",
+   "c": "Un eyector.",
+   "d": "Una bifurcación."
+  },
+  "correcta": "d",
+  "cita": "Lanzas y mangueras, ap. 7",
+  "explicacion": "Divide la línea.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B029",
+  "enunciado": "La parte 2 de la norma UNE-EN 15182 se refiere a las lanzas:",
+  "opciones": {
+   "a": "De alta presión.",
+   "b": "De espuma.",
+   "c": "Monitoras.",
+   "d": "Combinadas."
+  },
+  "correcta": "d",
+  "cita": "UNE-EN 15182",
+  "explicacion": "Chorro y pulverización.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 26
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B030",
+  "enunciado": "La altura máxima práctica de aspiración de una motobomba es de:",
+  "opciones": {
+   "a": "7 u 8 metros.",
+   "b": "20 metros.",
+   "c": "2 o 3 metros.",
+   "d": "12 o 13 metros."
+  },
+  "correcta": "a",
+  "cita": "Achique, ap. 8",
+  "explicacion": "En teoría, unos 10.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B031",
+  "enunciado": "La electrobomba sumergible:",
+  "opciones": {
+   "a": "Empuja el agua desde dentro.",
+   "b": "Funciona con agua a presión.",
+   "c": "Usa efecto Venturi.",
+   "d": "Aspira desde la superficie."
+  },
+  "correcta": "a",
+  "cita": "Achique, ap. 8",
+  "explicacion": "Va dentro del agua.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B032",
+  "enunciado": "El equipo de achique sin piezas giratorias es:",
+  "opciones": {
+   "a": "La motobomba.",
+   "b": "La electrobomba.",
+   "c": "La turbobomba.",
+   "d": "El eyector."
+  },
+  "correcta": "d",
+  "cita": "Achique, ap. 8",
+  "explicacion": "Usa el efecto Venturi.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B033",
+  "enunciado": "Una motobomba de gasolina no debe usarse en:",
+  "opciones": {
+   "a": "Locales cerrados.",
+   "b": "La vía pública.",
+   "c": "Un patio abierto.",
+   "d": "Un río."
+  },
+  "correcta": "a",
+  "cita": "Achique, ap. 8",
+  "explicacion": "Produce monóxido de carbono.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B034",
+  "enunciado": "El límite de altura de aspiración de una bomba lo impone:",
+  "opciones": {
+   "a": "El diámetro de la lanza.",
+   "b": "La potencia del motor.",
+   "c": "La presión atmosférica.",
+   "d": "El tipo de racor."
+  },
+  "correcta": "c",
+  "cita": "Achique, ap. 8",
+  "explicacion": "Es la que empuja el agua.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B035",
+  "enunciado": "La turbobomba tiene la ventaja de que:",
+  "opciones": {
+   "a": "No usa electricidad.",
+   "b": "Aspira a 20 metros.",
+   "c": "Es muy ligera.",
+   "d": "No necesita agua."
+  },
+  "correcta": "a",
+  "cita": "Achique, ap. 8",
+  "explicacion": "La mueve el agua de la autobomba.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B036",
+  "enunciado": "El ángulo de apoyo de una escalera de mano es de unos:",
+  "opciones": {
+   "a": "45°.",
+   "b": "60°.",
+   "c": "75°.",
+   "d": "90°."
+  },
+  "correcta": "c",
+  "cita": "Escaleras, ap. 9",
+  "explicacion": "El pie se separa una cuarta parte de la altura.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B037",
+  "enunciado": "Una escalera que llega a 8 m de altura se separa de la pared unos:",
+  "opciones": {
+   "a": "1 metro.",
+   "b": "2 metros.",
+   "c": "4 metros.",
+   "d": "8 metros."
+  },
+  "correcta": "b",
+  "cita": "Escaleras, ap. 9",
+  "explicacion": "La cuarta parte.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B038",
+  "enunciado": "Para subir de balcón a balcón se usa la escalera:",
+  "opciones": {
+   "a": "Electrón.",
+   "b": "De tijera.",
+   "c": "Corredera.",
+   "d": "De ganchos."
+  },
+  "correcta": "d",
+  "cita": "Escaleras, ap. 9",
+  "explicacion": "La electrón es metálica flexible.",
+  "temas": {
+   "ayto-salamanca-bombero": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B039",
+  "enunciado": "La cámara térmica mide la temperatura de:",
+  "opciones": {
+   "a": "El interior de las paredes.",
+   "b": "El gas del ambiente.",
+   "c": "La superficie de los objetos.",
+   "d": "El agua en profundidad."
+  },
+  "correcta": "c",
+  "cita": "Cámara térmica, ap. 10",
+  "explicacion": "No ve a través de paredes.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B040",
+  "enunciado": "Una superficie que engaña a la cámara térmica es:",
+  "opciones": {
+   "a": "La madera.",
+   "b": "El metal pulido.",
+   "c": "El yeso.",
+   "d": "El cartón."
+  },
+  "correcta": "b",
+  "cita": "Cámara térmica, ap. 10",
+  "explicacion": "Refleja la radiación, como un espejo.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B041",
+  "enunciado": "A través de un cristal, la cámara térmica:",
+  "opciones": {
+   "a": "Ve con más detalle.",
+   "b": "Mide el gas.",
+   "c": "No ve lo que hay detrás.",
+   "d": "Ve solo personas."
+  },
+  "correcta": "c",
+  "cita": "Cámara térmica, ap. 10",
+  "explicacion": "El vidrio bloquea el infrarrojo.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B042",
+  "enunciado": "La cámara térmica es útil en un incendio para:",
+  "opciones": {
+   "a": "Medir el oxígeno.",
+   "b": "Localizar víctimas y focos ocultos.",
+   "c": "Detectar gases tóxicos.",
+   "d": "Calcular el caudal."
+  },
+  "correcta": "b",
+  "cita": "Cámara térmica, ap. 10",
+  "explicacion": "Convierte el infrarrojo en imagen.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B043",
+  "enunciado": "La proporción de oxígeno en el aire normal es del:",
+  "opciones": {
+   "a": "15 %.",
+   "b": "19,5 %.",
+   "c": "20,9 %.",
+   "d": "23,5 %."
+  },
+  "correcta": "c",
+  "cita": "Detector de gases, ap. 11",
+  "explicacion": "19,5 es la alarma por defecto.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B044",
+  "enunciado": "La alarma por exceso de oxígeno salta habitualmente a partir del:",
+  "opciones": {
+   "a": "19,5 %.",
+   "b": "20,9 %.",
+   "c": "23,5 %.",
+   "d": "30 %."
+  },
+  "correcta": "c",
+  "cita": "Detector de gases, ap. 11",
+  "explicacion": "Aumenta el riesgo de incendio.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B045",
+  "enunciado": "El detector de gases debe encenderse en:",
+  "opciones": {
+   "a": "La zona de la fuga.",
+   "b": "Aire limpio.",
+   "c": "Cualquier lugar.",
+   "d": "Un local cerrado."
+  },
+  "correcta": "b",
+  "cita": "Detector de gases, ap. 11",
+  "explicacion": "Se toma como referencia.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B046",
+  "enunciado": "Un explosímetro que marca el 100 % del LIE indica que:",
+  "opciones": {
+   "a": "La mezcla ya puede explotar.",
+   "b": "Falta oxígeno.",
+   "c": "El aparato está cargado.",
+   "d": "No hay gas."
+  },
+  "correcta": "a",
+  "cita": "Detector de gases, ap. 11",
+  "explicacion": "Hay que retirarse mucho antes.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B047",
+  "enunciado": "Las mediciones con el detector se toman:",
+  "opciones": {
+   "a": "Arriba, en medio y abajo.",
+   "b": "Solo en el suelo.",
+   "c": "Solo a la altura de la cara.",
+   "d": "Solo en el techo."
+  },
+  "correcta": "a",
+  "cita": "Detector de gases, ap. 11",
+  "explicacion": "Cada gas se sitúa a una altura.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B048",
+  "enunciado": "¿Qué gas mide habitualmente un detector de cuatro gases?",
+  "opciones": {
+   "a": "El sulfhídrico.",
+   "b": "El argón.",
+   "c": "El helio.",
+   "d": "El neón."
+  },
+  "correcta": "a",
+  "cita": "Detector de gases, ap. 11",
+  "explicacion": "Con oxígeno, explosividad y monóxido.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VEHIC-B049",
+  "enunciado": "El monóxido de carbono se mide en:",
+  "opciones": {
+   "a": "Partes por millón.",
+   "b": "Porcentaje del LIE.",
+   "c": "Bares.",
+   "d": "Grados."
+  },
+  "correcta": "a",
+  "cita": "Detector de gases, ap. 11",
+  "explicacion": "Igual que el sulfhídrico.",
+  "temas": {
+   "ayto-salamanca-bombero": 22,
+   "asturias-bombero": 31
+  },
+  "probable": false
+ }
+]

@@ -1,0 +1,722 @@
+[
+ {
+  "id": "INDUS-B001",
+  "enunciado": "El mayor peligro de una nave industrial en llamas es:",
+  "opciones": {
+   "a": "La anchura de las puertas.",
+   "b": "La falta de luz.",
+   "c": "El ruido.",
+   "d": "El colapso de la cubierta."
+  },
+  "correcta": "d",
+  "cita": "Incendios industriales, ap. 1",
+  "explicacion": "El acero pierde resistencia.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B002",
+  "enunciado": "Frente a la vivienda, la industria suele tener un techo:",
+  "opciones": {
+   "a": "De forjado de hormigón.",
+   "b": "Ligero, a veces metálico.",
+   "c": "Más bajo.",
+   "d": "De madera maciza."
+  },
+  "correcta": "b",
+  "cita": "Incendios industriales, ap. 1",
+  "explicacion": "Es menos resistente al fuego.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B003",
+  "enunciado": "La carga de fuego de una industria, respecto a la de una vivienda, puede ser:",
+  "opciones": {
+   "a": "Igual.",
+   "b": "Nula.",
+   "c": "Siempre menor.",
+   "d": "Mucho mayor."
+  },
+  "correcta": "d",
+  "cita": "Incendios industriales, ap. 1",
+  "explicacion": "Y el agua puede no bastar.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B004",
+  "enunciado": "Los elementos de una nave que se calientan antes son:",
+  "opciones": {
+   "a": "Soleras.",
+   "b": "Cerchas y correas.",
+   "c": "Zapatas.",
+   "d": "Pórticos de hormigón."
+  },
+  "correcta": "b",
+  "cita": "Incendios industriales, ap. 2",
+  "explicacion": "Son finos.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B005",
+  "enunciado": "El peligro de los lucernarios de plástico es que:",
+  "opciones": {
+   "a": "Reflejan la luz.",
+   "b": "Aíslan el calor.",
+   "c": "Gotean ardiendo y no resisten el peso.",
+   "d": "Explotan."
+  },
+  "correcta": "c",
+  "cita": "Incendios industriales, ap. 2",
+  "explicacion": "No se pisan nunca.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B006",
+  "enunciado": "La caída de un pórtico en una nave puede:",
+  "opciones": {
+   "a": "Reforzar la estructura.",
+   "b": "Apagar el fuego.",
+   "c": "Arrastrar a los demás.",
+   "d": "Sellar la cubierta."
+  },
+  "correcta": "c",
+  "cita": "Incendios industriales, ap. 2",
+  "explicacion": "Es un colapso en cadena.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B007",
+  "enunciado": "Las fachadas prefabricadas de una nave pueden caer:",
+  "opciones": {
+   "a": "Nunca.",
+   "b": "Hacia fuera.",
+   "c": "Solo hacia dentro.",
+   "d": "Únicamente si se mojan."
+  },
+  "correcta": "b",
+  "cita": "Incendios industriales, ap. 2",
+  "explicacion": "Por eso se fija una zona de colapso.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B008",
+  "enunciado": "La zona de colapso de una fachada de 8 metros es, como mínimo, de:",
+  "opciones": {
+   "a": "4 metros.",
+   "b": "8 metros.",
+   "c": "12 metros.",
+   "d": "24 metros."
+  },
+  "correcta": "c",
+  "cita": "Incendios industriales, ap. 2",
+  "explicacion": "Una vez y media la altura.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B009",
+  "enunciado": "¿Cuál es una señal de colapso inminente?",
+  "opciones": {
+   "a": "Los crujidos.",
+   "b": "Las luces encendidas.",
+   "c": "El humo blanco.",
+   "d": "La alarma sonando."
+  },
+  "correcta": "a",
+  "cita": "Incendios industriales, ap. 3",
+  "explicacion": "También la deformación de la cubierta.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B010",
+  "enunciado": "Ante señales claras de colapso, el equipo debe:",
+  "opciones": {
+   "a": "Subir a la cubierta.",
+   "b": "Salir y hacer recuento.",
+   "c": "Apuntalar desde dentro.",
+   "d": "Seguir hasta apagar."
+  },
+  "correcta": "b",
+  "cita": "Incendios industriales, ap. 3",
+  "explicacion": "Todos fuera.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B011",
+  "enunciado": "El documento que se pide al llegar a una industria es:",
+  "opciones": {
+   "a": "La licencia fiscal.",
+   "b": "La nómina.",
+   "c": "El plan de autoprotección.",
+   "d": "El seguro."
+  },
+  "correcta": "c",
+  "cita": "Incendios industriales, ap. 4",
+  "explicacion": "Con el responsable de la planta.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B012",
+  "enunciado": "La primera pregunta al responsable de la planta es:",
+  "opciones": {
+   "a": "Quién es el dueño.",
+   "b": "Si hay seguro.",
+   "c": "Cuánto vale la nave.",
+   "d": "Si falta alguien."
+  },
+  "correcta": "d",
+  "cita": "Incendios industriales, ap. 4",
+  "explicacion": "La vida es lo primero.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B013",
+  "enunciado": "Conocer qué se fabrica en la planta sirve para:",
+  "opciones": {
+   "a": "Fijar el turno.",
+   "b": "Calcular la indemnización.",
+   "c": "Avisar a los clientes.",
+   "d": "Elegir el agente y prever el riesgo."
+  },
+  "correcta": "d",
+  "cita": "Incendios industriales, ap. 4",
+  "explicacion": "Cambia la forma de actuar.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B014",
+  "enunciado": "El ataque que busca apagar el fuego asumiendo más riesgo es:",
+  "opciones": {
+   "a": "Pasivo.",
+   "b": "Defensivo.",
+   "c": "Ofensivo.",
+   "d": "Indirecto exterior."
+  },
+  "correcta": "c",
+  "cita": "Incendios industriales, ap. 5",
+  "explicacion": "El defensivo contiene.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B015",
+  "enunciado": "Con la estructura insegura, el ataque será siempre:",
+  "opciones": {
+   "a": "Interior.",
+   "b": "Exterior.",
+   "c": "Ofensivo interior.",
+   "d": "Desde la cubierta."
+  },
+  "correcta": "b",
+  "cita": "Incendios industriales, ap. 5",
+  "explicacion": "Nadie entra.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B016",
+  "enunciado": "Origen desconocido, medios escasos y estructura insegura exigen un ataque:",
+  "opciones": {
+   "a": "Ofensivo interior.",
+   "b": "Defensivo exterior.",
+   "c": "Ofensivo exterior.",
+   "d": "Defensivo interior."
+  },
+  "correcta": "b",
+  "cita": "Incendios industriales, ap. 5",
+  "explicacion": "Cayó en 2023.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B017",
+  "enunciado": "El primer paso del trabajo en un incendio industrial es:",
+  "opciones": {
+   "a": "Extinguir.",
+   "b": "Ventilar.",
+   "c": "Rematar.",
+   "d": "Reconocer."
+  },
+  "correcta": "d",
+  "cita": "Incendios industriales, ap. 6",
+  "explicacion": "Los cuatro lados y, si se puede, el tejado.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B018",
+  "enunciado": "El suministro de agua se asegura:",
+  "opciones": {
+   "a": "Al rematar.",
+   "b": "Tras el rescate.",
+   "c": "Solo si falla la cisterna.",
+   "d": "Desde el principio."
+  },
+  "correcta": "d",
+  "cita": "Incendios industriales, ap. 6",
+  "explicacion": "Hidrantes, nodrizas y noria.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B019",
+  "enunciado": "Respecto al agua usada en la extinción, hay que evitar que:",
+  "opciones": {
+   "a": "Moje la fachada.",
+   "b": "Se evapore.",
+   "c": "Entre en la nave.",
+   "d": "Llegue al río o al alcantarillado."
+  },
+  "correcta": "d",
+  "cita": "Incendios industriales, ap. 6",
+  "explicacion": "Puede ir contaminada.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B020",
+  "enunciado": "El rescate en un incendio industrial se intenta si:",
+  "opciones": {
+   "a": "Hay posibilidad de vida y el riesgo es aceptable.",
+   "b": "Se ha apagado el fuego.",
+   "c": "Hay seguro.",
+   "d": "Lo pide la prensa."
+  },
+  "correcta": "a",
+  "cita": "Incendios industriales, ap. 6",
+  "explicacion": "Va antes de confinar.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B021",
+  "enunciado": "El riesgo propio de una industria textil es:",
+  "opciones": {
+   "a": "La explosión de magnesio.",
+   "b": "El fuego latente en las balas.",
+   "c": "La fuga de amoniaco.",
+   "d": "El aceite hirviendo."
+  },
+  "correcta": "b",
+  "cita": "Incendios industriales, ap. 7",
+  "explicacion": "Hay que abrir y remojar.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B022",
+  "enunciado": "En la industria papelera, el agua hace que las bobinas:",
+  "opciones": {
+   "a": "Exploten.",
+   "b": "Pesen más y puedan caer.",
+   "c": "Floten.",
+   "d": "Se vuelvan incombustibles."
+  },
+  "correcta": "b",
+  "cita": "Incendios industriales, ap. 7",
+  "explicacion": "Además arden en profundidad.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B023",
+  "enunciado": "En una industria química, antes de echar agua se debe:",
+  "opciones": {
+   "a": "Ventilar con motor.",
+   "b": "Mezclar los líquidos.",
+   "c": "Identificar el producto.",
+   "d": "Abrir los depósitos."
+  },
+  "correcta": "c",
+  "cita": "Incendios industriales, ap. 7",
+  "explicacion": "Puede reaccionar con el agua.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B024",
+  "enunciado": "El humo negro, tóxico y con mucho calor es propio de:",
+  "opciones": {
+   "a": "Plásticos y gomas.",
+   "b": "Papel húmedo.",
+   "c": "Metales.",
+   "d": "Harina."
+  },
+  "correcta": "a",
+  "cita": "Incendios industriales, ap. 7",
+  "explicacion": "Se usa equipo autónomo.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B025",
+  "enunciado": "Ante un derrame de líquidos inflamables se actúa con:",
+  "opciones": {
+   "a": "Aire a presión.",
+   "b": "Espuma y enfriando los tanques.",
+   "c": "Arena mojada.",
+   "d": "Chorro sólido."
+  },
+  "correcta": "b",
+  "cita": "Incendios industriales, ap. 7",
+  "explicacion": "La espuma cubre los vapores.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B026",
+  "enunciado": "En una fábrica de alimentos con freidoras, el agente para el aceite es de clase:",
+  "opciones": {
+   "a": "D.",
+   "b": "F.",
+   "c": "C.",
+   "d": "A."
+  },
+  "correcta": "b",
+  "cita": "Incendios industriales, ap. 7",
+  "explicacion": "También hay riesgo de polvo.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B027",
+  "enunciado": "Los elementos necesarios para una explosión de polvo son:",
+  "opciones": {
+   "a": "Cuatro.",
+   "b": "Cinco.",
+   "c": "Tres.",
+   "d": "Dos."
+  },
+  "correcta": "b",
+  "cita": "Incendios industriales, ap. 8",
+  "explicacion": "Se añaden suspensión y espacio cerrado.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B028",
+  "enunciado": "¿Qué requisito es propio de la explosión de polvo?",
+  "opciones": {
+   "a": "La presión de 10 bar.",
+   "b": "La presencia de agua.",
+   "c": "El polvo en suspensión.",
+   "d": "La baja temperatura."
+  },
+  "correcta": "c",
+  "cita": "Incendios industriales, ap. 8",
+  "explicacion": "Depositado, solo arde.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B029",
+  "enunciado": "En presencia de polvo combustible, el agua se aplica:",
+  "opciones": {
+   "a": "Pulverizada suave.",
+   "b": "Con monitor.",
+   "c": "A chorro sólido.",
+   "d": "A alta presión."
+  },
+  "correcta": "a",
+  "cita": "Incendios industriales, ap. 8",
+  "explicacion": "No debe levantar el polvo.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B030",
+  "enunciado": "El gas que se libera al echar agua sobre un metal ardiendo es:",
+  "opciones": {
+   "a": "El hidrógeno.",
+   "b": "El cloro.",
+   "c": "El metano.",
+   "d": "El nitrógeno."
+  },
+  "correcta": "a",
+  "cita": "Incendios industriales, ap. 9",
+  "explicacion": "Es explosivo.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B031",
+  "enunciado": "Para apagar un fuego de metales puede usarse:",
+  "opciones": {
+   "a": "Arena seca.",
+   "b": "Agua pulverizada.",
+   "c": "CO₂ mojado.",
+   "d": "Espuma."
+  },
+  "correcta": "a",
+  "cita": "Incendios industriales, ap. 9",
+  "explicacion": "O polvo especial D.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B032",
+  "enunciado": "Las baterías de litio incendiadas requieren:",
+  "opciones": {
+   "a": "Aire a presión.",
+   "b": "Una manta seca.",
+   "c": "Polvo ABC.",
+   "d": "Mucha agua para enfriar."
+  },
+  "correcta": "d",
+  "cita": "Incendios industriales, ap. 9",
+  "explicacion": "Pueden volver a arder horas después.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B033",
+  "enunciado": "Respecto al aire, el amoniaco gas es:",
+  "opciones": {
+   "a": "Más pesado.",
+   "b": "Igual.",
+   "c": "Más pesado siempre en frío y calor.",
+   "d": "Más ligero."
+  },
+  "correcta": "d",
+  "cita": "Incendios industriales, ap. 10",
+  "explicacion": "La fuga fría puede ir a ras de suelo.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B034",
+  "enunciado": "Para abatir una nube de amoniaco se utiliza:",
+  "opciones": {
+   "a": "Chorro sólido al charco.",
+   "b": "Polvo ABC.",
+   "c": "Calor.",
+   "d": "Agua pulverizada."
+  },
+  "correcta": "d",
+  "cita": "Incendios industriales, ap. 10",
+  "explicacion": "Sin echar agua sobre el líquido.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B035",
+  "enunciado": "Echar agua sobre amoniaco líquido derramado:",
+  "opciones": {
+   "a": "Lo congela.",
+   "b": "Lo neutraliza.",
+   "c": "Aumenta la evaporación.",
+   "d": "Lo vuelve inerte."
+  },
+  "correcta": "c",
+  "cita": "Incendios industriales, ap. 10",
+  "explicacion": "Genera más nube.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B036",
+  "enunciado": "La protección para intervenir en una fuga de amoniaco es:",
+  "opciones": {
+   "a": "El traje químico.",
+   "b": "El chaleco reflectante.",
+   "c": "El traje forestal.",
+   "d": "El traje de agua."
+  },
+  "correcta": "a",
+  "cita": "Incendios industriales, ap. 10",
+  "explicacion": "Es tóxico e irritante.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B037",
+  "enunciado": "En un almacén con estanterías, el fuego se propaga rápido por:",
+  "opciones": {
+   "a": "Los pasillos.",
+   "b": "El suelo.",
+   "c": "El hueco entre palés.",
+   "d": "Las oficinas."
+  },
+  "correcta": "c",
+  "cita": "Incendios industriales, ap. 11",
+  "explicacion": "Actúa como una chimenea.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B038",
+  "enunciado": "La caída de estanterías en un incendio se produce:",
+  "opciones": {
+   "a": "En efecto dominó.",
+   "b": "Tras varios días.",
+   "c": "Solo si se mojan.",
+   "d": "De una en una y despacio."
+  },
+  "correcta": "a",
+  "cita": "Incendios industriales, ap. 11",
+  "explicacion": "En pocos minutos.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B039",
+  "enunciado": "Entrar en un pasillo con la estantería ardiendo está:",
+  "opciones": {
+   "a": "Permitido solo de día.",
+   "b": "Desaconsejado.",
+   "c": "Permitido con linterna.",
+   "d": "Recomendado."
+  },
+  "correcta": "b",
+  "cita": "Incendios industriales, ap. 11",
+  "explicacion": "Puede colapsar.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INDUS-B040",
+  "enunciado": "Los rociadores se cierran cuando lo ordena:",
+  "opciones": {
+   "a": "El vigilante.",
+   "b": "El primer bombero en llegar.",
+   "c": "El mando.",
+   "d": "La aseguradora."
+  },
+  "correcta": "c",
+  "cita": "Incendios industriales, ap. 11",
+  "explicacion": "Cerrarlos antes puede avivar el fuego.",
+  "temas": {
+   "ayto-salamanca-bombero": 28,
+   "asturias-bombero": 18
+  },
+  "probable": false
+ }
+]

@@ -151,7 +151,7 @@ Ordenados de lo urgente a lo especializado. Las direcciones y teléfonos concret
 | **Servicios especializados provinciales** | Información (sin identificarse), jurídico, **psicológico**, inserción laboral, intervención con agresores, urgencia social | Art. 28 Ley 13/2010 |
 | **CEAS** (Centros de Acción Social) | Puerta de entrada al sistema de servicios sociales; **coordinador de caso** | Modelo Objetivo Violencia Cero (Acuerdo 130/2015; ver IGUAL) |
 | **CIAM** (Centro de Información y Asesoramiento a la Mujer) del Ayuntamiento | Servicio municipal de igualdad y atención a mujeres | III Plan de Igualdad de Salamanca (ver IGUAL, sección 13) |
-| **Punto de encuentro familiar** | Visitas seguras de los hijos | Art. 32 Ley 13/2010 (en capitales de provincia) |
+| **Punto de encuentro familiar** | Visitas seguras de los hijos | Art. 32 Ley 13/2010 (en capitales de provincia y municipios de más de 20.000 habitantes) |
 | **Centro de salud / urgencias hospitalarias** | Asistencia, **parte de lesiones**, detección precoz | Art. 19 Ley 13/2010; art. 32.3 LO 1/2004 |
 
 **Derivación en la práctica.** El agente informa a la víctima de los recursos, le facilita el contacto con los servicios sociales de guardia o con el CEAS y, si necesita alojamiento urgente, con el **centro de emergencia** de la Red a través de los servicios sociales. Los servicios de **información** de la Red son de acceso **universal y confidencial**, sin necesidad de identificarse ni de acreditar la violencia (art. 28.1.a Ley 13/2010).
@@ -182,6 +182,6 @@ Ordenados de lo urgente a lo especializado. Las direcciones y teléfonos concret
 10. **Orden de protección** (art. 544 ter LECrim): se puede pedir **ante la Policía**; remisión **inmediata** al juez; audiencia en **72 horas**; medidas civiles **30 días**; vale ante **cualquier Administración**; se inscribe en el **Registro Central**.
 11. Quebrantar el alejamiento es **delito** (art. 468.2 CP) **aunque la víctima consienta**.
 12. La víctima tiene derecho a información **desde el primer contacto**, incluso **antes de denunciar** (art. 5 Ley 4/2015).
-13. Castilla y León: la Consejería es **punto de coordinación** de las órdenes de protección (art. 46 Ley 13/2010); **puntos de encuentro** en capitales de provincia (art. 32); **dispositivos de alarma** (art. 33).
+13. Castilla y León: la Consejería es **punto de coordinación** de las órdenes de protección (art. 46 Ley 13/2010); **puntos de encuentro** en capitales de provincia y municipios de más de 20.000 habitantes (art. 32.2); **dispositivos de alarma** (art. 33).
 14. Recursos: **112/092**, **016** (24 h, sin rastro), Red de Atención (centro de emergencia 24 h, casas de acogida, pisos tutelados), servicios provinciales, **CEAS** y coordinador de caso, **CIAM** municipal.
 15. Nunca mediar, no juzgar, separar a las partes, proteger los datos de la víctima y documentarlo todo.

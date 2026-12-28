@@ -1,3 +1,0 @@
-# Avisos PENESP2 (banco50)
-
-- Sección 14, apartado 14.5 ("Fuga + accidente con heridos"): el texto dice que se aplica el art. 382 bis "y además, si el herido quedó desamparado y en peligro, art. 195.3". Pero el art. 382 bis.1 CP empieza "fuera de los casos contemplados en el artículo 195", así que, según su tenor literal, los dos delitos se excluyen: si hay omisión del deber de socorro del 195, no se aplica el 382 bis. Habría que revisar ese párrafo. No he hecho preguntas sobre ese concurso. No he podido contrastarlo con el BOE en esta sesión (vigencia.py falla por TLS y Jurisprudenciator no tenía saldo).

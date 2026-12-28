@@ -559,7 +559,7 @@ Diferencias con el art. 195:
 **14.5. Concursos más frecuentes en los atestados de tráfico.**
 - **Alcoholemia + muerte o lesiones**: art. 382: se aplica solo la infracción **más grave** (normalmente el 142.1) en su **mitad superior**.
 - **Atropello doloso**: si el conductor **dirige el vehículo contra la víctima** para matarla o herirla (como en el supuesto práctico de **2023**, en el que el conductor busca a su contrincante y lo atropella a propósito), **no** es imprudencia: es **homicidio o asesinato doloso** (arts. 138 o 139) y, si lo hace contra un agente, **atentado** agravado por uso de vehículo de motor (art. 551.3.º).
-- **Fuga + accidente con heridos**: art. 382 bis, y además, si el herido quedó desamparado y en peligro, **art. 195.3**.
+- **Fuga + accidente con heridos**: **no se suman** los dos delitos. Si el herido quedó **desamparado y en peligro manifiesto y grave**, es **omisión del deber de socorro del art. 195.3**; si no (la víctima murió en el acto o ya la atendían otros), es **abandono del lugar del accidente del art. 382 bis**, que solo se aplica «**fuera de los casos contemplados en el artículo 195**» (art. 382 bis.1, [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444#a3-2)).
 - **Negativa a las pruebas** tras el accidente: art. 383 **además** del delito de resultado.
 
 **14.6. Diligencias básicas en un accidente con víctimas** (orientación práctica; se desarrollan en el módulo de atestados):

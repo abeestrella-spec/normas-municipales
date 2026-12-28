@@ -1,6 +1,6 @@
 [
  {
-  "id": "TIPIF-B001",
+  "id": "TIPIF-F001",
   "enunciado": "La tipificación que se usa después para explotar la información es:",
   "opciones": {
    "a": "La inicial, en todos los casos.",
@@ -17,7 +17,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B002",
+  "id": "TIPIF-F002",
   "enunciado": "Al recibir la solicitud, de la tipificación depende:",
   "opciones": {
    "a": "Qué recursos se asignan y la gravedad de la alarma.",
@@ -34,7 +34,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B003",
+  "id": "TIPIF-F003",
   "enunciado": "La IT.0141 afecta a los servicios creados desde:",
   "opciones": {
    "a": "La aplicación de la Policía Local.",
@@ -51,7 +51,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B004",
+  "id": "TIPIF-F004",
   "enunciado": "Un servicio llega desde M112. La tipificación por defecto la asigna:",
   "opciones": {
    "a": "La pasarela M112-SITREM.",
@@ -68,7 +68,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B005",
+  "id": "TIPIF-F005",
   "enunciado": "Al cerrar el servicio, ¿quién mantiene o cambia la tipificación según el contenido del PPS?",
   "opciones": {
    "a": "M112.",
@@ -85,7 +85,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B006",
+  "id": "TIPIF-F006",
   "enunciado": "Como regla general, la tipología definitiva responde a:",
   "opciones": {
    "a": "La gravedad estimada al inicio.",
@@ -102,7 +102,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B007",
+  "id": "TIPIF-F007",
   "enunciado": "Las tipologías «General» de SITREM son:",
   "opciones": {
    "a": "Tipologías puente que no permiten cerrar el servicio.",
@@ -119,7 +119,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B008",
+  "id": "TIPIF-F008",
   "enunciado": "Para un servicio que no encaja en ninguna tipología específica, al cierre se usa:",
   "opciones": {
    "a": "Consulta.",
@@ -136,7 +136,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B009",
+  "id": "TIPIF-F009",
   "enunciado": "¿En cuántos grupos se organizan las tipificaciones de la IT.0141?",
   "opciones": {
    "a": "4.",
@@ -153,7 +153,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B010",
+  "id": "TIPIF-F010",
   "enunciado": "¿Cuál es el número máximo de niveles de detalle de una tipificación?",
   "opciones": {
    "a": "2.",
@@ -170,7 +170,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B011",
+  "id": "TIPIF-F011",
   "enunciado": "«Falsa alarma» es una rama del grupo:",
   "opciones": {
    "a": "Asistencia técnica.",
@@ -187,7 +187,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B012",
+  "id": "TIPIF-F012",
   "enunciado": "La intervención con abejas se incluye en el grupo:",
   "opciones": {
    "a": "Salvamento.",
@@ -204,7 +204,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B013",
+  "id": "TIPIF-F013",
   "enunciado": "«Columna de humo» es una rama del grupo:",
   "opciones": {
    "a": "Asistencia técnica.",
@@ -221,7 +221,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B014",
+  "id": "TIPIF-F014",
   "enunciado": "Un servicio pertenece al grupo CECOP cuando:",
   "opciones": {
    "a": "Lo dirige J2 desde la sala.",
@@ -238,7 +238,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B015",
+  "id": "TIPIF-F015",
   "enunciado": "¿Cuáles son las dos ramas de segundo nivel del grupo Salvamento?",
   "opciones": {
    "a": "Exterior e Interior.",
@@ -255,7 +255,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B016",
+  "id": "TIPIF-F016",
   "enunciado": "«Alarma incendio» figura dentro de:",
   "opciones": {
    "a": "Asistencia técnica / Revisión.",
@@ -272,7 +272,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B017",
+  "id": "TIPIF-F017",
   "enunciado": "En una intervención única, el grupo se elige por:",
   "opciones": {
    "a": "La duración del servicio.",
@@ -289,7 +289,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B018",
+  "id": "TIPIF-F018",
   "enunciado": "En una intervención múltiple resuelta con recursos del mismo tipo, se tipifica por:",
   "opciones": {
    "a": "La primera que se atendió.",
@@ -306,7 +306,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B019",
+  "id": "TIPIF-F019",
   "enunciado": "En una intervención múltiple, la gravedad se valora por este orden:",
   "opciones": {
    "a": "Bienes, personas y semovientes.",
@@ -323,7 +323,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B020",
+  "id": "TIPIF-F020",
   "enunciado": "Un incendio en la interfaz urbano-forestal se atiende con 3 BFP, 4 BRP y 1 AEA en C3 y afecta a viviendas. Se cierra como:",
   "opciones": {
    "a": "Vegetación / Pasto.",
@@ -340,7 +340,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B021",
+  "id": "TIPIF-F021",
   "enunciado": "Un contenedor arde, el fuego pasa a un coche y de este a una vivienda, que queda gravemente dañada. Se cierra como:",
   "opciones": {
    "a": "Hundimiento-Derrumbamiento.",
@@ -357,7 +357,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B022",
+  "id": "TIPIF-F022",
   "enunciado": "La tipificación debe concretarse:",
   "opciones": {
    "a": "Solo en el grupo.",
@@ -374,7 +374,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B023",
+  "id": "TIPIF-F023",
   "enunciado": "Un incendio quema superficie forestal y, en mayor extensión, terreno agrícola. Se tipifica como:",
   "opciones": {
    "a": "Vegetación / Agrícola.",
@@ -391,7 +391,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B024",
+  "id": "TIPIF-F024",
   "enunciado": "En un incendio de vegetación sin superficie forestal afectada, manda:",
   "opciones": {
    "a": "El tipo de suelo con mayor superficie quemada.",
@@ -408,7 +408,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B025",
+  "id": "TIPIF-F025",
   "enunciado": "Una búsqueda de una persona fuera de montaña y fuera del agua se tipifica como:",
   "opciones": {
    "a": "Salvamento / Rescate / OTROS.",
@@ -425,7 +425,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B026",
+  "id": "TIPIF-F026",
   "enunciado": "El GERA resuelve por teléfono la búsqueda de unos senderistas, sin activar recursos. Se tipifica en:",
   "opciones": {
    "a": "CECOP / Salvamento.",
@@ -442,7 +442,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B027",
+  "id": "TIPIF-F027",
   "enunciado": "La recuperación del cuerpo de una persona fallecida se tipifica como:",
   "opciones": {
    "a": "Otros / Colaboración con otros organismos.",
@@ -459,7 +459,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B028",
+  "id": "TIPIF-F028",
   "enunciado": "La activación de un ERIC se tipifica:",
   "opciones": {
    "a": "Como Otros / Colaboración.",
@@ -476,7 +476,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B029",
+  "id": "TIPIF-F029",
   "enunciado": "¿Quién puede constatar una falsa alarma?",
   "opciones": {
    "a": "Solo J2 desde la sala.",
@@ -493,7 +493,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B030",
+  "id": "TIPIF-F030",
   "enunciado": "Un avión se estrella y hay que rescatar a los pasajeros. La tipificación será:",
   "opciones": {
    "a": "Asistencia técnica / Accidente sin atrapados.",
@@ -510,7 +510,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B031",
+  "id": "TIPIF-F031",
   "enunciado": "Se considera vehículo pesado de mercancías el que supera una MMA de:",
   "opciones": {
    "a": "2.500 kg.",
@@ -527,7 +527,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B032",
+  "id": "TIPIF-F032",
   "enunciado": "Un microbús de 8 plazas además del conductor es, a efectos de la IT.0141:",
   "opciones": {
    "a": "Transporte especial.",
@@ -544,7 +544,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B033",
+  "id": "TIPIF-F033",
   "enunciado": "Un gimnasio se clasifica, a efectos de tipificación, como edificio de uso:",
   "opciones": {
    "a": "Espectáculos y reunión.",
@@ -561,7 +561,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B034",
+  "id": "TIPIF-F034",
   "enunciado": "Una peluquería se clasifica como edificio de uso:",
   "opciones": {
    "a": "Administrativo.",
@@ -578,7 +578,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B035",
+  "id": "TIPIF-F035",
   "enunciado": "Un bar se clasifica como edificio de uso:",
   "opciones": {
    "a": "Comercial.",
@@ -595,7 +595,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B036",
+  "id": "TIPIF-F036",
   "enunciado": "«Ajeno CM» se aplica a un aviso:",
   "opciones": {
    "a": "Recibido por un canal distinto de M112.",
@@ -612,7 +612,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B037",
+  "id": "TIPIF-F037",
   "enunciado": "La quema vegetal controlada, a efectos de la IT.0141, es la atendida por personal que evita la propagación:",
   "opciones": {
    "a": "Esté o no autorizada.",
@@ -629,7 +629,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B038",
+  "id": "TIPIF-F038",
   "enunciado": "Comida olvidada al fuego en una vivienda, sin más daños:",
   "opciones": {
    "a": "Incendio / Interior / Revisión-Conato.",
@@ -646,7 +646,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B039",
+  "id": "TIPIF-F039",
   "enunciado": "Un ciclista herido en Batres, a menos de 1.000 metros de altitud, se rescata en el campo. Se tipifica:",
   "opciones": {
    "a": "Asistencia técnica / OTROS.",
@@ -663,7 +663,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B040",
+  "id": "TIPIF-F040",
   "enunciado": "La policía pide abrir una puerta solo para poder entrar. Se tipifica:",
   "opciones": {
    "a": "CECOP / Consulta.",
@@ -680,7 +680,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B041",
+  "id": "TIPIF-F041",
   "enunciado": "Arde el cuarto de contadores de un bloque de pisos. Se tipifica:",
   "opciones": {
    "a": "Asistencia técnica / Revisión.",
@@ -697,7 +697,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B042",
+  "id": "TIPIF-F042",
   "enunciado": "Arde un edificio abandonado. Se tipifica:",
   "opciones": {
    "a": "Incendio / Exterior / OTROS.",
@@ -714,7 +714,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B043",
+  "id": "TIPIF-F043",
   "enunciado": "Retirar un anillo que aprieta el dedo de una persona se tipifica como:",
   "opciones": {
    "a": "CECOP / Asistencia técnica.",
@@ -731,7 +731,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B044",
+  "id": "TIPIF-F044",
   "enunciado": "Retirar unas tejas sueltas con riesgo de caída se tipifica como:",
   "opciones": {
    "a": "Otros / Colaboración.",
@@ -748,7 +748,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B045",
+  "id": "TIPIF-F045",
   "enunciado": "CECOP recibe un aviso de humo y confirma por teléfono, sin mandar recursos, que es una quema vegetal controlada. Se tipifica:",
   "opciones": {
    "a": "Otros / Falsa alarma.",
@@ -765,7 +765,7 @@
   "probable": false
  },
  {
-  "id": "TIPIF-B046",
+  "id": "TIPIF-F046",
   "enunciado": "Accidente de tráfico con el conductor atrapado; el incendio posterior quema 200 ha de zona forestal. Se tipifica:",
   "opciones": {
    "a": "Asistencia técnica / Accidente de tráfico.",

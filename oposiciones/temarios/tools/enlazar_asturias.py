@@ -54,6 +54,8 @@ def main():
         reparto = PREGUNTAS.get(mod, {min(temas): None})
         assert set(reparto) <= set(temas), mod
         for q in pregs:
+            if not re.search(r'N\d+$', q['id']):  # banco propio de los otros temarios; Bombero tiene el suyo en ampliacion/
+                continue
             n = int(q['id'].rsplit('N', 1)[1])
             q['temas'].pop(C, None)
             t = next((k for k, v in reparto.items() if v is None or n in v), None)

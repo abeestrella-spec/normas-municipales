@@ -861,5 +861,1839 @@
    "pl-ayto": 21
   },
   "probable": false
+ },
+ {
+  "id": "PRL-B001",
+  "enunciado": "La norma central de la prevención de riesgos laborales en España es la:",
+  "opciones": {
+   "a": "Ley 30/1995, de 8 de noviembre",
+   "b": "Ley 31/1995, de 8 de noviembre",
+   "c": "Ley 31/1997, de 14 de abril",
+   "d": "Ley 55/2003, de 16 de diciembre"
+  },
+  "correcta": "b",
+  "cita": "Ley 31/1995 (BOE-A-1995-24292)",
+  "explicacion": "La LPRL es la Ley 31/1995, de 8 de noviembre. La Ley 55/2003 es el Estatuto Marco del personal estatutario.",
+  "seccion": "1. Idea general: para qué sirve la prevención de riesgos laborales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B002",
+  "enunciado": "El Real Decreto 488/1997, de 14 de abril, regula las disposiciones mínimas de seguridad y salud relativas:",
+  "opciones": {
+   "a": "A los lugares de trabajo",
+   "b": "A la utilización de equipos de protección individual",
+   "c": "Al trabajo con equipos que incluyen pantallas de visualización",
+   "d": "A los servicios de prevención"
+  },
+  "correcta": "c",
+  "cita": "RD 488/1997 (BOE-A-1997-8671)",
+  "explicacion": "Lugares de trabajo: RD 486/1997; EPI: RD 773/1997; servicios de prevención: RD 39/1997.",
+  "seccion": "1. Idea general: para qué sirve la prevención de riesgos laborales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B003",
+  "enunciado": "Las condiciones de temperatura, iluminación y espacio de una oficina se rigen por el:",
+  "opciones": {
+   "a": "Real Decreto 488/1997, sobre pantallas de visualización",
+   "b": "Real Decreto 773/1997, sobre equipos de protección individual",
+   "c": "Real Decreto 486/1997, sobre lugares de trabajo",
+   "d": "Real Decreto 39/1997, de los Servicios de Prevención"
+  },
+  "correcta": "c",
+  "cita": "RD 486/1997 (BOE-A-1997-8669)",
+  "explicacion": "El RD 486/1997 regula los lugares de trabajo; el 488/1997 se limita al trabajo con pantallas.",
+  "seccion": "1. Idea general: para qué sirve la prevención de riesgos laborales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B004",
+  "enunciado": "Una auxiliar administrativa de una Gerencia de Asistencia Sanitaria de Sacyl trabaja con ordenador y atiende al público. A efectos de la LPRL, ¿quién tiene la condición de «empresario» obligado a evaluar sus riesgos?",
+  "opciones": {
+   "a": "Su superior jerárquico inmediato",
+   "b": "La Administración para la que presta servicios (la Gerencia Regional de Salud)",
+   "c": "El Delegado de Prevención del centro",
+   "d": "La Inspección de Trabajo y Seguridad Social"
+  },
+  "correcta": "b",
+  "cita": "art. 3.1 Ley 31/1995",
+  "explicacion": "Cuando la Ley habla de «empresario» incluye a la Administración pública respecto de su personal.",
+  "seccion": "1. Idea general: para qué sirve la prevención de riesgos laborales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B005",
+  "enunciado": "La LPRL, respecto del personal estatutario del Servicio de Salud de Castilla y León:",
+  "opciones": {
+   "a": "No se aplica, porque solo rige para el personal laboral",
+   "b": "Se aplica, con las peculiaridades propias de su relación",
+   "c": "Solo se aplica si así lo prevé un pacto de la Mesa Sectorial",
+   "d": "Solo se aplica en los centros con más de 50 trabajadores"
+  },
+  "correcta": "b",
+  "cita": "art. 3.1 Ley 31/1995",
+  "explicacion": "La Ley alcanza a las relaciones laborales y a las administrativas o estatutarias del personal de las Administraciones públicas.",
+  "seccion": "1. Idea general: para qué sirve la prevención de riesgos laborales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B006",
+  "enunciado": "Según el art. 1 de la Ley 31/1995, la normativa sobre prevención de riesgos laborales está constituida por:",
+  "opciones": {
+   "a": "La propia Ley, sus disposiciones de desarrollo y cuantas otras normas, legales o convencionales, contengan prescripciones preventivas en el ámbito laboral",
+   "b": "Únicamente la Ley 31/1995 y sus reglamentos",
+   "c": "Únicamente los convenios colectivos de cada sector",
+   "d": "La Ley 31/1995 y el Estatuto de los Trabajadores, con exclusión de los convenios"
+  },
+  "correcta": "a",
+  "cita": "art. 1 Ley 31/1995",
+  "explicacion": "El art. 1 incluye también normas convencionales (convenios) con medidas preventivas.",
+  "seccion": "2. Objeto, carácter y ámbito de aplicación de la LPRL",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B007",
+  "enunciado": "Un convenio colectivo establece medidas de formación preventiva inferiores a las que exige la Ley 31/1995. Esa cláusula:",
+  "opciones": {
+   "a": "Es válida, porque la Ley es derecho dispositivo",
+   "b": "Es válida si la aprueba la mayoría de los trabajadores",
+   "c": "No es válida, porque las disposiciones laborales de la Ley son Derecho necesario mínimo indisponible",
+   "d": "Es válida si la autoriza la Inspección de Trabajo"
+  },
+  "correcta": "c",
+  "cita": "art. 2.2 Ley 31/1995",
+  "explicacion": "Los convenios solo pueden mejorar y desarrollar las normas de la Ley, nunca rebajarlas.",
+  "seccion": "2. Objeto, carácter y ámbito de aplicación de la LPRL",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B008",
+  "enunciado": "La Ley 31/1995 también es de aplicación, según su art. 3.1:",
+  "opciones": {
+   "a": "Solo a las relaciones laborales reguladas en el Estatuto de los Trabajadores",
+   "b": "Solo al personal funcionario, no al laboral",
+   "c": "A las sociedades cooperativas en las que existan socios cuya actividad consista en la prestación de su trabajo personal",
+   "d": "Solo a las empresas privadas con ánimo de lucro"
+  },
+  "correcta": "c",
+  "cita": "art. 3.1 Ley 31/1995",
+  "explicacion": "El art. 3.1 incluye relaciones laborales, administrativas y estatutarias, y las cooperativas con socios trabajadores.",
+  "seccion": "2. Objeto, carácter y ámbito de aplicación de la LPRL",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B009",
+  "enunciado": "En los centros y establecimientos militares y en los penitenciarios, la Ley 31/1995:",
+  "opciones": {
+   "a": "No se aplica en ningún caso",
+   "b": "Se aplica sin ninguna particularidad",
+   "c": "Se aplica con las adaptaciones que establezca su normativa específica",
+   "d": "Solo se aplica al personal laboral civil"
+  },
+  "correcta": "c",
+  "cita": "art. 3.3 Ley 31/1995",
+  "explicacion": "El art. 3.3 prevé su aplicación con adaptaciones a sus características.",
+  "seccion": "2. Objeto, carácter y ámbito de aplicación de la LPRL",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B010",
+  "enunciado": "La exclusión del art. 3.2 LPRL referida a los servicios operativos de protección civil y peritaje forense alcanza a:",
+  "opciones": {
+   "a": "Los casos de grave riesgo, catástrofe y calamidad pública",
+   "b": "Todas sus actuaciones, sin distinción",
+   "c": "Solo los simulacros y ejercicios de formación",
+   "d": "Solo al personal voluntario de protección civil"
+  },
+  "correcta": "a",
+  "cita": "art. 3.2 Ley 31/1995",
+  "explicacion": "Solo se excluyen esas funciones en supuestos de grave riesgo, catástrofe y calamidad pública, y en las actividades cuyas particularidades lo impidan.",
+  "seccion": "2. Objeto, carácter y ámbito de aplicación de la LPRL",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B011",
+  "enunciado": "¿Cuál de los siguientes colectivos NO figura entre las exclusiones del art. 3.2 de la Ley 31/1995?",
+  "opciones": {
+   "a": "Las funciones públicas de policía, seguridad y resguardo aduanero",
+   "b": "Las Fuerzas Armadas y las actividades militares de la Guardia Civil",
+   "c": "Los servicios operativos de protección civil en casos de catástrofe",
+   "d": "El personal sanitario de los servicios de urgencias del Sacyl"
+  },
+  "correcta": "d",
+  "cita": "art. 3.2 Ley 31/1995",
+  "explicacion": "El personal sanitario no está excluido; las exclusiones son solo para actividades concretas de policía, protección civil, peritaje forense y Fuerzas Armadas.",
+  "seccion": "2. Objeto, carácter y ámbito de aplicación de la LPRL",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B012",
+  "enunciado": "El ordenador con el que trabaja un auxiliar administrativo es, a efectos del art. 4 LPRL:",
+  "opciones": {
+   "a": "Un equipo de protección individual",
+   "b": "Una condición de trabajo",
+   "c": "Un equipo de trabajo",
+   "d": "Un producto potencialmente peligroso"
+  },
+  "correcta": "c",
+  "cita": "art. 4.6 Ley 31/1995",
+  "explicacion": "Equipo de trabajo es cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo.",
+  "seccion": "3. Definiciones legales (art. 4)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B013",
+  "enunciado": "Los guantes de nitrilo que una trabajadora lleva puestos para protegerse del contacto con productos de limpieza son, según el art. 4 LPRL:",
+  "opciones": {
+   "a": "Un equipo de protección individual",
+   "b": "Un equipo de trabajo",
+   "c": "Una medida de protección colectiva",
+   "d": "Una condición de trabajo"
+  },
+  "correcta": "a",
+  "cita": "art. 4.8 Ley 31/1995",
+  "explicacion": "El EPI es el equipo destinado a ser llevado o sujetado por el trabajador para protegerle de uno o varios riesgos.",
+  "seccion": "3. Definiciones legales (art. 4)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B014",
+  "enunciado": "Según el art. 4 LPRL, son procesos, actividades, operaciones, equipos o productos «potencialmente peligrosos» aquellos que:",
+  "opciones": {
+   "a": "En ausencia de medidas preventivas específicas, originen riesgos para la seguridad y la salud de los trabajadores",
+   "b": "Hayan causado al menos un accidente en el último año",
+   "c": "Figuren en una lista aprobada por la Inspección de Trabajo",
+   "d": "Generen siempre un riesgo grave e inminente"
+  },
+  "correcta": "a",
+  "cita": "art. 4.5 Ley 31/1995",
+  "explicacion": "La clave es la ausencia de medidas preventivas específicas.",
+  "seccion": "3. Definiciones legales (art. 4)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B015",
+  "enunciado": "En el caso de exposición a agentes susceptibles de causar daños graves a la salud, el art. 4 LPRL considera que existe riesgo grave e inminente:",
+  "opciones": {
+   "a": "Solo cuando el daño se manifieste de forma inmediata",
+   "b": "Cuando sea probable racionalmente que se materialice en un futuro inmediato una exposición de la que puedan derivarse daños graves, aunque estos no se manifiesten de forma inmediata",
+   "c": "Solo cuando lo declare un informe médico",
+   "d": "Nunca, porque esos casos se tratan como enfermedad profesional"
+  },
+  "correcta": "b",
+  "cita": "art. 4.4 Ley 31/1995",
+  "explicacion": "El segundo párrafo del art. 4.4 incluye los daños graves que no se manifiestan enseguida.",
+  "seccion": "3. Definiciones legales (art. 4)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B016",
+  "enunciado": "Una trabajadora sufre una tendinitis en la muñeca por el uso continuado del ratón en su puesto. Según el art. 4 LPRL, esa lesión es:",
+  "opciones": {
+   "a": "Un riesgo laboral grave e inminente",
+   "b": "Una condición de trabajo",
+   "c": "Un riesgo potencialmente peligroso",
+   "d": "Un daño derivado del trabajo"
+  },
+  "correcta": "d",
+  "cita": "art. 4.3 Ley 31/1995",
+  "explicacion": "Son daños derivados del trabajo las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.",
+  "seccion": "3. Definiciones legales (art. 4)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B017",
+  "enunciado": "Según el art. 8 de la Ley 31/1995, el Instituto Nacional de Seguridad e Higiene en el Trabajo es:",
+  "opciones": {
+   "a": "El órgano jurídico técnico de la Inspección de Trabajo",
+   "b": "El órgano sancionador en materia de prevención",
+   "c": "El órgano de participación de los sindicatos en las empresas",
+   "d": "El órgano científico técnico especializado de la Administración General del Estado"
+  },
+  "correcta": "d",
+  "cita": "art. 8 Ley 31/1995",
+  "explicacion": "La Ley lo define como órgano científico técnico; hoy se denomina INSST.",
+  "seccion": "4. Las Administraciones públicas y la prevención (arts. 5-13)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B018",
+  "enunciado": "Paralizados unos trabajos por orden del Inspector de Trabajo, la empresa puede impugnar la decisión ante la autoridad laboral en el plazo de:",
+  "opciones": {
+   "a": "Cinco días naturales, y la autoridad laboral resolverá en tres días",
+   "b": "Un mes, como cualquier recurso de alzada",
+   "c": "Veinticuatro horas, y la autoridad laboral resolverá en tres días hábiles",
+   "d": "Tres días hábiles, y la autoridad laboral resolverá en veinticuatro horas"
+  },
+  "correcta": "d",
+  "cita": "art. 44 Ley 31/1995",
+  "explicacion": "Tres días hábiles para impugnar; veinticuatro horas para resolver.",
+  "seccion": "4. Las Administraciones públicas y la prevención (arts. 5-13)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B019",
+  "enunciado": "La Comisión Nacional de Seguridad y Salud en el Trabajo es, según el art. 13 LPRL:",
+  "opciones": {
+   "a": "Un servicio de prevención ajeno de ámbito estatal",
+   "b": "Un órgano colegiado asesor de las Administraciones públicas y de participación institucional en prevención",
+   "c": "El órgano que impone las sanciones en materia preventiva",
+   "d": "El órgano de representación de los trabajadores en cada empresa"
+  },
+  "correcta": "b",
+  "cita": "art. 13 Ley 31/1995",
+  "explicacion": "Asesora a las Administraciones en la política preventiva y es órgano de participación institucional.",
+  "seccion": "4. Las Administraciones públicas y la prevención (arts. 5-13)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B020",
+  "enunciado": "Según el art. 5 LPRL, la política en materia de prevención de riesgos laborales tiene por objeto:",
+  "opciones": {
+   "a": "Sancionar a las empresas que incumplan la normativa",
+   "b": "Sustituir la responsabilidad del empresario por la de la Administración",
+   "c": "Fijar las retribuciones complementarias por riesgo",
+   "d": "Promover la mejora de las condiciones de trabajo para elevar el nivel de protección de la seguridad y la salud"
+  },
+  "correcta": "d",
+  "cita": "art. 5 Ley 31/1995",
+  "explicacion": "La política preventiva busca mejorar las condiciones de trabajo, con cooperación entre Administraciones y participación de empresarios y sindicatos.",
+  "seccion": "4. Las Administraciones públicas y la prevención (arts. 5-13)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B021",
+  "enunciado": "Señale cuál de las siguientes funciones NO corresponde a la Inspección de Trabajo y Seguridad Social según la Ley 31/1995:",
+  "opciones": {
+   "a": "Vigilar el cumplimiento de la normativa de prevención",
+   "b": "Proponer sanciones por infracciones en materia de prevención",
+   "c": "Aprobar el plan de prevención de cada empresa",
+   "d": "Ordenar la paralización de trabajos ante un riesgo grave e inminente"
+  },
+  "correcta": "c",
+  "cita": "arts. 9 y 44 Ley 31/1995",
+  "explicacion": "El plan de prevención lo integra y aprueba el empresario (art. 16); la Inspección vigila, propone sanciones y puede paralizar.",
+  "seccion": "4. Las Administraciones públicas y la prevención (arts. 5-13)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B022",
+  "enunciado": "Según el art. 14.5 LPRL, el coste de las medidas relativas a la seguridad y la salud en el trabajo:",
+  "opciones": {
+   "a": "Se repartirá a partes iguales entre empresario y trabajadores",
+   "b": "Lo asumirá la Seguridad Social",
+   "c": "Lo asumirán los trabajadores cuando se trate de EPI",
+   "d": "No deberá recaer en modo alguno sobre los trabajadores"
+  },
+  "correcta": "d",
+  "cita": "art. 14.5 Ley 31/1995",
+  "explicacion": "El coste de la prevención nunca se carga al trabajador.",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B023",
+  "enunciado": "¿Qué principio de la acción preventiva figura en primer lugar en el art. 15.1 LPRL?",
+  "opciones": {
+   "a": "Evitar los riesgos",
+   "b": "Evaluar los riesgos que no se puedan evitar",
+   "c": "Combatir los riesgos en su origen",
+   "d": "Planificar la prevención"
+  },
+  "correcta": "a",
+  "cita": "art. 15.1.a Ley 31/1995",
+  "explicacion": "El orden es: evitar, evaluar lo inevitable, combatir en origen, adaptar el trabajo a la persona...",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B024",
+  "enunciado": "Un hospital sustituye un desinfectante tóxico por otro de igual eficacia que no entraña peligro. Aplica el principio de la acción preventiva de:",
+  "opciones": {
+   "a": "Sustituir lo peligroso por lo que entrañe poco o ningún peligro",
+   "b": "Adaptar el trabajo a la persona",
+   "c": "Tener en cuenta la evolución de la técnica",
+   "d": "Dar las debidas instrucciones a los trabajadores"
+  },
+  "correcta": "a",
+  "cita": "art. 15.1.f Ley 31/1995",
+  "explicacion": "Cambiar un producto peligroso por otro inocuo es el principio de sustitución.",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B025",
+  "enunciado": "Antes de entregar mascarillas al personal, la gerencia instala una ventilación general del local que reduce la exposición de todos. Esa decisión responde al principio de:",
+  "opciones": {
+   "a": "Anteponer la protección individual a la colectiva",
+   "b": "Evaluar los riesgos que no se puedan evitar",
+   "c": "Anteponer la protección colectiva a la individual",
+   "d": "Atenuar el trabajo monótono y repetitivo"
+  },
+  "correcta": "c",
+  "cita": "art. 15.1.h Ley 31/1995",
+  "explicacion": "La protección colectiva va antes que la individual; la opción inversa es la trampa habitual del tribunal.",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B026",
+  "enunciado": "Según el art. 16 LPRL, los instrumentos esenciales para la gestión y aplicación del plan de prevención son:",
+  "opciones": {
+   "a": "La memoria anual y el registro de accidentes",
+   "b": "La evaluación de riesgos laborales y la planificación de la actividad preventiva",
+   "c": "El convenio colectivo y el reglamento interno",
+   "d": "La vigilancia de la salud y el seguro de responsabilidad civil"
+  },
+  "correcta": "b",
+  "cita": "art. 16.2 Ley 31/1995",
+  "explicacion": "Evaluación y planificación son los dos instrumentos esenciales del plan de prevención.",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B027",
+  "enunciado": "Sobre los riesgos específicos de su puesto, el empresario informa a cada trabajador, según el art. 18 LPRL:",
+  "opciones": {
+   "a": "Solo a través de los Delegados de Prevención",
+   "b": "Solo mediante un aviso en el tablón de anuncios",
+   "c": "Solo si el trabajador lo solicita por escrito",
+   "d": "Directamente, a cada trabajador"
+  },
+  "correcta": "d",
+  "cita": "art. 18.1 Ley 31/1995",
+  "explicacion": "La información general puede darse por los representantes, pero la de los riesgos del propio puesto es directa.",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B028",
+  "enunciado": "Los representantes de los trabajadores acuerdan por mayoría paralizar una actividad por riesgo grave e inminente. La autoridad laboral, en el plazo de veinticuatro horas:",
+  "opciones": {
+   "a": "Impondrá una sanción a la empresa",
+   "b": "Ordenará la reanudación inmediata de la actividad en todo caso",
+   "c": "Remitirá el asunto al juzgado de lo social",
+   "d": "Anulará o ratificará la paralización acordada"
+  },
+  "correcta": "d",
+  "cita": "art. 21.3 Ley 31/1995",
+  "explicacion": "La autoridad laboral anula o ratifica la paralización en 24 horas.",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B029",
+  "enunciado": "Según el art. 22 LPRL, la vigilancia de la salud:",
+  "opciones": {
+   "a": "Puede prolongarse más allá de la finalización de la relación laboral cuando la naturaleza de los riesgos lo haga necesario",
+   "b": "Termina siempre con la extinción de la relación laboral",
+   "c": "Solo puede realizarse al contratar al trabajador",
+   "d": "La realiza el propio empresario con acceso pleno a los datos médicos"
+  },
+  "correcta": "a",
+  "cita": "art. 22.5 Ley 31/1995",
+  "explicacion": "La Ley permite prolongar la vigilancia tras el fin de la relación laboral en los casos que se determinen.",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B030",
+  "enunciado": "Los reconocimientos médicos que pueden hacerse sin el consentimiento del trabajador (por ejemplo, para verificar si su estado de salud es un peligro para otros) requieren:",
+  "opciones": {
+   "a": "La autorización del juez de lo social",
+   "b": "El previo informe de los representantes de los trabajadores",
+   "c": "La previa conformidad de la Inspección de Trabajo",
+   "d": "Una resolución del Consejero de Sanidad"
+  },
+  "correcta": "b",
+  "cita": "art. 22.1 Ley 31/1995",
+  "explicacion": "Las excepciones al consentimiento exigen informe previo de los representantes.",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B031",
+  "enunciado": "Una trabajadora embarazada ocupa un puesto con riesgo para el embarazo. Si la adaptación de sus condiciones o de su tiempo de trabajo no es posible, la siguiente medida es:",
+  "opciones": {
+   "a": "La suspensión del contrato por riesgo durante el embarazo",
+   "b": "El despido objetivo con indemnización",
+   "c": "El cambio a un puesto de trabajo o función compatible con su estado",
+   "d": "Mantenerla en el puesto con un EPI adicional"
+  },
+  "correcta": "c",
+  "cita": "art. 26 Ley 31/1995",
+  "explicacion": "El orden es: adaptación, cambio de puesto y, solo si tampoco es posible, suspensión por riesgo durante el embarazo.",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B032",
+  "enunciado": "Las trabajadoras embarazadas tienen derecho a ausentarse del trabajo para la realización de exámenes prenatales y técnicas de preparación al parto:",
+  "opciones": {
+   "a": "Con derecho a remuneración, previo aviso y justificación de que deben realizarse dentro de la jornada",
+   "b": "Sin remuneración, recuperando después las horas",
+   "c": "Solo si lo autoriza el Comité de Seguridad y Salud",
+   "d": "Solo fuera de la jornada de trabajo"
+  },
+  "correcta": "a",
+  "cita": "art. 26.5 Ley 31/1995",
+  "explicacion": "Es una ausencia retribuida, con aviso y justificación.",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B033",
+  "enunciado": "Según el art. 25 LPRL, en la evaluación de riesgos el empresario tendrá en cuenta los factores de riesgo que puedan incidir en:",
+  "opciones": {
+   "a": "La productividad del servicio",
+   "b": "La antigüedad de los trabajadores",
+   "c": "El absentismo del centro",
+   "d": "La función de procreación de los trabajadores y trabajadoras"
+  },
+  "correcta": "d",
+  "cita": "art. 25.2 Ley 31/1995",
+  "explicacion": "El art. 25 protege a los especialmente sensibles e incluye los riesgos para la procreación.",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B034",
+  "enunciado": "Según el art. 20 LPRL, las medidas de emergencia que debe adoptar el empresario se refieren a:",
+  "opciones": {
+   "a": "Vigilancia de la salud y reconocimientos médicos",
+   "b": "Formación inicial y continua",
+   "c": "Coordinación con las empresas contratistas",
+   "d": "Primeros auxilios, lucha contra incendios y evacuación de los trabajadores"
+  },
+  "correcta": "d",
+  "cita": "art. 20 Ley 31/1995",
+  "explicacion": "El art. 20 trata la emergencia: primeros auxilios, incendios y evacuación, con personal designado y formado.",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B035",
+  "enunciado": "Un trabajador desconecta el sensor de seguridad de la destructora de papel porque le resulta lento. Incumple la obligación del art. 29 LPRL de:",
+  "opciones": {
+   "a": "Contribuir al cumplimiento de las obligaciones de la autoridad competente",
+   "b": "Cooperar con el empresario en la planificación preventiva",
+   "c": "Informar a los Delegados de Prevención de los riesgos del puesto",
+   "d": "No poner fuera de funcionamiento y utilizar correctamente los dispositivos de seguridad existentes"
+  },
+  "correcta": "d",
+  "cita": "art. 29.2.3.º Ley 31/1995",
+  "explicacion": "Anular un dispositivo de seguridad es justo lo que prohíbe el art. 29.2.3.º.",
+  "seccion": "6. Obligaciones de los trabajadores (art. 29)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B036",
+  "enunciado": "Según el Estatuto Marco del personal estatutario, la negativa expresa a hacer uso de los medios de protección disponibles es:",
+  "opciones": {
+   "a": "Falta grave",
+   "b": "Falta leve",
+   "c": "Falta muy grave",
+   "d": "Mero incumplimiento sin sanción"
+  },
+  "correcta": "c",
+  "cita": "art. 72.2.u Ley 55/2003",
+  "explicacion": "El Estatuto Marco la tipifica como muy grave; el simple descuido en las normas de seguridad es leve.",
+  "seccion": "6. Obligaciones de los trabajadores (art. 29)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B037",
+  "enunciado": "Para el personal estatutario, el descuido en el cumplimiento de las normas de seguridad y salud en el trabajo (sin negativa expresa) es, según el Estatuto Marco:",
+  "opciones": {
+   "a": "Falta muy grave",
+   "b": "Falta grave",
+   "c": "Falta leve",
+   "d": "Infracción penal"
+  },
+  "correcta": "c",
+  "cita": "art. 72.4.e Ley 55/2003",
+  "explicacion": "El descuido es leve; la negativa expresa a usar los medios de protección es muy grave.",
+  "seccion": "6. Obligaciones de los trabajadores (art. 29)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B038",
+  "enunciado": "Según el art. 29 LPRL, el trabajador que detecta una situación de riesgo debe informar de inmediato:",
+  "opciones": {
+   "a": "Únicamente a la Inspección de Trabajo",
+   "b": "Únicamente al Comité de Empresa",
+   "c": "A la autoridad laboral en el plazo de diez días",
+   "d": "A su superior jerárquico directo, a los trabajadores designados para la prevención o, en su caso, al servicio de prevención"
+  },
+  "correcta": "d",
+  "cita": "art. 29.2.4.º Ley 31/1995",
+  "explicacion": "La comunicación es inmediata y dentro de la organización preventiva de la empresa.",
+  "seccion": "6. Obligaciones de los trabajadores (art. 29)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "jcyl-aux": 28,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B039",
+  "enunciado": "Señale cuál NO es una modalidad de organización de la actividad preventiva prevista en el art. 30.1 LPRL:",
+  "opciones": {
+   "a": "Designar uno o varios trabajadores para ocuparse de ella",
+   "b": "Constituir un servicio de prevención propio",
+   "c": "Encomendar la prevención a los Delegados de Prevención",
+   "d": "Concertar el servicio con una entidad especializada ajena a la empresa"
+  },
+  "correcta": "c",
+  "cita": "art. 30.1 Ley 31/1995",
+  "explicacion": "Los Delegados de Prevención son representantes de los trabajadores, no una modalidad organizativa del empresario.",
+  "seccion": "7. Servicios de prevención (capítulo IV, arts. 30-32 bis)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B040",
+  "enunciado": "Los trabajadores designados por el empresario para ocuparse de la actividad preventiva:",
+  "opciones": {
+   "a": "No pueden ser trabajadores de la propia empresa",
+   "b": "Gozan de las garantías de los representantes de los trabajadores y deben guardar sigilo profesional",
+   "c": "Solo pueden actuar si los elige la plantilla",
+   "d": "No tienen ninguna garantía específica"
+  },
+  "correcta": "b",
+  "cita": "art. 30 Ley 31/1995",
+  "explicacion": "Tienen las garantías de los representantes y el deber de sigilo sobre la información que conozcan.",
+  "seccion": "7. Servicios de prevención (capítulo IV, arts. 30-32 bis)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B041",
+  "enunciado": "El reglamento que desarrolla los servicios de prevención es el:",
+  "opciones": {
+   "a": "Real Decreto 39/1997 (Reglamento de los Servicios de Prevención)",
+   "b": "Real Decreto 486/1997",
+   "c": "Real Decreto 488/1997",
+   "d": "Real Decreto 773/1997"
+  },
+  "correcta": "a",
+  "cita": "art. 31 Ley 31/1995; RD 39/1997",
+  "explicacion": "El RD 39/1997 es el Reglamento de los Servicios de Prevención.",
+  "seccion": "7. Servicios de prevención (capítulo IV, arts. 30-32 bis)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B042",
+  "enunciado": "Según los arts. 86 a 88 de la Ley 2/2007, en el Servicio de Salud de Castilla y León los Servicios de Prevención propios tienen carácter:",
+  "opciones": {
+   "a": "Exclusivamente sanitario",
+   "b": "Exclusivamente técnico, sin personal sanitario",
+   "c": "Externo, mediante concierto con mutuas",
+   "d": "Interdisciplinar, con personal sanitario para la vigilancia de la salud y técnicos de las especialidades preventivas"
+  },
+  "correcta": "d",
+  "cita": "arts. 86-88 Ley 2/2007",
+  "explicacion": "Son servicios propios e interdisciplinares.",
+  "seccion": "7. Servicios de prevención (capítulo IV, arts. 30-32 bis)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B043",
+  "enunciado": "En los servicios centrales de la Gerencia Regional de Salud, coordina los Servicios de Prevención y tramita los traslados por causa de salud:",
+  "opciones": {
+   "a": "La Inspección de Trabajo y Seguridad Social",
+   "b": "El Servicio de Seguridad y Salud en el Trabajo de la Dirección General de Personal y Desarrollo Profesional",
+   "c": "El Comité de Seguridad y Salud de cada Área",
+   "d": "La Secretaría General de la Consejería de Sanidad"
+  },
+  "correcta": "b",
+  "cita": "art. 67 Orden SAN/1204/2026",
+  "explicacion": "Así lo atribuye el art. 67 de la Orden SAN/1204/2026.",
+  "seccion": "7. Servicios de prevención (capítulo IV, arts. 30-32 bis)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B044",
+  "enunciado": "Según el art. 31.2 LPRL, el servicio de prevención asesora y asiste:",
+  "opciones": {
+   "a": "Al empresario, a los trabajadores, a sus representantes y a los órganos de representación especializados",
+   "b": "Solo al empresario",
+   "c": "Solo a los trabajadores afectados por un accidente",
+   "d": "Solo a la Inspección de Trabajo"
+  },
+  "correcta": "a",
+  "cita": "art. 31.2 Ley 31/1995",
+  "explicacion": "Su labor de asesoramiento alcanza a todos los actores de la prevención en la empresa.",
+  "seccion": "7. Servicios de prevención (capítulo IV, arts. 30-32 bis)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B045",
+  "enunciado": "Según el art. 34 LPRL, los trabajadores participan en la prevención a través de sus representantes en las empresas o centros que cuenten con:",
+  "opciones": {
+   "a": "Diez o más trabajadores",
+   "b": "Cincuenta o más trabajadores",
+   "c": "Treinta y uno o más trabajadores",
+   "d": "Seis o más trabajadores"
+  },
+  "correcta": "d",
+  "cita": "art. 34.1 Ley 31/1995",
+  "explicacion": "El umbral para la participación a través de representantes es de seis trabajadores.",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B046",
+  "enunciado": "Los Delegados de Prevención son designados:",
+  "opciones": {
+   "a": "Por el empresario entre los trabajadores de mayor antigüedad",
+   "b": "Por la Inspección de Trabajo",
+   "c": "Por y entre los representantes del personal",
+   "d": "Por votación directa de toda la plantilla, entre cualquier trabajador"
+  },
+  "correcta": "c",
+  "cita": "art. 35.2 Ley 31/1995",
+  "explicacion": "Se designan por y entre los representantes del personal.",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B047",
+  "enunciado": "En una empresa de 25 trabajadores, el Delegado de Prevención será:",
+  "opciones": {
+   "a": "Uno elegido por toda la plantilla",
+   "b": "El propio empresario",
+   "c": "No habrá Delegado de Prevención",
+   "d": "El Delegado de Personal"
+  },
+  "correcta": "d",
+  "cita": "art. 35.2 Ley 31/1995",
+  "explicacion": "Hasta 30 trabajadores, el Delegado de Prevención es el Delegado de Personal.",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B048",
+  "enunciado": "¿Cuántos Delegados de Prevención corresponden a un centro de 300 trabajadores?",
+  "opciones": {
+   "a": "Tres",
+   "b": "Dos",
+   "c": "Cuatro",
+   "d": "Cinco"
+  },
+  "correcta": "a",
+  "cita": "art. 35.2 Ley 31/1995",
+  "explicacion": "De 101 a 500 trabajadores corresponden 3.",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B049",
+  "enunciado": "Un hospital de 1.500 trabajadores tiene derecho a:",
+  "opciones": {
+   "a": "Cuatro Delegados de Prevención",
+   "b": "Seis Delegados de Prevención",
+   "c": "Ocho Delegados de Prevención",
+   "d": "Cinco Delegados de Prevención"
+  },
+  "correcta": "d",
+  "cita": "art. 35.2 Ley 31/1995",
+  "explicacion": "De 1.001 a 2.000 trabajadores corresponden 5.",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B050",
+  "enunciado": "El número máximo de Delegados de Prevención que fija la escala del art. 35.2 LPRL, para empresas de 4.001 trabajadores en adelante, es de:",
+  "opciones": {
+   "a": "Ocho",
+   "b": "Seis",
+   "c": "Diez",
+   "d": "Doce"
+  },
+  "correcta": "a",
+  "cita": "art. 35.2 Ley 31/1995",
+  "explicacion": "La escala termina en 8 Delegados para 4.001 trabajadores en adelante.",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B051",
+  "enunciado": "El Comité de Seguridad y Salud se reunirá:",
+  "opciones": {
+   "a": "Mensualmente",
+   "b": "Semestralmente",
+   "c": "Trimestralmente y siempre que lo solicite alguna de las representaciones en el mismo",
+   "d": "Una vez al año, coincidiendo con la memoria del servicio de prevención"
+  },
+  "correcta": "c",
+  "cita": "art. 38.3 Ley 31/1995",
+  "explicacion": "La reunión ordinaria es trimestral.",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B052",
+  "enunciado": "En las reuniones del Comité de Seguridad y Salud participan con voz pero sin voto:",
+  "opciones": {
+   "a": "Los Delegados de Prevención",
+   "b": "Los representantes del empresario",
+   "c": "Los delegados sindicales y los responsables técnicos de la prevención en la empresa",
+   "d": "El Inspector de Trabajo, que lo preside"
+  },
+  "correcta": "c",
+  "cita": "art. 38.2 Ley 31/1995",
+  "explicacion": "Delegados de Prevención y representantes del empresario son miembros con voto, en igual número.",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B053",
+  "enunciado": "El tiempo dedicado por los Delegados de Prevención a las reuniones del Comité de Seguridad y Salud:",
+  "opciones": {
+   "a": "Se considera tiempo de trabajo efectivo, sin imputación al crédito horario",
+   "b": "Se descuenta del crédito horario sindical",
+   "c": "No se retribuye",
+   "d": "Se recupera fuera de la jornada"
+  },
+  "correcta": "a",
+  "cita": "art. 37.1 Ley 31/1995",
+  "explicacion": "Es tiempo de trabajo efectivo y no consume crédito horario.",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B054",
+  "enunciado": "En las empresas que no cuenten con Comité de Seguridad y Salud por no alcanzar el número mínimo de trabajadores, sus competencias son ejercidas por:",
+  "opciones": {
+   "a": "El empresario",
+   "b": "Los Delegados de Prevención",
+   "c": "El servicio de prevención ajeno",
+   "d": "La Inspección de Trabajo"
+  },
+  "correcta": "b",
+  "cita": "art. 36.1 Ley 31/1995",
+  "explicacion": "Los Delegados de Prevención asumen las competencias del Comité.",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B055",
+  "enunciado": "Según el art. 33 LPRL, el empresario debe consultar a los trabajadores, con la debida antelación, entre otras cuestiones:",
+  "opciones": {
+   "a": "La fijación de las retribuciones básicas",
+   "b": "La convocatoria de procesos selectivos",
+   "c": "La designación de los trabajadores encargados de las medidas de emergencia",
+   "d": "El calendario de vacaciones de la dirección"
+  },
+  "correcta": "c",
+  "cita": "art. 33.1 Ley 31/1995",
+  "explicacion": "El art. 33 enumera la planificación del trabajo, la organización preventiva, la designación para emergencias, la información y la formación.",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B056",
+  "enunciado": "Según el art. 42 LPRL, el incumplimiento por los empresarios de sus obligaciones en materia de prevención dará lugar a responsabilidades:",
+  "opciones": {
+   "a": "Solo administrativas",
+   "b": "Solo penales",
+   "c": "Administrativas, así como, en su caso, penales y civiles",
+   "d": "Solo disciplinarias"
+  },
+  "correcta": "c",
+  "cita": "art. 42.1 Ley 31/1995",
+  "explicacion": "Pueden concurrir responsabilidad administrativa, civil y penal.",
+  "seccion": "9. Responsabilidades (capítulo VII)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B057",
+  "enunciado": "Cuando la infractora de la normativa de prevención es una Administración pública respecto de su personal civil, la consecuencia prevista es:",
+  "opciones": {
+   "a": "Una multa económica igual que a las empresas privadas",
+   "b": "La suspensión de sus actividades",
+   "c": "La destitución del órgano responsable",
+   "d": "La imposición de la realización de medidas correctoras"
+  },
+  "correcta": "d",
+  "cita": "art. 45.1 y disposición adicional tercera Ley 31/1995",
+  "explicacion": "En las Administraciones no se imponen multas: se ordenan medidas correctoras por un procedimiento especial.",
+  "seccion": "9. Responsabilidades (capítulo VII)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B058",
+  "enunciado": "En el ámbito de la Administración General del Estado, el procedimiento para imponer medidas correctoras por incumplimientos en prevención:",
+  "opciones": {
+   "a": "Lo regula cada ministerio y se inicia a petición del trabajador",
+   "b": "Lo regula el Gobierno y se inicia por la Inspección de Trabajo y Seguridad Social",
+   "c": "Lo regula la Comisión Nacional de Seguridad y Salud en el Trabajo",
+   "d": "Lo tramita el juzgado de lo contencioso-administrativo"
+  },
+  "correcta": "b",
+  "cita": "art. 45.1 Ley 31/1995",
+  "explicacion": "El art. 45.1 atribuye la regulación al Gobierno y la iniciación a la Inspección.",
+  "seccion": "9. Responsabilidades (capítulo VII)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7,
+   "sacyl-adm": 13,
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B059",
+  "enunciado": "El procedimiento de valoración del puesto de trabajo por causa de salud en la Gerencia Regional de Salud lo regula, según el examen oficial de 2022, la:",
+  "opciones": {
+   "a": "Orden SAN/1204/2026",
+   "b": "Orden SAN/1037/2014, de 27 de noviembre",
+   "c": "Ley 2/2007, de 7 de marzo",
+   "d": "Real Decreto 39/1997"
+  },
+  "correcta": "b",
+  "cita": "Orden SAN/1037/2014 (según examen oficial Sacyl 2022)",
+  "explicacion": "La Orden SAN/1204/2026 regula la estructura; la Ley 2/2007 es el Estatuto Jurídico del personal estatutario del Sacyl.",
+  "seccion": "10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B060",
+  "enunciado": "En el procedimiento de protección de las trabajadoras durante el embarazo y la lactancia, el plazo para notificar a la trabajadora las medidas preventivas adoptadas por el Gerente es de:",
+  "opciones": {
+   "a": "Un máximo de 15 días",
+   "b": "Un máximo de 10 días",
+   "c": "Un máximo de 1 mes",
+   "d": "Un máximo de 3 días hábiles"
+  },
+  "correcta": "b",
+  "cita": "Procedimiento de la Gerencia Regional de Salud (examen oficial Sacyl 2022); art. 26 Ley 31/1995",
+  "explicacion": "El plazo que dio por bueno el tribunal es de 10 días como máximo.",
+  "seccion": "10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B061",
+  "enunciado": "Entre los pronunciamientos posibles de la resolución sobre la aptitud en la valoración del puesto por causa de salud figura el de:",
+  "opciones": {
+   "a": "Incapacidad permanente total",
+   "b": "Excedencia forzosa",
+   "c": "Jubilación anticipada",
+   "d": "Apto con limitaciones"
+  },
+  "correcta": "d",
+  "cita": "Orden SAN/1037/2014 (según exámenes oficiales Sacyl)",
+  "explicacion": "La resolución declara «apto» o «apto con limitaciones»; las incapacidades las declara la Seguridad Social.",
+  "seccion": "10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B062",
+  "enunciado": "Los hechos constatados por escrito por los profesionales de los centros sanitarios de Castilla y León en el ejercicio de sus funciones, como autoridad pública:",
+  "opciones": {
+   "a": "Gozan de presunción de veracidad",
+   "b": "Carecen de valor si no los ratifica un testigo",
+   "c": "Solo valen si los confirma la policía",
+   "d": "Necesitan ser ratificados ante notario"
+  },
+  "correcta": "a",
+  "cita": "art. 34.3 Ley 8/2010",
+  "explicacion": "La condición de autoridad pública lleva aparejada la presunción de veracidad de lo constatado por escrito.",
+  "seccion": "10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B063",
+  "enunciado": "El deber de los usuarios del sistema de salud de respetar al personal que les atiende se recoge en el:",
+  "opciones": {
+   "a": "Art. 46 de la Ley 8/2003, sobre derechos y deberes de las personas en relación con la salud",
+   "b": "Art. 29 de la Ley 31/1995",
+   "c": "Art. 72 de la Ley 55/2003",
+   "d": "Art. 135 de la Constitución"
+  },
+  "correcta": "a",
+  "cita": "art. 46 Ley 8/2003",
+  "explicacion": "El art. 29 LPRL trata deberes de los trabajadores; el 72 del Estatuto Marco, las faltas.",
+  "seccion": "10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B064",
+  "enunciado": "Un menor de edad agrede verbalmente a una administrativa de un centro de salud. El hecho no es susceptible de denuncia penal y la trabajadora da su consentimiento. ¿Se pedirá la incoación de expediente sancionador?",
+  "opciones": {
+   "a": "No, porque el agresor es menor de edad",
+   "b": "Sí, porque concurren el consentimiento y la ausencia de vía penal",
+   "c": "Sí, siempre que el agresor esté identificado",
+   "d": "No, porque solo se pide en las agresiones físicas"
+  },
+  "correcta": "a",
+  "cita": "Procedimiento de prevención y gestión de las agresiones externas de la Gerencia Regional de Salud (examen oficial 2026)",
+  "explicacion": "Deben cumplirse a la vez todos los requisitos, incluido que el agresor no sea menor, paciente psiquiátrico o inimputable.",
+  "seccion": "10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B065",
+  "enunciado": "Según el art. 43 de la Ley 2/2007, el traslado por causa de salud del personal estatutario exige:",
+  "opciones": {
+   "a": "Únicamente la solicitud del interesado",
+   "b": "Dictamen del Equipo de Valoración de Incapacidades del INSS",
+   "c": "Autorización de la Inspección de Trabajo",
+   "d": "Informe del Servicio de Prevención del Área y conocimiento del Comité de Seguridad y Salud"
+  },
+  "correcta": "d",
+  "cita": "art. 43 Ley 2/2007",
+  "explicacion": "Interviene el Servicio de Prevención del Área con su informe y se pone en conocimiento del Comité de Seguridad y Salud.",
+  "seccion": "10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B066",
+  "enunciado": "El derecho del personal estatutario a recibir asistencia y protección de las Administraciones públicas en el ejercicio de su profesión se recoge en:",
+  "opciones": {
+   "a": "El art. 17.1 de la Ley 55/2003, del Estatuto Marco",
+   "b": "El art. 46 de la Ley 8/2003",
+   "c": "El art. 35 de la Ley 31/1995",
+   "d": "El art. 34.3 de la Ley 8/2010"
+  },
+  "correcta": "a",
+  "cita": "art. 17.1.d y h Ley 55/2003",
+  "explicacion": "El art. 17.1 del Estatuto Marco recoge la protección eficaz y la asistencia y protección de las Administraciones.",
+  "seccion": "10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B067",
+  "enunciado": "Según el anexo I del RD 486/1997, la altura mínima de los locales de trabajo es de 3 metros, pero en locales comerciales, de servicios, oficinas y despachos puede reducirse a:",
+  "opciones": {
+   "a": "2,5 metros",
+   "b": "2 metros",
+   "c": "2,2 metros",
+   "d": "2,8 metros"
+  },
+  "correcta": "a",
+  "cita": "RD 486/1997, anexo I",
+  "explicacion": "La regla general es 3 m y en oficinas y despachos se admite 2,5 m.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B068",
+  "enunciado": "Según el anexo I del RD 486/1997, cada trabajador debe disponer como mínimo de:",
+  "opciones": {
+   "a": "2 metros cuadrados de superficie libre y 10 metros cúbicos no ocupados",
+   "b": "1 metro cuadrado de superficie libre y 5 metros cúbicos",
+   "c": "3 metros cuadrados de superficie libre y 12 metros cúbicos",
+   "d": "4 metros cuadrados de superficie libre y 15 metros cúbicos"
+  },
+  "correcta": "a",
+  "cita": "RD 486/1997, anexo I",
+  "explicacion": "Los mínimos son 2 m² y 10 m³ por trabajador.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B069",
+  "enunciado": "En trabajos sedentarios con aire acondicionado, la velocidad máxima de las corrientes de aire según el RD 486/1997 es de:",
+  "opciones": {
+   "a": "0,5 m/s",
+   "b": "0,75 m/s",
+   "c": "0,25 m/s",
+   "d": "1 m/s"
+  },
+  "correcta": "c",
+  "cita": "RD 486/1997, anexo III",
+  "explicacion": "En trabajo sedentario con aire acondicionado el límite es 0,25 m/s.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B070",
+  "enunciado": "La renovación mínima del aire en trabajos sedentarios, en ambientes no calurosos ni contaminados por humo de tabaco, es de:",
+  "opciones": {
+   "a": "10 metros cúbicos por hora y trabajador",
+   "b": "30 metros cúbicos de aire limpio por hora y trabajador",
+   "c": "50 metros cúbicos por hora y trabajador",
+   "d": "100 metros cúbicos por hora y trabajador"
+  },
+  "correcta": "b",
+  "cita": "RD 486/1997, anexo III",
+  "explicacion": "El anexo III fija 30 m³ por hora y trabajador para esos trabajos.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B071",
+  "enunciado": "Según el anexo IV del RD 486/1997, en zonas donde se ejecuten tareas con exigencias visuales moderadas el nivel mínimo de iluminación es de:",
+  "opciones": {
+   "a": "100 lux",
+   "b": "500 lux",
+   "c": "1.000 lux",
+   "d": "200 lux"
+  },
+  "correcta": "d",
+  "cita": "RD 486/1997, anexo IV",
+  "explicacion": "Bajas: 100; moderadas: 200; altas: 500; muy altas: 1.000 lux.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B072",
+  "enunciado": "El nivel mínimo de iluminación de las vías de circulación de uso habitual es, según el RD 486/1997:",
+  "opciones": {
+   "a": "50 lux",
+   "b": "25 lux",
+   "c": "100 lux",
+   "d": "200 lux"
+  },
+  "correcta": "a",
+  "cita": "RD 486/1997, anexo IV",
+  "explicacion": "Para vías de circulación de uso habitual el mínimo es 50 lux.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B073",
+  "enunciado": "En los locales donde existan riesgos por electricidad estática, la humedad relativa mínima según el RD 486/1997 será del:",
+  "opciones": {
+   "a": "30 %",
+   "b": "40 %",
+   "c": "50 %",
+   "d": "70 %"
+  },
+  "correcta": "c",
+  "cita": "RD 486/1997, anexo III",
+  "explicacion": "La regla general es 30-70 %, pero con electricidad estática el mínimo sube al 50 %.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B074",
+  "enunciado": "Señale cuál de los siguientes equipos está EXCLUIDO del ámbito de aplicación del RD 488/1997:",
+  "opciones": {
+   "a": "Las calculadoras y cajas registradoras",
+   "b": "El ordenador de sobremesa de un puesto de admisión",
+   "c": "El monitor del puesto de un auxiliar de citaciones",
+   "d": "El ordenador del servicio de personal usado durante toda la jornada"
+  },
+  "correcta": "a",
+  "cita": "art. 1.3 RD 488/1997",
+  "explicacion": "Se excluyen calculadoras, cajas registradoras y equipos con pequeño visor; los ordenadores de oficina están incluidos.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B075",
+  "enunciado": "Según el art. 4 del RD 488/1997, la vigilancia de la salud de los trabajadores con pantallas debe ofrecerse:",
+  "opciones": {
+   "a": "Solo una vez, al incorporarse al puesto",
+   "b": "Antes de comenzar a trabajar con la pantalla, periódicamente según el riesgo y cuando aparezcan trastornos",
+   "c": "Solo cuando el trabajador cumpla 50 años",
+   "d": "Únicamente cuando lo pida el Comité de Seguridad y Salud"
+  },
+  "correcta": "b",
+  "cita": "art. 4.1 RD 488/1997",
+  "explicacion": "Son tres momentos: antes, periódicamente y cuando aparezcan trastornos que puedan deberse al trabajo.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B076",
+  "enunciado": "Si los resultados de la vigilancia de la salud lo hacen necesario y los dispositivos normales no sirven, el empresario debe proporcionar a quien trabaja con pantallas:",
+  "opciones": {
+   "a": "Una subvención parcial para gafas",
+   "b": "Dispositivos correctores especiales gratuitos",
+   "c": "Un cambio automático de categoría",
+   "d": "Una reducción de jornada sin sueldo"
+  },
+  "correcta": "b",
+  "cita": "art. 4.3 RD 488/1997",
+  "explicacion": "Los dispositivos correctores especiales son gratuitos para el trabajador.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B077",
+  "enunciado": "Según el anexo del RD 488/1997, el teclado del puesto con pantalla debe ser:",
+  "opciones": {
+   "a": "Inclinable e independiente de la pantalla",
+   "b": "Fijo y unido a la pantalla para evitar movimientos",
+   "c": "De superficie brillante para facilitar la lectura",
+   "d": "Siempre inalámbrico"
+  },
+  "correcta": "a",
+  "cita": "RD 488/1997, anexo",
+  "explicacion": "El teclado debe ser inclinable, independiente y de superficie mate.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B078",
+  "enunciado": "Según el anexo del RD 488/1997, el asiento de trabajo debe tener:",
+  "opciones": {
+   "a": "Altura regulable y respaldo reclinable y de altura ajustable",
+   "b": "Ruedas en todo caso y reposabrazos obligatorios",
+   "c": "Altura fija y respaldo rígido",
+   "d": "Respaldo regulable solo si lo pide el trabajador"
+  },
+  "correcta": "a",
+  "cita": "RD 488/1997, anexo",
+  "explicacion": "La silla debe ser estable, con altura regulable y respaldo reclinable y ajustable en altura.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B079",
+  "enunciado": "En una oficina hay cables de ordenador cruzando el pasillo. Según la clasificación de riesgos del puesto de oficina, se trata de un riesgo:",
+  "opciones": {
+   "a": "Higiénico o ambiental",
+   "b": "De seguridad (caída al mismo nivel)",
+   "c": "Ergonómico",
+   "d": "Psicosocial"
+  },
+  "correcta": "b",
+  "cita": "art. 4 Ley 31/1995; texto del módulo PRL, apartado 11",
+  "explicacion": "Caídas, golpes, cortes y contactos eléctricos son riesgos de seguridad; la medida es canalizar los cables.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B080",
+  "enunciado": "El estrés que provocan los conflictos frecuentes con el público en una ventanilla de atención es un riesgo:",
+  "opciones": {
+   "a": "De seguridad",
+   "b": "Psicosocial",
+   "c": "Higiénico",
+   "d": "Ergonómico"
+  },
+  "correcta": "b",
+  "cita": "Texto del módulo PRL, apartado 11",
+  "explicacion": "Estrés, carga mental, monotonía, conflictos y agresiones son riesgos psicosociales.",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 28
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B081",
+  "enunciado": "Además del art. 40.2, ¿qué artículo de la Constitución, citado como marco de la prevención, reconoce el derecho a la vida y a la integridad física?",
+  "opciones": {
+   "a": "El art. 14",
+   "b": "El art. 43",
+   "c": "El art. 15",
+   "d": "El art. 35"
+  },
+  "correcta": "c",
+  "cita": "art. 15 CE",
+  "explicacion": "El art. 15 CE protege la vida y la integridad física; el 40.2 encomienda velar por la seguridad e higiene en el trabajo.",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "probable": false,
+  "temas": {
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B082",
+  "enunciado": "El reglamento sobre utilización por los trabajadores de equipos de protección individual es el:",
+  "opciones": {
+   "a": "Real Decreto 486/1997",
+   "b": "Real Decreto 488/1997",
+   "c": "Real Decreto 39/1997",
+   "d": "Real Decreto 773/1997"
+  },
+  "correcta": "d",
+  "cita": "RD 773/1997",
+  "explicacion": "486: lugares de trabajo; 488: pantallas; 39: servicios de prevención.",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "probable": false,
+  "temas": {
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B083",
+  "enunciado": "Un agente de Policía Local realiza tareas administrativas con ordenador en la oficina de la Jefatura. ¿Se le aplica la Ley 31/1995?",
+  "opciones": {
+   "a": "No, porque la Policía está excluida en todo caso",
+   "b": "Sí, porque la exclusión solo alcanza a las actividades policiales cuyas particularidades lo impidan",
+   "c": "Solo si es personal laboral",
+   "d": "Solo si lo acuerda el Pleno del Ayuntamiento"
+  },
+  "correcta": "b",
+  "cita": "art. 3.1 y 3.2 Ley 31/1995",
+  "explicacion": "No es una exclusión de la persona sino de las actividades incompatibles con la función policial.",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "probable": true,
+  "temas": {
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B084",
+  "enunciado": "Señale cuál de los siguientes NO se considera «condición de trabajo» según el art. 4.7 LPRL:",
+  "opciones": {
+   "a": "Las características de los locales e instalaciones",
+   "b": "Los agentes físicos, químicos y biológicos y sus intensidades o concentraciones",
+   "c": "Las características de la organización y ordenación del trabajo",
+   "d": "La nacionalidad del trabajador"
+  },
+  "correcta": "d",
+  "cita": "art. 4.7 Ley 31/1995",
+  "explicacion": "Las condiciones de trabajo son características del trabajo que influyen en los riesgos, no circunstancias personales.",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "probable": false,
+  "temas": {
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B085",
+  "enunciado": "Los conceptos de accidente de trabajo y enfermedad profesional se definen en:",
+  "opciones": {
+   "a": "La Ley 31/1995, de Prevención de Riesgos Laborales",
+   "b": "La Ley General de la Seguridad Social",
+   "c": "El Real Decreto 39/1997",
+   "d": "La Constitución Española"
+  },
+  "correcta": "b",
+  "cita": "Texto del módulo PRL, apartado 12 (remite al módulo SS)",
+  "explicacion": "La LPRL define los daños derivados del trabajo; accidente de trabajo y enfermedad profesional son conceptos de Seguridad Social.",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "probable": false,
+  "temas": {
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B086",
+  "enunciado": "En las actividades de policía que quedan fuera de la Ley 31/1995 por sus particularidades, la normativa específica que regule la protección de los agentes:",
+  "opciones": {
+   "a": "No puede tomar en consideración la Ley 31/1995",
+   "b": "Se inspirará en los principios de la Ley 31/1995",
+   "c": "Debe ser aprobada por la Inspección de Trabajo",
+   "d": "Se rige exclusivamente por el Código Penal"
+  },
+  "correcta": "b",
+  "cita": "art. 3.2 Ley 31/1995",
+  "explicacion": "Aun excluidas, la Ley inspira la normativa específica de esos colectivos.",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "probable": true,
+  "temas": {
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B087",
+  "enunciado": "Un agente regula el tráfico junto a un cable eléctrico caído y con tensión que puede alcanzarle en cualquier momento. Según el art. 4 LPRL, se trata de:",
+  "opciones": {
+   "a": "Una condición de trabajo sin riesgo",
+   "b": "Un daño derivado del trabajo",
+   "c": "Un riesgo laboral grave e inminente",
+   "d": "Un equipo de trabajo"
+  },
+  "correcta": "c",
+  "cita": "art. 4.4 Ley 31/1995",
+  "explicacion": "Es racionalmente probable que se materialice en un futuro inmediato y puede causar un daño grave.",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "probable": true,
+  "temas": {
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B088",
+  "enunciado": "El riesgo de atropello de un agente que regula el tráfico se clasifica habitualmente como riesgo:",
+  "opciones": {
+   "a": "Higiénico",
+   "b": "Ergonómico",
+   "c": "De seguridad",
+   "d": "Psicosocial"
+  },
+  "correcta": "c",
+  "cita": "Texto del módulo PRL, apartado 12 (clasificación doctrinal)",
+  "explicacion": "Atropellos y agresiones son riesgos de seguridad; frío, calor y ruido, higiénicos; turnos e intervenciones traumáticas, psicosociales.",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "probable": false,
+  "temas": {
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "PRL-B089",
+  "enunciado": "El frío, el calor y el ruido que soporta una patrulla a pie se clasifican habitualmente como riesgos:",
+  "opciones": {
+   "a": "De seguridad",
+   "b": "Higiénicos",
+   "c": "Ergonómicos",
+   "d": "Psicosociales"
+  },
+  "correcta": "b",
+  "cita": "Texto del módulo PRL, apartado 12 (clasificación doctrinal)",
+  "explicacion": "Los agentes físicos del ambiente son riesgos higiénicos.",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "probable": false,
+  "temas": {
+   "pl-ayto": 21
+  },
+  "origen": "nueva"
  }
 ]

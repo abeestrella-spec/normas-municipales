@@ -12,6 +12,7 @@ for d in sorted(glob.glob(M+'*/')):
         if cur: secs[cur]+=line
     MOD[k]=dict(secs=secs,temas=j('temas.json') or {},tarj=j('tarjetas.json') or [],pre=j('preguntas.json') or [],mapa=open(d+'mapa.md').read() if os.path.exists(d+'mapa.md') else '',audio=j('audio.json') or {},prac=open(d+'practicos.md').read() if os.path.exists(d+'practicos.md') else '',txt=open(d+'texto.md').read())
 NL=json.load(open(R+'temarios/audio_nlm.json')) if os.path.exists(R+'temarios/audio_nlm.json') else {}
+OFI=[q for f in ('preguntas_oficiales.json','preguntas_pl.json') for q in json.load(open(R+'datos/banco/'+f))]
 SRC={'pl-cyl':'pl-ayto','sec-dibujo-ast':'sec-dibujo'}
 AST_NOTA='> **Asturias.** El tema es el mismo que en Castilla y León. Donde el texto cita el currículo de Castilla y León (Decretos 39/2022 y 40/2022), en Asturias cita el **Decreto 59/2022** (ESO: EPVA en 1.º y 3.º, Expresión Artística en 4.º) y el **Decreto 60/2022** (Bachillerato), y usa el término «saberes básicos». Detalles en el tema 0.\n\n'
 for conv,lst in mapa['convocatorias'].items():
@@ -31,7 +32,11 @@ for conv,lst in mapa['convocatorias'].items():
             for q in MOD[mo]['pre']:
                 tv=(q.get('temas') or {}).get(SRC.get(conv,conv))
                 if tv==t or str(tv)==str(t) or (isinstance(tv,list) and t in tv):
-                    o=q['opciones']; pre.append({'q':q['enunciado'],'o':[o.get(k,'') for k in 'abcd'],'c':'abcd'.index(q['correcta']),'cita':q.get('cita',''),'ex':q.get('explicacion',''),'p':bool(q.get('probable'))})
+                    o=q['opciones']; pre.append({'q':q['enunciado'],'o':[o.get(k,'') for k in 'abcd'],'c':'abcd'.index(q['correcta']),'cita':q.get('cita',''),'ex':q.get('explicacion',''),'p':bool(q.get('probable')),'of':0})
+        for q in OFI:
+            tv=(q.get('tema') or {}).get(conv)
+            if (tv==t or str(tv)==str(t)) and q.get('correcta') in ('a','b','c','d'):
+                o=q['opciones']; pre.append({'q':q['enunciado'],'o':[o.get(k,'') for k in 'abcd'],'c':'abcd'.index(q['correcta']),'cita':'','ex':'Pregunta de examen oficial: '+q.get('examen',''),'p':True,'of':1})
         if conv in ('pl-ayto','pl-cyl','sec-dibujo','sec-dibujo-ast'):
             for mo in mods:
                 ks=[int(k) for k in MOD[mo]['temas'].get(SRC.get(conv,conv),{}) if k.isdigit() and int(k)<=len(lst)]

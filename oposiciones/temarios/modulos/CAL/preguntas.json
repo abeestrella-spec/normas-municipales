@@ -1059,5 +1059,2434 @@
    "pl-ayto": 49
   },
   "probable": false
+ },
+ {
+  "id": "CAL-B001",
+  "enunciado": "El modelo EFQM de gestión de la calidad es propiedad de:",
+  "opciones": {
+   "a": "La Comisión Europea.",
+   "b": "La Organización Internacional de Normalización (ISO).",
+   "c": "El Ministerio de Hacienda y Función Pública.",
+   "d": "Una fundación privada europea."
+  },
+  "correcta": "d",
+  "cita": "Modelo EFQM (no verificado)",
+  "explicacion": "EFQM es una fundación privada europea; la ISO publica normas técnicas como la 9001 y la Comisión Europea no es titular del modelo.",
+  "seccion": "1. Cómo usar este módulo",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B002",
+  "enunciado": "En España, la norma internacional ISO 9001:2015 se publica como:",
+  "opciones": {
+   "a": "UNE-CAF 9001:2015.",
+   "b": "Real Decreto 9001/2015.",
+   "c": "UNE-EN ISO 9001:2015.",
+   "d": "Orden ministerial ISO/9001/2015."
+  },
+  "correcta": "c",
+  "cita": "ISO 9001:2015 (no verificado)",
+  "explicacion": "La adopta UNE como UNE-EN ISO 9001:2015; no es una norma jurídica publicada en el BOE como real decreto u orden.",
+  "seccion": "1. Cómo usar este módulo",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B003",
+  "enunciado": "¿Cuál de las siguientes fuentes sobre calidad está publicada en el BOE y puede contrastarse como texto oficial?",
+  "opciones": {
+   "a": "El modelo CAF de autoevaluación.",
+   "b": "El modelo EFQM 2020.",
+   "c": "La norma ISO 9001:2015.",
+   "d": "El Real Decreto 951/2005, de 29 de julio."
+  },
+  "correcta": "d",
+  "cita": "RD 951/2005, de 29 de julio",
+  "explicacion": "El RD 951/2005 es una norma estatal publicada en el BOE; EFQM y CAF son modelos de gestión y la ISO 9001 es una norma técnica de pago.",
+  "seccion": "1. Cómo usar este módulo",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B004",
+  "enunciado": "Los principios generales de actuación de todas las Administraciones públicas, entre ellos la eficacia y la eficiencia, se recogen en:",
+  "opciones": {
+   "a": "El artículo 3 del Real Decreto 951/2005.",
+   "b": "El artículo 20 del Estatuto Básico del Empleado Público.",
+   "c": "El artículo 3 de la Ley 39/2015, del Procedimiento Administrativo Común.",
+   "d": "El artículo 3 de la Ley 40/2015, de Régimen Jurídico del Sector Público."
+  },
+  "correcta": "d",
+  "cita": "art. 3.1 Ley 40/2015",
+  "explicacion": "Los principios de actuación están en el art. 3 de la Ley 40/2015; el art. 20 TREBEP trata la evaluación del desempeño y el RD 951/2005 es el marco de calidad de la AGE.",
+  "seccion": "1. Cómo usar este módulo",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 30
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B005",
+  "enunciado": "El texto refundido del Estatuto Básico del Empleado Público, que regula la evaluación del desempeño, fue aprobado por:",
+  "opciones": {
+   "a": "El Real Decreto 951/2005, de 29 de julio.",
+   "b": "La Ley 7/2007, de 12 de abril, en su redacción vigente.",
+   "c": "La Ley 40/2015, de 1 de octubre.",
+   "d": "El Real Decreto Legislativo 5/2015, de 30 de octubre."
+  },
+  "correcta": "d",
+  "cita": "RDLeg 5/2015, de 30 de octubre",
+  "explicacion": "El TREBEP vigente es el texto refundido del RDLeg 5/2015; la Ley 7/2007 fue el estatuto original, hoy sustituido por el texto refundido.",
+  "seccion": "1. Cómo usar este módulo",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B006",
+  "enunciado": "Dentro del Estatuto Básico del Empleado Público, la evaluación del desempeño y el factor de rendimiento de las retribuciones complementarias se regulan, respectivamente, en los artículos:",
+  "opciones": {
+   "a": "20 y 24.",
+   "b": "16 y 24.",
+   "c": "14 y 22.",
+   "d": "20 y 53."
+  },
+  "correcta": "a",
+  "cita": "arts. 20 y 24.c) TREBEP",
+  "explicacion": "El art. 20 regula la evaluación del desempeño y el art. 24.c) cita el rendimiento o resultados obtenidos como factor retributivo.",
+  "seccion": "1. Cómo usar este módulo",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B007",
+  "enunciado": "En gestión pública, la calidad de un servicio se entiende como:",
+  "opciones": {
+   "a": "La prestación del servicio al menor coste posible.",
+   "b": "La ausencia de reclamaciones formales durante un ejercicio.",
+   "c": "El grado en que el servicio satisface las necesidades y expectativas de quien lo recibe.",
+   "d": "El cumplimiento estricto del procedimiento previsto en la norma, con independencia del resultado."
+  },
+  "correcta": "c",
+  "cita": "Doctrina de gestión de la calidad (no verificado)",
+  "explicacion": "La calidad mira a las necesidades y expectativas del usuario; cumplir la norma o ahorrar costes no bastan por sí solos.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B008",
+  "enunciado": "La carta de servicios de un ayuntamiento promete 'certificado de empadronamiento en el acto'. Ese compromiso es un ejemplo de calidad:",
+  "opciones": {
+   "a": "Programada.",
+   "b": "Percibida.",
+   "c": "Esperada.",
+   "d": "Realizada."
+  },
+  "correcta": "a",
+  "cita": "Tipos de calidad, doctrina (no verificado)",
+  "explicacion": "La calidad programada es la que la organización se propone dar; la realizada es la que de verdad presta y la percibida, la que siente el ciudadano.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B009",
+  "enunciado": "Un vecino sale de la oficina diciendo 'me atendieron rápido y bien'. Está expresando la calidad:",
+  "opciones": {
+   "a": "Concertada.",
+   "b": "Percibida.",
+   "c": "Programada.",
+   "d": "Realizada."
+  },
+  "correcta": "b",
+  "cita": "Tipos de calidad, doctrina (no verificado)",
+  "explicacion": "Es la valoración subjetiva del usuario: calidad percibida. La programada y la realizada se miden desde la organización.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B010",
+  "enunciado": "La satisfacción del usuario, según el planteamiento doctrinal habitual, surge de comparar:",
+  "opciones": {
+   "a": "La calidad programada con la calidad realizada.",
+   "b": "El número de quejas con el de sugerencias.",
+   "c": "El coste del servicio con su presupuesto.",
+   "d": "La calidad percibida con la calidad esperada."
+  },
+  "correcta": "d",
+  "cita": "Doctrina de gestión de la calidad (no verificado)",
+  "explicacion": "Si lo que el usuario percibe supera lo que esperaba, queda satisfecho; la comparación programada-realizada mide el cumplimiento interno.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B011",
+  "enunciado": "Un servicio municipal resuelve las 500 solicitudes de ayuda que tenía previstas. Con ello demuestra, sobre todo:",
+  "opciones": {
+   "a": "Equidad.",
+   "b": "Eficiencia.",
+   "c": "Economía.",
+   "d": "Eficacia."
+  },
+  "correcta": "d",
+  "cita": "art. 3.1.h) Ley 40/2015",
+  "explicacion": "Eficacia es conseguir los objetivos fijados; eficiencia sería lograrlo con el menor consumo de recursos y economía, adquirir los recursos al menor coste.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B012",
+  "enunciado": "Adquirir los recursos necesarios al menor coste posible, con la calidad adecuada, corresponde al concepto de:",
+  "opciones": {
+   "a": "Efectividad.",
+   "b": "Economía.",
+   "c": "Eficacia.",
+   "d": "Eficiencia."
+  },
+  "correcta": "b",
+  "cita": "art. 3.1.i) Ley 40/2015",
+  "explicacion": "La economía se refiere al coste de los medios; la eficacia al logro de objetivos y la eficiencia a la relación entre resultados y recursos.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B013",
+  "enunciado": "Según el artículo 3.1.i) de la Ley 40/2015, las Administraciones públicas deben respetar en su actuación el principio de:",
+  "opciones": {
+   "a": "Eficacia en el cumplimiento de los objetivos fijados.",
+   "b": "Economía, suficiencia y adecuación estricta de los medios a los fines institucionales.",
+   "c": "Eficiencia en la asignación y utilización de los recursos públicos.",
+   "d": "Planificación y dirección por objetivos."
+  },
+  "correcta": "b",
+  "cita": "art. 3.1.i) Ley 40/2015",
+  "explicacion": "La letra i) es la economía y suficiencia de medios; la eficiencia es la j), la eficacia la h) y la dirección por objetivos la g).",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B014",
+  "enunciado": "Según el artículo 3.1.h) de la Ley 40/2015, es principio de actuación de las Administraciones públicas:",
+  "opciones": {
+   "a": "La eficacia en el cumplimiento de los objetivos fijados.",
+   "b": "La racionalización y agilidad de los procedimientos.",
+   "c": "La eficiencia en la asignación y utilización de los recursos públicos.",
+   "d": "La economía, suficiencia y adecuación estricta de los medios."
+  },
+  "correcta": "a",
+  "cita": "art. 3.1.h) Ley 40/2015",
+  "explicacion": "La letra h) es la eficacia; la eficiencia es la j) y la economía la i).",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B015",
+  "enunciado": "En la evolución histórica del concepto de calidad, la etapa en la que se revisa el producto al final y se separa lo defectuoso, sin prevenir, es:",
+  "opciones": {
+   "a": "La inspección.",
+   "b": "La excelencia.",
+   "c": "La calidad total.",
+   "d": "El aseguramiento de la calidad."
+  },
+  "correcta": "a",
+  "cita": "Evolución de la calidad, doctrina (no verificado)",
+  "explicacion": "La inspección corrige al final; el aseguramiento ya documenta procedimientos para que el resultado salga bien siempre.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B016",
+  "enunciado": "Las normas ISO 9000 nacen, según la evolución doctrinal del concepto de calidad, en la etapa de:",
+  "opciones": {
+   "a": "Aseguramiento de la calidad.",
+   "b": "Inspección.",
+   "c": "Control estadístico de la calidad.",
+   "d": "Calidad total o excelencia."
+  },
+  "correcta": "a",
+  "cita": "Evolución de la calidad, doctrina (no verificado)",
+  "explicacion": "En el aseguramiento se definen y documentan procedimientos, que es lo que recogen las ISO 9000; los modelos de excelencia como EFQM se sitúan en la calidad total.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B017",
+  "enunciado": "La etapa de calidad total o excelencia se caracteriza porque:",
+  "opciones": {
+   "a": "La calidad se limita a revisar el producto final.",
+   "b": "Se aplican técnicas estadísticas solo al proceso de producción.",
+   "c": "La calidad implica a toda la organización y busca la mejora continua.",
+   "d": "La calidad es responsabilidad exclusiva de un departamento de control."
+  },
+  "correcta": "c",
+  "cita": "Evolución de la calidad, doctrina (no verificado)",
+  "explicacion": "La calidad total abarca a toda la organización; las demás opciones describen etapas anteriores (control estadístico, inspección).",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B018",
+  "enunciado": "El diagrama causa-efecto, también llamado 'espina de pescado', se asocia en los manuales de calidad a:",
+  "opciones": {
+   "a": "Deming.",
+   "b": "Ishikawa.",
+   "c": "Juran.",
+   "d": "Crosby."
+  },
+  "correcta": "b",
+  "cita": "Autores de la calidad, doctrina (no verificado)",
+  "explicacion": "Ishikawa ideó el diagrama causa-efecto; Deming el ciclo PDCA, Juran la trilogía de la calidad y Crosby el 'cero defectos'.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B019",
+  "enunciado": "La llamada 'trilogía de la calidad' (planificación, control y mejora) se atribuye a:",
+  "opciones": {
+   "a": "Juran.",
+   "b": "Crosby.",
+   "c": "Drucker.",
+   "d": "Ishikawa."
+  },
+  "correcta": "a",
+  "cita": "Autores de la calidad, doctrina (no verificado)",
+  "explicacion": "Es de Juran; Crosby es el autor del 'cero defectos' y Drucker, de la dirección por objetivos.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B020",
+  "enunciado": "Según la ISO 9000:2015, NO es uno de los siete principios de gestión de la calidad:",
+  "opciones": {
+   "a": "La jerarquía normativa.",
+   "b": "El enfoque al cliente.",
+   "c": "La toma de decisiones basada en la evidencia.",
+   "d": "La gestión de las relaciones."
+  },
+  "correcta": "a",
+  "cita": "ISO 9000:2015, principios de gestión de la calidad (no verificado)",
+  "explicacion": "Los siete principios son enfoque al cliente, liderazgo, compromiso de las personas, enfoque a procesos, mejora, decisiones basadas en la evidencia y gestión de las relaciones.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B021",
+  "enunciado": "Según el artículo 4 del Real Decreto 951/2005, su ámbito de aplicación es:",
+  "opciones": {
+   "a": "La Administración General del Estado y sus organismos dependientes.",
+   "b": "Solo los ministerios, excluidos sus organismos públicos.",
+   "c": "Las comunidades autónomas que se adhieran por convenio.",
+   "d": "Todas las Administraciones públicas, incluidas las locales."
+  },
+  "correcta": "a",
+  "cita": "art. 4 RD 951/2005",
+  "explicacion": "El RD 951/2005 se limita a la AGE y sus organismos; no se aplica directamente a ayuntamientos ni comunidades autónomas, aunque lo hayan tomado como referencia.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B022",
+  "enunciado": "Según el artículo 8 del Real Decreto 951/2005, las cartas de servicios son documentos que informan a los ciudadanos sobre:",
+  "opciones": {
+   "a": "El presupuesto anual del órgano y su grado de ejecución.",
+   "b": "Los servicios, los derechos que les asisten y los compromisos de calidad.",
+   "c": "La relación de puestos de trabajo de la unidad.",
+   "d": "Los procedimientos sancionadores en curso y su estado."
+  },
+  "correcta": "b",
+  "cita": "art. 8 RD 951/2005",
+  "explicacion": "Las cartas de servicios recogen servicios, derechos y compromisos de calidad; no son documentos presupuestarios ni de personal.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B023",
+  "enunciado": "Una ciudadana presenta una queja ante una unidad de la Administración General del Estado y la unidad le pide aclaraciones. Según el artículo 16.2 del RD 951/2005, la ciudadana debe aportarlas en:",
+  "opciones": {
+   "a": "Veinte días hábiles.",
+   "b": "Diez días hábiles.",
+   "c": "Quince días hábiles.",
+   "d": "Cinco días hábiles."
+  },
+  "correcta": "b",
+  "cita": "art. 16.2 RD 951/2005",
+  "explicacion": "El plazo de 20 días hábiles para informar se suspende mientras se piden aclaraciones, que deben darse en 10 días hábiles.",
+  "seccion": "2. Nociones básicas de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B024",
+  "enunciado": "Un modelo de calidad es:",
+  "opciones": {
+   "a": "Un programa informático de gestión de expedientes.",
+   "b": "Un marco de referencia que indica qué aspectos de la organización hay que revisar y cómo valorarlos para mejorar.",
+   "c": "Un procedimiento sancionador para los servicios que incumplen sus compromisos.",
+   "d": "Una norma con rango de ley que obliga a todas las Administraciones."
+  },
+  "correcta": "b",
+  "cita": "Modelos de calidad, doctrina (no verificado)",
+  "explicacion": "El modelo es un marco de referencia para revisar y mejorar; no es una ley, ni un procedimiento sancionador ni una aplicación.",
+  "seccion": "3. Los modelos de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B025",
+  "enunciado": "La norma ISO 9001 pertenece a la familia de:",
+  "opciones": {
+   "a": "Normas reglamentarias publicadas en el BOE.",
+   "b": "Modelos de excelencia que puntúan el grado de excelencia sobre 1.000 puntos.",
+   "c": "Normas de aseguramiento de la calidad, que fijan requisitos y se certifican por un organismo externo.",
+   "d": "Herramientas de autoevaluación diseñadas exclusivamente para el sector público."
+  },
+  "correcta": "c",
+  "cita": "Modelos de calidad, doctrina (no verificado)",
+  "explicacion": "La ISO 9001 es una norma de aseguramiento certificable ('cumple o no cumple'); EFQM y CAF son modelos de excelencia para autoevaluarse.",
+  "seccion": "3. Los modelos de calidad",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B026",
+  "enunciado": "¿Cuál de los siguientes es un criterio AGENTE del modelo EFQM clásico de 9 criterios?",
+  "opciones": {
+   "a": "Resultados en los clientes.",
+   "b": "Alianzas y recursos.",
+   "c": "Resultados en la sociedad.",
+   "d": "Resultados clave."
+  },
+  "correcta": "b",
+  "cita": "Modelo EFQM clásico (no verificado)",
+  "explicacion": "Los agentes son Liderazgo, Política y estrategia, Personas, Alianzas y recursos y Procesos; las otras tres opciones son criterios de resultados.",
+  "seccion": "3. Los modelos de calidad",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B027",
+  "enunciado": "En el modelo EFQM clásico, ¿cuántos criterios de resultados hay?",
+  "opciones": {
+   "a": "Nueve.",
+   "b": "Cinco.",
+   "c": "Tres.",
+   "d": "Cuatro."
+  },
+  "correcta": "d",
+  "cita": "Modelo EFQM clásico (no verificado)",
+  "explicacion": "Son 9 criterios: 5 agentes y 4 resultados (clientes, personas, sociedad y resultados clave).",
+  "seccion": "3. Los modelos de calidad",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B028",
+  "enunciado": "La lógica que utiliza el modelo EFQM para evaluar, conocida en inglés como RADAR, en español se denomina:",
+  "opciones": {
+   "a": "PDCA: Planificar, Hacer, Verificar y Actuar.",
+   "b": "DAFO: Debilidades, Amenazas, Fortalezas y Oportunidades.",
+   "c": "SMART: Específico, Medible, Alcanzable, Relevante y con plazo.",
+   "d": "REDER: Resultados, Enfoque, Despliegue, Evaluación y Revisión."
+  },
+  "correcta": "d",
+  "cita": "Modelo EFQM, esquema REDER (no verificado)",
+  "explicacion": "REDER es la traducción de RADAR; PDCA es el ciclo de Deming, DAFO un análisis estratégico y SMART un requisito de los objetivos.",
+  "seccion": "3. Los modelos de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B029",
+  "enunciado": "En el modelo EFQM clásico, ¿qué peso tenían tradicionalmente los criterios agentes sobre los 1.000 puntos del modelo?",
+  "opciones": {
+   "a": "El 60 %.",
+   "b": "El 75 %.",
+   "c": "El 40 %.",
+   "d": "El 50 %."
+  },
+  "correcta": "d",
+  "cita": "Modelo EFQM clásico (no verificado)",
+  "explicacion": "Clásicamente agentes y resultados pesaban cada grupo la mitad, 500 de los 1.000 puntos.",
+  "seccion": "3. Los modelos de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B030",
+  "enunciado": "El modelo EFQM actual (2020, revisado en 2025) se estructura en:",
+  "opciones": {
+   "a": "Diez cláusulas, con requisitos en las cláusulas 4 a 10.",
+   "b": "Seis programas de calidad.",
+   "c": "Siete criterios agrupados en tres bloques: Dirección, Ejecución y Resultados.",
+   "d": "Nueve criterios: cinco agentes y cuatro resultados."
+  },
+  "correcta": "c",
+  "cita": "Modelo EFQM 2020 (no verificado)",
+  "explicacion": "El modelo nuevo tiene 7 criterios en 3 bloques; los 9 criterios son del modelo clásico, las 10 cláusulas de la ISO 9001 y los seis programas del RD 951/2005.",
+  "seccion": "3. Los modelos de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B031",
+  "enunciado": "En el modelo EFQM 2020, el bloque 'Ejecución' responde a la pregunta:",
+  "opciones": {
+   "a": "¿Qué?",
+   "b": "¿Cuándo?",
+   "c": "¿Por qué?",
+   "d": "¿Cómo?"
+  },
+  "correcta": "d",
+  "cita": "Modelo EFQM 2020 (no verificado)",
+  "explicacion": "Dirección responde al '¿por qué?', Ejecución al '¿cómo?' y Resultados al '¿qué?'.",
+  "seccion": "3. Los modelos de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B032",
+  "enunciado": "En el modelo EFQM 2020, el criterio 'Propósito, visión y estrategia' forma parte del bloque:",
+  "opciones": {
+   "a": "Ejecución.",
+   "b": "Resultados.",
+   "c": "Agentes facilitadores.",
+   "d": "Dirección."
+  },
+  "correcta": "d",
+  "cita": "Modelo EFQM 2020 (no verificado)",
+  "explicacion": "Dirección agrupa 'Propósito, visión y estrategia' y 'Cultura de la organización y liderazgo'; 'agentes' es terminología del modelo clásico.",
+  "seccion": "3. Los modelos de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B033",
+  "enunciado": "Señale la afirmación INCORRECTA sobre el modelo CAF:",
+  "opciones": {
+   "a": "Está inspirado en el modelo EFQM.",
+   "b": "Es un marco común de evaluación pensado para el sector público europeo.",
+   "c": "Tiene nueve criterios: cinco facilitadores y cuatro de resultados.",
+   "d": "Es una norma certificable por una entidad de certificación acreditada, como la ISO 9001."
+  },
+  "correcta": "d",
+  "cita": "Modelo CAF (no verificado)",
+  "explicacion": "El CAF es un modelo de autoevaluación, no una norma certificable; las otras tres afirmaciones son correctas.",
+  "seccion": "3. Los modelos de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B034",
+  "enunciado": "La técnica que consiste en comparar los propios procesos con los de otras organizaciones que lo hacen mejor, para aprender de ellas, se denomina:",
+  "opciones": {
+   "a": "Auditoría interna.",
+   "b": "Círculo de calidad.",
+   "c": "Benchmarking.",
+   "d": "Carta de servicios."
+  },
+  "correcta": "c",
+  "cita": "Instrumentos de calidad, doctrina (no verificado)",
+  "explicacion": "El benchmarking es la comparación con los mejores; los círculos de calidad son grupos de empleados que analizan problemas de su propio trabajo.",
+  "seccion": "3. Los modelos de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B035",
+  "enunciado": "Pequeños grupos de empleados que se reúnen para analizar problemas de su trabajo y proponer mejoras reciben el nombre de:",
+  "opciones": {
+   "a": "Grupos de benchmarking.",
+   "b": "Círculos de calidad.",
+   "c": "Comisiones de control y seguimiento.",
+   "d": "Comités de auditoría."
+  },
+  "correcta": "b",
+  "cita": "Instrumentos de calidad, doctrina (no verificado)",
+  "explicacion": "Son los círculos de calidad; el benchmarking compara con otras organizaciones y la auditoría revisa el cumplimiento del sistema.",
+  "seccion": "3. Los modelos de calidad",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B036",
+  "enunciado": "La planificación estratégica es el proceso por el que una organización decide:",
+  "opciones": {
+   "a": "Qué gastos corrientes atiende en el mes siguiente.",
+   "b": "Qué tareas diarias asigna a cada puesto de trabajo.",
+   "c": "Qué quiere ser a medio y largo plazo y cómo va a llegar.",
+   "d": "Cómo se tramita cada procedimiento administrativo."
+  },
+  "correcta": "c",
+  "cita": "Planificación estratégica, doctrina (no verificado)",
+  "explicacion": "La estrategia mira al medio y largo plazo; las tareas diarias y los gastos del mes son gestión operativa.",
+  "seccion": "4. Planificación estratégica: misión, visión y valores",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B037",
+  "enunciado": "En la secuencia habitual de la planificación estratégica, la primera fase consiste en:",
+  "opciones": {
+   "a": "Revisar y ajustar la estrategia.",
+   "b": "Asignar responsables y plazos a cada plan de acción.",
+   "c": "Elaborar el cuadro de mando de seguimiento.",
+   "d": "Definir la identidad: misión, visión y valores."
+  },
+  "correcta": "d",
+  "cita": "Planificación estratégica, doctrina (no verificado)",
+  "explicacion": "Primero se define la identidad, después se analiza la situación (DAFO), se formula la estrategia, se despliega y se sigue.",
+  "seccion": "4. Planificación estratégica: misión, visión y valores",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B038",
+  "enunciado": "El elemento de la identidad de una organización que responde a la pregunta '¿cómo nos comportamos?, ¿qué principios guían nuestra actuación?' es:",
+  "opciones": {
+   "a": "Los objetivos operativos.",
+   "b": "La misión.",
+   "c": "Los valores.",
+   "d": "La visión."
+  },
+  "correcta": "c",
+  "cita": "Misión, visión y valores, doctrina (no verificado)",
+  "explicacion": "Los valores guían la conducta; la misión es la razón de ser actual y la visión, el futuro deseado.",
+  "seccion": "4. Planificación estratégica: misión, visión y valores",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B039",
+  "enunciado": "La frase 'Ser en 2030 un servicio de atención ciudadana referente, cien por cien digital y sin esperas' es un ejemplo de:",
+  "opciones": {
+   "a": "Misión.",
+   "b": "Valor.",
+   "c": "Visión.",
+   "d": "Indicador."
+  },
+  "correcta": "c",
+  "cita": "Misión, visión y valores, doctrina (no verificado)",
+  "explicacion": "Describe lo que se quiere llegar a ser en el futuro: es la visión. La misión explica para qué existe hoy la organización.",
+  "seccion": "4. Planificación estratégica: misión, visión y valores",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B040",
+  "enunciado": "Según la doctrina, la misión de una organización debe ser:",
+  "opciones": {
+   "a": "Clara, breve, comprensible y justificar la razón de ser de la organización.",
+   "b": "Revisable cada mes en función de los resultados.",
+   "c": "Un listado de los comportamientos exigibles al personal.",
+   "d": "Ambiciosa y referida a la imagen del futuro deseado."
+  },
+  "correcta": "a",
+  "cita": "Misión, visión y valores, doctrina (no verificado)",
+  "explicacion": "La misión explica por qué existimos; la 'imagen del futuro deseado' es la visión y los comportamientos, los valores.",
+  "seccion": "4. Planificación estratégica: misión, visión y valores",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B041",
+  "enunciado": "En un análisis DAFO de un servicio municipal, contar con personal de mucha experiencia es:",
+  "opciones": {
+   "a": "Una fortaleza.",
+   "b": "Una amenaza.",
+   "c": "Una debilidad.",
+   "d": "Una oportunidad."
+  },
+  "correcta": "a",
+  "cita": "Análisis DAFO, doctrina (no verificado)",
+  "explicacion": "Es un factor interno y positivo: fortaleza. Oportunidades y amenazas son factores externos.",
+  "seccion": "4. Planificación estratégica: misión, visión y valores",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B042",
+  "enunciado": "En un análisis DAFO, el aumento previsto de la demanda por jubilaciones masivas de la plantilla se clasifica como:",
+  "opciones": {
+   "a": "Debilidad.",
+   "b": "Amenaza.",
+   "c": "Fortaleza.",
+   "d": "Oportunidad."
+  },
+  "correcta": "b",
+  "cita": "Análisis DAFO, doctrina (no verificado)",
+  "explicacion": "El texto lo trata como factor del entorno y negativo: amenaza. Las aplicaciones informáticas antiguas, en cambio, serían una debilidad (interna).",
+  "seccion": "4. Planificación estratégica: misión, visión y valores",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B043",
+  "enunciado": "La relación entre planificación y calidad se ve en que la ISO 9001:2015 exige establecer objetivos de calidad en su cláusula:",
+  "opciones": {
+   "a": "4, Contexto de la organización.",
+   "b": "10, Mejora.",
+   "c": "8, Operación.",
+   "d": "6, Planificación."
+  },
+  "correcta": "d",
+  "cita": "ISO 9001:2015, cláusula 6 (no verificado)",
+  "explicacion": "Los objetivos de calidad están en la cláusula 6; la 4 trata el contexto, la 8 la operación y la 10 la mejora.",
+  "seccion": "4. Planificación estratégica: misión, visión y valores",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 30,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B044",
+  "enunciado": "En la concesión de una licencia de obra menor, la solicitud del vecino con su documentación es, desde el punto de vista del proceso:",
+  "opciones": {
+   "a": "Un indicador.",
+   "b": "Una entrada.",
+   "c": "Un registro de calidad.",
+   "d": "Una salida."
+  },
+  "correcta": "b",
+  "cita": "Elementos del proceso, doctrina (no verificado)",
+  "explicacion": "Lo que se recibe para transformar es la entrada; la licencia notificada sería la salida.",
+  "seccion": "5. Procesos: definición, elementos y clasificación",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B045",
+  "enunciado": "La forma especificada de llevar a cabo una actividad o un proceso, el 'cómo', a menudo por escrito, se denomina en gestión de calidad:",
+  "opciones": {
+   "a": "Macroproceso.",
+   "b": "Procedimiento.",
+   "c": "Proceso.",
+   "d": "Mapa de procesos."
+  },
+  "correcta": "b",
+  "cita": "Proceso y procedimiento, doctrina (no verificado)",
+  "explicacion": "El procedimiento describe cómo se hace; el proceso es la secuencia de actividades que genera un resultado con valor.",
+  "seccion": "5. Procesos: definición, elementos y clasificación",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B046",
+  "enunciado": "Señale la afirmación correcta sobre la diferencia entre proceso y procedimiento en gestión de calidad:",
+  "opciones": {
+   "a": "El proceso solo comprende los trámites regulados por norma.",
+   "b": "Son sinónimos y ambos se regulan en la Ley 39/2015.",
+   "c": "El proceso es más amplio y se mira desde el valor para el ciudadano.",
+   "d": "El procedimiento es siempre más amplio que el proceso."
+  },
+  "correcta": "c",
+  "cita": "Proceso y procedimiento, doctrina (no verificado)",
+  "explicacion": "En calidad el proceso es más amplio que el procedimiento administrativo formal de la Ley 39/2015.",
+  "seccion": "5. Procesos: definición, elementos y clasificación",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B047",
+  "enunciado": "Quien aporta las entradas de un proceso (el ciudadano, otra unidad u otra Administración) recibe el nombre de:",
+  "opciones": {
+   "a": "Propietario.",
+   "b": "Proveedor.",
+   "c": "Cliente.",
+   "d": "Auditor."
+  },
+  "correcta": "b",
+  "cita": "Elementos del proceso, doctrina (no verificado)",
+  "explicacion": "El proveedor da las entradas; el cliente recibe las salidas y el propietario responde del funcionamiento del proceso.",
+  "seccion": "5. Procesos: definición, elementos y clasificación",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B048",
+  "enunciado": "El 'porcentaje de solicitudes resueltas en plazo' es, en un proceso, un ejemplo de:",
+  "opciones": {
+   "a": "Recurso.",
+   "b": "Límite del proceso.",
+   "c": "Entrada.",
+   "d": "Indicador."
+  },
+  "correcta": "d",
+  "cita": "Elementos del proceso, doctrina (no verificado)",
+  "explicacion": "Los indicadores miden si el proceso funciona; las entradas se transforman y los recursos son los medios.",
+  "seccion": "5. Procesos: definición, elementos y clasificación",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B049",
+  "enunciado": "Los límites de un proceso son:",
+  "opciones": {
+   "a": "Los puntos donde empieza y donde acaba.",
+   "b": "Los recursos presupuestarios máximos asignados.",
+   "c": "Las personas que no pueden intervenir en él.",
+   "d": "Las normas que lo prohíben."
+  },
+  "correcta": "a",
+  "cita": "Elementos del proceso, doctrina (no verificado)",
+  "explicacion": "Los límites marcan el inicio y el final del proceso; no se refieren al presupuesto ni a prohibiciones.",
+  "seccion": "5. Procesos: definición, elementos y clasificación",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B050",
+  "enunciado": "Los procesos que prestan directamente el servicio al ciudadano y justifican la existencia de la organización se denominan:",
+  "opciones": {
+   "a": "Estratégicos.",
+   "b": "De soporte.",
+   "c": "De dirección.",
+   "d": "Operativos o clave."
+  },
+  "correcta": "d",
+  "cita": "Clasificación de procesos, doctrina (no verificado)",
+  "explicacion": "Los operativos o clave son los que recibe el ciudadano; los estratégicos fijan políticas y los de soporte dan recursos.",
+  "seccion": "5. Procesos: definición, elementos y clasificación",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B051",
+  "enunciado": "En un ayuntamiento, la gestión de los recursos humanos o del mantenimiento de edificios es un proceso:",
+  "opciones": {
+   "a": "De prestación del servicio.",
+   "b": "De soporte.",
+   "c": "Estratégico.",
+   "d": "Operativo o clave."
+  },
+  "correcta": "b",
+  "cita": "Clasificación de procesos, doctrina (no verificado)",
+  "explicacion": "Dan los recursos necesarios para que funcionen los demás: son de soporte, aunque sean imprescindibles.",
+  "seccion": "5. Procesos: definición, elementos y clasificación",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B052",
+  "enunciado": "La comunicación institucional y la gestión de la calidad se clasifican habitualmente como procesos:",
+  "opciones": {
+   "a": "Estratégicos.",
+   "b": "Operativos.",
+   "c": "De soporte.",
+   "d": "Subprocesos clave."
+  },
+  "correcta": "a",
+  "cita": "Clasificación de procesos, doctrina (no verificado)",
+  "explicacion": "Los procesos estratégicos definen y controlan objetivos, políticas y estrategias; el texto incluye entre ellos la calidad y la comunicación institucional.",
+  "seccion": "5. Procesos: definición, elementos y clasificación",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B053",
+  "enunciado": "Según su alcance, los procesos pueden clasificarse en:",
+  "opciones": {
+   "a": "Transversales y departamentales.",
+   "b": "Estratégicos, operativos y de soporte.",
+   "c": "Macroprocesos, procesos y subprocesos.",
+   "d": "Internos y externos."
+  },
+  "correcta": "c",
+  "cita": "Clasificación de procesos, doctrina (no verificado)",
+  "explicacion": "Por alcance se habla de macroprocesos, procesos y subprocesos; la clasificación estratégico-operativo-soporte atiende a su función.",
+  "seccion": "5. Procesos: definición, elementos y clasificación",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B054",
+  "enunciado": "La gestión por procesos pone el foco en:",
+  "opciones": {
+   "a": "El control individual del horario y la asistencia del personal.",
+   "b": "La reducción del número de unidades administrativas.",
+   "c": "La jerarquía y el organigrama de cada departamento.",
+   "d": "Las secuencias de actividades que crean valor para el ciudadano."
+  },
+  "correcta": "d",
+  "cita": "Gestión por procesos, doctrina (no verificado)",
+  "explicacion": "La gestión por procesos tiene visión horizontal; la gestión funcional tradicional mira a los departamentos.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B055",
+  "enunciado": "En la gestión funcional tradicional, frente a la gestión por procesos:",
+  "opciones": {
+   "a": "Se tiene una visión horizontal de la organización.",
+   "b": "El responsable es el propietario del proceso.",
+   "c": "Cada unidad optimiza 'lo suyo' y se mide sobre todo la actividad.",
+   "d": "Se optimiza el resultado global para el ciudadano."
+  },
+  "correcta": "c",
+  "cita": "Gestión por procesos, doctrina (no verificado)",
+  "explicacion": "Las otras tres opciones son rasgos de la gestión por procesos, no de la funcional.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B056",
+  "enunciado": "¿Cuál de las siguientes es una ventaja propia de la gestión por procesos?",
+  "opciones": {
+   "a": "Evita la 'tierra de nadie' entre unidades y elimina tareas que no aportan valor.",
+   "b": "Suprime la necesidad de medir con indicadores.",
+   "c": "Refuerza que cada jefe de unidad responda solo de su departamento.",
+   "d": "Hace innecesario el compromiso de la dirección."
+  },
+  "correcta": "a",
+  "cita": "Gestión por procesos, doctrina (no verificado)",
+  "explicacion": "Al mirar el proceso completo se eliminan huecos entre unidades y tareas sin valor; los indicadores y el compromiso de la dirección son imprescindibles.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B057",
+  "enunciado": "En los pasos habituales para implantar la gestión por procesos, ¿qué se hace inmediatamente después de identificar y clasificar los procesos?",
+  "opciones": {
+   "a": "Aprobar la carta de servicios.",
+   "b": "Solicitar la certificación ISO 9001.",
+   "c": "Nombrar a los auditores externos.",
+   "d": "Elaborar el mapa de procesos."
+  },
+  "correcta": "d",
+  "cita": "Implantación de la gestión por procesos, doctrina (no verificado)",
+  "explicacion": "Tras inventariar y clasificar se elabora el mapa; después se describen los procesos en fichas, se nombran propietarios y se fijan indicadores.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B058",
+  "enunciado": "En la implantación de la gestión por procesos, el primer paso es:",
+  "opciones": {
+   "a": "El análisis y mejora con el ciclo PDCA.",
+   "b": "La definición de indicadores.",
+   "c": "El compromiso de la dirección.",
+   "d": "La elaboración de las fichas de proceso."
+  },
+  "correcta": "c",
+  "cita": "Implantación de la gestión por procesos, doctrina (no verificado)",
+  "explicacion": "Sin compromiso de la dirección no se puede empezar; fichas, indicadores y mejora vienen después.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B059",
+  "enunciado": "En la estructura típica de un mapa de procesos, los procesos estratégicos se sitúan:",
+  "opciones": {
+   "a": "En el margen izquierdo, junto a las necesidades de los ciudadanos.",
+   "b": "En el centro, de izquierda a derecha.",
+   "c": "En una franja en la parte superior.",
+   "d": "En la parte inferior."
+  },
+  "correcta": "c",
+  "cita": "Mapa de procesos, doctrina (no verificado)",
+  "explicacion": "Arriba van los estratégicos, en el centro los operativos y abajo los de soporte.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B060",
+  "enunciado": "En un mapa de procesos, a la izquierda suelen representarse:",
+  "opciones": {
+   "a": "Las necesidades y expectativas de los ciudadanos.",
+   "b": "Los procesos de soporte o de apoyo.",
+   "c": "La satisfacción de los ciudadanos.",
+   "d": "Los indicadores de cada uno de los procesos."
+  },
+  "correcta": "a",
+  "cita": "Mapa de procesos, doctrina (no verificado)",
+  "explicacion": "Los procesos clave se ordenan desde las necesidades (izquierda) hasta la satisfacción (derecha); el soporte va abajo.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B061",
+  "enunciado": "En la ficha de un proceso, el apartado que indica para qué existe ese proceso es:",
+  "opciones": {
+   "a": "El alcance.",
+   "b": "Los registros.",
+   "c": "La misión u objeto del proceso.",
+   "d": "La normativa aplicable."
+  },
+  "correcta": "c",
+  "cita": "Ficha de proceso, doctrina (no verificado)",
+  "explicacion": "La misión u objeto explica la finalidad; el alcance marca la actividad inicial y final y los registros son los documentos que genera.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B062",
+  "enunciado": "En la ficha de proceso, el 'alcance' recoge:",
+  "opciones": {
+   "a": "La actividad inicial y la actividad final del proceso.",
+   "b": "Las metas de los indicadores.",
+   "c": "La persona responsable del proceso.",
+   "d": "Los clientes que reciben las salidas."
+  },
+  "correcta": "a",
+  "cita": "Ficha de proceso, doctrina (no verificado)",
+  "explicacion": "El alcance delimita dónde empieza y dónde acaba; el responsable es el propietario y los clientes reciben las salidas.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B063",
+  "enunciado": "En un diagrama de flujo, el inicio y el fin del proceso se representan normalmente con:",
+  "opciones": {
+   "a": "Un rombo.",
+   "b": "Un óvalo.",
+   "c": "Una flecha.",
+   "d": "Un rectángulo."
+  },
+  "correcta": "b",
+  "cita": "Diagrama de flujo, doctrina (no verificado)",
+  "explicacion": "El óvalo marca inicio y fin; el rectángulo es una actividad, el rombo una decisión y la flecha el sentido.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B064",
+  "enunciado": "En un diagrama de flujo, cada actividad del proceso se representa con:",
+  "opciones": {
+   "a": "Un rombo.",
+   "b": "Un rectángulo.",
+   "c": "Un círculo con una letra.",
+   "d": "Un óvalo."
+  },
+  "correcta": "b",
+  "cita": "Diagrama de flujo, doctrina (no verificado)",
+  "explicacion": "El rectángulo representa una actividad; el óvalo el inicio o fin y el rombo una decisión.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B065",
+  "enunciado": "Señale cuál de las siguientes características NO se exige habitualmente a un buen indicador de proceso:",
+  "opciones": {
+   "a": "Que sea medible y fácil de obtener.",
+   "b": "Que sea comparable en el tiempo.",
+   "c": "Que sea confidencial para el resto de la organización.",
+   "d": "Que sea relevante."
+  },
+  "correcta": "c",
+  "cita": "Indicadores, doctrina (no verificado)",
+  "explicacion": "Un indicador debe ser relevante, medible, fácil de obtener y comparable; la confidencialidad no es requisito.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B066",
+  "enunciado": "Un servicio ha fijado reducir a 10 días el plazo de las licencias menores; tras implantar cambios, mide que el plazo ha bajado a 12 días. Esa medición corresponde a la fase del ciclo PDCA:",
+  "opciones": {
+   "a": "Planificar.",
+   "b": "Verificar.",
+   "c": "Actuar.",
+   "d": "Hacer."
+  },
+  "correcta": "b",
+  "cita": "Ciclo PDCA/PHVA (no verificado)",
+  "explicacion": "Medir y comparar con lo previsto es Verificar (Check); después, en Actuar, se corrige el circuito y se fija una nueva meta.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B067",
+  "enunciado": "En el ciclo PDCA, la fase en la que se corrigen las desviaciones, se estandarizan las mejoras y se vuelve a empezar es:",
+  "opciones": {
+   "a": "Verificar.",
+   "b": "Hacer.",
+   "c": "Actuar.",
+   "d": "Planificar."
+  },
+  "correcta": "c",
+  "cita": "Ciclo PDCA/PHVA (no verificado)",
+  "explicacion": "Actuar (Act) cierra el ciclo corrigiendo y estandarizando; Verificar mide, Hacer ejecuta y Planificar fija objetivos.",
+  "seccion": "6. Gestión por procesos, mapa de procesos y fichas",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B068",
+  "enunciado": "La organización que publica la norma ISO 9001 es:",
+  "opciones": {
+   "a": "La Comisión Europea.",
+   "b": "La Fundación Europea para la Gestión de la Calidad.",
+   "c": "La Organización Internacional de Normalización.",
+   "d": "La Agencia Estatal de Evaluación de las Políticas Públicas."
+  },
+  "correcta": "c",
+  "cita": "ISO 9001:2015 (no verificado)",
+  "explicacion": "La publica ISO; la EFQM es la fundación titular del modelo EFQM.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B069",
+  "enunciado": "Dentro de la familia ISO 9000, la norma que contiene los fundamentos y el vocabulario es:",
+  "opciones": {
+   "a": "La ISO 9000.",
+   "b": "La ISO 14001.",
+   "c": "La ISO 9001.",
+   "d": "La ISO 9004."
+  },
+  "correcta": "a",
+  "cita": "Familia ISO 9000 (no verificado)",
+  "explicacion": "La 9000 da fundamentos y vocabulario; la 9001 los requisitos certificables; la 9004 orientaciones para el éxito sostenido; la 14001 es de medio ambiente.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B070",
+  "enunciado": "La norma de la familia ISO 9000 que ofrece orientaciones para el éxito sostenido de la organización es:",
+  "opciones": {
+   "a": "La ISO 9001.",
+   "b": "La ISO 45001.",
+   "c": "La ISO 9000.",
+   "d": "La ISO 9004."
+  },
+  "correcta": "d",
+  "cita": "Familia ISO 9000 (no verificado)",
+  "explicacion": "La ISO 9004 da orientaciones; la 45001 es de seguridad y salud en el trabajo.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B071",
+  "enunciado": "El certificado ISO 9001 que emite una entidad de certificación tiene habitualmente una validez de:",
+  "opciones": {
+   "a": "Cinco años, con una auditoría a mitad de periodo.",
+   "b": "Tres años, con auditorías de seguimiento anuales.",
+   "c": "Un año, sin auditorías intermedias.",
+   "d": "Indefinida, mientras no haya reclamaciones."
+  },
+  "correcta": "b",
+  "cita": "Certificación ISO 9001 (no verificado)",
+  "explicacion": "La práctica habitual es un ciclo de tres años con auditorías de seguimiento cada año.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B072",
+  "enunciado": "En la ISO 9001:2015, el llamado 'pensamiento basado en riesgos' sustituye a:",
+  "opciones": {
+   "a": "Las acciones correctivas.",
+   "b": "Las antiguas acciones preventivas.",
+   "c": "Las auditorías internas.",
+   "d": "La revisión por la dirección."
+  },
+  "correcta": "b",
+  "cita": "ISO 9001:2015 (no verificado)",
+  "explicacion": "La versión 2015 integra la prevención en el pensamiento basado en riesgos; auditoría, revisión y acciones correctivas siguen existiendo.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B073",
+  "enunciado": "La estructura de alto nivel de la ISO 9001:2015 consiste en:",
+  "opciones": {
+   "a": "Diez cláusulas comunes a otras normas ISO de sistemas de gestión, como la ISO 14001 o la ISO 45001.",
+   "b": "Nueve criterios agentes y resultados comunes con el modelo EFQM.",
+   "c": "Cinco fases iguales a las de la dirección por objetivos.",
+   "d": "Seis programas de calidad comunes a las Administraciones europeas."
+  },
+  "correcta": "a",
+  "cita": "ISO 9001:2015, estructura de alto nivel (no verificado)",
+  "explicacion": "La estructura de alto nivel son 10 cláusulas comunes a las normas ISO de sistemas de gestión.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B074",
+  "enunciado": "En la ISO 9001:2015, la política de la calidad se encuadra en la cláusula:",
+  "opciones": {
+   "a": "9, Evaluación del desempeño.",
+   "b": "4, Contexto de la organización.",
+   "c": "5, Liderazgo.",
+   "d": "7, Apoyo."
+  },
+  "correcta": "c",
+  "cita": "ISO 9001:2015, cláusula 5 (no verificado)",
+  "explicacion": "La cláusula 5 trata el compromiso de la dirección, la política de calidad y los roles.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B075",
+  "enunciado": "En la ISO 9001:2015, los recursos, la competencia, la toma de conciencia, la comunicación y la información documentada se recogen en la cláusula:",
+  "opciones": {
+   "a": "7, Apoyo.",
+   "b": "5, Liderazgo.",
+   "c": "8, Operación.",
+   "d": "6, Planificación."
+  },
+  "correcta": "a",
+  "cita": "ISO 9001:2015, cláusula 7 (no verificado)",
+  "explicacion": "Son los elementos de Apoyo (cláusula 7), que corresponde a la fase Hacer del ciclo PDCA.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B076",
+  "enunciado": "La cláusula 8 de la ISO 9001:2015, 'Operación', incluye entre otros aspectos:",
+  "opciones": {
+   "a": "La política de la calidad.",
+   "b": "El control de los proveedores externos y de las salidas no conformes.",
+   "c": "La determinación de las partes interesadas.",
+   "d": "La auditoría interna y la revisión por la dirección."
+  },
+  "correcta": "b",
+  "cita": "ISO 9001:2015, cláusula 8 (no verificado)",
+  "explicacion": "Operación abarca planificación operacional, requisitos, diseño, proveedores externos, prestación y salidas no conformes; la auditoría es la cláusula 9.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B077",
+  "enunciado": "Según la correspondencia habitual entre las cláusulas de la ISO 9001:2015 y el ciclo PDCA, la cláusula 10, 'Mejora', corresponde a la fase:",
+  "opciones": {
+   "a": "Actuar.",
+   "b": "Verificar.",
+   "c": "Planificar.",
+   "d": "Hacer."
+  },
+  "correcta": "a",
+  "cita": "ISO 9001:2015, cláusula 10 (no verificado)",
+  "explicacion": "Las cláusulas 4 a 6 son Planificar, la 7 y la 8 Hacer, la 9 Verificar y la 10 Actuar.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B078",
+  "enunciado": "En la ISO 9001:2015, los requisitos certificables se encuentran en las cláusulas:",
+  "opciones": {
+   "a": "1 a 3.",
+   "b": "1 a 10.",
+   "c": "5 a 9.",
+   "d": "4 a 10."
+  },
+  "correcta": "d",
+  "cita": "ISO 9001:2015, estructura (no verificado)",
+  "explicacion": "Las cláusulas 1 a 3 son objeto, referencias y definiciones; los requisitos van de la 4 a la 10.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B079",
+  "enunciado": "Según la cláusula 4.4 de la ISO 9001:2015, para cada proceso necesario del sistema de gestión, la organización debe determinar, entre otros aspectos:",
+  "opciones": {
+   "a": "El número de empleados mínimo de cada unidad.",
+   "b": "La retribución del propietario del proceso.",
+   "c": "El coste máximo de cada actividad fijado por la entidad certificadora.",
+   "d": "Las entradas requeridas, las salidas esperadas y la secuencia e interacción de los procesos."
+  },
+  "correcta": "d",
+  "cita": "ISO 9001:2015, cláusula 4.4 (no verificado)",
+  "explicacion": "La 4.4 exige determinar entradas, salidas, secuencia, criterios de control, recursos, responsabilidades, riesgos y mejoras.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B080",
+  "enunciado": "Señale la afirmación INCORRECTA sobre la ISO 9001:2015:",
+  "opciones": {
+   "a": "Incorpora el pensamiento basado en riesgos.",
+   "b": "Exige formalmente un manual de calidad y procedimientos documentados.",
+   "c": "Promueve el enfoque a procesos.",
+   "d": "Da mayor peso al liderazgo de la alta dirección."
+  },
+  "correcta": "b",
+  "cita": "ISO 9001:2015, información documentada (no verificado)",
+  "explicacion": "La versión 2015 sustituye el manual, los procedimientos documentados y los registros por 'información documentada'.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B081",
+  "enunciado": "Un registro municipal detecta que se ha notificado una resolución a una dirección equivocada y la vuelve a enviar a la correcta. Según la terminología de la ISO 9001, reenviar esa notificación es:",
+  "opciones": {
+   "a": "Una acción correctiva.",
+   "b": "Una auditoría interna.",
+   "c": "Una revisión por la dirección.",
+   "d": "Una corrección."
+  },
+  "correcta": "d",
+  "cita": "ISO 9001:2015, conceptos (no verificado)",
+  "explicacion": "La corrección arregla el efecto inmediato; la acción correctiva eliminaría la causa (por ejemplo, el error en la base de datos de domicilios) para que no se repita.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B082",
+  "enunciado": "La revisión sistemática e independiente que hace la propia organización para comprobar si su sistema de gestión cumple y es eficaz se denomina:",
+  "opciones": {
+   "a": "Revisión por la dirección.",
+   "b": "Certificación.",
+   "c": "Autoevaluación EFQM.",
+   "d": "Auditoría interna."
+  },
+  "correcta": "d",
+  "cita": "ISO 9001:2015, cláusula 9.2 (no verificado)",
+  "explicacion": "La auditoría interna la realiza la propia organización; la revisión por la dirección es el análisis periódico de la alta dirección y la certificación la da una entidad externa.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B083",
+  "enunciado": "Desde el 16 de septiembre de 2026, según la información de ISO recogida en el módulo, la situación de la ISO 9001:2015 es:",
+  "opciones": {
+   "a": "Se ha integrado en el modelo EFQM 2025.",
+   "b": "Figura como retirada al haberse publicado la ISO 9001:2026.",
+   "c": "Ha sido sustituida por la ISO 9004:2026.",
+   "d": "Sigue siendo la única edición vigente."
+  },
+  "correcta": "b",
+  "cita": "ISO 9001:2026 (iso.org, consultado el 21-12-2026) (no verificado)",
+  "explicacion": "ISO publicó la edición 2026 y la de 2015 figura como retirada; si el enunciado nombra la de 2015, se contesta con la de 2015.",
+  "seccion": "7. El modelo ISO 9001:2015 para la gestión de los procesos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 31
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B084",
+  "enunciado": "La dirección por objetivos es un sistema de gestión en el que:",
+  "opciones": {
+   "a": "Los objetivos se fijan por ley para cada unidad administrativa.",
+   "b": "Directivos y colaboradores acuerdan conjuntamente los objetivos y los usan como guía para la acción y como criterio de evaluación.",
+   "c": "La dirección fija unilateralmente las tareas de cada puesto y controla su ejecución.",
+   "d": "Los empleados eligen libremente sus objetivos sin intervención de la dirección."
+  },
+  "correcta": "b",
+  "cita": "Dirección por objetivos, doctrina (no verificado)",
+  "explicacion": "La clave es el acuerdo entre jefe y colaborador; ni imposición unilateral ni elección libre sin la dirección.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B085",
+  "enunciado": "Peter Drucker expuso la dirección por objetivos en 1954 en la obra:",
+  "opciones": {
+   "a": "Out of the Crisis.",
+   "b": "The Practice of Management.",
+   "c": "Juran on Planning for Quality.",
+   "d": "Quality Is Free."
+  },
+  "correcta": "b",
+  "cita": "Dirección por objetivos, doctrina (no verificado)",
+  "explicacion": "The Practice of Management (1954) es de Drucker; las otras obras se asocian a Deming, Crosby y Juran.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B086",
+  "enunciado": "En inglés, la dirección por objetivos se conoce por las siglas:",
+  "opciones": {
+   "a": "TQM (Total Quality Management).",
+   "b": "KPI (Key Performance Indicator).",
+   "c": "MBO (Management by Objectives).",
+   "d": "BSC (Balanced Scorecard)."
+  },
+  "correcta": "c",
+  "cita": "Dirección por objetivos, doctrina (no verificado)",
+  "explicacion": "MBO es la dirección por objetivos; TQM es la calidad total, BSC el cuadro de mando integral y KPI un indicador clave.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B087",
+  "enunciado": "El artículo 3.1.g) de la Ley 40/2015 impone a las Administraciones públicas, como principio de actuación:",
+  "opciones": {
+   "a": "La transparencia en la actuación administrativa.",
+   "b": "La racionalización y agilidad de los procedimientos administrativos.",
+   "c": "La planificación y dirección por objetivos y el control de la gestión.",
+   "d": "La cooperación, colaboración y coordinación entre Administraciones."
+  },
+  "correcta": "c",
+  "cita": "art. 3.1.g) Ley 40/2015",
+  "explicacion": "La letra g) recoge la dirección por objetivos; los otros principios existen en el art. 3.1, pero en letras distintas.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B088",
+  "enunciado": "Que en la dirección por objetivos la persona decida cómo alcanzar el objetivo acordado refleja la característica de:",
+  "opciones": {
+   "a": "Delegación y autonomía.",
+   "b": "Objetivos en cascada.",
+   "c": "Retribución variable.",
+   "d": "Evaluación final."
+  },
+  "correcta": "a",
+  "cita": "Dirección por objetivos, doctrina (no verificado)",
+  "explicacion": "La delegación y autonomía permiten al colaborador elegir el camino; la cascada se refiere al despliegue de objetivos.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B089",
+  "enunciado": "La característica de la dirección por objetivos según la cual los objetivos generales de la organización se despliegan de forma coherente en objetivos de cada unidad y persona se denomina:",
+  "opciones": {
+   "a": "Orientación a tareas.",
+   "b": "Participación.",
+   "c": "Objetivos en cascada.",
+   "d": "Retroalimentación."
+  },
+  "correcta": "c",
+  "cita": "Dirección por objetivos, doctrina (no verificado)",
+  "explicacion": "Es el despliegue en cascada; la DPO se orienta a resultados, no a tareas.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B090",
+  "enunciado": "En la dirección por objetivos, el valor numérico concreto que se quiere alcanzar en un indicador se denomina:",
+  "opciones": {
+   "a": "Meta.",
+   "b": "Objetivo estratégico.",
+   "c": "Misión.",
+   "d": "Plan de acción."
+  },
+  "correcta": "a",
+  "cita": "Dirección por objetivos, conceptos (no verificado)",
+  "explicacion": "La meta es la cifra concreta; el objetivo es el resultado buscado y el plan de acción, las actividades para lograrlo.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B091",
+  "enunciado": "El conjunto de actividades, responsables, plazos y recursos para lograr un objetivo recibe el nombre de:",
+  "opciones": {
+   "a": "Plan de acción.",
+   "b": "Meta.",
+   "c": "Visión.",
+   "d": "Indicador."
+  },
+  "correcta": "a",
+  "cita": "Dirección por objetivos, conceptos (no verificado)",
+  "explicacion": "El plan de acción organiza cómo se alcanza el objetivo; el indicador mide y la meta es el valor que se busca.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B092",
+  "enunciado": "Los objetivos clave o estratégicos se caracterizan por:",
+  "opciones": {
+   "a": "Ser grandes resultados a medio o largo plazo, ligados a la misión.",
+   "b": "No necesitar indicadores de cumplimiento.",
+   "c": "Referirse a tareas concretas de cada puesto a corto plazo.",
+   "d": "Formularse después de los objetivos específicos."
+  },
+  "correcta": "a",
+  "cita": "Dirección por objetivos, conceptos (no verificado)",
+  "explicacion": "Los clave son grandes resultados a medio y largo plazo; los específicos los concretan a corto plazo.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B093",
+  "enunciado": "Señale la afirmación correcta sobre los objetivos específicos u operativos:",
+  "opciones": {
+   "a": "No tienen por qué estar relacionados con los objetivos clave.",
+   "b": "Se fijan antes que los objetivos clave.",
+   "c": "Concretan y desarrollan los objetivos clave para cada unidad o persona, a corto plazo.",
+   "d": "Se refieren siempre al largo plazo."
+  },
+  "correcta": "c",
+  "cita": "Dirección por objetivos, conceptos (no verificado); examen Ayto. Salamanca 16-10-2021, p. 47",
+  "explicacion": "Primero se fijan los clave y los específicos los concretan en cascada; así lo preguntó el tribunal en 2021.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B094",
+  "enunciado": "En el acrónimo SMART aplicado a los objetivos, la letra 'T' significa:",
+  "opciones": {
+   "a": "Transparente.",
+   "b": "Total.",
+   "c": "Técnico.",
+   "d": "Con plazo."
+  },
+  "correcta": "d",
+  "cita": "Objetivos SMART (no verificado)",
+  "explicacion": "SMART: específico, medible, alcanzable, relevante o realista y con plazo.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B095",
+  "enunciado": "En el acrónimo SMART, la letra 'A' exige que el objetivo sea:",
+  "opciones": {
+   "a": "Alcanzable con los medios disponibles.",
+   "b": "Auditable por una entidad externa.",
+   "c": "Anual.",
+   "d": "Aprobado por el órgano superior."
+  },
+  "correcta": "a",
+  "cita": "Objetivos SMART (no verificado)",
+  "explicacion": "La A es achievable, alcanzable; no exige aprobación formal ni que sea anual.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B096",
+  "enunciado": "El objetivo 'Reducir el plazo de emisión de certificados de padrón a 1 día de media antes del 31 de diciembre' cumple el requisito SMART de ser 'medible' porque:",
+  "opciones": {
+   "a": "Está ligado a la atención ciudadana.",
+   "b": "Señala una fecha límite.",
+   "c": "Se refiere a un servicio concreto.",
+   "d": "Fija una cifra concreta, 1 día de media, que puede comprobarse."
+  },
+  "correcta": "d",
+  "cita": "Objetivos SMART (no verificado)",
+  "explicacion": "La cifra lo hace medible; la fecha lo hace 'con plazo' y la referencia a un servicio concreto, 'específico'.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B097",
+  "enunciado": "En el proceso de la dirección por objetivos, ¿qué fase sigue a la negociación y acuerdo de los objetivos individuales entre jefe y colaborador?",
+  "opciones": {
+   "a": "La evaluación final de resultados.",
+   "b": "La retroalimentación y el reconocimiento.",
+   "c": "La fijación de los objetivos generales de la organización.",
+   "d": "La elaboración de los planes de acción y la asignación de recursos."
+  },
+  "correcta": "d",
+  "cita": "Proceso de la dirección por objetivos (no verificado)",
+  "explicacion": "El orden es: objetivos generales, despliegue, acuerdo individual, planes de acción, seguimiento, evaluación final y retroalimentación.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B098",
+  "enunciado": "En el proceso de la dirección por objetivos, la fase en la que se corrigen desviaciones o se ajustan objetivos durante el periodo es:",
+  "opciones": {
+   "a": "El despliegue por unidades.",
+   "b": "La evaluación final.",
+   "c": "El seguimiento periódico y la revisión.",
+   "d": "La fijación de objetivos generales."
+  },
+  "correcta": "c",
+  "cita": "Proceso de la dirección por objetivos (no verificado)",
+  "explicacion": "El seguimiento periódico permite corregir durante el periodo; la evaluación final mide el resultado al terminar.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B099",
+  "enunciado": "¿Cuál de los siguientes es un inconveniente atribuido a la dirección por objetivos?",
+  "opciones": {
+   "a": "Que impide evaluar con criterios objetivos.",
+   "b": "Que empeora la comunicación entre jefe y colaborador.",
+   "c": "Que no orienta a resultados.",
+   "d": "El riesgo de fijar objetivos fáciles para cumplirlos."
+  },
+  "correcta": "d",
+  "cita": "Dirección por objetivos, ventajas e inconvenientes (no verificado)",
+  "explicacion": "Las otras opciones son lo contrario de sus ventajas: criterios objetivos, mejor comunicación y orientación a resultados.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B100",
+  "enunciado": "Señale cuál de las siguientes NO es una ventaja de la dirección por objetivos:",
+  "opciones": {
+   "a": "Motiva y mejora la comunicación.",
+   "b": "Facilita evaluar con criterios objetivos.",
+   "c": "Requiere poco tiempo y ninguna formación para implantarse.",
+   "d": "Clarifica qué se espera de cada uno."
+  },
+  "correcta": "c",
+  "cita": "Dirección por objetivos, ventajas e inconvenientes (no verificado)",
+  "explicacion": "Al contrario: uno de sus inconvenientes es que exige mucho tiempo y formación.",
+  "seccion": "8. La dirección por objetivos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32,
+   "pl-ayto": 49
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B101",
+  "enunciado": "Según el artículo 20.1 del TREBEP, las Administraciones públicas establecerán sistemas que permitan la evaluación del desempeño de sus empleados. Esta obligación alcanza:",
+  "opciones": {
+   "a": "A todas las Administraciones públicas, incluidos los ayuntamientos.",
+   "b": "Solo a la Administración General del Estado.",
+   "c": "Solo a las Administraciones con más de 250 empleados.",
+   "d": "Solo a las comunidades autónomas que lo prevean en su ley de función pública."
+  },
+  "correcta": "a",
+  "cita": "art. 20.1 TREBEP",
+  "explicacion": "El art. 20 es básico y obliga a todas las Administraciones, también a las entidades locales.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B102",
+  "enunciado": "El método de evaluación en el que el propio empleado valora su desempeño se denomina:",
+  "opciones": {
+   "a": "Incidentes críticos.",
+   "b": "Evaluación 360 grados.",
+   "c": "Distribución forzada.",
+   "d": "Autoevaluación."
+  },
+  "correcta": "d",
+  "cita": "Métodos de evaluación, doctrina (no verificado)",
+  "explicacion": "En la autoevaluación se valora uno mismo; en la de 360 grados intervienen además jefe, compañeros, colaboradores y usuarios.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B103",
+  "enunciado": "Un examen ofrece como definición legal de evaluación del desempeño 'el procedimiento que mide la conducta profesional o los resultados'. Esa definición es:",
+  "opciones": {
+   "a": "Correcta, porque es la literalidad del art. 20.1 TREBEP.",
+   "b": "Incorrecta, porque la ley exige medir la conducta y los resultados.",
+   "c": "Correcta, porque basta con medir uno de los dos aspectos.",
+   "d": "Incorrecta, porque la evaluación del desempeño solo mide la conducta."
+  },
+  "correcta": "b",
+  "cita": "art. 20.1 TREBEP",
+  "explicacion": "La ley usa 'y': conducta profesional y rendimiento. Por eso en el examen de 2021 la buena fue 'la conducta y los resultados'.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B104",
+  "enunciado": "¿Cuál de las siguientes NO es uno de los criterios a los que, según el artículo 20.2 del TREBEP, deben adecuarse los sistemas de evaluación del desempeño?",
+  "opciones": {
+   "a": "Transparencia.",
+   "b": "Jerarquía.",
+   "c": "No discriminación.",
+   "d": "Imparcialidad."
+  },
+  "correcta": "b",
+  "cita": "art. 20.2 TREBEP",
+  "explicacion": "Los criterios son transparencia, objetividad, imparcialidad y no discriminación; la jerarquía no figura.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B105",
+  "enunciado": "Según el artículo 20.2 del TREBEP, los sistemas de evaluación del desempeño se aplicarán:",
+  "opciones": {
+   "a": "Exclusivamente con fines retributivos.",
+   "b": "Solo a los funcionarios de carrera, nunca al personal laboral.",
+   "c": "Previa autorización de la Comisión de Personal de cada Administración.",
+   "d": "Sin menoscabo de los derechos de los empleados públicos."
+  },
+  "correcta": "d",
+  "cita": "art. 20.2 TREBEP",
+  "explicacion": "El art. 20.2 añade que se aplicarán sin menoscabo de los derechos; no exige autorización de un órgano ni limita los fines a las retribuciones.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B106",
+  "enunciado": "Según el artículo 20.3 del TREBEP, las Administraciones públicas determinarán los efectos de la evaluación del desempeño en todos los siguientes ámbitos, EXCEPTO:",
+  "opciones": {
+   "a": "La antigüedad o trienios.",
+   "b": "La carrera profesional horizontal.",
+   "c": "La formación.",
+   "d": "La provisión de puestos de trabajo."
+  },
+  "correcta": "a",
+  "cita": "art. 20.3 TREBEP",
+  "explicacion": "Los efectos son carrera horizontal, formación, provisión de puestos y retribuciones complementarias del art. 24; los trienios dependen del tiempo de servicios.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B107",
+  "enunciado": "Según el artículo 20.3 del TREBEP, la evaluación del desempeño puede tener efectos en la percepción de:",
+  "opciones": {
+   "a": "Las retribuciones complementarias previstas en el artículo 24.",
+   "b": "Las indemnizaciones por razón del servicio.",
+   "c": "Las pagas extraordinarias en su importe básico.",
+   "d": "Las retribuciones básicas del artículo 23."
+  },
+  "correcta": "a",
+  "cita": "art. 20.3 TREBEP",
+  "explicacion": "El art. 20.3 remite a las retribuciones complementarias del art. 24; las básicas no dependen de la evaluación.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B108",
+  "enunciado": "Según el artículo 20.4 del TREBEP, la continuidad en un puesto de trabajo obtenido por concurso:",
+  "opciones": {
+   "a": "Depende exclusivamente de la antigüedad en el puesto.",
+   "b": "Es indefinida y no puede verse afectada por la evaluación.",
+   "c": "Queda vinculada a la evaluación del desempeño, con audiencia y resolución motivada.",
+   "d": "Se revisa de oficio cada dos años por la Junta de Personal."
+  },
+  "correcta": "c",
+  "cita": "art. 20.4 TREBEP",
+  "explicacion": "La continuidad en el puesto de concurso está ligada a la evaluación, con audiencia y resolución motivada.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B109",
+  "enunciado": "Una auxiliar obtuvo su puesto por concurso y su Administración quiere cesarla por un rendimiento insuficiente. Según el artículo 20 del TREBEP, ¿qué se necesita?",
+  "opciones": {
+   "a": "Basta con un informe verbal de su superior inmediato.",
+   "b": "Basta con abrirle un expediente disciplinario por falta leve.",
+   "c": "Nada: el puesto de concurso puede revocarse libremente.",
+   "d": "Sistemas objetivos de evaluación aprobados, audiencia y resolución motivada."
+  },
+  "correcta": "d",
+  "cita": "art. 20.4 y 20.5 TREBEP",
+  "explicacion": "El cese en un puesto de concurso exige sistemas objetivos aprobados previamente (art. 20.5) y audiencia y resolución motivada (art. 20.4).",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B110",
+  "enunciado": "Según el artículo 20.5 del TREBEP, ¿para qué es necesaria la aprobación previa de sistemas objetivos de evaluación del desempeño?",
+  "opciones": {
+   "a": "Para convocar procesos selectivos de acceso libre.",
+   "b": "Para conceder permisos por asuntos particulares.",
+   "c": "Para reconocer los trienios y el grado personal.",
+   "d": "Para la carrera horizontal, el complemento del art. 24.c) y el cese en puesto de concurso."
+  },
+  "correcta": "d",
+  "cita": "art. 20.5 TREBEP",
+  "explicacion": "El art. 20.5 exige sistemas objetivos aprobados para esas tres consecuencias; el acceso, los permisos y los trienios no dependen de la evaluación.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B111",
+  "enunciado": "El factor del artículo 24.c) del TREBEP, 'el grado de interés, iniciativa o esfuerzo y el rendimiento o resultados obtenidos', es la base habitual del:",
+  "opciones": {
+   "a": "Trienio.",
+   "b": "Sueldo base.",
+   "c": "Complemento de productividad.",
+   "d": "Complemento de destino."
+  },
+  "correcta": "c",
+  "cita": "art. 24.c) TREBEP",
+  "explicacion": "El rendimiento y los resultados fundamentan el complemento de productividad; el destino retribuye el nivel del puesto y sueldo y trienios son retribuciones básicas.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B112",
+  "enunciado": "¿Qué diferencia principal existe entre la evaluación del desempeño y la evaluación del rendimiento?",
+  "opciones": {
+   "a": "Son lo mismo con distinto nombre, según el TREBEP.",
+   "b": "La del desempeño valora conducta y resultados; la del rendimiento, solo resultados.",
+   "c": "La del rendimiento es más amplia porque incluye la conducta.",
+   "d": "La del desempeño solo se aplica al personal directivo."
+  },
+  "correcta": "b",
+  "cita": "art. 20.1 TREBEP; doctrina (no verificado)",
+  "explicacion": "El rendimiento es una parte del desempeño; el desempeño añade la conducta profesional.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B113",
+  "enunciado": "La evaluación que responde sobre todo a la pregunta '¿cuánto y qué consigue el empleado?' es la evaluación:",
+  "opciones": {
+   "a": "Del rendimiento.",
+   "b": "De la conducta profesional.",
+   "c": "Del desempeño.",
+   "d": "De competencias."
+  },
+  "correcta": "a",
+  "cita": "Evaluación del desempeño y del rendimiento, doctrina (no verificado)",
+  "explicacion": "El rendimiento mide cantidad y calidad de resultados; el desempeño responde también a '¿cómo lo hace?'.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B114",
+  "enunciado": "¿Cuál de los siguientes es un objetivo de gestión de la evaluación del desempeño?",
+  "opciones": {
+   "a": "Sustituir los procesos selectivos de acceso.",
+   "b": "Detectar necesidades de formación del personal.",
+   "c": "Determinar la jornada anual de trabajo.",
+   "d": "Fijar el sueldo base de cada grupo profesional."
+  },
+  "correcta": "b",
+  "cita": "Evaluación del desempeño, objetivos (no verificado)",
+  "explicacion": "La evaluación sirve para mejorar, formar, orientar la carrera y reconocer; no fija el sueldo base ni la jornada.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B115",
+  "enunciado": "Hoy se recomienda poco evaluar los 'rasgos o características personales' del empleado porque:",
+  "opciones": {
+   "a": "Son muy subjetivos.",
+   "b": "Solo pueden evaluarse en el personal laboral.",
+   "c": "Son competencia exclusiva de la Comisión de Personal.",
+   "d": "Están prohibidos por el art. 20 TREBEP."
+  },
+  "correcta": "a",
+  "cita": "Criterios de evaluación, doctrina (no verificado)",
+  "explicacion": "El texto los desaconseja por su subjetividad; el art. 20 no los prohíbe expresamente.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B116",
+  "enunciado": "El método de evaluación en el que cada punto de la escala se describe con un comportamiento observable es:",
+  "opciones": {
+   "a": "La distribución forzada.",
+   "b": "La escala anclada en conductas (BARS).",
+   "c": "La escala gráfica de valoración.",
+   "d": "La elección forzada."
+  },
+  "correcta": "b",
+  "cita": "Métodos de evaluación, doctrina (no verificado)",
+  "explicacion": "BARS ancla cada nivel en una conducta; la escala gráfica solo puntúa de 1 a 5 cada factor.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B117",
+  "enunciado": "Un jefe anota durante todo el año las conductas especialmente buenas o malas de sus colaboradores para usarlas en la evaluación. Está aplicando el método de:",
+  "opciones": {
+   "a": "Distribución forzada.",
+   "b": "Autoevaluación.",
+   "c": "Incidentes críticos.",
+   "d": "Elección forzada."
+  },
+  "correcta": "c",
+  "cita": "Métodos de evaluación, doctrina (no verificado)",
+  "explicacion": "Registrar conductas destacadas durante el periodo es el método de incidentes críticos.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B118",
+  "enunciado": "El método de evaluación que reparte a los evaluados en porcentajes fijos por categoría se denomina:",
+  "opciones": {
+   "a": "Elección forzada.",
+   "b": "Escala gráfica.",
+   "c": "Distribución forzada.",
+   "d": "Evaluación 360 grados."
+  },
+  "correcta": "c",
+  "cita": "Métodos de evaluación, doctrina (no verificado)",
+  "explicacion": "La distribución forzada impone porcentajes; en la elección forzada el evaluador elige entre varias frases la que mejor o peor describe.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B119",
+  "enunciado": "El método en el que el evaluador elige, entre varias frases, la que mejor o peor describe al evaluado es:",
+  "opciones": {
+   "a": "La elección forzada.",
+   "b": "La evaluación por objetivos.",
+   "c": "Los incidentes críticos.",
+   "d": "La distribución forzada."
+  },
+  "correcta": "a",
+  "cita": "Métodos de evaluación, doctrina (no verificado)",
+  "explicacion": "Es la elección forzada; la evaluación por objetivos compara lo logrado con lo pactado.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B120",
+  "enunciado": "La evaluación por objetivos, como método de evaluación del desempeño, enlaza directamente con:",
+  "opciones": {
+   "a": "El análisis DAFO.",
+   "b": "El mapa de procesos.",
+   "c": "La dirección por objetivos.",
+   "d": "La carta de servicios."
+  },
+  "correcta": "c",
+  "cita": "Métodos de evaluación, doctrina (no verificado)",
+  "explicacion": "Compara lo logrado con los objetivos pactados, que es la base de la DPO.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B121",
+  "enunciado": "Un evaluador puntúa a todos sus colaboradores con la nota media para no complicarse. Comete el error de:",
+  "opciones": {
+   "a": "Tendencia central.",
+   "b": "Severidad.",
+   "c": "Efecto de recencia.",
+   "d": "Efecto halo."
+  },
+  "correcta": "a",
+  "cita": "Errores del evaluador, doctrina (no verificado)",
+  "explicacion": "Poner a todos la media es tendencia central; el efecto halo consiste en dejarse arrastrar por una sola característica destacada.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B122",
+  "enunciado": "Una jefa valora a su colaborador solo por lo ocurrido en las últimas semanas, olvidando el resto del año. Incurre en el error de:",
+  "opciones": {
+   "a": "Tendencia central.",
+   "b": "Lenidad.",
+   "c": "Efecto de recencia.",
+   "d": "Efecto de contraste."
+  },
+  "correcta": "c",
+  "cita": "Errores del evaluador, doctrina (no verificado)",
+  "explicacion": "Valorar solo lo reciente es el efecto de recencia; el contraste compara con la persona evaluada antes.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B123",
+  "enunciado": "Un evaluador puntúa a un empleado comparándolo con el compañero que acaba de evaluar, en lugar de con el estándar. Comete el error de:",
+  "opciones": {
+   "a": "Efecto de recencia.",
+   "b": "Efecto de contraste.",
+   "c": "Benevolencia.",
+   "d": "Efecto halo."
+  },
+  "correcta": "b",
+  "cita": "Errores del evaluador, doctrina (no verificado)",
+  "explicacion": "Comparar con el anterior y no con el estándar es el efecto de contraste.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B124",
+  "enunciado": "La tendencia a puntuar a todos los evaluados por encima de lo que merecen se llama:",
+  "opciones": {
+   "a": "Lenidad o benevolencia.",
+   "b": "Severidad.",
+   "c": "Efecto de contraste.",
+   "d": "Tendencia central."
+  },
+  "correcta": "a",
+  "cita": "Errores del evaluador, doctrina (no verificado)",
+  "explicacion": "Puntuar a todos alto es lenidad; a todos bajo, severidad; a todos en la media, tendencia central.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CAL-B125",
+  "enunciado": "En Castilla y León, la norma que vincula la carrera horizontal de los funcionarios a la evaluación del desempeño es:",
+  "opciones": {
+   "a": "El Real Decreto 951/2005.",
+   "b": "La Ley 7/2005, de la Función Pública de Castilla y León.",
+   "c": "La Ley 2/2010, de derechos de los ciudadanos.",
+   "d": "El Decreto 4/2021, de calidad e innovación de los servicios públicos."
+  },
+  "correcta": "b",
+  "cita": "Ley 7/2005, de la Función Pública de Castilla y León",
+  "explicacion": "El texto remite a la Ley 7/2005; el Decreto 4/2021 regula la calidad y las quejas, y el RD 951/2005 es estatal.",
+  "seccion": "9. La evaluación del desempeño y del rendimiento",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 32
+  },
+  "origen": "nueva"
  }
 ]

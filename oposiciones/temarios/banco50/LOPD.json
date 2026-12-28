@@ -1,0 +1,512 @@
+[
+ {
+  "id": "LOPD-B001",
+  "enunciado": "La norma europea de protección de datos que la Ley Orgánica 3/2018 adapta al ordenamiento español es:",
+  "opciones": {
+   "a": "El Reglamento (UE) 2016/679.",
+   "b": "El Reglamento (UE) 2018/1725.",
+   "c": "La Directiva 95/46/CE.",
+   "d": "La Directiva (UE) 2016/680."
+  },
+  "correcta": "a",
+  "cita": "art. 1 LO 3/2018",
+  "explicacion": "La LO 3/2018 adapta el RGPD (Reglamento 2016/679). La Directiva 2016/680 es la de datos policiales y penales y la 95/46/CE fue derogada por el RGPD.",
+  "seccion": "1. Qué cubre este módulo y cómo pregunta el tribunal",
+  "probable": true
+ },
+ {
+  "id": "LOPD-B002",
+  "enunciado": "La Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales, entró en vigor el:",
+  "opciones": {
+   "a": "1 de enero de 2019.",
+   "b": "5 de diciembre de 2018.",
+   "c": "25 de mayo de 2018.",
+   "d": "7 de diciembre de 2018."
+  },
+  "correcta": "d",
+  "cita": "disp. final 16.ª LO 3/2018",
+  "explicacion": "Se publicó el 6-12-2018 y entró en vigor al día siguiente; el 25-5-2018 es la fecha de aplicación del RGPD y el 5 de diciembre, la de la ley.",
+  "seccion": "1. Qué cubre este módulo y cómo pregunta el tribunal",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B003",
+  "enunciado": "El precepto de la Constitución del que el Tribunal Constitucional dedujo el derecho fundamental a la protección de datos personales es el:",
+  "opciones": {
+   "a": "Artículo 24.2.",
+   "b": "Artículo 105.b).",
+   "c": "Artículo 18.4.",
+   "d": "Artículo 20.1.d)."
+  },
+  "correcta": "c",
+  "cita": "art. 18.4 CE",
+  "explicacion": "El art. 18.4 CE manda limitar el uso de la informática para garantizar el honor y la intimidad; el 105.b) trata el acceso a archivos y registros.",
+  "seccion": "2. Marco normativo y conceptos clave",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B004",
+  "enunciado": "Según el artículo 4 del RGPD, el marcado de los datos de carácter personal conservados con el fin de limitar su tratamiento en el futuro se denomina:",
+  "opciones": {
+   "a": "Limitación del tratamiento.",
+   "b": "Seudonimización.",
+   "c": "Supresión.",
+   "d": "Elaboración de perfiles."
+  },
+  "correcta": "a",
+  "cita": "art. 4.3 RGPD",
+  "explicacion": "Es la definición de limitación del tratamiento; la seudonimización impide atribuir los datos sin información adicional y los perfiles evalúan aspectos personales.",
+  "seccion": "2. Marco normativo y conceptos clave",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B005",
+  "enunciado": "Un hospital sustituye el nombre de los pacientes por un código en un estudio y guarda por separado la tabla que permite volver a identificarlos. Según el RGPD, esos datos:",
+  "opciones": {
+   "a": "Están seudonimizados y siguen siendo datos personales.",
+   "b": "Están anonimizados y dejan de ser datos personales.",
+   "c": "Son datos de una persona jurídica y quedan fuera del RGPD.",
+   "d": "Son datos bloqueados y no pueden tratarse."
+  },
+  "correcta": "a",
+  "cita": "art. 4.5 RGPD",
+  "explicacion": "La seudonimización permite reidentificar con información adicional, así que el dato sigue siendo personal; solo la anonimización irreversible lo saca del RGPD.",
+  "seccion": "2. Marco normativo y conceptos clave",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B006",
+  "enunciado": "Según el artículo 2 de la LO 3/2018, la ley NO se aplica a:",
+  "opciones": {
+   "a": "Los tratamientos sometidos a la normativa sobre protección de materias clasificadas.",
+   "b": "Los tratamientos de datos de salud en centros sanitarios públicos.",
+   "c": "Los tratamientos no automatizados de datos que formen parte de un fichero.",
+   "d": "Los tratamientos realizados por las entidades locales."
+  },
+  "correcta": "a",
+  "cita": "art. 2.2 LO 3/2018",
+  "explicacion": "Quedan fuera las materias clasificadas, los datos de fallecidos (salvo el art. 3) y los excluidos por el RGPD; un archivo en papel ordenado sí está incluido.",
+  "seccion": "2. Marco normativo y conceptos clave",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B007",
+  "enunciado": "Una oficina pide el estado civil a quien solicita una tarjeta de aparcamiento, aunque no es necesario para concederla. Vulnera el principio de:",
+  "opciones": {
+   "a": "Exactitud.",
+   "b": "Integridad y confidencialidad.",
+   "c": "Minimización de datos.",
+   "d": "Limitación del plazo de conservación."
+  },
+  "correcta": "c",
+  "cita": "art. 5.1.c) RGPD",
+  "explicacion": "Los datos deben ser adecuados, pertinentes y limitados a lo necesario; pedir datos innecesarios vulnera la minimización.",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "probable": true
+ },
+ {
+  "id": "LOPD-B008",
+  "enunciado": "Según el artículo 6.1 del RGPD, ¿cuál de las siguientes bases de licitud NO pueden invocar las autoridades públicas para los tratamientos que realicen en el ejercicio de sus funciones?",
+  "opciones": {
+   "a": "El cumplimiento de una obligación legal.",
+   "b": "El interés legítimo del responsable o de un tercero.",
+   "c": "El cumplimiento de una misión de interés público.",
+   "d": "La protección de intereses vitales del interesado."
+  },
+  "correcta": "b",
+  "cita": "art. 6.1, párrafo final, RGPD",
+  "explicacion": "El último párrafo del art. 6.1 excluye el interés legítimo para las autoridades públicas en el ejercicio de sus funciones.",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B009",
+  "enunciado": "Según el artículo 4 de la LO 3/2018, NO será imputable al responsable la inexactitud de los datos cuando, habiendo adoptado medidas razonables para su supresión o rectificación, los datos:",
+  "opciones": {
+   "a": "Hubieran sido obtenidos directamente del afectado.",
+   "b": "Se hubieran comunicado a un tercero sin consentimiento.",
+   "c": "Se hubieran tratado sin base de licitud.",
+   "d": "Se hubieran conservado más tiempo del necesario."
+  },
+  "correcta": "a",
+  "cita": "art. 4.2.a) LO 3/2018",
+  "explicacion": "El art. 4.2 exime al responsable si obtuvo los datos del propio afectado, de un mediador, por portabilidad o de un registro público.",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B010",
+  "enunciado": "Según el artículo 8 de la LO 3/2018, el tratamiento de datos basado en el cumplimiento de una obligación legal o de una misión de interés público solo puede considerarse fundado cuando así lo prevea:",
+  "opciones": {
+   "a": "Un acuerdo de la Agencia Española de Protección de Datos.",
+   "b": "Una instrucción interna del responsable del tratamiento.",
+   "c": "Cualquier norma reglamentaria, incluidas las ordenanzas municipales.",
+   "d": "Una norma de Derecho de la Unión Europea o una norma con rango de ley."
+  },
+  "correcta": "d",
+  "cita": "art. 8 LO 3/2018",
+  "explicacion": "La LO 3/2018 exige rango de ley (o Derecho de la Unión); un reglamento o una instrucción no bastan.",
+  "seccion": "3. Principios y licitud del tratamiento",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B011",
+  "enunciado": "Según el RGPD y la LO 3/2018, ¿cuál de las siguientes afirmaciones sobre el consentimiento es correcta?",
+  "opciones": {
+   "a": "Una vez prestado, no puede retirarse hasta que termine el tratamiento.",
+   "b": "Debe poder retirarse en cualquier momento y ha de ser tan fácil retirarlo como darlo.",
+   "c": "Su retirada invalida todos los tratamientos realizados antes.",
+   "d": "Puede deducirse de una casilla ya marcada por defecto."
+  },
+  "correcta": "b",
+  "cita": "art. 7.3 RGPD",
+  "explicacion": "La retirada es libre y tan fácil como el consentimiento, pero no afecta a la licitud de lo tratado antes; las casillas premarcadas no valen.",
+  "seccion": "4. Consentimiento, menores, fallecidos y categorías especiales",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B012",
+  "enunciado": "El RGPD fija con carácter general en 16 años la edad para consentir los servicios de la sociedad de la información, pero permite a los Estados rebajarla hasta un mínimo de:",
+  "opciones": {
+   "a": "12 años.",
+   "b": "13 años.",
+   "c": "14 años.",
+   "d": "15 años."
+  },
+  "correcta": "b",
+  "cita": "art. 8.1 RGPD",
+  "explicacion": "Los Estados pueden bajar hasta 13 años; España fijó 14 en el art. 7 de la LO 3/2018.",
+  "seccion": "4. Consentimiento, menores, fallecidos y categorías especiales",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B013",
+  "enunciado": "Según el artículo 3 de la LO 3/2018, si la persona fallecida era menor de edad, además de sus familiares y herederos podrán ejercer las facultades de acceso, rectificación o supresión:",
+  "opciones": {
+   "a": "El centro educativo en el que estuviera matriculado.",
+   "b": "Únicamente el Defensor del Pueblo.",
+   "c": "Sus representantes legales o el Ministerio Fiscal.",
+   "d": "La Agencia Española de Protección de Datos de oficio."
+  },
+  "correcta": "c",
+  "cita": "art. 3.3 LO 3/2018",
+  "explicacion": "El art. 3.3 añade, para menores fallecidos, a sus representantes legales y al Ministerio Fiscal.",
+  "seccion": "4. Consentimiento, menores, fallecidos y categorías especiales",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B014",
+  "enunciado": "Según el artículo 9 del RGPD, NO es una categoría especial de datos personales:",
+  "opciones": {
+   "a": "La afiliación sindical.",
+   "b": "Los datos biométricos dirigidos a identificar de manera unívoca a una persona.",
+   "c": "El número de teléfono móvil.",
+   "d": "Los datos relativos a la salud."
+  },
+  "correcta": "c",
+  "cita": "art. 9.1 RGPD",
+  "explicacion": "El teléfono es un dato personal ordinario; salud, afiliación sindical y biométricos para identificar son categorías especiales.",
+  "seccion": "4. Consentimiento, menores, fallecidos y categorías especiales",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B015",
+  "enunciado": "Según el artículo 12.3 del RGPD, el responsable debe responder a una solicitud de ejercicio de derechos en el plazo de:",
+  "opciones": {
+   "a": "Tres meses, prorrogables otros tres.",
+   "b": "Quince días, prorrogables otros quince.",
+   "c": "Diez días hábiles, sin prórroga.",
+   "d": "Un mes, prorrogable otros dos meses."
+  },
+  "correcta": "d",
+  "cita": "art. 12.3 RGPD",
+  "explicacion": "La regla es un mes más una posible prórroga de dos, informando de ella dentro del primer mes.",
+  "seccion": "5. Derechos de las personas interesadas",
+  "probable": true
+ },
+ {
+  "id": "LOPD-B016",
+  "enunciado": "Según el artículo 16 de la LO 3/2018, cuando se ejerce el derecho a la limitación del tratamiento:",
+  "opciones": {
+   "a": "La limitación solo puede acordarla la Agencia Española de Protección de Datos, previa reclamación del interesado.",
+   "b": "Los datos deben destruirse de inmediato.",
+   "c": "El responsable puede seguir tratándolos libremente durante seis meses más, sin dejar constancia.",
+   "d": "El hecho de que el tratamiento esté limitado debe constar claramente en los sistemas de información del responsable."
+  },
+  "correcta": "d",
+  "cita": "art. 16.2 LO 3/2018",
+  "explicacion": "La limitación 'congela' los datos y debe constar claramente en los sistemas; no supone su destrucción.",
+  "seccion": "5. Derechos de las personas interesadas",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B017",
+  "enunciado": "Una vecina pide al Ayuntamiento que borre sus datos de un expediente de licencia en tramitación. Según el art. 17 RGPD, el derecho de supresión NO procede, entre otros casos, cuando el tratamiento sea necesario para:",
+  "opciones": {
+   "a": "Enviarle publicidad institucional del Ayuntamiento.",
+   "b": "Cumplir una misión de interés público o ejercer poderes públicos.",
+   "c": "Elaborar perfiles comerciales de los vecinos.",
+   "d": "Conservarlos por si fueran útiles en el futuro."
+  },
+  "correcta": "b",
+  "cita": "art. 17.3.b) RGPD",
+  "explicacion": "La supresión cede ante obligaciones legales o misiones de interés público; las otras finalidades no justifican mantener los datos.",
+  "seccion": "5. Derechos de las personas interesadas",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B018",
+  "enunciado": "Según el artículo 21 del RGPD, cuando el tratamiento tenga por objeto la mercadotecnia directa, el interesado puede oponerse:",
+  "opciones": {
+   "a": "Solo durante el primer mes desde la recogida de los datos y alegando motivos.",
+   "b": "En todo momento y sin necesidad de alegar motivos relacionados con su situación particular.",
+   "c": "Solo si acredita un perjuicio económico derivado de la publicidad recibida.",
+   "d": "Solo a través de la autoridad de control, mediante reclamación formal."
+  },
+  "correcta": "b",
+  "cita": "art. 21.2 y 21.3 RGPD",
+  "explicacion": "Frente a la mercadotecnia directa la oposición es absoluta y sin motivos; frente al interés público o legítimo hay que invocar la situación particular.",
+  "seccion": "5. Derechos de las personas interesadas",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B019",
+  "enunciado": "Según el artículo 33.2 de la LO 3/2018, el encargado del tratamiento que destina los datos a sus propias finalidades:",
+  "opciones": {
+   "a": "Pasa a tener la consideración de responsable del tratamiento.",
+   "b": "Sigue siendo encargado, pero debe comunicarlo a la autoridad de control en diez días.",
+   "c": "Queda exento de responsabilidad si lo autoriza su contrato.",
+   "d": "Se convierte en tercero sin obligaciones."
+  },
+  "correcta": "a",
+  "cita": "art. 33.2 LO 3/2018 y art. 28.10 RGPD",
+  "explicacion": "Quien decide los fines actúa como responsable; usar los datos para fines propios convierte al encargado en responsable.",
+  "seccion": "6. Obligaciones del responsable y del encargado; seguridad y brechas",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B020",
+  "enunciado": "Según el artículo 28 del RGPD, el encargado del tratamiento puede recurrir a otro encargado (subcontratar):",
+  "opciones": {
+   "a": "Libremente, siempre que el subencargado esté en la Unión Europea.",
+   "b": "Nunca, en ningún caso.",
+   "c": "Solo con autorización previa por escrito, específica o general, del responsable.",
+   "d": "Con la mera comunicación posterior al responsable."
+  },
+  "correcta": "c",
+  "cita": "art. 28.2 RGPD",
+  "explicacion": "La subcontratación requiere autorización previa por escrito del responsable.",
+  "seccion": "6. Obligaciones del responsable y del encargado; seguridad y brechas",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B021",
+  "enunciado": "Según el artículo 35 del RGPD, la evaluación de impacto relativa a la protección de datos es obligatoria, en particular, en caso de:",
+  "opciones": {
+   "a": "Cualquier tratamiento ocasional de una organización de menos de 250 personas.",
+   "b": "Cualquier comunicación de datos entre Administraciones.",
+   "c": "Tratamiento a gran escala de categorías especiales de datos, como una historia clínica electrónica.",
+   "d": "Cualquier tratamiento de los datos de contacto profesional de los empleados."
+  },
+  "correcta": "c",
+  "cita": "art. 35.3.b) RGPD",
+  "explicacion": "La EIPD se exige ante un alto riesgo; el tratamiento a gran escala de categorías especiales es uno de los supuestos expresos.",
+  "seccion": "6. Obligaciones del responsable y del encargado; seguridad y brechas",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B022",
+  "enunciado": "Según el artículo 37.3 del RGPD, cuando el responsable del tratamiento sea una autoridad u organismo público:",
+  "opciones": {
+   "a": "El delegado debe ser siempre un funcionario del subgrupo A1.",
+   "b": "Puede designarse un único delegado para varias autoridades u organismos.",
+   "c": "Cada órgano administrativo debe tener su propio delegado.",
+   "d": "No está obligado a designar un delegado de protección de datos."
+  },
+  "correcta": "b",
+  "cita": "art. 37.3 RGPD",
+  "explicacion": "El RGPD permite un DPD compartido entre varios organismos públicos; toda autoridad pública está obligada a tenerlo.",
+  "seccion": "7. El delegado de protección de datos (DPD)",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B023",
+  "enunciado": "Según el artículo 34.3 de la LO 3/2018, la designación, nombramiento y cese de los delegados de protección de datos se comunicarán a la autoridad de control en el plazo de:",
+  "opciones": {
+   "a": "Un mes.",
+   "b": "Setenta y dos horas.",
+   "c": "Dos meses.",
+   "d": "Diez días."
+  },
+  "correcta": "d",
+  "cita": "art. 34.3 LO 3/2018",
+  "explicacion": "El plazo es de diez días; 72 horas es el de notificar una brecha y dos meses el de respuesta del DPD a una reclamación.",
+  "seccion": "7. El delegado de protección de datos (DPD)",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B024",
+  "enunciado": "Según la LO 3/2018, el Presidente de la Agencia Española de Protección de Datos es nombrado por:",
+  "opciones": {
+   "a": "El Pleno del Senado, por mayoría absoluta y a propuesta del Gobierno, por un mandato de cinco años no renovable.",
+   "b": "El Ministro de Justicia, previa comparecencia ante la Comisión de Justicia del Congreso, por cuatro años.",
+   "c": "El Consejo de Ministros, mediante real decreto, tras la ratificación de la Comisión de Justicia del Congreso, por un mandato de cinco años.",
+   "d": "El Rey, a propuesta del Congreso de los Diputados por mayoría de tres quintos, por un mandato de seis años."
+  },
+  "correcta": "c",
+  "cita": "art. 48 LO 3/2018",
+  "explicacion": "Lo propone el Gobierno, lo ratifica la Comisión de Justicia del Congreso y lo nombra el Consejo de Ministros por real decreto para cinco años, renovables una vez.",
+  "seccion": "8. Autoridades de control, infracciones, sanciones y régimen de las Administraciones",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B025",
+  "enunciado": "Según el artículo 64 de la LO 3/2018, cuando el procedimiento ante la AEPD se refiera exclusivamente a la falta de atención de una solicitud de ejercicio de derechos, el plazo para resolver es de:",
+  "opciones": {
+   "a": "Doce meses desde la fecha del acuerdo de inicio del procedimiento.",
+   "b": "Tres meses desde la presentación de la reclamación ante la Agencia.",
+   "c": "Un mes desde que se notifique la admisión a trámite.",
+   "d": "Seis meses desde que se notifique al reclamante el acuerdo de admisión a trámite."
+  },
+  "correcta": "d",
+  "cita": "art. 64.1 LO 3/2018",
+  "explicacion": "Son seis meses para la falta de atención de derechos; doce meses es la duración máxima del procedimiento sancionador.",
+  "seccion": "8. Autoridades de control, infracciones, sanciones y régimen de las Administraciones",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B026",
+  "enunciado": "Según el artículo 73 de la LO 3/2018, constituye infracción GRAVE:",
+  "opciones": {
+   "a": "Vulnerar el deber de confidencialidad del art. 5 de la LO 3/2018.",
+   "b": "No designar un delegado de protección de datos cuando sea exigible.",
+   "c": "Tratar datos sin que concurra ninguna base de licitud.",
+   "d": "Exigir el pago de un canon por atender los derechos fuera de los casos permitidos."
+  },
+  "correcta": "b",
+  "cita": "art. 73 LO 3/2018",
+  "explicacion": "No designar DPD obligatorio es grave; las otras tres conductas son muy graves (art. 72).",
+  "seccion": "8. Autoridades de control, infracciones, sanciones y régimen de las Administraciones",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B027",
+  "enunciado": "Según el artículo 22 de la LO 3/2018, el deber de información en un sistema de videovigilancia se entiende cumplido mediante:",
+  "opciones": {
+   "a": "La entrega de un escrito a cada persona grabada.",
+   "b": "La comunicación previa a la Agencia de Protección de Datos.",
+   "c": "Un anuncio anual en el boletín oficial de la provincia.",
+   "d": "Un dispositivo informativo en lugar suficientemente visible."
+  },
+  "correcta": "d",
+  "cita": "art. 22.4 LO 3/2018",
+  "explicacion": "Basta un cartel o dispositivo visible con esos datos mínimos; no se exige publicación ni comunicación previa a la AEPD.",
+  "seccion": "9. Supuestos específicos: videovigilancia, publicación de actos y derechos digitales",
+  "probable": true
+ },
+ {
+  "id": "LOPD-B028",
+  "enunciado": "Según el artículo 88 de la LO 3/2018, la política interna sobre el derecho a la desconexión digital la elabora el empleador:",
+  "opciones": {
+   "a": "Sin intervención de los representantes de los trabajadores.",
+   "b": "Previa autorización de la Inspección de Trabajo.",
+   "c": "Solo para el personal que preste servicios en teletrabajo.",
+   "d": "Previa audiencia de los representantes de los trabajadores."
+  },
+  "correcta": "d",
+  "cita": "art. 88.3 LO 3/2018",
+  "explicacion": "La política se elabora previa audiencia de los representantes, con formación contra la fatiga informática; se aplica a todo el personal y se preserva especialmente en teletrabajo.",
+  "seccion": "9. Supuestos específicos: videovigilancia, publicación de actos y derechos digitales",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B029",
+  "enunciado": "Según la LO 3/2018, se presume lícito, salvo prueba en contrario, el tratamiento de los datos de contacto y, en su caso, los relativos a la función o puesto desempeñado de las personas físicas que presten servicios en una persona jurídica, siempre que se refiera a:",
+  "opciones": {
+   "a": "Cualquier finalidad, sin límites.",
+   "b": "La elaboración de perfiles de solvencia.",
+   "c": "Su relación profesional con esa persona jurídica.",
+   "d": "Fines publicitarios de terceros."
+  },
+  "correcta": "c",
+  "cita": "art. 19 LO 3/2018",
+  "explicacion": "El art. 19 presume lícito el tratamiento de datos de contacto profesional solo para mantener la relación con la persona jurídica en que prestan servicios.",
+  "seccion": "9. Supuestos específicos: videovigilancia, publicación de actos y derechos digitales",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B030",
+  "enunciado": "Según el artículo 5 del Decreto 101/2005, de Castilla y León, la historia clínica:",
+  "opciones": {
+   "a": "Solo existe en atención especializada.",
+   "b": "Es única por paciente en el ámbito del Sistema de Salud de Castilla y León.",
+   "c": "Es única por cada episodio asistencial.",
+   "d": "Es distinta en cada centro sanitario que atiende al paciente."
+  },
+  "correcta": "b",
+  "cita": "art. 5 Decreto 101/2005",
+  "explicacion": "El Decreto establece una historia única por paciente en el Sistema de Salud de Castilla y León.",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B031",
+  "enunciado": "Según el artículo 12.2 del Decreto 101/2005, de Castilla y León, los centros sanitarios deben dejar constancia de todo acceso a cada historia clínica, de forma que se sepa:",
+  "opciones": {
+   "a": "Solo el número de accesos mensuales.",
+   "b": "Quién accede, cuándo y para qué.",
+   "c": "Solo los accesos con fines judiciales.",
+   "d": "Solo los accesos del propio paciente."
+  },
+  "correcta": "b",
+  "cita": "art. 12.2 Decreto 101/2005",
+  "explicacion": "La trazabilidad de los accesos debe permitir saber quién accedió, cuándo y con qué finalidad.",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B032",
+  "enunciado": "Según el artículo 14 del Decreto 101/2005, cuando el paciente solicite una copia de su historia clínica:",
+  "opciones": {
+   "a": "La solicitud o la retirada de la copia deben hacerse de forma presencial, con identificación.",
+   "b": "La copia se envía siempre por correo electrónico sin identificación.",
+   "c": "Debe solicitarla su médico de familia en su nombre.",
+   "d": "Basta una llamada telefónica al centro sanitario facilitando el número de historia."
+  },
+  "correcta": "a",
+  "cita": "art. 14 Decreto 101/2005",
+  "explicacion": "El acceso se pide por escrito y, si se pide copia, la solicitud o la retirada han de ser presenciales con identificación.",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B033",
+  "enunciado": "Según el artículo 18 del Decreto 101/2005, la gestión de la historia clínica en el centro corresponde:",
+  "opciones": {
+   "a": "Al servicio de admisión y documentación clínica, bajo la responsabilidad de la dirección del centro.",
+   "b": "A cada médico que atiende al paciente, de forma exclusiva y personal.",
+   "c": "Al servicio de informática del centro, bajo la supervisión de la gerencia.",
+   "d": "Al delegado de protección de datos de la Consejería de Sanidad, bajo su responsabilidad."
+  },
+  "correcta": "a",
+  "cita": "art. 18 Decreto 101/2005",
+  "explicacion": "La custodia es responsabilidad de la dirección y la gestión corresponde al servicio de admisión y documentación clínica.",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "probable": false
+ },
+ {
+  "id": "LOPD-B034",
+  "enunciado": "Según la Ley 41/2002, cuando se accede a la historia clínica con fines epidemiológicos, de investigación o de docencia, como regla general:",
+  "opciones": {
+   "a": "Se separan los datos de identificación personal del paciente de los de carácter clínico-asistencial.",
+   "b": "Solo pueden acceder funcionarios del subgrupo A1 con autorización de la dirección del centro.",
+   "c": "Se facilitan todos los datos identificativos y clínicos sin restricción.",
+   "d": "Se exige siempre autorización judicial."
+  },
+  "correcta": "a",
+  "cita": "art. 16.3 Ley 41/2002",
+  "explicacion": "La regla es disociar los datos identificativos de los clínicos, salvo consentimiento del paciente o mandato judicial.",
+  "seccion": "11. Datos de salud, historia clínica y Decreto 101/2005",
+  "probable": false
+ }
+]

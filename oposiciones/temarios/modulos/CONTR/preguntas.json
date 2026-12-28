@@ -1114,5 +1114,806 @@
    "ayto-aux": 18
   },
   "probable": false
+ },
+ {
+  "id": "CONTR-B001",
+  "enunciado": "La norma que regula con carácter general la contratación del sector público en España es:",
+  "opciones": {
+   "a": "El Real Decreto Legislativo 3/2011, de 14 de noviembre, de Contratos del Sector Público.",
+   "b": "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+   "c": "La Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público.",
+   "d": "La Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas."
+  },
+  "correcta": "c",
+  "cita": "Ley 9/2017 (LCSP)",
+  "explicacion": "La LCSP vigente es la Ley 9/2017. El RDL 3/2011 es el texto refundido anterior, derogado; las Leyes 40/2015 y 33/2003 regulan otras materias.",
+  "seccion": "1. Cómo usar este módulo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B002",
+  "enunciado": "En el ámbito de la contratación pública, la abreviatura SARA se refiere a los contratos:",
+  "opciones": {
+   "a": "Sometidos a autorización y registro administrativo.",
+   "b": "Sujetos a revisión anual de precios.",
+   "c": "Sometidos a adjudicación restringida abreviada.",
+   "d": "Sujetos a regulación armonizada."
+  },
+  "correcta": "d",
+  "cita": "arts. 19 a 23 Ley 9/2017",
+  "explicacion": "SARA significa sujeto a regulación armonizada: los contratos de mayor importe a los que se aplican las directivas europeas.",
+  "seccion": "1. Cómo usar este módulo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B003",
+  "enunciado": "En la terminología de la contratación pública, el documento que recoge las características técnicas que debe reunir la prestación se denomina:",
+  "opciones": {
+   "a": "Documento de formalización del contrato.",
+   "b": "Pliego de cláusulas administrativas particulares.",
+   "c": "Memoria justificativa del contrato.",
+   "d": "Pliego de prescripciones técnicas."
+  },
+  "correcta": "d",
+  "cita": "art. 124 Ley 9/2017",
+  "explicacion": "El PPT recoge las características técnicas; el PCAP recoge los derechos y obligaciones de las partes y los criterios de solvencia y adjudicación.",
+  "seccion": "1. Cómo usar este módulo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B004",
+  "enunciado": "Según el artículo 1.3 de la Ley 9/2017, en toda contratación pública se incorporarán criterios sociales y medioambientales:",
+  "opciones": {
+   "a": "De manera transversal y preceptiva, siempre que guarden relación con el objeto del contrato.",
+   "b": "Solo en los contratos sujetos a regulación armonizada.",
+   "c": "De manera potestativa, cuando así lo decida el órgano de contratación en el pliego.",
+   "d": "Solo cuando el contratista sea una pyme o una empresa de economía social."
+  },
+  "correcta": "a",
+  "cita": "art. 1.3 Ley 9/2017",
+  "explicacion": "La ley los exige de forma transversal y preceptiva, con relación con el objeto. No son potestativos ni limitados a contratos SARA.",
+  "seccion": "2. Objeto, finalidad y principios de la LCSP",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B005",
+  "enunciado": "Conforme al artículo 28 de la Ley 9/2017, la necesidad e idoneidad del contrato deben quedar documentadas:",
+  "opciones": {
+   "a": "En el documento de formalización del contrato.",
+   "b": "Solo en los contratos de valor estimado superior a 15.000 euros.",
+   "c": "Antes de iniciar el procedimiento encaminado a su adjudicación.",
+   "d": "Tras la adjudicación, en el informe de la mesa de contratación."
+  },
+  "correcta": "c",
+  "cita": "art. 28 Ley 9/2017",
+  "explicacion": "La necesidad e idoneidad se documentan con carácter previo a iniciar el procedimiento, en todos los contratos.",
+  "seccion": "2. Objeto, finalidad y principios de la LCSP",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B006",
+  "enunciado": "Según el artículo 34 de la Ley 9/2017, en los contratos del sector público podrán incluirse cualesquiera pactos y condiciones siempre que no sean contrarios:",
+  "opciones": {
+   "a": "A los usos del comercio y al principio de riesgo y ventura.",
+   "b": "Al interés público, al ordenamiento jurídico y a los principios de buena administración.",
+   "c": "A la voluntad del contratista y al pliego de prescripciones técnicas.",
+   "d": "Al interés del contratista y a la normativa tributaria."
+  },
+  "correcta": "b",
+  "cita": "art. 34.1 Ley 9/2017",
+  "explicacion": "La libertad de pactos tiene tres límites: interés público, ordenamiento jurídico y buena administración.",
+  "seccion": "2. Objeto, finalidad y principios de la LCSP",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B007",
+  "enunciado": "Según el artículo 6.1 de la Ley 9/2017, se presume que un convenio entre entidades del sector público tiene vocación de mercado cuando estas realizan en el mercado abierto:",
+  "opciones": {
+   "a": "Un porcentaje igual o superior al 50 % de las actividades objeto de colaboración.",
+   "b": "Un porcentaje superior al 10 % de las actividades objeto de colaboración.",
+   "c": "Un porcentaje igual o superior al 20 % de las actividades objeto de colaboración.",
+   "d": "Cualquier actividad, con independencia de su porcentaje."
+  },
+  "correcta": "c",
+  "cita": "art. 6.1 Ley 9/2017",
+  "explicacion": "El umbral legal es el 20 % o más; con menos, el convenio puede quedar excluido de la LCSP si cumple el resto de condiciones.",
+  "seccion": "3. Ámbito de aplicación: quién contrata y qué queda fuera",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B008",
+  "enunciado": "Las encomiendas de gestión reguladas en la legislación de régimen jurídico del sector público:",
+  "opciones": {
+   "a": "Se rigen por la Ley 9/2017 cuando su importe supere el umbral SARA.",
+   "b": "Se rigen por la Ley 9/2017 como contratos de servicios.",
+   "c": "Están excluidas del ámbito de aplicación de la Ley 9/2017.",
+   "d": "Están incluidas en la Ley 9/2017 cuando se encomienden actividades materiales."
+  },
+  "correcta": "c",
+  "cita": "art. 6.3 Ley 9/2017",
+  "explicacion": "El art. 6.3 excluye las encomiendas de gestión de la Ley 40/2015. Fue pregunta de Sacyl 2023.",
+  "seccion": "3. Ámbito de aplicación: quién contrata y qué queda fuera",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B009",
+  "enunciado": "De las siguientes entidades, ¿cuál tiene la consideración de Administración Pública a efectos de la Ley 9/2017?",
+  "opciones": {
+   "a": "Una universidad pública.",
+   "b": "Una sociedad mercantil municipal de aguas.",
+   "c": "Una fundación pública sanitaria.",
+   "d": "Una mutua colaboradora con la Seguridad Social."
+  },
+  "correcta": "a",
+  "cita": "art. 3.2 Ley 9/2017",
+  "explicacion": "Las universidades públicas son Administración Pública. Las fundaciones públicas y las mutuas son poderes adjudicadores; la sociedad mercantil es sector público.",
+  "seccion": "3. Ámbito de aplicación: quién contrata y qué queda fuera",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B010",
+  "enunciado": "Según el artículo 13 de la Ley 9/2017, se entiende por obra el resultado de un conjunto de trabajos de construcción o de ingeniería civil que tenga por objeto:",
+  "opciones": {
+   "a": "Un bien mueble de fabricación peculiar.",
+   "b": "Cualquier bien de dominio público.",
+   "c": "Un bien inmueble.",
+   "d": "Un bien mueble o inmueble."
+  },
+  "correcta": "c",
+  "cita": "art. 13.2 Ley 9/2017",
+  "explicacion": "La obra recae siempre sobre un bien inmueble; también lo es modificar la forma o sustancia del terreno.",
+  "seccion": "4. Los tipos de contratos (delimitación de los tipos contractuales)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B011",
+  "enunciado": "Según el artículo 13.3 de la Ley 9/2017, los contratos de obras se referirán:",
+  "opciones": {
+   "a": "A una obra completa o a una parte, a elección del órgano de contratación.",
+   "b": "A cada una de las fases de la obra, que se contratarán por separado.",
+   "c": "A una obra completa, susceptible de ser entregada al uso general o al servicio correspondiente.",
+   "d": "A la obra principal, con exclusión de sus instalaciones complementarias."
+  },
+  "correcta": "c",
+  "cita": "art. 13.3 Ley 9/2017",
+  "explicacion": "La regla es la obra completa, para evitar el fraccionamiento del objeto.",
+  "seccion": "4. Los tipos de contratos (delimitación de los tipos contractuales)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B012",
+  "enunciado": "La construcción de un centro de salud de nueva planta es, según la clasificación del artículo 232 de la Ley 9/2017, una obra de:",
+  "opciones": {
+   "a": "Conservación y mantenimiento.",
+   "b": "Reforma.",
+   "c": "Gran reparación.",
+   "d": "Primer establecimiento."
+  },
+  "correcta": "d",
+  "cita": "art. 232 Ley 9/2017",
+  "explicacion": "Primer establecimiento es la que da lugar a la creación de un bien inmueble nuevo; la reforma actúa sobre uno ya existente.",
+  "seccion": "4. Los tipos de contratos (delimitación de los tipos contractuales)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B013",
+  "enunciado": "En la concesión de obras, el riesgo operacional que se transfiere al concesionario implica que:",
+  "opciones": {
+   "a": "No está garantizado que recupere las inversiones realizadas ni cubra los costes de explotación.",
+   "b": "La Administración le garantiza en todo caso un beneficio mínimo anual.",
+   "c": "El riesgo se limita a los daños causados a terceros durante la obra.",
+   "d": "Solo asume el riesgo derivado de la fuerza mayor."
+  },
+  "correcta": "a",
+  "cita": "art. 14.4 Ley 9/2017",
+  "explicacion": "El concesionario asume el riesgo de demanda, de suministro o ambos, sin garantía de recuperar la inversión.",
+  "seccion": "4. Los tipos de contratos (delimitación de los tipos contractuales)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B014",
+  "enunciado": "Los contratos de adquisición de programas de ordenador desarrollados a medida para la Administración tienen la consideración de contratos de:",
+  "opciones": {
+   "a": "Servicios.",
+   "b": "Concesión de servicios.",
+   "c": "Contratos administrativos especiales.",
+   "d": "Suministro."
+  },
+  "correcta": "a",
+  "cita": "arts. 16.3.b y 17 Ley 9/2017",
+  "explicacion": "El art. 16.3.b incluye en el suministro los programas informáticos, salvo los desarrollados a medida, que son servicios.",
+  "seccion": "4. Los tipos de contratos (delimitación de los tipos contractuales)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B015",
+  "enunciado": "Para una Comunidad Autónoma o una entidad local, el umbral a partir del cual un contrato de suministro está sujeto a regulación armonizada, según la Orden HAC/1517/2025, es un valor estimado igual o superior a:",
+  "opciones": {
+   "a": "221.000 euros.",
+   "b": "216.000 euros.",
+   "c": "140.000 euros.",
+   "d": "750.000 euros."
+  },
+  "correcta": "b",
+  "cita": "arts. 21 y 22 Ley 9/2017; Orden HAC/1517/2025",
+  "explicacion": "Para el sector público no estatal el umbral vigente es 216.000 €. 140.000 € es el de la Administración General del Estado; 221.000 € es un umbral antiguo.",
+  "seccion": "4. Los tipos de contratos (delimitación de los tipos contractuales)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B016",
+  "enunciado": "Según el artículo 18 de la Ley 9/2017, cuando un contrato mixto comprende en parte prestaciones de obras de importe superior a 50.000 euros:",
+  "opciones": {
+   "a": "Deberá elaborarse un proyecto y tramitarse conforme a las normas del contrato de obras (arts. 231 y siguientes).",
+   "b": "No podrá celebrarse como contrato mixto.",
+   "c": "Deberá adjudicarse por procedimiento restringido.",
+   "d": "El contrato se calificará en todo caso como contrato de obras."
+  },
+  "correcta": "a",
+  "cita": "art. 18.3 Ley 9/2017",
+  "explicacion": "Si la parte de obra supera 50.000 €, se exige proyecto; el contrato no cambia por ello de calificación.",
+  "seccion": "4. Los tipos de contratos (delimitación de los tipos contractuales)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B017",
+  "enunciado": "El orden jurisdiccional competente para resolver las cuestiones sobre preparación, adjudicación, efectos, modificación y extinción de los contratos administrativos es:",
+  "opciones": {
+   "a": "El social, cuando el contrato afecte a trabajadores.",
+   "b": "El contencioso-administrativo para la adjudicación y el civil para los efectos.",
+   "c": "El civil.",
+   "d": "El contencioso-administrativo."
+  },
+  "correcta": "d",
+  "cita": "art. 27.1 Ley 9/2017",
+  "explicacion": "En los contratos administrativos todo corresponde a lo contencioso-administrativo. El reparto contencioso/civil es propio de los contratos privados.",
+  "seccion": "5. Contratos administrativos y contratos privados",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B018",
+  "enunciado": "Los contratos privados que celebre una Administración Pública se rigen, en cuanto a su preparación y adjudicación:",
+  "opciones": {
+   "a": "Exclusivamente por el Código Civil.",
+   "b": "Por la Ley 9/2017 y sus disposiciones de desarrollo, en defecto de normas específicas.",
+   "c": "Por la Ley 39/2015 de procedimiento administrativo común.",
+   "d": "Por el derecho privado, igual que sus efectos y extinción."
+  },
+  "correcta": "b",
+  "cita": "art. 26.2 Ley 9/2017",
+  "explicacion": "Preparación y adjudicación: LCSP; efectos y extinción: derecho privado.",
+  "seccion": "5. Contratos administrativos y contratos privados",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B019",
+  "enunciado": "Según el artículo 66 de la Ley 9/2017, las personas jurídicas solo podrán ser adjudicatarias de contratos cuyas prestaciones:",
+  "opciones": {
+   "a": "Hayan sido autorizadas expresamente por el órgano de contratación.",
+   "b": "Estén comprendidas dentro de los fines, objeto o ámbito de actividad que, según sus estatutos o reglas fundacionales, les sean propios.",
+   "c": "Tengan un valor estimado inferior a su cifra de negocios anual.",
+   "d": "Estén relacionadas con la actividad que hayan ejercido durante los últimos cinco años."
+  },
+  "correcta": "b",
+  "cita": "art. 66.1 Ley 9/2017",
+  "explicacion": "La capacidad de la persona jurídica se mide por su objeto social o fines estatutarios. Fue pregunta de Sacyl 2022.",
+  "seccion": "6. Elementos del contrato",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B020",
+  "enunciado": "Un contrato de servicios de limpieza tiene una duración de 2 años, con un precio de 50.000 euros anuales sin IVA, y prevé una posible prórroga de 2 años. Su valor estimado es:",
+  "opciones": {
+   "a": "121.000 euros.",
+   "b": "200.000 euros.",
+   "c": "100.000 euros.",
+   "d": "242.000 euros."
+  },
+  "correcta": "b",
+  "cita": "art. 101 Ley 9/2017",
+  "explicacion": "El valor estimado se calcula sin IVA e incluye las prórrogas: 4 años x 50.000 €. 121.000 € sería el presupuesto base de licitación (2 años con IVA).",
+  "seccion": "6. Elementos del contrato",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B021",
+  "enunciado": "Según el artículo 102.2 de la Ley 9/2017, el precio del contrato se expresará con carácter general en euros, pero:",
+  "opciones": {
+   "a": "Deberá pagarse en otra moneda cuando el contratista sea extranjero.",
+   "b": "Nunca podrá pagarse en moneda distinta del euro.",
+   "c": "Podrá pagarse en otra moneda solo en los contratos menores.",
+   "d": "Podrá preverse que el pago se efectúe total o parcialmente en otra moneda, con una estimación en euros del total."
+  },
+  "correcta": "d",
+  "cita": "art. 102.2 Ley 9/2017",
+  "explicacion": "La ley dice «podrá preverse», no «deberá». Pregunta de Sacyl Administrativo 2022.",
+  "seccion": "6. Elementos del contrato",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B022",
+  "enunciado": "Según el artículo 29.4 de la Ley 9/2017, cuando al vencimiento de un contrato no se haya formalizado el nuevo por incidencias imprevisibles, podrá prorrogarse el contrato originario hasta un máximo de:",
+  "opciones": {
+   "a": "Nueve meses, si el nuevo contrato ya estaba adjudicado.",
+   "b": "Nueve meses, si el anuncio del nuevo se publicó con al menos tres meses de antelación.",
+   "c": "Seis meses, si el anuncio del nuevo se publicó con al menos dos meses de antelación.",
+   "d": "Un año, si el anuncio del nuevo se publicó con al menos seis meses de antelación."
+  },
+  "correcta": "b",
+  "cita": "art. 29.4 Ley 9/2017",
+  "explicacion": "La prórroga de continuidad es de hasta nueve meses y exige anuncio publicado con tres meses de antelación al vencimiento.",
+  "seccion": "6. Elementos del contrato",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B023",
+  "enunciado": "Según el artículo 37.1 de la Ley 9/2017, las entidades del sector público podrán contratar verbalmente:",
+  "opciones": {
+   "a": "Solo en los contratos menores de suministro.",
+   "b": "En ningún caso.",
+   "c": "Solo cuando el contrato tenga, conforme a la ley, carácter de emergencia.",
+   "d": "Cuando el valor estimado no supere 5.000 euros."
+  },
+  "correcta": "c",
+  "cita": "art. 37.1 Ley 9/2017",
+  "explicacion": "La única excepción a la prohibición de contratar verbalmente es la emergencia. Salió en Sacyl 2023.",
+  "seccion": "6. Elementos del contrato",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B024",
+  "enunciado": "¿Cuál de las siguientes NO es una forma admitida para constituir la garantía definitiva según el artículo 108 de la Ley 9/2017?",
+  "opciones": {
+   "a": "Pagaré firmado por el propio contratista.",
+   "b": "Seguro de caución con entidad aseguradora autorizada.",
+   "c": "Aval prestado por un banco o entidad autorizada.",
+   "d": "Efectivo o valores de Deuda Pública."
+  },
+  "correcta": "a",
+  "cita": "art. 108.1 Ley 9/2017",
+  "explicacion": "Las formas legales son efectivo o valores, aval y seguro de caución. El pagaré del propio contratista no garantiza nada.",
+  "seccion": "6. Elementos del contrato",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B025",
+  "enunciado": "Según el artículo 63 de la Ley 9/2017, la información sobre los contratos menores se publicará en el perfil de contratante:",
+  "opciones": {
+   "a": "Al menos semestralmente.",
+   "b": "Al menos trimestralmente.",
+   "c": "Una vez al año, con la liquidación del presupuesto.",
+   "d": "Al menos mensualmente."
+  },
+  "correcta": "b",
+  "cita": "art. 63.4 Ley 9/2017",
+  "explicacion": "Los contratos menores se publican al menos cada trimestre, salvo los inferiores a 5.000 € pagados por anticipo de caja fija.",
+  "seccion": "6. Elementos del contrato",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B026",
+  "enunciado": "Según el artículo 39 de la Ley 9/2017, es causa de nulidad de derecho administrativo de un contrato:",
+  "opciones": {
+   "a": "La demora del contratista en el cumplimiento del plazo.",
+   "b": "La falta de constitución de la garantía provisional.",
+   "c": "La carencia o insuficiencia de crédito, salvo en los supuestos de emergencia.",
+   "d": "El retraso de la Administración en el pago del precio."
+  },
+  "correcta": "c",
+  "cita": "art. 39.2.b Ley 9/2017",
+  "explicacion": "La falta o insuficiencia de crédito es causa de nulidad. Las demoras son causas de resolución y la garantía provisional no es exigible con carácter general.",
+  "seccion": "6. Elementos del contrato",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B027",
+  "enunciado": "Según el artículo 117 de la Ley 9/2017, la resolución motivada que aprueba el expediente de contratación y dispone la apertura del procedimiento de adjudicación:",
+  "opciones": {
+   "a": "Sustituye al pliego de cláusulas administrativas particulares.",
+   "b": "Se dicta una vez formalizado el contrato.",
+   "c": "Debe ser ratificada por el Pleno o el Consejo de Gobierno.",
+   "d": "Comprende también la aprobación del gasto."
+  },
+  "correcta": "d",
+  "cita": "art. 117.1 Ley 9/2017",
+  "explicacion": "La aprobación del expediente implica la del gasto, salvo los casos de tramitación anticipada.",
+  "seccion": "7. La preparación del contrato: el expediente",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B028",
+  "enunciado": "En las entidades locales, los pliegos de cláusulas administrativas generales son aprobados por:",
+  "opciones": {
+   "a": "El Alcalde.",
+   "b": "El Pleno.",
+   "c": "El Secretario de la Corporación.",
+   "d": "La Junta de Gobierno Local en todo caso."
+  },
+  "correcta": "b",
+  "cita": "art. 121 y DA 2.ª.2 Ley 9/2017",
+  "explicacion": "En la esfera local los pliegos generales los aprueba el Pleno, también en los municipios de gran población.",
+  "seccion": "7. La preparación del contrato: el expediente",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B029",
+  "enunciado": "En la tramitación urgente del expediente, los plazos de licitación, adjudicación y formalización:",
+  "opciones": {
+   "a": "Se mantienen, pero se acortan los de los informes.",
+   "b": "Se reducen a la mitad, con algunas excepciones.",
+   "c": "Se reducen a diez días en todo caso.",
+   "d": "Se reducen a la tercera parte."
+  },
+  "correcta": "b",
+  "cita": "art. 119.2.b Ley 9/2017",
+  "explicacion": "La urgencia reduce los plazos a la mitad, salvo excepciones como los quince días hábiles de espera cuando cabe recurso especial.",
+  "seccion": "7. La preparación del contrato: el expediente",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B030",
+  "enunciado": "Es contrato menor un contrato de obras cuyo valor estimado sea:",
+  "opciones": {
+   "a": "Inferior a 15.000 euros.",
+   "b": "Igual o inferior a 40.000 euros.",
+   "c": "Inferior a 50.000 euros.",
+   "d": "Inferior a 40.000 euros."
+  },
+  "correcta": "d",
+  "cita": "art. 118.1 Ley 9/2017",
+  "explicacion": "En obras, menor es «inferior a 40.000 €» de valor estimado; 15.000 € es el límite de suministros y servicios. Pregunta repetida en Sacyl.",
+  "seccion": "7. La preparación del contrato: el expediente",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 19,
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B031",
+  "enunciado": "En el procedimiento abierto de un contrato no sujeto a regulación armonizada, el plazo de presentación de proposiciones no será inferior a:",
+  "opciones": {
+   "a": "Quince días desde la publicación del anuncio en el perfil de contratante; veintiséis en obras y concesiones.",
+   "b": "Treinta y cinco días desde la publicación en el perfil de contratante.",
+   "c": "Diez días hábiles en todos los contratos.",
+   "d": "Quince días en obras y veintiséis en suministros y servicios."
+  },
+  "correcta": "a",
+  "cita": "art. 156.6 Ley 9/2017",
+  "explicacion": "No SARA: 15 días con carácter general y 26 en obras y concesiones. Los 35 días son propios de los contratos SARA.",
+  "seccion": "8. Procedimientos de adjudicación",
+  "probable": false,
+  "temas": {
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B032",
+  "enunciado": "Según el artículo 157.6 de la Ley 9/2017, la propuesta de adjudicación de la mesa de contratación:",
+  "opciones": {
+   "a": "Vincula al órgano de contratación salvo informe jurídico en contra.",
+   "b": "Crea a favor del licitador propuesto un derecho a ser indemnizado si no se adjudica.",
+   "c": "No crea derecho alguno en favor del licitador propuesto frente a la Administración.",
+   "d": "Equivale a la adjudicación provisional del contrato."
+  },
+  "correcta": "c",
+  "cita": "art. 157.6 Ley 9/2017",
+  "explicacion": "La propuesta no crea derechos; el órgano de contratación puede apartarse motivadamente.",
+  "seccion": "8. Procedimientos de adjudicación",
+  "probable": false,
+  "temas": {
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B033",
+  "enunciado": "El plazo para interponer el recurso especial en materia de contratación es, con carácter general, de:",
+  "opciones": {
+   "a": "Veinte días naturales.",
+   "b": "Un mes.",
+   "c": "Diez días hábiles.",
+   "d": "Quince días hábiles."
+  },
+  "correcta": "d",
+  "cita": "art. 50.1 Ley 9/2017",
+  "explicacion": "El recurso especial se interpone en 15 días hábiles y es potestativo.",
+  "seccion": "8. Procedimientos de adjudicación",
+  "probable": false,
+  "temas": {
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B034",
+  "enunciado": "Según el artículo 192 de la Ley 9/2017, las penalidades por cumplimiento defectuoso no podrán ser, cada una de ellas, superiores al:",
+  "opciones": {
+   "a": "10 % del precio del contrato, IVA excluido, ni su total superar el 50 %.",
+   "b": "10 % del precio del contrato, ni su total superar el 30 %.",
+   "c": "5 % del precio del contrato, ni su total superar el 20 %.",
+   "d": "20 % del precio del contrato, ni su total superar el 50 %."
+  },
+  "correcta": "a",
+  "cita": "art. 192.1 Ley 9/2017",
+  "explicacion": "Límites: 10 % cada penalidad y 50 % en total, sobre el precio sin IVA.",
+  "seccion": "9. Efectos, cumplimiento y extinción de los contratos administrativos",
+  "probable": false,
+  "temas": {
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B035",
+  "enunciado": "Es causa de resolución del contrato, en todo caso, el retraso injustificado sobre el plan de trabajos establecido en el pliego superior a:",
+  "opciones": {
+   "a": "Un tercio del plazo de duración inicial del contrato.",
+   "b": "Seis meses, cualquiera que sea la duración del contrato.",
+   "c": "Un cuarto del plazo de duración inicial del contrato.",
+   "d": "La mitad del plazo de duración inicial del contrato."
+  },
+  "correcta": "a",
+  "cita": "art. 211.1.d Ley 9/2017",
+  "explicacion": "El retraso de más de un tercio del plazo inicial es siempre causa de resolución.",
+  "seccion": "9. Efectos, cumplimiento y extinción de los contratos administrativos",
+  "probable": false,
+  "temas": {
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B036",
+  "enunciado": "Según el artículo 210 de la Ley 9/2017, la constatación del cumplimiento del contrato exige un acto formal y positivo de recepción o conformidad dentro del plazo de:",
+  "opciones": {
+   "a": "Quince días siguientes a la entrega.",
+   "b": "Dos meses siguientes a la entrega.",
+   "c": "Un mes siguiente a la entrega o realización del objeto del contrato.",
+   "d": "Tres meses siguientes a la finalización del plazo de garantía."
+  },
+  "correcta": "c",
+  "cita": "art. 210.2 Ley 9/2017",
+  "explicacion": "La recepción se hace en el mes siguiente a la entrega, salvo otro plazo en el pliego; después corre el plazo de garantía.",
+  "seccion": "9. Efectos, cumplimiento y extinción de los contratos administrativos",
+  "probable": false,
+  "temas": {
+   "sacyl-adm": 21,
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B037",
+  "enunciado": "En las entidades locales, según la disposición adicional tercera de la Ley 9/2017, en la adquisición de bienes inmuebles el pago del precio:",
+  "opciones": {
+   "a": "Podrá aplazarse hasta dos años.",
+   "b": "Podrá aplazarse hasta cuatro años.",
+   "c": "Podrá aplazarse hasta diez años con autorización del Pleno.",
+   "d": "No podrá aplazarse en ningún caso."
+  },
+  "correcta": "b",
+  "cita": "DA 3.ª Ley 9/2017",
+  "explicacion": "La DA 3.ª permite aplazar el pago de inmuebles hasta cuatro años, excepción a la prohibición general del pago aplazado.",
+  "seccion": "11. La contratación en la esfera local (DA 2.ª y 3.ª LCSP)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B038",
+  "enunciado": "En la Mesa de contratación de una entidad local, el número total de vocales:",
+  "opciones": {
+   "a": "No podrá superar el número de concejales.",
+   "b": "Será siempre de dos: el Secretario y el Interventor.",
+   "c": "No podrá ser inferior a cinco.",
+   "d": "No podrá ser inferior a tres."
+  },
+  "correcta": "d",
+  "cita": "DA 2.ª.7 Ley 9/2017",
+  "explicacion": "Además del Secretario y el Interventor puede haber otros vocales, sin que el total sea inferior a tres.",
+  "seccion": "11. La contratación en la esfera local (DA 2.ª y 3.ª LCSP)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "CONTR-B039",
+  "enunciado": "Según la disposición adicional segunda de la Ley 9/2017, en las entidades locales el comité de expertos que valore los criterios sujetos a juicio de valor deberá contar en todo caso con:",
+  "opciones": {
+   "a": "Un técnico jurista especializado en contratación pública.",
+   "b": "Un concejal de cada grupo político.",
+   "c": "El Interventor de la entidad.",
+   "d": "El funcionario que redactó el pliego de prescripciones técnicas."
+  },
+  "correcta": "a",
+  "cita": "DA 2.ª.8 Ley 9/2017",
+  "explicacion": "El comité incluye siempre un técnico jurista especializado; quien redactó la documentación técnica no puede formar parte de él.",
+  "seccion": "11. La contratación en la esfera local (DA 2.ª y 3.ª LCSP)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 18
+  },
+  "origen": "nueva"
  }
 ]

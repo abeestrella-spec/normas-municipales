@@ -12,5 +12,6 @@
   - Física: mochila de 12 kilos
   - Médico y curso
 - Pesos
-  - Temas 18 y 30: seis
+  - Tema 18: catorce
+  - Temas 21 y 27: trece
   - Sin méritos

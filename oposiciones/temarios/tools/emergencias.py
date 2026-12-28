@@ -44,7 +44,7 @@ TITULOS = {
                    'Embarazo, parto y urgencias ginecológicas|El paciente psiquiátrico|Víctimas de agresiones y personas vulnerables').split('|'),
 }
 GUIA = {'summa-tes': 'No figura en el programa. Sale de las bases: Resolución de 17 de julio de 2025 (BOCM de 31 de julio), 139 plazas, y del análisis de los exámenes de 2024.',
-        'samur-tats': 'No figura en el programa. Sale de las bases: Decreto de 23 de marzo de 2026 (BOAM 10.093), 233 plazas, y del análisis del examen de 6 de marzo de 2024.'}
+        'samur-tats': 'No figura en el programa. Sale de las bases: Decreto de 23 de marzo de 2026 (BOAM 10.093), 233 plazas, y del análisis de tres exámenes: 2016, 2024 y promoción interna de 2024.'}
 MODULOS = {'summa-tes': {t: [f'SUM{t:02d}'] for t in range(31)}}
 MODULOS['summa-tes'][2].append('ESTAT')
 MODULOS['samur-tats'] = {t: [f'SAM{t:02d}'] for t in range(41)}
@@ -153,7 +153,7 @@ def hacer_mapa():
 
 
 def leer():
-    banco = [q for q in cargar(f'{R}/datos/banco/preguntas_caidas_emergencias.json', []) if q['correcta'] != 'anulada']
+    banco = [q for q in cargar(f'{R}/datos/banco/preguntas_caidas_emergencias.json', []) if q['correcta'] != 'anulada' and not q.get('fuera')]
     return cargar(f'{R}/temarios/mapa_emergencias.json', {})['convocatorias'], banco
 
 
@@ -192,7 +192,8 @@ def app(salida):
     guardar(f'{salida}/emergencias.json', {
         'preguntas': [{'i': q['id'], 'e': q['examen'], 'n': q['n'], 'p': q['oposicion'], 'q': q['enunciado'],
                        'o': [q['opciones'][k] for k in LETRAS[q['oposicion']]], 'c': LETRAS[q['oposicion']].index(q['correcta']),
-                       't': {q['oposicion']: q['tema']}, 'k': {q['oposicion']: 1}, 'f': 0} for q in banco if q['oposicion'] in mapa],
+                       't': {q['oposicion']: q['tema']}, 'k': {q['oposicion']: 1}, 'f': 0,
+                       **({'nt': ' '.join(filter(None, [q.get('duda'), q.get('nota')]))} if q.get('duda') or q.get('nota') else {})} for q in banco if q['oposicion'] in mapa],
         'examenes': {q['examen']: q['examen'] + (' · sin plantilla oficial, respuesta propuesta' if q.get('propuesta') else '') for q in banco}, 'programas': programas, 'pesos': pesos})
     guardar(f'{salida}/bloques-eme.json', bloques)
 
@@ -210,10 +211,13 @@ def pdf(salida, solo):
             caidas = [q for q in banco if q['oposicion'] == conv and q['tema'] == t]
             tabla = ''.join(f'<tr><td>{E(c["pregunta"])}</td><td>{E(c["respuesta"])}<br><span class="src">{E(c["cita"])}</span></td></tr>' for c in d['cards'])
             sol = ''.join(f'<li><b>{q["correcta"]}</b>. {E(q["explicacion"])} <span class="src">{E(q["cita"])}</span></li>' for q in d['nuevas'])
-            clave = ' · '.join(f'{i}-{q["correcta"]}' for i, q in enumerate(caidas, 1))
-            propuestas = any(q.get('propuesta') for q in caidas)
-            titulo = 'Respuestas propuestas: no hay plantilla oficial localizada' if propuestas else 'Soluciones de las plantillas'
+            propuestas = sum(1 for q in caidas if q.get('propuesta'))
+            mezcla = 0 < propuestas < len(caidas)
+            clave = ' · '.join(f'{i}-{q["correcta"]}' + ('*' if mezcla and q.get('propuesta') else '') for i, q in enumerate(caidas, 1))
+            titulo = ('Soluciones: con asterisco, respuesta propuesta sin plantilla oficial localizada' if mezcla else
+                      'Respuestas propuestas: no hay plantilla oficial localizada' if propuestas else 'Soluciones de las plantillas')
             dudas = ''.join(f'<p class="small">Pregunta {i}, con duda: {E(q["duda"])}</p>' for i, q in enumerate(caidas, 1) if q.get('duda'))
+            dudas += ''.join(f'<p class="small">Pregunta {i}, ojo: {E(q["nota"])}</p>' for i, q in enumerate(caidas, 1) if q.get('nota'))
             hc = f'<div class="sec"><h2>Preguntas que ya han caído en examen</h2>{preguntas(caidas, True)}<h3>{titulo}</h3><p>{clave}</p>{dudas}</div>' if caidas else ''
             doc = f'''<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>Tema {t}</title><style>{css}</style><body>
 <div class="cover"><div class="k">{NOMBRES[conv]}</div><h1>Tema {t}. {E(x["titulo"])}</h1>

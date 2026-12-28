@@ -58,27 +58,33 @@ Los requisitos se cumplen el **último día del plazo** y se mantienen hasta el 
 
 ## 5. Qué temas pesan más
 
-El examen del **6 de marzo de 2024** tuvo **95 preguntas**. La web municipal publica otros dos cuestionarios, el de **124 plazas** y el de **promoción interna** de 40 plazas, que aún no están incorporados. Se han repartido por los temas de **2026**:
+Se han repartido por los temas de **2026** las preguntas de **tres exámenes**:
+
+| Examen | Preguntas útiles | Respuestas |
+|---|---|---|
+| **124 plazas**, cuadernillo de 2016 | **88** | Oficiales |
+| **6 de marzo de 2024** | **95** | Propuestas |
+| **Promoción interna** de 2024 | **50** | Propuestas |
+
+Del cuadernillo de 2016 no cuentan dos: la **59**, anulada, y la **3**, sobre la Unión Europea, que ya no está en el programa.
 
 | Tema | Preguntas |
 |---|---|
-| **18.** Trabajo con otros servicios | **6** |
-| **30.** Sistema nervioso e ictus | **6** |
-| **21.** Riesgo químico y biológico | **5** |
-| **25.** Reanimación del adulto | **5** |
-| **26.** Reanimación pediátrica | **5** |
-| **27.** Apoyo a la unidad avanzada | **5** |
-| **31.** Intoxicados | **5** |
-| **32.** Traumatizado | **5** |
-| **15, 34 y 37** | **4** cada uno |
-| **38.** Embarazo y parto | **3** |
+| **18.** Trabajo con otros servicios | **14** |
+| **21.** Riesgo químico y biológico | **13** |
+| **27.** Apoyo a la unidad avanzada | **13** |
+| **31.** Intoxicados | **11** |
+| **37.** Quemados, calor y frío | **10** |
+| **15, 24 y 25** | **9** cada uno |
+| **26, 30, 32 y 34** | **8** cada uno |
+| **14, 29 y 33** | **7** cada uno |
 
-**Los ocho primeros suman 42 preguntas de 95, el 44 %.**
+**Los ocho primeros suman 88 preguntas de 233, el 38 %.**
 
-- Los temas **3, 11, 13 y 22** no tuvieron ninguna.
-- Es **un solo** examen. Sirve de pista, no de garantía.
+- El tema **22** no tuvo ninguna. El **3**, solo una.
+- Lo que se repite en los tres exámenes es buena pista, no garantía.
 
-> **Sobre las respuestas.** No se ha encontrado la plantilla oficial de ese examen. Las respuestas que ves están **propuestas** a partir de los procedimientos y las normas. Siete llevan aviso de **duda**.
+> **Sobre las respuestas.** El cuadernillo de 2016 trae la **clave oficial** marcada. De los dos de 2024 no se ha encontrado plantilla: sus respuestas están **propuestas** a partir de los procedimientos y las normas. Las dudosas llevan **aviso**. También lo llevan las de 2016 que han quedado antiguas.
 
 ## 6. La prueba física
 

@@ -392,10 +392,14 @@ async function loadTem(){
  renderTema();
 }
 $('tList').onclick=e=>{const b=e.target.closest('button[data-t]');if(!b)return;cur=b.dataset.t;sub='leer';try{localStorage.setItem('opo-tema-'+conv.id,cur)}catch(e){}stopAudio();for(const x of $('tList').children)x.setAttribute('aria-current',x===b);renderTema();$('tView').scrollIntoView({block:'start'})};
+function pracOf(x){
+ const of=poolOf(conv).filter(q=>temaOf(q,conv)==+cur&&q.e!=='nueva'),ya=new Set(of.map(q=>norm(q.q+q.o.join(''))));
+ return of.map(q=>({q:q.q,o:q.o,c:q.c,of:'de examen oficial · '+(M.examenes[q.e]||q.e)+(q.n?', pregunta '+q.n:''),ex:q.nt?'Aviso: '+q.nt:'Pregunta que ya ha salido en examen.'})).concat(x.pre.filter(q=>!ya.has(norm(q.q+q.o.join('')))));
+}
 function renderTema(){
  const x=TEM[conv.id][cur];if(!x)return;
  segOpen();
- const tabs=[['leer','Leer'],['oir','Escuchar ('+(x.audio.length+(x.nlm?1:0))+')'],['tarj','Tarjetas ('+x.cards.length+')'],['mapa','Mapa mental'],['prac','Practicar ('+x.pre.length+')']];
+ const tabs=[['leer','Leer'],['oir','Escuchar ('+(x.audio.length+(x.nlm?1:0))+')'],['tarj','Tarjetas ('+x.cards.length+')'],['mapa','Mapa mental'],['prac','Practicar ('+pracOf(x).length+')']];
  $('tView').innerHTML=`<div class="meta"><span>${esc(conv.title)}</span></div><h2 style="font-size:clamp(24px,3vw,32px);margin-top:6px">Tema ${esc(tn(cur))}${x.tit?'. '+esc(x.tit):''}</h2><p class="note" style="margin-top:8px">${esc(x.epi)}</p><div class="subt" id="subt">${tabs.map(([k,l])=>`<button data-s="${k}" aria-pressed="${sub===k}">${l}</button>`).join('')}</div><div id="sBody"></div>`;
  $('subt').onclick=e=>{const b=e.target.closest('button[data-s]');if(!b)return;sub=b.dataset.s;stopAudio();for(const y of $('subt').children)y.setAttribute('aria-pressed',y===b);renderSub()};
  renderSub();
@@ -428,10 +432,10 @@ function renderSub(){
  }
  else if(sub==='mapa'){B.innerHTML='<div class="tree">'+x.mapa.map(mapTree).join('')+'</div><p class="note">Toca cada rama para plegarla o desplegarla.</p>'}
  else if(sub==='prac'){
-  if(!x.pre.length){B.innerHTML='<p class="note">Sin preguntas de práctica para este tema.</p>';return}
-  const qs=shuffle(x.pre.slice());let i=0,ok=0,done=0;
+  const PX=pracOf(x);if(!PX.length){B.innerHTML='<p class="note">Sin preguntas de práctica para este tema.</p>';return}
+  const qs=shuffle(PX);let i=0,ok=0,done=0;
   const draw=()=>{if(i>=qs.length){B.innerHTML=`<h3>Has hecho ${done} preguntas: ${ok} bien.</h3><div class="row"><button class="pri" id="pAg">Otra vez</button></div>`;$('pAg').onclick=renderSub;return}
-   const q=qs[i];B.innerHTML=`<p class="note">Pregunta ${i+1} de ${qs.length} · de práctica (no oficial)${q.p?' · probable en examen':''}</p><p class="q">${esc(q.q)}</p><div class="opts" id="pO">${q.o.map((o,k)=>`<button data-k="${k}"><b>${'abcd'[k]}</b><span>${esc(o)}</span></button>`).join('')}</div><div id="pE" class="expl hide"></div><div class="row"><span class="grow"></span><button class="pri hide" id="pN">Siguiente</button></div>`;
+   const q=qs[i];B.innerHTML=`<p class="note">Pregunta ${i+1} de ${qs.length} · ${q.of?esc(q.of):'de práctica (no oficial)'}${q.p?' · probable en examen':''}</p><p class="q">${esc(q.q)}</p><div class="opts" id="pO">${q.o.map((o,k)=>`<button data-k="${k}"><b>${'abcd'[k]}</b><span>${esc(o)}</span></button>`).join('')}</div><div id="pE" class="expl hide"></div><div class="row"><span class="grow"></span><button class="pri hide" id="pN">Siguiente</button></div>`;
    $('pO').onclick=ev=>{const b=ev.target.closest('button[data-k]');if(!b||$('pO').dataset.d)return;$('pO').dataset.d=1;const a=+b.dataset.k;done++;if(a===q.c)ok++;segAdd(conv.id,cur,{p:1,k:a===q.c?1:0});[...$('pO').children].forEach(y=>{const k=+y.dataset.k;if(k===q.c)y.classList.add('ok');else if(k===a)y.classList.add('ko')});$('pE').textContent=(q.cita?q.cita+'. ':'')+q.ex;$('pE').classList.remove('hide');$('pN').classList.remove('hide')};
    $('pN').onclick=()=>{i++;draw()}};
   draw();
@@ -579,6 +583,13 @@ function segDetail(S){
  return h;
 }
 let segPick=null;
+function segTxt(S){ // resumen en texto para enviarlo por correo o mensaje
+ const L=['Mi trabajo en el Centro de oposiciones, a '+new Date().toLocaleDateString('es-ES')];
+ for(const c of Object.keys(S.m||{})){const t=segTot(S,c);L.push('',cName(c)+': '+t.a+' accesos, '+fmtS(t.s)+', '+t.p+' preguntas'+(t.p?' ('+pc(t.k,t.p)+' de acierto)':''));
+  for(const k of Object.keys(S.m[c]).sort((a,b)=>a-b)){const v=S.m[c][k];L.push('- Tema '+k+': '+nm(v.a)+' accesos, '+fmtS(nm(v.s))+(nm(v.p)?', '+nm(v.p)+' preguntas, '+pc(nm(v.k),nm(v.p))+' de acierto':''))}}
+ if((S.t||[]).length)L.push('','Tests completos: '+S.t.length);
+ return L.join('\n');
+}
 async function renderSeg(){
  const mio=segSum(SB||{},SP),ed=SU?await SU.canEdit():false;
  if(ed&&segRows===null&&db){segRows=[];try{const s=await db.collection('seguimiento').get();segRows=s.docs.map(d=>({id:d.id,...d.data()}))}catch(e){segErr=String(e&&(e.code||e.message)||'error')}}
@@ -593,8 +604,10 @@ async function renderSeg(){
   const r=segPick&&segRows.find(x=>x.id===segPick);if(r)h+=`<div class="panel" style="margin-bottom:24px"><h3 style="font-size:20px">${esc(who(r))}</h3>${segDetail(r)}</div>`;
  }
  h+=`<h3 style="font-size:20px;margin-top:10px">Mi actividad${me&&(me.name||me.email)?': '+esc([me.name,me.email].filter(Boolean).join(' · ')):''}</h3>`;
- h+=SP.u&&(!db||!uid||segErr)?'<p class="note">En este acceso no se puede guardar en el registro común. Lo tuyo queda anotado en este dispositivo y se enviará cuando se pueda.</p>':'';
- $('gView').innerHTML=h+segDetail(mio);
+ h+=SP.u&&(!db||!uid||segErr)?'<p class="note">En este acceso no se puede guardar en el registro común. Lo tuyo queda anotado en este dispositivo. Para que lo vea quien coordina, copia el resumen de abajo y envíaselo.</p>':'';
+ const tx=!ed&&(SP.u||SB)?segTxt(mio):'';
+ $('gView').innerHTML=h+segDetail(mio)+(tx?`<div class="panel" style="margin-top:24px"><h3 style="font-size:20px">Enviar mi resumen</h3><textarea id="sgT" readonly rows="8" style="width:100%;font:inherit" aria-label="Resumen de mi trabajo">${esc(tx)}</textarea><div class="row"><button class="pri" id="sgC">Copiar resumen</button></div></div>`:'');
+ if($('sgC'))$('sgC').onclick=()=>{const T=$('sgT');T.focus();T.select();const ok=()=>{$('sgC').textContent='Copiado'};let d=false;try{d=document.execCommand('copy')}catch(e){}if(d)ok();else if(navigator.clipboard)navigator.clipboard.writeText(T.value).then(ok,()=>{$('sgC').textContent='Copia el texto seleccionado'})};
  if($('sgR'))$('sgR').onclick=()=>{segRows=null;renderSeg()};
  $('gView').onclick=e=>{const b=e.target.closest('button[data-u]');if(b){segPick=segPick===b.dataset.u?null:b.dataset.u;renderSeg()}};
 }

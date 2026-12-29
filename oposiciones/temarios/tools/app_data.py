@@ -10,7 +10,7 @@ for d in sorted(glob.glob(M+'*/')):
     for line in open(d+'texto.md'):
         if line.startswith('## '): cur=line[3:].strip(); secs[cur]=''
         if cur: secs[cur]+=line
-    MOD[k]=dict(secs=secs,temas=j('temas.json') or {},tarj=j('tarjetas.json') or [],pre=j('preguntas.json') or [],mapa=open(d+'mapa.md').read() if os.path.exists(d+'mapa.md') else '',audio=j('audio.json') or {},prac=open(d+'practicos.md').read() if os.path.exists(d+'practicos.md') else '',txt=open(d+'texto.md').read())
+    MOD[k]=dict(secs=secs,temas=j('temas.json') or {},tarj=j('tarjetas.json') or [],pre=j('preguntas.json') or [],mapa=open(d+'mapa.md').read() if os.path.exists(d+'mapa.md') else '',audio=j('audio.json') or {},cortas=j('cortas.json') or [],prac=open(d+'practicos.md').read() if os.path.exists(d+'practicos.md') else '',txt=open(d+'texto.md').read())
 NL=json.load(open(R+'temarios/audio_nlm.json')) if os.path.exists(R+'temarios/audio_nlm.json') else {}
 OFI=[q for f in ('preguntas_oficiales.json','preguntas_pl.json') for q in json.load(open(R+'datos/banco/'+f))]
 SRC={'pl-cyl':'pl-ayto','sec-dibujo-ast':'sec-dibujo'}
@@ -18,7 +18,7 @@ AST_NOTA='> **Asturias.** El tema es el mismo que en Castilla y León. Donde el 
 for conv,lst in mapa['convocatorias'].items():
     out={}
     for x in lst:
-        t=x['tema']; body='';cards=[];mm=[];aud=[];pre=[];mods=[]
+        t=x['tema']; body='';cards=[];mm=[];aud=[];pre=[];mods=[];cor=[]
         for mo in x['modulos']:
             sp=MOD.get(mo,{}).get('temas',{}).get(SRC.get(conv,conv),{}).get(str(t))
             if not sp: continue
@@ -32,7 +32,11 @@ for conv,lst in mapa['convocatorias'].items():
             for q in MOD[mo]['pre']:
                 tv=(q.get('temas') or {}).get(SRC.get(conv,conv))
                 if tv==t or str(tv)==str(t) or (isinstance(tv,list) and t in tv):
-                    o=q['opciones']; pre.append({'q':q['enunciado'],'o':[o.get(k,'') for k in 'abcd'],'c':'abcd'.index(q['correcta']),'cita':q.get('cita',''),'ex':q.get('explicacion',''),'p':bool(q.get('probable')),'of':0})
+                    o=q['opciones']; pre.append({'q':q['enunciado'],'o':[o.get(k,'') for k in 'abcd'],'c':'abcd'.index(q['correcta']),'cita':q.get('cita',''),'ex':q.get('explicacion',''),'p':bool(q.get('probable')),'of':0,**({'url':q['url']} if q.get('url','').startswith('https://') else {})})
+        for mo in mods:
+            for q in MOD[mo]['cortas']:
+                tv=(q.get('temas') or {}).get(SRC.get(conv,conv))
+                if tv==t or str(tv)==str(t) or (isinstance(tv,list) and t in tv): cor.append([q['pregunta'],q['respuesta'],q.get('claves',[])])
         for q in OFI:
             tv=(q.get('tema') or {}).get(conv)
             if (tv==t or str(tv)==str(t)) and q.get('correcta') in ('a','b','c','d'):
@@ -42,7 +46,7 @@ for conv,lst in mapa['convocatorias'].items():
                 ks=[int(k) for k in MOD[mo]['temas'].get(SRC.get(conv,conv),{}) if k.isdigit() and int(k)<=len(lst)]
                 if MOD[mo]['prac'] and ks and t==max(ks): body+='\n## Supuestos prácticos del bloque\n\n'+re.sub(r'^# .*\n','',MOD[mo]['prac']).replace('\n## ','\n### ')
         if conv=='sec-dibujo-ast' and body: body=AST_NOTA+body
-        out[t]={'epi':x['epigrafe'],'mods':mods,'html':md2html(body),'cards':cards,'mapa':mm,'audio':aud,'pre':pre,'nlm':NL.get(SRC.get(conv,conv),{}).get(str(t))}
+        out[t]={'epi':x['epigrafe'],'mods':mods,'html':md2html(body),'cards':cards,'mapa':mm,'audio':aud,'pre':pre,'cortas':cor,'nlm':NL.get(SRC.get(conv,conv),{}).get(str(t))}
     GU={'pl-cyl':('GUIAPLCYL','Guía del proceso unificado de Castilla y León: quién convoca, fases, pruebas físicas, psicotécnico y elección de plaza'),'pl-ayto':('GUIAPL','Guía de la oposición: requisitos, pruebas físicas y marcas, fases, calendario y plan de entrenamiento'),'sec-dibujo-ast':('GUIADIBAST','Guía de Dibujo en Asturias: plazas, pruebas y puntuación, programación de 30 páginas, currículo asturiano y baremo, comparados con Castilla y León'),'sec-dibujo':('GUIADIB','Guía de la oposición: pruebas y criterios, cómo escribir el tema, parte práctica, programación y unidad didáctica')}
     if conv in GU and GU[conv][0] in MOD:
         G=MOD[GU[conv][0]]; X=MOD.get('PSICOPL') if conv in ('pl-ayto','pl-cyl') else (MOD.get('DIBPRAC') if conv in ('sec-dibujo','sec-dibujo-ast') else None)

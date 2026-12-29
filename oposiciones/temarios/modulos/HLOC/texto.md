@@ -114,7 +114,7 @@ La ubicación concreta de algunos conceptos sigue el anexo IV de la Orden: multa
 
 ## 4. Las ordenanzas fiscales
 
-**Qué son.** Las normas del ayuntamiento que regulan cada tributo. Las aprueba el **Pleno** (art. 22.2.e LBRL).
+**Qué son.** Las normas del ayuntamiento que regulan cada tributo. Las aprueba el **Pleno** (art. 22.2.d LBRL, que atribuye al Pleno las ordenanzas; el 22.2.e le da la determinación de los recursos propios de carácter tributario).
 
 **Cuándo son obligatorias (art. 15).**
 - Para **todos los tributos propios**, salvo los impuestos obligatorios del art. 59.1, las entidades locales deben acordar su **imposición y supresión** y aprobar la **ordenanza fiscal** correspondiente (art. 15.1). Ejemplo: para cobrar la tasa de basuras o el ICIO, hace falta acuerdo de imposición y ordenanza.

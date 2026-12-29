@@ -1,0 +1,1534 @@
+[
+ {
+  "id": "DAXOCO-C001",
+  "pregunta": "Define la axonometría ortogonal y sitúala entre los sistemas de representación.",
+  "respuesta": "La axonometría ortogonal es una proyección cilíndrica ortogonal del objeto, referido a un triedro trirrectángulo, sobre un único plano del cuadro oblicuo a los tres ejes. Por ser cilíndrica conserva el paralelismo y la razón simple, aunque no las longitudes ni los ángulos. Se diferencia del diédrico, que usa varios planos de proyección; de la axonometría oblicua (caballera y militar), en la que los rayos no son perpendiculares al cuadro; y de la perspectiva cónica, que es una proyección central y no permite medir directamente. La axonometría es a la vez un sistema de medida y un sistema perspectivo, como recoge el criterio 3.1 de DTAAPD I: da una imagen intuitiva y permite medir aplicando coeficientes de reducción. La norma de referencia es ISO 5456-3.",
+  "claves": [
+   "Proyección cilíndrica ortogonal sobre un plano oblicuo a los ejes",
+   "Conserva paralelismo y razón simple, no longitudes",
+   "Diferencias con diédrico, oblicua y cónica",
+   "Sistema de medida y perspectivo (DTAAPD I, 3.1)",
+   "Norma ISO 5456-3"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C002",
+  "pregunta": "Enumera y justifica las propiedades del triángulo de trazas en la axonometría ortogonal.",
+  "respuesta": "El triángulo de trazas XYZ se forma al cortar el plano del cuadro a los tres ejes. Sus propiedades son cuatro. Primera: es siempre acutángulo, porque los tres ejes son perpendiculares entre sí. Segunda: las proyecciones de los ejes son sus alturas y la proyección del origen, O', es su ortocentro. Se justifica con el teorema de las tres perpendiculares: el eje OZ es perpendicular al plano XOY, que contiene el lado XY, y al proyectar ortogonalmente su proyección resulta perpendicular a XY. Tercera: por ello los ángulos entre las proyecciones de los ejes son obtusos y suman 360°. Cuarta: cada lado es la traza del cuadro con un plano coordenado. La trampa habitual es confundir alturas con medianas o bisectrices; solo coinciden en la isométrica, donde el triángulo es equilátero.",
+  "claves": [
+   "Siempre acutángulo",
+   "Ejes = alturas; O' = ortocentro",
+   "Teorema de las tres perpendiculares",
+   "Ángulos entre ejes obtusos que suman 360°",
+   "Solo en la isométrica coinciden alturas, medianas y bisectrices"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C003",
+  "pregunta": "Explica cómo se sitúan los ejes axonométricos a partir del triángulo de trazas y cómo se hace la construcción inversa.",
+  "respuesta": "Para situar los ejes se dibuja un triángulo de trazas XYZ acutángulo y se trazan dos de sus alturas; su intersección es O', el ortocentro. Las semirrectas O'X, O'Y y O'Z son los ejes axonométricos. La construcción inversa parte de los tres ejes dibujados desde O' formando ángulos obtusos. Se elige un punto Z en el eje O'Z y por él se traza la perpendicular a O'Z, que corta a las prolongaciones de O'X y O'Y en X e Y. Con ello queda el triángulo XYZ. Como comprobación, el lado YZ debe ser perpendicular a O'X y el lado XZ perpendicular a O'Y. Esta doble construcción es la base para obtener después los coeficientes de reducción por abatimiento de las caras del triedro.",
+  "claves": [
+   "Dos alturas se cortan en O' (ortocentro)",
+   "Construcción inversa: perpendicular a O'Z por un punto Z",
+   "Comprobación de perpendicularidad de los lados",
+   "Base para obtener coeficientes por abatimiento"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C004",
+  "pregunta": "Define coeficiente de reducción y deduce la relación fundamental de la axonometría ortogonal.",
+  "respuesta": "El coeficiente de reducción de un eje es la razón entre la longitud proyectada de un segmento paralelo a ese eje y su longitud real. Si el eje forma con el plano del cuadro un ángulo α, un segmento L se proyecta como L·cos α, de modo que c = cos α. Para deducir la relación fundamental se toman n₁, n₂ y n₃, cosenos directores de la normal al cuadro respecto a los ejes, que cumplen n₁² + n₂² + n₃² = 1. Cada coeficiente es el seno del ángulo del eje con esa normal, luego cᵢ² = 1 − nᵢ². Sumando las tres expresiones resulta cₓ² + c_y² + c_z² = 3 − 1 = 2. Esta igualdad sirve para calcular los coeficientes de cada tipo y para comprobar cualquier ejercicio: si los cuadrados no suman 2, hay un error.",
+  "claves": [
+   "c = cos del ángulo del eje con el cuadro",
+   "Cosenos directores de la normal: suma de cuadrados 1",
+   "cᵢ² = 1 − nᵢ²",
+   "cₓ² + c_y² + c_z² = 2",
+   "Uso como comprobación"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C005",
+  "pregunta": "Explica paso a paso cómo se obtienen gráficamente las escalas axonométricas por abatimiento de las caras del triedro.",
+  "respuesta": "Partimos del triángulo de trazas y de los ejes. Para la escala de los ejes X e Y se toma el lado XY como charnela. Se abate sobre el cuadro el triángulo rectángulo OXY: el vértice abatido O₀ está en la semicircunferencia de diámetro XY, porque el ángulo en O es recto, y sobre la prolongación de la altura O'Z, porque el abatimiento se hace perpendicular a la charnela. Los segmentos O₀X y O₀Y son los ejes en verdadera magnitud; sobre ellos se llevan las medidas reales. Esas divisiones se devuelven a los ejes O'X y O'Y con perpendiculares a XY. Se repite con otro lado, por ejemplo YZ, para el eje Z. La operación es una afinidad ortogonal de eje la traza, lo que permite relacionar el tema con homología y afinidad.",
+  "claves": [
+   "Charnela XY y abatimiento de OXY",
+   "O₀ en la semicircunferencia de diámetro XY y en la recta O'Z",
+   "Medidas reales sobre O₀X y O₀Y",
+   "Retorno con perpendiculares a la charnela",
+   "Afinidad ortogonal de eje la traza"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C006",
+  "pregunta": "Compara las axonometrías isométrica, dimétrica y trimétrica.",
+  "respuesta": "Las tres son axonometrías ortogonales y se distinguen por cuántos ejes forman el mismo ángulo con el cuadro. En la isométrica los tres coeficientes son iguales, c = √(2/3) ≈ 0,816; los ejes forman 120° entre sí, el triángulo de trazas es equilátero y cada eje forma 35°16' con el cuadro. Es la más usada porque se traza con el cartabón, pero da la misma importancia a las tres caras. En la dimétrica dos coeficientes son iguales y uno distinto, dos ángulos entre ejes son iguales y el triángulo es isósceles: permite destacar una cara. En la trimétrica los tres coeficientes y ángulos son distintos y el triángulo es escaleno; es la imagen más natural y evita coincidencias visuales, pero es la más laboriosa. En todas se cumple que la suma de los cuadrados de los coeficientes vale 2.",
+  "claves": [
+   "Criterio: número de ejes con igual inclinación",
+   "Isométrica: 0,816, 120°, triángulo equilátero",
+   "Dimétrica: dos iguales, isósceles, destaca una cara",
+   "Trimétrica: escaleno, más natural y laboriosa",
+   "Suma de cuadrados = 2 en las tres"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C007",
+  "pregunta": "Describe la dimétrica normalizada de ISO 5456-3 y justifica cuándo conviene usarla.",
+  "respuesta": "En la dimétrica normalizada el eje Z es vertical y los otros dos ejes forman con la horizontal unos 7° y 42° (exactamente 7°10' y 41°25'). Las proporciones de los coeficientes son 1 : 1 : ½, con la reducción a la mitad en el eje de 42°. Si dos coeficientes valen c y el tercero c/2, de 2c² + c²/4 = 2 se obtiene c ≈ 0,943 y c/2 ≈ 0,471. El resultado muestra casi de frente la cara principal y deja la lateral como apoyo. Conviene usarla cuando una cara concentra la información, por ejemplo la que lleva la marca de un envase o varios taladros. Es la aplicación directa del criterio 3.5 de Dibujo Técnico I, que pide disponer los ejes en función de la importancia relativa de las caras.",
+  "claves": [
+   "Ejes a ≈7° y ≈42° con la horizontal",
+   "Proporciones 1 : 1 : ½ (mitad en el eje de 42°)",
+   "c ≈ 0,943 y 0,471",
+   "Cara principal casi de frente",
+   "Criterio 3.5 de DT I"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C008",
+  "pregunta": "Diferencia la perspectiva isométrica del dibujo isométrico con un ejemplo numérico.",
+  "respuesta": "La perspectiva isométrica es la proyección exacta: todas las medidas paralelas a los ejes se multiplican por el coeficiente 0,816. El dibujo isométrico prescinde del coeficiente y lleva las medidas reales sobre los ejes; el resultado es una figura semejante a la perspectiva, pero ampliada en la razón 1/0,816 ≈ 1,225, es decir, un 22,5 % mayor. La medida dibujada se obtiene con la fórmula L dibujada = L real × escala × coeficiente. Por ejemplo, una arista de 40 mm a escala 3:2 mide en perspectiva isométrica 40 × 1,5 × 0,816 ≈ 49 mm, y en dibujo isométrico 40 × 1,5 = 60 mm. El dibujo isométrico es lo habitual en croquis y en el aula porque ahorra cálculo, pero el enunciado debe decir qué se pide. En la prueba práctica conviene anotar en la lámina el sistema, la escala y si se aplica coeficiente.",
+  "claves": [
+   "Perspectiva: con coeficiente 0,816",
+   "Dibujo isométrico: medidas reales, ampliado 1,225",
+   "Figuras semejantes",
+   "Fórmula real × escala × coeficiente",
+   "Ejemplo 40 mm a 3:2: 49 frente a 60 mm"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C009",
+  "pregunta": "Explica cómo se construye la escala isométrica gráfica y justifica por qué funciona.",
+  "respuesta": "Se traza una recta horizontal y desde un punto O dos rectas, una a 45° y otra a 30° con la horizontal. Sobre la recta de 45° se lleva la escala real, en milímetros o centímetros. Desde cada división se trazan perpendiculares a la horizontal, es decir, verticales, hasta cortar la recta de 30°. Las divisiones obtenidas sobre esta recta forman la escala isométrica, en la que cada unidad mide 0,816 de la real. La justificación es trigonométrica: un punto a distancia L sobre la recta de 45° tiene abscisa L·cos 45°; la vertical que pasa por él corta a la recta de 30° a la distancia L·cos 45°/cos 30° = L·0,7071/0,8660 ≈ 0,8165·L. Así se dibuja con exactitud sin calcular cada medida.",
+  "claves": [
+   "Rectas a 45° (real) y a 30° (isométrica)",
+   "Proyección con verticales",
+   "Cada unidad = 0,816 de la real",
+   "Justificación cos 45°/cos 30°"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C010",
+  "pregunta": "Explica cómo construir una escala de reducción para un coeficiente cualquiera p/q.",
+  "respuesta": "Se usa el teorema de Tales, la misma operación que la división de un segmento en partes proporcionales. Desde un punto O se trazan dos rectas con cualquier ángulo: r para las medidas reales y s para las reducidas. Sobre r se llevan q unidades hasta un punto A, y sobre s, p unidades hasta un punto B. Se unen A y B. Para cualquier longitud real L llevada sobre r desde O, la paralela a AB por su extremo corta a s en L·p/q, porque OB/OA = p/q. Por ejemplo, para c = 2/3 se llevan tres unidades en r y dos en s. Para coeficientes irracionales, como 0,943 o 0,471 de la dimétrica, se recurre al abatimiento de las caras del triedro o al cálculo con calculadora no programable.",
+  "claves": [
+   "Teorema de Tales",
+   "q unidades en r, p unidades en s",
+   "Paralelas a AB dan L·p/q",
+   "Ejemplo c = 2/3",
+   "Irracionales: abatimiento o calculadora"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C011",
+  "pregunta": "Distingue entre escala del dibujo y coeficiente de reducción y explica qué es una escala combinada.",
+  "respuesta": "En axonometría intervienen dos factores distintos. La escala del dibujo (1:1, 3:2, 1:2...) es la misma que en cualquier plano y relaciona el tamaño dibujado con el real. El coeficiente de reducción es propio del sistema y depende de la inclinación de cada eje respecto al cuadro. La medida que se lleva sobre cada eje es L real × escala × coeficiente. Confundirlos es un error frecuente en la prueba práctica. Cuando el dibujo no va a escala 1:1, conviene construir una sola escala gráfica combinada por eje, multiplicando escala y coeficiente: por ejemplo, isométrica a 3:2 con coeficiente da un factor 1,5 × 0,816 ≈ 1,225. Así se gana tiempo, se evita multiplicar cada cota y el tribunal ve con claridad el proceso seguido.",
+  "claves": [
+   "Escala del dibujo: relación general",
+   "Coeficiente: propio del eje",
+   "L real × escala × coeficiente",
+   "Escala combinada por eje",
+   "Ejemplo 3:2 con 0,816 → 1,225"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C012",
+  "pregunta": "Explica cómo se representa una circunferencia situada en un plano coordenado en axonometría ortogonal.",
+  "respuesta": "Una circunferencia situada en un plano coordenado se proyecta como una elipse. Su eje mayor es perpendicular a la proyección del eje coordenado perpendicular a ese plano; para una circunferencia horizontal, en XOY, el eje mayor es horizontal, perpendicular a O'Z. En la perspectiva con reducción el eje mayor mide el diámetro verdadero, porque el diámetro paralelo al cuadro no se reduce. El eje menor está sobre la dirección de esa proyección del eje perpendicular; en la isométrica mide D/√3 ≈ 0,577·D. En el dibujo isométrico, al estar ampliado 1,225 veces, el eje mayor mide ≈ 1,22·D y el menor ≈ 0,71·D. La elipse se traza por ocho puntos, por afinidad desde la circunferencia abatida o, solo en isométrica, con el óvalo de cuatro centros.",
+  "claves": [
+   "Proyección: elipse",
+   "Eje mayor perpendicular a la proyección del eje normal al plano",
+   "Eje mayor = diámetro real en perspectiva",
+   "Eje menor 0,577·D en isométrica",
+   "Métodos: ocho puntos, afinidad, óvalo"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C013",
+  "pregunta": "Describe el procedimiento de la elipse por ocho puntos en axonometría.",
+  "respuesta": "Primero se dibuja en axonometría el cuadrado circunscrito a la circunferencia, que en isométrica es un rombo, y se trazan sus medianas: cortan a los lados en sus puntos medios, que son cuatro puntos de tangencia de la elipse. Después se trazan las diagonales del rombo. En verdadera magnitud, la circunferencia corta a las diagonales del cuadrado en puntos cuya proyección sobre los lados está a r·√2/2 ≈ 0,707·r del centro. Esa distancia se lleva sobre un lado, en la escala del eje, a ambos lados de su punto medio, y por esas marcas se trazan paralelas al otro eje, que cortan a las diagonales en otros cuatro puntos. Finalmente se unen los ocho puntos a mano o con plantilla de curvas, respetando la tangencia en los puntos medios. Es un método exacto por afinidad.",
+  "claves": [
+   "Cuadrado circunscrito y medianas: 4 tangencias",
+   "Diagonales del rombo",
+   "Distancia 0,707·r",
+   "Paralelas al otro eje: 4 puntos más",
+   "Método exacto (afinidad)"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C014",
+  "pregunta": "Explica paso a paso el trazado del óvalo isométrico de cuatro centros y su limitación.",
+  "respuesta": "Se dibuja el rombo isométrico, con lado igual al diámetro en dibujo isométrico y ángulos de 120° y 60°. Los dos vértices de 120° son los centros de los arcos mayores. Desde cada uno de ellos se trazan rectas a los puntos medios de los dos lados opuestos; estas rectas cortan a la diagonal mayor en dos puntos, que son los centros de los arcos menores. Los arcos mayores se trazan con centro en los vértices de 120° y radio hasta esos puntos medios; los menores, con centro en los puntos de la diagonal mayor, hasta los mismos puntos medios, que son los puntos de enlace. El óvalo es tangente al rombo porque esas rectas son perpendiculares a los lados. Es una aproximación de la elipse que solo funciona en el rombo isométrico; en dimétricas, trimétricas o caballeras hay que usar la elipse por puntos.",
+  "claves": [
+   "Rombo de 120° y 60°",
+   "Centros mayores en los vértices de 120°",
+   "Centros menores sobre la diagonal mayor",
+   "Puntos medios = puntos de enlace",
+   "Solo válido en isométrica"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C015",
+  "pregunta": "Un alumno quiere representar en isométrica una pieza cuya cara frontal tiene casi toda la información. Justifica qué le recomendarías.",
+  "respuesta": "Le recomendaría valorar una dimétrica en lugar de la isométrica, aplicando el criterio 3.5 de Dibujo Técnico I, que pide seleccionar la axonometría adecuada disponiendo los ejes en función de la importancia relativa de las caras. El procedimiento sería identificar la cara con más información (agujeros, curvas, rótulos); si hay una cara dominante, elegir una dimétrica con esa cara menos reducida, por ejemplo la dimétrica normalizada con ejes a unos 7° y 42°; si las tres caras fueran equivalentes, mantener la isométrica. Además, debe comprobar que ninguna arista o diagonal importante quede alineada con la dirección de proyección, porque en la isométrica la diagonal del cubo se proyecta en un punto y la pieza pierde lectura. Así la elección del sistema queda razonada y no es solo una costumbre.",
+  "claves": [
+   "Criterio 3.5 de DT I",
+   "Identificar la cara con más información",
+   "Dimétrica con la cara dominante menos reducida",
+   "Isométrica si las caras son equivalentes",
+   "Evitar alineaciones con la dirección de proyección"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C016",
+  "pregunta": "Resume la historia de la axonometría desde sus antecedentes hasta las vanguardias.",
+  "respuesta": "Antes de su formalización hubo usos no científicos de la proyección paralela: la pintura china de rollo, como A lo largo del río durante el festival Qingming, atribuida a Zhang Zeduan en el siglo XII, permite recorrer la escena sin punto de vista fijo, y las ilustraciones de máquinas del Renacimiento, como De re metallica de Agricola (1556), mezclan vistas paralelas y cónicas. La geometría descriptiva de Gaspard Monge (1799) dio el marco proyectivo, y William Farish presentó en Cambridge la isometrical perspective, publicada en 1822, para dibujar máquinas. En las vanguardias, El Lissitzky con sus Proun y De Stijl, con las axonometrías de Van Doesburg y Van Eesteren (1923), la usan como manifiesto de un espacio sin punto de vista privilegiado, frente a la perspectiva renacentista. Después se convierte en herramienta de proyecto arquitectónico.",
+  "claves": [
+   "Pintura china de rollo y Agricola",
+   "Monge, Géométrie descriptive (1799)",
+   "Farish, isometrical perspective (1822)",
+   "El Lissitzky y De Stijl",
+   "Espacio sin punto de vista privilegiado"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C017",
+  "pregunta": "Relaciona las figuras imposibles con la axonometría y comenta su interés didáctico.",
+  "respuesta": "La proyección paralela no indica la profundidad: puntos situados a distinta distancia del observador pueden proyectarse en el mismo lugar. De esa ambigüedad nacen las figuras imposibles: el triángulo de Oscar Reutersvärd (1934), y el de Lionel y Roger Penrose (1958), y obras de M. C. Escher como Belvedere (1958) o Cascada (1961), que unen en una imagen coherente localmente elementos que no pueden existir en el espacio. Técnicamente, juegan con la falta de una proyección secundaria que fije la profundidad. En el aula son un recurso excelente para conectar el dibujo técnico con la percepción visual: el alumnado comprende por qué una sola proyección no basta para reconstruir un objeto y por qué el sistema necesita la proyección secundaria. Además, despiertan curiosidad y permiten actividades creativas de diseño de ilusiones.",
+  "claves": [
+   "La proyección paralela no indica profundidad",
+   "Reutersvärd (1934) y Penrose (1958)",
+   "Escher: Belvedere y Cascada",
+   "Falta de proyección secundaria",
+   "Conexión con la percepción visual"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C018",
+  "pregunta": "Propón una situación de aprendizaje sobre axonometría ortogonal para Bachillerato.",
+  "respuesta": "Propondría la situación 'Diseña el envase de un producto local', ligada al criterio 3.5 de Dibujo Técnico I y de DTAAPD I. Una cooperativa de la provincia necesita un envase para queso o legumbres. En la fase de análisis, el alumnado mide envases reales y los dibuja en papel de trama isométrica, sin coeficiente. En la fase técnica compara en una lámina el mismo prisma en isométrica con coeficiente, sin coeficiente y en dimétrica normalizada, y justifica por escrito cuál muestra mejor la cara de la marca. En la fase de curvas resuelve una tapa cilíndrica con óvalo isométrico y la compara con la elipse por ocho puntos. Después modela el envase en un programa de CAD libre y, en colaboración con Tecnología, lo imprime en 3D. Se evalúa con rúbrica: precisión de escalas, elección razonada del sistema, limpieza y defensa oral.",
+  "claves": [
+   "Contexto real: envase de producto local",
+   "Criterio 3.5 de DT I y DTAAPD I",
+   "Comparación isométrica con y sin coeficiente y dimétrica",
+   "Óvalo frente a elipse por ocho puntos",
+   "CAD, impresión 3D y rúbrica"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C019",
+  "pregunta": "Señala qué recoge el currículo de Castilla y León sobre la axonometría ortogonal en ESO y Bachillerato.",
+  "respuesta": "En 3.º de ESO, la EPVA (Decreto 39/2022) incluye el saber 'Formas tridimensionales en el plano. Las proyecciones. Los sistemas de representación' y el criterio 7.4, que pide comprender y practicar la construcción de perspectivas isométricas y caballeras aplicadas a volúmenes elementales. En Bachillerato (Decreto 40/2022), Dibujo Técnico I incluye en el bloque de geometría proyectiva el sistema axonométrico ortogonal y oblicuo, la disposición de los ejes y el uso de los coeficientes de reducción, y el óvalo isométrico; sus criterios 3.4 y 3.5 piden definir elementos y figuras y seleccionar la axonometría adecuada según la importancia de las caras. Dibujo Técnico II añade la representación de figuras y sólidos, y DTAAPD I y II aplican la isométrica al diseño de envases y a formas con curvas.",
+  "claves": [
+   "EPVA 3.º ESO, criterio 7.4",
+   "Decreto 39/2022 y Decreto 40/2022",
+   "DT I: ejes, coeficientes, óvalo; criterios 3.4 y 3.5",
+   "DT II: figuras y sólidos",
+   "DTAAPD: envases y curvas"
+  ],
+  "seccion": "1. Tema 48. Sistema axonométrico ortogonal. Isométrica. Dimétrica. Trimétrica. Escalas gráficas y reducciones"
+ },
+ {
+  "id": "DAXOCO-C020",
+  "pregunta": "Explica por qué la axonometría necesita una proyección secundaria para representar un punto.",
+  "respuesta": "La axonometría trabaja con una sola imagen. Todos los puntos de una recta perpendicular al plano del cuadro tienen la misma proyección axonométrica, de modo que una proyección directa P' corresponde a infinitos puntos del espacio y el dibujo no es reversible. Para distinguirlos se añade la proyección del punto sobre un plano coordenado, casi siempre el horizontal XOY, y después se proyecta también axonométricamente: es la proyección secundaria P'₁. Así cada punto queda definido por el par (P', P'₁). Ambas están siempre en una paralela al eje O'Z, y la distancia entre ellas es la cota reducida. El sistema equivale entonces a las dos proyecciones del diédrico: P'₁ hace de planta y la vertical P'₁P' sustituye a la línea de referencia. Dibujar P' sin P'₁ es la trampa típica.",
+  "claves": [
+   "Una sola imagen no es reversible",
+   "Proyección secundaria sobre XOY",
+   "Par (P', P'₁) en una paralela a O'Z",
+   "Distancia = cota reducida",
+   "Equivalencia con el diédrico"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C021",
+  "pregunta": "Describe el procedimiento para dibujar en axonometría un punto P(x, y, z) dado por sus coordenadas.",
+  "respuesta": "Primero se llevan las coordenadas x e y, reducidas, sobre los ejes O'X y O'Y respectivamente. 'Reducidas' significa multiplicadas por el coeficiente de cada eje o medidas con la escala axonométrica del tema 48; en dibujo isométrico se usan las medidas reales. Por el punto obtenido en O'X se traza una paralela a O'Y, y por el punto de O'Y una paralela a O'X: su intersección es la proyección secundaria P'₁. Por P'₁ se traza una paralela a O'Z y sobre ella se lleva la cota z, también reducida: se obtiene la proyección directa P'. Si alguna coordenada es negativa, se lleva sobre la prolongación del semieje. También pueden usarse proyecciones secundarias sobre XOZ y YOZ, que dan las tres vistas dentro de la perspectiva, útiles en piezas complejas.",
+  "claves": [
+   "x e y reducidas sobre O'X y O'Y",
+   "Paralelas a los ejes: P'₁",
+   "Paralela a O'Z con la cota z: P'",
+   "Coordenadas negativas en prolongaciones",
+   "Secundarias en XOZ y YOZ"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C022",
+  "pregunta": "Explica cómo se reconocen en axonometría las distintas posiciones de un punto.",
+  "respuesta": "La posición se lee comparando la proyección directa P' con la secundaria P'₁. Un punto en el espacio del primer octante tiene coordenadas positivas y P' queda por encima de P'₁. Si está en el plano XOY (z = 0), P' y P'₁ coinciden. Si está en el plano XOZ (y = 0), P'₁ cae sobre el eje O'X; si está en YOZ (x = 0), sobre O'Y. Un punto del eje OZ tiene P'₁ en el origen O' y P' sobre O'Z. El origen tiene P' = P'₁ = O'. Si la cota es negativa, P' queda por debajo de P'₁, siempre en la misma paralela a O'Z. Estas posiciones son el equivalente de las posiciones del punto en el diédrico y permiten interpretar rápidamente cualquier enunciado de examen.",
+  "claves": [
+   "Comparar P' y P'₁",
+   "z = 0: coinciden",
+   "y = 0: P'₁ en O'X; x = 0: en O'Y",
+   "Eje OZ: P'₁ en O'",
+   "Cota negativa: P' debajo de P'₁"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C023",
+  "pregunta": "Explica cómo se determinan una recta y sus trazas en axonometría.",
+  "respuesta": "Una recta r se define por dos puntos (A', A'₁) y (B', B'₁): su proyección directa r' es A'B' y su secundaria r'₁ es A'₁B'₁. Sus trazas son los puntos donde corta a los planos coordenados. La traza horizontal H está en la intersección de r' con r'₁, porque un punto de XOY coincide con su proyección horizontal. La traza con XOZ se obtiene en el punto donde r'₁ corta al eje O'X, trazando por él una paralela a O'Z hasta cortar a r'. La traza con YOZ se obtiene de igual modo desde el corte de r'₁ con O'Y. Una recta corta como máximo a dos caras del primer octante: entra por una y sale por otra, y su tercera traza queda fuera del triedro visible.",
+  "claves": [
+   "Recta por dos puntos: r' y r'₁",
+   "Traza H: corte de r' y r'₁",
+   "Traza V: desde r'₁ ∩ O'X, paralela a O'Z",
+   "Traza W: desde r'₁ ∩ O'Y",
+   "Máximo dos caras del primer octante"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C024",
+  "pregunta": "Describe las posiciones particulares de la recta en axonometría y explica la trampa de la recta horizontal.",
+  "respuesta": "Una recta paralela a OX tiene sus dos proyecciones paralelas a O'X. Una vertical tiene r' paralela a O'Z y r'₁ reducida a un punto. Una recta frontal (paralela a XOZ) tiene r'₁ paralela a O'X y r' en cualquier dirección; una de perfil (paralela a YOZ), r'₁ paralela a O'Y. Una recta contenida en XOY tiene r' coincidente con r'₁, y una perpendicular al plano del cuadro se proyecta en un punto en r'. La recta horizontal, paralela al plano XOY, se reconoce porque su proyección directa es paralela a su proyección secundaria, con la dirección que sea. La trampa típica es pensar que una recta horizontal tiene r' horizontal en el papel: en axonometría 'horizontal' significa paralela a XOY, no paralela al borde de la lámina.",
+  "claves": [
+   "Vertical: r'₁ es un punto",
+   "Frontal: r'₁ ∥ O'X; de perfil: r'₁ ∥ O'Y",
+   "En XOY: r' = r'₁",
+   "Horizontal: r' ∥ r'₁",
+   "Horizontal no significa horizontal en el papel"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C025",
+  "pregunta": "Explica qué son las trazas de un plano en axonometría y describe sus posiciones particulares.",
+  "respuesta": "Un plano α corta a los planos coordenados según tres rectas, sus trazas: h con XOY, v con XOZ y w con YOZ. Dos trazas se cortan siempre en un eje; si el plano corta a los tres ejes, sus trazas forman un triángulo. Un plano horizontal no tiene traza h; sus trazas v y w son paralelas a O'X y O'Y y se cortan sobre O'Z. Un plano proyectante vertical tiene v y w paralelas a O'Z y h en cualquier dirección. Un plano paralelo a un eje, por ejemplo a OX, tiene h y v paralelas a O'X. Si pasa por un eje, una traza pasa por O' y las otras se confunden con el eje. Si pasa por el origen, las tres trazas pasan por O' y conviene definirlo con una recta y un punto. Si es paralelo al cuadro, sus trazas son paralelas a los lados del triángulo fundamental.",
+  "claves": [
+   "Trazas h, v y w",
+   "Dos trazas se cortan en un eje",
+   "Horizontal y proyectante vertical",
+   "Paralelo a un eje y por un eje",
+   "Por el origen: recta y punto"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C026",
+  "pregunta": "Explica el procedimiento para situar un punto en un plano dado por sus trazas.",
+  "respuesta": "Un punto pertenece a un plano si está en una recta del plano, y una recta pertenece al plano si sus trazas están sobre las trazas homónimas. El procedimiento parte de la proyección secundaria P'₁ conocida. Por P'₁ se traza una proyección secundaria r'₁ cualquiera, por ejemplo paralela a O'X, que corta a la traza horizontal h en un punto H. Ese punto H es la traza horizontal de una recta del plano. Se dibuja la recta del plano que pasa por H con esa proyección secundaria: si es paralela a O'X, su proyección directa es paralela a la traza v. La proyección directa P' del punto debe estar sobre esa recta, en la vertical de P'₁. Así se obtiene la cota del punto para que pertenezca al plano.",
+  "claves": [
+   "Punto en plano si está en una recta del plano",
+   "Recta en plano: trazas sobre trazas homónimas",
+   "r'₁ auxiliar por P'₁ hasta h",
+   "Recta del plano por H",
+   "P' en esa recta, en la vertical de P'₁"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C027",
+  "pregunta": "Justifica por qué la axonometría conserva la pertenencia y el paralelismo.",
+  "respuesta": "La proyección cilíndrica sobre un plano es una afinidad del espacio sobre el plano: conserva la incidencia, el paralelismo y la razón simple, aunque no las longitudes ni los ángulos. De ahí se derivan las reglas del sistema. Un punto está en una recta si sus dos proyecciones están en las proyecciones homónimas de la recta. Dos rectas paralelas tienen proyecciones directas paralelas y proyecciones secundarias paralelas. Dos planos paralelos tienen sus trazas homónimas paralelas, porque cortan a cada plano coordenado según rectas paralelas. Una recta es paralela a un plano si es paralela a una recta del plano. Explicar estas propiedades desde la afinidad, y no como reglas sueltas, demuestra dominio teórico y conecta con el tema de homología y afinidad.",
+  "claves": [
+   "Proyección cilíndrica = afinidad",
+   "Conserva incidencia, paralelismo y razón simple",
+   "Rectas paralelas: proyecciones paralelas",
+   "Planos paralelos: trazas homónimas paralelas",
+   "Recta paralela a plano"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C028",
+  "pregunta": "Describe cómo se halla la intersección de dos planos dados por sus trazas en axonometría.",
+  "respuesta": "Se busca el punto 1, intersección de las trazas horizontales hα y hβ, y el punto 2, intersección de las trazas vα y vβ (o de wα y wβ). La recta que une 1 y 2 es la proyección directa de la intersección i. Para su proyección secundaria i'₁ se une el punto 1, que está en XOY y es su propia proyección, con la proyección horizontal del punto 2, que está sobre el eje O'X. Hay dos casos especiales. Si dos trazas homónimas son paralelas, la intersección es paralela a ellas y pasa por el corte de otro par. Si las trazas no se cortan dentro del papel, se usa un plano auxiliar horizontal z = k, que corta a ambos planos según rectas paralelas a sus trazas h; el corte de esas dos rectas es un punto de la intersección.",
+  "claves": [
+   "Corte de trazas horizontales: punto 1",
+   "Corte de trazas verticales: punto 2",
+   "Proyección secundaria por 1 y la planta de 2",
+   "Trazas homónimas paralelas",
+   "Plano auxiliar z = k"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C029",
+  "pregunta": "Explica paso a paso la intersección de una recta con un plano en axonometría.",
+  "respuesta": "Primero se hace pasar por la recta r un plano auxiliar proyectante vertical π: su traza horizontal es r'₁ y sus otras trazas son paralelas a O'Z. Segundo, se halla la intersección de π con el plano α: el punto 1 es el corte de r'₁ con la traza hα, y el punto 2 es el corte de la traza vα con la vertical trazada por el punto donde r'₁ corta al eje O'X. La recta 1-2 es la intersección i de ambos planos. Tercero, el punto I donde i corta a r' es la intersección buscada; su proyección secundaria está sobre r'₁, en la vertical de I. Por último se estudia la visibilidad: la parte de la recta situada detrás del plano se dibuja con trazo discontinuo. Es el mismo razonamiento que en el diédrico.",
+  "claves": [
+   "Plano auxiliar proyectante vertical por r",
+   "Intersección de π y α: puntos 1 y 2",
+   "I = corte de i con r'",
+   "Proyección secundaria en r'₁",
+   "Visibilidad"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C030",
+  "pregunta": "Explica cómo se obtiene la sección de un prisma recto apoyado en XOY por un plano α y cómo se comprueba.",
+  "respuesta": "Para cada arista vertical del prisma, cuyo pie es P'₁, se traza por P'₁ una paralela a O'X hasta cortar a la traza hα en un punto M. Por M se traza una paralela a la traza vα: es la intersección del plano α con el plano y = constante que contiene la arista. Su corte con la arista vertical da un vértice de la sección. Repitiendo con todas las aristas se obtienen los vértices, que se unen en orden. La comprobación se basa en la afinidad entre la base y la sección, de eje hα y dirección O'Z: cada lado de la sección y el lado correspondiente de la base deben cortarse sobre la traza hα. Si no ocurre, hay un error. Unir los puntos sin esta comprobación es la trampa típica del ejercicio.",
+  "claves": [
+   "Paralela a O'X por el pie hasta hα",
+   "Paralela a vα por M",
+   "Corte con la arista: vértice",
+   "Afinidad de eje hα y dirección O'Z",
+   "Lados homólogos se cortan en hα"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C031",
+  "pregunta": "Compara los métodos de coordenadas y de abatimiento para representar figuras planas en axonometría.",
+  "respuesta": "El método de coordenadas lleva cada vértice de la figura con sus dos coordenadas reducidas sobre el plano coordenado correspondiente. Es el más seguro en el examen porque no requiere construcciones auxiliares, pero resulta lento en figuras complejas y no resuelve bien las curvas. El método del abatimiento abate el plano coordenado sobre el plano del cuadro, se dibuja la figura en verdadera magnitud y se devuelve a la perspectiva por afinidad, con eje el lado del triángulo de trazas y dirección perpendicular a él. Es más elegante y permite dibujar polígonos regulares o tangencias sin calcular coordenadas. Para una circunferencia, el primero obliga a tomar muchos puntos; el segundo lleva por afinidad la circunferencia abatida y da directamente la elipse. Conviene dominar ambos y elegir según la figura.",
+  "claves": [
+   "Coordenadas: seguro pero lento",
+   "Abatimiento sobre el cuadro",
+   "Retorno por afinidad",
+   "Ventaja en polígonos regulares y curvas",
+   "Elegir según la figura"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C032",
+  "pregunta": "Explica cómo se representa una figura plana contenida en un plano cualquiera en axonometría.",
+  "respuesta": "Cuando la figura no está en un plano coordenado hay dos caminos. El primero es abatir el plano α sobre un plano coordenado, por ejemplo sobre XOY alrededor de su traza horizontal hα; en el abatimiento se dibuja la figura en verdadera magnitud y después se vuelve a levantar mediante la afinidad de eje hα. El segundo es situar cada vértice como un punto del plano, usando rectas del plano que pasen por él: se elige su proyección secundaria y se obtiene su proyección directa con una recta auxiliar cuyas trazas estén en las trazas del plano. Para un polígono regular inscrito en una circunferencia se construye el polígono en el abatimiento y se lleva por afinidad. El primer método es preferible para figuras con muchas condiciones métricas.",
+  "claves": [
+   "Abatimiento de α sobre XOY alrededor de hα",
+   "Figura en verdadera magnitud",
+   "Retorno por afinidad de eje hα",
+   "Alternativa: vértices como puntos del plano",
+   "Polígonos regulares desde el abatimiento"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C033",
+  "pregunta": "Compara el método de coordenadas y el método de la caja para dibujar una pieza en isométrica a partir de sus vistas.",
+  "respuesta": "El método de coordenadas acota cada vértice en las vistas diédricas y lo lleva uno a uno a la axonometría. Es riguroso, pero lento y fácil de equivocar si la pieza tiene muchos vértices. El método del prisma envolvente o de la caja dibuja primero el paralelepípedo que contiene la pieza con sus medidas máximas y después la va 'tallando': se trazan planos de corte paralelos a las caras, se restan volúmenes y se añaden detalles. Es el más usado en el práctico porque organiza el trabajo, reduce errores y deja visible el proceso. En el examen conviene empezar por la caja en línea fina, numerar los vértices clave en las vistas y en la perspectiva y dejar las líneas auxiliares: el tribunal valora el método y puede puntuar aunque haya un error en una cota.",
+  "claves": [
+   "Coordenadas: vértice a vértice, riguroso y lento",
+   "Caja envolvente con medidas máximas",
+   "Tallar con planos paralelos a las caras",
+   "Más usado en el práctico",
+   "Dejar visibles las líneas auxiliares"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C034",
+  "pregunta": "Explica cómo se representan el cilindro, el cono y la esfera en axonometría ortogonal.",
+  "respuesta": "El cilindro se dibuja con las dos elipses de sus bases y las dos generatrices de contorno, que son tangentes a ambas elipses y paralelas al eje. El cono se dibuja con la elipse de la base y las tangentes trazadas desde el vértice a esa elipse. La esfera tiene un comportamiento particular: en axonometría ortogonal su contorno aparente es una circunferencia, porque el cilindro proyectante es perpendicular al cuadro y toca a la esfera según un círculo máximo paralelo a él. En perspectiva con reducción su radio es el real R; en dibujo isométrico, 1,225·R. Dentro del contorno se dibujan las elipses de los círculos máximos coordenados para dar lectura a la forma. Esta propiedad diferencia la axonometría ortogonal de la oblicua, donde el contorno de la esfera es una elipse.",
+  "claves": [
+   "Cilindro: dos elipses y generatrices tangentes",
+   "Cono: tangentes desde el vértice",
+   "Esfera: contorno circular en la ortogonal",
+   "Radio R o 1,225·R",
+   "Elipses de los círculos máximos"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C035",
+  "pregunta": "Explica cómo se apoyan los poliedros regulares en el cubo para dibujarlos en axonometría.",
+  "respuesta": "Dibujar directamente un tetraedro o un octaedro por coordenadas es laborioso, pero ambos se pueden inscribir en un cubo, que en axonometría se dibuja con facilidad. El tetraedro regular se obtiene uniendo cuatro vértices alternos del cubo: cada arista del tetraedro es una diagonal de una cara del cubo. El octaedro regular tiene sus seis vértices en los centros de las caras del cubo, que se hallan con el cruce de las diagonales de cada cara, ya que la incidencia se conserva. Primero se dibuja el cubo en línea fina, después se localizan los vértices del poliedro y se unen, resolviendo la visibilidad. El método muestra la utilidad de razonar con sólidos auxiliares y de aprovechar las propiedades que conserva la proyección.",
+  "claves": [
+   "Cubo como sólido auxiliar",
+   "Tetraedro: vértices alternos",
+   "Octaedro: centros de las caras",
+   "Cruce de diagonales",
+   "Visibilidad final"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C036",
+  "pregunta": "Explica los criterios de visibilidad y cómo se representa una perspectiva seccionada al cuarto.",
+  "respuesta": "Para resolver la visibilidad se supone el objeto opaco y el observador mirando desde el lado positivo de los ejes. Una arista es oculta si queda detrás de una cara visible; las aristas del contorno aparente son siempre vistas. Si el enunciado pide aristas ocultas, se dibujan con trazo discontinuo fino, según la norma ISO 128. En el plano de taller se pide a menudo una isométrica con corte al cuarto: se eliminan dos cuartos simétricos de la pieza con planos paralelos a los coordenados para mostrar el interior. Las superficies cortadas se rayan, por convención, con rayado a 60° o paralelo a una diagonal, cambiando la dirección en cada cara cortada. Así se leen a la vez el exterior y el interior de la pieza en una sola imagen.",
+  "claves": [
+   "Objeto opaco y observador desde ejes positivos",
+   "Contorno aparente siempre visto",
+   "Ocultas en discontinuo fino (ISO 128)",
+   "Corte al cuarto con planos coordenados",
+   "Rayado con dirección distinta en cada cara"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C037",
+  "pregunta": "Comenta las aplicaciones de la axonometría ortogonal en la técnica, la arquitectura y el arte.",
+  "respuesta": "En ingeniería, la axonometría se usa en las isométricas de tuberías de los planos de instalaciones, en los despieces explosionados de los catálogos de recambios y en la documentación de patentes, porque muestra la pieza completa y permite medir. En arquitectura, las axonometrías seccionadas enseñan a la vez la planta y el volumen y se usan para explicar detalles constructivos. En arte y diseño aparece en la ilustración técnica, la infografía de prensa, los juegos de construcción y los videojuegos. El arte óptico y las figuras imposibles de Escher y Reutersvärd juegan precisamente con la ausencia de una proyección secundaria que fije la profundidad. Todas estas aplicaciones muestran al alumnado que el sistema no es un ejercicio escolar, sino un lenguaje profesional presente en su entorno.",
+  "claves": [
+   "Isométricas de tuberías y despieces",
+   "Patentes",
+   "Axonometrías seccionadas en arquitectura",
+   "Infografía y videojuegos",
+   "Figuras imposibles"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C038",
+  "pregunta": "Propón una situación de aprendizaje para trabajar punto, recta, plano y sólidos en axonometría.",
+  "respuesta": "Propondría 'Del plano a la pieza y vuelta', ligada a los criterios 3.4 de Dibujo Técnico I y II. Cada grupo recibe una pieza impresa en 3D o tallada en espuma, en colaboración con Tecnología, y dibuja sus vistas diédricas. Después intercambia las vistas con otro grupo, que debe dibujar la isométrica por el método de la caja sin ver la pieza. A continuación se compara el dibujo con la pieza real y se analizan los errores de aristas ocultas y curvas. Como ampliación, un plano oblicuo dado por sus trazas corta la pieza y se resuelve la sección, comprobándola con geometría dinámica 3D. El alumnado se autoevalúa con una lista de control de visibilidad y pertenencia, y la rúbrica valora exactitud, método visible y limpieza, de acuerdo con el criterio 3.7: valorar el rigor gráfico del proceso.",
+  "claves": [
+   "Pieza real y vistas diédricas",
+   "Intercambio y método de la caja",
+   "Análisis de errores con la pieza",
+   "Sección por plano oblicuo",
+   "Rúbrica y criterio 3.7 de DT I"
+  ],
+  "seccion": "2. Tema 49. Sistema axonométrico ortogonal. Punto, recta y plano. Intersecciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C039",
+  "pregunta": "Define la axonometría oblicua y distingue la perspectiva caballera de la militar.",
+  "respuesta": "La axonometría oblicua es una proyección cilíndrica oblicua de un objeto, referido a un triedro trirrectángulo, sobre un plano del cuadro. En la práctica el cuadro coincide con uno de los planos coordenados o es paralelo a él. Si es el plano vertical XOZ se obtiene la perspectiva caballera: las caras frontales se ven en verdadera magnitud y el eje Y, perpendicular al cuadro, se dibuja oblicuo con un coeficiente de reducción. Si es el plano horizontal XOY se obtiene la perspectiva militar, también llamada planimétrica o aérea: la planta se ve en verdadera magnitud y las alturas se levantan, por convenio, verticales. Como toda proyección paralela, conserva el paralelismo y la razón simple, y una figura paralela al cuadro se proyecta igual a sí misma.",
+  "claves": [
+   "Proyección cilíndrica oblicua",
+   "Cuadro vertical: caballera",
+   "Cuadro horizontal: militar",
+   "Verdadera magnitud de la cara frontal o de la planta",
+   "Conserva paralelismo y razón simple"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C040",
+  "pregunta": "Enuncia el teorema de Pohlke y explica sus consecuencias prácticas.",
+  "respuesta": "El teorema fundamental de la axonometría dice que tres segmentos cualesquiera de un plano que parten de un mismo punto, y que no están los tres sobre una recta, pueden considerarse la proyección paralela de tres segmentos iguales y perpendiculares entre sí. Lo enunció Karl Pohlke en 1853, lo publicó en su Darstellende Geometrie (1860), y la primera demostración general se atribuye a Hermann Amandus Schwarz (1864). Su consecuencia práctica es que cualquier terna de ejes y coeficientes elegida libremente es una axonometría válida, en general oblicua. La ortogonal es el caso particular en que la dirección de proyección es perpendicular al cuadro, y por eso allí los ejes y coeficientes no son libres: deben cumplir que la suma de los cuadrados de los coeficientes valga 2.",
+  "claves": [
+   "Enunciado: tres segmentos como proyección de un triedro",
+   "Pohlke 1853/1860",
+   "Demostración de Schwarz (1864)",
+   "Ejes y coeficientes libres en la oblicua",
+   "La ortogonal es un caso particular"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C041",
+  "pregunta": "Explica por qué la relación cₓ² + c_y² + c_z² = 2 no se aplica a la perspectiva caballera.",
+  "respuesta": "Esa relación se deduce de que, en la axonometría ortogonal, la dirección de proyección es la normal al cuadro: cada coeficiente es el seno del ángulo del eje con esa normal y la suma de cuadrados de los cosenos directores vale 1. En la caballera la proyección es oblicua, así que la deducción no es válida. Además, los ejes X y Z están contenidos en el plano del cuadro y no se reducen, de modo que cₓ = c_z = 1. Solo el eje Y, perpendicular al cuadro, lleva coeficiente, y ese coeficiente es libre: depende del ángulo que formen los rayos con el cuadro. Así lo garantiza el teorema de Pohlke. Aplicar la relación ortogonal a la caballera es una trampa típica de examen y lleva a coeficientes absurdos.",
+  "claves": [
+   "La relación se deduce con proyección ortogonal",
+   "En caballera la proyección es oblicua",
+   "cₓ = c_z = 1",
+   "c_y libre",
+   "Garantía del teorema de Pohlke"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C042",
+  "pregunta": "Describe los elementos de la perspectiva caballera y el valor del coeficiente de reducción.",
+  "respuesta": "En la perspectiva caballera los ejes O'X, horizontal, y O'Z, vertical, son perpendiculares entre sí y no se reducen, porque están contenidos en el plano del cuadro. El eje O'Y es la proyección del eje perpendicular al cuadro y forma con O'X un ángulo φ elegido libremente, habitualmente 135°, es decir, 45° con la horizontal, aunque también se usan 120° o 150°. El coeficiente c del eje Y depende del ángulo β que forman los rayos con el cuadro: un segmento perpendicular de longitud L se proyecta como L·cot β, luego c = cot β. Con β = 45°, c = 1 y el cubo parece alargado; con β ≈ 63,4°, c = ½, la perspectiva de gabinete. Los valores escolares habituales son ½, ⅔ y ¾. ISO 5456-3 recoge la cavalier y la cabinet.",
+  "claves": [
+   "O'X y O'Z sin reducción",
+   "Eje O'Y con ángulo φ libre (habitual 135°)",
+   "c = cot β",
+   "β = 45° → c = 1; c = ½ gabinete",
+   "Valores escolares ½, ⅔, ¾"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C043",
+  "pregunta": "Explica la independencia entre el ángulo del eje Y y el coeficiente de reducción en caballera.",
+  "respuesta": "En la caballera el ángulo φ del eje O'Y y el coeficiente c se eligen por separado. El ángulo depende de la dirección de la proyección del rayo sobre el plano del cuadro: hacia arriba a la derecha, hacia arriba a la izquierda, hacia abajo. El coeficiente depende, en cambio, de la inclinación del rayo respecto al cuadro, ya que c = cot β. Por eso, con el eje Y dibujado a 45° se puede emplear cualquier coeficiente, y un mismo coeficiente puede usarse con el eje a 120°, 135° o 150°. La trampa típica consiste en confundir los 45° del eje Y en el papel con el ángulo β de los rayos: c = 1 solo se obtiene cuando los rayos forman 45° con el cuadro, no por dibujar el eje a 45°.",
+  "claves": [
+   "φ: dirección de la proyección del rayo",
+   "c: inclinación del rayo (cot β)",
+   "Elección independiente",
+   "Eje a 45° admite cualquier coeficiente",
+   "Trampa: 45° del eje ≠ β"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C044",
+  "pregunta": "Justifica qué orientación conviene dar a una pieza para dibujarla en perspectiva caballera.",
+  "respuesta": "La orientación se decide aplicando el criterio 3.5 de Dibujo Técnico I, que habla de la importancia relativa de las caras. Primero, conviene poner de frente la cara con más información o con curvas, porque las caras frontales se ven en verdadera magnitud y sus circunferencias se dibujan con compás. Segundo, se coloca en el eje Y la dimensión menor de la pieza, para que la deformación propia del eje oblicuo se note lo menos posible. Tercero, se elige el sentido del eje Y (arriba a la derecha, arriba a la izquierda o hacia abajo) según qué caras deban verse. Por ejemplo, una pieza con varios taladros paralelos se orienta con los ejes de los taladros perpendiculares al cuadro, de modo que todas las circunferencias sean frontales.",
+  "claves": [
+   "Criterio 3.5 de DT I",
+   "Cara con más información o curvas de frente",
+   "Dimensión menor en el eje Y",
+   "Sentido del eje según caras visibles",
+   "Taladros con ejes perpendiculares al cuadro"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C045",
+  "pregunta": "Describe la perspectiva militar y sus usos.",
+  "respuesta": "En la perspectiva militar el plano del cuadro es horizontal, coincidente o paralelo a XOY. Por eso los ejes O'X y O'Y forman 90° y no se reducen: la planta se dibuja en verdadera magnitud, girada el ángulo que convenga, normalmente 30°/60° o 45°/45° con la horizontal del papel para trabajar con escuadra y cartabón. El eje O'Z se dibuja por convenio vertical; su coeficiente puede ser 1, con alturas reales, o reducido, por ejemplo ⅔ o ½, para atenuar la sensación de alargamiento. Se distinguen la vista desde arriba, habitual, y la vista desde abajo. Sus usos principales son el urbanismo, los jardines, los planos de evacuación, los interiores, donde se aprovecha la planta tal cual y se levantan muebles y tabiques, y los diagramas de arquitectura. Lo que se deforma son las caras verticales, no la planta.",
+  "claves": [
+   "Cuadro horizontal: planta en verdadera magnitud",
+   "Ejes X e Y a 90° sin reducción",
+   "Eje Z vertical con coeficiente 1 o reducido",
+   "Vista desde arriba o desde abajo",
+   "Usos: urbanismo, interiores, evacuación"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C046",
+  "pregunta": "Comenta la aportación de Auguste Choisy al uso de la perspectiva militar.",
+  "respuesta": "Auguste Choisy, en su Histoire de l'architecture (1899), utilizó la perspectiva militar vista desde abajo, en contrapicado. Con este recurso mostraba en un mismo dibujo la planta del edificio y su sistema estructural: muros, pilares, bóvedas y cubiertas se leían a la vez, sin necesidad de varias vistas separadas. Sus dibujos convirtieron la proyección paralela en una herramienta de análisis arquitectónico y fueron una referencia para el movimiento moderno, que usó la axonometría como alternativa a la perspectiva cónica. En el tema conviene citarlo como ejemplo de que la militar no es solo un recurso escolar, sino un modo de pensar la arquitectura. En el aula, sus dibujos permiten comparar la vista desde arriba y desde abajo y discutir qué información aporta cada una.",
+  "claves": [
+   "Histoire de l'architecture (1899)",
+   "Militar vista desde abajo",
+   "Planta y estructura en un dibujo",
+   "Referencia para el movimiento moderno",
+   "Uso didáctico comparativo"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C047",
+  "pregunta": "Compara la perspectiva caballera con la isométrica para la representación de piezas.",
+  "respuesta": "La caballera es una axonometría oblicua: dibuja la cara frontal en verdadera magnitud y añade la profundidad con un eje oblicuo reducido. Es rápida, permite trazar con compás las circunferencias frontales y copiar tal cual el alzado de la pieza, pero deforma la profundidad y su imagen es menos natural; además, la esfera tiene contorno elíptico. La isométrica es ortogonal: reparte por igual la importancia de las tres caras, da una imagen más equilibrada y mide con un coeficiente único de 0,816, pero obliga a dibujar las circunferencias como elipses u óvalos en las tres caras. Por eso, si el práctico deja elegir, una pieza con muchos agujeros paralelos o un perfil curvo complejo se resuelve antes y mejor en caballera, mientras que una pieza con caras equivalentes se lee mejor en isométrica. La elección debe razonarse por escrito.",
+  "claves": [
+   "Caballera: cara frontal en verdadera magnitud",
+   "Rapidez y curvas con compás",
+   "Isométrica: tres caras equivalentes",
+   "Elipses u óvalos en isométrica",
+   "Elegir según la pieza y razonarlo"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C048",
+  "pregunta": "Explica cómo se obtiene gráficamente el coeficiente de reducción a partir del ángulo de los rayos.",
+  "respuesta": "Se abate el triángulo proyectante. Se dibuja una recta que representa el plano del cuadro y, perpendicular a ella por un punto O, el segmento OP igual a una profundidad real L. Por P se traza la recta que forma el ángulo β dado con la recta del cuadro, que es el rayo proyectante abatido; corta al cuadro en P'. El segmento OP' es la profundidad proyectada y vale L·cot β, de modo que el coeficiente es c = OP'/OP. Por ejemplo, si β = 63,43°, es decir, tan β = 2, el coeficiente es ½; si β = 45°, el coeficiente es 1. En muchos libros escolares el coeficiente se da como ángulo de reducción, que es la misma operación de Tales con una dirección de proyección fija.",
+  "claves": [
+   "Abatimiento del triángulo proyectante",
+   "OP perpendicular al cuadro",
+   "Rayo a β: corte P'",
+   "OP' = L·cot β",
+   "Ejemplos tan β = 2 → ½; 45° → 1"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C049",
+  "pregunta": "Explica cómo se trabaja con escalas en la axonometría oblicua.",
+  "respuesta": "Como en la ortogonal, la medida que se dibuja es L real × escala × coeficiente, pero en la oblicua solo lleva coeficiente distinto de 1 el eje oblicuo: el eje Y en la caballera y, si se reduce, el eje Z en la militar. Para un coeficiente fraccionario p/q se construye una escala de reducción por Tales: se lleva la escala real sobre una recta, por el origen se traza una recta auxiliar, se marcan q unidades en la primera y p en la segunda, se unen y se trazan paralelas. Cuando el dibujo va además a escala, conviene construir una sola escala combinada; por ejemplo, a escala 2:1 con c = ⅔, el eje Y tiene un factor de 4/3. En la lámina debe anotarse 'Caballera, φ = 135°, c = ½' y dejarse visible la escala de reducción.",
+  "claves": [
+   "Real × escala × coeficiente",
+   "Solo el eje oblicuo lleva coeficiente",
+   "Escala de reducción por Tales",
+   "Escala combinada (2 × ⅔ = 4/3)",
+   "Anotar parámetros en la lámina"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C050",
+  "pregunta": "Explica cómo se representan en caballera las figuras planas situadas en planos no paralelos al cuadro.",
+  "respuesta": "Las figuras contenidas en planos paralelos al cuadro (frontales en caballera) se dibujan en verdadera magnitud. En cambio, las figuras situadas en planos horizontales o de perfil quedan deformadas por una afinidad oblicua: las medidas paralelas a X o Z se mantienen y las paralelas a Y se multiplican por el coeficiente c. Hay dos métodos. Con coordenadas, cada vértice se lleva con x real e y reducida. Con afinidad, se abate el plano sobre el cuadro, se dibuja la figura en verdadera magnitud y se lleva a la perspectiva trazando paralelas al eje Y y reduciendo las distancias con c. Para planos cualesquiera se trabaja como en la ortogonal, con trazas, pertenencia y paralelismo, con la ventaja de que el plano frontal no deforma.",
+  "claves": [
+   "Planos frontales: verdadera magnitud",
+   "Horizontales y de perfil: afinidad oblicua",
+   "X y Z se mantienen, Y × c",
+   "Métodos: coordenadas y afinidad",
+   "Planos cualesquiera como en la ortogonal"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C051",
+  "pregunta": "Explica el trazado de la elipse por ocho puntos de una circunferencia horizontal en caballera.",
+  "respuesta": "La circunferencia horizontal se proyecta como una elipse inscrita en el paralelogramo en que se transforma el cuadrado circunscrito. Primero se dibuja ese paralelogramo con sus medianas y diagonales; los cuatro puntos medios de los lados son puntos de tangencia. Después, sobre la arista frontal del paralelogramo, que está en verdadera magnitud, se dibuja una semicircunferencia de radio r con centro en su punto medio; las rectas a 45° desde el centro la cortan en puntos cuya proyección sobre la arista está a r·√2/2 ≈ 0,707·r del centro. Por esos dos puntos se trazan paralelas al eje Y, que cortan a las diagonales en otros cuatro puntos. Finalmente se unen los ocho puntos a mano o con plantilla, respetando la tangencia en los puntos medios. El óvalo de cuatro centros no sirve aquí.",
+  "claves": [
+   "Paralelogramo circunscrito, medianas y diagonales",
+   "Cuatro puntos medios de tangencia",
+   "Semicircunferencia sobre la arista frontal: 0,707·r",
+   "Paralelas al eje Y: cuatro puntos más",
+   "No usar el óvalo isométrico"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C052",
+  "pregunta": "Distingue diámetros conjugados y ejes de una elipse y explica la construcción de Rytz.",
+  "respuesta": "En caballera, las medianas del paralelogramo circunscrito son diámetros conjugados de la elipse, pero no sus ejes, porque el paralelogramo no es rombo ni rectángulo y sus medianas no son perpendiculares. Si se necesitan los ejes, se usa la construcción de Rytz a partir de dos semidiámetros conjugados OP y OQ. Primero se gira OP 90° alrededor del centro O y se obtiene P'. Segundo, se une P' con Q y se halla el punto medio M de P'Q. Tercero, con centro M y radio MO se traza una circunferencia que corta a la recta P'Q en U y V. Las rectas OU y OV son las direcciones de los ejes. Sus longitudes se cruzan: el semieje sobre OU mide QV y el semieje sobre OV mide QU. Con los ejes puede trazarse la elipse con precisión.",
+  "claves": [
+   "Medianas = diámetros conjugados, no ejes",
+   "Giro de OP 90°: P'",
+   "Punto medio M de P'Q",
+   "Circunferencia de radio MO: U y V",
+   "Semiejes cruzados: QV y QU"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C053",
+  "pregunta": "Describe el procedimiento general para dibujar un sólido en perspectiva caballera por el método de la caja.",
+  "respuesta": "Primero se elige la orientación: la cara principal de frente y la menor dimensión en profundidad. Segundo, se dibuja la caja envolvente con las medidas reales en X y Z y reducidas en Y. Tercero, se trazan las caras frontales en verdadera magnitud, incluidas las circunferencias y arcos con compás; en piezas dadas por sus vistas, el alzado se copia tal cual, lo que es una gran ventaja en perfiles complicados. Cuarto, se traslada la cara frontal en profundidad: cada punto se desplaza paralelo a O'Y la distancia reducida, de modo que las caras frontales posteriores son iguales y paralelas a las delanteras. Quinto, se unen los vértices homólogos y se resuelve la visibilidad. La profundidad se toma de la planta o del perfil, siempre multiplicada por el coeficiente.",
+  "claves": [
+   "Orientación: cara principal de frente",
+   "Caja con Y reducida",
+   "Caras frontales en verdadera magnitud",
+   "Traslación paralela a O'Y",
+   "Visibilidad"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C054",
+  "pregunta": "Explica cómo se representan el cilindro y la esfera en axonometría oblicua y qué diferencia hay con la ortogonal.",
+  "respuesta": "El cilindro con el eje perpendicular al cuadro es el caso más cómodo de la caballera: sus bases son dos circunferencias iguales, trazadas con compás, desplazadas c·h en la dirección de O'Y, y las generatrices de contorno son sus tangentes comunes, paralelas al eje Y. Por eso las piezas con agujeros se orientan con sus ejes perpendiculares al cuadro. Un cilindro de eje vertical, en cambio, necesita dos elipses y generatrices verticales tangentes. La esfera marca una diferencia importante: en axonometría oblicua su contorno aparente no es una circunferencia, sino una elipse, porque el cilindro proyectante oblicuo corta al cuadro según una elipse. En la ortogonal el contorno sí es circular. Por esta razón la caballera no se usa para objetos esféricos.",
+  "claves": [
+   "Cilindro de eje perpendicular: dos circunferencias",
+   "Desplazamiento c·h según O'Y",
+   "Cilindro vertical: elipses",
+   "Esfera: contorno elíptico en la oblicua",
+   "En la ortogonal, contorno circular"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C055",
+  "pregunta": "Comenta la tradición oriental de la proyección oblicua y su análisis por David Hockney.",
+  "respuesta": "La pintura china de rollo emplea proyecciones paralelas oblicuas que permiten un recorrido continuo de la escena sin un punto de vista único: el espectador avanza por el rollo y la imagen no converge hacia un punto de fuga. En Japón, los emaki de la época Heian muestran interiores en vista oblicua 'sin techo', convención llamada fukinuki yatai, que deja ver a la vez varias habitaciones. David Hockney analizó este modo de mirar en la película A Day on the Grand Canal with the Emperor of China (1988), contraponiéndolo a la perspectiva occidental de punto de vista fijo. Para el tema, estos ejemplos muestran que la proyección paralela es una tradición cultural con valor expresivo propio y no solo un recurso técnico, y enlazan con la crítica a la perspectiva única.",
+  "claves": [
+   "Rollo chino sin punto de vista único",
+   "Emaki Heian y fukinuki yatai",
+   "Hockney, película de 1988",
+   "Proyección paralela como tradición cultural",
+   "Crítica a la perspectiva de punto fijo"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C056",
+  "pregunta": "Explica el origen de los nombres 'caballera' y 'militar' y el papel de la proyección paralela en la arquitectura moderna.",
+  "respuesta": "Según la explicación tradicional, los nombres proceden de la fortificación de los siglos XVI a XVIII: el 'caballero' era una plataforma elevada desde la que se dominaba la obra, y la vista militar mostraba los planos de las plazas fuertes con volumen. Esta etimología no está verificada y conviene presentarla con prudencia. En la arquitectura moderna, la proyección paralela se usa como alternativa a la perspectiva cónica: Choisy (1899), las vanguardias de De Stijl y el constructivismo y el movimiento moderno la emplean para mostrar el objeto sin un punto de vista privilegiado. Massimo Scolari estudió esta tradición como 'antiperspectiva' en Oblique Drawing (2012). Hoy se usa también en mobiliario, packaging, planos de evacuación, cómic y videojuegos de vista cenital oblicua.",
+  "claves": [
+   "Etimología tradicional de la fortificación (no verificada)",
+   "Alternativa a la cónica",
+   "Choisy, De Stijl, constructivismo",
+   "Scolari: antiperspectiva (2012)",
+   "Usos actuales"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C057",
+  "pregunta": "Propón una situación de aprendizaje que trabaje la perspectiva caballera y la militar.",
+  "respuesta": "Propondría 'Mi barrio en militar, mi objeto en caballera', ligada al criterio 3.5 de DTAAPD I y al 7.4 de EPVA de 3.º de ESO. En 3.º, el alumnado dibuja en caballera con c = ½ un objeto cotidiano formado por prismas y cilindros, como un altavoz o una caja de pinturas, con la cara principal de frente. En Bachillerato, a partir del plano catastral de una manzana del entorno, cuya planta está en verdadera magnitud, construye una perspectiva militar de los volúmenes y compara el efecto con c_z = 1 y c_z = ⅔. Después resuelve un reto de envase con tapa cilíndrica razonando qué cara poner de frente, y elabora una tabla de ventajas e inconvenientes frente a la isométrica. Se atiende a la diversidad con papel cuadriculado y plantillas de 45°, y como ampliación se demuestra el teorema de Pohlke con geometría dinámica.",
+  "claves": [
+   "Caballera de un objeto cotidiano (EPVA 7.4)",
+   "Militar desde un plano catastral",
+   "Comparación de coeficientes del eje Z",
+   "Envase con tapa cilíndrica (DTAAPD I 3.5)",
+   "Diversidad y ampliación con Pohlke"
+  ],
+  "seccion": "3. Tema 50. Sistema axonométrico oblicuo. Fundamentos. Escalas gráficas y reducciones. Representación de figuras planas y de sólidos"
+ },
+ {
+  "id": "DAXOCO-C058",
+  "pregunta": "Explica por qué el estudio de las sombras es una aplicación de los sistemas de representación.",
+  "respuesta": "Para el dibujo técnico, la sombra es una proyección: la sombra de un punto es la proyección de ese punto desde el foco de luz sobre la superficie que la recibe. El foco luminoso hace el papel del centro de proyección y el suelo, la pared o cualquier superficie hacen de plano de proyección. Si el foco está en el infinito, como el Sol, los rayos son paralelos y la sombra es una proyección cilíndrica; si es un foco puntual, como una vela, es una proyección central. Por eso el mismo principio, la intersección del rayo con la superficie receptora, se aplica en diédrico, en axonometría y en cónica, cambiando solo el modo de representar los rayos. Para el dibujo artístico, además, la sombra modela el volumen, ancla el objeto al suelo y crea atmósfera.",
+  "claves": [
+   "Sombra = proyección desde el foco",
+   "Foco = centro de proyección",
+   "Luz paralela: cilíndrica; foco puntual: central",
+   "Mismo principio en todos los sistemas",
+   "Valor expresivo en dibujo artístico"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C059",
+  "pregunta": "Clasifica los focos luminosos y relaciona cada tipo con un modelo de proyección.",
+  "respuesta": "Hay tres tipos de foco. El foco impropio está en el infinito y emite rayos paralelos; se modela como una proyección cilíndrica y su ejemplo práctico es el Sol. El foco propio o puntual está a distancia finita y sus rayos divergen desde un punto; se modela como una proyección cónica o central, como ocurre con una vela, una bombilla o una farola. El foco extenso tiene superficie y emite desde muchos puntos, de modo que equivale a varias proyecciones superpuestas; son ejemplos una ventana, un cielo nublado o una lámpara con pantalla. En dibujo técnico se trabaja con focos impropios o puntuales, que dan sombras de borde nítido. En dibujo artístico interesa el foco extenso, porque produce penumbra y bordes suaves, lo que informa del tipo de luz.",
+  "claves": [
+   "Impropio: rayos paralelos, cilíndrica",
+   "Puntual: rayos divergentes, central",
+   "Extenso: proyecciones superpuestas",
+   "Ejemplos de cada uno",
+   "Técnico frente a artístico"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C060",
+  "pregunta": "Define sombra propia, sombra arrojada, sombra autoarrojada y separatriz.",
+  "respuesta": "La sombra propia es la parte de la superficie de un cuerpo que no recibe luz porque está orientada en sentido contrario al foco. La sombra arrojada o proyectada es la zona de otra superficie, o del propio cuerpo, a la que no llega la luz porque el cuerpo se interpone; cuando cae sobre el mismo cuerpo se llama autoarrojada. La separatriz, o línea de separación de sombra propia, es la línea que separa en el cuerpo la parte iluminada de la sombra propia; es el lugar de los puntos en que los rayos son tangentes a la superficie. El contorno de la sombra arrojada es la sombra de la separatriz. El currículo de Dibujo Artístico I usa la expresión 'sombras propias y proyectadas', donde 'proyectada' equivale a 'arrojada'.",
+  "claves": [
+   "Sombra propia: cara opuesta al foco",
+   "Arrojada o proyectada: el cuerpo se interpone",
+   "Autoarrojada: sobre el propio cuerpo",
+   "Separatriz: rayos tangentes",
+   "Contorno de la arrojada = sombra de la separatriz"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C061",
+  "pregunta": "Explica qué son la umbra y la penumbra y su interés en el dibujo artístico.",
+  "respuesta": "Con un foco extenso, cada punto del foco produce su propia sombra. La zona que no recibe luz de ningún punto del foco es la umbra, la sombra plena; a su alrededor aparece la penumbra, que recibe luz de una parte del foco y forma una transición gradual hacia la zona iluminada. En dibujo técnico se trabaja con focos puntuales o impropios, que no producen penumbra, y las sombras tienen bordes nítidos. En dibujo artístico, en cambio, la anchura de la penumbra y la dureza del borde informan del tipo de luz: una luz dura, como el sol directo o un foco pequeño, da bordes nítidos; una luz suave, como un cielo nublado o una ventana grande, da bordes difusos. Así lo recoge Dibujo Artístico I al hablar de luces suaves o duras.",
+  "claves": [
+   "Umbra: sin luz de ningún punto del foco",
+   "Penumbra: luz de parte del foco",
+   "Técnico: sin penumbra",
+   "Borde nítido = luz dura; difuso = luz suave",
+   "Dibujo Artístico I: luces suaves o duras"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C062",
+  "pregunta": "Describe la gradación tonal del claroscuro en un cuerpo curvo iluminado.",
+  "respuesta": "El análisis clásico de un cuerpo curvo, de la luz a la sombra, distingue varias zonas. El brillo o luz máxima es el punto donde la luz se refleja directamente hacia el observador. Le siguen la luz y el medio tono o penumbra, que es la transición gradual. Después está la separatriz o línea de terminador, donde los rayos son tangentes, y la sombra propia. Dentro de la sombra propia, junto a su borde, aparece la luz reflejada, el rebote del entorno que la aclara ligeramente. Finalmente, fuera del cuerpo está la sombra arrojada, más oscura cerca del objeto. Leonardo da Vinci distinguió la ombra primitiva, la propia, de la ombra derivativa, la arrojada, en las notas recopiladas en el Trattato della pittura, publicado en 1651.",
+  "claves": [
+   "Brillo, luz y medio tono",
+   "Separatriz o terminador",
+   "Sombra propia y luz reflejada",
+   "Sombra arrojada más oscura junto al objeto",
+   "Leonardo: ombra primitiva y derivativa"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C063",
+  "pregunta": "Enuncia los principios geométricos para hallar la sombra de un punto y de una recta.",
+  "respuesta": "La sombra de un punto es la intersección del rayo luminoso que pasa por él con la superficie que recibe la sombra; se resuelve como una intersección recta-superficie. La sombra de una recta sobre un plano es la intersección del plano de luz, que contiene la recta y los rayos que la tocan, con el plano receptor; en la práctica basta unir las sombras de dos de sus puntos. La sombra de una recta pasa por la traza de la recta con el plano receptor: si un segmento toca el suelo en A₁, su sombra parte de A₁. Si la sombra cae sobre dos planos, se quiebra en un punto de su arista común. Y cuando el rayo de un punto corta antes a un plano que no está en el campo, esa sombra virtual sirve como punto auxiliar.",
+  "claves": [
+   "Sombra de punto: rayo ∩ superficie",
+   "Sombra de recta: plano de luz ∩ receptor",
+   "Pasa por la traza de la recta",
+   "Quiebre en la arista común",
+   "Sombra virtual auxiliar"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C064",
+  "pregunta": "Compara las sombras de rectas verticales sobre el suelo con luz paralela y con foco puntual.",
+  "respuesta": "Con luz paralela, las sombras de rectas paralelas sobre un mismo plano son paralelas; en particular, las sombras de las verticales sobre el suelo son paralelas a la proyección horizontal del rayo. Además, la sombra de un segmento paralelo al plano receptor es un segmento paralelo e igual, y la sombra de una figura paralela a ese plano es igual a la figura. Con foco puntual, en cambio, las sombras de las verticales sobre el suelo convergen en el pie del foco, F₁, y la sombra de una figura paralela al plano receptor es semejante a ella, por una homotecia de centro el foco. Es la diferencia entre la luz del sol en un exterior y la de una farola o una lámpara en una escena nocturna o de interior, y se observa fácilmente fotografiando postes o lápices.",
+  "claves": [
+   "Luz paralela: sombras de verticales paralelas",
+   "Paralelas a la proyección horizontal del rayo",
+   "Figura paralela: sombra igual",
+   "Foco puntual: convergen en F₁",
+   "Figura paralela: sombra semejante (homotecia)"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C065",
+  "pregunta": "Explica el orden correcto para resolver las sombras de un sólido y su aplicación a los poliedros.",
+  "respuesta": "En los sólidos, el orden lógico es hallar primero la separatriz, que delimita la sombra propia, y después la sombra arrojada como sombra de la separatriz. Buscar primero la arrojada y después la propia es una trampa típica. En los poliedros, sin embargo, puede invertirse el proceso. Con luz paralela sobre el suelo se halla la sombra de cada vértice; el contorno de la sombra arrojada es el polígono convexo envolvente de esas sombras y de la base apoyada. Las aristas del sólido cuyas sombras forman ese contorno son la separatriz, y las caras situadas al otro lado son sombra propia. Como comprobación, una cara está iluminada si el foco está en el mismo semiespacio que su normal exterior. En un prisma recto, la sombra de la cara superior es igual a ella y trasladada.",
+  "claves": [
+   "Primero separatriz, después arrojada",
+   "Poliedros: sombras de los vértices",
+   "Envolvente convexa = contorno",
+   "Aristas del contorno = separatriz",
+   "Comprobación con la normal exterior"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C066",
+  "pregunta": "Explica cómo se determinan la separatriz y la sombra arrojada de un cilindro y de un cono.",
+  "respuesta": "En un cilindro de eje vertical, el plano de luz tangente, paralelo al eje y a los rayos, lo toca según dos generatrices, que son la separatriz. Sobre el suelo, la sombra arrojada está formada por la base y por la sombra de la base superior, que es una circunferencia igual trasladada, unidas por sus tangentes comunes. En un cono se halla primero la sombra del vértice sobre el plano de la base; desde ella se trazan las tangentes a la base, que limitan la sombra arrojada, y las generatrices que pasan por los puntos de tangencia forman la separatriz. Si la sombra del vértice cae dentro de la base, no hay tangentes: el cono está totalmente iluminado, o totalmente en sombra si la luz llega desde abajo.",
+  "claves": [
+   "Cilindro: plano de luz tangente, dos generatrices",
+   "Arrojada: base y circunferencia trasladada",
+   "Cono: sombra del vértice y tangentes",
+   "Separatriz: generatrices de tangencia",
+   "Sombra del vértice dentro de la base"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C067",
+  "pregunta": "Explica las sombras de la esfera con luz paralela y con foco puntual.",
+  "respuesta": "Con luz paralela, la separatriz de una esfera es el círculo máximo perpendicular a los rayos: los rayos son tangentes a la esfera en los puntos de esa circunferencia. Su proyección y la sombra arrojada sobre un plano son, en general, elipses, porque la sombra es la intersección del cilindro de luz tangente con el plano receptor. Con un foco puntual, el cono de luz tangente toca la esfera en una circunferencia que no es máxima, sino un círculo menor, más pequeño cuanto más cerca está el foco; la parte iluminada es, por tanto, menor que media esfera. Este caso se plantea como ampliación para el alumnado avanzado y relaciona el tema con las secciones cónicas, porque la sombra arrojada depende de cómo corta el plano receptor al cilindro o al cono de luz.",
+  "claves": [
+   "Luz paralela: círculo máximo perpendicular a los rayos",
+   "Sombra arrojada: elipse en general",
+   "Foco puntual: círculo menor",
+   "Iluminada menos de media esfera",
+   "Relación con las cónicas"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C068",
+  "pregunta": "Explica cómo se halla en diédrico la sombra de un punto con luz convencional.",
+  "respuesta": "Por convenio, el rayo es paralelo a la diagonal del cubo cuyas caras son paralelas a los planos de proyección: sus dos proyecciones forman 45° con la línea de tierra, la vertical descendiendo hacia la derecha y la horizontal ascendiendo hacia la LT, también hacia la derecha. El rayo real forma con el plano horizontal unos 35°16'. Para hallar la sombra se trazan por P₁ y P₂ las proyecciones del rayo y se buscan sus trazas. La sombra real es la primera traza que alcanza el rayo. Si la cota es mayor que el alejamiento, la sombra cae en el plano vertical, desplazada a la derecha y hacia abajo una distancia igual al alejamiento; si el alejamiento es mayor, cae en el horizontal, desplazada a la derecha y hacia la LT una distancia igual a la cota. La otra traza es la sombra virtual.",
+  "claves": [
+   "Rayo paralelo a la diagonal del cubo",
+   "Proyecciones a 45°; rayo real a 35°16'",
+   "Sombra real = primera traza",
+   "c > a: plano vertical desplazada a",
+   "a > c: plano horizontal desplazada c"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C069",
+  "pregunta": "Explica qué ocurre cuando la sombra de una recta cae en parte sobre el plano horizontal y en parte sobre el vertical en diédrico.",
+  "respuesta": "La sombra de una recta o de una figura se obtiene con las sombras de sus puntos. Si unos puntos tienen su sombra en el plano horizontal y otros en el vertical, la sombra de la recta se quiebra en la línea de tierra, que es la arista común de los dos planos receptores. Para hallar el punto de quiebre se usan las sombras virtuales: se obtiene la sombra virtual de un extremo sobre el plano en el que no cae su sombra real y se une con la sombra real del otro extremo en ese mismo plano; el corte con la LT es el punto de quiebre. Desde él se completa la sombra en el otro plano. El método se aplica a sólidos apoyados en el horizontal y, en arquitectura clásica, dio lugar a la esciagrafía, el estudio de las sombras en alzados.",
+  "claves": [
+   "Sombras de los puntos",
+   "Quiebre en la línea de tierra",
+   "Sombras virtuales para el quiebre",
+   "Completar en el otro plano",
+   "Esciagrafía"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C070",
+  "pregunta": "Explica cómo se construye en axonometría la sombra de un cubo apoyado en el suelo con luz paralela.",
+  "respuesta": "La luz se da con un rayo l, su proyección directa, y su proyección secundaria l₁ sobre XOY. La sombra de un punto A sobre el suelo se obtiene trazando por A' una paralela a l y por A'₁ una paralela a l₁; su intersección es la sombra. Para el cubo se hallan las sombras de los cuatro vértices superiores. El contorno de la sombra arrojada es la envolvente convexa de esas sombras y de la base. La separatriz está formada por las aristas cuyas sombras forman el contorno, y las caras de sombra propia son las orientadas en sentido contrario a la luz. Por último se resuelve la visibilidad: la parte de la sombra arrojada oculta por el cubo no se ve. En el práctico conviene diferenciar la sombra propia y la arrojada con rayados de distinta densidad.",
+  "claves": [
+   "Luz dada por l y l₁",
+   "Sombra de un punto: paralelas a l y l₁",
+   "Sombras de los vértices superiores",
+   "Envolvente convexa y separatriz",
+   "Visibilidad y rayados distintos"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C071",
+  "pregunta": "Explica cómo se halla en axonometría la sombra de un punto sobre una pared vertical.",
+  "respuesta": "Se parte de la sombra sobre el suelo. Por la proyección secundaria A'₁ se traza una paralela a l₁ hasta cortar la traza de la pared con el suelo: ese es el punto de quiebre. Desde él se sube con una paralela a O'Z hasta cortar la recta trazada por A' paralela al rayo l; ese corte es la sombra del punto sobre la pared. En consecuencia, la sombra de una arista vertical sobre una pared vertical es vertical, ya que ambas son paralelas. El procedimiento es idéntico en la axonometría oblicua, caballera o militar, porque también conserva el paralelismo y la luz se define igualmente con l y l₁. Con foco puntual se sustituyen las paralelas por rectas que pasan por el foco F' y su pie F'₁.",
+  "claves": [
+   "Paralela a l₁ por A'₁ hasta el pie de la pared",
+   "Subida paralela a O'Z",
+   "Corte con la paralela a l por A'",
+   "Sombra de vertical sobre pared: vertical",
+   "Igual en oblicua; foco puntual con F y F₁"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C072",
+  "pregunta": "Explica los tres casos de sombras con luz solar en perspectiva cónica.",
+  "respuesta": "En cónica los rayos paralelos no se ven paralelos, sino que concurren en su punto de fuga L, y sus proyecciones horizontales fugan en L₁, situado en la línea del horizonte en la vertical de L. Si el sol está de frente, delante del observador y detrás del cuadro, en contraluz, L está por encima del horizonte y las sombras sobre el suelo vienen hacia el observador, alejándose de L₁. Si el sol está detrás del observador, L queda por debajo del horizonte y las sombras se alejan hacia L₁. Si el sol es lateral, los rayos son paralelos al cuadro y no tienen punto de fuga: se dibujan paralelos con su inclinación real y las sombras son paralelas a la línea de tierra. Dibujar sombras paralelas fuera de este último caso es un error frecuente.",
+  "claves": [
+   "L: fuga de los rayos; L₁ en la LH",
+   "Sol de frente: L sobre la LH, sombras hacia el observador",
+   "Sol detrás: L bajo la LH, sombras hacia L₁",
+   "Sol lateral: rayos paralelos, sombras paralelas a la LT",
+   "Error: sombras paralelas siempre"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C073",
+  "pregunta": "Explica cómo se construye en cónica la sombra de un poste con un foco puntual y cómo sube una sombra por una pared.",
+  "respuesta": "Con un foco puntual, como una farola, se dan el foco F y su pie F₁ sobre el suelo, ambos en perspectiva. Para un poste vertical AA₁ se traza la recta F₁A₁, que da la dirección de la sombra sobre el suelo, y la recta FA; su corte es la sombra S del extremo A, y A₁S es la sombra del poste. Las sombras de todas las verticales convergen en F₁. Si la sombra encuentra una pared, avanza sobre el suelo hasta el pie de la pared, el punto de quiebre Q, y allí cambia de plano. Con luz paralela, la sombra de una vertical sobre una pared vertical es vertical y sube desde Q hasta cortar la recta LA. Sobre un plano inclinado se usa el plano de luz que contiene la arista: su intersección con el plano inclinado da la dirección de la sombra.",
+  "claves": [
+   "Foco F y pie F₁",
+   "Rectas F₁A₁ y FA: sombra S",
+   "Verticales convergen en F₁",
+   "Quiebre Q al pie de la pared",
+   "Plano inclinado: plano de luz"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C074",
+  "pregunta": "Comenta el uso expresivo de la sombra en la pintura barroca con ejemplos.",
+  "respuesta": "En el Barroco la sombra se convierte en recurso narrativo. Caravaggio, en La vocación de san Mateo (1599-1600), usa un foco lateral fuerte, el tenebrismo: la luz entra en diagonal, recorta las figuras sobre un fondo oscuro y guía la mirada hacia el gesto de Cristo y hacia Mateo, de modo que la luz cuenta la historia. Georges de La Tour pinta con la llama de una vela como foco puntual, por ejemplo en La Magdalena penitente (hacia 1640): la luz cercana produce sombras divergentes y una atmósfera íntima y silenciosa. Ya en el siglo XVIII, Joseph Wright of Derby, en Experimento con un pájaro en una bomba de aire (1768), usa una única fuente central para dramatizar una escena científica. Estos ejemplos permiten relacionar la geometría de los focos con la intención expresiva.",
+  "claves": [
+   "Caravaggio: tenebrismo y foco lateral",
+   "La vocación de san Mateo (1599-1600)",
+   "La Tour: vela como foco puntual",
+   "Wright of Derby (1768)",
+   "Geometría del foco e intención expresiva"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C075",
+  "pregunta": "Comenta el tratamiento de la sombra en el arte y la teoría del siglo XX.",
+  "respuesta": "En el siglo XX la sombra se usa para inquietar y para construir atmósferas. Giorgio de Chirico, en Misterio y melancolía de una calle (1914), pinta sombras largas y contradictorias, incompatibles con una sola fuente de luz, que crean una sensación de amenaza. Edward Hopper, en Early Sunday Morning (1930), construye la soledad urbana con una luz rasante que alarga las sombras de los elementos de la fachada. En la teoría, Ernst Gombrich dedicó a la sombra arrojada la exposición y el libro Shadows (National Gallery de Londres, 1995); Michael Baxandall estudió su percepción en Las sombras y el Siglo de las Luces (1995), y Victor Stoichita escribió una Breve historia de la sombra (1997) a partir del mito de Butades narrado por Plinio. En arquitectura, Le Corbusier habló del juego de los volúmenes bajo la luz.",
+  "claves": [
+   "De Chirico (1914): sombras contradictorias",
+   "Hopper (1930): luz rasante",
+   "Gombrich, Shadows (1995)",
+   "Baxandall (1995) y Stoichita (1997)",
+   "Le Corbusier: volúmenes bajo la luz"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C076",
+  "pregunta": "Propón una situación de aprendizaje interdisciplinar sobre luces y sombras.",
+  "respuesta": "Propondría 'Escenografía con luz', ligada al criterio 3.2 de DTAAPD II y al bloque D de Dibujo Artístico I, en colaboración con Música o con el grupo de teatro. Primero se construye una maqueta sencilla de escenografía con volúmenes blancos: cubos, cilindros y una escalera. Después se fotografía con un foco puntual, una linterna, y con luz paralela aproximada, la luz solar del patio, para observar la convergencia o el paralelismo de las sombras. En una lámina técnica se dibuja la perspectiva cónica de la maqueta con las sombras construidas, con L y L₁ o con F y F₁, y se compara con la fotografía. En una lámina artística se representa la misma escena en claroscuro, analizando brillo, medio tono, separatriz, luz reflejada y sombra arrojada. Se evalúa con rúbrica y reflexión escrita sobre el proceso.",
+  "claves": [
+   "Criterio 3.2 de DTAAPD II y DA I",
+   "Maqueta con volúmenes blancos",
+   "Foco puntual frente a luz solar",
+   "Lámina técnica en cónica con sombras",
+   "Lámina de claroscuro y rúbrica"
+  ],
+  "seccion": "4. Tema 51. Sombras propias y arrojadas en los distintos sistemas de representación"
+ },
+ {
+  "id": "DAXOCO-C077",
+  "pregunta": "Define el sistema cónico y explica su principal ventaja e inconveniente frente a la axonometría.",
+  "respuesta": "El sistema cónico es una proyección central: el centro de proyección es el punto de vista, el ojo del observador, y el plano de proyección es el plano del cuadro. La perspectiva de un punto es la intersección con el cuadro del rayo visual que une el punto con el ojo. Su gran ventaja es que se parece a la visión humana y a la fotografía: representa los objetos como los vería un observador situado en un lugar concreto, por eso es el sistema de la pintura desde el Renacimiento, de la arquitectura cuando quiere convencer y del cómic o el cine. Su inconveniente es que no permite medir directamente, porque las magnitudes se deforman con la distancia y no se conserva el paralelismo. La axonometría, en cambio, es cilíndrica, conserva el paralelismo y permite medir con coeficientes.",
+  "claves": [
+   "Proyección central desde el ojo",
+   "Perspectiva = rayo visual ∩ cuadro",
+   "Ventaja: semejanza con la visión",
+   "Inconveniente: no se mide directamente",
+   "Contraste con la axonometría"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C078",
+  "pregunta": "Enumera y define los elementos principales del sistema cónico.",
+  "respuesta": "El plano del cuadro es el plano vertical sobre el que se proyecta, es decir, el dibujo. El plano geometral es el plano horizontal del suelo, y su intersección con el cuadro es la línea de tierra. El punto de vista V es el ojo del observador, y su proyección ortogonal sobre el cuadro es el punto principal P. La distancia VP es la distancia principal. El plano del horizonte es el plano horizontal que pasa por V, y su intersección con el cuadro es la línea del horizonte, que contiene a P; su distancia a la LT es la altura del horizonte, igual a la altura del ojo. El punto de estación V₁ es la proyección de V sobre el geometral. Los puntos de distancia están en la LH a distancia d de P. El plano neutro es paralelo al cuadro por V.",
+  "claves": [
+   "Cuadro, geometral y línea de tierra",
+   "Punto de vista y punto principal",
+   "Distancia principal",
+   "Línea y altura del horizonte",
+   "Punto de estación, puntos de distancia y plano neutro"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C079",
+  "pregunta": "Explica qué es el cono visual y qué consecuencias prácticas tiene al plantear una perspectiva.",
+  "respuesta": "El cono visual es el cono de vértice el punto de vista y eje el rayo principal VP que contiene lo que se dibuja sin deformación molesta. Por convenio se limita a una abertura total de unos 60°, es decir, 30° a cada lado del eje. Los objetos situados fuera de él aparecen deformados en el dibujo aunque la construcción sea geométricamente correcta: las esferas se alargan, los ángulos rectos se abren y las columnas de los bordes se ensanchan. En la práctica se traduce en una regla sencilla: el objeto debe caber en un círculo de radio aproximadamente d·tan 30° ≈ 0,58·d alrededor del punto principal. Por eso, al colocar el punto de estación en el método del arquitecto, hay que comprobar que el objeto queda dentro de ese ángulo; si no, se aleja el observador.",
+  "claves": [
+   "Cono de vértice V y eje VP",
+   "Abertura convencional de 60°",
+   "Deformación fuera del cono",
+   "Regla: radio ≈ 0,58·d",
+   "Comprobar al situar el punto de estación"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C080",
+  "pregunta": "Explica qué propiedades conserva y cuáles no la proyección central.",
+  "respuesta": "La proyección central conserva la incidencia, de modo que un punto de una recta se proyecta en la proyección de la recta; conserva la alineación y la razón doble de cuatro puntos alineados. En cambio, no conserva el paralelismo, salvo para las rectas paralelas al cuadro, ni las longitudes, ni los ángulos, ni la razón simple: el punto medio de un segmento en profundidad no se proyecta en el punto medio de su perspectiva. Por eso, para dividir un segmento en perspectiva se usan las diagonales o rectas auxiliares paralelas al cuadro. Además, cada plano se transforma en el cuadro mediante una homología: el geometral abatido y su perspectiva son homológicos, con eje la LT, centro el punto de vista abatido y recta límite la LH. Esta relación fundamenta el método del abatimiento.",
+  "claves": [
+   "Conserva incidencia, alineación y razón doble",
+   "No conserva paralelismo, longitudes, ángulos ni razón simple",
+   "División con diagonales o rectas frontales",
+   "Homología del geometral",
+   "Eje LT, centro Vo, recta límite LH"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C081",
+  "pregunta": "Explica la homología que relaciona el geometral abatido y su perspectiva.",
+  "respuesta": "Si se abate el plano geometral sobre el cuadro alrededor de la línea de tierra, la figura abatida y su perspectiva están relacionadas por una homología. Su eje es la línea de tierra, porque los puntos del geometral situados en el cuadro coinciden con su perspectiva. Su centro es el punto de vista abatido Vo, situado en la vertical de P a la distancia d de la línea del horizonte, porque los rayos que unen cada punto abatido con su perspectiva pasan por él. Su recta límite es la línea del horizonte, que es la perspectiva de la recta del infinito del geometral. Gracias a ella, cada punto de la planta abatida se lleva a la perspectiva cortando la recta que lo une con Vo con una recta auxiliar que vaya a su fuga. Así se dibujan figuras libres y curvas sin calcular puntos de fuga.",
+  "claves": [
+   "Abatimiento del geometral sobre el cuadro",
+   "Eje: línea de tierra",
+   "Centro: punto de vista abatido Vo",
+   "Recta límite: línea del horizonte",
+   "Permite dibujar curvas y figuras libres"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C082",
+  "pregunta": "Explica cómo se representa un punto en perspectiva cónica y cómo se interpretan sus posiciones.",
+  "respuesta": "Un punto A del espacio se representa por su perspectiva A' y por la perspectiva A'₁ de su proyección sobre el geometral, su pie. Ambas están en la misma vertical, porque la recta AA₁ es vertical, paralela al cuadro, y se proyecta vertical. Si el punto está en el geometral, A' coincide con A'₁ por debajo de la LH. Si está a la altura del ojo, A' cae sobre la LH, y si está por encima del ojo, por encima de ella. Si está en el cuadro, se ve en su posición real y su altura sobre la LT es la verdadera. Si está en el plano neutro, su perspectiva está en el infinito, y si está detrás del observador, su perspectiva es virtual. La altura aparente disminuye al alejarse y los puntos muy lejanos del geometral se acercan a la LH.",
+  "claves": [
+   "Perspectiva A' y pie A'₁ en la misma vertical",
+   "En el geometral: coinciden bajo la LH",
+   "A la altura del ojo: sobre la LH",
+   "En el cuadro: verdadera magnitud",
+   "Plano neutro: infinito"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C083",
+  "pregunta": "Explica cómo queda determinada una recta en perspectiva cónica y qué consecuencia tiene.",
+  "respuesta": "Una recta queda determinada por dos puntos notables. La traza T es el punto donde la recta corta al cuadro y está en su posición real. El punto de fuga F es la perspectiva de su punto del infinito, y se obtiene como la intersección con el cuadro de la paralela a la recta trazada por el punto de vista. La perspectiva de la recta es la recta TF. La consecuencia clave es que todas las rectas paralelas entre sí tienen el mismo punto de fuga, porque su paralela por el ojo es la misma. Así, las perpendiculares al cuadro fugan en el punto principal P, las horizontales fugan en la LH, las horizontales a 45° con el cuadro fugan en los puntos de distancia, y las rectas paralelas al cuadro no tienen fuga y se dibujan paralelas a sí mismas.",
+  "claves": [
+   "Traza: corte con el cuadro",
+   "Punto de fuga: paralela por el ojo",
+   "Perspectiva = recta TF",
+   "Rectas paralelas, misma fuga",
+   "Casos: P, LH, D y paralelas al cuadro"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C084",
+  "pregunta": "Explica cómo se calcula la posición del punto de fuga de una recta horizontal y pon un ejemplo.",
+  "respuesta": "El punto de fuga de una recta horizontal está en la línea del horizonte, porque la paralela trazada por el ojo es horizontal. Si la recta forma un ángulo α con el cuadro, la paralela por V forma ese mismo ángulo con él y corta a la LH a una distancia de P igual a PF = d·cot α, donde d es la distancia principal. Por ejemplo, si α = 45°, PF = d: el punto de fuga es el punto de distancia. Si α = 30°, PF = d·cot 30° ≈ 1,73·d, y si α = 60°, PF ≈ 0,58·d. Para una recta inclinada contenida en un plano vertical, el punto de fuga está en la vertical del punto de fuga de su proyección horizontal F₁, por encima de la LH si asciende al alejarse y por debajo si desciende.",
+  "claves": [
+   "Horizontales fugan en la LH",
+   "PF = d·cot α",
+   "α = 45°: punto de distancia",
+   "Ejemplos 30° y 60°",
+   "Inclinadas: en la vertical de F₁"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C085",
+  "pregunta": "Explica cómo se representa un plano en perspectiva cónica y las relaciones de pertenencia e intersección.",
+  "respuesta": "Un plano se determina por su traza, que es su intersección con el cuadro, y por su línea de fuga, intersección con el cuadro del plano paralelo trazado por el punto de vista. Traza y línea de fuga son siempre paralelas. Los planos horizontales tienen por línea de fuga la LH; los verticales, una vertical; los perpendiculares al cuadro, una recta que pasa por P; los paralelos al cuadro no tienen línea de fuga. Una recta está en un plano si su traza está en la traza del plano y su punto de fuga en su línea de fuga. La intersección de dos planos es la recta que une el punto común de sus trazas con el punto común de sus líneas de fuga, que es el punto de fuga de la intersección. Los planos paralelos comparten línea de fuga.",
+  "claves": [
+   "Traza y línea de fuga paralelas",
+   "Horizontal: LH; vertical: vertical; perpendicular al cuadro: por P",
+   "Pertenencia de recta a plano",
+   "Intersección de planos",
+   "Planos paralelos: misma línea de fuga"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C086",
+  "pregunta": "Explica el método de trazas y fugas y por qué es la base de los demás métodos perspectivos.",
+  "respuesta": "El método de trazas y fugas, o método directo, dibuja cada arista del objeto uniendo su traza con su punto de fuga. Para aplicarlo hay que conocer las trazas, a menudo prolongando las aristas hasta el cuadro, y los puntos de fuga, que se calculan a partir del ángulo de cada dirección con el cuadro. Los puntos del objeto se obtienen como intersecciones de las perspectivas de las aristas que concurren en ellos. Es la base de los demás métodos porque todos ellos son maneras de obtener trazas y fugas de forma más cómoda: el de los puntos de distancia usa las diagonales a 45°, el de los puntos métricos lleva medidas sobre la LT, el del arquitecto obtiene posiciones con rayos visuales y el del abatimiento usa la homología. Entender este método da sentido al resto.",
+  "claves": [
+   "Arista = traza + punto de fuga",
+   "Prolongar aristas hasta el cuadro",
+   "Fugas según el ángulo de cada dirección",
+   "Vértices por intersección",
+   "Fundamento de los demás métodos"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C087",
+  "pregunta": "Explica paso a paso el método de los rayos visuales o del arquitecto.",
+  "respuesta": "Se parte de la planta del objeto colocada en el geometral junto a la traza del cuadro, y del punto de estación V₁ situado a la distancia principal d. Primero, por V₁ se trazan paralelas a las direcciones principales de la planta hasta cortar la traza del cuadro; esos puntos se llevan a la LH del dibujo y son los puntos de fuga. Segundo, se unen V₁ con cada vértice de la planta: los cortes de estos rayos visuales con la traza del cuadro dan la posición horizontal de cada vértice en la perspectiva, que se baja al dibujo con verticales. Tercero, las alturas solo se miden en verdadera magnitud sobre el cuadro, en la arista que lo toca o en una línea de alturas, y se llevan hacia la fuga correspondiente. Por último se unen los vértices con sus puntos de fuga y se comprueba. Es el método más seguro para el práctico.",
+  "claves": [
+   "Planta, traza del cuadro y V₁",
+   "Fugas con paralelas por V₁",
+   "Rayos visuales: posiciones horizontales",
+   "Alturas desde el cuadro o línea de alturas",
+   "Método más seguro y usado en arquitectura"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C088",
+  "pregunta": "Explica el método de los puntos de distancia en una perspectiva frontal.",
+  "respuesta": "Se sitúan la LT, la LH, el punto principal P y el punto de distancia D, a la distancia d de P. Para dibujar un cuadrado apoyado en el geometral con un lado AB en el cuadro, se lleva AB en verdadera magnitud sobre la LT y se unen A y B con P, ya que son perpendiculares al cuadro. Después se une A con D: es la diagonal del cuadrado, que forma 45° y corta a BP en C. Por C se traza la paralela a la LT hasta AP y se obtiene el cuarto vértice. Para situar un punto a una profundidad p sobre AP, se lleva p sobre la LT desde A hacia el lado contrario a D y se une esa marca con D: la diagonal convierte la anchura en profundidad. Si D queda fuera del papel, se usan puntos reducidos D/2 o D/3 llevando también la misma fracción de la medida.",
+  "claves": [
+   "LT, LH, P y D",
+   "Lado en verdadera magnitud y fugas a P",
+   "Diagonal a 45° hacia D",
+   "Profundidad llevada al lado contrario a D",
+   "Puntos de distancia reducidos"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C089",
+  "pregunta": "Explica el método de los puntos métricos o de medida y su justificación.",
+  "respuesta": "Para cada dirección horizontal con fuga F existe en la LH un punto métrico M tal que la distancia FM es igual a la distancia real FV del punto de fuga al ojo. Para obtenerlo se usa el punto de vista abatido Vo, situado en la vertical de P a la distancia d de la LH, y se traza un arco de centro F y radio FVo hasta cortar la LH; M queda del lado de P. Para llevar longitudes reales sobre una recta TF que parte de su traza T en la LT, se miden sobre la LT a partir de T, hacia el lado de F, y se une cada marca con M: los cortes con TF son los puntos buscados. Se justifica porque el triángulo formado por T, el punto real y su marca en la LT es isósceles, y su base es paralela a la dirección VM. Cada dirección necesita su propio punto métrico.",
+  "claves": [
+   "FM = FV",
+   "Obtención con Vo y un arco de centro F",
+   "Medidas sobre la LT desde T hacia F",
+   "Unir con M y cortar TF",
+   "Triángulo isósceles; un M por dirección"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C090",
+  "pregunta": "Compara el método del abatimiento del geometral con el método de la cuadrícula.",
+  "respuesta": "El método del abatimiento abate el geometral sobre el cuadro alrededor de la LT y usa la homología de eje la LT, centro el punto de vista abatido Vo y recta límite la LH. Cada punto de la planta abatida se lleva a la perspectiva cortando la recta que lo une con Vo con una recta auxiliar, por ejemplo una perpendicular a la LT que fuga en P. Permite dibujar con exactitud cualquier figura del geometral, incluidas las curvas, sin calcular fugas, aunque la construcción resulta densa. El método de la cuadrícula construye en perspectiva una cuadrícula del geometral, con puntos de distancia o métricos, y pasa la planta cuadriculada casilla a casilla. Es la construcción legítima de Alberti: muy intuitivo y útil en el aula y en el dibujo artístico, pero aproximado en los detalles. Con una cuadrícula vertical permite también situar alturas.",
+  "claves": [
+   "Abatimiento: homología con Vo",
+   "Exacto para curvas, construcción densa",
+   "Cuadrícula: casilla a casilla",
+   "Construcción legítima de Alberti",
+   "Intuitiva pero aproximada"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C091",
+  "pregunta": "Compara los distintos métodos perspectivos según lo que necesitan, sus ventajas e inconvenientes.",
+  "respuesta": "El método de los rayos visuales necesita la planta y el punto de estación; es seguro y general, pero ocupa mucho papel. El de los puntos de distancia necesita el punto principal y los puntos de distancia; es rápido en perspectiva frontal, pero solo resuelve directamente las rectas frontales, las perpendiculares al cuadro y las diagonales a 45°. El de los puntos métricos necesita los puntos de fuga y sus puntos métricos; permite medir sobre la LT, aunque cada dirección exige su propio punto métrico. El del abatimiento del geometral necesita el punto de vista abatido; dibuja curvas y figuras libres, pero su construcción es densa. El de la cuadrícula necesita una cuadrícula en perspectiva; es intuitivo, pero aproximado en los detalles. Todos son caminos distintos para lo mismo: la elección depende del objeto y del tiempo disponible.",
+  "claves": [
+   "Rayos visuales: seguro, mucho papel",
+   "Puntos de distancia: rápido en frontal",
+   "Puntos métricos: un M por dirección",
+   "Abatimiento: curvas, denso",
+   "Cuadrícula: intuitivo, aproximado"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C092",
+  "pregunta": "Distingue los tipos de perspectiva cónica según la posición del objeto y del cuadro.",
+  "respuesta": "La perspectiva frontal o paralela tiene una familia de caras paralela al cuadro; las aristas de profundidad fugan en el punto principal y hay un solo punto de fuga para las direcciones principales. Se usa en interiores, calles y escenografías, como la Última Cena de Leonardo (1495-1498). La perspectiva oblicua o angular mantiene las aristas verticales paralelas al cuadro y coloca las caras oblicuas: hay dos puntos de fuga en la LH, y es la habitual para exteriores de edificios y objetos. La perspectiva de cuadro inclinado tiene el cuadro no vertical, de modo que también las verticales fugan y aparecen tres puntos de fuga; se usa en vistas de pájaro, con las verticales fugando hacia abajo, o de rana, hacia arriba. El criterio 3.6 de DTAAPD I pide considerar la orientación de las caras respecto al cuadro.",
+  "claves": [
+   "Frontal: un punto de fuga (P)",
+   "Oblicua: dos puntos de fuga en la LH",
+   "Cuadro inclinado: tres puntos de fuga",
+   "Ejemplos y usos",
+   "Criterio 3.6 de DTAAPD I"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C093",
+  "pregunta": "Justifica cómo influye la elección de los parámetros en el resultado de una perspectiva cónica.",
+  "respuesta": "El criterio 3.6 de DTAAPD I pide valorar la repercusión de la posición del punto de vista. La altura del horizonte situada a la altura de los ojos, unos 1,60-1,70 m, da una vista natural; baja, monumentaliza el objeto, como en la vista de rana; alta, muestra la planta, como en la vista de pájaro. La distancia principal pequeña produce una perspectiva forzada, deformada en los bordes, y la grande una perspectiva suave, casi axonométrica. En la oblicua, el ángulo del objeto con el cuadro decide la jerarquía: 30°/60° destaca una fachada y 45°/45° da simetría, a veces monótona. El punto principal centrado da una composición estática y desplazado, más dinámica. Ejemplos: la Escuela de Atenas de Rafael sitúa P entre Platón y Aristóteles, y el cómic usa ángulos extremos con intención narrativa.",
+  "claves": [
+   "Criterio 3.6 de DTAAPD I",
+   "Altura del horizonte: natural, rana, pájaro",
+   "Distancia principal: forzada o suave",
+   "Ángulo con el cuadro y posición de P",
+   "Escuela de Atenas y cómic"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C094",
+  "pregunta": "Resume el nacimiento de la perspectiva lineal en el primer Renacimiento.",
+  "respuesta": "Hubo antecedentes antiguos: Euclides estudió en su Óptica el cono visual y el tamaño aparente, y Vitruvio mencionó la scaenographia. Pero la perspectiva lineal nace en Florencia a comienzos del siglo XV. Filippo Brunelleschi hizo, hacia 1413-1425, su experimento con una tablilla que representaba el baptisterio, vista a través de un orificio y reflejada en un espejo, según el relato de su biógrafo Antonio Manetti. Masaccio aplicó la perspectiva de un punto en la Trinidad de Santa Maria Novella (hacia 1425-1427). Leon Battista Alberti la codificó en De pictura (1435; versión italiana, 1436): el cuadro como ventana abierta, la pirámide visual y la construcción legítima del pavimento en cuadrícula. Más tarde Panofsky la interpretó como una forma simbólica, una construcción cultural y no una verdad natural.",
+  "claves": [
+   "Antecedentes: Euclides y Vitruvio",
+   "Brunelleschi y el baptisterio (relato de Manetti)",
+   "Masaccio, Trinidad",
+   "Alberti, De pictura (1435): ventana y construcción legítima",
+   "Panofsky: forma simbólica"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C095",
+  "pregunta": "Propón una situación de aprendizaje para introducir el sistema cónico en Dibujo Técnico I.",
+  "respuesta": "Propondría 'Rediseña tu aula', que recoge la propuesta del propio Decreto 40/2022 y el criterio 3.6 de Dibujo Técnico I. Primero, el alumnado toma la planta del aula a escala con cinta métrica y la altura del ojo de cada uno. Segundo, reproduce el experimento de Brunelleschi y Alberti: dibuja sobre una ventana o un acetato lo que ve por un visor fijo y comprueba que las aristas paralelas convergen. Tercero, construye la perspectiva frontal del aula por puntos de distancia y una perspectiva oblicua de una nueva distribución del mobiliario por el método del arquitecto. Cuarto, compara su dibujo con una fotografía tomada desde el mismo punto, relacionando distancia principal y focal. Por último presenta y vota las propuestas. La rúbrica valora el método, la coherencia de alturas y fugas y la elección razonada de parámetros.",
+  "claves": [
+   "Propuesta del Decreto 40/2022; criterio 3.6 de DT I",
+   "Toma de datos del aula",
+   "Experimento del visor y el acetato",
+   "Frontal por distancias y oblicua por el arquitecto",
+   "Comparación con fotografía y rúbrica"
+  ],
+  "seccion": "5. Tema 52. Sistema cónico. Fundamentos. Punto, recta y plano. Métodos perspectivos"
+ },
+ {
+  "id": "DAXOCO-C096",
+  "pregunta": "Explica qué es una línea de alturas en perspectiva cónica y cómo se utiliza.",
+  "respuesta": "En perspectiva cónica las alturas solo se ven en verdadera magnitud en el plano del cuadro, porque los objetos se reducen al alejarse. La línea de alturas permite levantar con exactitud una altura z en cualquier punto A'₁ del geometral. Primero se une A'₁ con un punto de fuga cualquiera F de la LH y se prolonga hasta la LT, obteniendo un punto T. Segundo, en T se levanta la vertical y se lleva la altura real z, a la escala del dibujo, hasta T'. Tercero, se une T' con F. Por último, la vertical trazada por A'₁ corta a T'F en A', que está a la altura z. Se puede usar una única línea de alturas para toda la escena, porque todas las horizontales de una misma altura fugan en la LH. Medir alturas a ojo sobre la vertical de un objeto lejano es un error típico.",
+  "claves": [
+   "Alturas reales solo en el cuadro",
+   "Unir el pie con una fuga hasta la LT",
+   "Altura real en la vertical de T",
+   "Volver hacia la fuga y cortar la vertical",
+   "Una línea de alturas para toda la escena"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C097",
+  "pregunta": "Enuncia la regla del horizonte y explica su utilidad en ilustración.",
+  "respuesta": "La regla del horizonte dice que la línea del horizonte corta a todos los objetos verticales apoyados en el geometral a la altura del ojo del observador. Si el horizonte está a 1,60 m, toda persona de 1,60 m que esté de pie en el suelo tiene los ojos sobre la LH, esté cerca o lejos del observador; una persona más alta asoma la cabeza por encima, y un niño queda por debajo en la misma proporción. La razón es que la LH es la perspectiva de todos los puntos del espacio situados a la altura del ojo. En ilustración y cómic es la comprobación más rápida de coherencia de escala: permite colocar personajes y objetos a distintas distancias sin que parezcan gigantes o diminutos. También sirve para revisar fotografías y para detectar errores en una perspectiva hecha a mano alzada.",
+  "claves": [
+   "La LH corta las verticales a la altura del ojo",
+   "Ejemplo de personas de 1,60 m",
+   "La LH es la perspectiva de los puntos a la altura del ojo",
+   "Comprobación de escala en ilustración",
+   "Útil para revisar dibujos a mano alzada"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C098",
+  "pregunta": "Explica cómo se divide en partes iguales un segmento horizontal en profundidad.",
+  "respuesta": "La proyección central no conserva la razón simple, así que no se puede dividir con regla un segmento que se aleja: las partes cercanas se ven mayores que las lejanas. Para dividir en n partes iguales un segmento horizontal A'B' que fuga en F se traza por A' una paralela a la LT, que es una recta frontal y sí conserva las proporciones. Sobre ella se llevan n partes iguales arbitrarias y se une la última división con B', prolongando hasta cortar la LH en un punto auxiliar F'. Después se une F' con cada división: los cortes con A'B' dividen el segmento en n partes iguales en el espacio. La justificación es el teorema de Tales: las rectas auxiliares son paralelas en el espacio, porque fugan en el mismo punto F', y cortan dos rectas en partes proporcionales.",
+  "claves": [
+   "No se conserva la razón simple",
+   "Recta frontal por A'",
+   "Partes iguales y unión con B' hasta la LH",
+   "Punto auxiliar F'",
+   "Justificación por Tales"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C099",
+  "pregunta": "Explica el método de la diagonal para repetir intervalos iguales en profundidad.",
+  "respuesta": "El método sirve para columnatas, ventanas, baldosas o traviesas de una vía. Se parte de dos postes iguales consecutivos, 1 y 2, situados a lo largo de una recta que fuga en F. Primero se unen los puntos medios de los postes con F: es la recta de media altura. Segundo, se une la cabeza del poste 1 con el punto medio del poste 2 y se prolonga hasta la recta del suelo: ese punto es el pie del poste 3. Tercero, se levanta el poste 3 entre la recta del suelo y la de las cabezas, y se repite la operación tantas veces como haga falta. Los intervalos obtenidos son iguales en el espacio aunque en el dibujo disminuyan. Se justifica por semejanza de triángulos: la recta que baja desde la cabeza del poste 1 hasta la mitad de la altura del poste 2 llega al suelo tras otro intervalo igual.",
+  "claves": [
+   "Dos postes iguales que fugan en F",
+   "Recta de media altura hacia F",
+   "Cabeza del 1 a punto medio del 2",
+   "Prolongar hasta el suelo: pie del 3",
+   "Intervalos iguales en el espacio"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C100",
+  "pregunta": "Explica cómo se resuelven en perspectiva la intersección de dos planos y la de una recta con un plano.",
+  "respuesta": "En perspectiva, como en cualquier sistema, las intersecciones se resuelven con planos auxiliares, pero cada plano se representa por su traza y su línea de fuga. La intersección de dos planos se obtiene uniendo el punto común de sus trazas, que es la traza de la intersección, con el punto común de sus líneas de fuga, que es su punto de fuga. Un caso frecuente es la limatesa de dos faldones de un tejado, que fuga en el corte de sus líneas de fuga. Para la intersección de una recta con un plano se hace pasar por la recta un plano auxiliar, preferentemente el vertical que la contiene: su traza es vertical y su línea de fuga es la vertical por la fuga de la proyección horizontal de la recta. Se halla la intersección de ambos planos y su corte con la recta es el punto buscado.",
+  "claves": [
+   "Planos por traza y línea de fuga",
+   "Intersección: trazas comunes + fugas comunes",
+   "Ejemplo de la limatesa",
+   "Recta-plano: plano vertical auxiliar",
+   "Corte final con la recta"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C101",
+  "pregunta": "Explica cómo se obtienen la sección de un sólido por un plano y la intersección de dos sólidos en perspectiva.",
+  "respuesta": "La sección de un prisma o de una pirámide puede hallarse arista a arista, calculando la intersección de cada arista con el plano secante. También se aprovecha que la sección y la base son homológicas en la pirámide y afines en el prisma: como la perspectiva conserva la incidencia, se comprueba que los lados de la sección y los de la base se cortan sobre la recta común del plano secante con el plano de la base. Para la intersección de una recta con un sólido se usa un plano auxiliar que contenga a la recta, normalmente vertical, se halla la sección y se cortan sus lados con la recta. Para la intersección de dos sólidos se eligen planos auxiliares que los corten según figuras sencillas, rectas o circunferencias; los puntos comunes son de la línea de intersección. Ejemplo: la arista de una bóveda de arista.",
+  "claves": [
+   "Sección arista a arista",
+   "Homología o afinidad entre base y sección",
+   "Comprobación sobre la recta común",
+   "Recta-sólido con plano auxiliar",
+   "Penetraciones con planos auxiliares; bóveda de arista"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C102",
+  "pregunta": "Explica cómo se representan figuras planas en el geometral en perspectiva cónica.",
+  "respuesta": "Para dibujar una figura plana apoyada en el suelo hay cuatro caminos. El método de los rayos visuales lleva cada vértice desde la planta con rayos desde el punto de estación. El de los puntos de distancia es cómodo en perspectiva frontal, usando las perpendiculares al cuadro y las diagonales a 45°. El de los puntos métricos sirve en perspectiva oblicua y permite llevar medidas reales sobre la LT. El del abatimiento del geometral usa la homología de eje la LT, centro el punto de vista abatido Vo y recta límite la LH, y resuelve cualquier figura, incluidas curvas. Para los polígonos regulares conviene inscribirlos en su cuadrado o rectángulo envolvente, dibujar este en perspectiva y llevar los vértices por coordenadas o mediante diagonales, aprovechando que la incidencia se conserva.",
+  "claves": [
+   "Rayos visuales",
+   "Puntos de distancia en frontal",
+   "Puntos métricos en oblicua",
+   "Abatimiento con homología",
+   "Polígonos en su rectángulo envolvente"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C103",
+  "pregunta": "Explica cómo se dibujan figuras en planos verticales y en planos paralelos al cuadro.",
+  "respuesta": "Un plano vertical, como una fachada, tiene por línea de fuga una vertical que pasa por la fuga de sus horizontales. Se puede abatir sobre el cuadro, pero es más sencillo dibujar la fachada con sus horizontales hacia su punto de fuga y sus verticales verticales, llevando las alturas con la línea de alturas y las anchuras con el punto métrico de su dirección horizontal. Los planos paralelos al cuadro, o frontales, se comportan de otro modo: las figuras que contienen se ven semejantes a la real, reducidas en la razón d/(d + p), donde d es la distancia principal y p la distancia del plano al cuadro. Por eso una circunferencia frontal se ve como circunferencia y puede trazarse con compás. Si el plano está en el propio cuadro, la figura está en verdadera magnitud.",
+  "claves": [
+   "Plano vertical: línea de fuga vertical",
+   "Horizontales a su fuga; verticales verticales",
+   "Alturas con línea de alturas; anchuras con punto métrico",
+   "Planos frontales: figura semejante",
+   "Razón d/(d + p)"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C104",
+  "pregunta": "Explica cómo se representan en perspectiva los planos inclinados y el caso del tejado a dos aguas.",
+  "respuesta": "Un plano inclinado, como una rampa, un faldón o una tapa abierta, tiene por línea de fuga una recta oblicua. Sus horizontales fugan en un punto F de la LH. Sus rectas de máxima pendiente fugan en un punto F' situado en la vertical de la fuga de su proyección horizontal, por encima de la LH si suben al alejarse y por debajo si bajan. La línea de fuga del plano es la recta FF', y las figuras se construyen con esas dos familias de rectas. El tejado a dos aguas en perspectiva oblicua es el ejemplo clásico: los dos faldones tienen sus fugas de máxima pendiente en la misma vertical, una por encima y otra por debajo de la LH, simétricas si las pendientes son iguales. La limatesa fuga en el punto común de las dos líneas de fuga.",
+  "claves": [
+   "Línea de fuga oblicua",
+   "Horizontales en F (LH)",
+   "Máxima pendiente en F', en la vertical de su fuga horizontal",
+   "Línea de fuga FF'",
+   "Tejado a dos aguas: fugas simétricas"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C105",
+  "pregunta": "Explica qué curva resulta al representar una circunferencia en perspectiva cónica.",
+  "respuesta": "La perspectiva de una circunferencia es una cónica, porque el conjunto de rayos visuales que pasa por ella forma un cono de base circular y el plano del cuadro lo corta. El tipo de cónica depende de la relación de la circunferencia con el plano neutro, el paralelo al cuadro que pasa por el ojo. Si la circunferencia está totalmente delante del plano neutro, que es el caso normal, su perspectiva es una elipse, y es una circunferencia si además es paralela al cuadro. Si es tangente al plano neutro, la perspectiva es una parábola. Si el plano neutro la corta, la perspectiva es una hipérbola. En la práctica de la ilustración solo aparecen elipses, pero conocer los otros casos demuestra dominio de la geometría proyectiva y conecta el tema con las curvas cónicas.",
+  "claves": [
+   "Cono de rayos de base circular",
+   "Delante del plano neutro: elipse",
+   "Paralela al cuadro: circunferencia",
+   "Tangente: parábola; cortada: hipérbola",
+   "En la práctica, elipses"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C106",
+  "pregunta": "Describe el trazado de una circunferencia horizontal en perspectiva por ocho puntos.",
+  "respuesta": "Primero se dibuja en perspectiva el cuadrado circunscrito a la circunferencia, por puntos de distancia o métricos, con sus diagonales y medianas. El corte de las diagonales es la perspectiva O' del centro. Las medianas cortan a los lados en cuatro puntos de tangencia. Después, sobre el lado frontal del cuadrado o sobre la LT, se marcan los puntos situados a ±r·√2/2 ≈ ±0,707·r del punto medio, con una semicircunferencia auxiliar o un triángulo rectángulo isósceles, y se llevan en profundidad hacia el punto de fuga correspondiente. Esas rectas cortan a las diagonales en otros cuatro puntos. Por último se traza la elipse por los ocho puntos, tangente a los lados en los puntos medios. El mismo método sirve para circunferencias en planos verticales, como arcos o ventanas, con el cuadrado circunscrito en la fachada.",
+  "claves": [
+   "Cuadrado circunscrito en perspectiva",
+   "Diagonales: centro O'; medianas: tangencias",
+   "Puntos a 0,707·r llevados en profundidad",
+   "Cuatro puntos en las diagonales",
+   "Elipse por ocho puntos"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C107",
+  "pregunta": "Explica por qué la perspectiva del centro de una circunferencia no es el centro de la elipse.",
+  "respuesta": "Al dibujar una circunferencia horizontal en perspectiva, la perspectiva de su centro, O', se obtiene como el cruce de las diagonales del cuadrado circunscrito, porque la incidencia se conserva. Sin embargo, ese punto no coincide con el centro geométrico de la elipse resultante: queda más lejos del observador. La razón es que la proyección central no conserva la razón simple: la mitad cercana de la circunferencia se ve mayor que la mitad lejana, así que el punto medio real de cualquier diámetro en profundidad no se proyecta en el punto medio de la elipse. Por lo mismo, el eje mayor de la elipse no es la perspectiva de ningún diámetro de la circunferencia. En la práctica, este error aparece cuando se dibujan ruedas o cilindros trazando la elipse centrada en O'.",
+  "claves": [
+   "O' = cruce de diagonales",
+   "O' no es el centro de la elipse",
+   "Queda más lejos del observador",
+   "No se conserva la razón simple",
+   "El eje mayor no es perspectiva de un diámetro"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C108",
+  "pregunta": "Describe la construcción de un cubo en perspectiva oblicua con una arista vertical en el cuadro.",
+  "respuesta": "Se parte de una arista vertical situada en el cuadro: su pie T está en la LT y su altura es la real, porque está en verdadera magnitud. Se unen T y el extremo superior de la arista con los dos puntos de fuga F₁ y F₂. Si las caras forman 30° y 60° con el cuadro, las distancias de las fugas al punto principal son d·cot 30° y d·cot 60°. Las anchuras de las caras se obtienen con los puntos métricos M₁ y M₂, llevando el lado real sobre la LT desde T, o con rayos visuales desde la planta. Por los vértices obtenidos se levantan las aristas verticales y se cierra la cara superior trazando sus aristas hacia los puntos de fuga. Como comprobación, todas las aristas paralelas deben concurrir en su punto de fuga.",
+  "claves": [
+   "Arista en el cuadro en verdadera magnitud",
+   "Fugas F₁ y F₂ con PF = d·cot α",
+   "Anchuras con puntos métricos o rayos visuales",
+   "Aristas verticales y cara superior",
+   "Comprobación de concurrencia"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C109",
+  "pregunta": "Explica cómo se representan la pirámide, el cilindro y la esfera en perspectiva cónica.",
+  "respuesta": "En la pirámide, la base se dibuja con cualquiera de los métodos y el vértice se sitúa en la vertical de la perspectiva del centro de la base, que es el cruce de sus diagonales, con su altura llevada desde una línea de alturas. En el cilindro de eje vertical se construyen las dos bases como elipses por ocho puntos, con sus cuadrados circunscritos, y se trazan las generatrices de contorno, verticales y tangentes a ambas elipses; estas no pasan por los extremos del diámetro horizontal de la circunferencia real. La esfera tiene como contorno aparente la intersección del cono visual tangente con el cuadro, en general una elipse alargada hacia fuera del punto principal; solo es una circunferencia si el centro está en el rayo principal. Por eso las columnas y esferas se deforman en los bordes de una perspectiva con distancia corta.",
+  "claves": [
+   "Pirámide: vértice sobre el cruce de diagonales",
+   "Cilindro: elipses y generatrices tangentes",
+   "Contorno no pasa por el diámetro real",
+   "Esfera: elipse alargada hacia fuera de P",
+   "Deformación en los bordes"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C110",
+  "pregunta": "Explica cómo se dibujan escaleras, cubiertas y arcos en perspectiva cónica.",
+  "respuesta": "En las escaleras se usa la línea de pendiente, una recta inclinada que une las aristas de los peldaños; fuga en la vertical del punto de fuga de su proyección horizontal, por encima de la LH si la escalera sube al alejarse. Las huellas son horizontales y las tabicas verticales, de modo que basta repartir los peldaños sobre la línea de pendiente. En las cubiertas, los faldones son planos inclinados con su línea de fuga oblicua, y las limatesas y limahoyas son intersecciones de planos que fugan en el punto común de sus líneas de fuga; los aleros completan la forma. Los arcos de medio punto se dibujan como semicircunferencias en planos verticales, por ocho puntos o con cuadrícula, y las bóvedas de cañón como cilindros. Las sombras se añaden con L y L₁ o F y F₁.",
+  "claves": [
+   "Escaleras: línea de pendiente",
+   "Huellas horizontales y tabicas verticales",
+   "Cubiertas: faldones, limatesas, limahoyas",
+   "Arcos: semicircunferencias en planos verticales",
+   "Bóvedas de cañón como cilindros"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C111",
+  "pregunta": "Explica cómo se construyen en perspectiva los reflejos en el agua y en un espejo vertical.",
+  "respuesta": "El reflejo en una superficie horizontal, como el agua o un suelo pulido, es una simetría respecto al plano reflectante. El reflejo de un punto A está en la vertical de A, a la misma distancia por debajo del plano reflectante que A por encima. En perspectiva esa distancia se mide desde el pie de A sobre el plano del agua, no desde la orilla ni desde el suelo general, y el reflejo fuga en los mismos puntos que el objeto. En un espejo vertical la simetría es respecto al plano del espejo, y para llevar la profundidad simétrica se usan diagonales, porque la razón simple no se conserva.",
+  "claves": [
+   "Agua: simetría respecto al plano horizontal",
+   "Misma distancia por debajo",
+   "Medir desde el pie sobre el plano del agua",
+   "Reflejo con las mismas fugas",
+   "Espejo vertical: diagonales"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C112",
+  "pregunta": "Explica la perspectiva de cuadro inclinado y su relación con la axonometría ortogonal.",
+  "respuesta": "Si el cuadro no es vertical, porque el observador mira hacia arriba o hacia abajo, las verticales dejan de ser paralelas al cuadro y fugan en un tercer punto de fuga: por debajo de la LH en la vista de pájaro y por encima en la vista de rana. Los tres puntos de fuga de tres direcciones perpendiculares forman un triángulo acutángulo cuyo ortocentro es el punto principal P. Es la misma propiedad que el triángulo de trazas de la axonometría ortogonal, cuyo ortocentro es O'. Este parentesco se explica porque la axonometría es el caso límite de la cónica con el ojo en el infinito: al alejar el punto de vista, los rayos se vuelven paralelos. El tribunal aprecia esta relación como dominio global de la geometría descriptiva. En DTAAPD II el cuadro inclinado se aplica al diseño de espacios.",
+  "claves": [
+   "Tercer punto de fuga de las verticales",
+   "Pájaro: debajo; rana: encima",
+   "Triángulo de fugas acutángulo; P es el ortocentro",
+   "Paralelo con el triángulo de trazas",
+   "Axonometría = cónica con el ojo en el infinito"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C113",
+  "pregunta": "Comenta la evolución de la perspectiva en el arte desde Uccello hasta el siglo XX.",
+  "respuesta": "Paolo Uccello, hacia 1450, construyó punto a punto sólidos de revolución como el cáliz y el mazzocchio; Vasari cuenta que estaba obsesionado con la 'dolce prospettiva'. Piero della Francesca, en la Flagelación de Cristo, construyó una arquitectura y un pavimento en cuadrícula con rigor matemático. Alberto Durero, en la Underweysung der Messung (1525), grabó máquinas de dibujar, como el dibujante del laúd con un hilo como rayo visual. Hans Vredeman de Vries publicó en 1604-1605 un repertorio de arquitecturas en perspectiva para pintores. Andrea Pozzo pintó el techo de San Ignacio en Roma (1685-1694), una quadratura calculada para un punto marcado en el suelo. En el siglo XX, Escher juega con varios sistemas de fugas en Relatividad (1953) y Hockney cuestiona el punto de vista único con fotocollages como Pearblossom Hwy. (1986).",
+  "claves": [
+   "Uccello: cáliz y mazzocchio",
+   "Piero: Flagelación",
+   "Durero: máquinas de dibujar (1525)",
+   "Pozzo: quadratura de San Ignacio",
+   "Escher y Hockney"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C114",
+  "pregunta": "Propón una situación de aprendizaje sobre perspectiva cónica aplicada al entorno urbano.",
+  "respuesta": "Propondría 'Una calle de mi ciudad', ligada al criterio 3.2 de DTAAPD II y al 3.4 de Dibujo Técnico II. Primero, el alumnado fotografía una calle o plaza del entorno, por ejemplo una plaza porticada castellana, y busca sobre la foto la línea del horizonte y los puntos de fuga. Segundo, a partir de un plano sencillo de la plaza, planta y alzado de una fachada, dibuja su perspectiva frontal y oblicua por el método del arquitecto. Tercero, repite arcos o soportales con el método de la diagonal y traza los arcos de medio punto por ocho puntos. Cuarto, añade reflejos en el pavimento mojado y sombras con el sol de la tarde. Por último realiza una viñeta de cómic con un punto de vista expresivo, picado, contrapicado o cuadro inclinado. La rúbrica valora fugas, alturas, regla del horizonte y creatividad.",
+  "claves": [
+   "Criterios 3.2 de DTAAPD II y 3.4 de DT II",
+   "Restitución sobre una fotografía",
+   "Método del arquitecto desde planta y alzado",
+   "Diagonal, arcos, reflejos y sombras",
+   "Viñeta expresiva y rúbrica"
+  ],
+  "seccion": "6. Tema 53. Perspectiva cónica. Intersecciones. Figuras planas y sólidos"
+ },
+ {
+  "id": "DAXOCO-C115",
+  "pregunta": "Compara cómo se representa el contorno de una esfera en axonometría ortogonal, en axonometría oblicua y en perspectiva cónica.",
+  "respuesta": "El contorno aparente de una esfera es la intersección con el cuadro de la superficie proyectante tangente a ella, y su forma depende del sistema. En axonometría ortogonal los rayos son perpendiculares al cuadro: el cilindro proyectante toca la esfera según un círculo máximo paralelo al cuadro y el contorno es una circunferencia, de radio R en perspectiva con reducción y 1,225·R en dibujo isométrico. En axonometría oblicua el cilindro proyectante es oblicuo y corta al cuadro según una elipse; por eso la caballera no se usa para objetos esféricos. En perspectiva cónica, la superficie proyectante es el cono visual tangente y el contorno es, en general, una elipse alargada hacia fuera del punto principal; solo es una circunferencia si el centro de la esfera está en el rayo principal. La comparación resume las diferencias entre los sistemas.",
+  "claves": [
+   "Contorno = superficie proyectante tangente ∩ cuadro",
+   "Ortogonal: circunferencia (R o 1,225·R)",
+   "Oblicua: elipse",
+   "Cónica: elipse alargada hacia fuera de P",
+   "Circunferencia en cónica solo con el centro en VP"
+  ],
+  "seccion": "7. Para recordar"
+ },
+ {
+  "id": "DAXOCO-C116",
+  "pregunta": "Explica la fórmula de la medida dibujada y aplícala a la isométrica, la caballera y la militar.",
+  "respuesta": "En cualquier axonometría, la longitud que se lleva sobre un eje es la longitud real multiplicada por la escala del dibujo y por el coeficiente de reducción del eje. No hay que confundir ambos factores: la escala es común a todo el plano y el coeficiente es propio del sistema. En la perspectiva isométrica el coeficiente es 0,816 en los tres ejes; en el dibujo isométrico se toma 1, lo que amplía la figura 1,225 veces. En la caballera solo el eje Y lleva coeficiente, por ejemplo ½, mientras X y Z van a escala. En la militar, la planta va a escala y, si se reduce, el eje Z lleva coeficiente. Por ejemplo, 80 mm de profundidad en caballera a 1:2 con c = ½ se dibujan con 20 mm. En la cónica no hay coeficientes fijos, porque la reducción depende de la distancia.",
+  "claves": [
+   "L dibujada = L real × escala × coeficiente",
+   "Isométrica 0,816; dibujo isométrico 1",
+   "Caballera: solo el eje Y",
+   "Militar: coeficiente opcional en Z",
+   "Cónica: sin coeficiente fijo"
+  ],
+  "seccion": "7. Para recordar"
+ },
+ {
+  "id": "DAXOCO-C117",
+  "pregunta": "Relaciona el triángulo de trazas de la axonometría ortogonal con el triángulo de fugas de la perspectiva de cuadro inclinado.",
+  "respuesta": "En la axonometría ortogonal, el plano del cuadro corta a los tres ejes en los vértices del triángulo de trazas; las proyecciones de los ejes son sus alturas y la proyección del origen, O', es su ortocentro. En la perspectiva de cuadro inclinado, las tres direcciones perpendiculares de un objeto fugan en tres puntos que también forman un triángulo acutángulo, y su ortocentro es el punto principal P. La coincidencia no es casual: la axonometría es el caso límite de la cónica cuando el ojo se aleja al infinito y los rayos se vuelven paralelos. En ambos casos el razonamiento se basa en el teorema de las tres perpendiculares. Relacionar los dos triángulos en el examen muestra visión de conjunto del temario y permite tender puentes entre los temas 48 y 53.",
+  "claves": [
+   "Triángulo de trazas: ortocentro O'",
+   "Triángulo de fugas: ortocentro P",
+   "Ambos acutángulos",
+   "Axonometría = cónica con el ojo en el infinito",
+   "Teorema de las tres perpendiculares"
+  ],
+  "seccion": "7. Para recordar"
+ },
+ {
+  "id": "DAXOCO-C118",
+  "pregunta": "Explica el principio único que permite resolver las sombras en cualquier sistema de representación.",
+  "respuesta": "Todas las sombras se reducen a un principio: la sombra de un punto es la intersección del rayo luminoso que pasa por él con la superficie receptora. Con luz paralela es una proyección cilíndrica y con foco puntual, una proyección central. Ese principio se aplica igual en los tres sistemas, cambiando solo el modo de representar los rayos. En diédrico, con luz convencional, los rayos se dan por sus proyecciones a 45° y la sombra es la primera traza que alcanzan. En axonometría, la luz se da con el rayo l y su proyección secundaria l₁, o con el foco F y su pie F₁. En cónica, los rayos paralelos concurren en su punto de fuga L y sus proyecciones en L₁, sobre la línea del horizonte. En todos se halla primero la separatriz y después la sombra arrojada.",
+  "claves": [
+   "Sombra = rayo ∩ superficie",
+   "Luz paralela: cilíndrica; foco: central",
+   "Diédrico: proyecciones a 45°",
+   "Axonometría: l y l₁; cónica: L y L₁",
+   "Separatriz antes que arrojada"
+  ],
+  "seccion": "7. Para recordar"
+ }
+]

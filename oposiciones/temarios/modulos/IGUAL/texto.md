@@ -434,7 +434,7 @@ Es la "especial referencia respecto de la función pública" del epígrafe. Reú
 | **Faltas de asistencia justificadas** (totales o parciales), por el tiempo y en las condiciones que determinen los servicios sociales o de salud | Art. 49.d | LO 1/2004 art. 25 |
 | **Reducción de jornada** con disminución proporcional de retribuciones, o **reordenación del tiempo** de trabajo (adaptación de horario, horario flexible...) | Art. 49.d | LO 1/2004 art. 24 |
 | Retribuciones **íntegras** si reduce la jornada **en un tercio o menos** | Art. 49.d | — |
-| **Traslado** a otro puesto de su cuerpo o categoría, de análogas características, **sin que sea vacante de necesaria cobertura**; tiene la consideración de **traslado forzoso** | Art. 82.1 | Ley 2/2007 (personal Sacyl), art. 42 |
+| **Traslado** a otro puesto de su cuerpo o categoría, de análogas características, **sin que sea vacante de necesaria cobertura**; tiene la consideración de **traslado forzoso** | Art. 82.1 | Ley 2/2007 (personal Sacyl), art. 42: aquí sí se exige un puesto **vacante cuya provisión sea necesaria** |
 | **Excedencia** sin tiempo mínimo de servicios previos ni plazo de permanencia | Art. 89.1.d y 89.5 | LO 1/2004 art. 24 |
 | Reserva del puesto los **6 primeros meses**, prorrogable por periodos de **3 meses** hasta un **máximo de 18** si lo exigen las actuaciones judiciales | Art. 89.5 | — |
 | Retribuciones **íntegras** (y prestaciones por hijo a cargo) los **2 primeros meses** de excedencia | Art. 89.5 | — |
@@ -449,7 +449,7 @@ Es la "especial referencia respecto de la función pública" del epígrafe. Reú
 
 > **Trampa típica:** **dos cifras distintas** en la excedencia: **6 meses** de reserva de puesto (hasta 18) y **2 meses** de sueldo íntegro. Y en la reducción de jornada, sueldo íntegro solo si se reduce **un tercio o menos**.
 
-**Ejemplo práctico.** Una auxiliar administrativa de un centro de salud de Salamanca tiene una orden de protección y necesita irse a Valladolid. Pide el **traslado del art. 82 TREBEP** (o del art. 42 de la Ley 2/2007 si es personal estatutario de Sacyl): no hace falta que exista una vacante "de necesaria cobertura", la Administración le comunica las vacantes de la localidad que pida y el traslado es **forzoso** (con sus efectos). Mientras tanto, si falta al trabajo por su situación física o psicológica, esas faltas se consideran **justificadas** cuando así lo determinen los servicios sociales o de salud.
+**Ejemplo práctico.** Una auxiliar administrativa de un centro de salud de Salamanca tiene una orden de protección y necesita irse a Valladolid. Pide el **traslado del art. 82 TREBEP** : no hace falta que exista una vacante "de necesaria cobertura" (si es personal estatutario de Sacyl, el art. 42 de la Ley 2/2007 sí exige un puesto vacante de necesaria provisión), la Administración le comunica las vacantes de la localidad que pida y el traslado es **forzoso** (con sus efectos). Mientras tanto, si falta al trabajo por su situación física o psicológica, esas faltas se consideran **justificadas** cuando así lo determinen los servicios sociales o de salud.
 
 ## 12. Prevención y recursos asistenciales
 

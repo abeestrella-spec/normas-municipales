@@ -1,0 +1,932 @@
+[
+ {
+  "id": "DNORMA-B001",
+  "enunciado": "Según el art. 8 de la Ley 21/1992, de Industria, un reglamento técnico es una especificación técnica:",
+  "opciones": {
+   "a": "internacional ISO recomendada a los Estados",
+   "b": "europea EN adoptada como norma nacional",
+   "c": "voluntaria, aprobada por un organismo de normalización",
+   "d": "de observancia obligatoria, establecida por una disposición"
+  },
+  "correcta": "d",
+  "cita": "Ley 21/1992, de Industria, art. 8; Tema 31, apdo. 1.2",
+  "explicacion": "El reglamento técnico es obligatorio y lo establece una disposición. Las demás opciones describen normas (voluntarias), sean nacionales, europeas o internacionales.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B002",
+  "enunciado": "Desde 2017, la actividad de normalización en España la ejerce:",
+  "opciones": {
+   "a": "la Asociación Española de Normalización (UNE)",
+   "b": "IRANOR, dependiente del CSIC",
+   "c": "el Comité Europeo de Normalización",
+   "d": "AENOR, como entidad única de normalización y certificación"
+  },
+  "correcta": "a",
+  "cita": "Tema 31, apdo. 1.3",
+  "explicacion": "Desde 2017 normaliza la Asociación Española de Normalización (UNE) y AENOR queda como entidad de certificación. IRANOR (1945) es el antecedente histórico; el CEN es europeo.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B003",
+  "enunciado": "IRANOR, antecedente de la normalización española creado en 1945, dependía del:",
+  "opciones": {
+   "a": "Instituto Geográfico Nacional",
+   "b": "Consejo Superior de Investigaciones Científicas",
+   "c": "Comité Europeo de Normalización, con sede en Bruselas",
+   "d": "Deutsches Institut für Normung"
+  },
+  "correcta": "b",
+  "cita": "Tema 31, apdo. 1.3",
+  "explicacion": "IRANOR (Instituto de Racionalización y Normalización) se creó en el CSIC en 1945. El CEN es europeo, el IGN es cartográfico y el DIN es alemán.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B004",
+  "enunciado": "El nombre de la organización ISO:",
+  "opciones": {
+   "a": "es un acrónimo del francés Institut de Standardisation",
+   "b": "son las siglas de International Standard Organization",
+   "c": "alude al griego isos, «igual», y no son siglas",
+   "d": "procede del latín iso, «norma común»"
+  },
+  "correcta": "c",
+  "cita": "Tema 31, apdo. 1.3",
+  "explicacion": "ISO no es un acrónimo: remite al griego isos, «igual». Las demás opciones inventan siglas o etimologías.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B005",
+  "enunciado": "La organización que precedió a ISO, fundada en 1926, fue:",
+  "opciones": {
+   "a": "la AENOR",
+   "b": "la ISA",
+   "c": "el CEN",
+   "d": "el DIN"
+  },
+  "correcta": "b",
+  "cita": "Tema 31, apdo. 1.3",
+  "explicacion": "La predecesora de ISO (1947) fue la ISA (1926). El CEN es europeo, el DIN es alemán (1917) y AENOR es española (1986).",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B006",
+  "enunciado": "Un código como «UNE 1027:1995», sin las siglas EN ni ISO, indica que la norma:",
+  "opciones": {
+   "a": "es idéntica a una norma internacional",
+   "b": "adopta una norma europea sin cambios",
+   "c": "ha sido anulada y sustituida por otra",
+   "d": "es de origen exclusivamente nacional"
+  },
+  "correcta": "d",
+  "cita": "Tema 31, apdo. 1.3",
+  "explicacion": "Una norma UNE sola es de origen nacional. Si adoptara una europea o internacional llevaría EN o ISO en el código; el código no indica anulación.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B007",
+  "enunciado": "Las dimensiones del formato A3 son:",
+  "opciones": {
+   "a": "420 × 594 mm",
+   "b": "250 × 353 mm",
+   "c": "297 × 420 mm",
+   "d": "210 × 297 mm"
+  },
+  "correcta": "c",
+  "cita": "UNE-EN ISO 5457:2000; Tema 31, apdo. 1.4",
+  "explicacion": "El A3 mide 297 × 420 mm. 210 × 297 es el A4, 420 × 594 el A2 y 250 × 353 no es de la serie A.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B008",
+  "enunciado": "Los grosores normalizados de línea (0,13 - 0,18 - 0,25 - 0,35 - 0,5 - 0,7...) siguen una progresión:",
+  "opciones": {
+   "a": "geométrica de razón 2",
+   "b": "geométrica de razón √2",
+   "c": "aritmética de diferencia 0,1 mm",
+   "d": "basada en el número áureo"
+  },
+  "correcta": "b",
+  "cita": "UNE-EN ISO 128-2:2022; Tema 31, apdo. 1.4",
+  "explicacion": "Cada grosor es el anterior por √2, igual que los formatos A, para poder ampliar y reducir. No se duplica, no suma 0,1 mm y no usa el número áureo.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B009",
+  "enunciado": "En un mismo dibujo, la relación habitual entre el grosor de la línea gruesa y el de la fina es:",
+  "opciones": {
+   "a": "2:1",
+   "b": "3:1",
+   "c": "1,5:1",
+   "d": "√2:1"
+  },
+  "correcta": "a",
+  "cita": "UNE-EN ISO 128-2:2022; Tema 31, apdo. 1.4",
+  "explicacion": "Como norma general se usan dos grosores en razón 2:1 (p. ej., 0,5 y 0,25). √2 es la razón entre grosores consecutivos de la serie, no entre gruesa y fina.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B010",
+  "enunciado": "Las aristas y contornos ocultos se representan con línea:",
+  "opciones": {
+   "a": "fina de trazo y doble punto",
+   "b": "de trazos",
+   "c": "continua fina",
+   "d": "fina de trazo y punto"
+  },
+  "correcta": "b",
+  "cita": "UNE-EN ISO 128-2:2022; Tema 31, apdo. 1.4",
+  "explicacion": "Lo oculto va con trazos. El trazo y punto se usa para ejes, la continua fina para cotas y rayados, y el trazo y doble punto para piezas adyacentes.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B011",
+  "enunciado": "Si en una vista coinciden una arista oculta y un eje de simetría, según el orden de prioridad clásico se dibuja:",
+  "opciones": {
+   "a": "la arista oculta",
+   "b": "las dos líneas superpuestas",
+   "c": "el eje de simetría",
+   "d": "una línea de corte"
+  },
+  "correcta": "a",
+  "cita": "Serie UNE-EN ISO 128; Tema 31, apdo. 1.4",
+  "explicacion": "El orden es: arista vista > arista oculta > línea de corte > eje > centro de gravedad > línea auxiliar de cota. Por tanto, la oculta tiene prioridad sobre el eje.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B012",
+  "enunciado": "A diferencia del croquis, el boceto es un dibujo:",
+  "opciones": {
+   "a": "de taller, acotado y a escala, que sirve directamente para fabricar",
+   "b": "exploratorio de la fase creativa, sin pretensión de ser completo",
+   "c": "a mano alzada que contiene todas las cotas de fabricación",
+   "d": "delineado con instrumentos y a escala normalizada"
+  },
+  "correcta": "b",
+  "cita": "Tema 31, apdo. 1.5",
+  "explicacion": "El boceto es previo y exploratorio. El croquis es a mano alzada pero completo y acotado; el plano es delineado, a escala y sirve para fabricar.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B013",
+  "enunciado": "Como alzado de una pieza se elige la vista que:",
+  "opciones": {
+   "a": "muestra la pieza vista desde su parte inferior",
+   "b": "tiene mayor superficie, aunque abunden las ocultas",
+   "c": "permite dibujar menos cotas en el conjunto",
+   "d": "da más información de la forma, con menos aristas ocultas"
+  },
+  "correcta": "d",
+  "cita": "Tema 31, apdo. 1.5 (paso 2)",
+  "explicacion": "El alzado es la vista más representativa, con menos ocultas y en posición de trabajo o fabricación. Ni el tamaño ni el número de cotas son el criterio.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B014",
+  "enunciado": "En el croquis, para repasar los contornos vistos se recomiendan lápices de dureza:",
+  "opciones": {
+   "a": "2H",
+   "b": "4H",
+   "c": "B o 2B",
+   "d": "H"
+  },
+  "correcta": "c",
+  "cita": "Tema 31, apdo. 1.5",
+  "explicacion": "H o HB sirven para el encaje y B o 2B para el repaso. 4H y 2H son demasiado duros para un repaso a mano alzada.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B015",
+  "enunciado": "La cifra de cota debe poder leerse:",
+  "opciones": {
+   "a": "desde cualquier lado, según convenga",
+   "b": "desde abajo o desde la derecha del plano",
+   "c": "desde arriba o desde la izquierda del plano",
+   "d": "solo girando el plano 180 grados"
+  },
+  "correcta": "b",
+  "cita": "UNE-EN ISO 129-1:2019; Tema 31, apdo. 1.6",
+  "explicacion": "La cifra se escribe sobre la línea de cota, legible desde abajo o desde la derecha. No se orienta libremente ni desde arriba.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B016",
+  "enunciado": "Los extremos de cota en forma de trazo oblicuo a 45° son habituales en:",
+  "opciones": {
+   "a": "los planos de arquitectura",
+   "b": "los croquis de piezas de revolución",
+   "c": "los planos de mecánica de precisión",
+   "d": "la acotación por coordenadas para CNC"
+  },
+  "correcta": "a",
+  "cita": "Tema 31, apdo. 1.6",
+  "explicacion": "El trazo oblicuo a 45° es típico de arquitectura. En mecánica predominan las flechas, y la acotación por coordenadas usa tablas X, Y.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B017",
+  "enunciado": "En la acotación progresiva (por cotas superpuestas), el origen común se señala con:",
+  "opciones": {
+   "a": "un triángulo relleno",
+   "b": "un pequeño círculo",
+   "c": "la letra O mayúscula",
+   "d": "una flecha doble"
+  },
+  "correcta": "b",
+  "cita": "Tema 31, apdo. 1.6",
+  "explicacion": "La acotación progresiva usa una única línea de cota con cifras acumuladas y marca el origen con un círculo. Las demás marcas no son las de este sistema.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B018",
+  "enunciado": "El sistema de acotación más útil para el mecanizado por control numérico (CNC) es:",
+  "opciones": {
+   "a": "en cadena",
+   "b": "en paralelo",
+   "c": "por coordenadas",
+   "d": "en serie"
+  },
+  "correcta": "c",
+  "cita": "Tema 31, apdo. 1.6",
+  "explicacion": "La tabla de coordenadas X, Y desde un origen es la que conviene al CNC. «En serie» y «en cadena» son lo mismo y acumulan errores; en paralelo evita la acumulación pero no da tablas.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B019",
+  "enunciado": "El símbolo SR delante de una cifra de cota indica:",
+  "opciones": {
+   "a": "el radio del fondo de una rosca",
+   "b": "un semirradio de arco",
+   "c": "un radio de superficie rugosa",
+   "d": "un radio esférico"
+  },
+  "correcta": "d",
+  "cita": "UNE-EN ISO 129-1:2019; Tema 31, apdo. 1.6",
+  "explicacion": "S⌀ y SR son el diámetro y el radio esféricos. Las otras interpretaciones no existen como símbolos de cota.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B020",
+  "enunciado": "Una cifra de cota subrayada indica:",
+  "opciones": {
+   "a": "una cota con tolerancia geométrica",
+   "b": "una cota que debe verificarse obligatoriamente en taller",
+   "c": "una medida fuera de escala en un dibujo modificado",
+   "d": "una cota auxiliar que no se verifica"
+  },
+  "correcta": "c",
+  "cita": "Tema 31, apdo. 1.6",
+  "explicacion": "La cifra subrayada señala una medida no dibujada a escala. La cota auxiliar va entre paréntesis; las tolerancias tienen su propia indicación.",
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B021",
+  "enunciado": "En el sistema americano (tercer diedro, método A), la planta se dibuja:",
+  "opciones": {
+   "a": "debajo del alzado",
+   "b": "a la izquierda del alzado",
+   "c": "encima del alzado",
+   "d": "a la derecha del alzado"
+  },
+  "correcta": "c",
+  "cita": "UNE-EN ISO 128-3:2022; Tema 32, apdo. 2.3",
+  "explicacion": "En el tercer diedro el plano está entre observador y pieza, y la planta va encima. Debajo es el sistema europeo; las posiciones laterales corresponden a los perfiles.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B022",
+  "enunciado": "El símbolo que identifica el método de proyección (europeo o americano) representa:",
+  "opciones": {
+   "a": "un cubo en perspectiva isométrica",
+   "b": "un tronco de cono en dos vistas",
+   "c": "un cilindro en tres vistas",
+   "d": "una flecha con una letra mayúscula"
+  },
+  "correcta": "b",
+  "cita": "Tema 32, apdo. 2.3",
+  "explicacion": "Cada método tiene como símbolo un tronco de cono en dos vistas, colocado en el cuadro de rotulación. La flecha con letra indica una vista particular.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B023",
+  "enunciado": "La vista local de un elemento (un chavetero, un agujero) se dibuja:",
+  "opciones": {
+   "a": "a mayor escala y rodeada por una circunferencia fina",
+   "b": "limitada por una línea de rotura a mano alzada",
+   "c": "en primer diedro, separada de la vista y con su letra",
+   "d": "en tercer diedro, unida a la vista principal por un eje"
+  },
+  "correcta": "d",
+  "cita": "Tema 32, apdo. 2.3",
+  "explicacion": "La vista local va en tercer diedro y se une por un eje. La circunferencia con escala es el detalle ampliado y la línea de rotura limita la vista parcial.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B024",
+  "enunciado": "Un detalle ampliado se indica en la vista rodeando la zona con:",
+  "opciones": {
+   "a": "un rectángulo grueso y un número de marca",
+   "b": "una línea de trazo y doble punto",
+   "c": "una flecha de observación y dos letras iguales en sus extremos",
+   "d": "una circunferencia fina y una letra, dibujándolo aparte a mayor escala"
+  },
+  "correcta": "d",
+  "cita": "Tema 32, apdo. 2.3",
+  "explicacion": "El detalle se rodea con circunferencia fina y letra y se dibuja aparte, p. ej. «A (5:1)». La flecha con letra es propia de la vista particular; el trazo y doble punto, de piezas adyacentes.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B025",
+  "enunciado": "Cuando una pieza simétrica se representa con media vista, el eje de simetría se marca con:",
+  "opciones": {
+   "a": "dos trazos cortos paralelos en cada extremo",
+   "b": "un pequeño círculo en el centro",
+   "c": "dos flechas en sentidos opuestos en sus extremos",
+   "d": "una línea continua gruesa"
+  },
+  "correcta": "a",
+  "cita": "Tema 32, apdo. 2.3",
+  "explicacion": "La media vista (o cuarto de vista) se señala con dos trazos cortos paralelos en los extremos del eje. Las demás marcas no corresponden a esta convención.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B026",
+  "enunciado": "Las intersecciones ficticias (aristas redondeadas que realmente no existen) se dibujan con:",
+  "opciones": {
+   "a": "línea de trazo y punto fina",
+   "b": "línea fina que no llega a tocar el contorno",
+   "c": "línea gruesa que llega a tocar el contorno",
+   "d": "línea de trazos completa"
+  },
+  "correcta": "b",
+  "cita": "Tema 32, apdo. 2.3",
+  "explicacion": "Se representan con línea fina que no toca el contorno, para sugerir el redondeo. Los trazos son para lo oculto y el trazo y punto para ejes.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B027",
+  "enunciado": "El plano de corte se indica con línea fina de trazo y punto que es gruesa:",
+  "opciones": {
+   "a": "en toda su longitud",
+   "b": "solo en los tramos donde atraviesa material macizo",
+   "c": "solo en el tramo central",
+   "d": "en los extremos y en los cambios de dirección"
+  },
+  "correcta": "d",
+  "cita": "UNE-EN ISO 128-3:2022; Tema 32, apdo. 2.4",
+  "explicacion": "La línea es fina, engrosada en los extremos y en los cambios de dirección, con flechas y letras. Dibujarla gruesa en toda su longitud es un error frecuente.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B028",
+  "enunciado": "El corte por planos concurrentes (girado) es especialmente útil en:",
+  "opciones": {
+   "a": "piezas largas de sección variable, como ejes",
+   "b": "piezas sin simetría con interior muy complejo",
+   "c": "piezas de revolución con agujeros a distintos ángulos, como bridas",
+   "d": "detalles interiores aislados y pequeños, como un agujero roscado"
+  },
+  "correcta": "c",
+  "cita": "Tema 32, apdo. 2.5",
+  "explicacion": "En el corte girado uno de los planos se gira hasta el de proyección: es el caso de las bridas. Las piezas largas usan planos sucesivos y los detalles pequeños, corte parcial.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B029",
+  "enunciado": "El corte parcial (o local) se limita mediante:",
+  "opciones": {
+   "a": "una línea de trazos",
+   "b": "una línea fina a mano alzada o en zigzag",
+   "c": "el eje de simetría de la pieza",
+   "d": "una línea gruesa de trazo y punto continua"
+  },
+  "correcta": "b",
+  "cita": "Tema 32, apdo. 2.5",
+  "explicacion": "El corte parcial muestra solo una zona y se limita con línea fina a mano alzada o zigzag. El eje separa las mitades del semicorte.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B030",
+  "enunciado": "En un semicorte (medio corte) se elimina, de la pieza:",
+  "opciones": {
+   "a": "un cuarto",
+   "b": "tres cuartos",
+   "c": "un octavo",
+   "d": "la mitad"
+  },
+  "correcta": "a",
+  "cita": "Tema 32, apdo. 2.5",
+  "explicacion": "Se suprime un cuarto: así la mitad de la vista aparece cortada y la otra mitad en vista exterior.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B031",
+  "enunciado": "La sección desplazada se dibuja:",
+  "opciones": {
+   "a": "fuera de la vista, con contorno grueso",
+   "b": "dentro de la vista, sin contorno",
+   "c": "girada sobre la propia vista, con contorno fino",
+   "d": "en perspectiva, junto al cuadro de rotulación"
+  },
+  "correcta": "a",
+  "cita": "Tema 32, apdo. 2.6",
+  "explicacion": "La desplazada va fuera de la vista y con contorno grueso, sobre la prolongación del plano o con designación A-A. La abatida se gira sobre la vista con contorno fino.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B032",
+  "enunciado": "Las secciones sucesivas se emplean, sobre todo, para:",
+  "opciones": {
+   "a": "bridas con agujeros dispuestos a distintos ángulos",
+   "b": "piezas simétricas en las que se quiere ver interior y exterior",
+   "c": "chapas y perfiles laminados muy delgados",
+   "d": "piezas de sección variable, como un eje con chaveteros o un gancho"
+  },
+  "correcta": "d",
+  "cita": "Tema 32, apdo. 2.6",
+  "explicacion": "Varias secciones desplazadas describen una sección que cambia a lo largo de la pieza. El semicorte sirve para piezas simétricas y el corte girado, para bridas.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B033",
+  "enunciado": "En un corte de un conjunto, dos piezas contiguas se distinguen porque su rayado:",
+  "opciones": {
+   "a": "se omite en la pieza de menor tamaño",
+   "b": "cambia de dirección (45° y 135°) o de separación",
+   "c": "se sustituye por un color distinto",
+   "d": "se dibuja con líneas gruesas en una de las dos piezas"
+  },
+  "correcta": "b",
+  "cita": "Tema 32, apdo. 2.7",
+  "explicacion": "Las piezas contiguas cambian la dirección o la separación del rayado; el rayado es siempre fino y no se omite por tamaño.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B034",
+  "enunciado": "Las secciones muy delgadas, como chapas o perfiles laminados, pueden:",
+  "opciones": {
+   "a": "dibujarse solo con su contorno de trazos",
+   "b": "representarse solo con un eje de trazo y punto en su centro",
+   "c": "rayarse con líneas gruesas a 30°",
+   "d": "ennegrecerse, con un pequeño blanco entre piezas contiguas"
+  },
+  "correcta": "d",
+  "cita": "Tema 32, apdo. 2.7",
+  "explicacion": "Las secciones finas se rellenan en negro con un pequeño blanco entre piezas. Las demás opciones no son convenciones de rayado.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B035",
+  "enunciado": "Si una cifra de cota cae dentro de una zona rayada:",
+  "opciones": {
+   "a": "la cifra se traslada fuera de la vista obligatoriamente",
+   "b": "se escribe la cifra encima del rayado sin más",
+   "c": "el rayado se interrumpe alrededor de la cifra",
+   "d": "se cambia la dirección del rayado en esa zona"
+  },
+  "correcta": "c",
+  "cita": "Tema 32, apdo. 2.7",
+  "explicacion": "El rayado se interrumpe alrededor de la cifra para que sea legible. No se cambia la dirección (eso diferencia piezas).",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B036",
+  "enunciado": "Un nervio atravesado por un plano de corte transversal (perpendicular a su longitud):",
+  "opciones": {
+   "a": "nunca se raya",
+   "b": "se ennegrece por completo",
+   "c": "sí se raya",
+   "d": "se dibuja con línea de trazos"
+  },
+  "correcta": "c",
+  "cita": "Tema 32, apdo. 2.7",
+  "explicacion": "El nervio no se raya cuando el corte es longitudinal, pero sí cuando es transversal. Confundir ambos casos es una trampa típica.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B037",
+  "enunciado": "En la representación convencional de una rosca exterior vista de frente, el fondo de la rosca se dibuja como:",
+  "opciones": {
+   "a": "una circunferencia gruesa completa",
+   "b": "una circunferencia de trazos completa",
+   "c": "un arco grueso de media circunferencia exacta",
+   "d": "un arco fino de unos tres cuartos de circunferencia"
+  },
+  "correcta": "d",
+  "cita": "UNE-EN ISO 6410-1; Tema 32, apdo. 2.9",
+  "explicacion": "En la vista frontal el fondo es un arco fino de unos 3/4 de circunferencia; la cresta va en línea gruesa.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B038",
+  "enunciado": "Las superficies planas mecanizadas en un eje se señalan con:",
+  "opciones": {
+   "a": "un rayado a 45° sobre la cara plana",
+   "b": "una línea gruesa de trazos en su contorno",
+   "c": "la letra P dentro de un círculo",
+   "d": "diagonales finas en cruz sobre la cara plana"
+  },
+  "correcta": "d",
+  "cita": "Tema 32, apdo. 2.9",
+  "explicacion": "Las caras planas en ejes se indican con dos diagonales finas en cruz. El rayado se reserva para superficies cortadas.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B039",
+  "enunciado": "En un plano de conjunto, cada pieza se identifica con un número de marca:",
+  "opciones": {
+   "a": "con una flecha y una letra en los extremos",
+   "b": "escrito sobre la propia pieza con letra mayúscula",
+   "c": "dentro de un cuadrado, con flecha que apunta al contorno",
+   "d": "dentro de un círculo, con línea de referencia terminada en punto"
+  },
+  "correcta": "d",
+  "cita": "UNE-EN ISO 7573; Tema 32, apdo. 2.9 bis",
+  "explicacion": "La marca va en un círculo, con línea de referencia terminada en punto, y se relaciona en la lista de elementos. La flecha con letras es la indicación de corte.",
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B040",
+  "enunciado": "En una escala expresada como «1:50», el primer número corresponde:",
+  "opciones": {
+   "a": "a la unidad de medida del plano",
+   "b": "a la realidad, y el segundo al dibujo",
+   "c": "al formato del papel empleado",
+   "d": "al dibujo, y el segundo a la realidad"
+  },
+  "correcta": "d",
+  "cita": "UNE-EN ISO 5455:1996; Tema 36, apdo. 3.2",
+  "explicacion": "E = dibujo / realidad: 1:50 significa que 1 cm del plano son 50 cm reales. Invertir el orden es la confusión típica.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B041",
+  "enunciado": "Una maqueta a escala 1:10 tiene, respecto al objeto real, un volumen:",
+  "opciones": {
+   "a": "diez veces menor",
+   "b": "mil veces menor",
+   "c": "cien veces menor",
+   "d": "veinte veces menor"
+  },
+  "correcta": "b",
+  "cita": "Tema 36, apdo. 3.2",
+  "explicacion": "Las longitudes se dividen por 10, las áreas por 10² y los volúmenes por 10³ = 1000.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B042",
+  "enunciado": "Geométricamente, el paso de una figura a otra dibujada a distinta escala es:",
+  "opciones": {
+   "a": "una simetría axial respecto al eje principal del dibujo",
+   "b": "una homotecia, seguida si se quiere de un movimiento",
+   "c": "una inversión de potencia la escala",
+   "d": "una afinidad oblicua de razón la escala"
+  },
+  "correcta": "b",
+  "cita": "Tema 36, apdo. 3.2",
+  "explicacion": "Figuras a distinta escala son semejantes y la semejanza se obtiene por homotecia más un movimiento. La afinidad no conserva ángulos; la simetría no cambia el tamaño.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B043",
+  "enunciado": "La expresión «1 cm = 5 km» es una escala:",
+  "opciones": {
+   "a": "axonométrica",
+   "b": "de ampliación",
+   "c": "unidad por unidad",
+   "d": "gráfica"
+  },
+  "correcta": "c",
+  "cita": "Tema 36, apdo. 3.3",
+  "explicacion": "Según su expresión, las escalas son numéricas (1:50), gráficas (segmento graduado) o unidad por unidad («1 cm = 5 km»). Es de reducción, no de ampliación.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B044",
+  "enunciado": "En modelismo ferroviario, la escala H0 equivale aproximadamente a:",
+  "opciones": {
+   "a": "1:87",
+   "b": "1:160",
+   "c": "1:43",
+   "d": "1:100"
+  },
+  "correcta": "a",
+  "cita": "Tema 36, apdo. 3.3 y 3.8",
+  "explicacion": "H0 ≈ 1:87. La 1:160 es la escala N y 1:43 es otra escala habitual de maquetas.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B045",
+  "enunciado": "En perspectiva isométrica, el coeficiente de reducción de los tres ejes es aproximadamente:",
+  "opciones": {
+   "a": "0,707",
+   "b": "0,816",
+   "c": "0,5",
+   "d": "1,225"
+  },
+  "correcta": "b",
+  "cita": "Tema 36, apdo. 3.3",
+  "explicacion": "Las escalas axonométricas de la isometría valen ≈ 0,816 en los tres ejes. 0,5 es un coeficiente típico de caballera; 0,707 es √2/2.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B046",
+  "enunciado": "La norma UNE-EN ISO 5455:1996 es idéntica a la norma internacional:",
+  "opciones": {
+   "a": "ISO 5457:1999",
+   "b": "ISO 128-2:2020",
+   "c": "ISO 5455:1979",
+   "d": "ISO 129-1:2018"
+  },
+  "correcta": "c",
+  "cita": "UNE-EN ISO 5455:1996; Tema 36, apdo. 3.4",
+  "explicacion": "La norma de escalas adopta la ISO 5455:1979. La 5457 es de formatos, la 128-2 de líneas y la 129-1 de acotación.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B047",
+  "enunciado": "La serie de escalas recomendada por la UNE-EN ISO 5455 se basa en los factores:",
+  "opciones": {
+   "a": "1, 2 y 5 multiplicados por potencias de 10",
+   "b": "1, 2,5 y 5 multiplicados por potencias de 10",
+   "c": "1, 3 y 6 multiplicados por potencias de 10",
+   "d": "potencias sucesivas de 2"
+  },
+  "correcta": "a",
+  "cita": "UNE-EN ISO 5455:1996; Tema 36, apdo. 3.4",
+  "explicacion": "La serie es 1-2-5 × 10ⁿ (1:2, 1:5, 1:10, 1:20...). La 1:2,5 no está en la serie recomendada.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B048",
+  "enunciado": "Según la práctica normalizada, la escala de un detalle ampliado se indica:",
+  "opciones": {
+   "a": "solo en el cuadro de rotulación",
+   "b": "en la esquina superior izquierda del formato",
+   "c": "junto al propio detalle",
+   "d": "en la lista de elementos"
+  },
+  "correcta": "c",
+  "cita": "UNE-EN ISO 5455:1996; Tema 36, apdo. 3.4",
+  "explicacion": "La escala principal va en el cuadro de rotulación y la de cada detalle, junto a él.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B049",
+  "enunciado": "En un plano a escala 1:250, un metro real mide en el papel:",
+  "opciones": {
+   "a": "4 mm",
+   "b": "2,5 mm",
+   "c": "40 mm",
+   "d": "25 mm"
+  },
+  "correcta": "a",
+  "cita": "Tema 36, apdo. 3.5",
+  "explicacion": "1000 mm / 250 = 4 mm. 2,5 mm y 25 mm confunden la división; 40 mm corresponde a 1:25.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B050",
+  "enunciado": "La contraescala de una escala gráfica se divide en partes iguales mediante:",
+  "opciones": {
+   "a": "el método de Kochanski",
+   "b": "el teorema de Pitágoras",
+   "c": "la sección áurea",
+   "d": "el teorema de Tales"
+  },
+  "correcta": "d",
+  "cita": "Tema 36, apdo. 3.5",
+  "explicacion": "Se traza una recta auxiliar oblicua, se llevan partes iguales y se trazan paralelas: es Tales. Kochanski sirve para rectificar la semicircunferencia.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B051",
+  "enunciado": "La escala transversal (o decimal) permite:",
+  "opciones": {
+   "a": "medir ángulos en grados sexagesimales",
+   "b": "dibujar perspectivas cónicas a escala",
+   "c": "apreciar centésimas de la unidad",
+   "d": "convertir escalas numéricas en gráficas"
+  },
+  "correcta": "c",
+  "cita": "Tema 36, apdo. 3.5",
+  "explicacion": "Con diez franjas y transversales, por semejanza de triángulos, se leen décimas de décima, es decir, centésimas.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B052",
+  "enunciado": "En un escalímetro, la escala 1:100 sirve también para medir en las escalas:",
+  "opciones": {
+   "a": "1:10 y 1:1000",
+   "b": "1:50 y 1:200",
+   "c": "1:20 y 1:500",
+   "d": "1:25 y 1:250"
+  },
+  "correcta": "a",
+  "cita": "Tema 36, apdo. 3.6",
+  "explicacion": "Cada escala del escalímetro vale para sus múltiplos y submúltiplos por 10. Las otras parejas exigen escalas distintas.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B053",
+  "enunciado": "En CAD, la práctica correcta respecto a la escala es:",
+  "opciones": {
+   "a": "dibujar el modelo ya reducido a la escala de impresión",
+   "b": "usar siempre la misma escala para todas las ventanas",
+   "c": "dibujar el modelo a 1:1 y fijar la escala en el espacio papel",
+   "d": "fijar la escala del modelo antes de empezar a dibujar"
+  },
+  "correcta": "c",
+  "cita": "Tema 36, apdos. 3.6 y 3.8 bis",
+  "explicacion": "En el espacio modelo se dibuja en verdadera magnitud; la escala se aplica en las ventanas del espacio papel, y cada ventana puede tener la suya.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B054",
+  "enunciado": "Para elegir la escala de un plano, una vez calculada la razón entre el espacio útil y el tamaño de la pieza, se toma:",
+  "opciones": {
+   "a": "la escala normalizada inmediatamente inferior a esa razón",
+   "b": "exactamente la razón obtenida, aunque no esté normalizada",
+   "c": "la escala normalizada inmediatamente superior a esa razón",
+   "d": "siempre la escala 1:1, añadiendo detalles"
+  },
+  "correcta": "a",
+  "cita": "Tema 36, apdo. 3.7",
+  "explicacion": "Se elige la normalizada inmediatamente inferior para que el dibujo quepa. Una superior no cabría y una no normalizada se evita.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B055",
+  "enunciado": "Las escalas habituales en un Plan General de Ordenación Urbana son del orden de:",
+  "opciones": {
+   "a": "1:1000 a 1:5000",
+   "b": "1:25.000 a 1:50.000",
+   "c": "1:5 a 1:20",
+   "d": "1:50 a 1:100"
+  },
+  "correcta": "a",
+  "cita": "Tema 36, apdo. 3.8",
+  "explicacion": "El urbanismo trabaja a 1:1000-1:5000. 1:50-1:100 es de plantas de vivienda; 1:5-1:20, de detalles; 1:25.000-1:50.000, de cartografía topográfica.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B056",
+  "enunciado": "Las plantas, alzados y secciones de un proyecto de vivienda se dibujan habitualmente a escala:",
+  "opciones": {
+   "a": "1:50 o 1:100",
+   "b": "10:1 o 20:1",
+   "c": "1:1 o 1:2",
+   "d": "1:500 o 1:1000"
+  },
+  "correcta": "a",
+  "cita": "Tema 36, apdo. 3.8",
+  "explicacion": "En arquitectura, plantas y alzados van a 1:50 o 1:100. 1:500 es de emplazamiento o urbanismo; 1:1 y 1:2, de mecánica o detalles; 10:1, de microtecnia.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B057",
+  "enunciado": "Un segmento de 7,5 cm en un plano a escala 1:200 mide en la realidad:",
+  "opciones": {
+   "a": "37,5 m",
+   "b": "15 m",
+   "c": "150 m",
+   "d": "1,5 m"
+  },
+  "correcta": "b",
+  "cita": "Tema 36, apdo. 3.8 bis",
+  "explicacion": "Realidad = 7,5 cm × 200 = 1500 cm = 15 m. Las otras cifras desplazan la coma o aplican mal la escala.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B058",
+  "enunciado": "Una pieza de 18 mm dibujada a escala 5:1 mide en el dibujo:",
+  "opciones": {
+   "a": "90 mm",
+   "b": "23 mm",
+   "c": "3,6 mm",
+   "d": "180 mm"
+  },
+  "correcta": "a",
+  "cita": "Tema 36, apdo. 3.8 bis",
+  "explicacion": "5:1 es ampliación: 18 × 5 = 90 mm. 3,6 mm resultaría de dividir (reducción); 180 mm, de multiplicar por 10.",
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B059",
+  "enunciado": "En el código «UNE-EN ISO 128-3:2022», el año 2022 corresponde a:",
+  "opciones": {
+   "a": "la primera edición internacional ISO",
+   "b": "el año de anulación de la norma anterior",
+   "c": "la fecha de adopción por el CEN",
+   "d": "la edición española de la norma"
+  },
+  "correcta": "d",
+  "cita": "Tema 31, apdo. 1.3; Para recordar, n.º 3",
+  "explicacion": "En la cadena ISO → EN → UNE, el año del código es el de la edición española, no el de la ISO ni el de la EN.",
+  "seccion": "4. Para recordar",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B060",
+  "enunciado": "La norma UNE-EN ISO 128-2:2022 regula:",
+  "opciones": {
+   "a": "las convenciones básicas para las líneas",
+   "b": "las vistas, secciones y cortes",
+   "c": "los formatos de las hojas de dibujo",
+   "d": "la presentación de dimensiones y tolerancias"
+  },
+  "correcta": "a",
+  "cita": "UNE-EN ISO 128-2:2022; Para recordar, n.º 4",
+  "explicacion": "La parte 2 de la serie 128 trata las líneas. Vistas y cortes son la 128-3; la acotación, la 129-1; los formatos, la 5457.",
+  "seccion": "4. Para recordar",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B061",
+  "enunciado": "En el sistema europeo de representación, la planta se dibuja:",
+  "opciones": {
+   "a": "encima del alzado",
+   "b": "debajo del alzado",
+   "c": "a la izquierda del alzado",
+   "d": "a la derecha del alzado"
+  },
+  "correcta": "b",
+  "cita": "Tema 32, apdo. 2.3; Para recordar, n.º 9",
+  "explicacion": "En el primer diedro la planta va debajo del alzado. Encima es el sistema americano; a los lados van los perfiles.",
+  "seccion": "4. Para recordar",
+  "probable": false
+ },
+ {
+  "id": "DNORMA-B062",
+  "enunciado": "En la mitad no cortada de un semicorte:",
+  "opciones": {
+   "a": "se raya la superficie exterior",
+   "b": "se dibuja una línea gruesa en el eje",
+   "c": "se omiten las aristas ocultas",
+   "d": "se dibujan todas las aristas ocultas"
+  },
+  "correcta": "c",
+  "cita": "Tema 32, apdo. 2.5; Para recordar, n.º 11",
+  "explicacion": "La mitad exterior se dibuja sin ocultas, porque el interior ya se ve en la mitad cortada; las mitades se separan por el eje, no por línea gruesa.",
+  "seccion": "4. Para recordar",
+  "probable": false
+ }
+]

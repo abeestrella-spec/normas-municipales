@@ -7,7 +7,7 @@ def norm(s): return re.sub(r'\W+',' ',unicodedata.normalize('NFKD',s.lower())).s
 rep=collections.Counter()
 for f in sorted(glob.glob(R+'banco50/*.json')):
     mod=os.path.basename(f)[:-5]
-    if mod=='plan': continue
+    if mod.startswith('plan') or mod.endswith('.cortas'): continue
     new=json.load(open(f)); P=R+f'modulos/{mod}/preguntas.json'
     old=json.load(open(P)) if os.path.exists(P) else []
     if any(q['id'].startswith(mod+'-B') for q in old): rep['ya']+=1; continue
@@ -33,4 +33,20 @@ for f in sorted(glob.glob(R+'banco50/*.json')):
         keep.append(q)
     rep['incorporadas']+=len(keep)
     json.dump(old+keep,open(P,'w'),ensure_ascii=False,indent=1)
+# Preguntas cortas (Dibujo): banco50/<MOD>.cortas.json -> modulos/<MOD>/cortas.json
+for f in sorted(glob.glob(R+'banco50/*.cortas.json')):
+    mod=os.path.basename(f)[:-len('.cortas.json')]; P=R+f'modulos/{mod}/cortas.json'
+    old=json.load(open(P)) if os.path.exists(P) else []
+    if old: rep['cortas_ya']+=1; continue
+    temas=json.load(open(R+f'modulos/{mod}/temas.json'))
+    sec2=collections.defaultdict(lambda:collections.defaultdict(list))
+    for conv,d in temas.items():
+        for t,sp in d.items():
+            if t.isdigit():
+                for s in sp.get('secciones',[]): sec2[s][conv].append(int(t))
+    keep=[]
+    for q in json.load(open(f)):
+        if not (q.get('pregunta') and q.get('respuesta')) or q.get('seccion') not in sec2: rep['corta_mala']+=1; continue
+        q['temas']={c:(v[0] if len(v)==1 else sorted(set(v))) for c,v in sec2[q['seccion']].items()}; keep.append(q)
+    rep['cortas']+=len(keep); json.dump(keep,open(P,'w'),ensure_ascii=False,indent=1)
 print(dict(rep))

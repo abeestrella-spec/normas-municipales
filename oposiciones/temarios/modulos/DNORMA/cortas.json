@@ -1,0 +1,948 @@
+[
+ {
+  "id": "DNORMA-C001",
+  "pregunta": "Defina norma y reglamento técnico según la Ley 21/1992, de Industria, y explique cuándo una norma UNE se vuelve exigible.",
+  "respuesta": "La Ley 21/1992, de 16 de julio, de Industria, en su art. 8, define la norma como una especificación técnica de aplicación repetitiva o continuada, cuya observancia no es obligatoria, establecida con participación de todas las partes interesadas y aprobada por un organismo reconocido por su actividad normativa. El reglamento técnico, en cambio, es una especificación técnica obligatoria establecida por una disposición. Por eso una norma UNE no es obligatoria por sí misma: se vuelve exigible cuando un reglamento técnico, un contrato o un pliego de condiciones la cita. Es un error típico de examen afirmar que las normas UNE «son obligatorias». En el aula conviene subrayar la idea de consenso: la norma nace del acuerdo de fabricantes, usuarios y administración, y por eso funciona como lenguaje común.",
+  "claves": [
+   "Norma: aplicación repetitiva, no obligatoria, aprobada por organismo reconocido",
+   "Reglamento técnico: obligatorio, establecido por una disposición",
+   "Art. 8 de la Ley 21/1992",
+   "La norma se vuelve exigible si la cita un reglamento, contrato o pliego"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C002",
+  "pregunta": "Explique las finalidades de la normalización en el dibujo técnico y en la industria.",
+  "respuesta": "La normalización unifica criterios para que exista un lenguaje común en un campo de actividad. Sus finalidades son: simplificar, reduciendo la variedad de tipos y medidas; unificar, de modo que las piezas sean intercambiables; especificar, es decir, comunicar sin ambigüedad lo que se quiere fabricar; abaratar la producción en serie; garantizar calidad y seguridad; y facilitar el comercio internacional. En el dibujo técnico, todo ello se traduce en que un plano dibujado en Valladolid pueda fabricarse en Stuttgart o en Shenzhen: formatos, líneas, vistas, escalas y acotación siguen reglas compartidas. El currículo de Dibujo Técnico I recoge esta idea en el criterio 4.3, que presenta la normalización como convencionalismo para la comunicación universal, y Dibujo Técnico II, en el criterio 4.2, la relaciona con la simplificación de la producción y la calidad.",
+  "claves": [
+   "Simplificar, unificar y especificar",
+   "Intercambiabilidad y producción en serie",
+   "Calidad, seguridad y comercio internacional",
+   "Lenguaje gráfico universal (criterio 4.3 de DT I)"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C003",
+  "pregunta": "Clasifique las normas según su contenido y ponga un ejemplo de dibujo técnico.",
+  "respuesta": "Según su contenido, las normas pueden ser fundamentales o de base, que fijan vocabulario, formatos, tipos de línea o escalas; de materiales, que definen su composición y propiedades; de dimensiones, como las de roscas y tornillos; de calidad; de ensayo, que describen cómo comprobar una característica; y de seguridad. En dibujo técnico interesan sobre todo las fundamentales: por ejemplo, la UNE-EN ISO 5457:2000, de formatos y presentación de las hojas de dibujo, o la UNE-EN ISO 5455:1996, de escalas. También la serie UNE-EN ISO 128, que establece los principios generales de representación, y la UNE-EN ISO 129-1:2019, de acotación. Las normas de dimensiones aparecen en el dibujo cuando se representan y designan elementos normalizados, como una rosca M20 × 1,5.",
+  "claves": [
+   "Fundamentales o de base (vocabulario, formatos, líneas, escalas)",
+   "De materiales, dimensiones, calidad, ensayo y seguridad",
+   "Ejemplo: UNE-EN ISO 5457 o 5455",
+   "Elementos normalizados en planos (roscas)"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C004",
+  "pregunta": "Resuma la evolución histórica de la normalización hasta la creación de ISO.",
+  "respuesta": "La necesidad de normalizar nace con la producción en serie y las piezas intercambiables. Eli Whitney fabricó mosquetes con piezas intercambiables hacia 1798-1801 y Joseph Whitworth propuso en 1841 su sistema de roscas. Al mismo tiempo, la Géométrie descriptive de Gaspard Monge (1799) dio la base científica de las vistas. En el siglo XX surgen los organismos nacionales: el alemán en 1917, que adoptó el nombre DIN en 1975 y cuya norma más famosa es la DIN 476 (1922), de formatos de papel, propuesta por Walter Porstmann; en España, IRANOR en 1945, en el CSIC. A escala internacional, la ISA (1926) precedió a ISO, fundada en 1947 con sede en Ginebra. Esta secuencia muestra que la norma acompaña a la industrialización.",
+  "claves": [
+   "Producción en serie e intercambiabilidad (Whitney, Whitworth 1841)",
+   "Monge, Géométrie descriptive (1799)",
+   "DIN 1917 y DIN 476 (1922, Porstmann)",
+   "IRANOR 1945; ISA 1926; ISO 1947, Ginebra"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C005",
+  "pregunta": "Compare los organismos DIN, UNE, CEN e ISO: ámbito y datos esenciales.",
+  "respuesta": "DIN es el organismo alemán: nace en 1917 como comité de normas de la industria y adopta el nombre DIN en 1975; su norma más conocida es la DIN 476 (1922), de formatos de papel. En España, el antecedente fue IRANOR (CSIC, 1945); AENOR (1986) asumió después la normalización y, desde 2017, la ejerce la Asociación Española de Normalización (UNE), mientras AENOR queda como entidad de certificación. El CEN es el Comité Europeo de Normalización: sus normas EN deben adoptarse por los países miembros como nacionales, retirando las contradictorias. ISO es el organismo mundial, fundado en 1947 en Ginebra; su nombre alude al griego isos, «igual». Hoy casi todas las normas de dibujo técnico vigentes en España son UNE-EN ISO, porque recorren esta cadena.",
+  "claves": [
+   "DIN: Alemania, 1917, DIN 476",
+   "UNE: IRANOR 1945, AENOR 1986, Asociación UNE desde 2017",
+   "CEN: normas EN de adopción obligatoria por los miembros",
+   "ISO: 1947, Ginebra, isos = igual"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C006",
+  "pregunta": "Explique qué significa el código UNE-EN ISO 5457:2000 y la cadena de adopción de normas.",
+  "respuesta": "El código UNE-EN ISO 5457:2000 se lee de derecha a izquierda en cuanto a origen: existe una norma internacional ISO 5457; el Comité Europeo de Normalización la adoptó como norma europea EN idéntica; y España la incorporó como norma UNE. El año, 2000, corresponde a la edición española. Esta cadena ISO → EN → UNE explica que casi todas las normas de dibujo técnico vigentes en España lleven las tres siglas. Una norma UNE sola, como la UNE 1027:1995, es de origen nacional. Para el examen conviene advertir que muchas normas antiguas que todavía aparecen en libros, como la UNE 1032 de principios de representación, han sido sustituidas por la serie UNE-EN ISO 128, y comprobar las ediciones vigentes en el buscador de normas de UNE.",
+  "claves": [
+   "ISO 5457 adoptada como EN y como UNE",
+   "El año es el de la edición española",
+   "UNE sola = origen nacional",
+   "Normas antiguas (UNE 1032) sustituidas por la serie 128"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C007",
+  "pregunta": "Explique la serie A de formatos y por qué se basa en la proporción 1:√2.",
+  "respuesta": "La serie A parte del formato A0, de 1 m² de superficie y lados en proporción 1:√2 (841 × 1189 mm). Cada formato se obtiene doblando por la mitad el anterior por su lado mayor: A1 de 594 × 841, A2 de 420 × 594, A3 de 297 × 420 y A4 de 210 × 297 mm. La proporción √2 es la única que se conserva al partir el rectángulo por la mitad: si los lados son 1 y √2, la mitad tiene lados √2/2 y 1, que guardan la misma razón. Por eso un dibujo se puede ampliar o reducir de un formato a otro sin deformarse, y por eso los grosores de línea siguen también una progresión de razón √2. En clase es muy eficaz doblar un A3 y comprobar que la mitad es un A4.",
+  "claves": [
+   "A0 = 1 m², 841 × 1189 mm",
+   "Cada formato es la mitad del anterior",
+   "√2 es la única proporción que se conserva al dividir",
+   "Coherencia con los grosores de línea en √2"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C008",
+  "pregunta": "Describa los elementos gráficos de la hoja de dibujo y del cuadro de rotulación.",
+  "respuesta": "La norma de formatos, UNE-EN ISO 5457:2000, fija además del tamaño de la hoja el recuadro o margen que delimita la zona de dibujo, las marcas de centrado y, de forma opcional, un sistema de coordenadas de referencia con letras y números en el borde, como en un callejero, para localizar zonas del plano. El cuadro de rotulación o bloque de títulos se regula en la UNE-EN ISO 7200, que sustituye a la antigua UNE 1035:1995; recoge campos como el propietario legal, el número de identificación, el título, el tipo de documento, la fecha, el autor y quién lo aprueba. En el cuadro figuran también la escala principal y el símbolo del método de proyección empleado.",
+  "claves": [
+   "Recuadro y marcas de centrado (UNE-EN ISO 5457)",
+   "Coordenadas de referencia opcionales",
+   "Cuadro de rotulación: UNE-EN ISO 7200",
+   "Campos: propietario, número, título, fecha, autor, aprobación; escala y símbolo"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C009",
+  "pregunta": "Enumere los tipos de línea normalizados y su uso en un plano de taller.",
+  "respuesta": "La UNE-EN ISO 128-2:2022 establece las convenciones de las líneas. La continua gruesa se emplea para aristas y contornos vistos. La continua fina, para líneas de cota y auxiliares de cota, líneas de referencia y rayados. La de trazos, para aristas y contornos ocultos. La fina de trazo y punto, para ejes y planos de simetría y para trayectorias; con los extremos y cambios de dirección gruesos indica planos de corte. La fina de trazo y doble punto, para piezas adyacentes y posiciones extremas de piezas móviles. La fina a mano alzada o en zigzag, para roturas y límites de vistas parciales. Los grosores siguen la progresión √2 y, en un mismo dibujo, se combinan gruesa y fina en razón 2:1. Error típico: dibujar los ejes de simetría con trazos.",
+  "claves": [
+   "Continua gruesa: aristas vistas",
+   "Trazos: ocultas; trazo y punto: ejes",
+   "Trazo y doble punto: piezas adyacentes y posiciones extremas",
+   "Mano alzada o zigzag: roturas; gruesa/fina 2:1"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C010",
+  "pregunta": "Explique el orden de prioridad de las líneas cuando coinciden en un dibujo y su justificación.",
+  "respuesta": "Cuando dos líneas coinciden en la misma posición solo se dibuja una, según un orden de prioridad clásico de la serie ISO 128: primero la arista o contorno visto, después la arista oculta, la línea de corte, el eje o plano de simetría, la línea de centro de gravedad y, por último, la línea auxiliar de cota. La justificación es que se conserva la información más importante para entender la forma: lo que se ve define el objeto antes que lo oculto, y lo oculto antes que las líneas convencionales, como ejes o líneas auxiliares, que se pueden deducir. Por ejemplo, si el eje de un taladro coincide con una arista vista, se dibuja la continua gruesa. Conviene comprobar la formulación en la edición vigente de la UNE-EN ISO 128-2.",
+  "claves": [
+   "Arista vista > oculta > corte > eje > centro de gravedad > auxiliar de cota",
+   "Solo se dibuja una línea",
+   "Prima la información sobre la forma",
+   "Ejemplo práctico"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C011",
+  "pregunta": "Diferencie croquis, boceto y plano, y explique el papel del croquis en el proceso de diseño.",
+  "respuesta": "El croquis es un dibujo a mano alzada, sin instrumentos, hecho a ojo pero proporcionado, que contiene toda la información necesaria para definir una pieza, incluidas sus cotas. El boceto es un dibujo previo y exploratorio de la fase creativa, sin pretensión de ser completo: los cuadernos de máquinas de Leonardo da Vinci o los bocetos de Gaudí son buenos ejemplos. El plano es un dibujo delineado con instrumentos o con CAD, a escala, que sirve para fabricar. El croquis es, por tanto, el puente entre la idea y el plano: fija una solución concreta con rapidez y sirve para medir, comunicar y después delinear. En la parte práctica de la oposición de Castilla y León se ha pedido un croquis a partir de una pieza en perspectiva.",
+  "claves": [
+   "Croquis: mano alzada, proporcionado y completo",
+   "Boceto: exploratorio, fase creativa (Leonardo, Gaudí)",
+   "Plano: delineado, a escala, para fabricar",
+   "Croquis como puente entre idea y plano"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C012",
+  "pregunta": "Explique paso a paso el proceso de croquización de una pieza.",
+  "respuesta": "Primero se analiza la pieza, descomponiéndola en volúmenes simples y localizando ejes y planos de simetría. Después se elige el alzado, la vista más informativa, con menos ocultas y en posición de trabajo, y el número mínimo de vistas suficientes. Se encaja en el formato estimando las dimensiones y dejando espacio para las cotas, con rectángulos envolventes alineados según el sistema europeo. Se trazan ejes y centros con trazo y punto. Se dibujan a trazo fino los contornos principales, de lo general a lo particular, y luego los detalles, como agujeros y chaflanes. Se añaden las ocultas solo si aportan información y se repasan los contornos vistos con línea gruesa. Finalmente se acota con las medidas reales, se rotula y se revisa si la pieza podría fabricarse solo con ese papel.",
+  "claves": [
+   "Analizar volúmenes y simetrías",
+   "Elegir alzado y mínimo de vistas",
+   "Encajar, ejes, contornos de lo general a lo particular",
+   "Repasar, acotar, rotular y revisar"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C013",
+  "pregunta": "¿Cómo se elige el número de vistas necesario para definir una pieza? Ponga ejemplos.",
+  "respuesta": "Se busca el número mínimo de vistas que sea necesario y suficiente para que la pieza quede definida sin ambigüedad. Primero se elige el alzado, la vista más representativa, en posición de trabajo o de mecanizado y con menos aristas ocultas; después se añaden solo las vistas que aportan información nueva. Muchas piezas se definen con alzado y planta, o alzado y perfil. Una pieza de revolución, como un eje escalonado, puede quedar definida con una sola vista si se acotan sus diámetros con el símbolo ⌀. Cuando una cara es oblicua, puede sustituirse una vista completa por una vista auxiliar o parcial. Añadir vistas innecesarias recarga el plano y multiplica el riesgo de contradicciones. En clase, el intercambio de croquis entre grupos revela si faltan vistas.",
+  "claves": [
+   "Mínimo necesario y suficiente",
+   "Alzado como vista principal",
+   "Pieza de revolución: una vista con ⌀",
+   "Vistas auxiliares o parciales; evitar redundancia"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C014",
+  "pregunta": "Proponga recursos para enseñar a dibujar a mano alzada en Bachillerato.",
+  "respuesta": "El croquis exige destreza motriz y método. Propondría trazar las líneas largas moviendo el antebrazo y no solo la muñeca; marcar primero los puntos extremos de cada línea y después unirlos con trazos ligeros; construir las circunferencias inscritas en un cuadrado con sus diagonales, marcando ocho puntos antes de cerrar la curva; y tomar proporciones con el lápiz a brazo extendido. Al principio es útil el papel cuadriculado o isométrico y después el papel liso. Se usan dos durezas de lápiz: H o HB para encajar y B o 2B para repasar. Como actividad, cada alumno croquiza un objeto real (una escuadra metálica o una pinza de la ropa) y lo intercambia con un compañero, que debe reproducirlo en cartón. Esto conecta con el criterio 4.2 de Dibujo Técnico I.",
+  "claves": [
+   "Trazo con el antebrazo; puntos extremos",
+   "Circunferencia inscrita en cuadrado con ocho puntos",
+   "Proporción a brazo extendido; papel cuadriculado",
+   "Actividad práctica vinculada al criterio 4.2"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C015",
+  "pregunta": "Describa los elementos de una cota.",
+  "respuesta": "Una cota se compone de varios elementos. La línea de cota es fina y paralela a la dimensión que se acota. Las líneas auxiliares de cota, o de referencia, son finas, por lo general perpendiculares al elemento, y sobresalen ligeramente de la línea de cota. Los extremos de cota pueden ser flechas, abiertas, cerradas o rellenas, trazos oblicuos a 45°, habituales en arquitectura, o puntos. La cifra de cota se escribe sobre la línea de cota, legible desde abajo o desde la derecha del plano, en milímetros y sin indicar la unidad. Por último, las líneas de referencia con flecha o punto sirven para notas y para acotar elementos pequeños. Los principios de acotación se recogen en la UNE-EN ISO 129-1:2019.",
+  "claves": [
+   "Línea de cota fina y paralela",
+   "Líneas auxiliares que sobresalen ligeramente",
+   "Extremos: flechas, trazos a 45°, puntos",
+   "Cifra en mm, legible desde abajo o la derecha"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C016",
+  "pregunta": "Exponga los principios generales de la acotación.",
+  "respuesta": "Acotar es indicar las dimensiones y la posición de los elementos de una pieza para que quede definida completamente, una sola vez y sin ambigüedad. A partir de la práctica recogida en la UNE-EN ISO 129-1:2019: cada elemento se acota una sola vez, en la vista que mejor lo muestra; las cotas han de ser suficientes, sin faltar ni sobrar, porque las superabundantes pueden contradecirse con las tolerancias; se acota preferentemente sobre aristas vistas; las líneas de cota no deben cruzarse, colocando las menores más cerca de la pieza; ni aristas ni ejes se usan como líneas de cota, aunque los ejes pueden prolongarse como auxiliares; las medidas van en milímetros; las cotas expresan la medida real, sea cual sea la escala; y se acota con criterio funcional y de fabricación.",
+  "claves": [
+   "Completa, una sola vez, sin ambigüedad",
+   "Sobre aristas vistas, sin cruces, menores más cerca",
+   "En mm y con la medida real sea cual sea la escala",
+   "Criterio funcional y de fabricación (UNE-EN ISO 129-1)"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C017",
+  "pregunta": "Compare la acotación en serie y la acotación en paralelo, y cite otros sistemas.",
+  "respuesta": "En la acotación en serie, o en cadena, las cotas se colocan una a continuación de otra. Es sencilla, pero acumula errores: la tolerancia de cada cota se suma a la siguiente, de modo que la posición del último elemento puede desviarse mucho. En la acotación en paralelo todas las cotas parten de un mismo elemento de referencia; evita la acumulación de errores, pero ocupa más espacio en el plano. La acotación progresiva, por cotas superpuestas, usa una sola línea de cota con cifras acumuladas desde un origen marcado con un círculo y ahorra espacio. La combinada mezcla los sistemas y es la más habitual en la práctica. La acotación por coordenadas, con una tabla de valores X e Y desde un origen, es muy útil para el control numérico.",
+  "claves": [
+   "Serie: sencilla, acumula errores",
+   "Paralelo: desde una referencia, sin acumulación, más espacio",
+   "Progresiva con origen en círculo",
+   "Combinada y por coordenadas (CNC)"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C018",
+  "pregunta": "Explique los símbolos que acompañan a la cifra de cota y un error típico.",
+  "respuesta": "Los símbolos completan la información de la cifra. El símbolo ⌀ indica diámetro; R, radio; □, sección cuadrada; S⌀ y SR, diámetro y radio esféricos; un arco sobre la cifra, longitud de arco. Una cota entre paréntesis es auxiliar: informativa, no se verifica. Una cifra subrayada indica una medida fuera de escala en un dibujo modificado. Los chaflanes se acotan, por ejemplo, como «2 × 45°»; los agujeros equidistantes, como «6 × ⌀10» sobre la circunferencia de centros; y las roscas, como M20 × 1,5. Los radios llevan una sola flecha, desde el centro o hacia él. Un error típico es acotar un diámetro con la letra R; lo seguro en el examen es usar ⌀ siempre que el diámetro se acote en una vista donde se ve como rectángulo y R para arcos menores de media circunferencia.",
+  "claves": [
+   "⌀, R, □, S⌀, SR, arco",
+   "Paréntesis = cota auxiliar; subrayado = fuera de escala",
+   "Chaflanes 2 × 45°; 6 × ⌀10; M20 × 1,5",
+   "Radio con una sola flecha; no confundir R y ⌀"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C019",
+  "pregunta": "Diseñe una situación de aprendizaje de croquis y acotación para Dibujo Técnico I.",
+  "respuesta": "Propongo «Documenta el objeto». Cada grupo trae un objeto sencillo: una pieza de mueble de montaje, una escuadra metálica o un tope de puerta. Se abre con un debate: ¿cómo explicarías por teléfono esta pieza a un fabricante? Así surge la necesidad de un lenguaje común (criterio 4.3). Sigue una minilección sobre normas y formatos, doblando un A3 para comprobar que la mitad es un A4. Cada alumno hace un croquis en papel cuadriculado, con elección razonada del alzado; mide con calibre y acota (criterio 4.1). Después los grupos intercambian croquis y el otro grupo «fabrica» la pieza en cartón o plastilina: las discrepancias revelan cotas que faltan o sobran. Se termina pasando el croquis a CAD 2D. Se evalúa con rúbrica: proporción, vistas, líneas, acotación y limpieza.",
+  "claves": [
+   "Problema real que justifica la norma (criterio 4.3)",
+   "Croquis y medición con calibre (criterio 4.1)",
+   "Intercambio y fabricación como autoevaluación",
+   "Paso a CAD y rúbrica"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C020",
+  "pregunta": "Justifique la presencia de la normalización, el croquis y la acotación en el currículo de Castilla y León.",
+  "respuesta": "En Bachillerato, el Decreto 40/2022, de 29 de septiembre, incluye en Dibujo Técnico I el bloque C, Normalización y documentación gráfica de proyectos, con saberes como las normas fundamentales UNE e ISO, formatos y doblado de planos, elección de vistas, líneas normalizadas, acotación, rotulación y el croquis acotado. Los criterios de la competencia específica 4 piden documentar objetos con vistas acotadas aplicando la normativa (4.1), usar el croquis y el boceto como medio de reflexión (4.2), entender la normalización como convencionalismo para la comunicación universal (4.3) y aplicar normas nacionales, europeas e internacionales (4.4). Dibujo Técnico II añade croquis y planos de taller, y Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño I recoge normalización, formatos, acotación y croquis. En la ESO (Decreto 39/2022) sirve de base el estudio de las proyecciones en 3.º.",
+  "claves": [
+   "Decreto 40/2022, DT I, bloque C",
+   "Criterios 4.1 a 4.4",
+   "DT II: croquis y planos de taller; DTA I",
+   "ESO: proyecciones en 3.º (Decreto 39/2022)"
+  ],
+  "seccion": "1. Tema 31. Normas DIN, UNE, ISO. Elementos esenciales para la correcta croquización y acotación",
+  "temas": {
+   "sec-dibujo": 31
+  }
+ },
+ {
+  "id": "DNORMA-C021",
+  "pregunta": "Defina convencionalismo gráfico, explique su fundamento y ponga ejemplos.",
+  "respuesta": "Un convencionalismo es una forma de representar acordada por la norma que no coincide con la proyección geométrica exacta, pero que resulta más clara o más rápida. Su fundamento es la economía comunicativa: la información técnica debe ser inequívoca, no realista. Ejemplos: dibujar una rosca con dos líneas, cresta gruesa y fondo fino, en lugar de su hélice; no rayar un nervio cortado longitudinalmente para no sugerir una pieza maciza; abatir un radio de rueda para verlo en verdadera magnitud; representar una pieza simétrica solo a medias, marcando el eje con dos trazos cortos paralelos; o dibujar las intersecciones ficticias con línea fina que no toca el contorno. La norma de referencia es la UNE-EN ISO 128-3:2022. Los convencionalismos son la «retórica» del dibujo técnico: decir más con menos.",
+  "claves": [
+   "No coincide con la proyección exacta pero es más clara",
+   "Economía comunicativa; inequívoco, no realista",
+   "Ejemplos: rosca, nervio, media vista, radios",
+   "UNE-EN ISO 128-3:2022"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C022",
+  "pregunta": "Compare el sistema europeo y el sistema americano de disposición de vistas.",
+  "respuesta": "Las vistas son proyecciones ortogonales sobre las caras de un cubo que envuelve la pieza: alzado, planta, perfiles izquierdo y derecho, planta inferior y vista posterior. En el sistema europeo, primer diedro o método E, la pieza está entre el observador y el plano de proyección; por eso la planta se dibuja debajo del alzado y el perfil izquierdo, a la derecha. En el sistema americano, tercer diedro o método A, el plano está entre el observador y la pieza: la planta va encima del alzado y el perfil izquierdo, a la izquierda. Cada método tiene su símbolo, un tronco de cono en dos vistas, que se coloca en el cuadro de rotulación. El currículo de Castilla y León usa el sistema europeo. Truco para el alumnado: en europeo, la vista sale por el lado contrario.",
+  "claves": [
+   "Seis vistas sobre las caras de un cubo",
+   "Europeo: pieza entre observador y plano; planta debajo, perfil izquierdo a la derecha",
+   "Americano: planta encima, perfil izquierdo a la izquierda",
+   "Símbolo del tronco de cono en el cuadro"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C023",
+  "pregunta": "Explique los criterios para elegir el alzado y las demás vistas de una pieza.",
+  "respuesta": "El alzado es la vista principal y debe ser la más representativa de la forma, con el menor número de aristas ocultas y con la pieza en su posición de trabajo o de mecanizado. A partir de él se añade el número mínimo de vistas necesario y suficiente para definir la pieza sin ambigüedad. Si una vista no aporta información nueva, sobra; si una zona no queda clara, se puede recurrir a vistas parciales, auxiliares, cortes o secciones en lugar de añadir vistas completas. Las vistas se disponen alineadas según el sistema europeo. En el currículo, Dibujo Técnico I recoge la «elección de vistas necesarias» y Dibujo Técnico Aplicado I las «vistas en sistema europeo». Una buena práctica docente es pedir al alumnado que justifique por escrito la elección del alzado.",
+  "claves": [
+   "Alzado: más representativo, menos ocultas, posición de trabajo",
+   "Mínimo de vistas necesario y suficiente",
+   "Recurrir a vistas parciales, auxiliares o cortes",
+   "Saber curricular de DT I y DTA I"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C024",
+  "pregunta": "Describa las vistas especiales: particular, parcial, local y auxiliar.",
+  "respuesta": "Cuando las vistas principales no bastan o no caben, la norma admite vistas especiales. La vista particular, o según flecha, se usa cuando una vista no puede situarse en su posición: se indica la dirección de observación con una flecha y una letra mayúscula, que se repite sobre la vista. La vista parcial muestra solo la parte que interesa y se limita con una línea de rotura. La vista local representa un elemento concreto, como un chavetero o un agujero, dibujada en tercer diedro y unida a la vista principal por un eje. La vista auxiliar es una proyección sobre un plano paralelo a una cara oblicua para verla en verdadera magnitud, aplicando la misma idea que el cambio de plano de la geometría descriptiva.",
+  "claves": [
+   "Particular: flecha y letra",
+   "Parcial: limitada por rotura",
+   "Local: tercer diedro, unida por un eje",
+   "Auxiliar: plano paralelo a cara oblicua, VM"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C025",
+  "pregunta": "Explique el detalle ampliado, la representación de piezas simétricas y las intersecciones ficticias.",
+  "respuesta": "El detalle ampliado se emplea cuando una zona es demasiado pequeña para leerse o acotarse: se rodea en la vista con una circunferencia fina y una letra, y se dibuja aparte a mayor escala, indicando por ejemplo «A (5:1)». Las piezas simétricas pueden dibujarse con media vista, o incluso con un cuarto, marcando el eje de simetría con dos trazos cortos paralelos en sus extremos; se ahorra tiempo y espacio sin perder información. Las intersecciones ficticias son aristas que no existen realmente porque las superficies se unen con un redondeo; para sugerir la forma se dibujan con línea fina que no llega a tocar el contorno. Los tres recursos son convencionalismos: sacrifican la proyección literal para ganar claridad.",
+  "claves": [
+   "Detalle: circunferencia fina, letra y escala propia",
+   "Media vista con dos trazos paralelos en el eje",
+   "Intersección ficticia: línea fina que no toca el contorno",
+   "Son convencionalismos de claridad"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C026",
+  "pregunta": "Diferencie corte y sección y explique la trampa terminológica.",
+  "respuesta": "Un corte es la representación de la pieza tras eliminar la parte situada entre el observador y el plano de corte: se dibuja la superficie cortada, rayada, y todo lo que se ve detrás. Una sección representa solo la superficie de contacto con el plano secante, sin lo que hay detrás: es la «rebanada». En la terminología española tradicional, y en la UNE-EN ISO 128-3, se distinguen ambos conceptos. La trampa típica es decir que son lo mismo. Además, en inglés el término section suele usarse para lo que en España llamamos corte, lo que puede confundir al consultar bibliografía. En el aula funciona muy bien cortar una manzana o un pimiento: mirar solo la cara cortada es una sección; mirar todo lo que queda detrás, un corte.",
+  "claves": [
+   "Corte: superficie cortada más lo que hay detrás",
+   "Sección: solo la superficie de contacto",
+   "UNE-EN ISO 128-3 distingue ambos",
+   "Ejemplo didáctico y diferencia con el inglés"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C027",
+  "pregunta": "Explique cómo se indica el plano de corte y cuándo puede omitirse la indicación.",
+  "respuesta": "El plano de corte se indica en una vista adyacente con una línea fina de trazo y punto, gruesa en los extremos y en los cambios de dirección. En los extremos se colocan flechas que señalan la dirección de observación y letras mayúsculas, por ejemplo A-A, que se repiten sobre la vista cortada para identificarla. Si la posición del corte es evidente, como ocurre cuando el plano de corte coincide con el plano de simetría de la pieza, puede omitirse la indicación. Un error frecuente del alumnado es dibujar el plano de corte con línea gruesa continua; otro, olvidar las letras cuando hay varios cortes en el mismo plano, lo que impide relacionar cada vista con su plano. La norma de referencia es la UNE-EN ISO 128-3:2022.",
+  "claves": [
+   "Trazo y punto fino, grueso en extremos y cambios de dirección",
+   "Flechas de observación y letras A-A",
+   "Se omite si el corte es por el plano de simetría",
+   "Error: línea gruesa continua"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C028",
+  "pregunta": "Explique paso a paso cómo se construye un semicorte.",
+  "respuesta": "El semicorte, o medio corte, se emplea en piezas simétricas para ver a la vez el interior y el exterior; se elimina un cuarto de la pieza. Pasos: primero, comprobar que la pieza tiene un plano de simetría perpendicular al plano de proyección. Segundo, dibujar el eje de simetría con trazo y punto. Tercero, en una mitad, dibujar la vista exterior sin líneas ocultas. Cuarto, en la otra mitad, dibujar la superficie cortada y las aristas interiores que se ven detrás, en línea gruesa. Quinto, rayar solo las zonas macizas cortadas. Sexto, separar ambas mitades por el eje, nunca con una línea gruesa. Séptimo, si hace falta, indicar el plano de corte en la vista adyacente. Los errores típicos son separar con línea gruesa y dejar ocultas en la mitad exterior.",
+  "claves": [
+   "Pieza simétrica; se elimina un cuarto",
+   "Mitad exterior sin ocultas; mitad cortada con aristas de detrás",
+   "Rayar solo lo macizo",
+   "Separación por el eje, nunca por línea gruesa"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C029",
+  "pregunta": "Compare el corte por planos paralelos y el corte por planos concurrentes.",
+  "respuesta": "Ambos se usan cuando los elementos interiores no están en un único plano. En el corte por planos paralelos, o quebrado, varios planos paralelos se unen mediante tramos perpendiculares; se dibuja como si fuera un único plano y no se representa el escalón entre planos. Es útil para piezas con agujeros o cavidades no alineados. En el corte por planos concurrentes, o girado, dos planos se cortan en un eje y uno de ellos se gira hasta coincidir con el plano de proyección, de modo que sus elementos aparecen en verdadera magnitud. Es el caso típico de las bridas y otras piezas de revolución con agujeros a distintos ángulos. En ambos se indica el recorrido del plano con trazo y punto, engrosado en los cambios de dirección. Error frecuente: dibujar la línea del escalón.",
+  "claves": [
+   "Quebrado: planos paralelos, sin dibujar el escalón",
+   "Girado: planos concurrentes, uno se gira",
+   "Bridas y piezas de revolución",
+   "Indicación con engrosamiento en cambios de dirección"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C030",
+  "pregunta": "Explique el corte parcial y el corte por planos sucesivos y cuándo usar cada uno.",
+  "respuesta": "El corte parcial, o local, muestra solo una zona del interior de la pieza sin cortarla entera; se limita con una línea fina a mano alzada o en zigzag. Es adecuado para enseñar un detalle interior concreto, como un agujero roscado o un chavetero, cuando el resto de la pieza se entiende bien en vista exterior. El corte por planos sucesivos consiste en hacer varios cortes de la misma pieza, cada uno en su vista, y se aplica a piezas largas cuya sección interior varía. La elección responde al principio del mínimo suficiente: no se corta toda la pieza si basta un detalle, y no se recurre a un único corte si la forma cambia a lo largo de la pieza. Ambos forman parte de los saberes «cortes, secciones y roturas» de Dibujo Técnico II.",
+  "claves": [
+   "Parcial: zona limitada por línea fina a mano alzada o zigzag",
+   "Para detalles interiores (agujero roscado)",
+   "Planos sucesivos: piezas largas de interior variable",
+   "Principio del mínimo suficiente"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C031",
+  "pregunta": "Compare la sección abatida, la sección desplazada y las secciones sucesivas.",
+  "respuesta": "La sección abatida, o sin desplazamiento, se gira 90° sobre la propia vista y se dibuja con contorno fino; es útil para brazos, nervios o perfiles, porque se lee en su lugar sin ocupar espacio extra. La sección desplazada se dibuja fuera de la vista, con contorno grueso, sobre la prolongación del plano secante o en otro lugar identificada con su designación, por ejemplo A-A; es más clara cuando la sección abatida taparía la vista. Las secciones sucesivas son varias secciones desplazadas de una misma pieza de sección variable, como un eje con chaveteros o un gancho. En todas se dibuja solo la superficie de contacto, rayada, y no lo que hay detrás, a diferencia del corte.",
+  "claves": [
+   "Abatida: girada 90° sobre la vista, contorno fino",
+   "Desplazada: fuera, contorno grueso, designación A-A",
+   "Sucesivas: pieza de sección variable",
+   "Solo la superficie de contacto"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C032",
+  "pregunta": "Exponga las normas del rayado de cortes y secciones.",
+  "respuesta": "El rayado se hace con líneas finas, paralelas e inclinadas 45° respecto a los ejes o al contorno principal de la sección. La misma pieza se raya igual, con la misma dirección y separación, en todos sus cortes y secciones. Las piezas contiguas se diferencian cambiando la dirección, por ejemplo 45° y 135°, o la separación. Las secciones muy delgadas, como chapas o perfiles laminados, pueden ennegrecerse dejando un pequeño espacio blanco entre piezas contiguas. Si una cifra de cota cae dentro del rayado, este se interrumpe a su alrededor. Las grandes superficies pueden rayarse solo junto al contorno. Existen rayados convencionales por materiales, más usados en construcción; en mecánica se recomienda el rayado general e indicar el material en el cuadro.",
+  "claves": [
+   "Fino, paralelo, a 45°",
+   "Igual en la misma pieza; distinto en piezas contiguas",
+   "Secciones delgadas ennegrecidas",
+   "Interrupción ante cifras; material en el cuadro"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C033",
+  "pregunta": "¿Qué elementos no se cortan longitudinalmente y por qué?",
+  "respuesta": "Aunque el plano de corte pase por ellos a lo largo, se dibujan sin rayar los ejes macizos, tornillos, tuercas, arandelas, pasadores, chavetas, remaches, bolas y rodillos de rodamientos, nervios, radios de ruedas y volantes, y dientes de engranajes. La razón es que rayarlos daría la falsa impresión de una pieza maciza continua: un nervio rayado haría pensar que la pieza es un bloque, y un tornillo rayado ocultaría que es un elemento normalizado que se identifica mejor por su contorno. La trampa típica es rayar el nervio de una pieza cortada por su plano medio. Hay que precisar que esta regla vale para el corte longitudinal: si el nervio o el eje se cortan transversalmente, sí se rayan. En los planos de conjunto, los elementos normalizados además se representan de forma simplificada.",
+  "claves": [
+   "Ejes macizos, tornillería, pasadores, chavetas, remaches",
+   "Bolas y rodillos, nervios, radios, dientes",
+   "Evitar la falsa impresión de pieza maciza",
+   "Solo en corte longitudinal; en transversal sí se rayan"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C034",
+  "pregunta": "Explique las vistas interrumpidas y las líneas de rotura.",
+  "respuesta": "Las piezas largas de sección constante o uniformemente variable, como ejes, perfiles o tubos, se pueden dibujar acortadas eliminando la parte central; es la vista interrumpida, que permite usar una escala mayor sin desperdiciar papel. Los extremos se separan mediante líneas de rotura: continua fina a mano alzada, irregular, o en zigzag con trazos rectos, según la práctica de la serie ISO 128 para dibujo mecánico. En algunos manuales aparecen roturas en S para ejes y tubos o roturas astilladas para madera, que son símbolos tradicionales. Lo esencial es que la cota indica siempre la longitud real de la pieza, no la dibujada: acotar la longitud acortada es un error frecuente del alumnado. Las roturas son un convencionalismo de economía.",
+  "claves": [
+   "Piezas largas de sección constante o uniformemente variable",
+   "Línea fina a mano alzada o zigzag",
+   "La cota indica la longitud real",
+   "Error: acotar la longitud dibujada"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C035",
+  "pregunta": "Describa la representación convencional de las roscas en vista y en corte.",
+  "respuesta": "Las roscas se representan de forma convencional según la UNE-EN ISO 6410-1, sin dibujar la hélice. En vista lateral, la cresta se dibuja con línea gruesa y el fondo con línea fina; el límite de la rosca útil se marca con línea gruesa. En la vista frontal, el fondo se representa con un arco fino de unos tres cuartos de circunferencia. En corte, el rayado llega hasta la cresta, que es la línea gruesa: en un tornillo, hasta el diámetro exterior; en un agujero roscado, también hasta la cresta, que allí es el diámetro menor. La designación de la rosca se acota, por ejemplo, como M20 × 1,5. Este convencionalismo permite dibujar rápido y leer sin error un elemento que se repite en casi todos los conjuntos mecánicos.",
+  "claves": [
+   "Sin dibujar la hélice (UNE-EN ISO 6410-1)",
+   "Cresta gruesa, fondo fino",
+   "Vista frontal: arco fino de 3/4",
+   "En corte el rayado llega a la cresta; designación M20 × 1,5"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C036",
+  "pregunta": "Diferencie el plano de conjunto del plano de despiece.",
+  "respuesta": "El plano de conjunto, o de montaje, representa el mecanismo montado, con las piezas en su posición de trabajo. Se cortan las piezas para mostrar cómo encajan, con rayado de distinta dirección o separación en las contiguas; los elementos normalizados no se cortan longitudinalmente y se dibujan simplificados. Cada pieza se identifica con un número de marca dentro de un círculo, unido por una línea de referencia terminada en punto, y se relaciona en la lista de elementos (número, denominación, cantidad, material, norma). El plano de despiece, o de taller, representa cada pieza no normalizada aislada, con las vistas, cortes y secciones necesarios, totalmente acotada, con su escala, material y tratamiento. Es el plano que permite fabricar y el que se pide en la parte práctica de la oposición.",
+  "claves": [
+   "Conjunto: mecanismo montado, piezas en posición de trabajo",
+   "Marcas en círculo y lista de elementos",
+   "Despiece: cada pieza aislada y totalmente acotada",
+   "Normalizados sin cortar y simplificados"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C037",
+  "pregunta": "Explique las convenciones de los cortes en arquitectura.",
+  "respuesta": "En arquitectura, el corte o sección de un edificio, longitudinal o transversal, sigue convenciones propias. En las plantas, el plano de corte se sitúa a una altura significativa, aproximadamente a un metro sobre el suelo, para que corte huecos de puertas y ventanas; es una convención de manual. Los elementos cortados se dibujan con línea más gruesa o con relleno, el llamado poché, y lo que se ve más allá con línea fina. Así se jerarquiza la información: muros y forjados seccionados destacan frente a lo que queda al fondo. Francis D. K. Ching lo explica con claridad en su Manual de dibujo arquitectónico. Es un buen ejemplo para el alumnado de que el concepto de corte es común a la mecánica y a la arquitectura, aunque cambien los códigos gráficos.",
+  "claves": [
+   "Secciones longitudinales y transversales",
+   "Plano de planta a unos 1 m para cortar huecos",
+   "Elementos cortados con línea gruesa o poché",
+   "Ching, Manual de dibujo arquitectónico"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C038",
+  "pregunta": "Enumere errores frecuentes del alumnado en cortes y secciones y cómo aprovecharlos en la evaluación.",
+  "respuesta": "Los errores más frecuentes son: rayar en direcciones distintas la misma pieza en dos cortes; dibujar la línea del escalón en un corte quebrado; separar las mitades del semicorte con línea gruesa; dejar aristas ocultas en la mitad no cortada del semicorte; rayar nervios, tornillos o ejes cortados longitudinalmente; olvidar las aristas que se ven detrás del plano de corte, confundiendo corte con sección; indicar el plano de corte con línea gruesa continua; y acotar la longitud acortada en una vista interrumpida. Para la evaluación formativa propongo una lista de control con estas convenciones, que el alumnado aplica a su propia lámina y a la de un compañero antes de entregarla, y una rúbrica del plano de conjunto vinculada a los criterios 4.1 y 4.2 de Dibujo Técnico II.",
+  "claves": [
+   "Rayado incoherente y escalón dibujado",
+   "Semicorte separado por línea gruesa o con ocultas",
+   "Rayar elementos que no se cortan; confundir corte y sección",
+   "Lista de control y coevaluación (criterios 4.1 y 4.2)"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C039",
+  "pregunta": "Diseñe una situación de aprendizaje sobre cortes y secciones para Dibujo Técnico II.",
+  "respuesta": "Propongo «Ver por dentro». Se parte de objetos cotidianos cortados físicamente: una manzana o un pimiento, para distinguir sección y corte; un rotulador viejo serrado a lo largo; una pieza impresa en 3D en dos mitades. Primero, observación guiada: qué se ve si miramos solo la cara cortada y qué si miramos todo lo que queda detrás. Segundo, modelado CAD 3D de una pieza y uso de la herramienta de sección para generar un corte total, un semicorte y un quebrado. Tercero, paso a lámina a mano, con rayado correcto e indicación del plano. Reto final: plano de taller de un pequeño conjunto, como un sacapuntas, con piezas contiguas rayadas en distinta dirección y tornillos sin rayar. Se conecta con las secciones arquitectónicas, como la catedral de León, y con los dibujos de Leonardo; se atiende la diversidad con maquetas seccionadas.",
+  "claves": [
+   "Objetos reales cortados (sección frente a corte)",
+   "CAD 3D: corte total, semicorte, quebrado",
+   "Lámina a mano y reto de plano de conjunto",
+   "Conexión con arte y patrimonio; maquetas para la diversidad"
+  ],
+  "seccion": "2. Tema 32. Convencionalismos gráficos, secciones, cortes y roturas",
+  "temas": {
+   "sec-dibujo": 32
+  }
+ },
+ {
+  "id": "DNORMA-C040",
+  "pregunta": "Defina escala y explique su fundamento geométrico.",
+  "respuesta": "La escala es la razón entre la medida de un segmento en el dibujo y la medida del segmento correspondiente en la realidad, expresadas en la misma unidad: E = dibujo / realidad. Se escribe como cociente «a:b», donde el primer término es el dibujo y el segundo la realidad; así, 1:50 significa que 1 cm del plano son 50 cm reales. Su fundamento es la semejanza: dos figuras a distinta escala tienen ángulos iguales y lados proporcionales. Geométricamente, el paso de una a otra es una homotecia, seguida si se quiere de un movimiento, y su base es el teorema de Tales. Por eso la escala es a la vez un concepto matemático (razón y proporción), técnico (planos y mapas) y artístico, y permite representar lo muy grande y lo muy pequeño manteniendo la forma.",
+  "claves": [
+   "E = dibujo / realidad, misma unidad",
+   "Primer término = dibujo",
+   "Semejanza: ángulos iguales, lados proporcionales",
+   "Homotecia y teorema de Tales"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C041",
+  "pregunta": "Explique cómo afecta la escala a áreas y volúmenes y la trampa típica asociada.",
+  "respuesta": "La escala es una razón entre longitudes. Las áreas, en cambio, quedan multiplicadas por el cuadrado de la razón y los volúmenes por su cubo. En un plano a 1:100, 1 cm² del papel representa 10.000 cm² reales, es decir, 1 m². La trampa típica es pensar que, a escala 1:2, la superficie dibujada es la mitad de la real: en realidad es la cuarta parte. Del mismo modo, una maqueta a 1:10 tiene un volumen mil veces menor que el objeto. Ejemplo resuelto: una habitación de 4 × 5 m dibujada a 1:50 ocupa 8 × 10 cm, es decir, 80 cm²; comprobación: 20 m² entre 50² da 0,008 m², que son 80 cm². Esta idea es muy útil para interpretar planos de vivienda y maquetas y para relacionar el tema con las matemáticas.",
+  "claves": [
+   "Áreas × razón²; volúmenes × razón³",
+   "1:100: 1 cm² = 1 m²",
+   "A 1:2 la superficie es la cuarta parte",
+   "Ejemplo resuelto con comprobación"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C042",
+  "pregunta": "Clasifique las escalas según distintos criterios con ejemplos.",
+  "respuesta": "Según la relación entre dibujo y realidad, la escala puede ser natural (1:1), de reducción (1:n) o de ampliación (n:1): una pieza pequeña a 1:1, la planta de una vivienda a 1:100 o el detalle de un reloj a 5:1. Según su expresión, puede ser numérica (1:50), gráfica (un segmento graduado) o unidad por unidad («1 cm = 5 km»); los mapas del IGN llevan numérica y gráfica. Según el uso, se habla de escalas de dibujo, de mapas, de maquetas y de modelismo, como la H0 del modelismo ferroviario, aproximadamente 1:87. Además existen escalas no lineales: los coeficientes de reducción de las axonometrías (en isometría, unos 0,816), las escalas de profundidad variables de la perspectiva cónica y la escala de pendiente de un plano en el sistema de planos acotados.",
+  "claves": [
+   "Natural, reducción, ampliación",
+   "Numérica, gráfica, unidad por unidad",
+   "Por uso: dibujo, mapas, maquetas (H0 ≈ 1:87)",
+   "Escalas no lineales: axonométricas, cónica, pendiente"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C043",
+  "pregunta": "¿Por qué la escala gráfica es imprescindible en cartografía y en los visores digitales?",
+  "respuesta": "La escala gráfica tiene una ventaja decisiva: sigue siendo válida aunque el plano se amplíe o se reduzca, porque se escala con él. La escala numérica, en cambio, deja de ser cierta si el plano se imprime o se fotocopia a otro tamaño, o se ve en una pantalla. Por eso la escala gráfica es obligada en cartografía, donde los mapas se reproducen a tamaños muy diversos. En los sistemas de información geográfica y en los mapas web, la escala cambia con el zoom: los visores, como Iberpix del IGN, muestran una escala gráfica que se adapta automáticamente, mientras que la cifra numérica que aparece en pantalla depende de la resolución del monitor y solo es orientativa. Didácticamente conviene que el alumnado lo compruebe fotocopiando un plano reducido y midiendo con ambas escalas.",
+  "claves": [
+   "Se escala con el plano al ampliar o reducir",
+   "La numérica deja de ser cierta al reimprimir",
+   "Obligada en cartografía",
+   "Visores SIG: escala gráfica adaptable; numérica orientativa"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C044",
+  "pregunta": "Explique el contenido de la norma UNE-EN ISO 5455 y la serie de escalas recomendadas.",
+  "respuesta": "La UNE-EN ISO 5455:1996, Dibujos técnicos. Escalas, idéntica a la ISO 5455:1979, define los términos escala natural, de ampliación y de reducción, fija cómo designarla («ESCALA 1:2» o simplemente «1:2» en el cuadro de rotulación) y recomienda una serie basada en los factores 1, 2 y 5 multiplicados por potencias de 10. Ampliación: 50:1, 20:1, 10:1, 5:1 y 2:1. Natural: 1:1. Reducción: 1:2, 1:5, 1:10, 1:20, 1:50, 1:100, 1:200, 1:500, 1:1000, 1:2000, 1:5000 y 1:10000. La escala principal se indica en el cuadro de rotulación y las de los detalles, junto a cada uno. En construcción se usan también escalas como 1:25 o 1:250 por tradición, fuera de la serie recomendada. Trampa: 5:1 es ampliación.",
+  "claves": [
+   "Idéntica a ISO 5455:1979",
+   "Términos y designación",
+   "Serie 1-2-5 × 10ⁿ",
+   "Escala principal en el cuadro; la de detalles junto a ellos"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C045",
+  "pregunta": "Explique paso a paso la construcción de una escala gráfica con contraescala para E 1:250.",
+  "respuesta": "Primero se calcula cuánto mide en el papel un metro real: 1000 mm entre 250 dan 4 mm; para trabajar con una unidad cómoda se toman 5 m, que miden 20 mm. Segundo, se traza una recta y, a la derecha del origen 0, se llevan varios segmentos de 20 mm, rotulados 5, 10, 15 y 20 m. Tercero, a la izquierda del 0 se lleva un segmento más, la contraescala o talón, y se divide en cinco partes iguales mediante el teorema de Tales: por un extremo se traza una recta auxiliar oblicua, se llevan cinco segmentos iguales cualesquiera, se une el último punto con el otro extremo y se trazan paralelas. Cuarto, se rotula. Para usarla, se toma una medida del plano con el compás, se apoya una punta en una división entera a la derecha del 0 y se leen las unidades en la contraescala.",
+  "claves": [
+   "1 m = 4 mm; unidad de 5 m = 20 mm",
+   "Divisiones a la derecha del 0",
+   "Contraescala dividida por Tales",
+   "Uso con compás"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C046",
+  "pregunta": "Explique la construcción y el fundamento de la escala transversal.",
+  "respuesta": "La escala transversal, o decimal, permite apreciar centésimas de la unidad. Se construye la escala simple con su contraescala dividida en diez partes. Sobre ella se levanta un rectángulo de altura cualquiera, dividido en diez franjas horizontales iguales. En la zona de la contraescala se trazan las transversales: se une la división 0 de la base con la 1 de la línea superior, la 1 con la 2, y así sucesivamente. Por semejanza de triángulos, es decir, por el teorema de Tales, en cada franja la transversal avanza una décima parte de la subdivisión, de modo que se leen décimas de décima. Es un recurso clásico de instrumentos de navegación y topografía. En el aula sirve como reto de ampliación para el alumnado que avanza más rápido y como aplicación directa de la proporcionalidad.",
+  "claves": [
+   "Aprecia centésimas",
+   "Contraescala en 10 partes y rectángulo en 10 franjas",
+   "Transversales en diagonal",
+   "Fundamento: semejanza (Tales)"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C047",
+  "pregunta": "Resuelva gráficamente cómo dibujar una pieza de 135 mm en un espacio de 90 mm y explique el ángulo de reducción.",
+  "respuesta": "La escala necesaria es E = 90 / 135 = 2/3, que equivale a 1:1,5, una escala no normalizada. Para trabajar sin calcular cada medida se construye una escala gráfica por Tales: un segmento de 135 mm, que representa la realidad, se divide igual que el segmento de 90 mm, de modo que a cada medida real le corresponde su medida dibujada. Otra solución es el ángulo de reducción, o triángulo de escalas: sobre los lados de un ángulo se lleva en uno la medida real (135) y en el otro la reducida (90); las paralelas a la recta que une ambos extremos transforman cualquier medida real en su medida dibujada. Es la base del triángulo universal de escalas y sirve también para pasar un dibujo de una escala a otra, por ejemplo de 1:2 a 1:5.",
+  "claves": [
+   "E = 90/135 = 2/3 (1:1,5)",
+   "Escala gráfica construida por Tales",
+   "Ángulo de reducción: paralelas a la recta que une extremos",
+   "Base del triángulo universal de escalas"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C048",
+  "pregunta": "Describa los instrumentos relacionados con la escala y su fundamento.",
+  "respuesta": "El escalímetro es una regla de sección triangular con seis escalas, típicamente 1:100, 1:200, 1:250, 1:300, 1:400 y 1:500 en arquitectura; cada escala sirve para sus múltiplos y submúltiplos por 10, de modo que la de 1:100 vale para 1:10 y 1:1000. El compás de reducción, o de proporción, tiene dos brazos con un pivote desplazable y se usó históricamente para trasladar proporciones de bocetos a obra. El pantógrafo es un aparato articulado para ampliar o reducir dibujos, atribuido a Christoph Scheiner en el siglo XVII; es una aplicación mecánica de la homotecia. El triángulo universal de escalas se basa en el ángulo de reducción. En CAD, la escala se fija en el espacio papel, mientras el modelo se dibuja siempre a 1:1.",
+  "claves": [
+   "Escalímetro: seis escalas, múltiplos por 10",
+   "Compás de reducción",
+   "Pantógrafo: homotecia mecánica (Scheiner)",
+   "Triángulo universal de escalas; CAD a 1:1"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C049",
+  "pregunta": "Explique cómo se elige la escala de un plano con un ejemplo numérico.",
+  "respuesta": "Primero se mide la dimensión máxima de la pieza en cada dirección y se suman las de las vistas que van en fila, más los espacios para cotas. Segundo, se mide el espacio útil del formato, descontando márgenes y cuadro. Tercero, se calcula la razón espacio/pieza. Cuarto, se elige la escala normalizada inmediatamente inferior a esa razón. Quinto, se comprueba que los detalles pequeños son legibles y, si no, se añaden detalles ampliados. Ejemplo: una pieza de 600 × 300 mm con alzado y perfil en fila ocupa 600 + 300 = 900 mm, más 60 mm de espacios; un A3 apaisado tiene un espacio útil de unos 380 × 250 mm. La razón es 380/960, aproximadamente 0,40. La escala 1:2 (0,5) no cabe, de modo que se elige 1:5 (0,2); la 1:2,5 no está en la serie recomendada.",
+  "claves": [
+   "Sumar dimensiones de vistas en fila y espacios",
+   "Espacio útil del formato",
+   "Normalizada inmediatamente inferior a la razón",
+   "Ejemplo resuelto y detalles ampliados"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C050",
+  "pregunta": "Exponga los campos de aplicación de las escalas con sus valores habituales.",
+  "respuesta": "En mecánica y diseño industrial se usan 1:1, 1:2, 1:5 y ampliaciones como 2:1, 5:1 o 10:1, por ejemplo para el detalle de una rosca. En microtecnia, relojería y electrónica, 10:1, 20:1 y 50:1, como en una placa de circuito impreso. En arquitectura, los detalles constructivos van a 1:1, 1:5, 1:10 o 1:20; plantas, alzados y secciones, a 1:50 o 1:100; emplazamientos, a 1:200 o 1:500. En urbanismo, como en un Plan General de Ordenación Urbana, 1:1000, 1:2000 o 1:5000. En topografía y cartografía, 1:25.000 o 1:50.000, las del Mapa Topográfico Nacional, y escalas menores para mapas generales. En maquetas y modelismo, 1:43, 1:87 (H0) o 1:160 (N). En escenografía, los bocetos se hacen a 1:25 o 1:50.",
+  "claves": [
+   "Mecánica: 1:1 a 10:1",
+   "Arquitectura: detalles 1:5-1:20; plantas 1:50-1:100",
+   "Urbanismo 1:1000-1:5000; cartografía 1:25.000-1:50.000",
+   "Modelismo: H0 1:87, N 1:160"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C051",
+  "pregunta": "Explique cómo se trabaja la escala en CAD y en la impresión 3D.",
+  "respuesta": "En CAD se dibuja siempre en verdadera magnitud, a 1:1 y en unidades reales, en el espacio modelo. La escala se aplica al imprimir o en las ventanas gráficas del espacio papel, donde cada ventana puede tener su propia escala: una vista general a 1:50 y un detalle a 1:5. Los textos y las cotas se escalan de forma anotativa para que tengan el mismo tamaño en el papel. En la impresión 3D y en las maquetas, el modelo digital se escala al imprimir, pero hay que recordar que el espesor mínimo de pared no se escala: un muro de 20 cm a 1:200 mide 1 mm, límite de muchas impresoras. Esto obliga a simplificar el modelo según la escala, lo que introduce el concepto de nivel de detalle ligado a la escala, muy formativo para el alumnado.",
+  "claves": [
+   "Espacio modelo a 1:1",
+   "Escala en ventanas del espacio papel; cada ventana la suya",
+   "Textos y cotas anotativos",
+   "Impresión 3D: espesor mínimo y nivel de detalle"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C052",
+  "pregunta": "Resuelva el paso de un dibujo a escala 1:2 a escala 1:5 y explique el error típico.",
+  "respuesta": "La razón de cambio entre las dos escalas es la nueva escala dividida por la antigua: (1/5) / (1/2) = 2/5. Por tanto, cada medida del dibujo original se multiplica por 0,4. Por ejemplo, un segmento que mide 50 mm en el dibujo a 1:2 medirá 20 mm en el nuevo dibujo a 1:5; ambos representan 100 mm reales. Gráficamente se resuelve con el ángulo de reducción, llevando en un lado la medida antigua y en el otro la nueva, o con una homotecia de razón 2/5. El error típico es multiplicar por 5/2: hay que razonar que, si la nueva escala es más pequeña (1:5 es menor que 1:2), el dibujo debe encoger. Una comprobación sencilla es calcular siempre la medida real intermedia.",
+  "claves": [
+   "Razón = (1/5)/(1/2) = 2/5 = 0,4",
+   "Ejemplo numérico con medida real",
+   "Ángulo de reducción u homotecia de razón 2/5",
+   "Error: multiplicar por 5/2"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C053",
+  "pregunta": "Distinga escala y proporción y explique ejemplos de escala en el arte.",
+  "respuesta": "La escala es la relación entre el dibujo y la realidad; la proporción, la relación de las partes entre sí y con el todo. En el arte, la escala jerárquica del románico, como en el Pantocrátor de Sant Climent de Taüll (1123), hace que el tamaño indique importancia y no distancia. La escala monumental impone por su tamaño: la colosal cabeza de Constantino de los Museos Capitolinos. En el siglo XX, Claes Oldenburg y Coosje van Bruggen juegan con el cambio de escala de objetos cotidianos en Spoonbridge and Cherry (1985-1988), y el hiperrealismo de Ron Mueck en Boy (1999) altera la escala humana para provocar extrañeza. Estos ejemplos permiten conectar el tema con la competencia en conciencia y expresión culturales y mostrar que la escala también comunica significado.",
+  "claves": [
+   "Escala: dibujo/realidad; proporción: partes/todo",
+   "Escala jerárquica: Taüll (1123)",
+   "Escala monumental: Constantino; Oldenburg y Van Bruggen",
+   "Ron Mueck, Boy (1999)"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C054",
+  "pregunta": "Explique la relación entre escala y sistemas de proporción en el arte y la arquitectura.",
+  "respuesta": "Los sistemas de proporción buscan una relación armónica entre las partes y el todo, a menudo tomando el cuerpo humano como medida. El canon de Policleto, materializado en el Doríforo (hacia 440 a. C.), fija las proporciones ideales de la figura humana. En el siglo XX, Le Corbusier propuso el Modulor (1948), con sus series roja y azul basadas en la sección áurea y en la estatura humana; es a la vez escala y proporción, porque relaciona las medidas de la arquitectura con el tamaño del cuerpo. En el aula, distinguir ambos conceptos evita una confusión frecuente: cambiar de escala conserva las proporciones, porque las figuras son semejantes, pero cambiar las proporciones produce otra forma. Puede plantearse una actividad midiendo el propio cuerpo y comparándolo con el Modulor.",
+  "claves": [
+   "Canon de Policleto (Doríforo)",
+   "Modulor de Le Corbusier (1948): series roja y azul, sección áurea",
+   "La escala conserva proporciones; la proporción define la forma",
+   "Actividad con medidas del cuerpo"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C055",
+  "pregunta": "Diseñe una situación de aprendizaje sobre escalas para 1.º de ESO o Dibujo Técnico Aplicado I.",
+  "respuesta": "Propongo «Mi aula a escala». Se parte de un problema real: ¿cabe un piano en nuestra aula si cambiamos los pupitres de sitio? En equipos, el alumnado mide el aula con cinta métrica y hace un croquis acotado. Después elige la escala para un A3, normalmente 1:50, mediante un cálculo en grupo, construye la escala gráfica con Tales y dibuja la planta. Con recortables del mobiliario a la misma escala, incluido el piano, prueba distribuciones. En Bachillerato se amplía con el plano del barrio en un visor web y su escala gráfica, la comparación con el MTN 1:25.000 del IGN y una maqueta a 1:100 de un edificio patrimonial de Castilla y León. Se evalúan la precisión, la coherencia de medidas y el razonamiento; se atiende la diversidad con escalímetro y hojas de cálculo de conversión.",
+  "claves": [
+   "Problema real (el piano)",
+   "Medición, croquis y elección de escala",
+   "Escala gráfica con Tales y recortables",
+   "Ampliación cartográfica y patrimonial; evaluación y diversidad"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C056",
+  "pregunta": "Justifique el tratamiento de las escalas en el currículo de Castilla y León.",
+  "respuesta": "En 1.º de ESO, Educación Plástica, Visual y Audiovisual (Decreto 39/2022) incluye el saber «Proporcionalidad. Teorema de Thales. Igualdad y Semejanza. Escalas». En Bachillerato, el Decreto 40/2022 recoge en Dibujo Técnico I, bloque A, la proporcionalidad, equivalencia y semejanza, y en el bloque C las «Escalas numéricas y gráficas. Construcción y uso»; el criterio 4.1 pide aplicar la normativa UNE e ISO en la utilización de sintaxis, escalas y formatos. Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño I recoge el mismo saber y su criterio 2.2 pide construir escalas comprendiendo su fundamento «no sólo como concepto abstracto matemático» sino para situaciones de la vida cotidiana. Esta frase justifica una metodología basada en problemas reales y conecta con Matemáticas y Geografía.",
+  "claves": [
+   "EPVA 1.º ESO: proporcionalidad, Thales, escalas",
+   "DT I: bloques A y C; criterio 4.1",
+   "DTA I: criterio 2.2 («no sólo como concepto abstracto»)",
+   "Conexión con Matemáticas y Geografía"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C057",
+  "pregunta": "Explique las escalas no lineales y por qué conviene mencionarlas en el tema.",
+  "respuesta": "Además de las escalas lineales de los planos, el concepto de escala aparece en otros sistemas de representación. En la perspectiva axonométrica se habla de escalas axonométricas o coeficientes de reducción: en la isometría, las medidas sobre los tres ejes se reducen por un factor aproximado de 0,816, aunque en la práctica escolar suele dibujarse sin reducción. En la perspectiva cónica, las llamadas escalas de profundidad son variables, porque los objetos disminuyen al alejarse. En el sistema de planos acotados, la escala de pendiente representa un plano mediante su recta de máxima pendiente graduada. Mencionarlas muestra que la escala atraviesa todos los sistemas de representación y permite relacionar este tema con los de geometría descriptiva y perspectiva, algo que valora el tribunal.",
+  "claves": [
+   "Coeficientes axonométricos (isometría ≈ 0,816)",
+   "Escalas de profundidad variables en cónica",
+   "Escala de pendiente en planos acotados",
+   "Relación entre temas"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C058",
+  "pregunta": "Explique la escala en la cartografía y su relación con el patrimonio de Castilla y León.",
+  "respuesta": "En topografía y cartografía se usan escalas como 1:25.000 y 1:50.000, las del Mapa Topográfico Nacional del IGN, y otras menores para mapas generales. La escala gráfica es obligada en cartografía porque los mapas se reproducen a tamaños diversos. Como referencia histórica, el plano de Madrid de Pedro Teixeira (1656) es una vista a vista de pájaro de gran precisión para su tiempo, mientras que los mapas actuales del IGN son ejemplos de escala rigurosa. En el aula, una hoja del MTN de la propia provincia o el plano de una plaza mayor a 1:500 anclan el tema en el entorno del alumnado. Además, el Centro de Descargas del IGN permite obtener gratuitamente cartografía para trabajar escalas, perfiles y orientación, en conexión con Geografía.",
+  "claves": [
+   "MTN 1:25.000 y 1:50.000",
+   "Escala gráfica obligada en mapas",
+   "Teixeira (1656) frente a cartografía actual",
+   "Ejemplos del entorno de CyL y recursos del IGN"
+  ],
+  "seccion": "3. Tema 36. Escalas. Campos de aplicación",
+  "temas": {
+   "sec-dibujo": 36
+  }
+ },
+ {
+  "id": "DNORMA-C059",
+  "pregunta": "Enumere las normas fundamentales del dibujo técnico vigentes en España y la materia de cada una.",
+  "respuesta": "Las normas básicas que conviene citar en el examen son: la UNE-EN ISO 128-1:2020, introducción y requisitos fundamentales de los principios generales de representación; la UNE-EN ISO 128-2:2022, convenciones básicas para las líneas; la UNE-EN ISO 128-3:2022, vistas, secciones y cortes; la UNE-EN ISO 129-1:2019, presentación de dimensiones y tolerancias, es decir, la acotación; la UNE-EN ISO 5457:2000, formatos y presentación de los elementos gráficos de las hojas de dibujo; y la UNE-EN ISO 5455:1996, escalas. Todas siguen la cadena ISO → EN → UNE y el año indicado es el de la edición española. Muchas normas antiguas que aparecen en libros, como la UNE 1032, han sido sustituidas por la serie 128. Antes del examen conviene comprobar las ediciones vigentes en el buscador de normas de UNE.",
+  "claves": [
+   "128-1 principios; 128-2 líneas; 128-3 vistas, secciones y cortes",
+   "129-1 acotación",
+   "5457 formatos; 5455 escalas",
+   "Cadena ISO-EN-UNE; comprobar ediciones vigentes"
+  ],
+  "seccion": "4. Para recordar",
+  "temas": {
+   "sec-dibujo": [
+    31,
+    32,
+    36
+   ]
+  }
+ },
+ {
+  "id": "DNORMA-C060",
+  "pregunta": "Resuma las reglas esenciales de la acotación que deben aplicarse siempre.",
+  "respuesta": "Acotar es indicar dimensiones y posiciones para que la pieza quede definida completamente, una sola vez y sin ambigüedad. Las reglas esenciales son: cada cota se escribe una sola vez, en la vista que muestra más claramente el elemento; se acota sobre aristas vistas y no sobre ocultas; las medidas se expresan en milímetros sin indicar la unidad; y la cifra indica siempre la medida real de la pieza, sea cual sea la escala del dibujo. Por ejemplo, en un plano a 1:2 una arista que mide 40 mm en el papel se acota con la cifra 80. Las cotas no deben faltar ni sobrar, y las menores se sitúan más cerca de la pieza para no cruzar líneas. Los sistemas de acotación son en serie, en paralelo, progresiva, combinada y por coordenadas. La norma de referencia es la UNE-EN ISO 129-1:2019.",
+  "claves": [
+   "Una sola vez, en la vista más clara",
+   "Sobre aristas vistas, en mm",
+   "Medida real independiente de la escala",
+   "Sistemas: serie, paralelo, progresiva, combinada, coordenadas"
+  ],
+  "seccion": "4. Para recordar",
+  "temas": {
+   "sec-dibujo": [
+    31,
+    32,
+    36
+   ]
+  }
+ },
+ {
+  "id": "DNORMA-C061",
+  "pregunta": "Relacione los formatos A, los grosores de línea y la serie de escalas normalizadas.",
+  "respuesta": "Los formatos de la serie A parten del A0, de 1 m², con lados en proporción 1:√2; cada formato es la mitad del anterior y conserva la proporción (el A4 mide 210 × 297 mm). Los grosores de línea siguen también una progresión de razón √2 (0,13 - 0,18 - 0,25 - 0,35 - 0,5 - 0,7 - 1...), de manera que al ampliar o reducir un plano de un formato A al siguiente, las líneas pasan a tener el grosor normalizado inmediato. En un mismo dibujo se combinan gruesa y fina en razón 2:1. Las escalas, en cambio, siguen la serie 1-2-5 multiplicada por potencias de 10, según la UNE-EN ISO 5455. Todo el sistema está pensado para que la reproducción y el cambio de tamaño de los planos sean coherentes y la escala gráfica siga siendo válida.",
+  "claves": [
+   "Formatos A: 1:√2, A0 = 1 m²",
+   "Grosores en progresión √2; gruesa/fina 2:1",
+   "Coherencia al ampliar o reducir entre formatos",
+   "Escalas: serie 1-2-5 × 10ⁿ"
+  ],
+  "seccion": "4. Para recordar",
+  "temas": {
+   "sec-dibujo": [
+    31,
+    32,
+    36
+   ]
+  }
+ },
+ {
+  "id": "DNORMA-C062",
+  "pregunta": "Explique las diferencias entre corte, sección y semicorte y los errores que conviene evitar.",
+  "respuesta": "El corte representa la pieza tras eliminar la parte situada entre el observador y el plano de corte: se dibuja la superficie cortada, rayada, y todo lo que se ve detrás. La sección representa solo la superficie de contacto con el plano secante. El semicorte se usa en piezas simétricas: se elimina un cuarto de la pieza, de modo que media vista aparece cortada y la otra media en vista exterior; ambas mitades se separan por el eje, y en la mitad exterior se omiten las ocultas. El rayado es fino, a 45°, igual para la misma pieza, y no se rayan los elementos cortados longitudinalmente como nervios, ejes macizos, tornillos, chavetas, pasadores, radios o bolas. Errores a evitar: confundir corte con sección, separar el semicorte con línea gruesa y rayar nervios en corte longitudinal.",
+  "claves": [
+   "Corte: superficie cortada más lo de detrás",
+   "Sección: solo la superficie de contacto",
+   "Semicorte: un cuarto eliminado, separado por el eje, sin ocultas",
+   "Rayado y elementos que no se rayan"
+  ],
+  "seccion": "4. Para recordar",
+  "temas": {
+   "sec-dibujo": [
+    31,
+    32,
+    36
+   ]
+  }
+ }
+]

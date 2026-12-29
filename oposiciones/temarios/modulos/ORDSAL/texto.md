@@ -201,7 +201,7 @@ En el **interior** (Anexo II), por ejemplo, el máximo en dormitorios es de 32 d
 **Otras reglas.**
 - Las **obras** no se hacen de 23:01 a 08:00 y no pueden superar 85 dB(A) a 5 m, salvo las urgentes autorizadas (art. 14).
 - Está prohibido usar aparatos de sonido, instrumentos musicales o publicidad sonora en la vía pública, salvo alarma o emergencia, festejos tradicionales o razones de interés público o social (art. 16).
-- En el interior de los locales el límite es de **90 dB(A)** (art. 23). Por encima hay que colocar un cartel amarillo de advertencia (Anexo VI).
+- En zona de uso público no pueden superarse **90 dB(A)** (art. 23). Los establecimientos que superen 90 dB(A) en su actividad habitual deben exhibir el anuncio de advertencia del Anexo VI.
 - Las alarmas necesitan autorización y registro (arts. 24-25). Las pruebas excepcionales se hacen de 10:00 a 18:00 en días laborables; las rutinarias, una vez al mes durante un máximo de 5 minutos (art. 26).
 - Los locales con música deben tener **puertas y ventanas cerradas** (art. 27).
 
@@ -285,7 +285,7 @@ Se llama **Ordenanza reguladora de la instalación de terrazas en terrenos de us
 
 **Definiciones (art. 3).**
 - **Velador**: conjunto formado **como máximo por una mesa y cuatro sillas**. Es la pregunta de examen.
-- El módulo tradicional ocupa 2,75 m² (1,66 × 1,66 m).
+- El **velador tradicional** ocupa 2,75 m² (1,66 × 1,66 m) (art. 3).
 - Hay módulos especiales: dos mesas pequeñas con cuatro sillas, o mesa alta con cuatro taburetes cuando la accesibilidad lo exige.
 - La **recogida** es diaria; la **retirada**, al final de la temporada.
 

@@ -1,0 +1,1845 @@
+[
+ {
+  "id": "DGEOPL-C001",
+  "pregunta": "Define lugar geométrico y explica cuatro lugares básicos que se usan en el dibujo técnico.",
+  "respuesta": "Un lugar geométrico es el conjunto de todos los puntos del plano que cumplen una propiedad, y solo ellos. Es la herramienta que convierte una condición en una línea que se puede trazar. Los básicos son: la circunferencia, lugar de los puntos a distancia r de un centro; la mediatriz de un segmento AB, lugar de los puntos equidistantes de A y de B, perpendicular a AB por su punto medio; la bisectriz de un ángulo, lugar de los puntos equidistantes de sus dos lados; y el arco capaz, lugar de los puntos desde los que se ve un segmento bajo un ángulo dado. Casi todos los problemas de construcción, especialmente las tangencias, se resuelven cruzando dos lugares geométricos. El currículo de Dibujo Técnico I (Decreto 40/2022) cita expresamente la mediatriz, la bisectriz y el arco capaz como aplicaciones del concepto.",
+  "claves": [
+   "Definición completa: todos los puntos y solo ellos",
+   "Circunferencia, mediatriz, bisectriz y arco capaz bien definidos",
+   "Resolución de problemas por intersección de lugares",
+   "Referencia al Decreto 40/2022, Dibujo Técnico I"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C002",
+  "pregunta": "Explica por qué son imposibles con regla y compás los tres problemas clásicos griegos.",
+  "respuesta": "Con regla y compás solo se construyen los números que se obtienen a partir de la unidad con sumas, restas, productos, cocientes y raíces cuadradas. Los tres problemas clásicos exigen números que no son de ese tipo. La duplicación del cubo requiere la raíz cúbica de 2 y la trisección del ángulo general conduce a una ecuación de tercer grado: Pierre Wantzel demostró en 1837 que ambas son imposibles. La cuadratura del círculo exige construir √π, y Ferdinand Lindemann probó en 1882 que π es trascendente, es decir, que no es raíz de ningún polinomio con coeficientes enteros, por lo que tampoco es construible. Conviene precisar que se pueden trisecar algunos ángulos concretos, como el recto, y que las construcciones aproximadas, como las rectificaciones de la circunferencia, siguen siendo útiles en dibujo técnico.",
+  "claves": [
+   "Números construibles: operaciones racionales y raíces cuadradas",
+   "Wantzel 1837: duplicación del cubo y trisección",
+   "Lindemann 1882: π trascendente, cuadratura imposible",
+   "Distinción entre construcción exacta y aproximada"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C003",
+  "pregunta": "Explica paso a paso la construcción de la mediatriz de un segmento y justifica por qué funciona.",
+  "respuesta": "Para trazar la mediatriz de AB: primero, con centro en A y un radio mayor que la mitad de AB, se traza un arco a ambos lados del segmento. Segundo, con el mismo radio y centro en B, se traza otro arco que corta al anterior en dos puntos, C y D. Tercero, se une C con D: esa recta es la mediatriz. Funciona porque C y D están a la misma distancia de A y de B (el radio usado), luego ambos pertenecen al lugar geométrico de los puntos equidistantes de A y B; y dos puntos bastan para determinar una recta. El resultado es perpendicular a AB por su punto medio. Es una construcción euclídea, solo con regla y compás, y la base de otras muchas: perpendiculares, punto medio, circuncentro o centro del arco capaz.",
+  "claves": [
+   "Radio mayor que la mitad de AB e igual en ambos extremos",
+   "Dos puntos de corte C y D",
+   "Justificación por equidistancia",
+   "Perpendicular por el punto medio; usos posteriores"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C004",
+  "pregunta": "Describe la construcción de la cuarta, la tercera y la media proporcional entre segmentos.",
+  "respuesta": "La cuarta proporcional x a tres segmentos a, b y c cumple a/b = c/x. Sobre los lados de un ángulo se llevan a y b consecutivos en uno y c en el otro; se unen los extremos de a y de c, y por el extremo de b se traza una paralela a esa recta: corta al segundo lado determinando x. La justificación es el teorema de Tales. La tercera proporcional (a/b = b/x) es el caso particular en que c es igual a b. La media proporcional x = √(a·b) se construye llevando a y b seguidos sobre una recta, trazando la semicircunferencia de diámetro a + b y levantando la perpendicular por el punto de unión: su altura hasta la semicircunferencia es x, por el teorema de la altura. También puede usarse el teorema del cateto. La media proporcional permite, por ejemplo, hallar el cuadrado equivalente a un rectángulo.",
+  "claves": [
+   "Cuarta proporcional con ángulo y paralela (Tales)",
+   "Tercera proporcional como caso c = b",
+   "Media proporcional por semicircunferencia y teorema de la altura",
+   "Aplicación: cuadrado equivalente"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C005",
+  "pregunta": "Explica la construcción de la sección áurea de un segmento y una trampa típica de examen.",
+  "respuesta": "La sección áurea divide un segmento AB en media y extrema razón: AB/AC = AC/CB = φ ≈ 1,618. Construcción: en B se levanta una perpendicular y se lleva BD igual a la mitad de AB; se une A con D; con centro en D y radio DB se traza un arco que corta AD en E; con centro en A y radio AE se corta AB en C. AC es el segmento áureo de AB, aproximadamente 0,618 veces AB. La trampa típica es confundir el segmento áureo de AB, que es la parte mayor y más corta que AB, con el segmento del que AB es áureo, que mide unas 1,618 veces AB. Hay que leer bien el enunciado. La sección áurea es la base del pentágono regular, del rectángulo áureo y de sistemas de proporción como el Modulor de Le Corbusier (1948); Pacioli la llamó divina proporción (1509).",
+  "claves": [
+   "Definición: media y extrema razón, φ ≈ 1,618",
+   "Pasos: BD = AB/2, unir A-D, arcos sucesivos",
+   "Distinguir segmento áureo de AB y segmento del que AB es áureo",
+   "Aplicaciones: pentágono, Modulor, Pacioli"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C006",
+  "pregunta": "Clasifica los ángulos en la circunferencia según la posición de su vértice e indica cuánto mide cada uno.",
+  "respuesta": "Según el vértice, hay cinco tipos. El ángulo central tiene el vértice en el centro y mide lo mismo que el arco que abarca. El inscrito tiene el vértice en la circunferencia y lados secantes, y mide la mitad del arco que abarca. El semiinscrito tiene el vértice en la circunferencia, un lado tangente y otro secante, y también mide la mitad de su arco. El interior tiene el vértice dentro del círculo y mide la semisuma de los arcos que abarcan sus lados y sus prolongaciones. El exterior tiene el vértice fuera, con lados secantes o tangentes, y mide la semidiferencia de los arcos que abarca. De aquí salen consecuencias muy útiles: los inscritos que abarcan el mismo arco son iguales, el inscrito en una semicircunferencia es recto (Tales) y en un cuadrilátero inscrito los ángulos opuestos son suplementarios.",
+  "claves": [
+   "Central = arco; inscrito y semiinscrito = mitad",
+   "Interior = semisuma; exterior = semidiferencia",
+   "Igualdad de inscritos sobre el mismo arco",
+   "Inscrito en semicircunferencia recto (Tales); cuadrilátero inscrito"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C007",
+  "pregunta": "Define el arco capaz y explica su construcción paso a paso, justificándola.",
+  "respuesta": "El arco capaz de un segmento AB bajo un ángulo α es el lugar geométrico de los puntos del plano desde los que se ve AB bajo el ángulo α. Lo forman dos arcos simétricos respecto a AB. Construcción: primero se traza la mediatriz de AB; segundo, en el extremo A se construye un ángulo α con AB hacia el lado contrario al que se quiere el arco; tercero, por A se traza la perpendicular al lado de ese ángulo; cuarto, esa perpendicular corta a la mediatriz en O, centro del arco; quinto, con centro en O y radio OA se traza el arco del lado opuesto al ángulo, y su simétrico completa el lugar. La justificación es que la recta del segundo paso es tangente a la circunferencia en A, porque es perpendicular al radio OA. El ángulo semiinscrito entre esa tangente y la cuerda AB vale α, y por tanto también todos los inscritos que abarcan el arco AB.",
+  "claves": [
+   "Definición como lugar geométrico",
+   "Pasos: mediatriz, ángulo α en A, perpendicular, centro O",
+   "Dos arcos simétricos respecto a AB",
+   "Justificación por el ángulo semiinscrito"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C008",
+  "pregunta": "Indica cuatro aplicaciones del arco capaz en el dibujo, la técnica y la vida cotidiana.",
+  "respuesta": "El arco capaz tiene aplicaciones muy variadas. En construcción de triángulos, permite hallar el vértice cuando se conocen un lado, el ángulo opuesto y otro dato como la altura o la mediana: el vértice está en el arco capaz y en el lugar que da el otro dato. En tangencias, el arco capaz de 90° sobre el segmento que une un punto exterior con el centro de una circunferencia da los puntos de tangencia. En topografía, el problema de Snellius-Pothenot sitúa un punto desde el que se ven tres puntos conocidos bajo ángulos dados, cortando dos arcos capaces. En arquitectura y fotografía, sirve para saber desde qué posiciones se ve un escenario, un cuadro o una fachada bajo un ángulo determinado. En el aula, un buen reto es buscar desde qué puntos del patio se ve la portería bajo 30°.",
+  "claves": [
+   "Triángulos dados lado, ángulo opuesto y otro dato",
+   "Tangentes desde un punto exterior (arco capaz de 90°)",
+   "Snellius-Pothenot en topografía",
+   "Visuales en teatros, museos o fotografía"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C009",
+  "pregunta": "Define la potencia de un punto respecto a una circunferencia y explica su signo según la posición del punto.",
+  "respuesta": "Si por un punto P se traza cualquier secante que corta a una circunferencia en A y B, el producto PA·PB es constante sea cual sea la secante. Ese valor es la potencia de P: Pot(P) = PA·PB = d² − r², siendo d la distancia de P al centro y r el radio. Si P es exterior, la potencia es positiva y además es igual a PT², el cuadrado del segmento de tangente desde P. Si P está sobre la circunferencia, la potencia es nula. Si P es interior, la potencia es negativa, porque los segmentos PA y PB tienen sentidos opuestos; su valor absoluto es el cuadrado de la semicuerda mínima que pasa por P. Gráficamente se trabaja con el segmento PT, raíz de la potencia. La potencia aparece en el currículo de Dibujo Técnico II con sus aplicaciones en tangencias.",
+  "claves": [
+   "PA·PB constante para cualquier secante",
+   "Fórmula d² − r²",
+   "Positiva fuera (PT²), nula sobre, negativa dentro",
+   "Uso gráfico del segmento de tangente; Dibujo Técnico II"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C010",
+  "pregunta": "Explica cómo la potencia convierte un problema de tangencia en un problema de media proporcional.",
+  "respuesta": "Supongamos que buscamos las circunferencias que pasan por dos puntos A y B y son tangentes a una recta r. Prolongamos AB hasta que corte a r en un punto P. Todas las circunferencias que pasan por A y B tienen, respecto a P, la misma potencia PA·PB. Si una de ellas es tangente a r en un punto T, la potencia de P también es PT². Por tanto PT² = PA·PB, es decir, PT es la media proporcional entre PA y PB, que sabemos construir con una semicircunferencia o con la tangente a una circunferencia auxiliar que pase por A y B. Llevando PT sobre r a ambos lados de P obtenemos los dos puntos de tangencia; los centros están en la mediatriz de AB y en las perpendiculares a r por esos puntos. Así un problema aparentemente difícil se reduce a una construcción elemental.",
+  "claves": [
+   "Planteamiento del caso PPR",
+   "P = AB ∩ r con potencia constante PA·PB",
+   "PT² = PA·PB: media proporcional",
+   "Dos soluciones con centros en la mediatriz y perpendiculares"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C011",
+  "pregunta": "Define el eje radical de dos circunferencias y explica cómo se halla según su posición relativa.",
+  "respuesta": "El eje radical de dos circunferencias es el lugar geométrico de los puntos que tienen igual potencia respecto a ambas. Es siempre una recta perpendicular a la línea de centros. Si las circunferencias son secantes, el eje es la recta que pasa por sus dos puntos de corte, la cuerda común. Si son tangentes, es la tangente común en el punto de contacto. Si no se cortan, sean exteriores o interiores, se traza una circunferencia auxiliar que corte a las dos; las dos cuerdas comunes se cortan en un punto P de igual potencia respecto a las tres, y por P se traza la perpendicular a la línea de centros. Se puede repetir con otra auxiliar para comprobar. Si son concéntricas no hay eje radical propio. Otra propiedad útil es que el eje pasa por los puntos medios de los segmentos de tangente común.",
+  "claves": [
+   "Definición: igual potencia respecto a ambas",
+   "Recta perpendicular a la línea de centros",
+   "Casos secantes, tangentes y concéntricas",
+   "Construcción con circunferencia auxiliar si no se cortan"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C012",
+  "pregunta": "Explica qué es el centro radical de tres circunferencias, cómo se halla y qué casos especiales presenta.",
+  "respuesta": "El centro radical de tres circunferencias es el punto que tiene igual potencia respecto a las tres. Se halla cortando sus ejes radicales tomados dos a dos; los tres ejes concurren en él, de modo que basta con trazar dos. Si los tres centros están alineados, los ejes radicales son paralelos entre sí, porque todos son perpendiculares a la misma línea de centros, y el centro radical es un punto impropio. Si el centro radical es exterior a las tres circunferencias, las tangentes trazadas desde él a cada una tienen la misma longitud: es el centro de la circunferencia ortogonal a las tres, cuyo radio es esa longitud de tangente común. El centro radical es una herramienta clave en los problemas de Apolonio, por ejemplo en el caso PPC, donde se obtiene cortando la recta AB con la cuerda común de una circunferencia auxiliar y la dada.",
+  "claves": [
+   "Igual potencia respecto a las tres",
+   "Intersección de los ejes radicales",
+   "Centros alineados: centro radical impropio",
+   "Circunferencia ortogonal; uso en Apolonio"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C013",
+  "pregunta": "Comenta la presencia de las construcciones geométricas en el arte y la arquitectura históricos.",
+  "respuesta": "Las construcciones con regla y compás han servido durante siglos para proyectar edificios y ornamentos. Los maestros góticos trazaban plantas, alzados y rosetones con regla, compás y cuerda; el cuaderno de Villard de Honnecourt, de hacia 1220-1240, conserva dibujos de construcciones geométricas para canteros. En el arte islámico, las lacerías de la Alhambra, del siglo XIV, y las techumbres de lazo mudéjares de Castilla y León parten de redes de circunferencias y bisectrices. En el Renacimiento, Alberto Durero publicó en 1525 su Underweysung der Messung, un manual de construcciones geométricas para artistas. Hoy el diseño gráfico construye retículas y logotipos con circunferencias y proporción áurea, como analiza Kimberly Elam en La geometría del diseño, y en técnica el arco capaz se usa en topografía y la tangencia en los programas de CAD.",
+  "claves": [
+   "Villard de Honnecourt y el gótico",
+   "Lacerías islámicas y techumbres mudéjares de CyL",
+   "Durero, Underweysung der Messung (1525)",
+   "Diseño gráfico actual (Elam) y CAD"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C014",
+  "pregunta": "Propón una actividad de aula de Dibujo Técnico I para trabajar las construcciones fundamentales.",
+  "respuesta": "Propongo la situación de aprendizaje Geometría con cuerda y estaca. En el patio, el alumnado reproduce a gran escala, con cuerda y tiza, las construcciones fundamentales como los antiguos agrimensores: la mediatriz para repartir un terreno entre dos fuentes, la bisectriz para equidistar de dos muros y el triángulo de lados 3, 4 y 5 para obtener un ángulo recto. Después pasa esas construcciones a lámina con regla y compás, justificando por escrito cada paso, lo que conecta con el criterio 2.1 de Dibujo Técnico I. Con GeoGebra comprueba que el producto PA·PB se mantiene constante al mover una secante y que todos los ángulos inscritos sobre un segmento miden lo mismo. Como reto, busca desde qué puntos del patio se ve la portería bajo 30°. Se evalúa con rúbrica de precisión, limpieza y justificación verbal del lugar geométrico.",
+  "claves": [
+   "Trabajo manipulativo a gran escala",
+   "Paso a lámina con justificación (criterio 2.1)",
+   "Comprobación con GeoGebra",
+   "Evaluación con rúbrica y atención a la diversidad"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C015",
+  "pregunta": "Justifica por qué conviene citar a Hipatia de Alejandría al desarrollar este tema.",
+  "respuesta": "El Decreto 40/2022 de Castilla y León incluye en el bloque A de Dibujo Técnico I el saber Orígenes de la geometría. Thales, Pitágoras, Euclides, Hipatia de Alejandría. Citar a Hipatia demuestra, por tanto, que se conoce la redacción literal del currículo. Además, el criterio de evaluación 1.1 pide relacionar las matemáticas y el dibujo geométrico desde la perspectiva de género y la diversidad cultural. Hipatia, que vivió entre los siglos IV y V, escribió un comentario a las Cónicas de Apolonio, hoy perdido, lo que la conecta también con el tema de curvas cónicas. En el aula puede dar pie a una breve investigación sobre las mujeres en la historia de la geometría y sobre geómetras actuales. Es un detalle de actualización curricular que aporta rigor y sentido didáctico, y no una simple anécdota histórica.",
+  "claves": [
+   "Cita literal del Decreto 40/2022, Dibujo Técnico I",
+   "Criterio 1.1: perspectiva de género",
+   "Comentario a las Cónicas de Apolonio",
+   "Propuesta de investigación en el aula"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C016",
+  "pregunta": "Explica cómo se traza una perpendicular a una recta por un punto y dos métodos para levantarla en el extremo de un segmento.",
+  "respuesta": "Para trazar la perpendicular a una recta r por un punto P, esté P en la recta o fuera de ella, se traza con centro en P un arco que corte a r en dos puntos A y B; la mediatriz de AB pasa por P y es la perpendicular buscada, porque P equidista de A y de B. Cuando hay que levantarla en el extremo de un segmento y no hay espacio para prolongarlo, hay dos recursos. El primero es el arco capaz de 90°: toda semicircunferencia que pase por el extremo permite obtener un ángulo recto inscrito. El segundo es la regla del 3-4-5: un triángulo de lados proporcionales a 3, 4 y 5 es rectángulo; la tradición lo atribuye a los tensadores de cuerda egipcios, aunque es un dato tradicional no comprobado. Con escuadra y cartabón la perpendicular es inmediata, pero conviene que el alumnado conozca la construcción euclídea.",
+  "claves": [
+   "Arco desde P y mediatriz de AB",
+   "Justificación por equidistancia",
+   "Arco capaz de 90° en el extremo",
+   "Triángulo 3-4-5 (dato tradicional)"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C017",
+  "pregunta": "Relaciona el contenido de este tema con el currículo de Castilla y León de ESO y Bachillerato.",
+  "respuesta": "El tema aparece en varias materias. En EPVA de 1.º de ESO (Decreto 39/2022) figuran Introducción a la geometría plana. Lugares geométricos. Trazados geométricos básicos y Proporcionalidad. Teorema de Thales. En Dibujo Técnico I (Decreto 40/2022), bloque A Fundamentos geométricos, se recogen los orígenes de la geometría, las operaciones con segmentos y ángulos, el concepto de lugar geométrico con sus aplicaciones a la mediatriz, la bisectriz y el arco capaz, y la proporcionalidad, equivalencia y semejanza; el criterio 2.1 pide solucionar gráficamente cálculos matemáticos. En Dibujo Técnico II, bloque A, están la potencia de un punto, el eje radical y el centro radical con sus aplicaciones en tangencias, y el criterio 2.3 pide resolver tangencias aplicando la potencia. Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño I incluye los trazados fundamentales y los lugares geométricos.",
+  "claves": [
+   "EPVA 1.º ESO: lugares geométricos y Tales",
+   "Dibujo Técnico I: mediatriz, bisectriz, arco capaz",
+   "Dibujo Técnico II: potencia, eje y centro radical",
+   "Dibujo Técnico Aplicado I; criterios 2.1 y 2.3"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C018",
+  "pregunta": "Explica el concepto de haz de circunferencias coaxiales y su relación con otros temas.",
+  "respuesta": "Un haz de circunferencias coaxiales es una familia de circunferencias que tienen el mismo eje radical tomadas dos a dos. Todas sus circunferencias tienen los centros alineados sobre una misma recta, perpendicular a ese eje común. Hay tres tipos de haz: de circunferencias secantes, que pasan todas por dos mismos puntos; de circunferencias tangentes, que se tocan todas en un mismo punto; y de circunferencias no secantes, con sus puntos límite, estudiados por Poncelet. El concepto generaliza la idea de eje radical y es muy útil en dos temas posteriores. En la inversión, porque las circunferencias ortogonales a la de inversión se transforman en sí mismas. En los problemas de Apolonio, porque, por ejemplo, todas las circunferencias que pasan por dos puntos A y B forman un haz cuyo eje radical es la recta AB, propiedad que permite resolver el caso PPR o PPC.",
+  "claves": [
+   "Mismo eje radical dos a dos",
+   "Centros alineados, perpendicular al eje",
+   "Tipos: secantes, tangentes, no secantes (Poncelet)",
+   "Uso en inversión y en Apolonio"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C019",
+  "pregunta": "Explica cómo se halla la bisectriz de un ángulo cuyo vértice queda fuera del papel.",
+  "respuesta": "Si el vértice está accesible, la bisectriz se traza con un arco con centro en el vértice que corta los lados en A y B, y dos arcos iguales con centros en A y en B que se cortan en C: VC es la bisectriz. Cuando el vértice queda fuera del papel hay dos procedimientos. El primero consiste en trazar paralelas a ambos lados, hacia el interior y a la misma distancia; el ángulo que forman tiene el vértice dentro del papel y la misma bisectriz, que se traza de la manera ordinaria. El segundo consiste en trazar dos secantes que corten a los dos lados; se forman cuatro ángulos en los puntos de corte, y las bisectrices de esos ángulos se cortan en puntos de la bisectriz buscada, porque esos puntos equidistan de ambos lados. Uniendo dos de ellos se obtiene la bisectriz. Es un ejemplo de cómo un lugar geométrico permite superar una limitación práctica.",
+  "claves": [
+   "Construcción ordinaria con arcos",
+   "Método de paralelas a igual distancia",
+   "Método de secantes y bisectrices de los cuatro ángulos",
+   "Justificación: equidistancia a los lados"
+  ],
+  "seccion": "1. Tema 33. Construcciones geométricas fundamentales. Ángulos en la circunferencia, potencia, eje y centro radical, arco capaz",
+  "temas": {
+   "sec-dibujo": 33
+  }
+ },
+ {
+  "id": "DGEOPL-C020",
+  "pregunta": "Define polígono, enumera sus elementos y clasifícalos según distintos criterios.",
+  "respuesta": "Un polígono es la porción de plano limitada por una línea poligonal cerrada, formada por segmentos consecutivos no alineados. Sus elementos son los lados, los vértices, los ángulos interiores y exteriores, las diagonales y el perímetro; en los regulares se añaden el centro, el radio de la circunferencia circunscrita, la apotema o radio de la inscrita y el ángulo central. Se clasifican por el número de lados (triángulo, cuadrilátero, pentágono... dodecágono); por la igualdad de lados y ángulos, en regulares e irregulares; por su forma, en convexos, si todos sus ángulos interiores son menores de 180°, y cóncavos, si alguno es mayor; por su contorno, en simples y estrellados, cuando los lados se cortan; y por su relación con la circunferencia, en inscritos, con los vértices en ella, y circunscritos, con los lados tangentes.",
+  "claves": [
+   "Definición: línea poligonal cerrada",
+   "Elementos generales y de los regulares (apotema, radio, ángulo central)",
+   "Clasificación por lados, regularidad y forma",
+   "Simple/estrellado; inscrito/circunscrito"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C021",
+  "pregunta": "Enuncia las propiedades generales de ángulos y diagonales de un polígono y aplícalas a un ejemplo.",
+  "respuesta": "En un polígono de n lados, la suma de los ángulos interiores es (n − 2)·180°, porque desde un vértice se puede dividir en n − 2 triángulos. En un polígono regular, cada ángulo interior mide (n − 2)·180°/n y el ángulo central mide 360°/n. La suma de los ángulos exteriores de todo polígono convexo es 360°. El número de diagonales es n(n − 3)/2: desde cada vértice salen n − 3 diagonales y cada una se cuenta dos veces. Ejemplo con el hexágono regular: la suma de sus ángulos interiores es 4·180° = 720°; cada ángulo interior mide 120°; el ángulo central, 60°; y tiene 6·3/2 = 9 diagonales. Estas propiedades explican, por ejemplo, por qué el hexágono tesela el plano: tres ángulos de 120° completan los 360° alrededor de un vértice.",
+  "claves": [
+   "Suma de interiores (n − 2)·180° y su justificación",
+   "Ángulo interior y central del regular",
+   "Suma de exteriores 360°",
+   "Diagonales n(n − 3)/2 con ejemplo correcto"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C022",
+  "pregunta": "Explica las rectas y los puntos notables del triángulo y una trampa típica de examen.",
+  "respuesta": "Las mediatrices de los lados se cortan en el circuncentro, centro de la circunferencia circunscrita, que pasa por los tres vértices. Las bisectrices de los ángulos se cortan en el incentro, centro de la circunferencia inscrita, tangente a los tres lados. Las alturas se cortan en el ortocentro; los pies de las alturas forman el triángulo órtico. Las medianas, que unen cada vértice con el punto medio del lado opuesto, se cortan en el baricentro, centro de gravedad, que divide cada mediana en razón 2:1. La trampa típica es confundir incentro y circuncentro: el incentro procede de las bisectrices y corresponde a la circunferencia inscrita; el circuncentro, de las mediatrices y de la circunscrita. Otro detalle evaluable: en un triángulo rectángulo el circuncentro está en el punto medio de la hipotenusa y en un obtusángulo queda fuera del triángulo.",
+  "claves": [
+   "Mediatrices-circuncentro; bisectrices-incentro",
+   "Alturas-ortocentro; medianas-baricentro (2:1)",
+   "Confusión inscrita/circunscrita como trampa",
+   "Posición del circuncentro según el tipo de triángulo"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C023",
+  "pregunta": "Explica la recta de Euler y la circunferencia de los nueve puntos.",
+  "respuesta": "Leonhard Euler demostró en 1765 que en todo triángulo el ortocentro, el baricentro y el circuncentro están alineados; esa recta lleva su nombre. El baricentro está entre los otros dos, a un tercio de la distancia que los separa medida desde el circuncentro. En el triángulo equilátero los tres puntos coinciden y la recta no está definida. La circunferencia de los nueve puntos, también llamada de Feuerbach por su estudio de 1822, pasa por nueve puntos notables: los tres pies de las alturas, los tres puntos medios de los lados y los tres puntos medios de los segmentos que unen el ortocentro con los vértices. Son resultados que muestran la riqueza de relaciones del triángulo y que sirven en Bachillerato como ampliación para el alumnado de altas capacidades, comprobándolos con GeoGebra al mover los vértices.",
+  "claves": [
+   "Alineación de ortocentro, baricentro y circuncentro (Euler, 1765)",
+   "Posición del baricentro a un tercio",
+   "Los nueve puntos de Feuerbach (1822)",
+   "Uso didáctico con GeoGebra"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C024",
+  "pregunta": "Explica paso a paso cómo construir un triángulo dados un lado, el ángulo opuesto y la altura sobre ese lado.",
+  "respuesta": "Un triángulo queda determinado por tres datos independientes, al menos uno de ellos un lado. Cuando se dan el lado a = BC, el ángulo opuesto A y la altura hₐ, el vértice A debe cumplir dos condiciones, y cada una da un lugar geométrico. Primero se dibuja el segmento BC. Segundo, se construye el arco capaz de BC bajo el ángulo A, porque desde el vértice A se ve BC bajo ese ángulo. Tercero, se traza una paralela a BC a la distancia hₐ, porque A está a esa distancia de BC. Cuarto, los puntos de corte de la paralela con el arco capaz son las posiciones posibles de A. Quinto, se une A con B y C. Puede haber dos soluciones simétricas, una si la paralela es tangente al arco, o ninguna si la altura es demasiado grande. Si el tercer dato fuera la mediana, el segundo lugar sería una circunferencia centrada en el punto medio de BC.",
+  "claves": [
+   "Tres datos independientes",
+   "Arco capaz de BC bajo A",
+   "Paralela a distancia hₐ",
+   "Discusión del número de soluciones; variante con mediana"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C025",
+  "pregunta": "Clasifica los cuadriláteros e indica las propiedades de sus diagonales.",
+  "respuesta": "Los cuadriláteros se clasifican en tres grupos según el paralelismo de sus lados. Los paralelogramos tienen los lados opuestos paralelos: cuadrado, rectángulo, rombo y romboide. En todos ellos las diagonales se cortan en su punto medio; en el rombo y el cuadrado son perpendiculares, y en el rectángulo y el cuadrado son iguales. Los trapecios tienen solo dos lados paralelos, llamados bases, y pueden ser rectángulos, isósceles o escalenos; su paralela media mide la semisuma de las bases. Los trapezoides no tienen ningún lado paralelo; pueden ser simétricos, como el deltoide o cometa, que tiene las diagonales perpendiculares, o asimétricos. Para construir un cuadrilátero hacen falta cinco datos, por ejemplo descomponiéndolo en dos triángulos mediante una diagonal.",
+  "claves": [
+   "Paralelogramos, trapecios y trapezoides",
+   "Propiedades de las diagonales en cada paralelogramo",
+   "Paralela media del trapecio",
+   "Deltoide; cinco datos para construir"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C026",
+  "pregunta": "Explica cuándo un cuadrilátero es inscriptible y cuándo es circunscriptible, con su justificación.",
+  "respuesta": "Un cuadrilátero es inscriptible en una circunferencia, es decir, sus cuatro vértices están en ella, cuando sus ángulos opuestos son suplementarios, sumando 180°. La justificación procede de los ángulos inscritos: dos ángulos opuestos abarcan entre los dos la circunferencia completa, 360°, y cada inscrito mide la mitad de su arco, luego suman 180°. Son inscriptibles, por ejemplo, el rectángulo, el cuadrado y el trapecio isósceles. Un cuadrilátero es circunscriptible, con sus cuatro lados tangentes a una circunferencia, cuando la suma de dos lados opuestos es igual a la suma de los otros dos: es el teorema de Pitot. Se justifica porque los dos segmentos de tangente trazados desde cada vértice son iguales. Son circunscriptibles el rombo, el cuadrado y el deltoide. El cuadrado es a la vez inscriptible y circunscriptible, como todo polígono regular.",
+  "claves": [
+   "Inscriptible: ángulos opuestos suplementarios",
+   "Justificación por ángulos inscritos",
+   "Circunscriptible: teorema de Pitot",
+   "Ejemplos de cada tipo"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C027",
+  "pregunta": "Explica qué polígonos regulares se pueden construir exactamente con regla y compás y por qué.",
+  "respuesta": "Se construyen exactamente el triángulo, el cuadrado y el pentágono, y todos los que se obtienen de ellos duplicando el número de lados: hexágono, octógono, decágono, dodecágono. También el pentadecágono, combinando triángulo y pentágono, ya presente en el libro IV de Euclides. Carl Friedrich Gauss demostró en 1796 que el heptadecágono, de 17 lados, es construible y estableció la condición suficiente, completada por Wantzel en 1837: un polígono regular de n lados es construible si y solo si n es una potencia de 2 multiplicada por primos de Fermat distintos, que son 3, 5, 17, 257 y 65.537. Por eso no son construibles el heptágono, porque 7 no es primo de Fermat, ni el eneágono, porque 9 = 3² repite el primo 3. Esos polígonos se trazan por métodos aproximados.",
+  "claves": [
+   "Polígonos construibles y duplicación de lados",
+   "Gauss 1796: heptadecágono",
+   "Condición de Gauss-Wantzel con primos de Fermat distintos",
+   "Heptágono y eneágono no construibles"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C028",
+  "pregunta": "Explica la construcción del triángulo, el hexágono y el dodecágono inscritos en una circunferencia.",
+  "respuesta": "Se parte de una circunferencia de radio r con dos diámetros perpendiculares, AB vertical y CD horizontal. Para el triángulo equilátero, con centro en A y radio r se traza un arco que corta la circunferencia en dos puntos; esos dos puntos y B son los vértices del triángulo. Para el hexágono basta saber que su lado es igual al radio: se lleva r seis veces sobre la circunferencia. Para el dodecágono, con centro en A, B, C y D y radio r se trazan arcos que cortan la circunferencia; junto con los extremos de los diámetros se obtienen los doce vértices. Las tres construcciones son exactas y se basan en la misma propiedad: el triángulo formado por dos radios y una cuerda igual al radio es equilátero, de modo que cada arco de radio r abarca 60°.",
+  "claves": [
+   "Diámetros perpendiculares de partida",
+   "Triángulo con arco de radio r desde A",
+   "Hexágono: lado igual al radio",
+   "Dodecágono con arcos desde los cuatro extremos"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C029",
+  "pregunta": "Explica la construcción exacta del pentágono y el decágono inscritos atribuida a Ptolomeo.",
+  "respuesta": "Se dibuja una circunferencia de centro O con dos diámetros perpendiculares, AB horizontal y CD vertical. Primero se halla el punto medio M del radio OB. Segundo, con centro en M y radio MC, se traza un arco que corta al radio OA en un punto N. Tercero, el segmento CN es el lado del pentágono inscrito y el segmento ON es el lado del decágono inscrito. Cuarto, se lleva CN cinco veces sobre la circunferencia a partir de C para obtener el pentágono, o ON diez veces para el decágono. La construcción es exacta porque ON resulta ser el segmento áureo del radio, y el lado del decágono inscrito es precisamente la parte mayor de la sección áurea del radio. Es un buen ejemplo de la relación entre el pentágono y la proporción áurea.",
+  "claves": [
+   "Diámetros perpendiculares y punto medio M de OB",
+   "Arco de centro M y radio MC hasta N",
+   "CN lado del pentágono, ON lado del decágono",
+   "Relación con la sección áurea"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C030",
+  "pregunta": "Explica cómo se construyen el heptágono y un polígono cualquiera por métodos aproximados.",
+  "respuesta": "El heptágono regular no es construible exactamente, pero se obtiene con muy buena aproximación tomando como lado la mitad del lado del triángulo equilátero inscrito: r·√3/2 ≈ 0,866 r frente al valor exacto de unos 0,868 r. Con centro en un extremo del diámetro y radio r se traza un arco que corta la circunferencia en P y Q; la mitad de PQ es el lado, que se lleva siete veces. Para un polígono de n lados cualquiera existe un método general: se divide el diámetro vertical AB en n partes iguales por Tales; con centros en A y B y radio AB se trazan arcos que se cortan en P; se une P con la segunda división del diámetro y se prolonga hasta la circunferencia en C. AC es aproximadamente el lado. El error crece con n, es aceptable hasta unos 10 o 12 lados y conviene compensarlo repartiendo la diferencia al cerrar.",
+  "claves": [
+   "Heptágono: mitad del lado del triángulo",
+   "Comparación de valores aproximado y exacto",
+   "Método general: división del diámetro y segunda división",
+   "Error creciente y compensación"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C031",
+  "pregunta": "Explica paso a paso la construcción exacta del pentágono regular dado el lado.",
+  "respuesta": "Dado el lado AB, el método se basa en que la diagonal del pentágono es el lado multiplicado por el número áureo. Primero se levanta en B una perpendicular BQ igual a AB. Segundo, se halla el punto medio M de AB. Tercero, con centro en M y radio MQ se traza un arco que corta la prolongación de AB en P: AP es la diagonal del pentágono, igual a AB·φ. Cuarto, con centros en A y en B y radio AP se trazan dos arcos que se cortan en el vértice opuesto D. Quinto, con centro en B y radio AB, y con centro en D y radio AB, se obtienen los arcos que se cortan en C; de igual forma, desde A y D, se obtiene E. Sexto, se unen A, B, C, D y E. Es una construcción exacta, a diferencia del método general dado el lado, que solo es exacto para cuatro, seis y ocho lados.",
+  "claves": [
+   "Diagonal = lado × φ",
+   "BQ = AB, punto medio M, arco hasta P",
+   "Vértice D con arcos de radio la diagonal",
+   "Vértices C y E; exactitud frente al método general"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C032",
+  "pregunta": "Explica cómo se construyen el hexágono y el octógono dado el lado.",
+  "respuesta": "Para el hexágono dado el lado AB se aprovecha que el lado es igual al radio: con centros en A y en B y radio AB se trazan dos arcos que se cortan en O, centro del hexágono; se dibuja la circunferencia de centro O y radio OA y se lleva el lado seis veces. Para el octógono dado el lado AB se traza la mediatriz de AB. Sobre ella, el punto situado a una distancia AB/2 del punto medio del lado es el centro del cuadrado de lado AB. Con centro en ese punto y radio hasta A, es decir, el radio del cuadrado, se corta la mediatriz en O, que es el centro del octógono. Con centro en O y radio OA se traza la circunferencia circunscrita y se lleva el lado ocho veces. Ambas construcciones son exactas; en el método general aproximado dado el lado, los centros de los polígonos de 4, 6 y 8 lados son también exactos.",
+  "claves": [
+   "Hexágono: arcos de radio AB, centro O",
+   "Octógono: mediatriz y centro del cuadrado",
+   "Radio del cuadrado para hallar O",
+   "Exactitud de ambas construcciones"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C033",
+  "pregunta": "Define polígono estrellado, explica la notación {n/p} y pon ejemplos verdaderos y falsos.",
+  "respuesta": "Un polígono estrellado se obtiene uniendo los vértices de un polígono regular de n lados de p en p. Se representa con la notación de Schläfli {n/p}. Es un estrellado verdadero cuando n y p son primos entre sí y p está entre 1 y n/2; así se recorre la figura con un solo trazo que vuelve al punto de partida. Ejemplos verdaderos: el pentagrama {5/2}, los heptágonos estrellados {7/2} y {7/3}, el octógono {8/3}, el decágono {10/3} y el dodecágono {12/5}. Un ejemplo falso es el hexagrama o estrella de seis puntas: 6 y 2 no son primos entre sí, y la figura es en realidad la superposición de dos triángulos. El pentagrama fue símbolo de la escuela pitagórica y en él cada diagonal corta a las otras en razón áurea.",
+  "claves": [
+   "Unión de vértices de p en p",
+   "Notación {n/p} de Schläfli y condición de primos entre sí",
+   "Ejemplos verdaderos correctos",
+   "Hexagrama como falso estrellado; pentagrama pitagórico"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C034",
+  "pregunta": "Define figuras equivalentes y explica cómo se obtiene un triángulo equivalente a un polígono.",
+  "respuesta": "Dos figuras son equivalentes cuando tienen la misma área, aunque su forma sea distinta. Conviene no confundir: iguales son las que tienen la misma forma y tamaño, semejantes las que tienen la misma forma, y equivalentes las que tienen la misma área. Para obtener un triángulo equivalente a un polígono se reduce el número de lados de uno en uno. En el pentágono ABCDE, por el vértice C se traza la paralela a la diagonal BD hasta cortar en C' la prolongación de ED. El triángulo BDC' tiene la misma área que BDC, porque comparten base BD y tienen la misma altura, al estar C y C' en una paralela a BD. Así, el cuadrilátero ABC'E tiene un lado menos y la misma área que el pentágono. Repitiendo el procedimiento se llega a un triángulo, y de él se pasa al rectángulo y al cuadrado equivalentes.",
+  "claves": [
+   "Definición de equivalencia",
+   "Distinción entre igual, semejante y equivalente",
+   "Paralela a la diagonal por el vértice",
+   "Justificación por igual base y altura; repetición"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C035",
+  "pregunta": "Explica cómo se obtiene un cuadrado equivalente a un rectángulo, a un círculo y a una elipse.",
+  "respuesta": "Para el rectángulo de lados a y b, el lado del cuadrado equivalente es la media proporcional √(a·b): se llevan a y b seguidos, se traza la semicircunferencia sobre a + b y la perpendicular por el punto de unión da el lado. Para el círculo, el cuadrado equivalente no es construible exactamente, porque Lindemann demostró en 1882 que π es trascendente; se recurre a rectificaciones aproximadas de la circunferencia, como el método de Kochanski de 1685, y el lado es la media proporcional entre el radio y la semicircunferencia rectificada. Para la elipse de semiejes a y b, su área π·a·b es la de un círculo de radio √(a·b); se obtiene ese radio como media proporcional y se procede como con el círculo. Además, por la afinidad, la razón de áreas entre una figura y su afín ortogonal es la razón de afinidad.",
+  "claves": [
+   "Rectángulo: media proporcional",
+   "Círculo: imposible exacto (Lindemann), rectificación de Kochanski",
+   "Elipse: círculo de radio √(a·b)",
+   "Relación con la afinidad"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C036",
+  "pregunta": "Explica las teselaciones regulares y semirregulares y algún ejemplo natural de polígonos.",
+  "respuesta": "Una teselación recubre el plano sin huecos ni superposiciones. Las teselaciones regulares usan un solo polígono regular y solo son posibles con tres: el triángulo equilátero, el cuadrado y el hexágono, porque sus ángulos interiores, de 60°, 90° y 120°, dividen exactamente 360° alrededor de cada vértice. El pentágono, con 108°, no lo consigue. Johannes Kepler estudió en Harmonices Mundi (1619) las teselaciones semirregulares, que combinan varios polígonos regulares con la misma disposición en todos los vértices: hay ocho. En la naturaleza, el panal de las abejas es hexagonal: encierra la máxima superficie con el mínimo perímetro, la llamada conjetura del panal, que demostró Thomas Hales en 1999. También son poligonales las columnas basálticas. En diseño aparecen en la tornillería hexagonal, las baldosas hidráulicas y las señales de tráfico.",
+  "claves": [
+   "Solo triángulo, cuadrado y hexágono teselan solos",
+   "Justificación por los ángulos que dividen 360°",
+   "Kepler: ocho semirregulares (1619)",
+   "Panal y conjetura de Hales (1999)"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C037",
+  "pregunta": "Comenta la presencia de los polígonos en el arte desde el gótico hasta el siglo XX.",
+  "respuesta": "Los polígonos son estructura y ornamento a lo largo de la historia del arte. En el gótico, los rosetones se organizan con simetrías de orden 8, 12 o 16, como en las vidrieras del siglo XIII de la catedral de León. El arte islámico y el mudéjar construyen lacerías a partir de polígonos estrellados, en la Alhambra del siglo XIV y en las techumbres mudéjares de Castilla y León. En el siglo XX, Josef Albers desarrolló desde 1950 la serie Homenaje al cuadrado, investigando el color dentro de cuadrados concéntricos; Victor Vasarely y el op-art deformaron redes poligonales para crear efectos ópticos; y M. C. Escher, tras visitar la Alhambra en 1922 y 1936, creó teselaciones a partir de polígonos deformados. En el diseño actual, logotipos, packaging y señales (octógono de STOP, triángulo de peligro) usan la carga visual de cada polígono.",
+  "claves": [
+   "Rosetones góticos (León)",
+   "Lacerías islámicas y mudéjares",
+   "Albers, Vasarely y Escher",
+   "Señalética y diseño actual"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C038",
+  "pregunta": "Propón una situación de aprendizaje sobre polígonos vinculada al patrimonio de Castilla y León.",
+  "respuesta": "Propongo El rosetón de mi ciudad, para Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño I o 3.º de ESO. El propio Decreto 40/2022 sugiere una situación con el rosetón de un edificio emblemático de la comunidad. Fases: primero, visita presencial o virtual a un edificio de Castilla y León con rosetón o techumbre de lazo, con fotografías y croquis. Segundo, análisis de su estructura: qué polígono regular la genera y cuántos ejes de simetría tiene. Tercero, construcción exacta con regla y compás del polígono base y del estrellado correspondiente, conforme al criterio 2.2 de Dibujo Técnico I sobre precisión y limpieza. Cuarto, rediseño creativo con color o con software vectorial, aplicando tangencias. Quinto, exposición con fichas que expliquen la construcción. Se evalúa la exactitud, la identificación de propiedades y la creatividad; hay plantillas y GeoGebra para la diversidad y la demostración de Gauss como ampliación.",
+  "claves": [
+   "Referencia al Decreto 40/2022 y al patrimonio de CyL",
+   "Fases: análisis, construcción exacta, rediseño, exposición",
+   "Criterio 2.2: precisión y limpieza",
+   "Evaluación y atención a la diversidad"
+  ],
+  "seccion": "2. Tema 34. Los polígonos. Propiedades y construcciones",
+  "temas": {
+   "sec-dibujo": 34
+  }
+ },
+ {
+  "id": "DGEOPL-C039",
+  "pregunta": "Define transformación geométrica y explica qué son los elementos dobles y los invariantes, relacionándolo con Klein.",
+  "respuesta": "Una transformación geométrica es una regla que asocia a cada punto del plano otro punto, su homólogo o transformado (A → A'). Los elementos dobles son los que se transforman en sí mismos: por ejemplo, el centro de un giro o los puntos del eje de una simetría axial. Los invariantes son las propiedades que se conservan: distancias, ángulos, paralelismo, alineación. Pensar en transformaciones cambia la forma de estudiar la geometría: en lugar de figuras aisladas, se estudia qué propiedades permanecen al mover, ampliar o deformar una figura. Felix Klein, en su Programa de Erlangen de 1872, propuso clasificar las geometrías por el grupo de transformaciones que dejan invariantes sus propiedades: la geometría métrica corresponde a los movimientos, la de semejanza a las semejanzas, y después vienen la afín y la proyectiva, cada una más general que la anterior.",
+  "claves": [
+   "Definición: correspondencia punto a punto",
+   "Elementos dobles con ejemplo",
+   "Invariantes con ejemplos",
+   "Programa de Erlangen (Klein, 1872)"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C040",
+  "pregunta": "Clasifica las transformaciones geométricas del plano según lo que conservan.",
+  "respuesta": "Se distinguen tres grandes grupos. Las isométricas o movimientos conservan la forma y el tamaño, es decir, las distancias y los ángulos: traslación, giro, simetría central y simetría axial. Las isomórficas o semejanzas conservan la forma, los ángulos y las proporciones, pero no el tamaño: homotecia y semejanza. Las anamórficas cambian la forma: afinidad, homología, inversión y equivalencia. Dentro de los movimientos hay que distinguir los directos, que conservan el sentido de giro de la figura, como la traslación y el giro, de los inversos, que lo invierten, como la simetría axial. Una forma sencilla de comprobarlo es nombrar los vértices de un triángulo en sentido antihorario y ver si sus homólogos siguen en el mismo sentido. Esta organización por grupos es la mejor estructura para desarrollar el tema en el examen.",
+  "claves": [
+   "Isométricas: distancias y ángulos",
+   "Isomórficas: forma sin tamaño",
+   "Anamórficas: cambian la forma",
+   "Movimientos directos e inversos"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C041",
+  "pregunta": "Explica la traslación: definición, propiedades y construcción de la figura trasladada.",
+  "respuesta": "La traslación está definida por un vector v, con módulo, dirección y sentido. Cada punto A se transforma en un punto A' tal que el segmento orientado AA' es igual a v. Sus propiedades son: las rectas homólogas son paralelas; no hay puntos dobles, salvo en el caso trivial del vector nulo; y las rectas paralelas al vector son dobles, porque se transforman en sí mismas. Es un movimiento directo: conserva distancias, ángulos y sentido de giro. Para construir la figura trasladada se traza por cada vértice una paralela al vector y se lleva sobre ella su módulo con el compás, en el sentido del vector; después se unen los puntos obtenidos. Se puede ahorrar trabajo aprovechando que los lados trasladados son paralelos a los originales. La traslación es la base de los frisos y de muchos mosaicos y redes modulares.",
+  "claves": [
+   "Definición por vector",
+   "Rectas homólogas paralelas; sin puntos dobles",
+   "Rectas paralelas al vector dobles",
+   "Construcción con paralelas y compás"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C042",
+  "pregunta": "Explica el giro y su construcción paso a paso.",
+  "respuesta": "Un giro o rotación está definido por un centro O, un ángulo α y un sentido, que por convenio es positivo cuando es antihorario. Cada punto A se transforma en A' de modo que OA = OA' y el ángulo AOA' vale α. El único punto doble es el centro, y el ángulo entre una recta y su homóloga es también α. Es un movimiento directo. La construcción es: primero, unir O con cada vértice de la figura; segundo, construir en O el ángulo α en el sentido indicado a partir de cada segmento; tercero, llevar sobre el nuevo lado la distancia OA con el compás, obteniendo A'; cuarto, repetir con los demás vértices y unir. Para girar una recta conviene girar dos de sus puntos o, más cómodo, el pie de la perpendicular desde el centro, porque la recta girada es perpendicular al radio girado.",
+  "claves": [
+   "Centro, ángulo y sentido (antihorario positivo)",
+   "OA = OA' y ángulo AOA' = α",
+   "Pasos de la construcción",
+   "Giro de una recta con el pie de la perpendicular"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C043",
+  "pregunta": "Explica cómo se halla el centro de un giro conocidos un segmento y su homólogo.",
+  "respuesta": "Si un segmento AB se ha transformado mediante un giro en A'B', ambos segmentos tienen la misma longitud. El centro O debe equidistar de A y de A', porque en un giro OA = OA'; por tanto, O está en la mediatriz del segmento AA'. Del mismo modo, O equidista de B y de B', así que también está en la mediatriz de BB'. El centro del giro es, pues, la intersección de las mediatrices de AA' y de BB'. Una vez hallado O, el ángulo de giro es el ángulo AOA'. Si las dos mediatrices resultaran paralelas, no habría centro propio: el movimiento sería una traslación. Es un ejemplo excelente de cómo un problema de transformaciones se resuelve con lugares geométricos elementales, y resulta útil en Dibujo Técnico I para analizar logotipos o composiciones con elementos girados.",
+  "claves": [
+   "Igualdad de longitudes AB y A'B'",
+   "O equidista de A y A': mediatriz de AA'",
+   "Intersección con la mediatriz de BB'",
+   "Mediatrices paralelas: traslación"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C044",
+  "pregunta": "Compara la simetría central y la simetría axial.",
+  "respuesta": "La simetría central respecto a un punto O transforma cada punto A en A' de manera que A, O y A' están alineados y OA = OA'. Equivale a un giro de 180° y, por tanto, es un movimiento directo: conserva el sentido de giro de la figura. Su único punto doble es O, y las rectas que pasan por O son dobles. La simetría axial respecto a un eje e transforma A en A' de modo que el eje es la mediatriz del segmento AA'. Es un movimiento inverso, porque invierte el sentido de giro, como la imagen en un espejo. Todos los puntos del eje son dobles. Ambas conservan distancias y ángulos. La simetría axial es especialmente importante porque cualquier movimiento del plano puede obtenerse como producto de, como máximo, tres simetrías axiales, y también puede verse como una afinidad ortogonal de razón −1.",
+  "claves": [
+   "Simetría central: alineación y giro de 180°",
+   "Simetría axial: eje mediatriz de AA'",
+   "Directo frente a inverso",
+   "Simetría axial como generadora de movimientos"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C045",
+  "pregunta": "Explica el producto de dos simetrías axiales y la trampa típica de examen.",
+  "respuesta": "Componer dos simetrías axiales da siempre un movimiento directo, porque cada simetría invierte el sentido y dos inversiones lo restablecen. Si los ejes son paralelos, el producto es una traslación de vector perpendicular a los ejes y de módulo el doble de la distancia entre ellos. Si los ejes son concurrentes, el producto es un giro con centro en su punto de corte y ángulo el doble del que forman los ejes. La trampa típica es olvidar ese doble: dos simetrías de ejes que forman 30° equivalen a un giro de 60°, no de 30°, y con ejes paralelos a 2 cm la traslación es de 4 cm. Además, el orden importa: al cambiarlo, el giro o la traslación cambian de sentido. Añadiendo una tercera simetría se obtiene la simetría con deslizamiento, la cuarta isometría básica.",
+  "claves": [
+   "Ejes paralelos: traslación de doble distancia",
+   "Ejes concurrentes: giro de doble ángulo",
+   "Trampa del doble con ejemplo numérico",
+   "Orden de composición y simetría con deslizamiento"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C046",
+  "pregunta": "Explica la homotecia: definición, tipos según la razón, propiedades y construcción.",
+  "respuesta": "La homotecia de centro O y razón k transforma cada punto A en A', alineado con O, de modo que OA' = k·OA en segmentos orientados. Si k es positivo la homotecia es directa y A y A' están del mismo lado de O; si es negativo, es inversa y quedan a lados opuestos. Si el valor absoluto de k es mayor que 1, amplía; si es menor, reduce; k = 1 es la identidad y k = −1 la simetría central. Sus propiedades: las rectas homólogas son paralelas, los ángulos se conservan, las longitudes se multiplican por |k| y las áreas por k². Para construirla, se une O con cada vértice y se prolonga; se lleva OA' = k·OA, usando Tales si k es fraccionario; y, una vez obtenido A', basta trazar paralelas a los lados de la figura original para completar la homotética.",
+  "claves": [
+   "Definición OA' = k·OA",
+   "Directa/inversa; amplía/reduce; casos k = ±1",
+   "Paralelismo, ángulos, longitudes por |k| y áreas por k²",
+   "Construcción con paralelas"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C047",
+  "pregunta": "Explica los centros de homotecia de dos circunferencias y cómo se usan para trazar tangentes comunes.",
+  "respuesta": "Dos circunferencias de radios r₁ y r₂ son siempre homotéticas, y tienen dos centros de homotecia sobre la línea de centros. El centro exterior corresponde a la razón positiva r₂/r₁ y el interior a la razón negativa −r₂/r₁. Para hallarlos se trazan dos radios paralelos, uno en cada circunferencia: si tienen el mismo sentido, la recta que une sus extremos corta a la línea de centros en el centro exterior; si tienen sentido contrario, en el interior. La utilidad práctica es que por el centro de homotecia exterior pasan las tangentes comunes exteriores, y por el interior, las interiores. Basta, pues, trazar desde cada centro de homotecia las tangentes a una de las circunferencias, con el arco capaz de 90°, para obtener las tangentes comunes. Es un método rápido alternativo al de la circunferencia auxiliar de radio r₁ ± r₂.",
+  "claves": [
+   "Dos centros de homotecia en la línea de centros",
+   "Razones +r₂/r₁ y −r₂/r₁",
+   "Construcción con radios paralelos",
+   "Aplicación a tangentes comunes exteriores e interiores"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C048",
+  "pregunta": "Relaciona la semejanza con la homotecia y con las escalas.",
+  "respuesta": "La semejanza es el producto de una homotecia y un movimiento. Dos figuras semejantes tienen los ángulos iguales y los lados proporcionales; la constante de proporcionalidad es la razón de semejanza, y la razón de sus áreas es el cuadrado de esa razón. La diferencia con la homotecia es que en esta las figuras están colocadas de forma que sus rectas homólogas son paralelas y sus puntos homólogos alineados con un centro; en la semejanza general, además, la figura puede haberse girado, trasladado o reflejado. Toda escala es una semejanza: un plano a escala 1:50 es semejante al objeto real con razón 1/50. El pantógrafo, atribuido a Christoph Scheiner en el siglo XVII, es un instrumento articulado que materializa la homotecia y permite ampliar o reducir dibujos mecánicamente.",
+  "claves": [
+   "Semejanza = homotecia + movimiento",
+   "Ángulos iguales y lados proporcionales; áreas al cuadrado",
+   "Escala como semejanza",
+   "Pantógrafo de Scheiner"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C049",
+  "pregunta": "Define la inversión y distingue la inversión positiva de la negativa.",
+  "respuesta": "La inversión de centro O y potencia k, distinta de cero, transforma cada punto A distinto de O en un punto A' alineado con O tal que OA·OA' = k. Si k es positiva, A y A' están del mismo lado de O, y los puntos de la circunferencia de centro O y radio √k son dobles: es la circunferencia de inversión o de autoinversión. Los puntos interiores a ella se transforman en exteriores y viceversa. Si k es negativa, A y A' quedan a ambos lados de O y no hay puntos dobles reales; equivale a una inversión positiva seguida de una simetría central. El centro O no tiene homólogo en el plano: se corresponde con el punto del infinito. La inversión no aparece expresamente en el currículo de Bachillerato; es contenido del temario y se justifica por su utilidad en tangencias.",
+  "claves": [
+   "Definición OA·OA' = k",
+   "Inversión positiva: circunferencia de puntos dobles de radio √k",
+   "Inversión negativa: sin puntos dobles; simetría central",
+   "El centro O sin homólogo"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C050",
+  "pregunta": "Explica cómo se construye el inverso de un punto exterior y de un punto interior a la circunferencia de inversión.",
+  "respuesta": "Sea la circunferencia de inversión de centro O y radio r, con k = r². Si P es exterior, se trazan las tangentes desde P a la circunferencia, usando el arco capaz de 90° sobre OP; se unen los dos puntos de tangencia T₁ y T₂; la cuerda T₁T₂ corta a OP en P', que es el inverso. Se justifica por el teorema del cateto en el triángulo OTP, rectángulo en T: OT² = OP·OP'. Si P es interior, el proceso se invierte: se traza por P la perpendicular a OP, que corta a la circunferencia en T; se traza la tangente en T; su intersección con la recta OP es P'. También existe un método general: si se conoce un par de puntos inversos A y A', para cualquier otro punto B basta trazar la circunferencia que pasa por A, A' y B, que corta a OB en B', porque los cuatro puntos son concíclicos.",
+  "claves": [
+   "Punto exterior: tangentes y cuerda de contacto",
+   "Justificación por el teorema del cateto",
+   "Punto interior: perpendicular y tangente",
+   "Método general con puntos concíclicos"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C051",
+  "pregunta": "Explica las propiedades fundamentales de la inversión respecto a rectas y circunferencias.",
+  "respuesta": "Una recta que pasa por el centro de inversión O se transforma en sí misma, aunque no punto a punto. Una recta que no pasa por O se transforma en una circunferencia que pasa por O, cuyo centro está en la perpendicular trazada desde O a la recta; y recíprocamente, una circunferencia que pasa por O se transforma en una recta que no pasa por O, perpendicular al diámetro que pasa por O. Una circunferencia que no pasa por O se transforma en otra circunferencia que tampoco pasa por O, homotética de la original con centro de homotecia en O. Las circunferencias ortogonales a la de inversión son dobles. Además, la inversión es conforme: conserva los ángulos en valor absoluto y, por tanto, las tangencias. Si dos curvas son tangentes, sus inversas también lo son, lo que hace de la inversión una herramienta muy potente para resolver problemas de tangencias.",
+  "claves": [
+   "Recta por O doble; recta que no pasa por O ↔ circunferencia por O",
+   "Circunferencia que no pasa por O: otra circunferencia homotética",
+   "Circunferencias ortogonales dobles",
+   "Conserva ángulos y tangencias"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C052",
+  "pregunta": "Comenta cuatro aplicaciones de la inversión en geometría, mecánica y arte.",
+  "respuesta": "Primera, las tangencias de Apolonio: invirtiendo desde el punto de tangencia de dos circunferencias o desde uno de los puntos dados, las circunferencias que pasan por ese centro se convierten en rectas y el problema se simplifica. Segunda, la cadena de Steiner, anillo de circunferencias tangentes entre dos circunferencias no concéntricas, que por inversión se reduce al caso concéntrico, mucho más sencillo. Tercera, en mecánica, el inversor de Peaucellier-Lipkin (1864 y 1871) transforma un movimiento circular en uno rectilíneo exacto, porque la inversa de una circunferencia que pasa por el centro es una recta. Cuarta, en la geometría hiperbólica del disco de Poincaré, las rectas son arcos ortogonales al borde y las simetrías son inversiones; M. C. Escher, a partir de una figura de Coxeter, creó la serie Límite circular entre 1958 y 1960.",
+  "claves": [
+   "Problemas de Apolonio",
+   "Cadena de Steiner",
+   "Inversor de Peaucellier-Lipkin",
+   "Disco de Poincaré y Escher (Límite circular)"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C053",
+  "pregunta": "Explica los conceptos de módulo, red modular, friso y mosaico, y su aplicación en el diseño.",
+  "respuesta": "El módulo es una forma básica que se repite. La red modular es la estructura sobre la que se organiza ese módulo; las básicas son la triangular, la cuadrada y la hexagonal, con sus derivadas. El módulo se distribuye en la red mediante traslaciones, giros y simetrías. Un friso es una repetición en una sola dirección, y según las simetrías que combina existen siete tipos. Un mosaico o teselación periódica cubre el plano en dos direcciones; hay diecisiete grupos cristalográficos planos, clasificados por Evgraf Fedorov en 1891 y redescubiertos por George Pólya en 1924. Se suele decir que la Alhambra contiene los diecisiete, aunque es una afirmación discutida. En diseño, estas estructuras están en el papel pintado, los textiles, la azulejería, el packaging o las identidades visuales que hacen variaciones de un logotipo por giro, simetría u homotecia.",
+  "claves": [
+   "Módulo y red modular (triangular, cuadrada, hexagonal)",
+   "Frisos: siete tipos",
+   "Mosaicos: 17 grupos (Fedorov, Pólya)",
+   "Aplicaciones en diseño"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C054",
+  "pregunta": "Explica paso a paso el problema de Herón y su justificación.",
+  "respuesta": "El problema de Herón plantea, dados dos puntos A y B situados al mismo lado de una recta r, hallar el punto P de r para el que la suma AP + PB es mínima. Puede contarse como el camino de quien va desde A hasta un río r y luego a su casa B, o como la trayectoria de un rayo de luz que se refleja en un espejo. La solución usa una simetría axial. Primero se halla A', simétrico de A respecto a r. Segundo, se une A' con B; el punto de corte de esa recta con r es P. La justificación es que AP = A'P por la simetría, de modo que AP + PB = A'P + PB, y el camino A'PB es una línea recta, el más corto posible entre A' y B. Además, los ángulos que forman AP y PB con la recta resultan iguales: ángulo de incidencia igual al de reflexión.",
+  "claves": [
+   "Planteamiento del camino mínimo",
+   "Simétrico de A respecto a r",
+   "Unir A' con B y cortar r",
+   "Justificación por línea recta e igualdad de ángulos"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C055",
+  "pregunta": "Explica cómo construir, mediante un giro, un triángulo equilátero con un vértice dado y los otros dos sobre dos rectas.",
+  "respuesta": "Se busca un triángulo equilátero ABC con el vértice A dado, B sobre una recta r y C sobre una recta s. La idea es que C es el resultado de girar B 60° alrededor de A, porque en un triángulo equilátero AB = AC y el ángulo BAC es de 60°. Primero se gira la recta r 60° alrededor de A, obteniendo r'; para ello se giran dos puntos de r o el pie de la perpendicular desde A. Segundo, como B está en r, su girado C está en r'; y como C también está en s, C es el punto de corte de r' con s. Tercero, se deshace el giro: B es el punto de r cuyo girado es C, o simplemente el punto de r a distancia AC de A. Hay dos soluciones, según que el giro sea en sentido positivo o negativo. Es un ejemplo de transformación usada como método de resolución.",
+  "claves": [
+   "C como girado de B 60° alrededor de A",
+   "Girar la recta r (dos puntos o pie de la perpendicular)",
+   "C = r' ∩ s y obtención de B",
+   "Dos soluciones según el sentido"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C056",
+  "pregunta": "Explica cómo inscribir un cuadrado en un triángulo mediante una homotecia y qué enseña este método.",
+  "respuesta": "Se quiere un cuadrado con un lado sobre la base de un triángulo y los otros dos vértices sobre los otros dos lados. Primero se dibuja un cuadrado auxiliar cualquiera con un lado sobre la base y un vértice en uno de los otros lados; su cuarto vértice quedará, en general, fuera del triángulo o dentro. Segundo, se toma como centro de homotecia el vértice común a la base y al lado donde está apoyado el cuadrado, que es el vértice opuesto al tercer lado, y se une con el cuarto vértice del cuadrado auxiliar, prolongando hasta el tercer lado: ese punto de corte es un vértice del cuadrado buscado. Tercero, se completa el cuadrado por paralelas a los lados del auxiliar. El método enseña una idea muy potente en el aula: resolver primero un problema parecido sin una de las condiciones y luego ampliarlo o reducirlo.",
+  "claves": [
+   "Cuadrado auxiliar con tres condiciones",
+   "Centro de homotecia en el vértice adecuado",
+   "Prolongar hasta el tercer lado",
+   "Estrategia: resolver un problema parecido y escalar"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C057",
+  "pregunta": "Comenta el uso de las transformaciones geométricas en el arte.",
+  "respuesta": "Los mosaicos nazaríes de la Alhambra, del siglo XIV, y la azulejería andalusí y mudéjar organizan sus motivos con traslaciones, giros y simetrías. M. C. Escher sistematizó esas operaciones en sus cuadernos de división regular del plano y en obras como Day and Night (1938), Metamorphosis II (1939-1940) o Reptiles (1943); Doris Schattschneider los estudió en Visions of Symmetry (1990). En el arte óptico, Victor Vasarely aplicó deformaciones de redes en sus series Vega, desde finales de los años sesenta. En el arte geométrico español, Eusebio Sempere trabajó con repeticiones y progresiones de líneas. Incluso la pintura renacentista ofrece homotecias: en la perspectiva central, objetos iguales situados a distintas distancias son homotéticos respecto al punto principal, como se aprecia en La flagelación de Piero della Francesca.",
+  "claves": [
+   "Alhambra y azulejería mudéjar",
+   "Escher y sus obras; Schattschneider",
+   "Vasarely y Sempere",
+   "Homotecia en la perspectiva (Piero della Francesca)"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C058",
+  "pregunta": "Propón una situación de aprendizaje de 3.º de ESO sobre transformaciones y su ampliación en Bachillerato.",
+  "respuesta": "Propongo Teselas a lo Escher para el instituto. Primero, observación de mosaicos de la Alhambra, de suelos hidráulicos del entorno y de obras de Escher, identificando traslaciones, giros y simetrías. Segundo, construcción de una red cuadrada o hexagonal y modificación de un lado por traslación o giro con la técnica del mordisco y pegado. Tercero, transformación del módulo en una figura, por ejemplo un animal u objeto de Castilla y León. Cuarto, teselado en A3 o con software vectorial, color y exposición. Esto responde al saber de 3.º de ESO sobre simetrías, traslaciones, giros, módulos y redes modulares. En Dibujo Técnico I se amplía con el producto de simetrías, el centro de un giro y variantes de un logotipo por homotecia; en Dibujo Técnico II, con GeoGebra para explorar la inversión. Se evalúa con rúbrica de corrección geométrica, creatividad y acabado; plantillas de red y trabajo cooperativo atienden la diversidad.",
+  "claves": [
+   "Observación de Alhambra, suelos hidráulicos y Escher",
+   "Técnica del mordisco y pegado sobre una red",
+   "Saberes de 3.º ESO y ampliación en Dibujo Técnico I y II",
+   "Evaluación con rúbrica y diversidad"
+  ],
+  "seccion": "3. Tema 35. Transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión",
+  "temas": {
+   "sec-dibujo": 35
+  }
+ },
+ {
+  "id": "DGEOPL-C059",
+  "pregunta": "Explica qué estudia la geometría proyectiva y por qué es fundamental para el dibujo técnico.",
+  "respuesta": "La geometría proyectiva estudia las propiedades de las figuras que se conservan al proyectarlas desde un punto y cortarlas por un plano, es decir, al hacer lo que hacen el ojo, la cámara fotográfica o el pintor que traza una perspectiva. En ella las distancias y los ángulos dejan de ser invariantes, pero se conservan la alineación, la incidencia y la razón doble, que es su invariante fundamental. Es la base teórica de todos los sistemas de representación: el diédrico, el axonométrico, la perspectiva caballera y la cónica son proyecciones con distintos centros y planos. En el currículo de Castilla y León aparece en Dibujo Técnico I, bloque B, con los fundamentos y tipos de proyección, y en Dibujo Técnico II, donde la homología y la afinidad se aplican a la resolución de problemas en los sistemas de representación, según el criterio 2.2.",
+  "claves": [
+   "Propiedades invariantes al proyectar y cortar",
+   "Se pierden distancias y ángulos; se conservan alineación, incidencia y razón doble",
+   "Fundamento de los sistemas de representación",
+   "Currículo: Dibujo Técnico I y II (criterio 2.2)"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C060",
+  "pregunta": "Resume el desarrollo histórico de la geometría proyectiva.",
+  "respuesta": "Sus raíces están en la Antigüedad: Euclides en su Óptica, Apolonio de Perga en las Cónicas y Papo de Alejandría, que enunció resultados proyectivos como el teorema del hexágono. En el Renacimiento la perspectiva de los pintores le dio impulso: Brunelleschi con su experimento del Baptisterio, Alberti con De pictura (1435), Piero della Francesca con De prospectiva pingendi y Durero en 1525. En el siglo XVII, Girard Desargues introdujo en 1639 los puntos del infinito y la involución, y Blaise Pascal enunció en 1640 el teorema del hexágono inscrito en una cónica. Gaspard Monge publicó su Géométrie descriptive en 1799, y su discípulo Poncelet escribió en 1822 el Traité des propriétés projectives des figures, acta de nacimiento de la proyectiva moderna. Siguieron Steiner, Chasles y Von Staudt (1847), y Klein (1872) la situó como geometría general de la que derivan la afín y la métrica.",
+  "claves": [
+   "Antecedentes antiguos (Euclides, Apolonio, Papo)",
+   "Perspectiva renacentista (Brunelleschi, Alberti, Piero)",
+   "Desargues (1639) y Pascal (1640)",
+   "Monge, Poncelet (1822), Von Staudt y Klein"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C061",
+  "pregunta": "Explica qué son los elementos impropios y el principio de continuidad.",
+  "respuesta": "La geometría proyectiva completa el plano euclídeo añadiendo un punto del infinito o punto impropio para cada dirección. Dos rectas paralelas tienen la misma dirección y, por tanto, se cortan en su punto impropio común. El conjunto de los puntos impropios de un plano forma la recta impropia, y en el espacio los elementos impropios forman el plano impropio. Con esta ampliación, dos rectas de un plano siempre se cortan, sin excepciones, y desaparecen los casos particulares que en la geometría euclídea obligan a distinguir entre rectas secantes y paralelas. Esta idea es el principio de continuidad de Poncelet. Tiene consecuencias muy prácticas en el dibujo: el punto de fuga de un haz de paralelas en perspectiva cónica es la imagen de su punto impropio, y la proyección cilíndrica no es más que una proyección desde un centro impropio.",
+  "claves": [
+   "Un punto impropio para cada dirección",
+   "Recta impropia del plano",
+   "Dos rectas siempre se cortan; principio de continuidad (Poncelet)",
+   "Aplicaciones: punto de fuga y proyección cilíndrica"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C062",
+  "pregunta": "Explica las operaciones de proyectar y cortar, los tipos de proyección y las formas fundamentales.",
+  "respuesta": "Proyectar una figura desde un punto, llamado centro de proyección, es unirla con él mediante rectas o planos. Cortar o seccionar es intersecar esas rectas o planos con otro plano o recta. Si el centro es propio, la proyección es cónica o central; si es impropio, es cilíndrica o paralela, que puede ser ortogonal u oblicua. Las formas fundamentales son los conjuntos de elementos sobre los que actúan estas operaciones. Las de primera categoría son la serie rectilínea, formada por los puntos de una recta; el haz de rectas, rectas de un plano que pasan por un punto; y el haz de planos, planos que pasan por una recta. Las de segunda categoría son la forma plana, con los puntos y rectas de un plano, y la radiación, con las rectas y planos que pasan por un punto. La de tercera categoría es el espacio.",
+  "claves": [
+   "Proyectar: unir con el centro; cortar: intersecar",
+   "Cónica (centro propio) y cilíndrica (impropio)",
+   "Formas de primera categoría",
+   "Formas de segunda y tercera categoría"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C063",
+  "pregunta": "Define la razón doble y la cuaterna armónica, e indica cómo se construye el conjugado armónico.",
+  "respuesta": "La razón doble de cuatro puntos alineados A, B, C y D es el cociente de dos razones simples: (ABCD) = (CA/CB) : (DA/DB). Su importancia es que es el invariante proyectivo fundamental: se conserva en toda proyección y sección, mientras que las distancias y las razones simples cambian. Fue estudiada a fondo por Michel Chasles. Cuando la razón doble vale −1 se dice que los cuatro puntos forman una cuaterna armónica, y D es el conjugado armónico de C respecto a A y B. El conjugado armónico se construye solo con regla mediante el cuadrivértice completo: se elige un punto P exterior y se trazan PA y PB; una recta por C corta a PA en Q y a PB en R; AR y BQ se cortan en S, y la recta PS corta a AB en D. La cuaterna armónica aparece en la homología involutiva, de razón −1.",
+  "claves": [
+   "Definición (ABCD) = (CA/CB):(DA/DB)",
+   "Invariante proyectivo fundamental",
+   "Cuaterna armónica: razón doble −1",
+   "Construcción con cuadrivértice completo (solo regla)"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C064",
+  "pregunta": "Enuncia el teorema de Desargues y explica su relación con la homología y el principio de dualidad.",
+  "respuesta": "El teorema de Desargues afirma que si dos triángulos están en perspectiva desde un punto, es decir, si las rectas que unen sus vértices homólogos concurren en un punto, entonces sus lados homólogos se cortan en tres puntos alineados, y recíprocamente. Ese punto de concurrencia es el futuro centro de la homología y la recta en que se cortan los lados es el eje: el teorema es la base de la homología plana, pues garantiza que dos rectas homólogas se cortan siempre en el eje. El principio de dualidad establece que en el plano toda proposición proyectiva sigue siendo cierta si se intercambian punto y recta, y estar en por pasar por. El teorema de Desargues es autodual. Otro ejemplo de dualidad es la pareja formada por el teorema de Pascal, del hexágono inscrito en una cónica (1640), y el de Brianchon, del hexágono circunscrito (1806).",
+  "claves": [
+   "Enunciado: perspectiva desde un punto ⇒ lados alineados",
+   "Centro y eje como base de la homología",
+   "Principio de dualidad punto-recta",
+   "Pascal y Brianchon como par dual"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C065",
+  "pregunta": "Explica los conceptos de proyectividad, homografía, perspectividad y homología.",
+  "respuesta": "Una proyectividad entre dos formas es una correspondencia biunívoca que conserva la razón doble. Si las dos formas están superpuestas, en el mismo plano, se llama homografía. La perspectividad es la proyectividad más simple: la que se obtiene con una sola operación de proyección y sección. Una proyectividad entre series queda determinada por tres pares de elementos homólogos, y una homografía plana por cuatro pares de puntos, sin tres alineados. Las homologías son las homografías planas que tienen un punto doble, el centro, y una recta de puntos dobles, el eje. Se obtienen, por ejemplo, al proyectar desde un punto una figura plana sobre otro plano y abatir uno sobre otro alrededor de su recta de intersección, que se convierte en el eje. Así, la homología es un caso particular de homografía, y la afinidad, la homotecia y la traslación son casos particulares de homología.",
+  "claves": [
+   "Proyectividad: conserva la razón doble",
+   "Homografía: formas superpuestas; perspectividad: una proyección y sección",
+   "Tres pares (series) y cuatro pares (homografía plana)",
+   "Homología: centro doble y eje de puntos dobles"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C066",
+  "pregunta": "Define la homología plana y explica sus propiedades.",
+  "respuesta": "La homología plana es una transformación del plano en sí mismo definida por un centro O, que es punto doble; un eje e, que es una recta de puntos dobles; y un par de puntos homólogos A y A' alineados con O, o bien el centro, el eje y una recta límite. Sus propiedades son cuatro. Primera, dos puntos homólogos están alineados con el centro. Segunda, dos rectas homólogas se cortan en el eje. Tercera, las rectas que pasan por el centro son dobles. Cuarta, la razón de homología, que es la razón doble formada por el centro, el punto de corte con el eje y un par de puntos homólogos, es constante. Hay distintos tipos según la razón y la posición del centro y el eje; por ejemplo, la homología involutiva, de razón −1, que aplicada dos veces da la identidad. La homología es una transformación anamórfica: no conserva ni las distancias ni el paralelismo.",
+  "claves": [
+   "Elementos: centro, eje y par de homólogos o recta límite",
+   "Puntos homólogos alineados con el centro",
+   "Rectas homólogas se cortan en el eje; rectas por el centro dobles",
+   "Razón constante; homología involutiva"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C067",
+  "pregunta": "Define las rectas límite de una homología, enuncia sus propiedades y explica cómo se construyen.",
+  "respuesta": "Las rectas límite son las homólogas de la recta impropia de cada figura. RL' es la recta de la segunda figura homóloga de la recta del infinito de la primera; RL es la recta de la primera figura cuya homóloga es la recta del infinito de la segunda. Ambas son paralelas al eje, y cumplen una propiedad clave: la distancia del centro a una recta límite es igual a la distancia del eje a la otra. Para construirlas, dados O, e, A y A': se traza por A una recta cualquiera r, que corta al eje en E; su homóloga es r' = EA'. Por O se traza una paralela a r, que corta a r' en L', homólogo del punto impropio de r. La paralela al eje por L' es RL'. RL se obtiene por la propiedad de las distancias, o análogamente trazando por O la paralela a r' hasta cortar a r.",
+  "claves": [
+   "Definición: homólogas de la recta impropia",
+   "Paralelas al eje",
+   "Distancia centro-RL = distancia eje-RL'",
+   "Construcción con recta auxiliar y paralela por O"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C068",
+  "pregunta": "Explica paso a paso cómo se halla el homólogo de un punto en una homología.",
+  "respuesta": "Se conocen el centro O, el eje e y un par de puntos homólogos A y A', y se quiere el homólogo de un punto P. Primero se une A con P y se prolonga la recta hasta cortar al eje en un punto M, que es doble por estar en el eje. Segundo, se une M con A': esa recta es la homóloga de AP, porque dos rectas homólogas se cortan en el eje. Tercero, se une O con P, ya que dos puntos homólogos están alineados con el centro. El corte de OP con MA' es P'. Hay dos casos especiales. Si AP fuera paralela al eje, su homóloga sería la paralela al eje por A'. Si P estuviera alineado con O y A, la recta AP pasaría por el centro y no serviría; entonces se usa otro punto auxiliar ya transformado. El procedimiento aplica directamente las dos propiedades básicas de la homología.",
+  "claves": [
+   "Recta AP hasta el eje (punto doble M)",
+   "MA' es la homóloga de AP",
+   "Corte con OP da P'",
+   "Casos especiales: paralela al eje y punto alineado con O y A"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C069",
+  "pregunta": "Explica por qué la figura homóloga de una circunferencia es una cónica y qué cónica se obtiene en cada caso.",
+  "respuesta": "En una homología, la recta límite RL de la primera figura se transforma en la recta impropia de la segunda. Por tanto, lo que le ocurre a la circunferencia con RL determina cuántos puntos impropios tendrá la figura transformada. Si la circunferencia no corta a RL, ninguno de sus puntos va al infinito y la figura homóloga es una curva cerrada: una elipse. Si es tangente a RL, un solo punto va al infinito y se obtiene una parábola, con una dirección asintótica. Si es secante, dos puntos van al infinito y se obtiene una hipérbola, con dos ramas y dos asíntotas. Es la explicación proyectiva de que las cónicas sean perspectivas de la circunferencia, y conecta con el tema de curvas cónicas. En el aula, con GeoGebra, se puede arrastrar la circunferencia y ver aparecer cada cónica según su posición respecto a la recta límite.",
+  "claves": [
+   "RL se transforma en la recta impropia",
+   "No corta: elipse",
+   "Tangente: parábola; secante: hipérbola",
+   "Cónicas como perspectivas de la circunferencia; GeoGebra"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C070",
+  "pregunta": "Define la afinidad y explica su razón, propiedades y tipos.",
+  "respuesta": "La afinidad es una homología con centro impropio: los puntos homólogos se unen por rectas paralelas a una dirección dada. Sus elementos son el eje e, la dirección de afinidad d y un par de puntos afines A y A', o bien la razón. La razón de afinidad es k = A'A₀/AA₀, siendo A₀ el punto en que la recta AA' corta al eje, y es constante. Sus propiedades son: los puntos afines están alineados según la dirección de afinidad; las rectas afines se cortan en el eje; conserva el paralelismo, por lo que no tiene rectas límite propias; conserva la razón simple de tres puntos alineados, de modo que el punto medio se transforma en el punto medio; y multiplica las áreas por |k|. Puede ser ortogonal, si la dirección es perpendicular al eje, u oblicua. La simetría axial es una afinidad ortogonal de razón −1.",
+  "claves": [
+   "Homología de centro impropio",
+   "Razón k = A'A₀/AA₀",
+   "Conserva paralelismo y razón simple; áreas por |k|",
+   "Ortogonal u oblicua; simetría axial"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C071",
+  "pregunta": "Explica cómo se obtiene el afín de un punto y cómo se traza la elipse como figura afín de la circunferencia.",
+  "respuesta": "Dados el eje e y un par de puntos afines A y A', para hallar el afín de P se une A con P hasta cortar el eje en M, se une M con A' y, por P, se traza la paralela a la dirección AA', que corta a MA' en P'. Para trazar una elipse de semiejes a y b por afinidad, se dibuja la circunferencia de diámetro igual al eje mayor 2a y se toma su diámetro horizontal como eje de una afinidad ortogonal de razón k = b/a. El extremo del diámetro vertical se transforma en el extremo del eje menor, lo que da el par afín conocido. Para cada punto P de la circunferencia se baja la perpendicular al eje y se reduce su distancia al eje en la razón k. Se unen los puntos a mano alzada o con plantilla. Los diámetros perpendiculares de la circunferencia se transforman en diámetros conjugados de la elipse, y las tangentes en tangentes.",
+  "claves": [
+   "Construcción del afín con recta auxiliar y paralela a la dirección",
+   "Circunferencia de diámetro 2a y afinidad ortogonal k = b/a",
+   "Par afín: extremo del diámetro vertical y del eje menor",
+   "Diámetros conjugados y tangentes"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C072",
+  "pregunta": "Explica la relación entre homología, afinidad, homotecia y traslación según la posición del centro y el eje.",
+  "respuesta": "Si en una homología se considera que el centro y el eje pueden ser propios o impropios, aparecen cuatro casos. Con centro y eje propios se tiene la homología general. Con centro impropio y eje propio, la afinidad homológica, en la que los puntos homólogos se unen por paralelas. Con centro propio y eje impropio, la homotecia: las rectas homólogas se cortan en el infinito, es decir, son paralelas, y los puntos homólogos siguen alineados con el centro. Con centro y eje impropios, la traslación. Esta clasificación ilustra la jerarquía de Felix Klein: la homología, transformación proyectiva, contiene como casos particulares la afinidad, propia de la geometría afín, y la homotecia y la traslación, propias de las geometrías de semejanza y métrica. Así se ve la unidad entre los temas de transformaciones y de proyectiva, algo que conviene destacar en el examen.",
+  "claves": [
+   "Centro y eje propios: homología",
+   "Centro impropio: afinidad",
+   "Eje impropio: homotecia; ambos impropios: traslación",
+   "Jerarquía de Klein"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C073",
+  "pregunta": "Explica cómo se hallan el eje y la razón de una afinidad dados la dirección y dos pares de puntos afines, y una aplicación en diseño.",
+  "respuesta": "Si se conocen la dirección de afinidad y dos pares de puntos afines, A-A' y B-B', se usa la propiedad de que dos rectas afines se cortan en el eje. Las rectas AB y A'B' se cortan en un punto que pertenece al eje. Si se dispone de otro par, por ejemplo C-C', las rectas AC y A'C' dan otra intersección, y el eje es la recta que une ambos puntos; si AB y A'B' fueran paralelas, el eje sería paralelo a ellas. La razón se mide con el punto A₀ en que la recta AA' corta al eje: k = A₀A'/A₀A. Una aplicación directa es transformar un cuadrado en un rombo o un rectángulo en un paralelogramo, conocidos el eje y un par de vértices, aplicando la construcción del punto afín a cada vértice. En diseño gráfico sirve para deformar módulos o crear tipografías oblicuas de forma geométricamente controlada.",
+  "claves": [
+   "Rectas afines se cortan en el eje",
+   "Dos intersecciones determinan el eje",
+   "Razón con el punto A₀",
+   "Aplicación: cuadrado en rombo, tipografías oblicuas"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C074",
+  "pregunta": "Explica el método de Rytz para hallar los ejes de una elipse dados dos diámetros conjugados.",
+  "respuesta": "En perspectiva caballera o isométrica, una circunferencia se ve como una elipse de la que solo se conocen dos diámetros conjugados. El método de Rytz obtiene sus ejes. Primero se gira 90° uno de los semidiámetros alrededor del centro de la elipse. Segundo, se une el extremo del semidiámetro girado con el extremo del otro semidiámetro. Tercero, con centro en el punto medio de ese segmento se traza la circunferencia que pasa por el centro de la elipse; esa circunferencia corta a la recta anterior en dos puntos. Cuarto, las rectas que unen el centro de la elipse con esos dos cortes dan las direcciones de los ejes. Quinto, las distancias de esos cortes al extremo del semidiámetro no girado dan los semiejes, pero cruzados: el semieje en la dirección de un corte mide la distancia al otro corte. Conviene comprobarlo dibujándolo, porque el cruce es un error frecuente.",
+  "claves": [
+   "Contexto: diámetros conjugados en perspectiva",
+   "Giro de 90° de un semidiámetro y unión de extremos",
+   "Circunferencia por el centro con centro en el punto medio",
+   "Direcciones de los ejes y semiejes cruzados"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C075",
+  "pregunta": "Explica cómo se usa la homología para transformar un cuadrilátero en un cuadrado y su aplicación a la restitución perspectiva.",
+  "respuesta": "En una fotografía, una fachada rectangular aparece como un cuadrilátero cualquiera, porque sus lados paralelos convergen en puntos de fuga. Para recuperar su forma real se busca una homología que transforme ese cuadrilátero en un cuadrado o un rectángulo. Como en el cuadrado los lados opuestos son paralelos, sus puntos de concurso deben ir al infinito: por eso se toma como recta límite la recta que une los puntos de concurso de los pares de lados opuestos del cuadrilátero. El centro se elige de modo que vea esos dos puntos bajo 90°, usando el arco capaz, porque los lados del cuadrado son perpendiculares. Elegido el eje paralelo a RL, la figura homóloga del cuadrilátero tiene lados paralelos y perpendiculares. Es la base de la restitución perspectiva, que hoy realizan los programas de fotogrametría y la corrección de perspectiva de los editores de imagen.",
+  "claves": [
+   "Problema: fachada deformada en la fotografía",
+   "RL por los puntos de concurso de lados opuestos",
+   "Centro con arco capaz de 90°",
+   "Restitución perspectiva y fotogrametría"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C076",
+  "pregunta": "Explica las aplicaciones de la homología y la afinidad en los sistemas de representación y la trampa típica del prisma.",
+  "respuesta": "En el sistema diédrico, la proyección de una figura plana y su abatimiento sobre un plano de proyección son figuras afines: el eje es la charnela o traza del plano y la dirección es perpendicular a ella. En las secciones planas de prismas y cilindros, la sección y la base son afines: el eje es la intersección del plano de la base con el de la sección y la dirección es la de las aristas. En las secciones de pirámides y conos, la sección y la base son homológicas: el centro es el vértice y el eje la intersección de ambos planos; conocido un vértice de la sección, los demás se obtienen sin intersecar arista por arista. En perspectiva cónica, la figura del geometral y su perspectiva son homológicas, con eje en la línea de tierra. La trampa típica es aplicar homología a un prisma: sus aristas son paralelas, el centro es impropio y la relación es de afinidad.",
+  "claves": [
+   "Abatimiento diédrico: afinidad con eje en la charnela",
+   "Prismas y cilindros: afinidad",
+   "Pirámides y conos: homología con centro en el vértice",
+   "Perspectiva cónica; trampa del prisma"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C077",
+  "pregunta": "Comenta tres ejemplos artísticos relacionados con la geometría proyectiva.",
+  "respuesta": "El primero es la anamorfosis de Los embajadores de Hans Holbein el Joven (1533, National Gallery de Londres): en la parte inferior aparece una mancha alargada que, mirada desde un punto de vista oblicuo, se revela como una calavera. Es una transformación proyectiva de una imagen. El segundo es la quadratura barroca: Andrea Pozzo pintó la bóveda de San Ignacio en Roma (1685-1694), donde una arquitectura fingida parece prolongar el edificio vista desde un punto marcado en el suelo, y expuso su método en el tratado Perspectiva pictorum et architectorum (1693). El tercero es el arte contemporáneo: las anamorfosis urbanas de Felice Varini, formas fragmentadas sobre fachadas que solo se recomponen desde un punto concreto, y el arte callejero en 3D sobre pavimentos de Julian Beever. Todos aplican el mismo principio: una figura y su proyección son homológicas respecto al punto de vista.",
+  "claves": [
+   "Holbein, Los embajadores (1533): anamorfosis",
+   "Andrea Pozzo: quadratura y tratado (1693)",
+   "Varini y Beever: anamorfosis contemporáneas",
+   "Principio común: homología respecto al punto de vista"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C078",
+  "pregunta": "Propón una situación de aprendizaje de Dibujo Técnico II para introducir la homología y la afinidad.",
+  "respuesta": "Propongo La sombra que miente. Primero, con una linterna, que actúa como centro propio, y con el sol, centro impropio, se proyecta la sombra de un triángulo de alambre sobre el suelo; el alumnado observa que los lados del triángulo y los de su sombra se cortan en la recta del suelo situada bajo el triángulo, que es el eje. Así descubre la homología y la afinidad antes de definirlas. Segundo, se formalizan los conceptos: centro, eje, pares homólogos y rectas límite, con láminas de construcción. Tercero, con GeoGebra se arrastra una circunferencia para que corte, toque o no toque la recta límite y se ve aparecer la hipérbola, la parábola o la elipse. Cuarto, se resuelve por homología la sección de una pirámide en diédrico, conforme al criterio 2.2, y se diseña una anamorfosis para un pasillo del centro con Matemáticas y EPVA. Se evalúa la precisión, la justificación y la creatividad.",
+  "claves": [
+   "Experiencia de sombras con linterna y sol",
+   "Formalización de centro, eje y rectas límite",
+   "GeoGebra: cónicas según la recta límite",
+   "Aplicación al diédrico (criterio 2.2) y anamorfosis interdisciplinar"
+  ],
+  "seccion": "4. Tema 37. Geometría proyectiva. Homografía: homología, afinidad",
+  "temas": {
+   "sec-dibujo": 37
+  }
+ },
+ {
+  "id": "DGEOPL-C079",
+  "pregunta": "Define tangencia y enlace e indica qué elementos hay que localizar al resolver una tangencia.",
+  "respuesta": "Dos líneas son tangentes cuando tienen un punto común y en él la misma dirección, de modo que se pasa de una a otra sin esquina. Un enlace es una sucesión de arcos y rectas tangentes entre sí que forma una línea continua y suave. Están en casi todo lo que diseñamos: el perfil de una llave inglesa, el contorno de un logotipo, la letra S, el trazado de una autovía o un arco de herradura. Resolver una tangencia exige localizar dos cosas: el centro de la circunferencia y los puntos de tangencia. El currículo de Castilla y León lo pide expresamente: el criterio 2.3 de Dibujo Técnico I (Decreto 40/2022) exige resolver tangencias indicando gráficamente la construcción auxiliar utilizada, los puntos de enlace y la relación entre sus elementos. Por eso en el examen práctico deben quedar marcados centros y puntos de tangencia, con las construcciones auxiliares en línea fina.",
+  "claves": [
+   "Definición de tangencia: punto común y misma dirección",
+   "Definición de enlace y ejemplos",
+   "Localizar centro y puntos de tangencia",
+   "Criterio 2.3 de Dibujo Técnico I"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C080",
+  "pregunta": "Enuncia las propiedades fundamentales de la tangencia entre rectas y circunferencias.",
+  "respuesta": "Todas se deducen de la simetría de la circunferencia. Primera, la recta tangente a una circunferencia es perpendicular al radio en el punto de tangencia; por eso la tangente en un punto T se traza como perpendicular a OT. Segunda, si dos circunferencias son tangentes, el punto de tangencia está alineado con los dos centros. Tercera, en dos circunferencias tangentes exteriores la distancia entre centros es la suma de los radios, r₁ + r₂, y en las tangentes interiores es la diferencia, |r₁ − r₂|. Cuarta, desde un punto exterior se pueden trazar dos tangentes a una circunferencia; los dos segmentos de tangente tienen la misma longitud y son simétricos respecto a la recta que une el punto con el centro. Estas propiedades permiten definir los lugares geométricos de los centros, con los que se resuelven casi todos los problemas.",
+  "claves": [
+   "Tangente perpendicular al radio",
+   "Punto de tangencia alineado con los centros",
+   "Distancias r₁ + r₂ y |r₁ − r₂|",
+   "Dos tangentes iguales desde un punto exterior"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C081",
+  "pregunta": "Explica los principales lugares geométricos de los centros de circunferencias tangentes.",
+  "respuesta": "Si la circunferencia debe pasar por dos puntos A y B, su centro está en la mediatriz de AB. Si debe ser tangente a una recta r en un punto T, en la perpendicular a r por T. Si debe ser tangente a una recta con radio dado ρ, en las paralelas a r a distancia ρ. Si debe ser tangente a dos rectas que se cortan, en las bisectrices de los ángulos que forman; si son paralelas, en la paralela media. Si debe ser tangente a una circunferencia de centro O en un punto T, en la recta OT. Y si debe ser tangente a una circunferencia de radio R con radio dado ρ, en las circunferencias concéntricas de radios R + ρ, para la tangencia exterior, y |R − ρ|, para la interior. La estrategia general es traducir cada condición del enunciado en un lugar geométrico y cruzar dos de ellos para obtener el centro.",
+  "claves": [
+   "Mediatriz, perpendicular en T y paralelas a distancia ρ",
+   "Bisectrices y paralela media",
+   "Recta OT y concéntricas R ± ρ",
+   "Estrategia: cruzar dos lugares geométricos"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C082",
+  "pregunta": "Explica paso a paso el trazado de las tangentes a una circunferencia desde un punto exterior.",
+  "respuesta": "Se tiene una circunferencia de centro O y un punto exterior P. Primero se une P con O y se halla el punto medio M del segmento OP con la mediatriz. Segundo, se traza la circunferencia de centro M y radio MO, que es el arco capaz de 90° sobre OP. Tercero, esa circunferencia corta a la dada en dos puntos, T₁ y T₂, que son los puntos de tangencia. Cuarto, se trazan las rectas PT₁ y PT₂, que son las tangentes. La justificación es que los ángulos OT₁P y OT₂P están inscritos en una semicircunferencia y, por tanto, son rectos; así, cada recta PT es perpendicular al radio OT en el punto T, que es la condición de tangencia. Hay que marcar los puntos de tangencia, porque el criterio 2.3 lo exige y porque son los puntos donde termina la recta y empieza el arco en cualquier enlace.",
+  "claves": [
+   "Punto medio M de OP",
+   "Circunferencia de centro M: arco capaz de 90°",
+   "Puntos de tangencia T₁ y T₂",
+   "Justificación por ángulo recto inscrito; marcar puntos"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C083",
+  "pregunta": "Explica cómo se trazan las tangentes comunes exteriores e interiores a dos circunferencias.",
+  "respuesta": "Sean dos circunferencias de centros O₁ y O₂ y radios r₁ > r₂. Para las tangentes exteriores, con centro O₁ se traza una circunferencia auxiliar de radio r₁ − r₂; desde O₂ se trazan las tangentes a esa auxiliar con el arco capaz de 90°, obteniendo los puntos A y B; se une O₁ con A y se prolonga hasta la circunferencia mayor, punto T₁; por O₂ se traza la paralela a O₁A hasta la menor, punto T₂; T₁T₂ es una tangente exterior y la otra es simétrica. Para las interiores se procede igual con una auxiliar de radio r₁ + r₂, y los puntos de tangencia de la menor se toman en sentido contrario; solo existen si las circunferencias son exteriores. Una alternativa rápida son los centros de homotecia: por el exterior pasan las tangentes exteriores y por el interior las interiores.",
+  "claves": [
+   "Auxiliar de radio r₁ − r₂ para las exteriores",
+   "Tangentes desde O₂ y paralela para hallar T₂",
+   "Auxiliar r₁ + r₂ para las interiores; solo si son exteriores",
+   "Alternativa por centros de homotecia"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C084",
+  "pregunta": "Explica cómo se traza una circunferencia tangente a dos rectas que se cortan con radio dado, y la inscrita y exinscritas de un triángulo.",
+  "respuesta": "Para la circunferencia de radio ρ tangente a dos rectas que se cortan, se trazan paralelas a cada recta a la distancia ρ; su intersección, en el ángulo deseado, es el centro, porque está a distancia ρ de ambas. Los puntos de tangencia se obtienen trazando desde el centro las perpendiculares a cada recta. Es el mismo trazado que el enlace de dos rectas mediante un arco de radio ρ. La circunferencia inscrita en un triángulo, tangente a los tres lados, tiene su centro en el incentro, punto de corte de las bisectrices, y su radio es la distancia del incentro a cualquier lado, medida sobre la perpendicular. Las circunferencias exinscritas son tangentes a un lado y a las prolongaciones de los otros dos; su centro es la intersección de una bisectriz interior con las bisectrices exteriores de los otros dos ángulos. Hay tres exinscritas.",
+  "claves": [
+   "Paralelas a distancia ρ y su intersección",
+   "Puntos de tangencia por perpendiculares",
+   "Inscrita: incentro y radio a un lado",
+   "Exinscritas: una bisectriz interior y dos exteriores"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C085",
+  "pregunta": "Explica cómo se halla la circunferencia tangente a una recta y a una circunferencia en un punto dado de esta.",
+  "respuesta": "Se conocen una recta r y una circunferencia de centro O con un punto T sobre ella, y se busca una circunferencia tangente a la dada en T y tangente también a r. Su centro debe estar en la recta OT, porque el punto de tangencia entre dos circunferencias está alineado con los centros. Por otra parte, la circunferencia buscada es tangente en T a la recta tangente a la dada en ese punto. Por tanto, se traza la tangente en T, perpendicular a OT, que corta a r en un punto. La solución es tangente a dos rectas que se cortan, la tangente en T y la recta r, así que su centro está en una bisectriz del ángulo que forman. El corte de esa bisectriz con OT es el centro buscado. Como hay dos bisectrices, hay dos soluciones. El punto de tangencia con r es el pie de la perpendicular desde el centro.",
+  "claves": [
+   "Centro en la recta OT",
+   "Tangente en T y su corte con r",
+   "Bisectriz del ángulo de ambas rectas",
+   "Dos soluciones; punto de tangencia con r"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C086",
+  "pregunta": "Explica qué son los problemas de Apolonio, su origen y sus casos.",
+  "respuesta": "Apolonio de Perga, que vivió aproximadamente entre el 262 y el 190 a. C., planteó en su tratado Sobre las tangencias el problema general de trazar las circunferencias tangentes a tres elementos dados, cada uno de los cuales puede ser un punto, una recta o una circunferencia. El tratado se perdió y lo conocemos por las referencias de Papo de Alejandría; François Viète publicó una reconstrucción en 1600 con el título Apollonius Gallus. Combinando punto (P), recta (R) y circunferencia (C) se obtienen diez casos: PPP, PPR, PRR, RRR, PPC, PRC, RRC, PCC, RCC y CCC. Los más sencillos son PPP, que es la circunferencia circunscrita a un triángulo, y RRR, que da la inscrita y las exinscritas. El caso más complejo, CCC, puede tener hasta ocho soluciones. En Dibujo Técnico II se resuelven por potencia, según el criterio 2.3.",
+  "claves": [
+   "Planteamiento: circunferencias tangentes a tres elementos",
+   "Tratado perdido, Papo y Viète (1600)",
+   "Diez casos con sus siglas",
+   "Casos sencillos y CCC con ocho soluciones"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C087",
+  "pregunta": "Explica los métodos de resolución de los problemas de Apolonio.",
+  "respuesta": "Hay cuatro métodos principales. El primero es la potencia, con el eje y el centro radical: reduce el problema a hallar los puntos de tangencia mediante una media proporcional o mediante el centro radical, desde el que se trazan tangentes. El segundo es la dilatación o reducción: se aumentan o disminuyen los radios de las circunferencias dadas, y se desplazan las rectas paralelamente, en la misma cantidad, hasta convertir una circunferencia en un punto; por ejemplo, RRC se convierte en PRR reduciendo la circunferencia a su centro y desplazando las rectas el valor de su radio. El tercero es la inversión: se invierte desde un punto adecuado para convertir circunferencias en rectas. El cuarto combina homotecia y simetría: por ejemplo, PRR se convierte en PPR tomando el simétrico del punto respecto a la bisectriz de las rectas. Lo habitual es encadenar métodos hasta llegar a un caso conocido.",
+  "claves": [
+   "Potencia: media proporcional y centro radical",
+   "Dilatación con ejemplo RRC → PRR",
+   "Inversión: circunferencias en rectas",
+   "Simetría PRR → PPR; encadenar métodos"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C088",
+  "pregunta": "Explica paso a paso el caso PPR de Apolonio resuelto por potencia.",
+  "respuesta": "Datos: dos puntos A y B del mismo lado de una recta r, con AB no paralela a r. Primero se prolonga AB hasta cortar a r en un punto P. P tiene la misma potencia respecto a todas las circunferencias que pasan por A y B, porque es un punto de su eje radical común. Segundo, se calcula el segmento de tangente PT = √(PA·PB), trazando una circunferencia auxiliar cualquiera que pase por A y B y la tangente desde P a ella, o bien construyendo la media proporcional entre PA y PB. Tercero, se lleva PT sobre r a ambos lados de P: así se obtienen los puntos de tangencia T₁ y T₂. Cuarto, los centros de las soluciones están en la mediatriz de AB y en las perpendiculares a r por T₁ y T₂. Hay dos soluciones. Si AB fuera paralela a r, el punto de tangencia estaría en la mediatriz de AB y habría una sola solución.",
+  "claves": [
+   "P = AB ∩ r como punto del eje radical",
+   "PT = √(PA·PB) por media proporcional o auxiliar",
+   "Llevar PT a ambos lados: T₁ y T₂",
+   "Centros en mediatriz y perpendiculares; dos soluciones; caso paralelo"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C089",
+  "pregunta": "Explica el caso PPC de Apolonio resuelto mediante el eje radical.",
+  "respuesta": "Datos: dos puntos A y B y una circunferencia de centro O. Las soluciones pasan por A y B, así que forman un haz de circunferencias cuyo eje radical común es la recta AB. Primero se traza una circunferencia auxiliar cualquiera que pase por A y B y corte a la circunferencia dada. Segundo, se traza la cuerda común de la auxiliar y la dada, que es su eje radical. Tercero, la recta AB y esa cuerda común se cortan en el centro radical P, que tiene igual potencia respecto a la dada, a la auxiliar y a todas las soluciones. Cuarto, desde P se trazan las tangentes a la circunferencia dada; los puntos de contacto T₁ y T₂ son los puntos de tangencia de las soluciones, porque desde P los segmentos de tangente a la dada y a cada solución deben coincidir. Quinto, los centros están en la mediatriz de AB y en las rectas OT₁ y OT₂.",
+  "claves": [
+   "Haz de circunferencias por A y B con eje radical AB",
+   "Circunferencia auxiliar y cuerda común",
+   "Centro radical P",
+   "Tangentes desde P y centros en mediatriz y OT"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C090",
+  "pregunta": "Explica paso a paso el caso RRC resuelto por dilatación.",
+  "respuesta": "Datos: dos rectas r y s que se cortan y una circunferencia de centro O y radio ρ; se buscan circunferencias tangentes exteriormente a la circunferencia y a las dos rectas. Primero se dilata: se trazan paralelas r' y s' a r y s, a distancia ρ, alejándose de O; la circunferencia queda reducida a su centro O. Segundo, se resuelve el problema reducido PRR: circunferencias que pasan por O y son tangentes a r' y s'; su centro está en la bisectriz de r' y s', que es la misma que la de r y s. Tercero, PRR se convierte en PPR hallando O', simétrico de O respecto a la bisectriz, que también está en las soluciones. Cuarto, se resuelve PPR con O, O' y r' por potencia. Quinto, se deshace la dilatación: las soluciones tienen los mismos centros y radio igual al obtenido menos ρ. Para tangencia interior, las paralelas se trazan hacia O y el radio se aumenta en ρ.",
+  "claves": [
+   "Dilatación: paralelas a distancia ρ alejándose de O",
+   "Reducción a PRR y luego a PPR por simetría",
+   "Resolución de PPR por potencia",
+   "Deshacer la dilatación; variante interior"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C091",
+  "pregunta": "Explica cómo se aborda el caso CCC de Apolonio y por qué puede tener hasta ocho soluciones.",
+  "respuesta": "El caso CCC pide las circunferencias tangentes a tres circunferencias dadas. Se resuelve primero por dilatación: se reduce la circunferencia menor a un punto, su centro, y se aumentan o disminuyen los radios de las otras dos en el valor de ese radio, según el tipo de tangencia buscada. Así el problema se convierte en PCC, que se resuelve por potencia, con ejes y centro radical, o por inversión, invirtiendo desde el punto obtenido para transformar circunferencias que pasan por él en rectas. Al terminar, se deshace la dilatación. El número de soluciones se explica porque con cada circunferencia dada la tangencia puede ser exterior o interior; si las tres son exteriores entre sí, las combinaciones dan hasta ocho soluciones. En el examen conviene indicar el número de soluciones posibles y razonar por qué se dibujan solo las que se piden.",
+  "claves": [
+   "Dilatación hasta PCC",
+   "Resolución por potencia o inversión",
+   "Deshacer la dilatación",
+   "Ocho soluciones por combinaciones exterior/interior"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C092",
+  "pregunta": "Enumera los errores más frecuentes en los ejercicios de tangencias y cómo evitarlos.",
+  "respuesta": "El primero es no marcar los centros ni los puntos de tangencia, algo que el criterio 2.3 de Dibujo Técnico I exige expresamente; deben quedar señalados con claridad. El segundo es trazar el arco a ojo entre puntos que no son de tangencia, lo que produce un pico o un escalón visible en el enlace; se evita hallando siempre el punto de tangencia sobre la recta que une los centros o sobre la perpendicular desde el centro a la recta. El tercero es confundir R + ρ con R − ρ en los enlaces interiores; conviene dibujar un croquis previo de la solución. El cuarto es olvidar soluciones o dibujar algunas que no cumplen la condición pedida, exterior o interior; hay que analizar cuántas existen. El quinto es borrar las construcciones auxiliares, que el tribunal quiere ver en línea fina. Una buena práctica es trazar primero los arcos y después las rectas.",
+  "claves": [
+   "No marcar centros y puntos de tangencia (criterio 2.3)",
+   "Arcos a ojo: picos y escalones",
+   "Confundir R + ρ y R − ρ",
+   "Olvidar soluciones y borrar auxiliares"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C093",
+  "pregunta": "Explica cómo se enlaza una recta con una circunferencia mediante un arco de radio dado.",
+  "respuesta": "Se tiene una recta, una circunferencia de centro O y radio R, y se quiere un arco de radio ρ tangente a ambas. Primero se traza una paralela a la recta a distancia ρ, del lado en que se quiere el enlace: es el lugar de los centros de los arcos de radio ρ tangentes a la recta. Segundo, se traza una circunferencia concéntrica con la dada de radio R + ρ, si el enlace es exterior, o |R − ρ|, si es interior: es el lugar de los centros de los arcos de radio ρ tangentes a la circunferencia. Tercero, la intersección de ambos lugares es el centro O₁ del arco. Cuarto, se hallan los puntos de enlace: el pie de la perpendicular desde O₁ a la recta y la intersección de la recta OO₁ con la circunferencia dada. Quinto, se traza el arco entre esos dos puntos. Es una aplicación directa del cruce de lugares geométricos.",
+  "claves": [
+   "Paralela a la recta a distancia ρ",
+   "Concéntrica de radio R + ρ o |R − ρ|",
+   "Centro O₁ como intersección",
+   "Puntos de enlace por perpendicular y recta OO₁"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C094",
+  "pregunta": "Explica el enlace de dos circunferencias mediante un arco de radio dado, exterior e interior.",
+  "respuesta": "Sean dos circunferencias de centros O₁ y O₂ y radios R₁ y R₂, y un arco de radio ρ que debe enlazarlas. En el enlace exterior, el arco envuelve las circunferencias por fuera sin contenerlas; su centro está a distancia R₁ + ρ de O₁ y R₂ + ρ de O₂, así que se halla cortando las circunferencias de centros O₁ y O₂ y esos radios. En el enlace interior, el arco contiene a las dos circunferencias; su centro está a distancia ρ − R₁ de O₁ y ρ − R₂ de O₂, por lo que se cortan las circunferencias de esos radios. En ambos casos los puntos de enlace están en las rectas que unen el centro del arco con O₁ y O₂, prolongadas si hace falta, porque el punto de tangencia está alineado con los centros. El enlace interior exige que ρ sea mayor que los radios dados. Son los trazados típicos de bielas, palancas y llaves.",
+  "claves": [
+   "Exterior: radios R₁ + ρ y R₂ + ρ",
+   "Interior: radios ρ − R₁ y ρ − R₂",
+   "Puntos de enlace alineados con los centros",
+   "Aplicación a piezas mecánicas"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C095",
+  "pregunta": "Relaciona las tangencias con los arcos arquitectónicos, citando ejemplos de Castilla y León.",
+  "respuesta": "Los arcos son un excelente puente entre tangencias e Historia del Arte. El arco de medio punto es una semicircunferencia cuyo diámetro es la luz; ejemplo románico: San Martín de Frómista. El arco apuntado equilátero se traza con dos arcos de radio igual a la luz con centros en los arranques; es el del gótico, como en la catedral de Burgos, iniciada en 1221. El arco de herradura es mayor que la semicircunferencia, con el centro por encima de la línea de arranques; aparece en la iglesia visigoda de San Pedro de la Nave (Zamora) y en la mezquita de Córdoba. El carpanel enlaza tres o más arcos tangentes, como un óvalo cortado. El conopial combina cuatro arcos, dos cóncavos y dos convexos, típico del gótico isabelino del colegio de San Gregorio de Valladolid. El rebajado es un arco menor que la semicircunferencia, frecuente en puentes y dinteles.",
+  "claves": [
+   "Medio punto (Frómista) y apuntado (Burgos)",
+   "Herradura (San Pedro de la Nave)",
+   "Carpanel y conopial (San Gregorio)",
+   "Rebajado; relación con los enlaces"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C096",
+  "pregunta": "Comenta las aplicaciones de tangencias y enlaces en el diseño industrial, la tipografía y la obra pública.",
+  "respuesta": "En diseño de piezas, los perfiles de llaves, bielas, levas y palancas se construyen con enlaces de rectas y arcos; en los programas de CAD, los comandos de empalme (fillet) y de círculo tangente-tangente-radio automatizan esos trazados. En tipografía y logotipos, las letras se dibujan hoy con curvas de Bézier, cuya continuidad de tangente equivale a un enlace, y muchos logotipos clásicos se construyen con retículas de circunferencias tangentes, como analiza Kimberly Elam. En el trazado viario y ferroviario se enlazan rectas y arcos de radio constante, pero entre ambos se intercala una curva de transición, la clotoide, cuya curvatura crece linealmente, para evitar el salto brusco de curvatura que notaría el conductor. En ornamentación, rosetones, rejería y forja usan enlaces, igual que la arquitectura modernista de Gaudí en la Casa Batlló o de Horta en el Hotel Tassel.",
+  "claves": [
+   "Piezas mecánicas y comandos CAD (empalme)",
+   "Tipografía: curvas de Bézier y continuidad de tangente",
+   "Trazado viario: clotoide como transición",
+   "Ornamentación y modernismo"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C097",
+  "pregunta": "Propón una situación de aprendizaje sobre tangencias para Dibujo Técnico I.",
+  "respuesta": "Propongo Diseña el logotipo del departamento. Primero, el alumnado analiza un logotipo o la portada de una iglesia de Castilla y León identificando rectas, arcos, centros y puntos de enlace. Segundo, realiza fichas graduadas de tangencias básicas basadas en lugares geométricos, con una justificación escrita de cada paso. Tercero, como reto de ampliación para Dibujo Técnico II, resuelve los casos PPR y PPC por potencia y los comprueba en GeoGebra. Cuarto, diseña un logotipo propio con al menos tres enlaces distintos, primero a mano con regla y compás y después en software vectorial, relacionando las curvas de Bézier con la continuidad de tangencia. Quinto, si el centro dispone de taller, se corta en vinilo o se graba con láser. Se evalúa con una rúbrica que valora los centros y puntos de enlace marcados según el criterio 2.3, la limpieza, la coherencia gráfica y la creatividad; hay plantillas y compases de bigotera para la diversidad.",
+  "claves": [
+   "Análisis de logotipos o portadas de CyL",
+   "Fichas graduadas con justificación escrita",
+   "Diseño a mano y vectorial con tres enlaces",
+   "Rúbrica según criterio 2.3 y atención a la diversidad"
+  ],
+  "seccion": "5. Tema 38. Tangencias y enlaces. Aplicaciones",
+  "temas": {
+   "sec-dibujo": 38
+  }
+ },
+ {
+  "id": "DGEOPL-C098",
+  "pregunta": "Resume la historia del estudio de las curvas cónicas desde la Antigüedad hasta Galileo.",
+  "respuesta": "Menecmo, en el siglo IV a. C., descubrió las cónicas al buscar una solución al problema de la duplicación del cubo. Apolonio de Perga, hacia el 200 a. C., escribió las Cónicas en ocho libros, les dio los nombres de elipse, que significa defecto, parábola, igualdad, e hipérbola, exceso, y las obtuvo todas de un mismo cono variando la inclinación del plano. Hipatia de Alejandría escribió un comentario a esa obra, hoy perdido. Muchos siglos después, Johannes Kepler demostró en Astronomia nova (1609) que las órbitas de los planetas son elipses con el Sol en uno de sus focos, e introdujo el término focus. Galileo, en los Discorsi (1638), probó que la trayectoria de un proyectil, sin rozamiento, es una parábola. Así, una construcción geométrica pura acabó explicando el movimiento de los cuerpos celestes y terrestres.",
+  "claves": [
+   "Menecmo y la duplicación del cubo",
+   "Apolonio: nombres y cono único",
+   "Hipatia, comentario a las Cónicas",
+   "Kepler (1609) y Galileo (1638)"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C099",
+  "pregunta": "Explica qué cónica se obtiene al cortar una superficie cónica de revolución según la inclinación del plano.",
+  "respuesta": "Sea una superficie cónica de revolución con semiángulo α en el vértice y un plano secante que forma un ángulo β con el eje y no pasa por el vértice. Si β = 90°, el plano es perpendicular al eje y la sección es una circunferencia. Si β es mayor que α, el plano corta a todas las generatrices y la sección es una elipse, una curva cerrada. Si β es igual a α, el plano es paralelo a una generatriz y la sección es una parábola, abierta con una sola rama. Si β es menor que α, el plano corta a las dos hojas del cono y es paralelo a dos generatrices: se obtiene una hipérbola, con dos ramas. Si el plano pasa por el vértice se obtienen cónicas degeneradas: un punto, una recta o dos rectas que se cortan. En el aula se aprecia muy bien con una linterna sobre la pared.",
+  "claves": [
+   "Circunferencia: plano perpendicular al eje",
+   "Elipse: β > α, corta todas las generatrices",
+   "Parábola β = α; hipérbola β < α",
+   "Cónicas degeneradas por el vértice; linterna en el aula"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C100",
+  "pregunta": "Explica el teorema de Dandelin y su importancia.",
+  "respuesta": "El teorema de Dandelin, de 1822, considera una superficie cónica cortada por un plano y las esferas inscritas en el cono que son tangentes a ese plano. Cada esfera toca al cono a lo largo de una circunferencia y toca al plano secante en un punto. El teorema demuestra que esos puntos de contacto con el plano son precisamente los focos de la cónica. Además, los planos de las circunferencias de tangencia de las esferas con el cono cortan al plano secante según las directrices de la cónica. Su importancia es que une las dos maneras de definir las cónicas: como secciones de un cono, que es la definición de Apolonio, y como lugares geométricos métricos definidos por los focos, como la suma constante de distancias en la elipse. Para el alumnado de altas capacidades es una buena ampliación construir un modelo en 3D que lo muestre.",
+  "claves": [
+   "Esferas inscritas en el cono tangentes al plano",
+   "Puntos de contacto = focos",
+   "Planos de tangencia cortan según las directrices",
+   "Une la definición como sección y la métrica"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C101",
+  "pregunta": "Explica la definición de las cónicas por foco y directriz y sus elementos comunes.",
+  "respuesta": "Una cónica es el lugar de los puntos P cuya razón entre la distancia a un punto fijo, el foco F, y la distancia a una recta fija, la directriz d, es constante. Esa razón es la excentricidad e: si e es menor que 1 se tiene una elipse, si es igual a 1 una parábola y si es mayor que 1 una hipérbola; la circunferencia es el caso límite e = 0. Los elementos comunes son los ejes, real o mayor 2a e imaginario o menor 2b; los vértices; el centro; los focos, separados por la distancia focal 2c; los radios vectores, que unen un punto con los focos; la circunferencia principal, de centro O y radio a, lugar de los pies de las perpendiculares desde los focos a las tangentes; y las circunferencias focales, de centro en un foco y radio 2a, lugar de los simétricos del otro foco respecto a las tangentes.",
+  "claves": [
+   "Razón constante PF/d = e",
+   "Valores de e para cada cónica",
+   "Ejes, vértices, focos y radios vectores",
+   "Circunferencia principal y focales"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C102",
+  "pregunta": "Define la elipse, enuncia la relación entre sus parámetros y explica cómo se hallan los focos dados los ejes.",
+  "respuesta": "La elipse es el lugar geométrico de los puntos del plano cuya suma de distancias a dos puntos fijos, los focos F y F', es constante e igual al eje mayor: PF + PF' = 2a. Tiene dos ejes de simetría perpendiculares, el mayor 2a y el menor 2b, que se cortan en el centro, y su distancia focal es 2c. Los tres parámetros cumplen a² = b² + c², y la excentricidad es e = c/a, menor que 1. Para hallar los focos conocidos los ejes, se traza un arco con centro en un extremo C del eje menor y radio a, que corta al eje mayor en F y F'. Funciona porque el punto C pertenece a la elipse y equidista de ambos focos; como la suma de sus distancias a ellos es 2a, cada distancia vale a, y el triángulo rectángulo de catetos b y c tiene hipotenusa a.",
+  "claves": [
+   "Suma de distancias constante 2a",
+   "Relación a² = b² + c² y e = c/a",
+   "Arco desde el extremo del eje menor con radio a",
+   "Justificación de la construcción"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C103",
+  "pregunta": "Explica el trazado de la elipse por puntos a partir de su definición y el método del jardinero.",
+  "respuesta": "Se dibujan los ejes y se hallan los focos F y F'. Se toma un punto N cualquiera del eje mayor entre los focos. Con centro en F y radio AN, siendo A un vértice, y con centro en F' y radio NB, siendo B el otro vértice, se trazan arcos que se cortan en dos puntos de la elipse; intercambiando los focos se obtienen otros dos. Como AN + NB = AB = 2a, los puntos cumplen la definición. Se repite con varios puntos N y se unen a mano alzada o con plantilla de curvas. El método del jardinero aplica directamente la misma definición: se fija una cuerda de longitud 2a en los dos focos y se desplaza un lápiz manteniéndola tensa. Es útil en el patio o en obra; una elipse de seis metros trazada con cuerda y estacas es una experiencia muy significativa para el alumnado.",
+  "claves": [
+   "Punto N entre los focos",
+   "Arcos de radios AN y NB desde cada foco",
+   "Justificación AN + NB = 2a",
+   "Método del jardinero con cuerda de longitud 2a"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C104",
+  "pregunta": "Explica el trazado de la elipse por afinidad y el concepto de diámetros conjugados.",
+  "respuesta": "El trazado por afinidad usa dos circunferencias concéntricas de centro O y radios a y b, los semiejes. Un radio cualquiera las corta en un punto M de la mayor y N de la menor. Por M se traza la paralela al eje menor y por N la paralela al eje mayor; su intersección es un punto de la elipse. Repitiendo con varios radios se obtienen los puntos necesarios. Funciona porque la elipse es la figura afín de su circunferencia principal en una afinidad ortogonal de razón b/a. Los diámetros conjugados son pares de diámetros tales que cada uno pasa por los puntos medios de las cuerdas paralelas al otro; son los transformados por afinidad de dos diámetros perpendiculares de la circunferencia. Con un par de diámetros conjugados se puede trazar la elipse por afinidad o por haces proyectivos, el método del paralelogramo, que es el caso habitual en perspectiva.",
+  "claves": [
+   "Circunferencias concéntricas de radios a y b",
+   "Paralelas por M y N",
+   "Elipse como afín de la circunferencia principal",
+   "Diámetros conjugados y su uso en perspectiva"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C105",
+  "pregunta": "Explica cómo se trazan las tangentes a una elipse en un punto y desde un punto exterior.",
+  "respuesta": "La tangente a una elipse en un punto P es la bisectriz exterior del ángulo que forman los radios vectores PF y PF'. De ahí la propiedad óptica: un rayo que sale de un foco se refleja en la elipse y pasa por el otro, como en las salas de los susurros o en la litotricia. Para las tangentes desde un punto exterior Q, primero se traza la circunferencia focal de F', con centro en F' y radio 2a. Segundo, se traza la circunferencia de centro Q y radio QF. Tercero, ambas se cortan en dos puntos M y N, que son los simétricos de F respecto a las tangentes buscadas. Cuarto, las tangentes son las mediatrices de FM y de FN, que pasan por Q. Quinto, los puntos de tangencia están en las rectas F'M y F'N. Así se obtienen tangentes y puntos de contacto sin necesidad de dibujar la elipse.",
+  "claves": [
+   "Tangente en P: bisectriz exterior de los radios vectores",
+   "Propiedad óptica",
+   "Circunferencia focal y circunferencia de centro Q y radio QF",
+   "Mediatrices de FM y FN; puntos de tangencia en F'M y F'N"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C106",
+  "pregunta": "Define la hipérbola y explica sus asíntotas, su trazado por puntos y sus tangentes.",
+  "respuesta": "La hipérbola es el lugar de los puntos cuya diferencia de distancias a los focos es constante e igual al eje real: |PF − PF'| = 2a. Sus parámetros cumplen c² = a² + b². Tiene dos ramas y dos asíntotas, rectas a las que la curva se acerca indefinidamente sin tocarlas, que son las diagonales del rectángulo de lados 2a y 2b. Si a = b la hipérbola es equilátera y sus asíntotas son perpendiculares. Para trazarla por puntos se toma un punto N en el eje real fuera del segmento FF'; con centros en F y F' y radios AN y BN se trazan arcos que se cortan en puntos de la curva, ya que la diferencia AN − BN es 2a. La tangente en un punto es la bisectriz interior del ángulo de los radios vectores. Las tangentes desde un punto exterior se trazan como en la elipse, con la circunferencia focal y la de centro Q y radio QF.",
+  "claves": [
+   "Diferencia de distancias 2a y c² = a² + b²",
+   "Asíntotas como diagonales del rectángulo 2a × 2b; equilátera",
+   "Trazado por puntos con N fuera de FF'",
+   "Tangente: bisectriz interior"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C107",
+  "pregunta": "Define la parábola y explica sus elementos, su trazado por puntos, su tangente y su propiedad óptica.",
+  "respuesta": "La parábola es el lugar de los puntos que equidistan de un punto fijo, el foco F, y de una recta fija, la directriz d. Sus elementos son el eje, perpendicular a la directriz por el foco; el vértice V, punto medio entre el foco y la directriz; y el parámetro p, distancia del foco a la directriz. Para trazarla por puntos se dibujan paralelas a la directriz a distancias d₁, d₂, d₃...; con centro en F y radio igual a cada distancia se corta la paralela correspondiente, obteniendo dos puntos simétricos respecto al eje, y se unen. La tangente en un punto P es la bisectriz del ángulo formado por el radio vector PF y la perpendicular desde P a la directriz. De ahí su propiedad óptica: los rayos paralelos al eje se reflejan pasando por el foco, base de las antenas parabólicas, los hornos solares y los faros.",
+  "claves": [
+   "Equidistancia al foco y a la directriz",
+   "Eje, vértice y parámetro",
+   "Trazado con paralelas a la directriz y arcos desde F",
+   "Tangente como bisectriz; propiedad óptica y aplicaciones"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C108",
+  "pregunta": "Explica el trazado de la parábola como envolvente de tangentes y su relación con el arte.",
+  "respuesta": "Además del trazado por puntos, una parábola se puede obtener como envolvente de sus tangentes mediante haces proyectivos. Se toman dos segmentos que concurren en un punto y que serán tangentes a la parábola. Se divide cada uno en el mismo número de partes iguales y se numeran las divisiones en sentidos opuestos. Después se unen las divisiones correspondientes: 1 con 1', 2 con 2', y así sucesivamente. Las rectas obtenidas son tangentes a un arco de parábola, que aparece envuelto por ellas sin necesidad de calcular ningún punto de la curva. Es el fundamento de la técnica del hilo tensado y de muchas obras de arte de hilos, que generan envolventes parabólicas. Además, la escultura constructivista utilizó estas superficies de hilos, como en Linear Construction (1942-1943) de Naum Gabo. En el aula permite un trabajo manipulativo muy vistoso con clavos e hilo.",
+  "claves": [
+   "Dos segmentos tangentes concurrentes",
+   "División en partes iguales y unión 1-1', 2-2'",
+   "Las rectas envuelven el arco de parábola",
+   "Hilo tensado y Naum Gabo; uso en el aula"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C109",
+  "pregunta": "Explica cómo se halla la intersección de una recta con una cónica y por qué las cónicas son homológicas de la circunferencia.",
+  "respuesta": "Para hallar la intersección de una recta con una cónica sin dibujar la curva, se observa que los puntos de corte son centros de circunferencias que pasan por un foco y son tangentes a la circunferencia focal del otro foco, o a la directriz en el caso de la parábola, con centro sobre la recta dada. Como esas circunferencias pasan también por el simétrico del foco respecto a la recta, el problema se reduce a un caso de Apolonio, PPC o PPR, que se resuelve por potencia. Es el método que pide el criterio 2.4 de Dibujo Técnico II. Por otra parte, toda cónica es la figura homóloga de una circunferencia: según que la circunferencia no corte, sea tangente o corte a la recta límite, se obtiene una elipse, una parábola o una hipérbola. Por eso en perspectiva cónica una circunferencia se ve como una elipse, aunque en el aula se aproxime por óvalos.",
+  "claves": [
+   "Puntos de corte como centros de circunferencias por un foco",
+   "Reducción a Apolonio PPC o PPR por potencia",
+   "Criterio 2.4 de Dibujo Técnico II",
+   "Cónicas como homológicas de la circunferencia"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C110",
+  "pregunta": "Explica la diferencia entre óvalo y elipse y pon un ejemplo arquitectónico que la ilustre.",
+  "respuesta": "La elipse es una cónica: una curva definida por una propiedad métrica, la suma constante de distancias a los focos, cuya curvatura varía de manera continua a lo largo de todo su recorrido. El óvalo es una curva técnica: una curva cerrada y plana formada por cuatro arcos de circunferencia enlazados, con dos ejes de simetría; su curvatura es constante dentro de cada arco y cambia bruscamente en los puntos de enlace. Aunque a simple vista puedan parecerse, son curvas distintas, y confundirlas es el error conceptual más frecuente del tema. El ejemplo perfecto es la plaza de San Pedro del Vaticano, de Bernini (1656-1667): su columnata es un óvalo y no una elipse, porque se traza con arcos de circunferencia. También en perspectiva, la circunferencia se ve como elipse, aunque en la práctica escolar se aproxime por el óvalo isométrico.",
+  "claves": [
+   "Elipse: cónica de curvatura continua",
+   "Óvalo: cuatro arcos de circunferencia, dos ejes",
+   "Error conceptual frecuente",
+   "Plaza de San Pedro de Bernini como óvalo"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C111",
+  "pregunta": "Explica paso a paso la construcción de un óvalo dados sus dos ejes.",
+  "respuesta": "Sean AB el eje mayor y CD el eje menor. Primero se dibujan los ejes perpendiculares cortándose en su punto medio O. Segundo, con centro en O y radio OA se traza un arco que corta la prolongación de OC en un punto E. Tercero, con centro en C y radio CE se traza un arco que corta el segmento AC en F. Cuarto, se traza la mediatriz de AF, que corta al eje mayor en O₁ y a la prolongación del eje menor en O₂. Quinto, se hallan O₃ y O₄, simétricos de O₁ y O₂ respecto a O. Sexto, se unen O₂ con O₁ y O₃, y O₄ con O₁ y O₃, prolongando: en esas rectas están los puntos de enlace. Séptimo, se trazan los arcos pequeños con centros O₁ y O₃ y los grandes con centros O₂ y O₄ entre los puntos de enlace. Deben quedar marcados los cuatro centros y los cuatro puntos de enlace.",
+  "claves": [
+   "Ejes perpendiculares y arco de radio OA hasta E",
+   "Arco de centro C y radio CE hasta F",
+   "Mediatriz de AF: centros O₁ y O₂; simétricos O₃ y O₄",
+   "Puntos de enlace en las rectas de centros; marcarlos"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C112",
+  "pregunta": "Explica la construcción del ovoide dado el eje menor y la del óvalo isométrico.",
+  "respuesta": "El ovoide es una curva cerrada de arcos de circunferencia con un solo eje de simetría. Dado el eje menor CD, primero se traza la circunferencia de diámetro CD y centro O, y el diámetro perpendicular, con extremo E. Segundo, se trazan las rectas CE y DE y se prolongan. Tercero, con centros en C y en D y radio CD se trazan arcos que cortan esas rectas en F y G. Cuarto, con centro en E y radio EF se traza el arco FG, que cierra el ovoide; la semicircunferencia opuesta completa la curva. El óvalo isométrico es la representación simplificada de una circunferencia en perspectiva isométrica. Se parte del rombo en que se transforma el cuadrado circunscrito a la circunferencia; los centros de los arcos se sitúan en los vértices de ángulo obtuso del rombo y en las intersecciones de sus alturas. El currículo de Dibujo Técnico I lo cita expresamente en el sistema axonométrico.",
+  "claves": [
+   "Ovoide: un solo eje de simetría",
+   "Pasos: circunferencia de diámetro CD, rectas CE y DE, arcos de radio CD",
+   "Arco de centro E y radio EF",
+   "Óvalo isométrico: rombo, vértices obtusos y alturas; Dibujo Técnico I"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C113",
+  "pregunta": "Compara las espirales de varios centros, la de Arquímedes y la logarítmica.",
+  "respuesta": "Las espirales son curvas planas abiertas que dan vueltas alrededor de un punto alejándose de él. Las espirales de dos, tres o más centros, también llamadas falsas espirales o volutas, son arcos enlazados con centros en los extremos de un segmento o en los vértices de un polígono; en cada cuarto de vuelta, o en cada lado, el radio crece en la longitud del lado. Son la base de la voluta jónica descrita por Vitruvio en De architectura. La espiral de Arquímedes, estudiada en Sobre las espirales, cumple r = a·θ: el radio crece uniformemente con el ángulo; se traza dividiendo una circunferencia en doce sectores y el radio en doce partes, y se aplica en levas y en los surcos de un disco de vinilo. La espiral logarítmica, que Jacob Bernoulli llamó spira mirabilis, mantiene constante el ángulo con el radio y aparece en el nautilus; la espiral áurea es su aproximación por arcos.",
+  "claves": [
+   "Falsas espirales de varios centros y voluta jónica (Vitruvio)",
+   "Arquímedes: r = a·θ, trazado y aplicaciones",
+   "Logarítmica: ángulo constante, spira mirabilis",
+   "Espiral áurea como aproximación"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C114",
+  "pregunta": "Explica el trazado de la cicloide y las curvas cíclicas relacionadas.",
+  "respuesta": "La cicloide es la curva que describe un punto de una circunferencia que rueda sin deslizar sobre una recta, como la válvula de una rueda de bicicleta. Para trazarla, primero se dibuja la circunferencia generatriz y se rectifica su longitud, 2πr, sobre la recta base. Segundo, se dividen la circunferencia y el segmento rectificado en doce partes iguales. Tercero, por las divisiones del segmento se levantan perpendiculares hasta la línea de centros, obteniendo las posiciones sucesivas del centro. Cuarto, por las divisiones de la circunferencia se trazan paralelas a la base. Quinto, con centro en cada posición del centro y radio r se corta la paralela correspondiente, y se unen los puntos. Huygens demostró en 1673 que es tautócrona y es la solución de la braquistócrona planteada por Johann Bernoulli en 1696. Si la circunferencia rueda por el exterior de otra se obtiene una epicicloide, y por el interior una hipocicloide, usadas en engranajes cicloidales y en el espirógrafo.",
+  "claves": [
+   "Definición: punto de una rueda que gira sin deslizar",
+   "Rectificación y división en doce partes",
+   "Posiciones del centro y cortes con paralelas",
+   "Tautócrona y braquistócrona; epicicloide e hipocicloide"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C115",
+  "pregunta": "Explica la evolvente de circunferencia, la hélice cilíndrica y la catenaria, con sus aplicaciones.",
+  "respuesta": "La evolvente de circunferencia es la curva que describe el extremo de un hilo tenso que se desenrolla de una circunferencia. Se traza dividiendo la circunferencia en partes iguales, trazando las tangentes en cada división y llevando sobre cada una la longitud rectificada del arco correspondiente. Es el perfil de los dientes de la mayoría de los engranajes actuales. La hélice cilíndrica es una curva alabeada, no plana, que describe un punto que gira alrededor de un eje y a la vez avanza paralelamente a él de forma uniforme; el avance en una vuelta es el paso, y en el desarrollo del cilindro la hélice es una recta. Se aplica en roscas, muelles, escaleras de caracol y columnas salomónicas. La catenaria es la forma de una cadena colgada de sus extremos; invertida es el arco ideal que trabaja solo a compresión, como en las maquetas polifuniculares de Gaudí.",
+  "claves": [
+   "Evolvente: hilo que se desenrolla; engranajes",
+   "Hélice cilíndrica: paso, desarrollo recto",
+   "Aplicaciones de la hélice",
+   "Catenaria y Gaudí"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C116",
+  "pregunta": "Comenta aplicaciones de las cónicas y las curvas técnicas en la arquitectura y la técnica.",
+  "respuesta": "En arquitectura, Gaudí usó arcos catenarios y parabólicos en el Colegio de las Teresianas (1888-1890). Vladímir Shújov levantó en Moscú una torre en forma de hiperboloide de una hoja (1920-1922). Eduardo Torroja empleó hiperboloides en el Hipódromo de la Zarzuela de Madrid (1935-1941) y Félix Candela, paraboloides hiperbólicos en el restaurante Los Manantiales de Xochimilco (1958), superficies que contienen hipérbolas y parábolas. El Gateway Arch de Saint Louis, de Eero Saarinen, es una catenaria ponderada. En ciencia y técnica, las órbitas de Kepler son elipses y las trayectorias balísticas de Galileo, parábolas; los faros y antenas usan reflectores parabólicos; la litotricia extracorpórea concentra en un foco de un reflector elíptico las ondas generadas en el otro; las torres de refrigeración son hiperbólicas; y los engranajes usan la evolvente y las levas la espiral de Arquímedes.",
+  "claves": [
+   "Gaudí, Shújov, Torroja y Candela",
+   "Saarinen: catenaria",
+   "Kepler, Galileo, antenas y litotricia",
+   "Torres de refrigeración, engranajes y levas"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C117",
+  "pregunta": "Propón una situación de aprendizaje de Dibujo Técnico II sobre las cónicas.",
+  "respuesta": "Propongo Cónicas en mi ciudad. Primero, una experiencia inicial: el alumnado proyecta el cono de luz de una linterna sobre la pared y, variando la inclinación, obtiene circunferencia, elipse, parábola o hipérbola; también corta conos de poliestireno o plastilina. Segundo, traza las tres cónicas por puntos a partir de su definición, con sus tangentes, conforme al criterio 2.4, y las comprueba en GeoGebra, ya que el decreto pide el trazado con y sin herramientas digitales. Tercero, aplica el método del jardinero en el patio para trazar una elipse de seis metros con cuerda y estacas. Cuarto, hace un rastreo fotográfico de cónicas y curvas técnicas en el entorno, como puentes, fuentes o la plaza Mayor de Salamanca, y analiza si son óvalos o elipses, catenarias o parábolas. Quinto, diseña un objeto basado en una curva técnica con plano acotado. Se evalúa la precisión, el uso de propiedades y el análisis fotográfico.",
+  "claves": [
+   "Experiencia con linterna y cortes de conos",
+   "Trazado por definición con tangentes (criterio 2.4) y GeoGebra",
+   "Jardinero en el patio y rastreo fotográfico",
+   "Diseño de objeto y evaluación"
+  ],
+  "seccion": "6. Tema 39. Curvas cónicas. Curvas técnicas",
+  "temas": {
+   "sec-dibujo": 39
+  }
+ },
+ {
+  "id": "DGEOPL-C118",
+  "pregunta": "Elabora una síntesis de los lugares geométricos básicos y de su papel en las construcciones de este bloque.",
+  "respuesta": "Los lugares geométricos son la herramienta común de todo el bloque. La mediatriz reúne los puntos equidistantes de dos puntos: da el circuncentro, el centro de las circunferencias que pasan por dos puntos y el centro del arco capaz. La bisectriz reúne los equidistantes de dos rectas: da el incentro y el centro de las circunferencias tangentes a dos rectas que se cortan. El arco capaz reúne los puntos desde los que se ve un segmento bajo un ángulo dado: sirve para construir triángulos, trazar tangentes desde un punto exterior con el arco de 90° y resolver el problema de Snellius-Pothenot. A ellos se añaden las paralelas a distancia ρ y las circunferencias concéntricas de radios R ± ρ, que son los lugares de centros en las tangencias con radio dado. La estrategia es siempre la misma: traducir cada condición en un lugar geométrico y cruzar dos de ellos.",
+  "claves": [
+   "Mediatriz y sus aplicaciones",
+   "Bisectriz y sus aplicaciones",
+   "Arco capaz: triángulos, tangentes, Snellius-Pothenot",
+   "Paralelas y concéntricas R ± ρ; cruzar dos lugares"
+  ],
+  "seccion": "7. Para recordar",
+  "temas": {
+   "sec-dibujo": [
+    33,
+    34,
+    35,
+    37,
+    38,
+    39
+   ]
+  }
+ },
+ {
+  "id": "DGEOPL-C119",
+  "pregunta": "Relaciona la potencia, el eje radical y el centro radical con la resolución de tangencias.",
+  "respuesta": "La potencia de un punto P respecto a una circunferencia vale PA·PB = d² − r² y, si P es exterior, también PT², el cuadrado del segmento de tangente. Esta igualdad es la clave de las tangencias: permite obtener puntos de tangencia sin conocer todavía la circunferencia solución. En el caso PPR, el punto P en que AB corta a la recta dada tiene la misma potencia respecto a todas las circunferencias que pasan por A y B, de modo que PT es la media proporcional entre PA y PB. El eje radical, lugar de los puntos de igual potencia respecto a dos circunferencias, y el centro radical, de igual potencia respecto a tres, permiten resolver el caso PPC: el centro radical de la dada, una auxiliar y las soluciones es el punto desde el que se trazan las tangentes. El currículo de Dibujo Técnico II recoge exactamente esta conexión en su criterio 2.3.",
+  "claves": [
+   "Pot = PA·PB = d² − r² = PT²",
+   "PPR: media proporcional PT = √(PA·PB)",
+   "PPC: centro radical y tangentes desde él",
+   "Dibujo Técnico II, criterio 2.3"
+  ],
+  "seccion": "7. Para recordar",
+  "temas": {
+   "sec-dibujo": [
+    33,
+    34,
+    35,
+    37,
+    38,
+    39
+   ]
+  }
+ },
+ {
+  "id": "DGEOPL-C120",
+  "pregunta": "Explica qué transformaciones conservan las tangencias y cómo se aprovecha esta propiedad.",
+  "respuesta": "Todas las transformaciones del tema conservan la tangencia en el sentido de que, si dos curvas tienen un único punto común con la misma dirección, sus transformadas también lo tienen. Los movimientos y las homotecias conservan además los ángulos y transforman circunferencias en circunferencias, por eso los centros de homotecia de dos circunferencias permiten trazar sus tangentes comunes. La homología y la afinidad transforman circunferencias en cónicas y sus tangentes en tangentes a la cónica: es la vía para trazar elipses en perspectiva a partir de diámetros conjugados. La inversión es especialmente potente porque es conforme, conserva los ángulos, y transforma circunferencias que pasan por el centro en rectas: así un problema de Apolonio con circunferencias se convierte en otro con rectas, más sencillo. La lección didáctica es que transformar un problema difícil en uno conocido, y luego deshacer la transformación, es un método general de resolución.",
+  "claves": [
+   "Conservación de la tangencia en las transformaciones",
+   "Homotecia: tangentes comunes",
+   "Homología y afinidad: tangentes a cónicas en perspectiva",
+   "Inversión conforme en Apolonio; método general"
+  ],
+  "seccion": "7. Para recordar",
+  "temas": {
+   "sec-dibujo": [
+    33,
+    34,
+    35,
+    37,
+    38,
+    39
+   ]
+  }
+ },
+ {
+  "id": "DGEOPL-C121",
+  "pregunta": "Resume las definiciones métricas de las tres cónicas y la regla para trazar su tangente en un punto.",
+  "respuesta": "La elipse es el lugar de los puntos cuya suma de distancias a los focos es constante, PF + PF' = 2a, con a² = b² + c²; su tangente en un punto es la bisectriz exterior del ángulo de los radios vectores. La hipérbola es el lugar de los puntos cuya diferencia de distancias a los focos es constante, |PF − PF'| = 2a, con c² = a² + b²; su tangente es la bisectriz interior del ángulo de los radios vectores. La parábola es el lugar de los puntos que equidistan del foco y de la directriz, PF = d(P, d); su tangente es la bisectriz del ángulo formado por el radio vector y la perpendicular a la directriz. En las tres, la propiedad de la tangente explica su comportamiento óptico. Conviene recordar también que el óvalo no es una elipse: es una curva técnica de cuatro arcos de circunferencia, con curvatura discontinua en los puntos de enlace.",
+  "claves": [
+   "Elipse: suma 2a, a² = b² + c², bisectriz exterior",
+   "Hipérbola: diferencia 2a, c² = a² + b², bisectriz interior",
+   "Parábola: equidistancia foco-directriz y su tangente",
+   "Óvalo ≠ elipse"
+  ],
+  "seccion": "7. Para recordar",
+  "temas": {
+   "sec-dibujo": [
+    33,
+    34,
+    35,
+    37,
+    38,
+    39
+   ]
+  }
+ }
+]

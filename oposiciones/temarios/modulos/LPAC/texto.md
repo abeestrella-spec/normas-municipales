@@ -141,7 +141,7 @@ Quienes tienen capacidad de obrar tienen derecho:
 - h) A la **protección de datos de carácter personal**, en particular a la seguridad y confidencialidad de los datos de ficheros, sistemas y aplicaciones.
 - i) Cualesquiera otros que reconozcan la Constitución y las leyes.
 
-Estos derechos son de **todas las personas**; los del art. 53 son de quien es **interesado** en un procedimiento concreto. Las letras d) y h) enlazan con el tema de transparencia y protección de datos (en Castilla y León, Ley 3/2015 de Transparencia y Participación Ciudadana, que se estudia en el módulo TRANSP).
+Estos derechos son de las personas con **capacidad de obrar** ante las Administraciones Públicas (arts. 13 y 3); los del art. 53 son de quien es **interesado** en un procedimiento concreto. Las letras d) y h) enlazan con el tema de transparencia y protección de datos (en Castilla y León, Ley 3/2015 de Transparencia y Participación Ciudadana, que se estudia en el módulo TRANSP).
 
 ### 4.4 Derecho y obligación de relacionarse electrónicamente (art. 14)
 
@@ -306,7 +306,7 @@ Los términos y plazos **obligan** a las autoridades, al personal y a los intere
 - h) Las **propuestas de resolución en los procedimientos sancionadores** y los actos que resuelvan procedimientos **sancionadores o de responsabilidad patrimonial**.
 - i) Los dictados en ejercicio de **potestades discrecionales** y los que lo exija una disposición legal o reglamentaria.
 
-En los **procesos selectivos y de concurrencia competitiva** (oposiciones, subvenciones por concurrencia), la motivación se hace según las bases de la convocatoria, dejando acreditados los fundamentos (art. 35.2).
+En los **procesos selectivos y de concurrencia competitiva** (oposiciones, subvenciones por concurrencia), la motivación se hace conforme a lo que dispongan las normas que regulen sus convocatorias, dejando acreditados los fundamentos (art. 35.2).
 
 > **Trampa típica:** el art. 35 es de los más preguntados (3 veces). Fíjese en que se motivan las **propuestas** de resolución **sancionadoras** (no las de cualquier procedimiento), y en que el acuerdo de urgencia y el de ampliación se motivan aunque **no se puedan recurrir**.
 

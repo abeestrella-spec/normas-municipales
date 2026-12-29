@@ -414,7 +414,7 @@ Se dividen en tres subescalas: **Secretaría**, **Intervención-tesorería** y *
 
 Este epígrafe lo desarrolla a fondo el módulo **TREBEP**. Aquí tienes lo esencial y lo propio de la esfera local.
 
-**Normas aplicables (art. 92.1 LBRL).** Los funcionarios locales se rigen por la LBRL, el **TREBEP**, la demás legislación estatal de función pública y la legislación autonómica (en Castilla y León, la Ley 7/2005 de la Función Pública).
+**Normas aplicables (art. 92.1 LBRL).** Los funcionarios locales se rigen por la LBRL, el **TREBEP**, la demás legislación estatal de función pública y la legislación autonómica. En Castilla y León, la Ley 7/2005 de la Función Pública se ciñe a la Administración de la Comunidad (arts. 1 y 2), sin perjuicio de lo que disponga para el personal de la Administración Local.
 
 **Derechos individuales (art. 14 TREBEP)**, entre otros: inamovilidad del funcionario de carrera; desempeño efectivo de funciones; progresión en la carrera; retribuciones e indemnizaciones; defensa jurídica; formación continua; intimidad y no discriminación; conciliación; desconexión digital; libertad de expresión; seguridad y salud; vacaciones, permisos y licencias; jubilación; libre asociación profesional.
 

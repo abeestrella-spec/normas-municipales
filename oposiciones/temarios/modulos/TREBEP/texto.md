@@ -31,7 +31,7 @@ El personal del Servicio de Salud (Sacyl) es en su mayoría **personal estatutar
 
 Reglas especiales del art. 2 (muy preguntado, ha salido **3 veces**):
 - **Personal investigador:** se podrán dictar **normas singulares** para adecuar el Estatuto a sus peculiaridades (art. 2.2).
-- **Personal docente y personal estatutario de los Servicios de Salud:** se rigen por su legislación específica y por el TREBEP, **excepto** el capítulo II del título III (retribuciones), salvo el art. 20 (evaluación del desempeño) y los arts. 22.3, 24 y 84 (art. 2.3).
+- **Personal docente y personal estatutario de los Servicios de Salud:** se rigen por su legislación específica y por el TREBEP, **excepto** el capítulo II del título III (carrera profesional y promoción interna; evaluación del desempeño), salvo el art. 20 (evaluación del desempeño) y los arts. 22.3, 24 y 84 (art. 2.3).
 - **Cada vez que el TREBEP habla de funcionario de carrera, se entiende incluido el personal estatutario** de los Servicios de Salud (art. 2.4). Ejemplo: una administrativa estatutaria del Hospital de Salamanca es "funcionaria de carrera" a efectos del TREBEP.
 - El TREBEP es **supletorio** para todo el personal de las Administraciones no incluido en su ámbito (art. 2.5).
 

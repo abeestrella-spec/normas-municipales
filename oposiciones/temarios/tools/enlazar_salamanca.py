@@ -84,6 +84,8 @@ def main():
         escribir(d + 'temas.json', spec)
         pregs = leer(d + 'preguntas.json')
         for q in pregs:
+            if not re.search(r'N\d+$', q['id']):  # banco propio de los otros temarios; Bombero tiene el suyo en ampliacion/
+                continue
             n = int(q['id'].rsplit('N', 1)[1])
             q['temas'].pop(C, None)
             if mod == 'IGUAL':

@@ -118,7 +118,7 @@ Cada trabajador debe **velar por su propia seguridad y salud y por la de las per
 5. **Contribuir** al cumplimiento de las obligaciones de la autoridad.
 6. **Cooperar** con el empresario.
 
-Incumplirlas es **incumplimiento laboral** o **falta disciplinaria** del funcionario o del **personal estatutario** (art. 29.3). Recuerde que en el Estatuto Marco **la negativa expresa a usar los medios de protección** es **falta muy grave** (art. 72.2.u Ley 55/2003) y el **descuido** en las normas de seguridad es **falta leve** (art. 72.4.e).
+Incumplirlas es **incumplimiento laboral** o **falta disciplinaria** del funcionario o del **personal estatutario** (art. 29.3). Recuerde que en el Estatuto Marco **la negativa expresa a usar los medios de protección** es **falta muy grave** (art. 72.2.u Ley 55/2003) y el **descuido** en las normas de seguridad es **falta leve** (art. 72.4.e), salvo que sea un descuido o negligencia que tipifica como **falta grave** el art. 72.3.m.
 
 ## 7. Servicios de prevención (capítulo IV, arts. 30-32 bis)
 

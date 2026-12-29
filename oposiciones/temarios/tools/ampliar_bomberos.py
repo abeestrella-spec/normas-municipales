@@ -29,7 +29,7 @@ def main():
         temas = json.load(open(d + 'temas.json', encoding='utf-8'))
         titulos = re.findall(r'^## (.*?)\s*$', open(d + 'texto.md', encoding='utf-8').read(), re.M)
         num = {int(t.split('.')[0]): t for t in titulos if re.match(r'\d+\.', t)}
-        vistas = {plano(q['enunciado']) for q in json.load(open(d + 'preguntas.json', encoding='utf-8'))}
+        vistas = {plano(q['enunciado']) for q in json.load(open(d + 'preguntas.json', encoding='utf-8')) if set(q['temas']) & set(CONV)}
         out = []
         for n, l in enumerate(open(f, encoding='utf-8'), 1):
             if not l.strip():
@@ -51,11 +51,12 @@ def main():
             larga += len(ops[0]) > 1.25 * max(map(len, ops[1:]))
             t = {}
             for conv in CONV:
-                for tema, s in temas.get(conv, {}).items():
-                    if num[sec] in s['secciones']:
-                        t.setdefault(conv, int(tema))
+                # Si la sección está en varios temas, la pregunta va al que tiene menos secciones (el más específico).
+                que = [(len(s['secciones']), int(tema)) for tema, s in temas.get(conv, {}).items() if num[sec] in s['secciones']]
+                if que:
+                    t[conv] = min(que)[1]
             assert t, (m, n, 'sin tema')
-            out.append({'id': f'{m}-B{len(out) + 1:03}', 'enunciado': enun, 'opciones': dict(zip('abcd', orden)), 'correcta': k,
+            out.append({'id': f'{m}-F{len(out) + 1:03}', 'enunciado': enun, 'opciones': dict(zip('abcd', orden)), 'correcta': k,
                         'cita': cita, 'explicacion': exp, 'temas': t, 'probable': False})
         json.dump(out, open(d + 'preguntas_bom.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         total += len(out)

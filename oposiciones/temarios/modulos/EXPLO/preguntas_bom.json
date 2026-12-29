@@ -1,0 +1,682 @@
+[
+ {
+  "id": "EXPLO-F001",
+  "enunciado": "Una explosión es una liberación muy rápida de energía que genera:",
+  "opciones": {
+   "a": "Una onda de presión.",
+   "b": "Una reacción nuclear siempre.",
+   "c": "Una bajada de temperatura.",
+   "d": "Una corriente eléctrica."
+  },
+  "correcta": "a",
+  "cita": "Explosiones, ap. 1",
+  "explicacion": "Puede ser física o química.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F002",
+  "enunciado": "Una BLEVE es, por su origen, una explosión:",
+  "opciones": {
+   "a": "Física.",
+   "b": "Química en todos los casos.",
+   "c": "Nuclear.",
+   "d": "Eléctrica."
+  },
+  "correcta": "a",
+  "cita": "Explosiones, ap. 1",
+  "explicacion": "Revienta un recipiente.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F003",
+  "enunciado": "Una explosión en un recinto cerrado se denomina:",
+  "opciones": {
+   "a": "No confinada.",
+   "b": "Libre.",
+   "c": "Abierta.",
+   "d": "Confinada."
+  },
+  "correcta": "d",
+  "cita": "Explosiones, ap. 1",
+  "explicacion": "Al aire libre es no confinada.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F004",
+  "enunciado": "El encendido de una acumulación de gas natural en una cocina produce una explosión:",
+  "opciones": {
+   "a": "Nuclear.",
+   "b": "Mecánica.",
+   "c": "Física.",
+   "d": "Química."
+  },
+  "correcta": "d",
+  "cita": "Explosiones, ap. 1",
+  "explicacion": "Hay reacción de combustión.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F005",
+  "enunciado": "La descomposición explosiva es característica del:",
+  "opciones": {
+   "a": "Helio.",
+   "b": "Nitrógeno.",
+   "c": "Dióxido de carbono.",
+   "d": "Acetileno."
+  },
+  "correcta": "d",
+  "cita": "Explosiones, ap. 1",
+  "explicacion": "No necesita aire.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F006",
+  "enunciado": "La deflagración se propaga a velocidad:",
+  "opciones": {
+   "a": "Subsónica.",
+   "b": "Igual a la de la luz.",
+   "c": "Supersónica.",
+   "d": "Nula."
+  },
+  "correcta": "a",
+  "cita": "Explosiones, ap. 2",
+  "explicacion": "La detonación es supersónica.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F007",
+  "enunciado": "La presión máxima de una deflagración en recinto cerrado es de unos:",
+  "opciones": {
+   "a": "200 bar.",
+   "b": "8 a 10 bar.",
+   "c": "0,5 a 1 bar.",
+   "d": "50 a 60 bar."
+  },
+  "correcta": "b",
+  "cita": "Explosiones, ap. 2",
+  "explicacion": "En la detonación es mucho mayor.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F008",
+  "enunciado": "En la deflagración, la reacción se propaga por:",
+  "opciones": {
+   "a": "Radiación nuclear.",
+   "b": "Calor.",
+   "c": "Onda de choque.",
+   "d": "Presión negativa."
+  },
+  "correcta": "b",
+  "cita": "Explosiones, ap. 2",
+  "explicacion": "La onda de choque es de la detonación.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F009",
+  "enunciado": "Una deflagración puede convertirse en detonación sobre todo en:",
+  "opciones": {
+   "a": "Depósitos vacíos.",
+   "b": "Tubos largos con obstáculos.",
+   "c": "Zonas ventiladas.",
+   "d": "Espacios abiertos."
+  },
+  "correcta": "b",
+  "cita": "Explosiones, ap. 2",
+  "explicacion": "La llama se acelera.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F010",
+  "enunciado": "El venteo y la supresión son útiles frente a:",
+  "opciones": {
+   "a": "La detonación.",
+   "b": "La explosión nuclear.",
+   "c": "La deflagración.",
+   "d": "Ninguna."
+  },
+  "correcta": "c",
+  "cita": "Explosiones, ap. 2",
+  "explicacion": "En la detonación casi nunca da tiempo.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F011",
+  "enunciado": "Por debajo del límite inferior de explosividad, la mezcla es:",
+  "opciones": {
+   "a": "Pobre.",
+   "b": "Ideal.",
+   "c": "Rica.",
+   "d": "Explosiva."
+  },
+  "correcta": "a",
+  "cita": "Explosiones, ap. 3",
+  "explicacion": "Falta combustible.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F012",
+  "enunciado": "Por encima del límite superior, la mezcla es:",
+  "opciones": {
+   "a": "Estequiométrica.",
+   "b": "Inerte.",
+   "c": "Pobre.",
+   "d": "Rica."
+  },
+  "correcta": "d",
+  "cita": "Explosiones, ap. 3",
+  "explicacion": "Falta oxígeno.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F013",
+  "enunciado": "Las siglas UVCE designan:",
+  "opciones": {
+   "a": "Un tipo de válvula.",
+   "b": "Una explosión de polvo.",
+   "c": "La explosión de una nube de vapor no confinada.",
+   "d": "Una zona ATEX."
+  },
+  "correcta": "c",
+  "cita": "Explosiones, ap. 3",
+  "explicacion": "Ocurre al aire libre.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F014",
+  "enunciado": "La presión máxima se alcanza con una mezcla:",
+  "opciones": {
+   "a": "Sin oxígeno.",
+   "b": "En el límite inferior.",
+   "c": "Muy pobre.",
+   "d": "Algo por encima de la proporción perfecta."
+  },
+  "correcta": "d",
+  "cita": "Explosiones, ap. 3",
+  "explicacion": "Ligeramente rica.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F015",
+  "enunciado": "Para que explote una mezcla de gas y aire hacen falta combustible en rango, oxígeno y:",
+  "opciones": {
+   "a": "Presión superior a 10 bar.",
+   "b": "Un recipiente metálico.",
+   "c": "Agua.",
+   "d": "Una fuente de ignición."
+  },
+  "correcta": "d",
+  "cita": "Explosiones, ap. 3",
+  "explicacion": "Una chispa basta.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F016",
+  "enunciado": "¿Qué sustancia NO forma polvo explosivo?",
+  "opciones": {
+   "a": "El aluminio.",
+   "b": "La harina.",
+   "c": "El azúcar.",
+   "d": "La arena de sílice."
+  },
+  "correcta": "d",
+  "cita": "Explosiones, ap. 4",
+  "explicacion": "No es combustible.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F017",
+  "enunciado": "Un polvo con un Kst de 150 bar·m/s es de clase:",
+  "opciones": {
+   "a": "St 1.",
+   "b": "St 2.",
+   "c": "St 3.",
+   "d": "St 0."
+  },
+  "correcta": "a",
+  "cita": "Explosiones, ap. 4",
+  "explicacion": "Hasta 200.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F018",
+  "enunciado": "Un polvo con un Kst de 350 bar·m/s es de clase:",
+  "opciones": {
+   "a": "St 3.",
+   "b": "St 1.",
+   "c": "St 2.",
+   "d": "St 4."
+  },
+  "correcta": "a",
+  "cita": "Explosiones, ap. 4",
+  "explicacion": "Por encima de 300, muy fuerte.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F019",
+  "enunciado": "El riesgo de explosión de un polvo es mayor cuanto más:",
+  "opciones": {
+   "a": "Pesado y compacto.",
+   "b": "Frío y mojado.",
+   "c": "Grueso y húmedo.",
+   "d": "Fino y seco."
+  },
+  "correcta": "d",
+  "cita": "Explosiones, ap. 4",
+  "explicacion": "Arde con más facilidad.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F020",
+  "enunciado": "La primera explosión en un local con polvo suele:",
+  "opciones": {
+   "a": "Consumir todo el polvo.",
+   "b": "Apagar el fuego.",
+   "c": "Eliminar el riesgo.",
+   "d": "Levantar el polvo posado."
+  },
+  "correcta": "d",
+  "cita": "Explosiones, ap. 4",
+  "explicacion": "Alimenta la segunda.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F021",
+  "enunciado": "La clase St 2 corresponde a una violencia:",
+  "opciones": {
+   "a": "Nula.",
+   "b": "Débil.",
+   "c": "Fuerte.",
+   "d": "Muy fuerte."
+  },
+  "correcta": "c",
+  "cita": "Explosiones, ap. 4",
+  "explicacion": "De 200 a 300 bar·m/s.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F022",
+  "enunciado": "Una mezcla híbrida, respecto a sus componentes por separado, se enciende con:",
+  "opciones": {
+   "a": "Menos energía.",
+   "b": "La misma energía.",
+   "c": "Más energía.",
+   "d": "Ninguna fuente."
+  },
+  "correcta": "a",
+  "cita": "Explosiones, ap. 5",
+  "explicacion": "Es polvo con gas.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F023",
+  "enunciado": "Una mezcla híbrida puede explotar aunque cada componente esté:",
+  "opciones": {
+   "a": "Por debajo de su límite inferior.",
+   "b": "Disuelto en agua.",
+   "c": "Congelado.",
+   "d": "Sin oxígeno."
+  },
+  "correcta": "a",
+  "cita": "Explosiones, ap. 5",
+  "explicacion": "Sus efectos se suman.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F024",
+  "enunciado": "Los explosivos en fase condensada:",
+  "opciones": {
+   "a": "Llevan el oxígeno en su composición.",
+   "b": "Son siempre gases.",
+   "c": "Necesitan aire para reaccionar.",
+   "d": "Se apagan con CO₂."
+  },
+  "correcta": "a",
+  "cita": "Explosiones, ap. 5",
+  "explicacion": "No se pueden sofocar.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F025",
+  "enunciado": "Las gotas muy finas de un líquido combustible en el aire forman:",
+  "opciones": {
+   "a": "Una espuma.",
+   "b": "Una mezcla híbrida.",
+   "c": "Una fase condensada.",
+   "d": "Una niebla explosiva."
+  },
+  "correcta": "d",
+  "cita": "Explosiones, ap. 5",
+  "explicacion": "Pueden arder bajo su punto de inflamación.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F026",
+  "enunciado": "Una zona con atmósfera explosiva de polvo permanente es zona:",
+  "opciones": {
+   "a": "0.",
+   "b": "20.",
+   "c": "21.",
+   "d": "22."
+  },
+  "correcta": "b",
+  "cita": "RD 681/2003",
+  "explicacion": "La 0 es para gases.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F027",
+  "enunciado": "Una zona donde el gas explosivo aparece a veces en uso normal es zona:",
+  "opciones": {
+   "a": "0.",
+   "b": "1.",
+   "c": "2.",
+   "d": "21."
+  },
+  "correcta": "b",
+  "cita": "RD 681/2003",
+  "explicacion": "La 21 es la equivalente en polvo.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F028",
+  "enunciado": "La zona 22 corresponde a:",
+  "opciones": {
+   "a": "Polvo, siempre.",
+   "b": "Gas, siempre.",
+   "c": "Gas, a veces.",
+   "d": "Polvo, rara vez y poco tiempo."
+  },
+  "correcta": "d",
+  "cita": "RD 681/2003",
+  "explicacion": "La equivalente en gas es la 2.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F029",
+  "enunciado": "La clasificación de zonas ATEX figura en el Real Decreto:",
+  "opciones": {
+   "a": "681/2003.",
+   "b": "635/2006.",
+   "c": "513/2017.",
+   "d": "39/1997."
+  },
+  "correcta": "a",
+  "cita": "RD 681/2003",
+  "explicacion": "Protege a los trabajadores.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F030",
+  "enunciado": "Una zona en la que el gas aparece rara vez y por poco tiempo es zona:",
+  "opciones": {
+   "a": "0.",
+   "b": "1.",
+   "c": "2.",
+   "d": "20."
+  },
+  "correcta": "c",
+  "cita": "RD 681/2003",
+  "explicacion": "Es la de menor riesgo para gases.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F031",
+  "enunciado": "La conexión a tierra de los equipos evita:",
+  "opciones": {
+   "a": "La entrada de oxígeno.",
+   "b": "Las chispas electrostáticas.",
+   "c": "La sobrepresión.",
+   "d": "La formación de polvo."
+  },
+  "correcta": "b",
+  "cita": "Explosiones, ap. 7",
+  "explicacion": "Es una medida de prevención.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F032",
+  "enunciado": "El panel débil que se rompe para soltar la presión es un sistema de:",
+  "opciones": {
+   "a": "Supresión.",
+   "b": "Contención.",
+   "c": "Venteo.",
+   "d": "Inertización."
+  },
+  "correcta": "c",
+  "cita": "Explosiones, ap. 7",
+  "explicacion": "Debe dar a un lugar seguro.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F033",
+  "enunciado": "¿Cuál es una medida de prevención y no de protección?",
+  "opciones": {
+   "a": "Ventilar.",
+   "b": "El venteo.",
+   "c": "La supresión.",
+   "d": "La contención."
+  },
+  "correcta": "a",
+  "cita": "Explosiones, ap. 7",
+  "explicacion": "Evita que haya explosión.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F034",
+  "enunciado": "La válvula que impide que la llama pase al equipo de al lado es una técnica de:",
+  "opciones": {
+   "a": "Venteo.",
+   "b": "Contención.",
+   "c": "Inertización.",
+   "d": "Aislamiento."
+  },
+  "correcta": "d",
+  "cita": "Explosiones, ap. 7",
+  "explicacion": "Corta la propagación.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F035",
+  "enunciado": "Diseñar un recipiente para que aguante la presión de la explosión es:",
+  "opciones": {
+   "a": "Venteo.",
+   "b": "Contención.",
+   "c": "Supresión.",
+   "d": "Prevención."
+  },
+  "correcta": "b",
+  "cita": "Explosiones, ap. 7",
+  "explicacion": "No libera la presión.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F036",
+  "enunciado": "¿Qué gas se usa para inertizar?",
+  "opciones": {
+   "a": "El oxígeno.",
+   "b": "El acetileno.",
+   "c": "El metano.",
+   "d": "El dióxido de carbono."
+  },
+  "correcta": "d",
+  "cita": "Explosiones, ap. 7",
+  "explicacion": "También el nitrógeno.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F037",
+  "enunciado": "Si el explosímetro se acerca al límite inferior, el equipo debe:",
+  "opciones": {
+   "a": "Encender las luces.",
+   "b": "Retirarse.",
+   "c": "Apagar el medidor.",
+   "d": "Avanzar deprisa."
+  },
+  "correcta": "b",
+  "cita": "Explosiones, ap. 8",
+  "explicacion": "No hay que esperar a alcanzarlo.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F038",
+  "enunciado": "En un local con olor a gas, está prohibido:",
+  "opciones": {
+   "a": "Cortar el gas.",
+   "b": "Medir.",
+   "c": "Tocar interruptores y timbres.",
+   "d": "Abrir ventanas."
+  },
+  "correcta": "c",
+  "cita": "Explosiones, ap. 8",
+  "explicacion": "Pueden producir chispa.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F039",
+  "enunciado": "Sobre polvo combustible depositado se aplica agua:",
+  "opciones": {
+   "a": "A alta presión.",
+   "b": "A chorro sólido.",
+   "c": "Pulverizada y suave.",
+   "d": "Hirviendo."
+  },
+  "correcta": "c",
+  "cita": "Explosiones, ap. 8",
+  "explicacion": "El chorro lo levanta.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "EXPLO-F040",
+  "enunciado": "Tras una explosión en un edificio, hay que vigilar sobre todo:",
+  "opciones": {
+   "a": "La presión del agua.",
+   "b": "El color de la fachada.",
+   "c": "La estructura y una segunda explosión.",
+   "d": "El tráfico."
+  },
+  "correcta": "c",
+  "cita": "Explosiones, ap. 8",
+  "explicacion": "Son los dos riesgos inmediatos.",
+  "temas": {
+   "asturias-bombero": 29
+  },
+  "probable": false
+ }
+]

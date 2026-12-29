@@ -1,0 +1,722 @@
+[
+ {
+  "id": "ASCEN-F001",
+  "enunciado": "El limitador de velocidad de un ascensor con sala de máquinas se encuentra en:",
+  "opciones": {
+   "a": "La puerta de planta.",
+   "b": "El foso.",
+   "c": "El cuarto de máquinas.",
+   "d": "La cabina."
+  },
+  "correcta": "c",
+  "cita": "Ascensores, ap. 1",
+  "explicacion": "Junto al motor y el cuadro de maniobra.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F002",
+  "enunciado": "La parte más baja del hueco de un ascensor es:",
+  "opciones": {
+   "a": "El contrapeso.",
+   "b": "El cuarto de máquinas.",
+   "c": "El foso.",
+   "d": "El faldón."
+  },
+  "correcta": "c",
+  "cita": "Ascensores, ap. 1",
+  "explicacion": "Allí están el stop y los amortiguadores.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F003",
+  "enunciado": "¿Qué elemento se encuentra en el foso?",
+  "opciones": {
+   "a": "La polea tensora.",
+   "b": "El motor reductor.",
+   "c": "El limitador.",
+   "d": "El cuadro de maniobra."
+  },
+  "correcta": "a",
+  "cita": "Ascensores, ap. 1",
+  "explicacion": "También el stop y los amortiguadores.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F004",
+  "enunciado": "La tensión del cuadro de maniobra de un ascensor está entre:",
+  "opciones": {
+   "a": "230 y 400 V.",
+   "b": "1.000 y 3.000 V.",
+   "c": "12 y 24 V.",
+   "d": "48 y 110 V."
+  },
+  "correcta": "a",
+  "cita": "Ascensores, ap. 1",
+  "explicacion": "No se toca sin aislamiento.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F005",
+  "enunciado": "Un cable de tracción flojo hace sospechar que la cabina está:",
+  "opciones": {
+   "a": "En la planta principal.",
+   "b": "Vacía.",
+   "c": "Acuñada.",
+   "d": "Sobrecargada."
+  },
+  "correcta": "c",
+  "cita": "Ascensores, ap. 1",
+  "explicacion": "Siempre se mira la tensión de los cables.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F006",
+  "enunciado": "Una cabina casi vacía tiende a subir porque:",
+  "opciones": {
+   "a": "El motor sigue en marcha.",
+   "b": "Las guías la elevan.",
+   "c": "El contrapeso pesa más.",
+   "d": "El aceite empuja."
+  },
+  "correcta": "c",
+  "cita": "Ascensores, ap. 1",
+  "explicacion": "El contrapeso suma cabina y media carga.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F007",
+  "enunciado": "El recorrido máximo habitual de un ascensor hidráulico es de:",
+  "opciones": {
+   "a": "5 m.",
+   "b": "18 m.",
+   "c": "40 m.",
+   "d": "75 m."
+  },
+  "correcta": "b",
+  "cita": "Ascensores, ap. 2",
+  "explicacion": "Su velocidad máxima habitual es de 1 m/s.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F008",
+  "enunciado": "¿Qué ascensor carece de contrapeso?",
+  "opciones": {
+   "a": "Todos lo llevan.",
+   "b": "El eléctrico con reductor.",
+   "c": "El hidráulico.",
+   "d": "El gearless."
+  },
+  "correcta": "c",
+  "cita": "Ascensores, ap. 2",
+  "explicacion": "Lo mueve un pistón.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F009",
+  "enunciado": "La máquina de un ascensor sin cuarto de máquinas se sitúa en:",
+  "opciones": {
+   "a": "Lo alto del hueco.",
+   "b": "La cabina.",
+   "c": "El portal.",
+   "d": "El foso."
+  },
+  "correcta": "a",
+  "cita": "Ascensores, ap. 2",
+  "explicacion": "Es de tipo gearless.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F010",
+  "enunciado": "Los ascensores gearless pueden alcanzar una velocidad de hasta:",
+  "opciones": {
+   "a": "1 m/s.",
+   "b": "2 m/s.",
+   "c": "10 m/s.",
+   "d": "25 m/s."
+  },
+  "correcta": "c",
+  "cita": "Ascensores, ap. 2",
+  "explicacion": "El eléctrico con reductor llega a 2.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F011",
+  "enunciado": "Al abrir sin corriente el freno de una máquina gearless, la cabina:",
+  "opciones": {
+   "a": "Se mueve sola por el peso.",
+   "b": "Baja con el pistón.",
+   "c": "Se acuña en el acto.",
+   "d": "Queda siempre inmóvil."
+  },
+  "correcta": "a",
+  "cita": "Ascensores, ap. 2",
+  "explicacion": "No hay reductor que la retenga.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F012",
+  "enunciado": "El ascensor eléctrico convencional se caracteriza por llevar:",
+  "opciones": {
+   "a": "Pistón con aceite.",
+   "b": "Dos cabinas.",
+   "c": "Motor con reductor.",
+   "d": "Imanes permanentes sin reductor."
+  },
+  "correcta": "c",
+  "cita": "Ascensores, ap. 2",
+  "explicacion": "Además de cables y contrapeso.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F013",
+  "enunciado": "El dispositivo que impide abrir la puerta de planta si la cabina no está es:",
+  "opciones": {
+   "a": "El pesacargas.",
+   "b": "El faldón.",
+   "c": "El enclavamiento.",
+   "d": "El limitador."
+  },
+  "correcta": "c",
+  "cita": "Ascensores, ap. 3",
+  "explicacion": "Es un elemento de seguridad.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F014",
+  "enunciado": "Los contactos de la serie de seguridades, en funcionamiento normal, están:",
+  "opciones": {
+   "a": "Sin tensión.",
+   "b": "Abiertos.",
+   "c": "Alternados.",
+   "d": "Cerrados."
+  },
+  "correcta": "d",
+  "cita": "Ascensores, ap. 3",
+  "explicacion": "Si uno se abre, el ascensor se para.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F015",
+  "enunciado": "El faldón de la cabina mide aproximadamente:",
+  "opciones": {
+   "a": "20 cm.",
+   "b": "45 cm.",
+   "c": "75 cm.",
+   "d": "150 cm."
+  },
+  "correcta": "c",
+  "cita": "Ascensores, ap. 3",
+  "explicacion": "Evita la caída por el hueco.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F016",
+  "enunciado": "El elemento que avisa del exceso de carga es el:",
+  "opciones": {
+   "a": "Enclavamiento.",
+   "b": "Paracaídas.",
+   "c": "Pesacargas.",
+   "d": "Limitador."
+  },
+  "correcta": "c",
+  "cita": "Ascensores, ap. 3",
+  "explicacion": "El limitador detecta la velocidad.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F017",
+  "enunciado": "El cable del limitador de velocidad es:",
+  "opciones": {
+   "a": "El mismo que el del contrapeso.",
+   "b": "Eléctrico.",
+   "c": "Independiente de los de tracción.",
+   "d": "Uno de los de tracción."
+  },
+  "correcta": "c",
+  "cita": "Ascensores, ap. 3",
+  "explicacion": "Así actúa aunque fallen los otros.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F018",
+  "enunciado": "Las puertas de cabina llevan todas enclavamiento desde:",
+  "opciones": {
+   "a": "1997.",
+   "b": "2007.",
+   "c": "2017.",
+   "d": "2022."
+  },
+  "correcta": "c",
+  "cita": "Ascensores, ap. 3",
+  "explicacion": "Dato del temario.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F019",
+  "enunciado": "Con un hueco de 400 mm, la barandilla del techo de cabina mide:",
+  "opciones": {
+   "a": "500 mm.",
+   "b": "700 mm.",
+   "c": "900 mm.",
+   "d": "1.100 mm."
+  },
+  "correcta": "b",
+  "cita": "Ascensores, ap. 3",
+  "explicacion": "1.100 si el hueco supera los 500.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F020",
+  "enunciado": "Al accionar el pulsador «bomberos», la cabina:",
+  "opciones": {
+   "a": "Queda sin corriente.",
+   "b": "Va a la planta principal y se queda abierta.",
+   "c": "Sube a la última planta.",
+   "d": "Se detiene donde esté."
+  },
+  "correcta": "b",
+  "cita": "Ascensores, ap. 3",
+  "explicacion": "Después solo atiende las llamadas interiores.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F021",
+  "enunciado": "En un ascensor hidráulico, si no hay cajetín, la llave se busca en el dintel de la puerta:",
+  "opciones": {
+   "a": "Última.",
+   "b": "Penúltima.",
+   "c": "Del portal contiguo.",
+   "d": "Más baja."
+  },
+  "correcta": "d",
+  "cita": "Ascensores, ap. 4",
+  "explicacion": "En el eléctrico, última o penúltima.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F022",
+  "enunciado": "El cajetín de socorro es de color:",
+  "opciones": {
+   "a": "Verde.",
+   "b": "Amarillo.",
+   "c": "Azul.",
+   "d": "Rojo."
+  },
+  "correcta": "d",
+  "cita": "Ascensores, ap. 4",
+  "explicacion": "Está junto al cuarto de máquinas.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F023",
+  "enunciado": "Las partes más peligrosas de una escalera mecánica son:",
+  "opciones": {
+   "a": "El motor y el foso.",
+   "b": "El pasamanos y la luz.",
+   "c": "Los peines y los zócalos.",
+   "d": "Los peldaños centrales."
+  },
+  "correcta": "c",
+  "cita": "Escaleras mecánicas, ap. 5",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F024",
+  "enunciado": "Tras activarse la seguridad, una escalera mecánica puede recorrer hasta:",
+  "opciones": {
+   "a": "3 m.",
+   "b": "5 cm.",
+   "c": "20 cm.",
+   "d": "60 cm."
+  },
+  "correcta": "d",
+  "cita": "Escaleras mecánicas, ap. 5",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F025",
+  "enunciado": "Ante un atrapamiento en una escalera mecánica está prohibido:",
+  "opciones": {
+   "a": "Desmontar la pieza.",
+   "b": "Moverla, incluso al revés.",
+   "c": "Usar el magnetotérmico.",
+   "d": "Cortar la corriente."
+  },
+  "correcta": "b",
+  "cita": "Escaleras mecánicas, ap. 5",
+  "explicacion": "Agravaría las lesiones.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F026",
+  "enunciado": "Para una entrada forzada en un domicilio se necesita la presencia de:",
+  "opciones": {
+   "a": "Agentes de la autoridad.",
+   "b": "El presidente de la comunidad.",
+   "c": "Un notario.",
+   "d": "Un cerrajero titulado."
+  },
+  "correcta": "a",
+  "cita": "Aperturas, ap. 6",
+  "explicacion": "Y que se cumplan las condiciones legales.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F027",
+  "enunciado": "La chapa de cada cara de una puerta blindada mide unos:",
+  "opciones": {
+   "a": "0,5 mm.",
+   "b": "2 mm.",
+   "c": "5 mm.",
+   "d": "10 mm."
+  },
+  "correcta": "b",
+  "cita": "Aperturas, ap. 7",
+  "explicacion": "Cierra por cuatro lados.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F028",
+  "enunciado": "La puerta propia de museos y objetos de gran valor es la:",
+  "opciones": {
+   "a": "Acorazada.",
+   "b": "De sobreponer.",
+   "c": "Blindada.",
+   "d": "Sencilla de seguridad."
+  },
+  "correcta": "a",
+  "cita": "Aperturas, ap. 7",
+  "explicacion": "Es la de mayor resistencia.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F029",
+  "enunciado": "La parte más débil de una puerta es:",
+  "opciones": {
+   "a": "El marco.",
+   "b": "La hoja.",
+   "c": "La bisagra.",
+   "d": "La cerradura."
+  },
+  "correcta": "d",
+  "cita": "Aperturas, ap. 8",
+  "explicacion": "Por eso suele atacarse primero.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F030",
+  "enunciado": "El término técnico para el «ojo de la cerradura» es:",
+  "opciones": {
+   "a": "Pestillo.",
+   "b": "Gorja.",
+   "c": "Estría.",
+   "d": "Tambor."
+  },
+  "correcta": "c",
+  "cita": "Aperturas, ap. 8",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F031",
+  "enunciado": "La cerradura que va dentro del canto de la puerta es:",
+  "opciones": {
+   "a": "De sobreponer.",
+   "b": "Simple.",
+   "c": "De embutir.",
+   "d": "FAC."
+  },
+  "correcta": "c",
+  "cita": "Aperturas, ap. 8",
+  "explicacion": "La FAC es de sobreponer.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F032",
+  "enunciado": "El cilindro más extendido en España es el:",
+  "opciones": {
+   "a": "De gorjas.",
+   "b": "Yale.",
+   "c": "Francés.",
+   "d": "Europeo."
+  },
+  "correcta": "d",
+  "cita": "Aperturas, ap. 8",
+  "explicacion": "El Yale es redondo.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F033",
+  "enunciado": "¿Qué cerradura no se considera nunca de seguridad?",
+  "opciones": {
+   "a": "La de doble paleta.",
+   "b": "La simple o «francesa».",
+   "c": "La de cilindro europeo.",
+   "d": "La de gorjas."
+  },
+  "correcta": "b",
+  "cita": "Aperturas, ap. 8",
+  "explicacion": "Es la más elemental.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F034",
+  "enunciado": "El cerrojo de seguridad, al cerrar, gira:",
+  "opciones": {
+   "a": "45°.",
+   "b": "90°.",
+   "c": "180°.",
+   "d": "360°."
+  },
+  "correcta": "b",
+  "cita": "Aperturas, ap. 8",
+  "explicacion": "Y no puede volver atrás.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F035",
+  "enunciado": "La ventana que gira sobre un eje horizontal central es la:",
+  "opciones": {
+   "a": "Corredera.",
+   "b": "Batiente.",
+   "c": "Basculante.",
+   "d": "Pivotante."
+  },
+  "correcta": "c",
+  "cita": "Aperturas, ap. 9",
+  "explicacion": "En la pivotante el eje es vertical.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F036",
+  "enunciado": "El vidrio templado, al romperse, produce:",
+  "opciones": {
+   "a": "Trozos muy pequeños.",
+   "b": "Ninguna rotura visible.",
+   "c": "Trozos grandes.",
+   "d": "Láminas unidas por PVB."
+  },
+  "correcta": "a",
+  "cita": "Aperturas, ap. 9",
+  "explicacion": "Es de seguridad.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F037",
+  "enunciado": "¿Qué vidrio NO es de seguridad?",
+  "opciones": {
+   "a": "Todos lo son.",
+   "b": "El templado.",
+   "c": "El laminado.",
+   "d": "El termoendurecido."
+  },
+  "correcta": "d",
+  "cita": "Aperturas, ap. 9",
+  "explicacion": "Se rompe en trozos grandes.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F038",
+  "enunciado": "La ventana que se abre de dos formas distintas es la:",
+  "opciones": {
+   "a": "Pivotante.",
+   "b": "Batiente.",
+   "c": "Oscilobatiente.",
+   "d": "Corredera."
+  },
+  "correcta": "c",
+  "cita": "Aperturas, ap. 9",
+  "explicacion": "La batiente solo abre hacia los lados.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F039",
+  "enunciado": "Las rejas más resistentes son las:",
+  "opciones": {
+   "a": "Enrollables.",
+   "b": "Desmontables.",
+   "c": "Embutidas.",
+   "d": "Adosadas."
+  },
+  "correcta": "c",
+  "cita": "Aperturas, ap. 10",
+  "explicacion": "Después van las adosadas.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "ASCEN-F040",
+  "enunciado": "El cierre extensible de un comercio se denomina:",
+  "opciones": {
+   "a": "Basculante.",
+   "b": "Enrollable.",
+   "c": "Ciego.",
+   "d": "De tijera."
+  },
+  "correcta": "d",
+  "cita": "Aperturas, ap. 10",
+  "explicacion": "El enrollable puede ser ciego o con visibilidad.",
+  "temas": {
+   "cam-bombero": 31,
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ }
+]

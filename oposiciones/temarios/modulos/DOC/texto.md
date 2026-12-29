@@ -297,7 +297,7 @@ Este epígrafe es el tema 21 de la Junta y sale todos los años. La norma es el 
 |---|---|---|
 | **Oficinas generales** | Una en la sede de cada una de las **9 delegaciones territoriales** | Adscritas orgánicamente a la respectiva **delegación territorial** |
 | **Oficinas departamentales** | En la **sede de las consejerías** (el decreto no fija cuántas; la cifra depende de las consejerías que haya en cada momento). Si un edificio alberga varias consejerías, hay una sola oficina | Adscritas orgánicamente a la **consejería** correspondiente (a través de su secretaría general) |
-| **Puntos** (art. 8) | En dependencias de las delegaciones territoriales situadas en **localidades distintas de la capital** de provincia (5: Miranda de Ebro, Aranda de Duero, Condado de Treviño, Ponferrada y Arenas de San Pedro) | Adscritos a la delegación territorial **a través de su oficina general** |
+| **Puntos** (art. 8) | En dependencias de las delegaciones territoriales situadas en **localidades distintas de la capital** de provincia (el art. 8 no los enumera; según el temario de la ECLAP, tema 4, son 5: Miranda de Ebro, Aranda de Duero, Condado de Treviño, Ponferrada y Arenas de San Pedro) | Adscritos a la delegación territorial **a través de su oficina general** |
 | **Otras unidades y órganos** autorizados | Centrales o periféricos | Autorizados por la consejería competente en asistencia a la ciudadanía |
 
 > **Trampa típica:** "¿Cuál **no** es una oficina de asistencia de la Comunidad?": las **oficinas provinciales** no existen (Sacyl 2023). Las departamentales están en la sede de las **consejerías** (JCyL 2024), no en las delegaciones. Los "puntos" están fuera de la capital de provincia.

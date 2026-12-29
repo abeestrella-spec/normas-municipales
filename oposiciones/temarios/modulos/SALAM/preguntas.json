@@ -1,376 +1,1276 @@
 [
-  {
-    "id": "SALAM-N001",
-    "enunciado": "Según el Real Decreto 1117/2025, la población oficial del municipio de Salamanca a 1 de enero de 2025 es de:",
-    "opciones": {
-      "a": "146.110 habitantes.",
-      "b": "144.825 habitantes.",
-      "c": "152.150 habitantes.",
-      "d": "328.779 habitantes."
-    },
-    "correcta": "a",
-    "cita": "RD 1117/2025 (BOE-A-2025-25362)",
-    "explicacion": "146.110 es la cifra oficial del municipio. 328.779 es la provincia; 152.150 es Logroño; 144.825 no figura en el RD.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+ {
+  "id": "SALAM-N001",
+  "enunciado": "Según el Real Decreto 1117/2025, la población oficial del municipio de Salamanca a 1 de enero de 2025 es de:",
+  "opciones": {
+   "a": "146.110 habitantes.",
+   "b": "144.825 habitantes.",
+   "c": "152.150 habitantes.",
+   "d": "328.779 habitantes."
   },
-  {
-    "id": "SALAM-N002",
-    "enunciado": "Por número de habitantes, Salamanca es, entre las capitales de Castilla y León:",
-    "opciones": {
-      "a": "La primera.",
-      "b": "La tercera, tras Valladolid y Burgos.",
-      "c": "La segunda, tras Valladolid.",
-      "d": "La cuarta, tras Valladolid, Burgos y León."
-    },
-    "correcta": "b",
-    "cita": "RD 1117/2025",
-    "explicacion": "Valladolid (302.614) y Burgos (177.402) superan a Salamanca (146.110), que supera a León (123.446).",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "a",
+  "cita": "RD 1117/2025 (BOE-A-2025-25362)",
+  "explicacion": "146.110 es la cifra oficial del municipio. 328.779 es la provincia; 152.150 es Logroño; 144.825 no figura en el RD.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N002",
+  "enunciado": "Por número de habitantes, Salamanca es, entre las capitales de Castilla y León:",
+  "opciones": {
+   "a": "La primera.",
+   "b": "La tercera, tras Valladolid y Burgos.",
+   "c": "La segunda, tras Valladolid.",
+   "d": "La cuarta, tras Valladolid, Burgos y León."
   },
-  {
-    "id": "SALAM-N003",
-    "enunciado": "La Universidad de Salamanca fue fundada en:",
-    "opciones": {
-      "a": "1255, por el papa Alejandro IV.",
-      "b": "1254, por Alfonso X el Sabio.",
-      "c": "1218, por Alfonso IX de León.",
-      "d": "1218, por Fernando III el Santo."
-    },
-    "correcta": "c",
-    "cita": "Universidad de Salamanca, página de historia",
-    "explicacion": "Alfonso IX la funda en 1218. Alfonso X la dota en 1254 y Alejandro IV reconoce la validez universal de sus grados en 1255. Fernando III no es el fundador.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "b",
+  "cita": "RD 1117/2025",
+  "explicacion": "Valladolid (302.614) y Burgos (177.402) superan a Salamanca (146.110), que supera a León (123.446).",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N003",
+  "enunciado": "La Universidad de Salamanca fue fundada en:",
+  "opciones": {
+   "a": "1255, por el papa Alejandro IV.",
+   "b": "1254, por Alfonso X el Sabio.",
+   "c": "1218, por Alfonso IX de León.",
+   "d": "1218, por Fernando III el Santo."
   },
-  {
-    "id": "SALAM-N004",
-    "enunciado": "La Ciudad Vieja de Salamanca fue declarada Patrimonio de la Humanidad por la UNESCO en el año:",
-    "opciones": {
-      "a": "1985.",
-      "b": "2002.",
-      "c": "1993.",
-      "d": "1988."
-    },
-    "correcta": "d",
-    "cita": "UNESCO, ficha 381",
-    "explicacion": "1988. 2002 es el año de la Capitalidad Europea de la Cultura; las otras fechas no corresponden a Salamanca.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "c",
+  "cita": "Universidad de Salamanca, página de historia",
+  "explicacion": "Alfonso IX la funda en 1218. Alfonso X la dota en 1254 y Alejandro IV reconoce la validez universal de sus grados en 1255. Fernando III no es el fundador.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N004",
+  "enunciado": "La Ciudad Vieja de Salamanca fue declarada Patrimonio de la Humanidad por la UNESCO en el año:",
+  "opciones": {
+   "a": "1985.",
+   "b": "2002.",
+   "c": "1993.",
+   "d": "1988."
   },
-  {
-    "id": "SALAM-N005",
-    "enunciado": "¿En qué año fue Salamanca Capital Europea de la Cultura?",
-    "opciones": {
-      "a": "2002.",
-      "b": "1998.",
-      "c": "1992.",
-      "d": "2016."
-    },
-    "correcta": "a",
-    "cita": "Guía de recursos turísticos municipal (2025)",
-    "explicacion": "2002. Las otras fechas no corresponden a la capitalidad cultural de Salamanca; no confundir con 1988, año de Patrimonio de la Humanidad.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "d",
+  "cita": "UNESCO, ficha 381",
+  "explicacion": "1988. 2002 es el año de la Capitalidad Europea de la Cultura; las otras fechas no corresponden a Salamanca.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N005",
+  "enunciado": "¿En qué año fue Salamanca Capital Europea de la Cultura?",
+  "opciones": {
+   "a": "2002.",
+   "b": "1998.",
+   "c": "1992.",
+   "d": "2016."
   },
-  {
-    "id": "SALAM-N006",
-    "enunciado": "La Plaza Mayor de Salamanca se construyó según planos de:",
-    "opciones": {
-      "a": "Rodrigo Gil de Hontañón, entre 1513 y 1560.",
-      "b": "Alberto de Churriguera, entre 1729 y 1755.",
-      "c": "Juan de Herrera, entre 1563 y 1584.",
-      "d": "Andrés de Vandelvira, entre 1700 y 1710."
-    },
-    "correcta": "b",
-    "cita": "UNESCO, ficha 381",
-    "explicacion": "Comenzó en 1729 con planos de Alberto de Churriguera y se terminó en 1755. Gil de Hontañón se asocia al Palacio de La Salina; Herrera, a El Escorial.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "a",
+  "cita": "Guía de recursos turísticos municipal (2025)",
+  "explicacion": "2002. Las otras fechas no corresponden a la capitalidad cultural de Salamanca; no confundir con 1988, año de Patrimonio de la Humanidad.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N006",
+  "enunciado": "La Plaza Mayor de Salamanca se construyó según planos de:",
+  "opciones": {
+   "a": "Rodrigo Gil de Hontañón, entre 1513 y 1560.",
+   "b": "Alberto de Churriguera, entre 1729 y 1755.",
+   "c": "Juan de Herrera, entre 1563 y 1584.",
+   "d": "Andrés de Vandelvira, entre 1700 y 1710."
   },
-  {
-    "id": "SALAM-N007",
-    "enunciado": "Según el art. 5 del Reglamento Orgánico, en el primer cuartel del escudo de Salamanca aparece:",
-    "opciones": {
-      "a": "Un castillo y un león rampante.",
-      "b": "Cuatro palos de gules con bordura de azur.",
-      "c": "Un puente de piedra con un toro y una higuera.",
-      "d": "La fachada de la Universidad."
-    },
-    "correcta": "c",
-    "cita": "art. 5 ROF Ayto. Salamanca",
-    "explicacion": "El primer cuartel lleva el puente, el toro y la higuera; el segundo, los cuatro palos de gules con bordura y cruces. Castillo y león son de Castilla y León.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "b",
+  "cita": "UNESCO, ficha 381",
+  "explicacion": "Comenzó en 1729 con planos de Alberto de Churriguera y se terminó en 1755. Gil de Hontañón se asocia al Palacio de La Salina; Herrera, a El Escorial.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N007",
+  "enunciado": "Según el art. 5 del Reglamento Orgánico, en el primer cuartel del escudo de Salamanca aparece:",
+  "opciones": {
+   "a": "Un castillo y un león rampante.",
+   "b": "Cuatro palos de gules con bordura de azur.",
+   "c": "Un puente de piedra con un toro y una higuera.",
+   "d": "La fachada de la Universidad."
   },
-  {
-    "id": "SALAM-N008",
-    "enunciado": "Los patronos de la ciudad de Salamanca, cuyas festividades son fiestas locales, son:",
-    "opciones": {
-      "a": "San Isidro y la Virgen de la Peña de Francia.",
-      "b": "San Juan Bautista y la Virgen de la Asunción.",
-      "c": "Santo Tomás de Aquino y la Virgen del Carmen.",
-      "d": "San Juan de Sahagún y la Virgen de la Vega."
-    },
-    "correcta": "d",
-    "cita": "Notas de prensa municipales (fiestas locales)",
-    "explicacion": "San Juan de Sahagún (12 de junio) y la Virgen de la Vega (8 de septiembre).",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "c",
+  "cita": "art. 5 ROF Ayto. Salamanca",
+  "explicacion": "El primer cuartel lleva el puente, el toro y la higuera; el segundo, los cuatro palos de gules con bordura y cruces. Castillo y león son de Castilla y León.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N008",
+  "enunciado": "Los patronos de la ciudad de Salamanca, cuyas festividades son fiestas locales, son:",
+  "opciones": {
+   "a": "San Isidro y la Virgen de la Peña de Francia.",
+   "b": "San Juan Bautista y la Virgen de la Asunción.",
+   "c": "Santo Tomás de Aquino y la Virgen del Carmen.",
+   "d": "San Juan de Sahagún y la Virgen de la Vega."
   },
-  {
-    "id": "SALAM-N009",
-    "enunciado": "La festividad de la Virgen de la Vega, patrona de Salamanca, se celebra el:",
-    "opciones": {
-      "a": "8 de septiembre.",
-      "b": "15 de agosto.",
-      "c": "12 de junio.",
-      "d": "12 de octubre."
-    },
-    "correcta": "a",
-    "cita": "Notas de prensa municipales",
-    "explicacion": "8 de septiembre. El 12 de junio es San Juan de Sahagún.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "d",
+  "cita": "Notas de prensa municipales (fiestas locales)",
+  "explicacion": "San Juan de Sahagún (12 de junio) y la Virgen de la Vega (8 de septiembre).",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N009",
+  "enunciado": "La festividad de la Virgen de la Vega, patrona de Salamanca, se celebra el:",
+  "opciones": {
+   "a": "8 de septiembre.",
+   "b": "15 de agosto.",
+   "c": "12 de junio.",
+   "d": "12 de octubre."
   },
-  {
-    "id": "SALAM-N010",
-    "enunciado": "El Lunes de Aguas se celebra en Salamanca comiendo en el campo y en las riberas del Tormes:",
-    "opciones": {
-      "a": "El farinato.",
-      "b": "El hornazo.",
-      "c": "La chanfaina.",
-      "d": "El cochinillo."
-    },
-    "correcta": "b",
-    "cita": "Nota municipal 20-4-2020",
-    "explicacion": "El hornazo es el producto vinculado al Lunes de Aguas, fiesta con raíces en el siglo XVI.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "a",
+  "cita": "Notas de prensa municipales",
+  "explicacion": "8 de septiembre. El 12 de junio es San Juan de Sahagún.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N010",
+  "enunciado": "El Lunes de Aguas se celebra en Salamanca comiendo en el campo y en las riberas del Tormes:",
+  "opciones": {
+   "a": "El farinato.",
+   "b": "El hornazo.",
+   "c": "La chanfaina.",
+   "d": "El cochinillo."
   },
-  {
-    "id": "SALAM-N011",
-    "enunciado": "Según el documento ambiental municipal basado en el PGOU, la extensión del término municipal de Salamanca es de unos:",
-    "opciones": {
-      "a": "12 km².",
-      "b": "98 km².",
-      "c": "39 km².",
-      "d": "12.350 km²."
-    },
-    "correcta": "c",
-    "cita": "Documento ambiental municipal (PGOU)",
-    "explicacion": "Unos 39 km². 12.350 km² es la provincia.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "b",
+  "cita": "Nota municipal 20-4-2020",
+  "explicacion": "El hornazo es el producto vinculado al Lunes de Aguas, fiesta con raíces en el siglo XVI.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N011",
+  "enunciado": "Según el documento ambiental municipal basado en el PGOU, la extensión del término municipal de Salamanca es de unos:",
+  "opciones": {
+   "a": "12 km².",
+   "b": "98 km².",
+   "c": "39 km².",
+   "d": "12.350 km²."
   },
-  {
-    "id": "SALAM-N012",
-    "enunciado": "¿Sobre qué río se asienta Salamanca?",
-    "opciones": {
-      "a": "Duero.",
-      "b": "Pisuerga.",
-      "c": "Águeda.",
-      "d": "Tormes."
-    },
-    "correcta": "d",
-    "cita": "Documento ambiental municipal",
-    "explicacion": "El Tormes. El Duero es el río principal de la cuenca, el Pisuerga pasa por Valladolid y el Águeda por Ciudad Rodrigo.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "c",
+  "cita": "Documento ambiental municipal (PGOU)",
+  "explicacion": "Unos 39 km². 12.350 km² es la provincia.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N012",
+  "enunciado": "¿Sobre qué río se asienta Salamanca?",
+  "opciones": {
+   "a": "Duero.",
+   "b": "Pisuerga.",
+   "c": "Águeda.",
+   "d": "Tormes."
   },
-  {
-    "id": "SALAM-N013",
-    "enunciado": "Una patrulla recibe aviso en el barrio de Tejares. ¿En qué zona de la ciudad está?",
-    "opciones": {
-      "a": "En la margen izquierda del Tormes, entre el río y el arroyo del Zurguén.",
-      "b": "En la margen derecha del Tormes, junto a la Alamedilla.",
-      "c": "Al norte, junto a Garrido.",
-      "d": "En el casco histórico, junto a la Plaza Mayor."
-    },
-    "correcta": "a",
-    "cita": "Guía de ordenación sanitaria (Junta CyL); itinerarios EDUSI",
-    "explicacion": "Tejares está al sur del Tormes, entre el río y el arroyo del Zurguén. Fue municipio independiente hasta los años sesenta.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "d",
+  "cita": "Documento ambiental municipal",
+  "explicacion": "El Tormes. El Duero es el río principal de la cuenca, el Pisuerga pasa por Valladolid y el Águeda por Ciudad Rodrigo.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N013",
+  "enunciado": "Una patrulla recibe aviso en el barrio de Tejares. ¿En qué zona de la ciudad está?",
+  "opciones": {
+   "a": "En la margen izquierda del Tormes, entre el río y el arroyo del Zurguén.",
+   "b": "En la margen derecha del Tormes, junto a la Alamedilla.",
+   "c": "Al norte, junto a Garrido.",
+   "d": "En el casco histórico, junto a la Plaza Mayor."
   },
-  {
-    "id": "SALAM-N014",
-    "enunciado": "Según el informe municipal de percepción ciudadana 2023, ¿en cuántas zonas urbanas se divide la ciudad?",
-    "opciones": {
-      "a": "Cinco.",
-      "b": "Siete.",
-      "c": "Ocho.",
-      "d": "Once."
-    },
-    "correcta": "b",
-    "cita": "Informe de percepción ciudadana 2023 (Ayto.)",
-    "explicacion": "Siete zonas. Ocho son las Zonas de Acción Social (CEAS) y once las zonas básicas de salud urbanas.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "a",
+  "cita": "Guía de ordenación sanitaria (Junta CyL); itinerarios EDUSI",
+  "explicacion": "Tejares está al sur del Tormes, entre el río y el arroyo del Zurguén. Fue municipio independiente hasta los años sesenta.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N014",
+  "enunciado": "Según el informe municipal de percepción ciudadana 2023, ¿en cuántas zonas urbanas se divide la ciudad?",
+  "opciones": {
+   "a": "Cinco.",
+   "b": "Siete.",
+   "c": "Ocho.",
+   "d": "Once."
   },
-  {
-    "id": "SALAM-N015",
-    "enunciado": "Los barrios de Pizarrales, Vidal, Blanco, Capuchinos y El Carmen pertenecen, en la zonificación municipal, a la:",
-    "opciones": {
-      "a": "Zona I.",
-      "b": "Zona III.",
-      "c": "Zona IV.",
-      "d": "Zona VII."
-    },
-    "correcta": "c",
-    "cita": "Informe de percepción ciudadana 2023",
-    "explicacion": "Zona IV. La I es el centro, la III San Bernardo-Carmelitas y la VII los barrios del sur del Tormes.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "b",
+  "cita": "Informe de percepción ciudadana 2023 (Ayto.)",
+  "explicacion": "Siete zonas. Ocho son las Zonas de Acción Social (CEAS) y once las zonas básicas de salud urbanas.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N015",
+  "enunciado": "Los barrios de Pizarrales, Vidal, Blanco, Capuchinos y El Carmen pertenecen, en la zonificación municipal, a la:",
+  "opciones": {
+   "a": "Zona I.",
+   "b": "Zona III.",
+   "c": "Zona IV.",
+   "d": "Zona VII."
   },
-  {
-    "id": "SALAM-N016",
-    "enunciado": "En el supuesto práctico de 2023, el conductor huyó por la Gran Vía, la plaza de España, la avenida de Mirat, la Puerta de Zamora y el paseo de Carmelitas. ¿Por qué paseo continuaba ese recorrido de ronda del centro?",
-    "opciones": {
-      "a": "Paseo de los Madroños.",
-      "b": "Paseo del Rollo.",
-      "c": "Paseo de la Estación.",
-      "d": "Paseo de San Vicente."
-    },
-    "correcta": "d",
-    "cita": "Segundo ejercicio PL Salamanca 2023",
-    "explicacion": "Seguía por el paseo de San Vicente, donde fue interceptado. El Rollo, la Estación y los Madroños están al este y al norte, fuera de la ronda.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "c",
+  "cita": "Informe de percepción ciudadana 2023",
+  "explicacion": "Zona IV. La I es el centro, la III San Bernardo-Carmelitas y la VII los barrios del sur del Tormes.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N016",
+  "enunciado": "En el supuesto práctico de 2023, el conductor huyó por la Gran Vía, la plaza de España, la avenida de Mirat, la Puerta de Zamora y el paseo de Carmelitas. ¿Por qué paseo continuaba ese recorrido de ronda del centro?",
+  "opciones": {
+   "a": "Paseo de los Madroños.",
+   "b": "Paseo del Rollo.",
+   "c": "Paseo de la Estación.",
+   "d": "Paseo de San Vicente."
   },
-  {
-    "id": "SALAM-N017",
-    "enunciado": "¿Cuántos municipios forman el Área Funcional Estable de Salamanca según la Ley 9/2014 de Castilla y León?",
-    "opciones": {
-      "a": "24.",
-      "b": "18.",
-      "c": "12.",
-      "d": "36."
-    },
-    "correcta": "a",
-    "cita": "Ley 9/2014, anexo (BOE-A-2014-13305)",
-    "explicacion": "24 municipios, incluida la capital (código SA08). 36 es el número de zonas básicas de salud del área sanitaria.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "d",
+  "cita": "Segundo ejercicio PL Salamanca 2023",
+  "explicacion": "Seguía por el paseo de San Vicente, donde fue interceptado. El Rollo, la Estación y los Madroños están al este y al norte, fuera de la ronda.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N017",
+  "enunciado": "¿Cuántos municipios forman el Área Funcional Estable de Salamanca según la Ley 9/2014 de Castilla y León?",
+  "opciones": {
+   "a": "24.",
+   "b": "18.",
+   "c": "12.",
+   "d": "36."
   },
-  {
-    "id": "SALAM-N018",
-    "enunciado": "¿Cuál de estos municipios NO forma parte del Área Funcional Estable de Salamanca?",
-    "opciones": {
-      "a": "Villamayor.",
-      "b": "Alba de Tormes.",
-      "c": "Carbajosa de la Sagrada.",
-      "d": "Santa Marta de Tormes."
-    },
-    "correcta": "b",
-    "cita": "Ley 9/2014, anexo",
-    "explicacion": "Alba de Tormes no está en el anexo. Villamayor, Santa Marta y Carbajosa sí.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "a",
+  "cita": "Ley 9/2014, anexo (BOE-A-2014-13305)",
+  "explicacion": "24 municipios, incluida la capital (código SA08). 36 es el número de zonas básicas de salud del área sanitaria.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N018",
+  "enunciado": "¿Cuál de estos municipios NO forma parte del Área Funcional Estable de Salamanca?",
+  "opciones": {
+   "a": "Villamayor.",
+   "b": "Alba de Tormes.",
+   "c": "Carbajosa de la Sagrada.",
+   "d": "Santa Marta de Tormes."
   },
-  {
-    "id": "SALAM-N019",
-    "enunciado": "Un vecino pide a una patrulla de la Policía Local de Salamanca que acuda a una pelea en una urbanización de Villares de la Reina. Según la LO 2/1986, los agentes:",
-    "opciones": {
-      "a": "Pueden actuar porque Villares pertenece al Área Funcional de Salamanca.",
-      "b": "Pueden actuar siempre que sea de noche.",
-      "c": "Solo pueden actuar en su término municipal, salvo situaciones de emergencia y previo requerimiento de las autoridades competentes.",
-      "d": "Pueden actuar si lo autoriza el concejal de Seguridad."
-    },
-    "correcta": "c",
-    "cita": "art. 51.3 LO 2/1986",
-    "explicacion": "La Policía Local actúa solo en su municipio, salvo emergencia y previo requerimiento. El área funcional no amplía la competencia; ni la hora ni un concejal lo permiten.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "b",
+  "cita": "Ley 9/2014, anexo",
+  "explicacion": "Alba de Tormes no está en el anexo. Villamayor, Santa Marta y Carbajosa sí.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N019",
+  "enunciado": "Un vecino pide a una patrulla de la Policía Local de Salamanca que acuda a una pelea en una urbanización de Villares de la Reina. Según la LO 2/1986, los agentes:",
+  "opciones": {
+   "a": "Pueden actuar porque Villares pertenece al Área Funcional de Salamanca.",
+   "b": "Pueden actuar siempre que sea de noche.",
+   "c": "Solo pueden actuar en su término municipal, salvo situaciones de emergencia y previo requerimiento de las autoridades competentes.",
+   "d": "Pueden actuar si lo autoriza el concejal de Seguridad."
   },
-  {
-    "id": "SALAM-N020",
-    "enunciado": "En 2025, según el Ayuntamiento con datos de la Encuesta de Ocupación Hotelera del INE, Salamanca recibió aproximadamente:",
-    "opciones": {
-      "a": "235.000 viajeros.",
-      "b": "450.000 viajeros.",
-      "c": "1.500.000 viajeros.",
-      "d": "735.000 viajeros."
-    },
-    "correcta": "d",
-    "cita": "Nota municipal 26-1-2026",
-    "explicacion": "735.546 viajeros, récord histórico, con 1.173.734 pernoctaciones.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "c",
+  "cita": "art. 51.3 LO 2/1986",
+  "explicacion": "La Policía Local actúa solo en su municipio, salvo emergencia y previo requerimiento. El área funcional no amplía la competencia; ni la hora ni un concejal lo permiten.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N020",
+  "enunciado": "En 2025, según el Ayuntamiento con datos de la Encuesta de Ocupación Hotelera del INE, Salamanca recibió aproximadamente:",
+  "opciones": {
+   "a": "235.000 viajeros.",
+   "b": "450.000 viajeros.",
+   "c": "1.500.000 viajeros.",
+   "d": "735.000 viajeros."
   },
-  {
-    "id": "SALAM-N021",
-    "enunciado": "El edificio universitario más antiguo de Salamanca, hoy Rectorado, es:",
-    "opciones": {
-      "a": "El antiguo Hospital del Estudio, de 1413.",
-      "b": "El Colegio de San Bartolomé.",
-      "c": "El Palacio de Anaya.",
-      "d": "La Clerecía."
-    },
-    "correcta": "a",
-    "cita": "UNESCO, ficha 381",
-    "explicacion": "El Hospital del Estudio (1413). San Bartolomé (1401) es el primer colegio mayor; Anaya es neoclásico; la Clerecía es del XVII-XVIII.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
+  "correcta": "d",
+  "cita": "Nota municipal 26-1-2026",
+  "explicacion": "735.546 viajeros, récord histórico, con 1.173.734 pernoctaciones.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N021",
+  "enunciado": "El edificio universitario más antiguo de Salamanca, hoy Rectorado, es:",
+  "opciones": {
+   "a": "El antiguo Hospital del Estudio, de 1413.",
+   "b": "El Colegio de San Bartolomé.",
+   "c": "El Palacio de Anaya.",
+   "d": "La Clerecía."
   },
-  {
-    "id": "SALAM-N022",
-    "enunciado": "¿Qué conquistadores tomaron por primera vez la ciudad en el siglo III a. C., según la UNESCO?",
-    "opciones": {
-      "a": "Los romanos.",
-      "b": "Los cartagineses.",
-      "c": "Los visigodos.",
-      "d": "Los musulmanes."
-    },
-    "correcta": "b",
-    "cita": "UNESCO, ficha 381",
-    "explicacion": "Los cartagineses. Después fue asentamiento romano y estuvo bajo dominio musulmán hasta el siglo XI.",
-    "temas": {
-      "pl-ayto": 45
-    },
-    "probable": false
-  }
+  "correcta": "a",
+  "cita": "UNESCO, ficha 381",
+  "explicacion": "El Hospital del Estudio (1413). San Bartolomé (1401) es el primer colegio mayor; Anaya es neoclásico; la Clerecía es del XVII-XVIII.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-N022",
+  "enunciado": "¿Qué conquistadores tomaron por primera vez la ciudad en el siglo III a. C., según la UNESCO?",
+  "opciones": {
+   "a": "Los romanos.",
+   "b": "Los cartagineses.",
+   "c": "Los visigodos.",
+   "d": "Los musulmanes."
+  },
+  "correcta": "b",
+  "cita": "UNESCO, ficha 381",
+  "explicacion": "Los cartagineses. Después fue asentamiento romano y estuvo bajo dominio musulmán hasta el siglo XI.",
+  "temas": {},
+  "probable": false
+ },
+ {
+  "id": "SALAM-B002",
+  "enunciado": "Para preguntas de población en el examen, la cifra que debe darse por válida es:",
+  "opciones": {
+   "a": "La cifra oficial del último real decreto de población publicado en el BOE",
+   "b": "La del padrón provisional difundido por el Ayuntamiento",
+   "c": "La del último censo de vivienda",
+   "d": "La que publique la prensa local más reciente"
+  },
+  "correcta": "a",
+  "cita": "RD 1117/2025 (BOE-A-2025-25362)",
+  "explicacion": "Vale la cifra oficial del real decreto; la provisional de marzo de 2025 era 146.094.",
+  "seccion": "1. Cómo estudiar el tema 45: la ciudad donde vas a patrullar",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25362",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALAM-B003",
+  "enunciado": "En el supuesto práctico de 2025, el vehículo perseguido desde la avenida de Mirat por la avenida de Italia apareció después estacionado en:",
+  "opciones": {
+   "a": "La plaza de Anaya",
+   "b": "El paseo de Canalejas",
+   "c": "La calle Varillas",
+   "d": "La Cuesta de Sancti Spíritus"
+  },
+  "correcta": "d",
+  "cita": "Supuesto práctico oficial 2025 (texto del módulo, sección 1)",
+  "explicacion": "El vehículo se perdió cerca de la plaza de España y apareció en la Cuesta de Sancti Spíritus.",
+  "seccion": "1. Cómo estudiar el tema 45: la ciudad donde vas a patrullar",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: examen oficial del Ayuntamiento, comprobado en fuentes/texto/ayto-salamanca-policia"
+ },
+ {
+  "id": "SALAM-B004",
+  "enunciado": "En el supuesto práctico de 2023 del segundo ejercicio, el atropello se produjo en:",
+  "opciones": {
+   "a": "La calle Correhuela",
+   "b": "La calle Gran Vía",
+   "c": "El paseo de Canalejas",
+   "d": "La avenida de Italia"
+  },
+  "correcta": "b",
+  "cita": "Supuesto práctico oficial 2023 (enunciado, segundo ejercicio)",
+  "explicacion": "El supuesto empieza con una riña en un bar de la calle Correhuela; el atropello posterior se produce en la Gran Vía.",
+  "seccion": "1. Cómo estudiar el tema 45: la ciudad donde vas a patrullar",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: examen oficial del Ayuntamiento, comprobado en fuentes/texto/ayto-salamanca-policia; corregida"
+ },
+ {
+  "id": "SALAM-B005",
+  "enunciado": "La Jefatura de la Policía Local de Salamanca se encuentra en:",
+  "opciones": {
+   "a": "El paseo de Canalejas",
+   "b": "La calle Íscar Peyra",
+   "c": "La Plaza Mayor, 1",
+   "d": "La avenida de la Aldehuela"
+  },
+  "correcta": "d",
+  "cita": "Anuncio oficial del proceso selectivo 2021-22",
+  "explicacion": "La Jefatura está en la avenida de la Aldehuela, 43-63; la Casa Consistorial, en la Plaza Mayor, 1.",
+  "seccion": "1. Cómo estudiar el tema 45: la ciudad donde vas a patrullar",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: anuncios oficiales del Ayuntamiento, comprobado en fuentes/texto/ayto-salamanca-policia"
+ },
+ {
+  "id": "SALAM-B006",
+  "enunciado": "Según el RD 1117/2025, la población oficial de la provincia de Salamanca a 1 de enero de 2025 es de:",
+  "opciones": {
+   "a": "146.110 habitantes",
+   "b": "328.779 habitantes",
+   "c": "177.402 habitantes",
+   "d": "302.614 habitantes"
+  },
+  "correcta": "b",
+  "cita": "RD 1117/2025 (BOE-A-2025-25362)",
+  "explicacion": "328.779 es la provincia; 146.110, el municipio; 302.614 y 177.402 son Valladolid y Burgos.",
+  "seccion": "2. Ficha básica de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25362",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALAM-B007",
+  "enunciado": "Según el art. 5 del Reglamento Orgánico del Ayuntamiento de Salamanca, la bandera de la ciudad es de color:",
+  "opciones": {
+   "a": "Amarillo y rojo",
+   "b": "Morado",
+   "c": "Rojo carmesí",
+   "d": "Azul y blanco"
+  },
+  "correcta": "c",
+  "cita": "art. 5 Reglamento Orgánico del Ayuntamiento de Salamanca",
+  "explicacion": "La bandera es rojo carmesí con el escudo.",
+  "seccion": "2. Ficha básica de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B008",
+  "enunciado": "El tratamiento que corresponde al Ayuntamiento de Salamanca es el de:",
+  "opciones": {
+   "a": "Muy Ilustre",
+   "b": "Honorable",
+   "c": "Ilustrísimo",
+   "d": "Excelentísimo"
+  },
+  "correcta": "d",
+  "cita": "art. 5 Reglamento Orgánico del Ayuntamiento de Salamanca",
+  "explicacion": "El Ayuntamiento tiene tratamiento de Excelentísimo.",
+  "seccion": "2. Ficha básica de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B009",
+  "enunciado": "En el segundo cuartel del escudo de Salamanca, de oro, figuran:",
+  "opciones": {
+   "a": "Cuatro palos de gules con bordura de azur y ocho cruces de plata",
+   "b": "Un puente de piedra con un toro y una higuera",
+   "c": "Dos leones rampantes",
+   "d": "Una torre de piedra sobre ondas de agua"
+  },
+  "correcta": "a",
+  "cita": "art. 5 Reglamento Orgánico del Ayuntamiento de Salamanca",
+  "explicacion": "El puente, el toro y la higuera están en el primer cuartel.",
+  "seccion": "2. Ficha básica de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B010",
+  "enunciado": "El código INE del municipio de Salamanca, que figura en el anexo de la Ley 9/2014, es:",
+  "opciones": {
+   "a": "37001",
+   "b": "37274",
+   "c": "37008",
+   "d": "37002"
+  },
+  "correcta": "b",
+  "cita": "anexo Ley 9/2014 de Castilla y León",
+  "explicacion": "37274 es el código INE; 37001 y 37002 son códigos postales.",
+  "seccion": "2. Ficha básica de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-13305#an",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALAM-B011",
+  "enunciado": "La ciudad histórica de Salamanca se levanta sobre tesos situados en:",
+  "opciones": {
+   "a": "La margen izquierda del Tormes",
+   "b": "La ribera del Duero",
+   "c": "La margen derecha del Tormes",
+   "d": "Una isla del Tormes"
+  },
+  "correcta": "c",
+  "cita": "Documento ambiental municipal (PGOU)",
+  "explicacion": "El casco histórico está en la margen derecha (norte); al sur quedan los barrios trastormesinos.",
+  "seccion": "3. Geografía física",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B012",
+  "enunciado": "El origen de la ciudad de Salamanca se sitúa en:",
+  "opciones": {
+   "a": "El Teso de las Catedrales",
+   "b": "El Teso de la Feria",
+   "c": "La Peña Celestina",
+   "d": "El Cerro de San Vicente"
+  },
+  "correcta": "d",
+  "cita": "Guía turística municipal (Museo del Cerro de San Vicente)",
+  "explicacion": "Allí hubo población hace unos 2.700 años.",
+  "seccion": "3. Geografía física",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B013",
+  "enunciado": "Según el documento ambiental municipal, el arroyo que llega a la ciudad por el sur y separa Tejares de San José y Zurguén es el:",
+  "opciones": {
+   "a": "Río Alagón",
+   "b": "Arroyo de la Encina",
+   "c": "Arroyo del Zurguén",
+   "d": "Arroyo de los Mártires"
+  },
+  "correcta": "c",
+  "cita": "Documento ambiental municipal (PGOU)",
+  "explicacion": "El arroyo del Zurguén es el afluente urbano del Tormes.",
+  "seccion": "3. Geografía física",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B014",
+  "enunciado": "Según los datos del PGOU, la temperatura media anual de Salamanca es de unos:",
+  "opciones": {
+   "a": "8 °C",
+   "b": "16 °C",
+   "c": "20 °C",
+   "d": "12 °C"
+  },
+  "correcta": "d",
+  "cita": "Documento ambiental municipal (PGOU)",
+  "explicacion": "Unos 12 °C de media; julio 21,4 °C y enero 3,6 °C.",
+  "seccion": "3. Geografía física",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B015",
+  "enunciado": "Según el documento ambiental municipal, los vientos dominantes en Salamanca son de componente:",
+  "opciones": {
+   "a": "Oeste, suroeste y noroeste",
+   "b": "Sur y sureste",
+   "c": "Norte exclusivamente",
+   "d": "Este y sureste"
+  },
+  "correcta": "a",
+  "cita": "Documento ambiental municipal (PGOU)",
+  "explicacion": "Predominan los vientos del oeste, suroeste y noroeste, en general flojos.",
+  "seccion": "3. Geografía física",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B016",
+  "enunciado": "El sustrato geológico de la ciudad, según el documento ambiental municipal, está formado principalmente por:",
+  "opciones": {
+   "a": "Areniscas y conglomerados del Paleógeno",
+   "b": "Granitos del Paleozoico",
+   "c": "Basaltos volcánicos",
+   "d": "Calizas del Jurásico"
+  },
+  "correcta": "a",
+  "cita": "Documento ambiental municipal (PGOU)",
+  "explicacion": "Es la «Formación areniscas de Salamanca».",
+  "seccion": "3. Geografía física",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B017",
+  "enunciado": "El rey que dotó y organizó la Universidad de Salamanca en 1254 fue:",
+  "opciones": {
+   "a": "Alfonso IX de León",
+   "b": "Fernando III",
+   "c": "Alfonso VI",
+   "d": "Alfonso X"
+  },
+  "correcta": "d",
+  "cita": "Universidad de Salamanca, página de historia",
+  "explicacion": "Alfonso IX la fundó en 1218; Alfonso X la dotó y organizó en 1254.",
+  "seccion": "4. Historia de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B018",
+  "enunciado": "El papa que en 1255 reconoció la validez universal de los grados de la Universidad de Salamanca fue:",
+  "opciones": {
+   "a": "Bonifacio VIII",
+   "b": "Alejandro IV",
+   "c": "Inocencio III",
+   "d": "Benedicto XIII"
+  },
+  "correcta": "b",
+  "cita": "Universidad de Salamanca, página de historia",
+  "explicacion": "La bula de Alejandro IV es de 1255.",
+  "seccion": "4. Historia de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B019",
+  "enunciado": "La repoblación cristiana de Salamanca a finales del siglo XI fue encomendada por Alfonso VI a:",
+  "opciones": {
+   "a": "Fernando I",
+   "b": "Raimundo de Borgoña",
+   "c": "Rodrigo Díaz de Vivar",
+   "d": "Alfonso IX de León"
+  },
+  "correcta": "b",
+  "cita": "UNESCO, ficha «Ciudad Vieja de Salamanca»",
+  "explicacion": "Alfonso VI encomendó la repoblación a Raimundo de Borgoña.",
+  "seccion": "4. Historia de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B020",
+  "enunciado": "Según la guía turística municipal, el primer colegio mayor de Salamanca, fundado en 1401, fue el:",
+  "opciones": {
+   "a": "Colegio de la Compañía de Jesús",
+   "b": "Colegio de Calatrava",
+   "c": "Colegio del Arzobispo Fonseca",
+   "d": "Colegio de San Bartolomé"
+  },
+  "correcta": "d",
+  "cita": "Guía turística municipal",
+  "explicacion": "El Colegio de San Bartolomé (1401) fue el primer colegio mayor.",
+  "seccion": "4. Historia de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B021",
+  "enunciado": "Siendo rector Miguel de Unamuno, la Universidad de Salamanca logró financiación estatal en el año:",
+  "opciones": {
+   "a": "1936",
+   "b": "1918",
+   "c": "1904",
+   "d": "1898"
+  },
+  "correcta": "c",
+  "cita": "Universidad de Salamanca, página de historia",
+  "explicacion": "En 1904, con Unamuno como rector.",
+  "seccion": "4. Historia de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B022",
+  "enunciado": "El antiguo municipio de Tejares, independiente hasta entonces, se integró en Salamanca en:",
+  "opciones": {
+   "a": "1898",
+   "b": "Los años noventa del siglo XX",
+   "c": "Los años sesenta del siglo XX",
+   "d": "El siglo XVIII"
+  },
+  "correcta": "c",
+  "cita": "Itinerarios EDUSI Tormes+; documento ambiental municipal",
+  "explicacion": "Tejares fue municipio independiente hasta los años sesenta del siglo XX.",
+  "seccion": "4. Historia de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B023",
+  "enunciado": "¿Cuántos arcos tiene la Plaza Mayor de Salamanca?",
+  "opciones": {
+   "a": "88",
+   "b": "64",
+   "c": "72",
+   "d": "100"
+  },
+  "correcta": "a",
+  "cita": "Guía turística municipal",
+  "explicacion": "La Plaza Mayor barroca tiene 88 arcos.",
+  "seccion": "5. Patrimonio y cultura",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B024",
+  "enunciado": "Las obras de la Plaza Mayor de Salamanca se desarrollaron entre los años:",
+  "opciones": {
+   "a": "1710 y 1729",
+   "b": "1650 y 1700",
+   "c": "1729 y 1755",
+   "d": "1755 y 1788"
+  },
+  "correcta": "c",
+  "cita": "UNESCO; Guía turística municipal",
+  "explicacion": "Felipe V decidió su construcción en 1710; las obras fueron de 1729 a 1755.",
+  "seccion": "5. Patrimonio y cultura",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B025",
+  "enunciado": "La UNESCO declaró la Ciudad Vieja de Salamanca Patrimonio de la Humanidad con arreglo a los criterios:",
+  "opciones": {
+   "a": "i, iii y vi",
+   "b": "iv, v y vi",
+   "c": "ii, iii y v",
+   "d": "i, ii y iv"
+  },
+  "correcta": "d",
+  "cita": "UNESCO, ficha «Ciudad Vieja de Salamanca»",
+  "explicacion": "La inscripción de 1988 se hizo con los criterios i, ii y iv.",
+  "seccion": "5. Patrimonio y cultura",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B026",
+  "enunciado": "La Casa Lis, junto a la muralla y sobre el río, alberga un museo de:",
+  "opciones": {
+   "a": "Historia de la Universidad",
+   "b": "Artes decorativas (Art Nouveau y Art Déco)",
+   "c": "Arqueología prerromana",
+   "d": "Arte sacro"
+  },
+  "correcta": "b",
+  "cita": "Guía turística municipal",
+  "explicacion": "La Casa Lis es el museo de Art Nouveau y Art Déco.",
+  "seccion": "5. Patrimonio y cultura",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B027",
+  "enunciado": "El Parque de la Alamedilla, situado en la Zona II, es un parque urbano que data de:",
+  "opciones": {
+   "a": "1918",
+   "b": "1755",
+   "c": "1988",
+   "d": "1863"
+  },
+  "correcta": "d",
+  "cita": "Guía turística municipal",
+  "explicacion": "El parque de la Alamedilla es de 1863.",
+  "seccion": "5. Patrimonio y cultura",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B028",
+  "enunciado": "En la festividad de San Juan de Sahagún, el 12 de junio, el Ayuntamiento entrega:",
+  "opciones": {
+   "a": "Las Medallas de Oro de la ciudad",
+   "b": "El pregón de Ferias",
+   "c": "Las llaves de la ciudad al Rector",
+   "d": "Los premios de la tuna"
+  },
+  "correcta": "a",
+  "cita": "Notas de prensa municipales",
+  "explicacion": "El día del patrón se entregan las Medallas de Oro de la ciudad.",
+  "seccion": "5. Patrimonio y cultura",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B029",
+  "enunciado": "Según los datos municipales, el Lunes de Aguas tiene sus raíces en el siglo:",
+  "opciones": {
+   "a": "XVIII",
+   "b": "XVI",
+   "c": "XIX",
+   "d": "XII"
+  },
+  "correcta": "b",
+  "cita": "Notas de prensa municipales",
+  "explicacion": "Tiene raíces en el siglo XVI y conmemora el fin de la abstinencia de carne de Cuaresma.",
+  "seccion": "5. Patrimonio y cultura",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B030",
+  "enunciado": "Según la nota de la Universidad de 20-11-2025, el número aproximado de matriculados en la Universidad de Salamanca en el curso 2025-2026 es de:",
+  "opciones": {
+   "a": "40.000",
+   "b": "60.000",
+   "c": "15.000",
+   "d": "23.000"
+  },
+  "correcta": "a",
+  "cita": "Universidad de Salamanca, nota de prensa de 20-11-2025",
+  "explicacion": "Unos 40.000 contando grado (23.282), máster, doctorado, títulos propios y otros.",
+  "seccion": "6. Geografía económica",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B031",
+  "enunciado": "En 2025, según el Ayuntamiento con datos del INE, la estancia media de los viajeros en los hoteles de Salamanca fue de:",
+  "opciones": {
+   "a": "1,60 noches",
+   "b": "2,50 noches",
+   "c": "3,20 noches",
+   "d": "1,10 noches"
+  },
+  "correcta": "a",
+  "cita": "Ayuntamiento de Salamanca, datos de la Encuesta de Ocupación Hotelera del INE (2025)",
+  "explicacion": "La estancia media fue de 1,60 noches.",
+  "seccion": "6. Geografía económica",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B032",
+  "enunciado": "En 2025, el número de viajeros internacionales alojados en hoteles de Salamanca, récord histórico, fue de:",
+  "opciones": {
+   "a": "1.173.734",
+   "b": "288.201",
+   "c": "735.546",
+   "d": "146.110"
+  },
+  "correcta": "b",
+  "cita": "Ayuntamiento de Salamanca, datos de la Encuesta de Ocupación Hotelera del INE (2025)",
+  "explicacion": "288.201 internacionales; 735.546 viajeros en total; 1.173.734 pernoctaciones.",
+  "seccion": "6. Geografía económica",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B033",
+  "enunciado": "Los Cursos Internacionales de español de la Universidad de Salamanca reciben al año más de:",
+  "opciones": {
+   "a": "5.100 alumnos presenciales",
+   "b": "23.000 alumnos presenciales",
+   "c": "500 alumnos presenciales",
+   "d": "40.000 alumnos presenciales"
+  },
+  "correcta": "a",
+  "cita": "Universidad de Salamanca, nota de prensa de 20-11-2025",
+  "explicacion": "Más de 5.100 alumnos presenciales al año.",
+  "seccion": "6. Geografía económica",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B034",
+  "enunciado": "Una patrulla de la Policía Local de Salamanca recibe aviso de un robo en una nave de un polígono de Carbajosa de la Sagrada. Debe tenerse en cuenta que:",
+  "opciones": {
+   "a": "La Policía Local de Salamanca es siempre competente en el área funcional",
+   "b": "Está dentro del término municipal de Salamanca",
+   "c": "Ese polígono está fuera del término municipal y, por tanto, del ámbito territorial ordinario de la Policía Local de Salamanca",
+   "d": "Solo puede actuar si lo autoriza el Pleno de Salamanca"
+  },
+  "correcta": "c",
+  "cita": "art. 51.3 LO 2/1986",
+  "explicacion": "La industria está en gran parte en el alfoz; la Policía Local solo actúa en su término salvo emergencia y previo requerimiento.",
+  "seccion": "6. Geografía económica",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859#acincuentayuno",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALAM-B035",
+  "enunciado": "En la zonificación urbana del Ayuntamiento (informe de percepción ciudadana 2023), los barrios de Labradores, Salesas y Garrido Sur forman la:",
+  "opciones": {
+   "a": "Zona IV",
+   "b": "Zona VI",
+   "c": "Zona V",
+   "d": "Zona II"
+  },
+  "correcta": "c",
+  "cita": "Informe municipal de percepción ciudadana 2023",
+  "explicacion": "Zona V: Labradores, Salesas y Garrido Sur.",
+  "seccion": "7. Cómo se divide la ciudad",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B036",
+  "enunciado": "En la zonificación urbana municipal, los barrios de Hospital, San Bernardo, Carmelitas-Oeste y La Platina forman la:",
+  "opciones": {
+   "a": "Zona I",
+   "b": "Zona VII",
+   "c": "Zona III",
+   "d": "Zona II"
+  },
+  "correcta": "c",
+  "cita": "Informe municipal de percepción ciudadana 2023",
+  "explicacion": "Zona III: Hospital, San Bernardo, Carmelitas-Oeste y La Platina.",
+  "seccion": "7. Cómo se divide la ciudad",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B037",
+  "enunciado": "Según el IV Plan Municipal de Personas Mayores (2017), el número de Zonas de Acción Social (CEAS) de Salamanca es de:",
+  "opciones": {
+   "a": "Once",
+   "b": "Ocho",
+   "c": "Cinco",
+   "d": "Siete"
+  },
+  "correcta": "b",
+  "cita": "IV Plan Municipal de Personas Mayores (2017)",
+  "explicacion": "Ocho Zonas de Acción Social; siete zonas urbanas; once zonas básicas de salud urbanas.",
+  "seccion": "7. Cómo se divide la ciudad",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B038",
+  "enunciado": "Según la guía de ordenación sanitaria de la Junta, el Área de Salud de Salamanca tiene 36 zonas básicas de salud, de las que son urbanas:",
+  "opciones": {
+   "a": "7",
+   "b": "22",
+   "c": "3",
+   "d": "11"
+  },
+  "correcta": "d",
+  "cita": "Guía de ordenación sanitaria del Área de Salud de Salamanca (Junta de Castilla y León)",
+  "explicacion": "11 urbanas, 3 semiurbanas y 22 rurales.",
+  "seccion": "7. Cómo se divide la ciudad",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B039",
+  "enunciado": "Entre las zonas básicas de salud semiurbanas del Área de Salud de Salamanca figura:",
+  "opciones": {
+   "a": "Tejares",
+   "b": "Garrido Norte",
+   "c": "Santa Marta de Tormes",
+   "d": "Villamayor"
+  },
+  "correcta": "c",
+  "cita": "Guía de ordenación sanitaria del Área de Salud de Salamanca (Junta de Castilla y León)",
+  "explicacion": "Las tres semiurbanas son Béjar, Ciudad Rodrigo y Santa Marta de Tormes.",
+  "seccion": "7. Cómo se divide la ciudad",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B040",
+  "enunciado": "El Centro Municipal Integrado Julián Sánchez «El Charro» se encuentra en el barrio de:",
+  "opciones": {
+   "a": "El Rollo",
+   "b": "Tejares",
+   "c": "Garrido",
+   "d": "Pizarrales"
+  },
+  "correcta": "c",
+  "cita": "Carta de servicios de Participación Social del Ayuntamiento de Salamanca",
+  "explicacion": "Está en la plaza de la Concordia - calle Alfonso de Castro, 32 (37005), en Garrido.",
+  "seccion": "7. Cómo se divide la ciudad",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B041",
+  "enunciado": "La calle Varillas, la Rúa Mayor y la calle Libreros pertenecen, en la zonificación municipal, a la:",
+  "opciones": {
+   "a": "Zona V",
+   "b": "Zona I (centro histórico)",
+   "c": "Zona II",
+   "d": "Zona III"
+  },
+  "correcta": "b",
+  "cita": "Informe municipal de percepción ciudadana 2023 (zonificación); texto del módulo, sección 8",
+  "explicacion": "Son calles del centro histórico, la Zona I.",
+  "seccion": "8. Callejero por zonas para patrulla",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B042",
+  "enunciado": "El CMI Miraltormes, en la calle Lugo, 9, está situado en el entorno de:",
+  "opciones": {
+   "a": "Pizarrales, en la Zona IV",
+   "b": "Vistahermosa, en la Zona VII",
+   "c": "El Rollo, en la Zona II",
+   "d": "Garrido Norte, en la Zona VI"
+  },
+  "correcta": "c",
+  "cita": "Carta de servicios de Participación Social del Ayuntamiento de Salamanca",
+  "explicacion": "El CMI Miraltormes (C/ Lugo, 9, 37003) está en la zona del Rollo.",
+  "seccion": "8. Callejero por zonas para patrulla",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B043",
+  "enunciado": "El CEAS de San Bernardo se encuentra en:",
+  "opciones": {
+   "a": "La avenida de Villamayor",
+   "b": "La calle Juan de la Fuente",
+   "c": "La calle Ruiz de Zorrilla",
+   "d": "La plaza de Santa Cecilia"
+  },
+  "correcta": "a",
+  "cita": "IV Plan Municipal de Personas Mayores (2017)",
+  "explicacion": "CEAS San Bernardo: avenida de Villamayor, 55-67.",
+  "seccion": "8. Callejero por zonas para patrulla",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B044",
+  "enunciado": "El CEAS de San José, en la zona sur del Tormes, se ubica en:",
+  "opciones": {
+   "a": "La calle Lugo",
+   "b": "La plaza de Santa Cecilia",
+   "c": "La calle Alfonso de Castro",
+   "d": "La avenida de Villamayor"
+  },
+  "correcta": "b",
+  "cita": "IV Plan Municipal de Personas Mayores (2017)",
+  "explicacion": "CEAS San José: plaza de Santa Cecilia.",
+  "seccion": "8. Callejero por zonas para patrulla",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B045",
+  "enunciado": "El CMI Tejares se encuentra en:",
+  "opciones": {
+   "a": "La carretera de Ledesma",
+   "b": "La calle Ramón de Mesonero Romanos, 10-22",
+   "c": "La calle Profesor Lucas, 23",
+   "d": "La avenida Juan Pablo II, 26"
+  },
+  "correcta": "d",
+  "cita": "Carta de servicios de Participación Social del Ayuntamiento de Salamanca",
+  "explicacion": "CMI Tejares: avenida Juan Pablo II, 26; CMI Vistahermosa: Ramón de Mesonero Romanos, 10-22.",
+  "seccion": "8. Callejero por zonas para patrulla",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B046",
+  "enunciado": "El Puente Romano sobre el Tormes une el centro histórico con el barrio de:",
+  "opciones": {
+   "a": "San Bernardo",
+   "b": "Garrido",
+   "c": "El Rollo",
+   "d": "El Arrabal"
+  },
+  "correcta": "d",
+  "cita": "Guía turística municipal",
+  "explicacion": "El Puente Romano, peatonal, une el centro con el Arrabal.",
+  "seccion": "8. Callejero por zonas para patrulla",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B047",
+  "enunciado": "Según el código postal de los documentos municipales, la Plaza Mayor y la calle Íscar Peyra corresponden al:",
+  "opciones": {
+   "a": "37001",
+   "b": "37007",
+   "c": "37005",
+   "d": "37002"
+  },
+  "correcta": "d",
+  "cita": "Web municipal (direcciones de la Casa Consistorial y dependencias)",
+  "explicacion": "37002: Plaza Mayor e Íscar Peyra; 37005: Garrido; 37007: Barrio del Oeste.",
+  "seccion": "8. Callejero por zonas para patrulla",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B048",
+  "enunciado": "En la calle Papín (37007) se encuentra el Centro de Mayores del:",
+  "opciones": {
+   "a": "Barrio de Tejares",
+   "b": "Barrio del Oeste",
+   "c": "Barrio de Pizarrales",
+   "d": "Barrio de Garrido"
+  },
+  "correcta": "b",
+  "cita": "IV Plan Municipal de Personas Mayores (2017)",
+  "explicacion": "El Centro de Mayores del Barrio del Oeste está en la calle Papín.",
+  "seccion": "8. Callejero por zonas para patrulla",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ },
+ {
+  "id": "SALAM-B049",
+  "enunciado": "La ley de Castilla y León que prevé las áreas funcionales estables en torno a las grandes ciudades es la:",
+  "opciones": {
+   "a": "Ley 7/2013, de Ordenación, Servicios y Gobierno del Territorio",
+   "b": "Ley 9/2014, de 27 de noviembre",
+   "c": "Ley 1/1998, de Régimen Local de Castilla y León",
+   "d": "Ley 5/1999, de Urbanismo de Castilla y León"
+  },
+  "correcta": "a",
+  "cita": "art. 8 Ley 7/2013 de Castilla y León",
+  "explicacion": "La Ley 7/2013 (art. 8) define las áreas funcionales estables; la Ley 9/2014 las declaró.",
+  "seccion": "9. Zonas de influencia: el área funcional de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-11339#a8",
+  "revision": "BOE 2026-12-28: corregida"
+ },
+ {
+  "id": "SALAM-B050",
+  "enunciado": "El código del Área Funcional Estable de Salamanca en la Ley 9/2014 es:",
+  "opciones": {
+   "a": "SA08",
+   "b": "SA01",
+   "c": "SL37",
+   "d": "SA24"
+  },
+  "correcta": "a",
+  "cita": "anexo Ley 9/2014 de Castilla y León",
+  "explicacion": "El área funcional de Salamanca es la SA08, con 24 municipios.",
+  "seccion": "9. Zonas de influencia: el área funcional de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-13305#an",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALAM-B051",
+  "enunciado": "¿Cuál de los siguientes municipios forma parte del Área Funcional Estable de Salamanca según la Ley 9/2014?",
+  "opciones": {
+   "a": "Arapiles",
+   "b": "Guijuelo",
+   "c": "Ledesma",
+   "d": "Alba de Tormes"
+  },
+  "correcta": "a",
+  "cita": "anexo Ley 9/2014 de Castilla y León",
+  "explicacion": "Arapiles es uno de los 24 municipios del área; los otros no figuran en el anexo.",
+  "seccion": "9. Zonas de influencia: el área funcional de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-13305#an",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALAM-B052",
+  "enunciado": "Según el art. 51.3 de la LO 2/1986, los Cuerpos de Policía Local pueden actuar fuera del ámbito territorial de su municipio:",
+  "opciones": {
+   "a": "Siempre que el municipio pertenezca a su área funcional",
+   "b": "Cuando lo decida el Jefe de la Policía Local",
+   "c": "En situaciones de emergencia y previo requerimiento de las autoridades competentes",
+   "d": "En ningún caso"
+  },
+  "correcta": "c",
+  "cita": "art. 51.3 LO 2/1986",
+  "explicacion": "Pertenecer al área funcional no amplía la competencia territorial.",
+  "seccion": "9. Zonas de influencia: el área funcional de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-6859#acincuentayuno",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALAM-B053",
+  "enunciado": "Según el documento ambiental municipal, entre los municipios colindantes con el término de Salamanca se encuentra:",
+  "opciones": {
+   "a": "Doñinos de Salamanca",
+   "b": "Alba de Tormes",
+   "c": "Peñaranda de Bracamonte",
+   "d": "Ciudad Rodrigo"
+  },
+  "correcta": "a",
+  "cita": "Documento ambiental municipal (PGOU)",
+  "explicacion": "El documento cita, entre otros, Doñinos, Aldeatejada, Carrascal de Barregas, Villamayor, Villares, Cabrerizos, Carbajosa y Castellanos de Moriscos.",
+  "seccion": "9. Zonas de influencia: el área funcional de Salamanca",
+  "probable": false,
+  "temas": {},
+  "origen": "nueva",
+  "revision": "sin fuente BOE: documento municipal o institucional fuera del BOE; coincide con texto.md, fuente original no verificada"
+ }
 ]

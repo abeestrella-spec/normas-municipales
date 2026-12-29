@@ -297,7 +297,7 @@ Las Administraciones ceden a las demás que lo pidan las aplicaciones de las que
 
 | Materia | Regla | Artículo |
 |---|---|---|
-| Servicios entre Administraciones | Se publican las condiciones de acceso; se pueden usar **nodos de interoperabilidad** (organismos que prestan servicios de interconexión técnica, organizativa y jurídica) | Art. 8 |
+| Servicios entre Administraciones | Se publican las condiciones de acceso; se pueden usar **nodos de interoperabilidad** (entidades a las que se encomienda la gestión de apartados globales o parciales de la interoperabilidad, art. 8.3; el anexo los describe como organismos que prestan servicios de interconexión técnica, organizativa y jurídica) | Art. 8 |
 | Inventarios | Cada Administración mantiene: a) la relación de **procedimientos y servicios**, conectada al **Sistema de Información Administrativa (SIA)**; b) la de **órganos y oficinas**, conectada al **Directorio Común de Unidades Orgánicas y Oficinas**, que da una **codificación unívoca** | Art. 9 |
 | Activos semánticos | Modelos de datos comunes, publicados en el **Centro de Interoperabilidad Semántica** | Art. 10 |
 | Estándares | **Estándares abiertos** y, de forma complementaria, de **uso generalizado** por los ciudadanos | Art. 11 |

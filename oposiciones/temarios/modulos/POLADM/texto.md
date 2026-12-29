@@ -367,7 +367,7 @@ Sanciones **accesorias**: **confiscación, decomiso, esterilización o sacrifici
 
 **Tenencia de perros (art. 30).** Curso de formación **gratuito y de validez indefinida** para los titulares, y **seguro de responsabilidad civil** obligatorio durante toda la vida del perro; contenido del curso y cuantía del seguro, **por reglamento** (desarrollo reglamentario no comprobado en esta sesión: no verificado).
 
-**Recogida (art. 22).** Corresponde a los **ayuntamientos**, con servicio de urgencia **24 horas**. **Colonias felinas** (art. 39): las gestionan las entidades locales con el método **CER** (captura, esterilización y retorno); las comunidades autónomas deben prever la **formación de las policías locales** en gestión de colonias (art. 40.g).
+**Recogida (art. 22).** Corresponde a los **ayuntamientos**, con servicio de urgencia **24 horas**. **Colonias felinas** (art. 39): las gestionan las entidades locales con el método **CER** (captura, esterilización y retorno, definido en el art. 3); las comunidades autónomas deben prever la **formación de las policías locales** en gestión de colonias (art. 40.g).
 
 **Medidas provisionales (art. 68).** En urgencia, retirada del animal, clausura cautelar o comiso; deben confirmarse en el acuerdo de iniciación en **15 días** o decaen.
 

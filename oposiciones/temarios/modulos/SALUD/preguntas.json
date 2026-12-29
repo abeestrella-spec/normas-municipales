@@ -1293,5 +1293,4309 @@
    "sacyl-aux": 20
   },
   "probable": false
+ },
+ {
+  "id": "SALUD-B001",
+  "enunciado": "La norma que ordena el Sistema de Salud de Castilla y León es:",
+  "opciones": {
+   "a": "La Ley 8/2003, de 8 de abril.",
+   "b": "La Ley 14/1986, de 25 de abril.",
+   "c": "La Ley 2/2007, de 7 de marzo.",
+   "d": "La Ley 8/2010, de 30 de agosto."
+  },
+  "correcta": "d",
+  "cita": "art. 1 Ley 8/2010",
+  "explicacion": "La Ley 8/2003 regula derechos y deberes en salud, la Ley 14/1986 es la General de Sanidad y la Ley 2/2007 el estatuto del personal.",
+  "seccion": "1. Idea general y cómo está montado el sistema sanitario de Castilla y León",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a1",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B002",
+  "enunciado": "La organización y funcionamiento de la Gerencia Regional de Salud se regula actualmente en:",
+  "opciones": {
+   "a": "El Decreto 17/2026, de 29 de junio.",
+   "b": "El Decreto 42/2016, modificado por el Decreto 20/2026.",
+   "c": "La Orden SAN/800/2022.",
+   "d": "El Decreto 12/2022, de 5 de mayo."
+  },
+  "correcta": "b",
+  "cita": "Decreto 42/2016 (red. Decreto 20/2026)",
+  "explicacion": "El Decreto 17/2026 fija la estructura de la Consejería; la Orden SAN/800/2022 y el Decreto 12/2022 están derogados.",
+  "seccion": "1. Idea general y cómo está montado el sistema sanitario de Castilla y León",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B003",
+  "enunciado": "La Orden SAN/1204/2026, de servicios centrales de la Consejería y de la Gerencia Regional de Salud, derogó:",
+  "opciones": {
+   "a": "La Orden SAN/800/2022.",
+   "b": "El Decreto 42/2016.",
+   "c": "El Decreto 101/2005.",
+   "d": "El Real Decreto 521/1987."
+  },
+  "correcta": "a",
+  "cita": "Orden SAN/1204/2026 (disposición derogatoria)",
+  "explicacion": "Una orden no puede derogar decretos; la norma sustituida es la orden anterior de servicios centrales.",
+  "seccion": "1. Idea general y cómo está montado el sistema sanitario de Castilla y León",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B004",
+  "enunciado": "El contenido, acceso, archivo y conservación de la historia clínica en Castilla y León se regula en:",
+  "opciones": {
+   "a": "El Decreto 42/2016, de 10 de noviembre.",
+   "b": "El Real Decreto 137/1984.",
+   "c": "El Decreto 101/2005, de 22 de diciembre.",
+   "d": "El Real Decreto 69/2015."
+  },
+  "correcta": "c",
+  "cita": "Decreto 101/2005",
+  "explicacion": "El RD 137/1984 trata las estructuras básicas de salud y el RD 69/2015 el registro RAE-CMBD.",
+  "seccion": "1. Idea general y cómo está montado el sistema sanitario de Castilla y León",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B005",
+  "enunciado": "La Ley 41/2002, de 14 de noviembre, regula:",
+  "opciones": {
+   "a": "La autonomía del paciente y los derechos y obligaciones en materia de información y documentación clínica.",
+   "b": "La ordenación del Sistema de Salud de Castilla y León.",
+   "c": "El Estatuto Marco del personal estatutario.",
+   "d": "La estructura de los hospitales del Insalud."
+  },
+  "correcta": "a",
+  "cita": "art. 1 Ley 41/2002",
+  "explicacion": "Es la ley básica estatal de autonomía del paciente.",
+  "seccion": "1. Idea general y cómo está montado el sistema sanitario de Castilla y León",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a1",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B006",
+  "enunciado": "En la organización sanitaria de Castilla y León, la gestión de los centros de salud y hospitales, la contratación y la dirección del personal corresponden a:",
+  "opciones": {
+   "a": "La Junta de Castilla y León directamente.",
+   "b": "La Gerencia Regional de Salud.",
+   "c": "Los ayuntamientos.",
+   "d": "El Consejo Castellano y Leonés de Salud."
+  },
+  "correcta": "b",
+  "cita": "arts. 26 y 28 Ley 8/2010",
+  "explicacion": "La Junta y la Consejería deciden la política; la Gerencia (Sacyl) gestiona; el Consejo es consultivo.",
+  "seccion": "1. Idea general y cómo está montado el sistema sanitario de Castilla y León",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a26",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B007",
+  "enunciado": "El Real Decreto 137/1984 regula:",
+  "opciones": {
+   "a": "El reglamento de los hospitales.",
+   "b": "La historia clínica.",
+   "c": "Los informes clínicos del SNS.",
+   "d": "Las estructuras básicas de salud."
+  },
+  "correcta": "d",
+  "cita": "RD 137/1984",
+  "explicacion": "El reglamento de hospitales es el RD 521/1987 y los informes clínicos, el RD 1093/2010.",
+  "seccion": "1. Idea general y cómo está montado el sistema sanitario de Castilla y León",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-2574",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B008",
+  "enunciado": "La Orden SAN/1204/2026, de servicios centrales, entró en vigor el:",
+  "opciones": {
+   "a": "2 de julio de 2026.",
+   "b": "1 de enero de 2027.",
+   "c": "11 de noviembre de 2026.",
+   "d": "30 de junio de 2026."
+  },
+  "correcta": "c",
+  "cita": "Orden SAN/1204/2026 (BOCYL 11-11-2026)",
+  "explicacion": "El 2 de julio de 2026 entró en vigor el Decreto 17/2026 de la Consejería.",
+  "seccion": "1. Idea general y cómo está montado el sistema sanitario de Castilla y León",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B009",
+  "enunciado": "La Consejería de Sanidad y Bienestar Social se creó por:",
+  "opciones": {
+   "a": "El Decreto 17/2026, de 29 de junio.",
+   "b": "El Decreto 12/2022, de 5 de mayo.",
+   "c": "La Ley 8/2010, de 30 de agosto.",
+   "d": "El Decreto 2/2026, de 13 de junio, del Presidente, de reestructuración de Consejerías."
+  },
+  "correcta": "d",
+  "cita": "Decreto 2/2026 del Presidente",
+  "explicacion": "El Decreto 17/2026 fija después su estructura orgánica.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B010",
+  "enunciado": "Además de la sanidad, la Consejería de Sanidad y Bienestar Social asume los servicios sociales de:",
+  "opciones": {
+   "a": "Infancia, juventud y familia.",
+   "b": "Vivienda, empleo e inmigración.",
+   "c": "Personas mayores, personas con discapacidad y atención a la dependencia.",
+   "d": "Igualdad, juventud y deporte."
+  },
+  "correcta": "c",
+  "cita": "art. 1 Decreto 17/2026",
+  "explicacion": "Son las tres materias sociales que se suman a la sanidad.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B011",
+  "enunciado": "El Decreto 17/2026, de estructura orgánica de la Consejería de Sanidad y Bienestar Social, entró en vigor el:",
+  "opciones": {
+   "a": "2 de julio de 2026.",
+   "b": "29 de junio de 2026.",
+   "c": "13 de junio de 2026.",
+   "d": "1 de enero de 2027."
+  },
+  "correcta": "a",
+  "cita": "Decreto 17/2026 (disposición final)",
+  "explicacion": "Se aprobó el 29 de junio, se publicó el 30 y entró en vigor el 2 de julio.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B012",
+  "enunciado": "El Decreto 17/2026 derogó:",
+  "opciones": {
+   "a": "El Decreto 42/2016, de la Gerencia Regional de Salud.",
+   "b": "El Decreto 12/2022, de estructura de la Consejería de Sanidad.",
+   "c": "La Ley 8/2010.",
+   "d": "El Decreto 101/2005."
+  },
+  "correcta": "b",
+  "cita": "Decreto 17/2026 (disposición derogatoria)",
+  "explicacion": "El Decreto 42/2016 sigue vigente, modificado por el Decreto 20/2026.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B013",
+  "enunciado": "¿Cuántos órganos directivos centrales tiene la Consejería de Sanidad y Bienestar Social según el art. 2 del Decreto 17/2026?",
+  "opciones": {
+   "a": "Tres.",
+   "b": "Cinco.",
+   "c": "Cuatro.",
+   "d": "Siete."
+  },
+  "correcta": "b",
+  "cita": "art. 2 Decreto 17/2026",
+  "explicacion": "Dos Viceconsejerías, la Secretaría General y dos Direcciones Generales.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B014",
+  "enunciado": "La Gerencia de Servicios Sociales está adscrita, dentro de la Consejería, a:",
+  "opciones": {
+   "a": "La Viceconsejería de Bienestar Social.",
+   "b": "La Viceconsejería de Sanidad.",
+   "c": "La Secretaría General.",
+   "d": "La Dirección General de Planificación Sanitaria."
+  },
+  "correcta": "a",
+  "cita": "art. 4 Decreto 17/2026",
+  "explicacion": "La Gerencia Regional de Salud está adscrita a la Viceconsejería de Sanidad (art. 3).",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B015",
+  "enunciado": "El Consejo de Dirección de la Consejería, según el art. 5 del Decreto 17/2026:",
+  "opciones": {
+   "a": "Lo preside el Director Gerente de la Gerencia Regional de Salud.",
+   "b": "Solo lo forman los dos Viceconsejeros.",
+   "c": "Es un órgano de participación ciudadana.",
+   "d": "Lo preside el titular de la Consejería e integra, entre otros, al Director Gerente de la Gerencia Regional de Salud."
+  },
+  "correcta": "d",
+  "cita": "art. 5 Decreto 17/2026",
+  "explicacion": "Es un órgano de deliberación y coordinación presidido por el Consejero.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B016",
+  "enunciado": "Como novedad del Decreto 17/2026, la coordinación interadministrativa de la Consejería con la Gerencia Regional de Salud y la Gerencia de Servicios Sociales corresponde a:",
+  "opciones": {
+   "a": "La Viceconsejería de Sanidad.",
+   "b": "La Dirección General de Salud Pública.",
+   "c": "La Secretaría General.",
+   "d": "El Director Gerente."
+  },
+  "correcta": "c",
+  "cita": "art. 6 Decreto 17/2026",
+  "explicacion": "La Secretaría General asume también el seguimiento del gasto de los entes adscritos, estadísticas e informática.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B017",
+  "enunciado": "Según el art. 6.3 del Decreto 17/2026, las funciones materiales y de apoyo del Director económico, presupuestario y financiero de la Gerencia las realizan:",
+  "opciones": {
+   "a": "Las unidades de la Dirección General de Salud Pública.",
+   "b": "Las unidades de la Secretaría General.",
+   "c": "Los servicios de cada Gerencia de Asistencia Sanitaria.",
+   "d": "La Tesorería General de la Comunidad."
+  },
+  "correcta": "b",
+  "cita": "art. 6.3 Decreto 17/2026",
+  "explicacion": "Es coherente con que el Director económico sea el propio Secretario General.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B018",
+  "enunciado": "La vigilancia epidemiológica y sus registros corresponden, en la Consejería, a:",
+  "opciones": {
+   "a": "La Dirección General de Salud Pública.",
+   "b": "La Dirección General de Planificación Sanitaria, Investigación e Innovación.",
+   "c": "La Dirección General de Asistencia Sanitaria.",
+   "d": "La Secretaría General."
+  },
+  "correcta": "a",
+  "cita": "art. 7 Decreto 17/2026",
+  "explicacion": "La DG de Salud Pública es la autoridad sanitaria en salud pública. La DG de Asistencia Sanitaria es de la Gerencia, no de la Consejería.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B019",
+  "enunciado": "Elaborar el anteproyecto del Plan de Salud corresponde, según el Decreto 17/2026, a:",
+  "opciones": {
+   "a": "La Dirección General de Salud Pública.",
+   "b": "La Viceconsejería de Bienestar Social.",
+   "c": "La Dirección General de Planificación Sanitaria, Investigación e Innovación.",
+   "d": "La Dirección General de Calidad, Evaluación e Inspección Sanitaria."
+  },
+  "correcta": "c",
+  "cita": "art. 8 Decreto 17/2026",
+  "explicacion": "Esa DG planifica, propone la ordenación territorial y diseña los contenidos del Portal de Salud.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B020",
+  "enunciado": "La salud ambiental y la seguridad alimentaria corresponden, en la Consejería, a:",
+  "opciones": {
+   "a": "La Dirección General de Planificación Sanitaria, Investigación e Innovación.",
+   "b": "La Secretaría General.",
+   "c": "La Viceconsejería de Sanidad.",
+   "d": "La Dirección General de Salud Pública."
+  },
+  "correcta": "d",
+  "cita": "art. 7 Decreto 17/2026",
+  "explicacion": "Forman parte de las funciones de salud pública, con sus servicios específicos en la Orden SAN/1204/2026.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B021",
+  "enunciado": "Según la disposición adicional del Decreto 17/2026, las referencias de otras normas a la «Consejería de Familia e Igualdad de Oportunidades» en estas materias se entienden hechas a:",
+  "opciones": {
+   "a": "La Gerencia de Servicios Sociales.",
+   "b": "La Consejería de Sanidad y Bienestar Social.",
+   "c": "La Consejería de la Presidencia.",
+   "d": "La Viceconsejería de Bienestar Social."
+  },
+  "correcta": "b",
+  "cita": "Decreto 17/2026 (disposición adicional)",
+  "explicacion": "Las menciones antiguas se trasladan a la nueva Consejería.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B022",
+  "enunciado": "La Unidad de Archivo Central de la Consejería tiene, según la Orden SAN/1204/2026:",
+  "opciones": {
+   "a": "Rango de sección y está adscrita a la Secretaría General.",
+   "b": "Rango de servicio y está adscrita a la DG de Salud Pública.",
+   "c": "Rango de dirección técnica y depende del Director Gerente.",
+   "d": "Rango de negociado y depende de cada Gerencia de Asistencia Sanitaria."
+  },
+  "correcta": "a",
+  "cita": "art. 5 Orden SAN/1204/2026",
+  "explicacion": "La Secretaría General tiene ocho servicios y además la Unidad de Archivo Central con rango de sección.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B023",
+  "enunciado": "Es una unidad con rango de servicio de la Secretaría General de la Consejería según la Orden SAN/1204/2026:",
+  "opciones": {
+   "a": "El Servicio de Seguridad y Salud en el Trabajo.",
+   "b": "El Servicio de Programas de Salud Mental.",
+   "c": "El Servicio de Compras Sanitarias.",
+   "d": "El Servicio de Atención al Usuario y Participación."
+  },
+  "correcta": "c",
+  "cita": "art. 5 Orden SAN/1204/2026",
+  "explicacion": "Los otros tres servicios pertenecen a Direcciones Generales de la Gerencia Regional de Salud.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B024",
+  "enunciado": "¿En cuántos servicios se organiza la Dirección General de Planificación Sanitaria, Investigación e Innovación según la Orden SAN/1204/2026?",
+  "opciones": {
+   "a": "Ocho.",
+   "b": "Cinco.",
+   "c": "Dos.",
+   "d": "Tres."
+  },
+  "correcta": "d",
+  "cita": "arts. 14-26 Orden SAN/1204/2026",
+  "explicacion": "La DG de Salud Pública tiene ocho servicios; la de Planificación, tres.",
+  "seccion": "2. La Consejería de Sanidad y Bienestar Social (Decreto 17/2026)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B025",
+  "enunciado": "Según el art. 26 de la Ley 8/2010, la Gerencia Regional de Salud tiene como finalidad:",
+  "opciones": {
+   "a": "Administrar y gestionar los servicios, prestaciones y programas sanitarios asistenciales.",
+   "b": "Aprobar el Plan de Salud de la Comunidad.",
+   "c": "Defender los derechos de los usuarios.",
+   "d": "Ejercer la autoridad sanitaria en salud pública."
+  },
+  "correcta": "a",
+  "cita": "art. 26 Ley 8/2010",
+  "explicacion": "El Plan de Salud lo aprueba la Junta, la defensa del usuario es del Defensor y la autoridad en salud pública, de la DG de Salud Pública.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a26",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B026",
+  "enunciado": "Es función de la Gerencia Regional de Salud según el art. 28 de la Ley 8/2010:",
+  "opciones": {
+   "a": "Aprobar la cartera de servicios de la Comunidad.",
+   "b": "Crear las Áreas de Salud.",
+   "c": "Aprobar las Zonas Básicas de Salud.",
+   "d": "Asignar la cartera de servicios a cada centro y gestionar la prestación farmacéutica."
+  },
+  "correcta": "d",
+  "cita": "art. 28 Ley 8/2010",
+  "explicacion": "Aprobar la cartera y crear Áreas es de la Junta; aprobar Zonas Básicas, de la Consejería.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a28",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B027",
+  "enunciado": "El Presidente de la Gerencia Regional de Salud, según el art. 31 de la Ley 8/2010:",
+  "opciones": {
+   "a": "Es nombrado por las Cortes de Castilla y León.",
+   "b": "Es el órgano de contratación y aprueba el anteproyecto de presupuesto y la Memoria anual.",
+   "c": "Es el jefe superior del personal.",
+   "d": "Tiene rango de Secretario General."
+  },
+  "correcta": "b",
+  "cita": "art. 31 Ley 8/2010",
+  "explicacion": "La jefatura superior del personal y el rango de Secretario General corresponden al Director Gerente.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a31",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B028",
+  "enunciado": "El Director Gerente de la Gerencia Regional de Salud tiene rango de:",
+  "opciones": {
+   "a": "Consejero.",
+   "b": "Viceconsejero.",
+   "c": "Secretario General.",
+   "d": "Director General."
+  },
+  "correcta": "c",
+  "cita": "art. 7 Decreto 42/2016 (red. Decreto 20/2026)",
+  "explicacion": "Es el órgano unipersonal de dirección ejecutiva con rango de Secretario General.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B029",
+  "enunciado": "Según el art. 32.2.g de la Ley 8/2010, el jefe superior del personal de la Gerencia Regional de Salud es:",
+  "opciones": {
+   "a": "El Presidente de la Gerencia.",
+   "b": "El Director General de Personal y Desarrollo Profesional.",
+   "c": "El Secretario General de la Consejería.",
+   "d": "El Director Gerente."
+  },
+  "correcta": "d",
+  "cita": "art. 32.2.g Ley 8/2010",
+  "explicacion": "La DG de Personal gestiona la materia, pero la jefatura superior es del Director Gerente.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a32",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B030",
+  "enunciado": "El Director económico, presupuestario y financiero de la Gerencia Regional de Salud es:",
+  "opciones": {
+   "a": "El Director Gerente.",
+   "b": "El Interventor General de la Comunidad.",
+   "c": "El titular de la Secretaría General de la Consejería.",
+   "d": "Un funcionario nombrado por libre designación por el Gerente."
+  },
+  "correcta": "c",
+  "cita": "art. 32 bis Ley 8/2010",
+  "explicacion": "La ley atribuye esa condición al Secretario General de la Consejería.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a3-2",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B031",
+  "enunciado": "Los Directores Generales de la Gerencia Regional de Salud son nombrados por:",
+  "opciones": {
+   "a": "El Director Gerente.",
+   "b": "La Junta de Castilla y León, a propuesta del Consejero.",
+   "c": "El Consejero, por libre designación.",
+   "d": "El Presidente de la Junta, a propuesta del Director Gerente."
+  },
+  "correcta": "b",
+  "cita": "art. 9.2 Decreto 42/2016",
+  "explicacion": "Es el mismo régimen que el del Director Gerente.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B032",
+  "enunciado": "¿Cuántas Direcciones Generales tiene la Gerencia Regional de Salud tras el Decreto 20/2026?",
+  "opciones": {
+   "a": "Cinco.",
+   "b": "Tres.",
+   "c": "Cuatro.",
+   "d": "Seis."
+  },
+  "correcta": "a",
+  "cita": "art. 9 Decreto 42/2016 (red. Decreto 20/2026)",
+  "explicacion": "Asistencia Sanitaria; Cuidados y Humanización; Salud Digital e Infraestructuras; Calidad, Evaluación e Inspección; Personal y Desarrollo Profesional.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B033",
+  "enunciado": "La tarjeta sanitaria y la salud mental corresponden, en la Gerencia Regional de Salud, a la Dirección General de:",
+  "opciones": {
+   "a": "Cuidados y Humanización.",
+   "b": "Calidad, Evaluación e Inspección Sanitaria.",
+   "c": "Asistencia Sanitaria.",
+   "d": "Salud Digital e Infraestructuras Sanitarias."
+  },
+  "correcta": "c",
+  "cita": "art. 10 Decreto 42/2016",
+  "explicacion": "La DG de Asistencia Sanitaria gestiona también la prestación farmacéutica y las listas de espera.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B034",
+  "enunciado": "La atención a los pacientes crónicos complejos y el seguimiento al alta corresponden a la Dirección General de:",
+  "opciones": {
+   "a": "Asistencia Sanitaria.",
+   "b": "Cuidados y Humanización.",
+   "c": "Personal y Desarrollo Profesional.",
+   "d": "Salud Pública."
+  },
+  "correcta": "b",
+  "cita": "art. 11 Decreto 42/2016",
+  "explicacion": "Es la DG creada para los planes de cuidados y la humanización.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B035",
+  "enunciado": "La seguridad informática, las obras y la eficiencia energética de los centros corresponden a la Dirección General de:",
+  "opciones": {
+   "a": "Salud Digital e Infraestructuras Sanitarias.",
+   "b": "Calidad, Evaluación e Inspección Sanitaria.",
+   "c": "Asistencia Sanitaria.",
+   "d": "Planificación Sanitaria, Investigación e Innovación."
+  },
+  "correcta": "a",
+  "cita": "art. 12 Decreto 42/2016",
+  "explicacion": "Esta DG reúne tecnologías de la información e infraestructuras.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B036",
+  "enunciado": "Los Comités de Ética Asistencial y las reclamaciones y sugerencias corresponden a la Dirección General de:",
+  "opciones": {
+   "a": "Cuidados y Humanización.",
+   "b": "Asistencia Sanitaria.",
+   "c": "Salud Pública.",
+   "d": "Calidad, Evaluación e Inspección Sanitaria."
+  },
+  "correcta": "d",
+  "cita": "art. 13 Decreto 42/2016",
+  "explicacion": "La DG de Calidad, Evaluación e Inspección se ocupa de los derechos de los ciudadanos y de la inspección.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B037",
+  "enunciado": "La tramitación de los expedientes disciplinarios corresponde, en la Gerencia Regional de Salud, a la Dirección General de:",
+  "opciones": {
+   "a": "Personal y Desarrollo Profesional.",
+   "b": "Calidad, Evaluación e Inspección Sanitaria.",
+   "c": "Asistencia Sanitaria.",
+   "d": "Cuidados y Humanización."
+  },
+  "correcta": "b",
+  "cita": "art. 13 Decreto 42/2016",
+  "explicacion": "Aunque parezca materia de personal, el art. 13 la atribuye a la DG de Calidad, Evaluación e Inspección.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B038",
+  "enunciado": "La oferta de empleo, la selección, la provisión y el Registro de Personal corresponden a la Dirección General de:",
+  "opciones": {
+   "a": "Personal y Desarrollo Profesional.",
+   "b": "Calidad, Evaluación e Inspección Sanitaria.",
+   "c": "Asistencia Sanitaria.",
+   "d": "Salud Digital e Infraestructuras Sanitarias."
+  },
+  "correcta": "a",
+  "cita": "art. 13 bis Decreto 42/2016",
+  "explicacion": "Es la DG de recursos humanos de la Gerencia.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B039",
+  "enunciado": "Según el art. 43 de la Ley 8/2010, ponen fin a la vía administrativa:",
+  "opciones": {
+   "a": "Todos los actos del Director Gerente.",
+   "b": "Los actos de los gerentes de área en cualquier materia.",
+   "c": "Los actos del Presidente de la Gerencia Regional de Salud.",
+   "d": "Los actos de los directores de los centros de salud."
+  },
+  "correcta": "c",
+  "cita": "art. 43.2 Ley 8/2010",
+  "explicacion": "Contra los actos del Director Gerente que no agoten la vía cabe alzada ante el Presidente.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a43",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B040",
+  "enunciado": "Contra los actos del Director Gerente que no pongan fin a la vía administrativa cabe:",
+  "opciones": {
+   "a": "Recurso de reposición ante el propio Director Gerente.",
+   "b": "Reclamación ante el Defensor del Usuario.",
+   "c": "Recurso de alzada ante la Junta de Castilla y León.",
+   "d": "Recurso de alzada ante el Presidente de la Gerencia."
+  },
+  "correcta": "d",
+  "cita": "art. 43 Ley 8/2010; art. 20 Decreto 42/2016",
+  "explicacion": "La alzada se interpone ante el superior, que es el Presidente.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a43",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B041",
+  "enunciado": "En materia de personal, ponen fin a la vía administrativa:",
+  "opciones": {
+   "a": "Solo los actos del Presidente.",
+   "b": "Solo los actos de la Junta.",
+   "c": "Los actos del Director Gerente y de los Directores Generales de la Gerencia.",
+   "d": "Los actos de los jefes de servicio."
+  },
+  "correcta": "c",
+  "cita": "art. 20 Decreto 42/2016",
+  "explicacion": "Es una excepción expresa para la materia de personal.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B042",
+  "enunciado": "NO es una Dirección General vigente de la Gerencia Regional de Salud tras el Decreto 20/2026:",
+  "opciones": {
+   "a": "La Dirección General de Profesionales.",
+   "b": "La Dirección General de Cuidados y Humanización.",
+   "c": "La Dirección General de Salud Digital e Infraestructuras Sanitarias.",
+   "d": "La Dirección General de Personal y Desarrollo Profesional."
+  },
+  "correcta": "a",
+  "cita": "art. 9 Decreto 42/2016 (red. Decreto 20/2026)",
+  "explicacion": "La DG de Profesionales era una denominación anterior que ya no existe.",
+  "seccion": "3. La Gerencia Regional de Salud: naturaleza y órganos centrales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": [
+    9,
+    10
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B043",
+  "enunciado": "Según la Orden SAN/1204/2026, depende directamente del Director Gerente la Dirección Técnica de:",
+  "opciones": {
+   "a": "Farmacia.",
+   "b": "Atención Primaria.",
+   "c": "Infraestructuras.",
+   "d": "Control de Costes."
+  },
+  "correcta": "d",
+  "cita": "art. 28 Orden SAN/1204/2026",
+  "explicacion": "Farmacia y Atención Primaria dependen de la DG de Asistencia Sanitaria; Infraestructuras, de la DG de Salud Digital.",
+  "seccion": "4. Los servicios centrales de la Gerencia (Orden SAN/1204/2026, Título III)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B044",
+  "enunciado": "El Servicio de Programas de Salud Mental se integra, según la Orden SAN/1204/2026, en:",
+  "opciones": {
+   "a": "La DG de Salud Pública de la Consejería.",
+   "b": "La Dirección Técnica de Hospitales de la DG de Asistencia Sanitaria.",
+   "c": "La DG de Cuidados y Humanización.",
+   "d": "La Dirección Técnica de Atención Primaria."
+  },
+  "correcta": "b",
+  "cita": "art. 29 Orden SAN/1204/2026",
+  "explicacion": "La salud mental es materia de la DG de Asistencia Sanitaria, dentro de Hospitales.",
+  "seccion": "4. Los servicios centrales de la Gerencia (Orden SAN/1204/2026, Título III)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B045",
+  "enunciado": "El Servicio de Atención al Usuario y Participación pertenece, según la Orden SAN/1204/2026, a:",
+  "opciones": {
+   "a": "La DG de Calidad, Evaluación e Inspección Sanitaria.",
+   "b": "La DG de Cuidados y Humanización.",
+   "c": "La Secretaría General de la Consejería.",
+   "d": "La DG de Asistencia Sanitaria."
+  },
+  "correcta": "a",
+  "cita": "art. 58 Orden SAN/1204/2026",
+  "explicacion": "Encaja con las competencias de esa DG sobre derechos y reclamaciones.",
+  "seccion": "4. Los servicios centrales de la Gerencia (Orden SAN/1204/2026, Título III)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B046",
+  "enunciado": "El Servicio de Seguridad y Salud en el Trabajo de la Gerencia Regional de Salud, además de planificar la prevención, se encarga de:",
+  "opciones": {
+   "a": "Gestionar las listas de espera.",
+   "b": "Tramitar los traslados por causa de salud.",
+   "c": "Tramitar la tarjeta sanitaria.",
+   "d": "Acreditar la formación continuada."
+  },
+  "correcta": "b",
+  "cita": "art. 67 Orden SAN/1204/2026",
+  "explicacion": "Depende de la DG de Personal y Desarrollo Profesional y coordina los Servicios de Prevención de los centros.",
+  "seccion": "4. Los servicios centrales de la Gerencia (Orden SAN/1204/2026, Título III)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B047",
+  "enunciado": "La Tesorería Delegada de la Gerencia Regional de Salud depende funcionalmente de:",
+  "opciones": {
+   "a": "El Director Gerente.",
+   "b": "La Dirección General de Personal.",
+   "c": "El Consejo de Dirección de la Consejería.",
+   "d": "La Consejería competente en hacienda."
+  },
+  "correcta": "d",
+  "cita": "art. 40 Ley 8/2010; art. 22 Decreto 42/2016",
+  "explicacion": "Orgánicamente depende de la Gerencia a través del Director económico, presupuestario y financiero.",
+  "seccion": "4. Los servicios centrales de la Gerencia (Orden SAN/1204/2026, Título III)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a40",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B048",
+  "enunciado": "El Servicio de Aseguramiento Público se integra, según la Orden SAN/1204/2026, en:",
+  "opciones": {
+   "a": "La Dirección Técnica de Hospitales.",
+   "b": "La Dirección Técnica de Farmacia.",
+   "c": "La Dirección Técnica de Atención Primaria.",
+   "d": "La DG de Personal y Desarrollo Profesional."
+  },
+  "correcta": "c",
+  "cita": "art. 29 Orden SAN/1204/2026",
+  "explicacion": "Junto a Organización de Centros de AP y Gestión de la Demanda y Cartera de AP.",
+  "seccion": "4. Los servicios centrales de la Gerencia (Orden SAN/1204/2026, Título III)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B049",
+  "enunciado": "La Dirección Técnica de Farmacia de la Gerencia Regional de Salud depende de:",
+  "opciones": {
+   "a": "La DG de Salud Pública.",
+   "b": "La DG de Calidad, Evaluación e Inspección Sanitaria.",
+   "c": "La DG de Asistencia Sanitaria.",
+   "d": "El Director Gerente directamente."
+  },
+  "correcta": "c",
+  "cita": "art. 29 Orden SAN/1204/2026",
+  "explicacion": "La prestación farmacéutica es competencia de la DG de Asistencia Sanitaria.",
+  "seccion": "4. Los servicios centrales de la Gerencia (Orden SAN/1204/2026, Título III)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B050",
+  "enunciado": "Según el Decreto 42/2016, las Gerencias de Asistencia Sanitaria gestionan de forma integrada:",
+  "opciones": {
+   "a": "Solo la atención especializada de su provincia.",
+   "b": "Solo las emergencias sanitarias de la Comunidad.",
+   "c": "Solo la atención primaria de cada Zona Básica.",
+   "d": "La atención primaria, la especializada, la sociosanitaria y la protección de la salud de su Área."
+  },
+  "correcta": "d",
+  "cita": "arts. 15-16 Decreto 42/2016",
+  "explicacion": "Sustituyen a la antigua división en gerencias de primaria y de especializada.",
+  "seccion": "5. La estructura periférica de la Gerencia Regional de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B051",
+  "enunciado": "Las Gerencias de Asistencia Sanitaria se crean mediante:",
+  "opciones": {
+   "a": "Orden del Consejero.",
+   "b": "Decreto de la Junta de Castilla y León.",
+   "c": "Resolución del Director Gerente.",
+   "d": "Ley de las Cortes."
+  },
+  "correcta": "b",
+  "cita": "art. 15 Decreto 42/2016",
+  "explicacion": "Por eso se han ido implantando progresivamente.",
+  "seccion": "5. La estructura periférica de la Gerencia Regional de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B052",
+  "enunciado": "El Gerente de Asistencia Sanitaria es nombrado:",
+  "opciones": {
+   "a": "Por el Consejero, mediante libre designación.",
+   "b": "Por la Junta, a propuesta del Consejero.",
+   "c": "Por el Director Gerente, por concurso de méritos.",
+   "d": "Por el Consejo de Salud de Área."
+  },
+  "correcta": "a",
+  "cita": "art. 16 Decreto 42/2016",
+  "explicacion": "El nombramiento por la Junta a propuesta del Consejero es el del Director Gerente y los Directores Generales.",
+  "seccion": "5. La estructura periférica de la Gerencia Regional de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B053",
+  "enunciado": "NO figuraba entre las seis primeras Gerencias de Asistencia Sanitaria creadas por el Decreto 42/2016:",
+  "opciones": {
+   "a": "El Bierzo.",
+   "b": "Salamanca.",
+   "c": "Soria.",
+   "d": "Palencia."
+  },
+  "correcta": "b",
+  "cita": "disp. adic. 1.ª Decreto 42/2016",
+  "explicacion": "Las seis fueron Ávila, El Bierzo, Palencia, Segovia, Soria y Zamora.",
+  "seccion": "5. La estructura periférica de la Gerencia Regional de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B054",
+  "enunciado": "En el Área de Salud de Salamanca, mientras no se cree su Gerencia de Asistencia Sanitaria, se mantiene:",
+  "opciones": {
+   "a": "Una gestión directa por la Consejería sin gerencias.",
+   "b": "La Gerencia de Emergencias Sanitarias como única gerencia.",
+   "c": "La estructura de Gerencias de Atención Primaria y de Atención Especializada del Decreto 24/2003 y del RD 521/1987.",
+   "d": "La gestión por el Ayuntamiento de Salamanca."
+  },
+  "correcta": "c",
+  "cita": "disp. trans. 2.ª Decreto 42/2016",
+  "explicacion": "Es la situación de Burgos, León, Salamanca y las dos Áreas de Valladolid.",
+  "seccion": "5. La estructura periférica de la Gerencia Regional de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B055",
+  "enunciado": "La Gerencia de Emergencias Sanitarias gestiona las emergencias sanitarias:",
+  "opciones": {
+   "a": "En todas las Áreas de Salud de la Comunidad.",
+   "b": "Solo en las Áreas sin Gerencia de Asistencia Sanitaria.",
+   "c": "Solo en las capitales de provincia.",
+   "d": "Solo en el medio rural."
+  },
+  "correcta": "a",
+  "cita": "arts. 17-18 Decreto 42/2016",
+  "explicacion": "Tiene ámbito autonómico y su Gerente se nombra por libre designación por el Consejero.",
+  "seccion": "5. La estructura periférica de la Gerencia Regional de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B056",
+  "enunciado": "Las Unidades de Gestión Clínica de la organización periférica se regulan, por remisión del art. 5.4 del Decreto 42/2016, en:",
+  "opciones": {
+   "a": "El Decreto 24/2003.",
+   "b": "El Real Decreto 137/1984.",
+   "c": "La Orden SAN/1204/2026.",
+   "d": "El Decreto 57/2014."
+  },
+  "correcta": "d",
+  "cita": "art. 5.4 Decreto 42/2016",
+  "explicacion": "El Decreto 24/2003 es el de la estructura anterior de gerencias.",
+  "seccion": "5. La estructura periférica de la Gerencia Regional de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 1,
+   "sacyl-adm": 9
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B057",
+  "enunciado": "Según su art. 1, la Ley 8/2010 hace efectivo el derecho constitucionalmente reconocido a la protección integral de la salud al amparo de:",
+  "opciones": {
+   "a": "El art. 43 de la Constitución exclusivamente.",
+   "b": "El art. 149.1.16.ª de la Constitución.",
+   "c": "El art. 10 del Estatuto de Autonomía.",
+   "d": "El art. 13.2 del Estatuto de Autonomía de Castilla y León."
+  },
+  "correcta": "d",
+  "cita": "art. 1 Ley 8/2010",
+  "explicacion": "La ley se apoya en el derecho estatutario del art. 13.2.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a1",
+  "revision": "BOE 2026-12-28: corregida"
+ },
+ {
+  "id": "SALUD-B058",
+  "enunciado": "Según el art. 1 de la Ley 8/2010, el Sistema de Salud de Castilla y León comprende:",
+  "opciones": {
+   "a": "Solo los recursos públicos de la Comunidad.",
+   "b": "Recursos públicos y privados de promoción, protección, prevención, asistencia y rehabilitación.",
+   "c": "Solo los centros de la Gerencia Regional de Salud.",
+   "d": "Solo los recursos de las Corporaciones Locales."
+  },
+  "correcta": "b",
+  "cita": "art. 1 Ley 8/2010",
+  "explicacion": "El Sistema Público (art. 9) es la parte pública de ese Sistema de Salud.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a1",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B059",
+  "enunciado": "¿Cuántos principios rectores enumera el art. 2 de la Ley 8/2010?",
+  "opciones": {
+   "a": "Veintidós.",
+   "b": "Diez.",
+   "c": "Quince.",
+   "d": "Treinta."
+  },
+  "correcta": "a",
+  "cita": "art. 2 Ley 8/2010",
+  "explicacion": "Van de la letra a) a la v).",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a2",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B060",
+  "enunciado": "Es un principio rector de la Ley 8/2010 relativo a los medios privados:",
+  "opciones": {
+   "a": "La sustitución de los medios públicos por privados.",
+   "b": "La prohibición de conciertos con entidades privadas.",
+   "c": "La complementariedad de los medios privados.",
+   "d": "La prioridad de los medios privados en atención primaria."
+  },
+  "correcta": "c",
+  "cita": "art. 2 Ley 8/2010",
+  "explicacion": "Lo privado complementa lo público, con aseguramiento y financiación públicos.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a2",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B061",
+  "enunciado": "Según la Ley 8/2010, el aseguramiento y la financiación del Sistema Público son:",
+  "opciones": {
+   "a": "Públicos.",
+   "b": "Mixtos, a partes iguales.",
+   "c": "Privados, con subvención pública.",
+   "d": "Exclusivamente municipales."
+  },
+  "correcta": "a",
+  "cita": "art. 2 Ley 8/2010",
+  "explicacion": "Es uno de los principios rectores del art. 2.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a2",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B062",
+  "enunciado": "Según el art. 3 de la Ley 8/2010, los nacionales de Estados de la Unión Europea son titulares de los derechos y deberes de la ley:",
+  "opciones": {
+   "a": "Solo si residen en un municipio de Castilla y León.",
+   "b": "En ningún caso.",
+   "c": "En los términos del Derecho europeo y de los tratados.",
+   "d": "Solo en atención especializada."
+  },
+  "correcta": "c",
+  "cita": "art. 3 Ley 8/2010",
+  "explicacion": "Los no comunitarios, en cambio, según la legislación estatal y los convenios.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B063",
+  "enunciado": "Los nacionales de Estados no pertenecientes a la Unión Europea son titulares de los derechos de la Ley 8/2010:",
+  "opciones": {
+   "a": "En igualdad absoluta con los residentes en todo caso.",
+   "b": "Solo para la prestación farmacéutica.",
+   "c": "Solo si tienen tarjeta sanitaria europea.",
+   "d": "En la forma que prevean la legislación estatal y los convenios aplicables."
+  },
+  "correcta": "d",
+  "cita": "art. 3 Ley 8/2010",
+  "explicacion": "Con independencia de ello, la atención de urgencia y emergencia se garantiza a todas las personas (art. 3.2).",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B064",
+  "enunciado": "En materia de derechos y deberes, el art. 4 de la Ley 8/2010 se remite a la Ley 8/2003 y obliga a promover:",
+  "opciones": {
+   "a": "Los colegios profesionales.",
+   "b": "Los Comités de Ética Asistencial.",
+   "c": "Las mutuas de accidentes.",
+   "d": "Los seguros privados de salud."
+  },
+  "correcta": "b",
+  "cita": "art. 4 Ley 8/2010",
+  "explicacion": "Los Comités de Ética Asistencial se gestionan desde la DG de Calidad, Evaluación e Inspección.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a4",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B065",
+  "enunciado": "El Defensor del Usuario del Sistema de Salud de Castilla y León está adscrito a:",
+  "opciones": {
+   "a": "Las Cortes de Castilla y León.",
+   "b": "El Procurador del Común, como adjunto.",
+   "c": "La Gerencia Regional de Salud.",
+   "d": "La Consejería competente en sanidad, sin perjuicio de las funciones del Procurador del Común."
+  },
+  "correcta": "d",
+  "cita": "art. 5 Ley 8/2010",
+  "explicacion": "Es un órgano de la Consejería, independiente en su seno.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B066",
+  "enunciado": "Las propuestas, recomendaciones y sugerencias del Defensor del Usuario del Sistema de Salud:",
+  "opciones": {
+   "a": "No son ejecutivas.",
+   "b": "Son vinculantes para los centros sanitarios.",
+   "c": "Son ejecutivas tras diez días sin respuesta.",
+   "d": "Solo vinculan a los centros privados."
+  },
+  "correcta": "a",
+  "cita": "art. 5 Ley 8/2010",
+  "explicacion": "Su fuerza es la persuasión; no obligan.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B067",
+  "enunciado": "El Defensor del Usuario del Sistema de Salud tiene, según el art. 5 de la Ley 8/2010, naturaleza:",
+  "opciones": {
+   "a": "Ejecutiva y sancionadora.",
+   "b": "Jurisdiccional.",
+   "c": "Consultiva, y actúa con independencia en el seno de la Consejería.",
+   "d": "Inspectora, con potestad de clausura."
+  },
+  "correcta": "c",
+  "cita": "art. 5 Ley 8/2010",
+  "explicacion": "No sanciona ni inspecciona; propone y recomienda.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B068",
+  "enunciado": "El Defensor del Usuario del Sistema de Salud ejerce su cargo:",
+  "opciones": {
+   "a": "A tiempo parcial, compatible con la práctica privada.",
+   "b": "Con dedicación exclusiva y sujeto al régimen de incompatibilidades de los altos cargos.",
+   "c": "Como funcionario de carrera del Sacyl.",
+   "d": "Sin régimen de incompatibilidades."
+  },
+  "correcta": "b",
+  "cita": "art. 5 Ley 8/2010",
+  "explicacion": "Se elige entre personas de reconocido prestigio sanitario o jurídico-sanitario.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B069",
+  "enunciado": "Según la Ley 8/2010, crear un Área de Salud o modificarla cuando cambian los límites provinciales corresponde a:",
+  "opciones": {
+   "a": "La Consejería competente en sanidad.",
+   "b": "La Junta de Castilla y León.",
+   "c": "La Gerencia Regional de Salud.",
+   "d": "Los ayuntamientos afectados."
+  },
+  "correcta": "b",
+  "cita": "art. 6 Ley 8/2010",
+  "explicacion": "Las modificaciones sin alterar límites provinciales son de la Consejería (art. 7).",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a6",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B070",
+  "enunciado": "Modificar un Área de Salud sin alterar los límites provinciales corresponde, según la Ley 8/2010, a:",
+  "opciones": {
+   "a": "La Junta de Castilla y León.",
+   "b": "Las Cortes de Castilla y León.",
+   "c": "El Consejo de Salud de Área.",
+   "d": "La Consejería competente en sanidad."
+  },
+  "correcta": "d",
+  "cita": "art. 7 Ley 8/2010",
+  "explicacion": "La Junta interviene solo si cambian los límites provinciales.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a7",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B071",
+  "enunciado": "Aprobar la cartera de servicios del Sistema Público de Salud de Castilla y León corresponde a:",
+  "opciones": {
+   "a": "La Consejería, que también la actualiza.",
+   "b": "El Director Gerente.",
+   "c": "La Junta de Castilla y León.",
+   "d": "El Consejo Castellano y Leonés de Salud."
+  },
+  "correcta": "c",
+  "cita": "art. 6 Ley 8/2010",
+  "explicacion": "La Junta la aprueba y la Consejería la actualiza.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a6",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B072",
+  "enunciado": "Acreditar y autorizar los centros, servicios y establecimientos sanitarios corresponde, según la Ley 8/2010, a:",
+  "opciones": {
+   "a": "La Consejería competente en sanidad.",
+   "b": "Los ayuntamientos.",
+   "c": "La Junta de Castilla y León.",
+   "d": "El Defensor del Usuario."
+  },
+  "correcta": "a",
+  "cita": "art. 7 Ley 8/2010",
+  "explicacion": "Es una competencia de la Consejería.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a7",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B073",
+  "enunciado": "Según el art. 8 de la Ley 8/2010, los ayuntamientos:",
+  "opciones": {
+   "a": "Aprueban las Zonas Básicas de Salud.",
+   "b": "Gestionan los hospitales de su término.",
+   "c": "Construyen, conservan y mantienen los consultorios locales.",
+   "d": "Nombran a los coordinadores de los equipos de atención primaria."
+  },
+  "correcta": "c",
+  "cita": "art. 8 Ley 8/2010",
+  "explicacion": "Además ejercen el control sanitario que les atribuye la ley y participan en los órganos de las Áreas.",
+  "seccion": "6. Ley 8/2010 (I): objeto, principios y usuarios del Sistema de Salud",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3,
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a8",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B074",
+  "enunciado": "¿Cuántas prestaciones enumera el art. 11 de la Ley 8/2010?",
+  "opciones": {
+   "a": "Nueve.",
+   "b": "Cinco.",
+   "c": "Siete.",
+   "d": "Doce."
+  },
+  "correcta": "a",
+  "cita": "art. 11 Ley 8/2010",
+  "explicacion": "Salud pública, primaria, especializada, sociosanitaria, urgencia, farmacéutica, ortoprotésica, productos dietéticos y transporte sanitario.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a11",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B075",
+  "enunciado": "La prestación sociosanitaria del art. 11 de la Ley 8/2010 es:",
+  "opciones": {
+   "a": "Exclusiva de los ayuntamientos.",
+   "b": "Compartida con los servicios sociales.",
+   "c": "Privada y complementaria.",
+   "d": "Propia solo de atención especializada."
+  },
+  "correcta": "b",
+  "cita": "art. 11 Ley 8/2010",
+  "explicacion": "Requiere la actuación simultánea de servicios sanitarios y sociales (art. 23).",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a11",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B076",
+  "enunciado": "NO es una prestación del Sistema Público de Salud según el art. 11 de la Ley 8/2010:",
+  "opciones": {
+   "a": "La prestación ortoprotésica.",
+   "b": "El transporte sanitario.",
+   "c": "Los productos dietéticos.",
+   "d": "La asistencia jurídica gratuita."
+  },
+  "correcta": "d",
+  "cita": "art. 11 Ley 8/2010",
+  "explicacion": "La asistencia jurídica gratuita no es prestación sanitaria.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a11",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B077",
+  "enunciado": "Según el art. 12 de la Ley 8/2010, la cartera de servicios del Sistema Público de Salud de Castilla y León incluirá:",
+  "opciones": {
+   "a": "Al menos la cartera común del Sistema Nacional de Salud.",
+   "b": "Solo las prestaciones que apruebe cada Área.",
+   "c": "Exclusivamente la atención primaria.",
+   "d": "Las prestaciones que elija cada centro."
+  },
+  "correcta": "a",
+  "cita": "art. 12 Ley 8/2010",
+  "explicacion": "La Comunidad puede mejorar, pero no rebajar, la cartera del SNS.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a12",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B078",
+  "enunciado": "La Demarcación Sanitaria es, según el art. 16 de la Ley 8/2010:",
+  "opciones": {
+   "a": "El marco territorial de la atención primaria.",
+   "b": "La estructura fundamental del Sistema Público de Salud.",
+   "c": "El ámbito de la inspección y el control oficial de salud pública, con un Equipo de Salud Pública.",
+   "d": "El ámbito de un hospital comarcal."
+  },
+  "correcta": "c",
+  "cita": "art. 16 Ley 8/2010",
+  "explicacion": "La atención primaria se organiza en Zonas Básicas y la estructura fundamental es el Área.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a16",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B079",
+  "enunciado": "Las Demarcaciones Sanitarias las aprueba:",
+  "opciones": {
+   "a": "La Junta de Castilla y León.",
+   "b": "La Gerencia Regional de Salud.",
+   "c": "Los ayuntamientos.",
+   "d": "La Consejería competente en sanidad."
+  },
+  "correcta": "d",
+  "cita": "art. 7.n Ley 8/2010",
+  "explicacion": "Igual que las Zonas Básicas (art. 7.m).",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a7",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B080",
+  "enunciado": "Según el art. 56.5 de la Ley 14/1986, General de Sanidad, en cuanto al número de Áreas de Salud:",
+  "opciones": {
+   "a": "Cada comunidad autónoma tendrá un único Área.",
+   "b": "Cada provincia tendrá, como mínimo, un Área de Salud.",
+   "c": "Cada municipio de más de 20.000 habitantes tendrá un Área.",
+   "d": "Cada Área abarcará dos provincias como mínimo."
+  },
+  "correcta": "b",
+  "cita": "art. 56.5 Ley 14/1986",
+  "explicacion": "La misma norma fija la regla general de 200.000 a 250.000 habitantes.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1986-10499#acincuentayseis",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B081",
+  "enunciado": "Según el art. 18 de la Ley 8/2010, la ordenación funcional de las prestaciones se organiza en:",
+  "opciones": {
+   "a": "Atención Primaria, Atención Especializada, Salud Pública, Atención de urgencia y Atención sociosanitaria.",
+   "b": "Área, Zona Básica y Demarcación.",
+   "c": "Hospital, centro de salud y consultorio.",
+   "d": "Prevención, curación y rehabilitación."
+  },
+  "correcta": "a",
+  "cita": "art. 18 Ley 8/2010",
+  "explicacion": "Área, Zona y Demarcación son la ordenación territorial, no la funcional.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a18",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B082",
+  "enunciado": "Según el art. 21 de la Ley 8/2010, la salud pública es:",
+  "opciones": {
+   "a": "La asistencia sanitaria prestada en hospitales públicos.",
+   "b": "La atención a enfermos crónicos con servicios sociales.",
+   "c": "La atención inmediata 24 horas.",
+   "d": "El conjunto de iniciativas organizadas por las Administraciones para preservar, proteger y promover la salud de la población."
+  },
+  "correcta": "d",
+  "cita": "art. 21 Ley 8/2010",
+  "explicacion": "Las otras definiciones corresponden a especializada, sociosanitaria y urgencia.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a21",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B083",
+  "enunciado": "Según el art. 22 de la Ley 8/2010, la atención de urgencia se presta:",
+  "opciones": {
+   "a": "Solo en los servicios de urgencias hospitalarios.",
+   "b": "De forma inmediata, las 24 horas de todos los días del año, en centros sanitarios o fuera de ellos, incluido el domicilio.",
+   "c": "En horario de 8 a 22 horas en atención primaria.",
+   "d": "Solo a los usuarios con tarjeta sanitaria."
+  },
+  "correcta": "b",
+  "cita": "art. 22 Ley 8/2010",
+  "explicacion": "Es continua y puede prestarse también en el domicilio.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a22",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B084",
+  "enunciado": "Según el art. 22 de la Ley 8/2010, la atención continuada de atención primaria:",
+  "opciones": {
+   "a": "Debe prestarse siempre dentro de la Zona Básica.",
+   "b": "Corresponde en exclusiva a los hospitales.",
+   "c": "Puede superar el ámbito de la Zona Básica de Salud.",
+   "d": "Solo se presta en días laborables."
+  },
+  "correcta": "c",
+  "cita": "art. 22 Ley 8/2010",
+  "explicacion": "La organización de la atención continuada no está atada a la Zona Básica.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a22",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B085",
+  "enunciado": "Según el art. 23 de la Ley 8/2010, la atención sociosanitaria se dirige a:",
+  "opciones": {
+   "a": "Enfermos, generalmente crónicos, que se benefician de la actuación simultánea de servicios sanitarios y sociales.",
+   "b": "Personas sanas que acuden a programas de prevención.",
+   "c": "Pacientes en situación de emergencia vital.",
+   "d": "Profesionales sanitarios en formación."
+  },
+  "correcta": "a",
+  "cita": "art. 23 Ley 8/2010",
+  "explicacion": "Incluye cuidados de larga duración, convalecencia y rehabilitación.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a23",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B086",
+  "enunciado": "El Plan Sociosanitario previsto en el art. 23 de la Ley 8/2010 lo elaboran:",
+  "opciones": {
+   "a": "Los ayuntamientos de más de 20.000 habitantes.",
+   "b": "Los órganos competentes en sanidad y en servicios sociales.",
+   "c": "Los Consejos de Salud de Zona.",
+   "d": "Las mutuas colaboradoras."
+  },
+  "correcta": "b",
+  "cita": "art. 23 Ley 8/2010",
+  "explicacion": "Es un plan conjunto de ambas redes.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a23",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B087",
+  "enunciado": "La atención sociosanitaria incluye, según el art. 23 de la Ley 8/2010:",
+  "opciones": {
+   "a": "La atención de partos y cesáreas.",
+   "b": "El transporte sanitario urgente.",
+   "c": "Las vacunaciones infantiles.",
+   "d": "Los cuidados de larga duración, la atención sanitaria a la convalecencia y la rehabilitación."
+  },
+  "correcta": "d",
+  "cita": "art. 23 Ley 8/2010",
+  "explicacion": "Son cuidados propios de pacientes crónicos o dependientes.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a23",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B088",
+  "enunciado": "La Red Asistencial Sanitaria de Utilización Pública incluye, excepcionalmente, centros de:",
+  "opciones": {
+   "a": "Cualquier empresa privada con ánimo de lucro.",
+   "b": "Mutuas de accidentes de trabajo.",
+   "c": "Entidades privadas sin ánimo de lucro vinculadas mediante convenio especial.",
+   "d": "Consultas privadas de profesionales individuales."
+  },
+  "correcta": "c",
+  "cita": "arts. 24-25 Ley 8/2010",
+  "explicacion": "La vinculación es excepcional y mediante convenio con contrato programa.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a24",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B089",
+  "enunciado": "El convenio especial de vinculación de un centro privado sin ánimo de lucro a la Red Asistencial de Utilización Pública lo firma:",
+  "opciones": {
+   "a": "El Director Gerente, sin autorización.",
+   "b": "El Gerente de Asistencia Sanitaria del Área.",
+   "c": "El Presidente de la Gerencia Regional de Salud, previa autorización de la Junta.",
+   "d": "El Defensor del Usuario."
+  },
+  "correcta": "c",
+  "cita": "art. 25 Ley 8/2010",
+  "explicacion": "La firma corresponde al Presidente con autorización de la Junta.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a25",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B090",
+  "enunciado": "La diferencia entre el «Sistema de Salud» (art. 1) y el «Sistema Público de Salud» (art. 9) de la Ley 8/2010 es que:",
+  "opciones": {
+   "a": "Son expresiones sinónimas.",
+   "b": "El primero incluye recursos públicos y privados; el segundo, solo los públicos de la Comunidad y de las Corporaciones Locales.",
+   "c": "El primero es solo hospitalario y el segundo solo de atención primaria.",
+   "d": "El segundo incluye los recursos privados concertados como parte integrante."
+  },
+  "correcta": "b",
+  "cita": "arts. 1 y 9 Ley 8/2010",
+  "explicacion": "Es una distinción que el tribunal pregunta con frecuencia.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a1",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B091",
+  "enunciado": "Forman la ordenación territorial del Sistema Público de Salud de Castilla y León:",
+  "opciones": {
+   "a": "Las provincias, las comarcas y los municipios.",
+   "b": "Las Gerencias de Atención Primaria y Especializada.",
+   "c": "Los hospitales, los centros de salud y los consultorios.",
+   "d": "Las Áreas de Salud, las Zonas Básicas de Salud, las Demarcaciones Sanitarias y otras divisiones."
+  },
+  "correcta": "d",
+  "cita": "arts. 13-17 Ley 8/2010",
+  "explicacion": "Los centros son estructuras físicas, no divisiones territoriales.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a13",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B092",
+  "enunciado": "Además de las Áreas, Zonas Básicas y Demarcaciones, la Consejería puede establecer otras divisiones territoriales por razones:",
+  "opciones": {
+   "a": "Geográficas o de eficiencia.",
+   "b": "Políticas o electorales.",
+   "c": "De idioma o cultura.",
+   "d": "Exclusivamente presupuestarias."
+  },
+  "correcta": "a",
+  "cita": "art. 17 Ley 8/2010",
+  "explicacion": "El art. 17 prevé esas otras divisiones.",
+  "seccion": "7. Ley 8/2010 (II): el Sistema Público de Salud y su ordenación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    3,
+    4
+   ],
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a17",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B093",
+  "enunciado": "Según el art. 19.4 de la Ley 8/2010, la atención primaria se presta, entre otros lugares, en:",
+  "opciones": {
+   "a": "Solo en los centros de salud.",
+   "b": "Solo en los hospitales comarcales.",
+   "c": "Los centros de salud, los consultorios, el domicilio del paciente y los centros de atención continuada.",
+   "d": "Solo en el domicilio del paciente."
+  },
+  "correcta": "c",
+  "cita": "art. 19.4 Ley 8/2010",
+  "explicacion": "La ley añade cualquier otro lugar que se determine.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a19",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B094",
+  "enunciado": "Según el art. 19 de la Ley 8/2010, la atención primaria actúa como:",
+  "opciones": {
+   "a": "Nivel de referencia de los hospitales.",
+   "b": "Órgano de inspección sanitaria.",
+   "c": "Servicio exclusivo de urgencias.",
+   "d": "Gestor y coordinador de casos y regulador de flujos."
+  },
+  "correcta": "d",
+  "cita": "art. 19 Ley 8/2010",
+  "explicacion": "Es la puerta de entrada que coordina el recorrido del paciente.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a19",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B095",
+  "enunciado": "El Equipo de Atención Primaria actúa, según el art. 19.3 de la Ley 8/2010, con un enfoque:",
+  "opciones": {
+   "a": "Exclusivamente asistencial.",
+   "b": "Asistencial, de gestión, docente e investigador.",
+   "c": "Inspector y sancionador.",
+   "d": "Solo preventivo."
+  },
+  "correcta": "b",
+  "cita": "art. 19.3 Ley 8/2010",
+  "explicacion": "El EAP no solo asiste: también gestiona, enseña e investiga.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a19",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B096",
+  "enunciado": "Para delimitar las Zonas Básicas de Salud, el art. 15 de la Ley 8/2010 atiende, entre otros, a criterios:",
+  "opciones": {
+   "a": "Geográficos, socioeconómicos, demográficos, epidemiológicos y de vías de comunicación.",
+   "b": "Exclusivamente de número de habitantes.",
+   "c": "Electorales y de partidos judiciales.",
+   "d": "De rentabilidad económica de los centros."
+  },
+  "correcta": "a",
+  "cita": "art. 15 Ley 8/2010",
+  "explicacion": "La ley no fija cifra de población: combina muchos criterios.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a15",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B097",
+  "enunciado": "Según la Ley 8/2010, el Centro de Salud es:",
+  "opciones": {
+   "a": "La estructura física y funcional que da soporte al Equipo de Atención Primaria y, en su caso, a los Equipos de Salud Pública.",
+   "b": "El hospital de referencia de la Zona.",
+   "c": "El consultorio de cada pueblo.",
+   "d": "La sede del Consejo de Salud de Área."
+  },
+  "correcta": "a",
+  "cita": "art. 15 Ley 8/2010",
+  "explicacion": "Cada Zona Básica tiene un Centro de Salud.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a15",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B098",
+  "enunciado": "En la Ley 8/2010, el responsable del Equipo de Atención Primaria se denomina:",
+  "opciones": {
+   "a": "Coordinador Médico.",
+   "b": "Director del Centro de Salud.",
+   "c": "Coordinador del Equipo.",
+   "d": "Jefe de Zona."
+  },
+  "correcta": "c",
+  "cita": "art. 15 Ley 8/2010",
+  "explicacion": "«Coordinador Médico» es la denominación del RD 137/1984.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a15",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B099",
+  "enunciado": "Según el RD 137/1984, cuando la Zona de Salud comprende varios municipios, el municipio-cabecera no debe distar del resto más de:",
+  "opciones": {
+   "a": "15 minutos.",
+   "b": "45 minutos.",
+   "c": "60 minutos.",
+   "d": "30 minutos."
+  },
+  "correcta": "d",
+  "cita": "art. 1 RD 137/1984",
+  "explicacion": "Es la referencia de accesibilidad de la norma estatal.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-2574#a1",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B100",
+  "enunciado": "Según el art. 2 del RD 137/1984, en el medio rural puede existir, en cada una de las localidades distintas de la cabecera:",
+  "opciones": {
+   "a": "Un hospital comarcal.",
+   "b": "Un Consultorio Local.",
+   "c": "Un Centro de Salud completo.",
+   "d": "Una Demarcación Sanitaria."
+  },
+  "correcta": "b",
+  "cita": "art. 2 RD 137/1984",
+  "explicacion": "Los consultorios los construyen y mantienen los ayuntamientos (art. 8 Ley 8/2010).",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-2574#a2",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B101",
+  "enunciado": "Según el RD 137/1984, los farmacéuticos y veterinarios titulares respecto del Equipo de Atención Primaria:",
+  "opciones": {
+   "a": "Lo dirigen.",
+   "b": "Colaboran con él o pueden integrarse en él.",
+   "c": "Están excluidos de cualquier colaboración.",
+   "d": "Son siempre miembros natos."
+  },
+  "correcta": "b",
+  "cita": "art. 3 RD 137/1984",
+  "explicacion": "La norma prevé su colaboración o integración.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-2574#a3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B102",
+  "enunciado": "Según el art. 4 del RD 137/1984, el Equipo de Atención Primaria funciona:",
+  "opciones": {
+   "a": "De forma jerarquizada, bajo un Coordinador Médico nombrado por tiempo definido entre sus componentes.",
+   "b": "Sin jerarquía, por decisión asamblearia.",
+   "c": "Bajo la dirección del alcalde.",
+   "d": "Bajo un director nombrado con carácter vitalicio."
+  },
+  "correcta": "a",
+  "cita": "art. 4 RD 137/1984",
+  "explicacion": "El coordinador se elige entre los propios componentes y por tiempo definido.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-2574#a4",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B103",
+  "enunciado": "Es función del Equipo de Atención Primaria según el art. 5 del RD 137/1984:",
+  "opciones": {
+   "a": "Inspeccionar los establecimientos alimentarios.",
+   "b": "Gestionar las listas de espera quirúrgicas.",
+   "c": "Aprobar la cartera de servicios.",
+   "d": "Realizar el diagnóstico de salud de la Zona."
+  },
+  "correcta": "d",
+  "cita": "art. 5 RD 137/1984",
+  "explicacion": "Además, evaluación de actividades, educación sanitaria y formación.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-2574#a5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B104",
+  "enunciado": "Según el RD 137/1984, el Equipo de Atención Primaria presta asistencia sanitaria:",
+  "opciones": {
+   "a": "Solo ambulatoria en el centro.",
+   "b": "Solo domiciliaria a crónicos.",
+   "c": "Ambulatoria, domiciliaria y de urgencia.",
+   "d": "Solo de urgencia hospitalaria."
+  },
+  "correcta": "c",
+  "cita": "art. 5 RD 137/1984",
+  "explicacion": "Las tres modalidades forman parte de sus funciones.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-2574#a5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B105",
+  "enunciado": "Según el art. 6 del RD 137/1984, la jornada de trabajo de los miembros del Equipo de Atención Primaria es de:",
+  "opciones": {
+   "a": "35 horas semanales, incluidas las guardias.",
+   "b": "40 horas semanales, sin perjuicio de las guardias.",
+   "c": "37,5 horas semanales, sin guardias.",
+   "d": "48 horas semanales."
+  },
+  "correcta": "b",
+  "cita": "art. 6 RD 137/1984",
+  "explicacion": "La norma estatal fija 40 horas semanales.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-2574#a6",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B106",
+  "enunciado": "Según el art. 1 del RD 137/1984, la Zona de Salud es:",
+  "opciones": {
+   "a": "La estructura fundamental del sistema sanitario con su hospital.",
+   "b": "El ámbito de la inspección de salud pública.",
+   "c": "El conjunto de varias Áreas de Salud.",
+   "d": "La demarcación poblacional y geográfica fundamental de la atención primaria."
+  },
+  "correcta": "d",
+  "cita": "art. 1 RD 137/1984",
+  "explicacion": "El Área es la estructura fundamental del sistema; la Zona, la de la atención primaria.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-2574#a1",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B107",
+  "enunciado": "Según la Ley 8/2010, la atención primaria incluye, a diferencia de la especializada:",
+  "opciones": {
+   "a": "La rehabilitación física básica.",
+   "b": "La investigación y la docencia.",
+   "c": "La hospitalización de día.",
+   "d": "Las consultas externas hospitalarias."
+  },
+  "correcta": "a",
+  "cita": "art. 19 Ley 8/2010",
+  "explicacion": "La primaria incluye rehabilitación física básica y trabajo social; la especializada, investigación y docencia.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a19",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B108",
+  "enunciado": "Respecto de la población de la Zona Básica de Salud, la Ley 8/2010:",
+  "opciones": {
+   "a": "Fija entre 5.000 y 25.000 habitantes.",
+   "b": "Fija entre 200.000 y 250.000 habitantes.",
+   "c": "No fija una cifra y utiliza criterios variados.",
+   "d": "Fija un mínimo de 1.000 tarjetas sanitarias."
+  },
+  "correcta": "c",
+  "cita": "art. 15 Ley 8/2010; art. 1 RD 137/1984",
+  "explicacion": "La horquilla 5.000-25.000 es del RD 137/1984 y la de 200.000-250.000, del Área de Salud en la LGS.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a15",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B109",
+  "enunciado": "Según el RD 137/1984, es función del Equipo de Atención Primaria:",
+  "opciones": {
+   "a": "Dirigir el hospital de referencia.",
+   "b": "Aprobar los planes de salud de la Comunidad.",
+   "c": "Expedir la tarjeta sanitaria.",
+   "d": "Participar en la formación pregraduada y posgraduada y en estudios clínicos y epidemiológicos."
+  },
+  "correcta": "d",
+  "cita": "art. 5 RD 137/1984",
+  "explicacion": "La docencia e investigación forman parte de sus funciones.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1984-2574#a5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B110",
+  "enunciado": "Según el art. 19.3 de la Ley 8/2010, el Equipo de Atención Primaria trabaja en coordinación con:",
+  "opciones": {
+   "a": "Solo con la atención especializada.",
+   "b": "La atención especializada, las emergencias, la salud pública y los servicios sociales.",
+   "c": "Solo con los servicios sociales municipales.",
+   "d": "Ninguna otra estructura: actúa de forma aislada."
+  },
+  "correcta": "b",
+  "cita": "art. 19.3 Ley 8/2010",
+  "explicacion": "La coordinación es amplia para garantizar la continuidad.",
+  "seccion": "8. La Atención Primaria: concepto, Zona Básica, Centro de Salud y Equipo",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 3
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a19",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B111",
+  "enunciado": "Según el art. 20 de la Ley 8/2010, la atención especializada garantiza la continuidad de la atención integral:",
+  "opciones": {
+   "a": "Una vez superadas las posibilidades de la atención primaria y hasta que el paciente pueda volver a ella.",
+   "b": "Desde el primer contacto del paciente con el sistema.",
+   "c": "Solo para los pacientes ingresados.",
+   "d": "Solo en urgencias vitales."
+  },
+  "correcta": "a",
+  "cita": "art. 20 Ley 8/2010",
+  "explicacion": "El primer contacto es la atención primaria.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a20",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B112",
+  "enunciado": "Según el art. 20 de la Ley 8/2010, la atención especializada comprende, a diferencia de la primaria:",
+  "opciones": {
+   "a": "El trabajo social.",
+   "b": "La rehabilitación física básica.",
+   "c": "La investigación y la docencia.",
+   "d": "La gestión de casos en la Zona Básica."
+  },
+  "correcta": "c",
+  "cita": "art. 20 Ley 8/2010",
+  "explicacion": "Trabajo social y rehabilitación física básica son propios de la definición de primaria.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a20",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B113",
+  "enunciado": "La atención especializada se presta, según el art. 20 de la Ley 8/2010, en:",
+  "opciones": {
+   "a": "Solo en centros de salud.",
+   "b": "Hospitales o complejos asistenciales, que pueden tener centros de especialidades.",
+   "c": "Solo en consultorios locales.",
+   "d": "Solo en clínicas privadas concertadas."
+  },
+  "correcta": "b",
+  "cita": "art. 20.2-3 Ley 8/2010",
+  "explicacion": "Cada Área tiene al menos un hospital o complejo asistencial.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a20",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B114",
+  "enunciado": "Las modalidades de la atención especializada según la Ley 8/2010 son:",
+  "opciones": {
+   "a": "Ambulatoria e internamiento.",
+   "b": "Domiciliaria y telefónica exclusivamente.",
+   "c": "Preventiva y curativa.",
+   "d": "Urgente y programada en centros de salud."
+  },
+  "correcta": "a",
+  "cita": "art. 20 Ley 8/2010",
+  "explicacion": "Se presta en consultas externas, hospital de día e internamiento.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a20",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B115",
+  "enunciado": "Para los pacientes que superan las posibilidades de su propio hospital, el art. 20.6 de la Ley 8/2010 crea:",
+  "opciones": {
+   "a": "La lista de espera única.",
+   "b": "El Registro de Actividad Especializada.",
+   "c": "La Red de Alerta Sanitaria.",
+   "d": "El Sistema de Referencia."
+  },
+  "correcta": "d",
+  "cita": "art. 20.6 Ley 8/2010",
+  "explicacion": "El Sistema de Referencia deriva al paciente a otro hospital con mayor capacidad.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a20",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B116",
+  "enunciado": "El RD 521/1987, reglamento de hospitales, se sigue aplicando en Castilla y León:",
+  "opciones": {
+   "a": "En todos los hospitales sin excepción.",
+   "b": "Solo en los hospitales privados.",
+   "c": "Donde no se ha creado la Gerencia de Asistencia Sanitaria integrada.",
+   "d": "En ningún caso, porque está derogado."
+  },
+  "correcta": "c",
+  "cita": "disp. trans. 2.ª Decreto 42/2016",
+  "explicacion": "Por eso sigue siendo materia de examen.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica (decreto u orden de Castilla y León, BOCYL) que no está en el BOE consolidado; no verificada contra boletín oficial"
+ },
+ {
+  "id": "SALUD-B117",
+  "enunciado": "Según el art. 7 del RD 521/1987, el Director Gerente del hospital:",
+  "opciones": {
+   "a": "Preside la Junta Técnico-Asistencial.",
+   "b": "Dirige exclusivamente los servicios médicos.",
+   "c": "Ostenta la representación y la superior autoridad del hospital y presenta la memoria anual.",
+   "d": "Es elegido por los jefes de servicio."
+  },
+  "correcta": "c",
+  "cita": "art. 7 RD 521/1987",
+  "explicacion": "La Junta Técnico-Asistencial la preside el Director Médico.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a7",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B118",
+  "enunciado": "Según el art. 9 del RD 521/1987, está adscrita a la Gerencia del hospital el área de:",
+  "opciones": {
+   "a": "Informática.",
+   "b": "Documentación y archivo clínico.",
+   "c": "Quirófanos.",
+   "d": "Hostelería."
+  },
+  "correcta": "a",
+  "cita": "art. 9 RD 521/1987",
+  "explicacion": "Archivo clínico es de la División Médica, quirófanos de Enfermería y hostelería de Gestión y Servicios Generales.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a9",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B119",
+  "enunciado": "Según el RD 521/1987, si no existe Subdirector Gerente, sustituye al Director Gerente:",
+  "opciones": {
+   "a": "El Director de Enfermería.",
+   "b": "El Director Médico.",
+   "c": "El Director de Gestión.",
+   "d": "El jefe de servicio más antiguo."
+  },
+  "correcta": "b",
+  "cita": "art. 10 RD 521/1987",
+  "explicacion": "Es una de las funciones del Director Médico del art. 10.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a10",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B120",
+  "enunciado": "El área de documentación y archivo clínico pertenece, según el art. 11 del RD 521/1987, a:",
+  "opciones": {
+   "a": "La Gerencia.",
+   "b": "La División de Gestión y Servicios Generales.",
+   "c": "La División de Enfermería.",
+   "d": "La División Médica."
+  },
+  "correcta": "d",
+  "cita": "art. 11.f RD 521/1987",
+  "explicacion": "Es una trampa clásica: admisión es de la Gerencia, pero archivo clínico es de la División Médica.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a11",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B121",
+  "enunciado": "Es un área de la División Médica según el RD 521/1987:",
+  "opciones": {
+   "a": "La hospitalización a domicilio.",
+   "b": "Las salas de hospitalización.",
+   "c": "Los suministros.",
+   "d": "La asesoría jurídica."
+  },
+  "correcta": "a",
+  "cita": "art. 11 RD 521/1987",
+  "explicacion": "Las salas son de Enfermería, los suministros de Gestión y la asesoría jurídica de la Gerencia.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a11",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B122",
+  "enunciado": "Es un área de la División de Enfermería según el art. 13 del RD 521/1987:",
+  "opciones": {
+   "a": "La pediatría.",
+   "b": "La gestión económica.",
+   "c": "Las urgencias.",
+   "d": "El control de gestión."
+  },
+  "correcta": "c",
+  "cita": "art. 13 RD 521/1987",
+  "explicacion": "Pediatría es de la División Médica, la gestión económica de Gestión y el control de gestión de la Gerencia.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a13",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B123",
+  "enunciado": "Las áreas de hostelería y de orden interno y seguridad pertenecen, según el RD 521/1987, a:",
+  "opciones": {
+   "a": "La Gerencia.",
+   "b": "La División de Gestión y Servicios Generales.",
+   "c": "La División Médica.",
+   "d": "La División de Enfermería."
+  },
+  "correcta": "b",
+  "cita": "art. 15 RD 521/1987",
+  "explicacion": "La División de Gestión reúne los servicios no asistenciales.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a15",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B124",
+  "enunciado": "Si el hospital no tiene Director Gerente, la Comisión de Dirección la preside, según el RD 521/1987:",
+  "opciones": {
+   "a": "El Director de Enfermería.",
+   "b": "El Director de Gestión.",
+   "c": "El presidente de la Junta Técnico-Asistencial elegido al efecto.",
+   "d": "El Director Médico."
+  },
+  "correcta": "d",
+  "cita": "art. 17 RD 521/1987",
+  "explicacion": "Normalmente la preside el Director Gerente.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a17",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B125",
+  "enunciado": "La Comisión de Bienestar Social del hospital la preside:",
+  "opciones": {
+   "a": "El Director Médico.",
+   "b": "El Director de Enfermería.",
+   "c": "Un representante de los usuarios.",
+   "d": "El Director Gerente."
+  },
+  "correcta": "d",
+  "cita": "art. 23 RD 521/1987",
+  "explicacion": "La Junta Técnico-Asistencial es la que preside el Director Médico.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a23",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B126",
+  "enunciado": "De la Comisión Central de Garantía de la Calidad del hospital dependen comisiones clínicas como la de:",
+  "opciones": {
+   "a": "Contratación administrativa.",
+   "b": "Seguridad y Salud Laboral.",
+   "c": "Historias Clínicas, Tejidos y Mortalidad.",
+   "d": "Bienestar Social."
+  },
+  "correcta": "c",
+  "cita": "art. 22 RD 521/1987",
+  "explicacion": "Las comisiones clínicas velan por la calidad asistencial.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a22",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B127",
+  "enunciado": "Según el art. 28 del RD 521/1987, la lista de espera del hospital:",
+  "opciones": {
+   "a": "Es distinta para cada servicio médico.",
+   "b": "Es única.",
+   "c": "La gestiona cada médico de forma independiente.",
+   "d": "Solo existe para cirugía."
+  },
+  "correcta": "b",
+  "cita": "art. 28 RD 521/1987",
+  "explicacion": "Se gestiona desde el Servicio o Unidad de Admisión.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a28",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B128",
+  "enunciado": "Según el art. 32 del RD 521/1987, el Servicio de Atención al Paciente:",
+  "opciones": {
+   "a": "Informa y tramita por escrito las reclamaciones.",
+   "b": "Resuelve los recursos de alzada.",
+   "c": "Gestiona las historias clínicas.",
+   "d": "Dirige la División de Enfermería."
+  },
+  "correcta": "a",
+  "cita": "art. 32 RD 521/1987",
+  "explicacion": "La respuesta a las reclamaciones la firma el Director Gerente.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a32",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B129",
+  "enunciado": "Son órganos colegiados de asesoramiento del hospital según el art. 19 del RD 521/1987:",
+  "opciones": {
+   "a": "La Comisión de Dirección y el Consejo de Salud de Área.",
+   "b": "La Junta Técnico-Asistencial, la Comisión de Bienestar Social y la Comisión Central de Garantía de la Calidad.",
+   "c": "El Consejo Castellano y Leonés de Salud y su Comisión Permanente.",
+   "d": "La Junta de Personal y el Comité de Empresa."
+  },
+  "correcta": "b",
+  "cita": "art. 19 RD 521/1987",
+  "explicacion": "La Comisión de Dirección es de dirección, no de asesoramiento.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a19",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B130",
+  "enunciado": "El área de obras y mantenimiento del hospital pertenece, según el RD 521/1987, a:",
+  "opciones": {
+   "a": "La Gerencia.",
+   "b": "La División Médica.",
+   "c": "La División de Enfermería.",
+   "d": "La División de Gestión y Servicios Generales."
+  },
+  "correcta": "d",
+  "cita": "art. 15 RD 521/1987",
+  "explicacion": "Junto con gestión económica, gestión administrativa y de personal, suministros y hostelería.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a15",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B131",
+  "enunciado": "El área de pediatría pertenece, según el art. 11 del RD 521/1987, a:",
+  "opciones": {
+   "a": "La División Médica.",
+   "b": "La División de Enfermería.",
+   "c": "La Gerencia.",
+   "d": "La División de Gestión y Servicios Generales."
+  },
+  "correcta": "a",
+  "cita": "art. 11 RD 521/1987",
+  "explicacion": "Medicina, cirugía, ginecología y obstetricia y pediatría son áreas médicas.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a11",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B132",
+  "enunciado": "Las unidades especiales son un área de actividad de:",
+  "opciones": {
+   "a": "La División Médica.",
+   "b": "La Gerencia.",
+   "c": "La División de Enfermería.",
+   "d": "La División de Gestión y Servicios Generales."
+  },
+  "correcta": "c",
+  "cita": "art. 13 RD 521/1987",
+  "explicacion": "Enfermería comprende salas, quirófanos, unidades especiales, consultas externas y urgencias.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a13",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B133",
+  "enunciado": "El área de análisis y planificación del hospital está adscrita, según el art. 9 del RD 521/1987, a:",
+  "opciones": {
+   "a": "La División Médica.",
+   "b": "La Gerencia.",
+   "c": "La División de Enfermería.",
+   "d": "La División de Gestión y Servicios Generales."
+  },
+  "correcta": "b",
+  "cita": "art. 9 RD 521/1987",
+  "explicacion": "Es una de las áreas de apoyo directo al Director Gerente.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a9",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B134",
+  "enunciado": "Según la Ley 8/2010, la atención especializada puede prestarse en régimen ambulatorio en:",
+  "opciones": {
+   "a": "Solo en el domicilio del paciente.",
+   "b": "Solo en los consultorios locales.",
+   "c": "Consultas externas y hospital de día.",
+   "d": "Solo en el servicio de urgencias."
+  },
+  "correcta": "c",
+  "cita": "art. 20 Ley 8/2010",
+  "explicacion": "Son las dos fórmulas ambulatorias del hospital.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a20",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B135",
+  "enunciado": "El área de gestión económica del hospital pertenece, según el art. 15 del RD 521/1987, a:",
+  "opciones": {
+   "a": "La Gerencia.",
+   "b": "La División Médica.",
+   "c": "La División de Enfermería.",
+   "d": "La División de Gestión y Servicios Generales."
+  },
+  "correcta": "d",
+  "cita": "art. 15 RD 521/1987",
+  "explicacion": "El control de gestión es de la Gerencia, pero la gestión económica es de la División de Gestión.",
+  "seccion": "9. La Atención Especializada: centros, órganos directivos y estructura de los hospitales",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 4
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-9351#a15",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B136",
+  "enunciado": "El Consejo Castellano y Leonés de Salud, según el art. 44 de la Ley 8/2010:",
+  "opciones": {
+   "a": "Lo preside el Consejero y funciona en Pleno y Comisión Permanente.",
+   "b": "Lo preside el Director Gerente y funciona solo en Pleno.",
+   "c": "Lo preside el Defensor del Usuario.",
+   "d": "Es un órgano unipersonal."
+  },
+  "correcta": "a",
+  "cita": "art. 44 Ley 8/2010",
+  "explicacion": "Su Comisión Permanente es además el órgano de participación de la Gerencia.",
+  "seccion": "10. La participación en el Sistema de Salud (Ley 8/2010, Título V)",
+  "probable": false,
+  "temas": {
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a44",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B137",
+  "enunciado": "El Consejo Castellano y Leonés de Salud conoce, entre otros asuntos:",
+  "opciones": {
+   "a": "Los expedientes disciplinarios del personal.",
+   "b": "Las reclamaciones individuales de los pacientes.",
+   "c": "El mapa sanitario y el anteproyecto del Plan de Salud.",
+   "d": "Los nombramientos de los gerentes."
+  },
+  "correcta": "c",
+  "cita": "art. 44 Ley 8/2010",
+  "explicacion": "Es un órgano consultivo y de participación, no de gestión.",
+  "seccion": "10. La participación en el Sistema de Salud (Ley 8/2010, Título V)",
+  "probable": false,
+  "temas": {
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a44",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B138",
+  "enunciado": "El Consejo de Salud de Área tiene, según el art. 45 de la Ley 8/2010, carácter:",
+  "opciones": {
+   "a": "Ejecutivo, y dirige el hospital del Área.",
+   "b": "Sancionador en materia sanitaria.",
+   "c": "Exclusivamente técnico, solo con profesionales.",
+   "d": "Consultivo, con representación de la Administración, sindicatos, empresarios, consumidores y vecinos."
+  },
+  "correcta": "d",
+  "cita": "art. 45 Ley 8/2010",
+  "explicacion": "Es un cauce de participación en el Área.",
+  "seccion": "10. La participación en el Sistema de Salud (Ley 8/2010, Título V)",
+  "probable": false,
+  "temas": {
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a45",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B139",
+  "enunciado": "Según el art. 46 de la Ley 8/2010, el Consejo de Salud de Zona:",
+  "opciones": {
+   "a": "Puede agrupar dos Zonas Básicas colindantes e incluye representación del ámbito educativo.",
+   "b": "Lo preside siempre el alcalde del municipio cabecera.",
+   "c": "Existe solo en las Zonas urbanas.",
+   "d": "Es el órgano que nombra al Coordinador del Equipo."
+  },
+  "correcta": "a",
+  "cita": "art. 46 Ley 8/2010",
+  "explicacion": "Integra al EAP, salud pública, ayuntamientos, sindicatos, empresarios, vecinos, consumidores y educación.",
+  "seccion": "10. La participación en el Sistema de Salud (Ley 8/2010, Título V)",
+  "probable": false,
+  "temas": {
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a46",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B140",
+  "enunciado": "El asesoramiento científico y técnico al sistema sanitario de Castilla y León corresponde, según el art. 47 de la Ley 8/2010, a:",
+  "opciones": {
+   "a": "El Consejo de Salud de Zona.",
+   "b": "El Consejo Asesor Científico-Técnico de Sanidad, presidido por el Consejero.",
+   "c": "La Comisión de Bienestar Social del hospital.",
+   "d": "El Defensor del Usuario."
+  },
+  "correcta": "b",
+  "cita": "art. 47 Ley 8/2010",
+  "explicacion": "Es un órgano autonómico distinto del Consejo Castellano y Leonés de Salud.",
+  "seccion": "10. La participación en el Sistema de Salud (Ley 8/2010, Título V)",
+  "probable": false,
+  "temas": {
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a47",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B141",
+  "enunciado": "Además de los consejos, la Ley 8/2010 prevé como formas de participación:",
+  "opciones": {
+   "a": "Los foros virtuales y el voluntariado.",
+   "b": "El referéndum sanitario vinculante.",
+   "c": "La elección directa de los gerentes.",
+   "d": "Las asambleas de usuarios con poder de veto."
+  },
+  "correcta": "a",
+  "cita": "arts. 48-49 Ley 8/2010",
+  "explicacion": "Los arts. 48 y 49 regulan foros virtuales y voluntariado.",
+  "seccion": "10. La participación en el Sistema de Salud (Ley 8/2010, Título V)",
+  "probable": false,
+  "temas": {
+   "sacyl-adm": 10
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14848#a48",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B142",
+  "enunciado": "Según el art. 14 de la Ley 8/2003, el paciente tiene derecho a estar acompañado:",
+  "opciones": {
+   "a": "Por cuantas personas desee, sin límite.",
+   "b": "Solo por su representante legal.",
+   "c": "Solo durante las horas de visita fijadas por el centro.",
+   "d": "Al menos por un familiar o persona de confianza, salvo criterio médico en contra."
+  },
+  "correcta": "d",
+  "cita": "art. 14 Ley 8/2003",
+  "explicacion": "El acompañamiento puede limitarse por criterio médico.",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-8796#a14",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B143",
+  "enunciado": "Según el art. 17.3 de la Ley 8/2003, la información asistencial se proporciona como regla general:",
+  "opciones": {
+   "a": "Siempre por escrito.",
+   "b": "De forma verbal, dejando constancia en la historia clínica.",
+   "c": "Mediante correo electrónico certificado.",
+   "d": "Solo a los familiares."
+  },
+  "correcta": "b",
+  "cita": "art. 17.3 Ley 8/2003",
+  "explicacion": "Coincide con la regla del art. 4 de la Ley 41/2002.",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-8796#a17",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B144",
+  "enunciado": "Según el art. 21 de la Ley 8/2003, el paciente tiene derecho a que se le asigne:",
+  "opciones": {
+   "a": "Un abogado del centro.",
+   "b": "Un trabajador social en todo caso.",
+   "c": "Un médico como interlocutor principal y un enfermero responsable.",
+   "d": "Un representante del Defensor del Usuario."
+  },
+  "correcta": "c",
+  "cita": "art. 21 Ley 8/2003",
+  "explicacion": "El médico asignado coordina la información; el enfermero responsable, los cuidados.",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-8796#a21",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B145",
+  "enunciado": "La segunda opinión médica se reconoce en la Ley 8/2003 como un derecho de:",
+  "opciones": {
+   "a": "Intimidad y confidencialidad.",
+   "b": "Documentación clínica.",
+   "c": "Autonomía de decisión.",
+   "d": "Deber de los profesionales."
+  },
+  "correcta": "c",
+  "cita": "art. 37 Ley 8/2003",
+  "explicacion": "Está en el bloque de autonomía de decisión (arts. 28-38), junto a la libre elección.",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-8796#a37",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B146",
+  "enunciado": "Según el art. 32 de la Ley 8/2003, si el paciente no firma el alta voluntaria y tampoco acepta el alta forzosa ordenada por la dirección:",
+  "opciones": {
+   "a": "La dirección le oye y lo comunica al juez, que confirma o revoca la decisión.",
+   "b": "Se le expulsa del centro con auxilio policial.",
+   "c": "Permanece ingresado indefinidamente.",
+   "d": "Decide el Defensor del Usuario."
+  },
+  "correcta": "a",
+  "cita": "art. 32 Ley 8/2003",
+  "explicacion": "El alta forzosa la ordena la dirección a propuesta del médico; el juez tiene la última palabra.",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-8796#a32",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B147",
+  "enunciado": "Según el art. 33 de la Ley 8/2003, el consentimiento informado debe prestarse por escrito, entre otros casos, en los procedimientos que supongan riesgos notorios y previsibles para:",
+  "opciones": {
+   "a": "Solo el personal sanitario.",
+   "b": "Terceros ajenos al tratamiento.",
+   "c": "El centro sanitario.",
+   "d": "El paciente o el feto."
+  },
+  "correcta": "d",
+  "cita": "art. 33 Ley 8/2003",
+  "explicacion": "La ley de Castilla y León menciona expresamente al feto.",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-8796#a33",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B148",
+  "enunciado": "Si las instrucciones previas se otorgan en Castilla y León ante testigos, la Ley 8/2003 exige:",
+  "opciones": {
+   "a": "Dos testigos cualesquiera.",
+   "b": "Tres testigos mayores de edad y capaces, de los que al menos dos no tengan parentesco hasta el segundo grado ni relación patrimonial con el otorgante.",
+   "c": "Tres testigos, todos ellos familiares de primer grado.",
+   "d": "Un testigo y el médico de familia."
+  },
+  "correcta": "b",
+  "cita": "art. 30.2 Ley 8/2003",
+  "explicacion": "Las otras vías son ante notario o ante personal designado por la Consejería.",
+  "seccion": "11. Ley 8/2003, de derechos y deberes de las personas en relación con la salud (Castilla y León)",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-8796#a30",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B149",
+  "enunciado": "Según el art. 3 de la Ley 41/2002, la historia clínica es:",
+  "opciones": {
+   "a": "El conjunto de documentos que contienen los datos, valoraciones e informaciones sobre la situación y evolución clínica del paciente a lo largo del proceso asistencial.",
+   "b": "El soporte de cualquier tipo que contiene datos asistenciales.",
+   "c": "Todo dato que permite conocer el estado físico de una persona.",
+   "d": "El documento que emite el médico al finalizar cada proceso."
+  },
+  "correcta": "a",
+  "cita": "art. 3 Ley 41/2002",
+  "explicacion": "El soporte es la documentación clínica, el dato es la información clínica y el documento final es el informe de alta.",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 10,
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B150",
+  "enunciado": "Según el art. 3 de la Ley 41/2002, el informe de alta médica lo emite:",
+  "opciones": {
+   "a": "La unidad de admisión al ingresar el paciente.",
+   "b": "El director del centro a petición del paciente.",
+   "c": "El médico responsable al finalizar cada proceso asistencial.",
+   "d": "El médico de atención primaria tras cada consulta."
+  },
+  "correcta": "c",
+  "cita": "art. 3 Ley 41/2002",
+  "explicacion": "Contiene datos del paciente, resumen del historial, actividad asistencial, diagnóstico y recomendaciones.",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 10,
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B151",
+  "enunciado": "Según el art. 5.4 de la Ley 41/2002, cuando el conocimiento de su situación pueda perjudicar gravemente la salud del paciente, el médico puede actuar sin informar antes. Es la llamada:",
+  "opciones": {
+   "a": "Urgencia vital.",
+   "b": "Necesidad terapéutica.",
+   "c": "Renuncia a la información.",
+   "d": "Objeción de conciencia."
+  },
+  "correcta": "b",
+  "cita": "art. 5.4 Ley 41/2002",
+  "explicacion": "Debe anotarlo en la historia y comunicarlo a las personas vinculadas.",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 10,
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B152",
+  "enunciado": "Según el art. 9.2.b de la Ley 41/2002, puede actuarse sin consentimiento del paciente cuando:",
+  "opciones": {
+   "a": "El paciente es mayor de 65 años.",
+   "b": "El tratamiento es de bajo coste.",
+   "c": "El médico lo considera conveniente aunque no haya urgencia.",
+   "d": "Existe riesgo inmediato grave para su integridad física o psíquica y no es posible conseguir su autorización."
+  },
+  "correcta": "d",
+  "cita": "art. 9.2.b Ley 41/2002",
+  "explicacion": "Se consulta a los familiares o personas vinculadas cuando sea posible.",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 10,
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a9",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B153",
+  "enunciado": "Según el art. 10 de la Ley 41/2002, antes de recabar el consentimiento escrito el médico debe informar, entre otros extremos, de:",
+  "opciones": {
+   "a": "Las contraindicaciones.",
+   "b": "El coste económico del tratamiento.",
+   "c": "El nombre de todos los profesionales del centro.",
+   "d": "Las estadísticas de reclamaciones del servicio."
+  },
+  "correcta": "a",
+  "cita": "art. 10 Ley 41/2002",
+  "explicacion": "La información básica incluye consecuencias seguras, riesgos personales, riesgos probables y contraindicaciones.",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 10,
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a10",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B154",
+  "enunciado": "El Registro nacional de instrucciones previas, previsto en el art. 11.5 de la Ley 41/2002, se adscribe a:",
+  "opciones": {
+   "a": "Cada colegio de médicos.",
+   "b": "El Ministerio de Sanidad, y se regula por el RD 124/2007.",
+   "c": "El Registro Civil.",
+   "d": "Los notarios."
+  },
+  "correcta": "b",
+  "cita": "art. 11.5 Ley 41/2002; RD 124/2007",
+  "explicacion": "Es un registro estatal que conecta con los registros autonómicos.",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 10,
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a11",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B155",
+  "enunciado": "Según el art. 22 de la Ley 41/2002, los certificados acreditativos del estado de salud:",
+  "opciones": {
+   "a": "Son siempre gratuitos.",
+   "b": "Solo pueden expedirse por orden judicial.",
+   "c": "Son gratuitos solo cuando así lo establezca una disposición legal o reglamentaria.",
+   "d": "Solo los expide el director del centro."
+  },
+  "correcta": "c",
+  "cita": "art. 22 Ley 41/2002",
+  "explicacion": "El paciente tiene derecho a obtenerlos, pero la gratuidad depende de la norma.",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 10,
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a22",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B156",
+  "enunciado": "Si un menor de 17 años debe someterse a una actuación que supone grave riesgo para su vida o su salud, según el art. 9.4 de la Ley 41/2002:",
+  "opciones": {
+   "a": "Decide solo el menor, sin intervención de nadie.",
+   "b": "Decide el juez en todo caso.",
+   "c": "Decide el médico responsable sin consultar a nadie.",
+   "d": "El consentimiento lo presta su representante legal, una vez oída y tenida en cuenta la opinión del menor."
+  },
+  "correcta": "d",
+  "cita": "art. 9.4 Ley 41/2002",
+  "explicacion": "Sin grave riesgo, el mayor de 16 decide por sí mismo.",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 10,
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a9",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B157",
+  "enunciado": "Según el art. 3 de la Ley 41/2002, el consentimiento informado es:",
+  "opciones": {
+   "a": "La firma de cualquier documento del centro.",
+   "b": "La autorización que da el médico para una intervención.",
+   "c": "La conformidad libre, voluntaria y consciente del paciente, en pleno uso de sus facultades, tras recibir la información adecuada.",
+   "d": "La conformidad del representante legal en todo caso."
+  },
+  "correcta": "c",
+  "cita": "art. 3 Ley 41/2002",
+  "explicacion": "Es una manifestación del paciente, no del médico.",
+  "seccion": "12. Ley 41/2002, de autonomía del paciente: principios, información, intimidad y consentimiento",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 10,
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B158",
+  "enunciado": "El contenido mínimo de la historia clínica del art. 15 de la Ley 41/2002 comprende:",
+  "opciones": {
+   "a": "Cinco elementos, todos obligatorios en atención primaria.",
+   "b": "Diez elementos, todos obligatorios en cualquier caso.",
+   "c": "Veinte elementos, ninguno obligatorio.",
+   "d": "Dieciséis elementos, algunos de ellos exigibles solo en hospitalización."
+  },
+  "correcta": "d",
+  "cita": "art. 15 Ley 41/2002",
+  "explicacion": "Van desde la hoja clínico-estadística hasta el informe clínico de alta.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a15",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B159",
+  "enunciado": "De los siguientes documentos de la historia clínica, ¿cuál es exigible solo en procesos de hospitalización o cuando así se disponga, según el art. 15 de la Ley 41/2002?",
+  "opciones": {
+   "a": "La anamnesis y la exploración física.",
+   "b": "El informe de anestesia.",
+   "c": "La evolución.",
+   "d": "Las órdenes médicas."
+  },
+  "correcta": "b",
+  "cita": "art. 15 Ley 41/2002",
+  "explicacion": "Anamnesis, evolución y órdenes médicas son exigibles con carácter general.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a15",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B160",
+  "enunciado": "Según el art. 15.5 de la Ley 41/2002, si la atención sanitaria se debe a violencia contra menores:",
+  "opciones": {
+   "a": "Se hará constar en la historia clínica.",
+   "b": "No debe constar para proteger al menor.",
+   "c": "Solo puede constar con autorización de los padres.",
+   "d": "Se anota en un registro separado y no en la historia."
+  },
+  "correcta": "a",
+  "cita": "art. 15.5 Ley 41/2002",
+  "explicacion": "Es una previsión expresa de protección de la infancia.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a15",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B161",
+  "enunciado": "Cuando la historia clínica se usa con fines judiciales, epidemiológicos, de salud pública, investigación o docencia, como regla general:",
+  "opciones": {
+   "a": "Se separan los datos identificativos del paciente de los clínicos.",
+   "b": "Se entrega íntegra a quien la solicite.",
+   "c": "Se destruye una vez utilizada.",
+   "d": "Se requiere siempre la firma del director del centro."
+  },
+  "correcta": "a",
+  "cita": "art. 16.3 Ley 41/2002",
+  "explicacion": "Se garantiza el anonimato salvo consentimiento del paciente o mandato judicial.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a16",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B162",
+  "enunciado": "Según el art. 16.6 de la Ley 41/2002, el personal que accede a los datos de la historia clínica en el ejercicio de sus funciones:",
+  "opciones": {
+   "a": "Puede comunicarlos libremente a otros servicios.",
+   "b": "Solo debe guardar secreto si es personal sanitario.",
+   "c": "Puede usarlos con fines privados si no los publica.",
+   "d": "Queda sujeto al deber de secreto."
+  },
+  "correcta": "d",
+  "cita": "art. 16.6 Ley 41/2002",
+  "explicacion": "El deber de secreto alcanza a todo el personal, también al administrativo.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a16",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B163",
+  "enunciado": "Según el art. 17 de la Ley 41/2002, los datos de la historia clínica relacionados con el nacimiento del paciente:",
+  "opciones": {
+   "a": "Se destruyen a los cinco años.",
+   "b": "No se destruyen.",
+   "c": "Se destruyen al alcanzar la mayoría de edad.",
+   "d": "Se conservan solo diez años."
+  },
+  "correcta": "b",
+  "cita": "art. 17 Ley 41/2002",
+  "explicacion": "Es una excepción al plazo mínimo general de conservación.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a17",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B164",
+  "enunciado": "La custodia de las historias clínicas en los centros sanitarios es responsabilidad, según el art. 17 de la Ley 41/2002, de:",
+  "opciones": {
+   "a": "Cada médico que atiende al paciente.",
+   "b": "El propio paciente.",
+   "c": "La dirección del centro.",
+   "d": "La Consejería de Sanidad."
+  },
+  "correcta": "c",
+  "cita": "art. 17 Ley 41/2002",
+  "explicacion": "La gestión la hace admisión y documentación clínica, pero la custodia es de la dirección.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a17",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B165",
+  "enunciado": "Según el art. 18 de la Ley 41/2002, los profesionales pueden oponer al derecho de acceso del paciente a su historia clínica:",
+  "opciones": {
+   "a": "La totalidad de los informes de alta.",
+   "b": "El resultado de las pruebas analíticas.",
+   "c": "La reserva de sus anotaciones subjetivas.",
+   "d": "El consentimiento informado firmado."
+  },
+  "correcta": "c",
+  "cita": "art. 18 Ley 41/2002",
+  "explicacion": "Tampoco se facilitan datos de terceros aportados en interés terapéutico.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a18",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B166",
+  "enunciado": "El acceso a la historia clínica de un paciente fallecido, según el art. 18 de la Ley 41/2002:",
+  "opciones": {
+   "a": "Está prohibido en todo caso.",
+   "b": "Lo puede pedir cualquier persona.",
+   "c": "Solo lo puede pedir el juez.",
+   "d": "Solo se facilita a personas vinculadas por razones familiares o de hecho, salvo prohibición expresa del fallecido."
+  },
+  "correcta": "d",
+  "cita": "art. 18 Ley 41/2002",
+  "explicacion": "El fallecido pudo prohibirlo expresamente.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a18",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B167",
+  "enunciado": "Según el art. 19 de la Ley 41/2002, el paciente tiene derecho a que los centros establezcan un mecanismo de:",
+  "opciones": {
+   "a": "Custodia activa y diligente de las historias clínicas.",
+   "b": "Destrucción inmediata de su historia a petición propia.",
+   "c": "Publicación de su historia en el Portal de Salud.",
+   "d": "Custodia en su domicilio."
+  },
+  "correcta": "a",
+  "cita": "art. 19 Ley 41/2002",
+  "explicacion": "La custodia debe permitir recoger, integrar, recuperar y comunicar la información.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a19",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B168",
+  "enunciado": "Según el art. 14 de la Ley 41/2002, cada centro archiva las historias clínicas de sus pacientes:",
+  "opciones": {
+   "a": "Solo en papel original.",
+   "b": "En cualquier soporte, papel, audiovisual o informático, garantizando su seguridad, conservación y recuperación.",
+   "c": "Solo en soporte informático cifrado.",
+   "d": "Solo en el archivo de la Consejería."
+  },
+  "correcta": "b",
+  "cita": "art. 14 Ley 41/2002",
+  "explicacion": "La ley admite cualquier soporte.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a14",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B169",
+  "enunciado": "Según el Decreto 101/2005, en el Sistema de Salud de Castilla y León la historia clínica es:",
+  "opciones": {
+   "a": "Única por cada centro visitado, aunque sea público.",
+   "b": "Única por paciente, y une todos los contactos con un único número de identificación.",
+   "c": "Una por cada episodio asistencial.",
+   "d": "Una por cada médico que atiende al paciente."
+  },
+  "correcta": "b",
+  "cita": "arts. 3 y 5 Decreto 101/2005",
+  "explicacion": "En centros ajenos al Sistema de Salud es única por paciente en cada centro.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B170",
+  "enunciado": "Según el art. 6 del Decreto 101/2005, toda anotación en la historia clínica debe ser:",
+  "opciones": {
+   "a": "Anónima para proteger al profesional.",
+   "b": "Hecha solo a lápiz para poder corregirla.",
+   "c": "Escrita en códigos abreviados del centro.",
+   "d": "Fechada y firmada, legible y evitando símbolos y abreviaturas."
+  },
+  "correcta": "d",
+  "cita": "art. 6 Decreto 101/2005",
+  "explicacion": "También debe constar la hora si es relevante.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B171",
+  "enunciado": "En atención primaria, según el art. 9 del Decreto 101/2005, la historia clínica debe contener como mínimo:",
+  "opciones": {
+   "a": "Un documento básico o principal y la hoja de evolución.",
+   "b": "La hoja clínico-estadística y el informe de quirófano.",
+   "c": "El informe de anestesia y el de anatomía patológica.",
+   "d": "Solo los datos administrativos."
+  },
+  "correcta": "a",
+  "cita": "art. 9 Decreto 101/2005",
+  "explicacion": "Los informes quirúrgicos y de anestesia son propios de hospitalización.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B172",
+  "enunciado": "En la historia clínica de atención primaria, los datos administrativos pueden cumplimentarlos, según el Decreto 101/2005:",
+  "opciones": {
+   "a": "Solo el médico.",
+   "b": "Solo el personal de enfermería.",
+   "c": "El personal sanitario o el administrativo.",
+   "d": "El propio paciente."
+  },
+  "correcta": "c",
+  "cita": "art. 9 Decreto 101/2005",
+  "explicacion": "El resto de los datos solo los cumplimenta el personal sanitario.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B173",
+  "enunciado": "Según el art. 10 del Decreto 101/2005, la hoja clínico-estadística la cumplimentan:",
+  "opciones": {
+   "a": "Solo el paciente al ingresar.",
+   "b": "El servicio de atención al paciente.",
+   "c": "El director médico.",
+   "d": "El servicio de admisión y documentación clínica y el médico responsable del alta."
+  },
+  "correcta": "d",
+  "cita": "art. 10 Decreto 101/2005",
+  "explicacion": "La autorización de ingreso la otorga el servicio de admisión.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B174",
+  "enunciado": "Según el art. 14 del Decreto 101/2005, cuando el paciente pide copia de su historia clínica:",
+  "opciones": {
+   "a": "Basta una llamada telefónica.",
+   "b": "Se envía siempre por correo ordinario sin identificación.",
+   "c": "La solicitud o la retirada de la copia deben ser presenciales, con identificación.",
+   "d": "Solo puede pedirla su abogado."
+  },
+  "correcta": "c",
+  "cita": "art. 14 Decreto 101/2005",
+  "explicacion": "La solicitud de acceso debe hacerse además por escrito.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B175",
+  "enunciado": "Según el art. 15 del Decreto 101/2005, con dieciséis años cumplidos, la historia clínica del menor:",
+  "opciones": {
+   "a": "No se facilita a su representante legal sin autorización del menor, salvo que deba completar su capacidad.",
+   "b": "Se entrega siempre a los padres.",
+   "c": "Solo puede verla el propio menor con autorización judicial.",
+   "d": "Queda bloqueada hasta la mayoría de edad."
+  },
+  "correcta": "a",
+  "cita": "art. 15 Decreto 101/2005",
+  "explicacion": "Los menores de 16 con madurez suficiente pueden incluso prohibir el acceso de su representante.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B176",
+  "enunciado": "Según el art. 20 del Decreto 101/2005, el acceso al archivo de historias clínicas debe garantizarse:",
+  "opciones": {
+   "a": "Solo en horario de mañana de lunes a viernes.",
+   "b": "Todos los días y todas las horas en que se preste asistencia.",
+   "c": "Solo con cita previa de 48 horas.",
+   "d": "Solo en días laborables."
+  },
+  "correcta": "b",
+  "cita": "art. 20 Decreto 101/2005",
+  "explicacion": "La asistencia no puede esperar al horario de oficina.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B177",
+  "enunciado": "El fichero índice de pacientes del art. 20 del Decreto 101/2005 debe ser:",
+  "opciones": {
+   "a": "Uno por cada servicio clínico.",
+   "b": "Temporal, renovable cada año.",
+   "c": "Distinto para urgencias y hospitalización.",
+   "d": "Único, permanente, centralizado e independiente del tipo de asistencia."
+  },
+  "correcta": "d",
+  "cita": "art. 20 Decreto 101/2005",
+  "explicacion": "Recoge número de historia, identificación, afiliación, nombre, dirección, sexo, nacimiento y DNI.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B178",
+  "enunciado": "Según el art. 21 del Decreto 101/2005, pasados cinco años pueden destruirse, si no son trascendentales:",
+  "opciones": {
+   "a": "El informe clínico de alta.",
+   "b": "El consentimiento informado.",
+   "c": "Las órdenes médicas y el gráfico de constantes.",
+   "d": "El informe de anatomía patológica."
+  },
+  "correcta": "c",
+  "cita": "art. 21 Decreto 101/2005",
+  "explicacion": "Alta, consentimiento y anatomía patológica se conservan indefinidamente.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B179",
+  "enunciado": "Las historias clínicas que constituyen prueba en un proceso judicial, según el Decreto 101/2005:",
+  "opciones": {
+   "a": "No se expurgan hasta que termine el proceso.",
+   "b": "Se destruyen a los cinco años como las demás.",
+   "c": "Se entregan al juzgado en original y se borran del archivo.",
+   "d": "Se conservan solo en copia digital."
+  },
+  "correcta": "a",
+  "cita": "art. 21 Decreto 101/2005",
+  "explicacion": "El expurgo queda en suspenso mientras dure el proceso.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B180",
+  "enunciado": "Según el art. 19 del Decreto 101/2005, en atención primaria se considera documentación pasiva la de pacientes fallecidos o sin actividad asistencial durante:",
+  "opciones": {
+   "a": "Tres años.",
+   "b": "Cinco años.",
+   "c": "Un año.",
+   "d": "Diez años."
+  },
+  "correcta": "b",
+  "cita": "art. 19 Decreto 101/2005",
+  "explicacion": "En atención especializada bastan tres años.",
+  "seccion": "13. La historia clínica: contenido, acceso, custodia y conservación",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": [
+    5,
+    10,
+    20
+   ],
+   "sacyl-adm": 11
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B181",
+  "enunciado": "El Registro de Actividad de Atención Sanitaria Especializada (RAE-CMBD) es, según el art. 2 del RD 69/2015:",
+  "opciones": {
+   "a": "Un registro privado de cada hospital.",
+   "b": "Un registro administrativo integrado en el Sistema de Información Sanitaria del SNS.",
+   "c": "Un registro judicial de reclamaciones.",
+   "d": "Un registro público de consulta libre."
+  },
+  "correcta": "b",
+  "cita": "art. 2 RD 69/2015",
+  "explicacion": "Forma parte del Sistema de Información Sanitaria del SNS.",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 20
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-1235#a2",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B182",
+  "enunciado": "Según el art. 3.2 del RD 69/2015, el RAE-CMBD abarca, entre otras modalidades:",
+  "opciones": {
+   "a": "Solo la hospitalización en centros públicos.",
+   "b": "Solo la atención primaria.",
+   "c": "La hospitalización, la cirugía ambulatoria y las urgencias, en centros públicos y privados.",
+   "d": "Solo las consultas externas privadas."
+  },
+  "correcta": "c",
+  "cita": "art. 3.2 RD 69/2015",
+  "explicacion": "También hospitalización a domicilio, hospital de día médico y procedimientos ambulatorios complejos.",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 20
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-1235#a3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B183",
+  "enunciado": "Los diagnósticos y procedimientos del RAE-CMBD se codifican con:",
+  "opciones": {
+   "a": "La CIE-10-ES.",
+   "b": "La CIE-9-MC.",
+   "c": "El sistema de dígito terminal.",
+   "d": "Los códigos postales del paciente."
+  },
+  "correcta": "a",
+  "cita": "anexo RD 69/2015",
+  "explicacion": "La CIE-10-ES es la Clasificación Internacional de Enfermedades, 10.ª revisión, modificación clínica.",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 20
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-1235#ani",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B184",
+  "enunciado": "Es un dato del RAE-CMBD según el art. 5 del RD 69/2015:",
+  "opciones": {
+   "a": "El salario del paciente.",
+   "b": "La afiliación sindical del médico.",
+   "c": "El coste de la medicación en farmacias.",
+   "d": "El diagnóstico principal y los diagnósticos secundarios."
+  },
+  "correcta": "d",
+  "cita": "art. 5 RD 69/2015",
+  "explicacion": "También número de historia, fechas de ingreso y alta, tipo de alta, servicio y procedimientos.",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 20
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-1235#a5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B185",
+  "enunciado": "El Real Decreto 1093/2010 establece:",
+  "opciones": {
+   "a": "El registro de actividad de atención especializada.",
+   "b": "El conjunto mínimo de datos de los informes clínicos del SNS, para que sean interoperables.",
+   "c": "Las estructuras básicas de salud.",
+   "d": "El reglamento de hospitales."
+  },
+  "correcta": "b",
+  "cita": "RD 1093/2010",
+  "explicacion": "Cubre informe de alta, de consulta externa, de urgencias, de atención primaria, de laboratorio, de imagen, de cuidados y la historia clínica resumida.",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 20
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-14199",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "SALUD-B186",
+  "enunciado": "El principal inconveniente del archivo de historias por orden numérico correlativo es que:",
+  "opciones": {
+   "a": "Obliga a conocer los apellidos del paciente.",
+   "b": "Reparte las historias de forma uniforme.",
+   "c": "No permite ordenar por número.",
+   "d": "El archivo crece por un extremo y esa zona se satura."
+  },
+  "correcta": "d",
+  "cita": "técnicas de archivo clínico (Decreto 101/2005, arts. 18-20)",
+  "explicacion": "El dígito terminal resuelve ese problema al repartir las historias por todo el archivo.",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 20
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: técnica/doctrina de archivo clínico, sin artículo estatal que la fije"
+ },
+ {
+  "id": "SALUD-B187",
+  "enunciado": "El principal problema del archivo alfabético de historias clínicas es:",
+  "opciones": {
+   "a": "La repetición de apellidos y los cambios de nombre.",
+   "b": "Que el archivo crece solo por un extremo.",
+   "c": "Que exige conocer el número de historia.",
+   "d": "Que no permite archivar en papel."
+  },
+  "correcta": "a",
+  "cita": "técnicas de archivo clínico (Decreto 101/2005, arts. 18-20)",
+  "explicacion": "Es sencillo, pero con apellidos frecuentes se producen errores.",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 20
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: técnica/doctrina de archivo clínico, sin artículo estatal que la fije"
+ },
+ {
+  "id": "SALUD-B188",
+  "enunciado": "Con el sistema de dígito terminal, para localizar la historia número 128.456 se acude en primer lugar a la sección:",
+  "opciones": {
+   "a": "12.",
+   "b": "84.",
+   "c": "56.",
+   "d": "45."
+  },
+  "correcta": "c",
+  "cita": "técnicas de archivo clínico (Decreto 101/2005, arts. 18-20)",
+  "explicacion": "Se lee por las últimas cifras: sección 56, subsección 84 y, dentro de ella, la 12.",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 20
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: técnica/doctrina de archivo clínico, sin artículo estatal que la fije"
+ },
+ {
+  "id": "SALUD-B189",
+  "enunciado": "El control de préstamos del archivo de historias clínicas consiste en:",
+  "opciones": {
+   "a": "Cobrar una tasa por cada consulta.",
+   "b": "Prestar historias a otros centros sin registro.",
+   "c": "Destruir las historias que no se devuelven.",
+   "d": "Registrar cada salida de una historia: quién la lleva, cuándo, para qué y cuándo vuelve."
+  },
+  "correcta": "d",
+  "cita": "art. 16.7 Ley 41/2002; art. 39.2 Ley 8/2003",
+  "explicacion": "Permite dejar constancia de los accesos a la documentación clínica.",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 20
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-22188#a16",
+  "revision": "sin fuente BOE: técnica/doctrina de archivo clínico, sin artículo estatal que la fije"
+ },
+ {
+  "id": "SALUD-B190",
+  "enunciado": "El expurgo de la documentación clínica es:",
+  "opciones": {
+   "a": "La digitalización de todas las historias.",
+   "b": "El préstamo de historias a otros hospitales.",
+   "c": "La selección y destrucción controlada de documentos que ya no hay obligación de conservar.",
+   "d": "La codificación de diagnósticos con la CIE-10-ES."
+  },
+  "correcta": "c",
+  "cita": "art. 21.7 Decreto 101/2005",
+  "explicacion": "Lo decide la dirección asesorada por la comisión correspondiente y debe asegurar la completa eliminación.",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "probable": true,
+  "temas": {
+   "sacyl-aux": 20
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
+ },
+ {
+  "id": "SALUD-B191",
+  "enunciado": "El sistema de ordenación cronológico se utiliza sobre todo:",
+  "opciones": {
+   "a": "Dentro de cada historia, para ordenar secuencialmente los episodios.",
+   "b": "Para ordenar todo el archivo del hospital por apellidos.",
+   "c": "Para codificar diagnósticos.",
+   "d": "Para asignar el número de historia."
+  },
+  "correcta": "a",
+  "cita": "art. 5 Decreto 101/2005",
+  "explicacion": "El orden secuencial es una de las características de la historia clínica.",
+  "seccion": "14. Sistemas de registro sanitario asistencial, archivo y clasificación de la documentación clínica",
+  "probable": false,
+  "temas": {
+   "sacyl-aux": 20
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: Decreto 101/2005 de Castilla y León (BOCYL 28-12-2005) no está en el BOE consolidado"
  }
 ]

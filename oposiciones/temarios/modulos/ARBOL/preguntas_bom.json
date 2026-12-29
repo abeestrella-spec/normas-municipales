@@ -1,0 +1,665 @@
+[
+ {
+  "id": "ARBOL-F001",
+  "enunciado": "El motor de explosión de una motosierra es de:",
+  "opciones": {
+   "a": "Dos tiempos.",
+   "b": "Cuatro tiempos.",
+   "c": "Turbina.",
+   "d": "Seis tiempos."
+  },
+  "correcta": "a",
+  "cita": "Motosierra, ap. 1",
+  "explicacion": "También las hay eléctricas.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F002",
+  "enunciado": "La longitud del espadín de la motosierra habitual del Cuerpo es de:",
+  "opciones": {
+   "a": "25 cm.",
+   "b": "40 cm.",
+   "c": "60 cm.",
+   "d": "75 cm."
+  },
+  "correcta": "b",
+  "cita": "Motosierra, ap. 1",
+  "explicacion": "Es la Stihl MS 261C.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F003",
+  "enunciado": "La pieza que guía la cadena es:",
+  "opciones": {
+   "a": "La garra.",
+   "b": "El espadín.",
+   "c": "El captor.",
+   "d": "El piñón."
+  },
+  "correcta": "b",
+  "cita": "Motosierra, ap. 2",
+  "explicacion": "El piñón la impulsa.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F004",
+  "enunciado": "Cada vez que se desmonta el espadín conviene:",
+  "opciones": {
+   "a": "Engrasarlo con gasolina.",
+   "b": "Sustituirlo.",
+   "c": "Voltearlo.",
+   "d": "Limarlo."
+  },
+  "correcta": "c",
+  "cita": "Motosierra, ap. 2",
+  "explicacion": "Así se desgasta por igual.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F005",
+  "enunciado": "Las garras de la motosierra sirven para:",
+  "opciones": {
+   "a": "Sujetar la cadena rota.",
+   "b": "Tensar la cadena.",
+   "c": "Apoyarse en la madera y pendular.",
+   "d": "Proteger la mano."
+  },
+  "correcta": "c",
+  "cita": "Motosierra, ap. 2",
+  "explicacion": "Quien retiene la cadena es el captor.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F006",
+  "enunciado": "La referencia de la motosierra que ayuda a apuntar la caída del árbol es:",
+  "opciones": {
+   "a": "La rejilla.",
+   "b": "El limitador.",
+   "c": "El tensor.",
+   "d": "La línea de apeo."
+  },
+  "correcta": "d",
+  "cita": "Motosierra, ap. 2",
+  "explicacion": "Marca la dirección de caída.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F007",
+  "enunciado": "Una cadena bien tensada:",
+  "opciones": {
+   "a": "No cuelga y se mueve con facilidad.",
+   "b": "Cuelga ligeramente.",
+   "c": "Se sale por la punta.",
+   "d": "No puede moverse con la mano."
+  },
+  "correcta": "a",
+  "cita": "Motosierra, ap. 2",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F008",
+  "enunciado": "Antes de tensar la cadena hay que aflojar:",
+  "opciones": {
+   "a": "El captor.",
+   "b": "La empuñadura trasera.",
+   "c": "La bujía.",
+   "d": "Los dos tornillos de la tapa del piñón."
+  },
+  "correcta": "d",
+  "cita": "Motosierra, ap. 2",
+  "explicacion": "Después se actúa sobre el tensor.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F009",
+  "enunciado": "La pieza que recibe la fuerza del motor e impulsa la cadena es:",
+  "opciones": {
+   "a": "El piñón.",
+   "b": "El espadín.",
+   "c": "El silencioso.",
+   "d": "El diente."
+  },
+  "correcta": "a",
+  "cita": "Motosierra, ap. 2",
+  "explicacion": "El espadín solo la guía.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F010",
+  "enunciado": "El depósito de gasolina de la motosierra está situado:",
+  "opciones": {
+   "a": "Bajo el espadín.",
+   "b": "En la empuñadura delantera.",
+   "c": "Delante.",
+   "d": "Detrás."
+  },
+  "correcta": "d",
+  "cita": "Motosierra, ap. 3",
+  "explicacion": "Delante va el aceite.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F011",
+  "enunciado": "Si el espadín echa humo durante el corte, lo probable es que falte:",
+  "opciones": {
+   "a": "Aceite de cadena.",
+   "b": "Gasolina.",
+   "c": "Aire.",
+   "d": "Chispa."
+  },
+  "correcta": "a",
+  "cita": "Motosierra, ap. 3",
+  "explicacion": "Hay que parar la máquina.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F012",
+  "enunciado": "Con una mezcla 1:50, a 5 litros de gasolina se añaden de aceite:",
+  "opciones": {
+   "a": "50 ml.",
+   "b": "100 ml.",
+   "c": "250 ml.",
+   "d": "500 ml."
+  },
+  "correcta": "b",
+  "cita": "Motosierra, ap. 3",
+  "explicacion": "5.000 dividido entre 50.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F013",
+  "enunciado": "Cada vez que se reposta gasolina se debe reponer también:",
+  "opciones": {
+   "a": "El filtro.",
+   "b": "La cadena.",
+   "c": "El aceite de cadena.",
+   "d": "La bujía."
+  },
+  "correcta": "c",
+  "cita": "Motosierra, ap. 3",
+  "explicacion": "Se evita cortar sin lubricación.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F014",
+  "enunciado": "La mano derecha del motoserrista va en:",
+  "opciones": {
+   "a": "La empuñadura delantera.",
+   "b": "El freno de cadena.",
+   "c": "La empuñadura trasera.",
+   "d": "El tensor."
+  },
+  "correcta": "c",
+  "cita": "Motosierra, ap. 4",
+  "explicacion": "Allí está el acelerador.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F015",
+  "enunciado": "Las motosierras para personas zurdas:",
+  "opciones": {
+   "a": "Son solo eléctricas.",
+   "b": "No existen.",
+   "c": "Llevan el freno a la derecha.",
+   "d": "Son obligatorias."
+  },
+  "correcta": "b",
+  "cita": "Motosierra, ap. 4",
+  "explicacion": "Todos agarran igual la máquina.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F016",
+  "enunciado": "Entre un corte y el siguiente, el acelerador se:",
+  "opciones": {
+   "a": "Mantiene a fondo.",
+   "b": "Bloquea.",
+   "c": "Deja a medio gas.",
+   "d": "Suelta."
+  },
+  "correcta": "d",
+  "cita": "Motosierra, ap. 4",
+  "explicacion": "A todo gas solo al cortar.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F017",
+  "enunciado": "El mando unificado se maneja con:",
+  "opciones": {
+   "a": "El pie.",
+   "b": "El dorso de la mano.",
+   "c": "El pulgar derecho.",
+   "d": "El pulgar izquierdo."
+  },
+  "correcta": "c",
+  "cita": "Motosierra, ap. 5",
+  "explicacion": "Sirve para arrancar y parar.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F018",
+  "enunciado": "Tras tirar de la empuñadura de arranque, esta:",
+  "opciones": {
+   "a": "Se desmonta.",
+   "b": "Se suelta de golpe.",
+   "c": "No debe soltarse de golpe.",
+   "d": "Se deja extendida."
+  },
+  "correcta": "c",
+  "cita": "Motosierra, ap. 5",
+  "explicacion": "Se acompaña en su regreso.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F019",
+  "enunciado": "La función de la bomba manual de combustible es:",
+  "opciones": {
+   "a": "Limpiar el filtro.",
+   "b": "Lubricar la cadena.",
+   "c": "Llevar combustible al carburador.",
+   "d": "Bajar la compresión."
+  },
+  "correcta": "c",
+  "cita": "Motosierra, ap. 5",
+  "explicacion": "La compresión la baja la válvula de descompresión.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F020",
+  "enunciado": "Al arrancar, se tira de la empuñadura:",
+  "opciones": {
+   "a": "Rápido desde el principio.",
+   "b": "Despacio hasta notar resistencia y luego rápido.",
+   "c": "Con las dos manos.",
+   "d": "Siempre despacio."
+  },
+  "correcta": "b",
+  "cita": "Motosierra, ap. 5",
+  "explicacion": "Evita tirones bruscos.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F021",
+  "enunciado": "El elemento que enciende el combustible en el motor es:",
+  "opciones": {
+   "a": "El carburador.",
+   "b": "El piñón.",
+   "c": "El silencioso.",
+   "d": "La bujía."
+  },
+  "correcta": "d",
+  "cita": "Motosierra, ap. 6",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F022",
+  "enunciado": "El filtro de aire se limpia:",
+  "opciones": {
+   "a": "De dentro a fuera.",
+   "b": "Con gasolina, en cualquier sentido.",
+   "c": "De fuera a dentro.",
+   "d": "Con agua a presión."
+  },
+  "correcta": "a",
+  "cita": "Motosierra, ap. 6",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F023",
+  "enunciado": "El silencioso, además de reducir el ruido:",
+  "opciones": {
+   "a": "Frena la cadena.",
+   "b": "Enfría el aceite.",
+   "c": "Filtra el aire.",
+   "d": "Dirige el humo hacia delante."
+  },
+  "correcta": "d",
+  "cita": "Motosierra, ap. 6",
+  "explicacion": "Aleja los gases del operario.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F024",
+  "enunciado": "Las rejillas de la motosierra tienen como función:",
+  "opciones": {
+   "a": "Dejar pasar el aire.",
+   "b": "Proteger la mano.",
+   "c": "Guiar el aceite.",
+   "d": "Retener la cadena."
+  },
+  "correcta": "a",
+  "cita": "Motosierra, ap. 6",
+  "explicacion": "Con dos seguidas rotas no se usa la máquina.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F025",
+  "enunciado": "El freno de cadena detiene la cadena:",
+  "opciones": {
+   "a": "Solo al ralentí.",
+   "b": "En unos diez segundos.",
+   "c": "Al instante, aun a pleno gas.",
+   "d": "Solo con el motor parado."
+  },
+  "correcta": "c",
+  "cita": "Motosierra, ap. 7",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F026",
+  "enunciado": "Ante un rebote, el freno de cadena:",
+  "opciones": {
+   "a": "Se desbloquea.",
+   "b": "Nunca actúa.",
+   "c": "Puede activarse solo.",
+   "d": "Se acciona con la mano derecha."
+  },
+  "correcta": "c",
+  "cita": "Motosierra, ap. 7",
+  "explicacion": "También se activa con el dorso de la izquierda.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F027",
+  "enunciado": "El captor de cadena está fabricado en:",
+  "opciones": {
+   "a": "Plástico duro.",
+   "b": "Goma.",
+   "c": "Metal blando.",
+   "d": "Acero templado."
+  },
+  "correcta": "c",
+  "cita": "Motosierra, ap. 7",
+  "explicacion": "Si actúa se cambia, junto con la cadena.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F028",
+  "enunciado": "El freno de cadena se desactiva con:",
+  "opciones": {
+   "a": "El dorso de la derecha.",
+   "b": "El pie.",
+   "c": "El pulgar derecho.",
+   "d": "La punta de los dedos de la izquierda."
+  },
+  "correcta": "d",
+  "cita": "Motosierra, ap. 7",
+  "explicacion": "La derecha nunca suelta el acelerador.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F029",
+  "enunciado": "El elemento que evita acelerar sin querer es:",
+  "opciones": {
+   "a": "El captor.",
+   "b": "El tensor.",
+   "c": "El bloqueo del acelerador.",
+   "d": "La válvula de descompresión."
+  },
+  "correcta": "c",
+  "cita": "Motosierra, ap. 7",
+  "explicacion": "Obliga a agarrar bien la empuñadura.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F030",
+  "enunciado": "La mano queda protegida si la cadena se rompe gracias a:",
+  "opciones": {
+   "a": "Las rejillas.",
+   "b": "La parte baja de la empuñadura trasera.",
+   "c": "El mando unificado.",
+   "d": "El silencioso."
+  },
+  "correcta": "b",
+  "cita": "Motosierra, ap. 7",
+  "explicacion": "Es más ancha por ese motivo.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F031",
+  "enunciado": "El eslabón que reparte el aceite por la ranura del espadín es el:",
+  "opciones": {
+   "a": "De corte izquierdo.",
+   "b": "Impulsor.",
+   "c": "De unión.",
+   "d": "De corte derecho."
+  },
+  "correcta": "b",
+  "cita": "Motosierra, ap. 8",
+  "explicacion": "También mueve la cadena.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F032",
+  "enunciado": "La parte del diente que corta la madera es:",
+  "opciones": {
+   "a": "El limitador.",
+   "b": "El impulsor.",
+   "c": "La unión.",
+   "d": "La pala."
+  },
+  "correcta": "d",
+  "cita": "Motosierra, ap. 8",
+  "explicacion": "El limitador fija el espesor.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F033",
+  "enunciado": "Los dientes de corte de la cadena se disponen:",
+  "opciones": {
+   "a": "Alternando izquierdos y derechos.",
+   "b": "De dos en dos iguales.",
+   "c": "Solo en la mitad de la cadena.",
+   "d": "Todos a la derecha."
+  },
+  "correcta": "a",
+  "cita": "Motosierra, ap. 8",
+  "explicacion": "Así el corte sale recto.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F034",
+  "enunciado": "Si los ángulos de los dientes son desiguales, el corte:",
+  "opciones": {
+   "a": "Se desvía y puede rebotar.",
+   "b": "No cambia.",
+   "c": "Es más rápido.",
+   "d": "Gasta menos aceite."
+  },
+  "correcta": "a",
+  "cita": "Motosierra, ap. 8",
+  "explicacion": "Los tres ángulos deben coincidir.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F035",
+  "enunciado": "¿Cuál NO es uno de los tres ángulos del diente?",
+  "opciones": {
+   "a": "De filo de techo.",
+   "b": "De la cara de ataque.",
+   "c": "De afilado.",
+   "d": "De apeo."
+  },
+  "correcta": "d",
+  "cita": "Motosierra, ap. 8",
+  "explicacion": "La línea de apeo está en la máquina.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F036",
+  "enunciado": "La prenda anticorte de clase 2 protege hasta una velocidad de cadena de:",
+  "opciones": {
+   "a": "16 m/s.",
+   "b": "20 m/s.",
+   "c": "24 m/s.",
+   "d": "28 m/s."
+  },
+  "correcta": "c",
+  "cita": "Motosierra, ap. 9",
+  "explicacion": "16, 20 y 24, de 0 a 2.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F037",
+  "enunciado": "Los equipos de protección para trabajo en altura son EPI de categoría:",
+  "opciones": {
+   "a": "III.",
+   "b": "I.",
+   "c": "II.",
+   "d": "IV."
+  },
+  "correcta": "a",
+  "cita": "Motosierra, ap. 9",
+  "explicacion": "Los de motosierra, según el temario, de la II.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F038",
+  "enunciado": "Las fibras de una prenda anticorte protegen porque:",
+  "opciones": {
+   "a": "Absorben el aceite.",
+   "b": "Se enredan en la cadena y la paran.",
+   "c": "Son imposibles de cortar.",
+   "d": "Desvían la cadena."
+  },
+  "correcta": "b",
+  "cita": "Motosierra, ap. 9",
+  "explicacion": "Se sueltan al contacto.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "ARBOL-F039",
+  "enunciado": "Si un corte ha afectado a las fibras de la prenda anticorte, se debe:",
+  "opciones": {
+   "a": "Usarla del revés.",
+   "b": "Coser la prenda.",
+   "c": "Desechar la prenda.",
+   "d": "Lavarla."
+  },
+  "correcta": "c",
+  "cita": "Motosierra, ap. 9",
+  "explicacion": "Ya no protege.",
+  "temas": {
+   "cam-bombero": 32
+  },
+  "probable": false
+ }
+]

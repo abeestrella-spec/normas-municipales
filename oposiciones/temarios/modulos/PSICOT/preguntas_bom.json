@@ -1,0 +1,574 @@
+[
+ {
+  "id": "PSICOT-F001",
+  "enunciado": "El tiempo del cuestionario psicotécnico de la Comunidad de Madrid es de:",
+  "opciones": {
+   "a": "40 minutos.",
+   "b": "44 minutos.",
+   "c": "60 minutos.",
+   "d": "90 minutos."
+  },
+  "correcta": "b",
+  "cita": "Orden 877/2026",
+  "explicacion": "Un minuto por pregunta, con las 4 de reserva.",
+  "temas": {
+   "cam-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F002",
+  "enunciado": "En la Comunidad de Madrid, el primer ejercicio se aprueba con:",
+  "opciones": {
+   "a": "12 puntos sobre 20.",
+   "b": "5 puntos sobre 10.",
+   "c": "20 puntos sobre 40.",
+   "d": "10 puntos sobre 20."
+  },
+  "correcta": "d",
+  "cita": "Orden 877/2026",
+  "explicacion": "Reúne el psicotécnico y el temario.",
+  "temas": {
+   "cam-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F003",
+  "enunciado": "¿Cuál es uno de los tres bloques del psicotécnico de la Comunidad de Madrid?",
+  "opciones": {
+   "a": "Cálculo mental.",
+   "b": "Medición de la atención.",
+   "c": "Ortografía.",
+   "d": "Personalidad."
+  },
+  "correcta": "b",
+  "cita": "Orden 877/2026",
+  "explicacion": "Los otros son razonamiento y razonamiento espacial.",
+  "temas": {
+   "cam-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F004",
+  "enunciado": "En las bases de la Comunidad de Madrid de 2026, la entrevista personal:",
+  "opciones": {
+   "a": "Suma hasta 5 puntos.",
+   "b": "No figura entre los ejercicios.",
+   "c": "Es el último ejercicio.",
+   "d": "Es optativa."
+  },
+  "correcta": "b",
+  "cita": "Orden 877/2026",
+  "explicacion": "Tampoco hay test de personalidad.",
+  "temas": {
+   "cam-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F005",
+  "enunciado": "Razonamiento. ¿Qué número sigue? 5, 8, 14, 23, 35, …",
+  "opciones": {
+   "a": "47",
+   "b": "49",
+   "c": "50",
+   "d": "53"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Las diferencias son 3, 6, 9 y 12; la siguiente es 15.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F006",
+  "enunciado": "Razonamiento. ¿Qué número sigue? 81, 27, 9, 3, …",
+  "opciones": {
+   "a": "0",
+   "b": "1",
+   "c": "1,5",
+   "d": "2"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "Cada número se divide entre 3.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F007",
+  "enunciado": "Razonamiento. ¿Qué número sigue? 1, 1, 2, 3, 5, 8, …",
+  "opciones": {
+   "a": "11",
+   "b": "12",
+   "c": "13",
+   "d": "16"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Cada número es la suma de los dos anteriores.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F008",
+  "enunciado": "Razonamiento. ¿Qué número sigue? 4, 9, 16, 25, 36, …",
+  "opciones": {
+   "a": "45",
+   "b": "47",
+   "c": "49",
+   "d": "64"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Son los cuadrados de 2, 3, 4, 5 y 6; sigue el de 7.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F009",
+  "enunciado": "Razonamiento. ¿Qué número sigue? 10, 7, 14, 11, 22, 19, …",
+  "opciones": {
+   "a": "16",
+   "b": "36",
+   "c": "38",
+   "d": "44"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Se resta 3 y se multiplica por 2, alternando.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F010",
+  "enunciado": "Razonamiento. Ningún aspirante tiene vértigo. Marta tiene vértigo. Por tanto:",
+  "opciones": {
+   "a": "Marta es aspirante",
+   "b": "Marta no es aspirante",
+   "c": "No se puede saber nada de Marta",
+   "d": "Todos tienen vértigo"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "Si fuera aspirante, no tendría vértigo.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F011",
+  "enunciado": "Razonamiento. Si llueve, la prueba se aplaza. La prueba se ha aplazado. Por tanto:",
+  "opciones": {
+   "a": "Nunca llueve",
+   "b": "No ha llovido",
+   "c": "Ha llovido",
+   "d": "No es seguro que haya llovido"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "Puede haberse aplazado por otra causa.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F012",
+  "enunciado": "Razonamiento. En una fila, Leo está delante de Nora y detrás de Pau. Rita está delante de Pau. ¿Quién es el primero?",
+  "opciones": {
+   "a": "Leo",
+   "b": "Pau",
+   "c": "Nora",
+   "d": "Rita"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "El orden es Rita, Pau, Leo y Nora.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F013",
+  "enunciado": "Razonamiento. ¿Qué letra sigue? A, C, E, G, …",
+  "opciones": {
+   "a": "K",
+   "b": "I",
+   "c": "H",
+   "d": "J"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "Se salta una letra cada vez.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F014",
+  "enunciado": "Razonamiento. ¿Qué número no pertenece al grupo? 8, 27, 64, 100, 125",
+  "opciones": {
+   "a": "27",
+   "b": "64",
+   "c": "100",
+   "d": "125"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Los demás son cubos: 2, 3, 4 y 5 al cubo.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F015",
+  "enunciado": "Numérica. Una bomba llena 2.400 litros en 8 minutos. ¿Cuántos litros da en 5 minutos?",
+  "opciones": {
+   "a": "1.200",
+   "b": "1.500",
+   "c": "1.600",
+   "d": "1.800"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "Son 300 litros por minuto.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F016",
+  "enunciado": "Numérica. ¿Cuánto es el 35 % de 420?",
+  "opciones": {
+   "a": "120",
+   "b": "140",
+   "c": "147",
+   "d": "154"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "420 por 0,35.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F017",
+  "enunciado": "Numérica. Un turno de 24 personas se reparte en la proporción 1:3 entre oficina y calle. ¿Cuántas van a la calle?",
+  "opciones": {
+   "a": "6",
+   "b": "8",
+   "c": "16",
+   "d": "18"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "Son cuatro partes de 6; tres van a la calle.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F018",
+  "enunciado": "Numérica. Un vehículo gasta 24 litros cada 100 km. ¿Cuánto gasta en 75 km?",
+  "opciones": {
+   "a": "16 litros",
+   "b": "18 litros",
+   "c": "20 litros",
+   "d": "32 litros"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "24 por 0,75.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F019",
+  "enunciado": "Numérica. Tras subir un 20 %, un equipo cuesta 540 euros. ¿Cuánto costaba antes?",
+  "opciones": {
+   "a": "432 euros",
+   "b": "440 euros",
+   "c": "450 euros",
+   "d": "520 euros"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "540 dividido entre 1,2.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F020",
+  "enunciado": "Espacial. Un reloj marca las tres en punto. ¿Qué ángulo forman las agujas?",
+  "opciones": {
+   "a": "45 grados",
+   "b": "60 grados",
+   "c": "90 grados",
+   "d": "120 grados"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Es la cuarta parte de la esfera.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F021",
+  "enunciado": "Espacial. En un dado normal, las caras opuestas suman 7. Si arriba está el 2, abajo está el:",
+  "opciones": {
+   "a": "1",
+   "b": "4",
+   "c": "5",
+   "d": "6"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "7 menos 2.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F022",
+  "enunciado": "Espacial. Un cubo grande de 3 × 3 × 3 cubitos se pinta por fuera. ¿Cuántos cubitos quedan con tres caras pintadas?",
+  "opciones": {
+   "a": "1",
+   "b": "6",
+   "c": "8",
+   "d": "12"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Son las esquinas.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F023",
+  "enunciado": "Espacial. Caminas hacia el este, giras a la izquierda y luego otra vez a la izquierda. ¿Hacia dónde vas?",
+  "opciones": {
+   "a": "Norte",
+   "b": "Sur",
+   "c": "Oeste",
+   "d": "Este"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Del este al norte y del norte al oeste.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F024",
+  "enunciado": "Espacial. ¿Cuántas aristas tiene un cubo?",
+  "opciones": {
+   "a": "6",
+   "b": "8",
+   "c": "10",
+   "d": "12"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "Tiene 6 caras y 8 vértices.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F025",
+  "enunciado": "Espacial. Doblas una hoja por la mitad dos veces y haces un agujero que la atraviesa entera. Al abrirla hay:",
+  "opciones": {
+   "a": "1 agujero",
+   "b": "2 agujeros",
+   "c": "4 agujeros",
+   "d": "8 agujeros"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "La hoja doblada tiene cuatro capas.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F026",
+  "enunciado": "Atención. ¿Cuántas veces aparece la letra E? E F E B E F F E B E F E",
+  "opciones": {
+   "a": "4",
+   "b": "5",
+   "c": "6",
+   "d": "7"
+  },
+  "correcta": "c",
+  "cita": "Ejercicio propio",
+  "explicacion": "Están en las posiciones 1, 3, 5, 8, 10 y 12.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F027",
+  "enunciado": "Atención. ¿Qué código es igual a KD7309-MN?",
+  "opciones": {
+   "a": "KD7309-MN",
+   "b": "KD7390-MN",
+   "c": "KD7309-NM",
+   "d": "KB7309-MN"
+  },
+  "correcta": "a",
+  "cita": "Ejercicio propio",
+  "explicacion": "En los otros cambia una letra o el orden.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F028",
+  "enunciado": "Atención. ¿Cuántos números pares hay? 3 8 5 2 9 4 7 6 1 2",
+  "opciones": {
+   "a": "4",
+   "b": "5",
+   "c": "6",
+   "d": "7"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "Son 8, 2, 4, 6 y 2.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F029",
+  "enunciado": "Atención. ¿Qué número está repetido? 418, 481, 814, 841, 481, 184",
+  "opciones": {
+   "a": "418",
+   "b": "481",
+   "c": "814",
+   "d": "841"
+  },
+  "correcta": "b",
+  "cita": "Ejercicio propio",
+  "explicacion": "Aparece en segundo y quinto lugar.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F030",
+  "enunciado": "Mecánica. En un sistema de engranajes, la rueda con más dientes gira:",
+  "opciones": {
+   "a": "A la misma velocidad",
+   "b": "Al doble de velocidad siempre",
+   "c": "Más deprisa",
+   "d": "Más despacio"
+  },
+  "correcta": "d",
+  "cita": "Ejercicio propio",
+  "explicacion": "Tarda más en dar una vuelta completa.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F031",
+  "enunciado": "Según el Tribunal Supremo (sentencia 294/2025), si un psicotécnico se repite por sentencia, se aplica la nota de corte de:",
+  "opciones": {
+   "a": "La convocatoria en que se hace.",
+   "b": "Ninguna.",
+   "c": "La media de ambas.",
+   "d": "La convocatoria original siempre."
+  },
+  "correcta": "a",
+  "cita": "STS 294/2025",
+  "explicacion": "Lo reitera la 562/2026.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ },
+ {
+  "id": "PSICOT-F032",
+  "enunciado": "El recurso de alzada contra un tribunal de selección se dirige al órgano que:",
+  "opciones": {
+   "a": "Redactó el temario.",
+   "b": "Paga las dietas.",
+   "c": "Publicó el boletín oficial.",
+   "d": "Nombró a su presidente."
+  },
+  "correcta": "d",
+  "cita": "art. 121 Ley 39/2015",
+  "explicacion": "El plazo es de un mes si el acto es expreso.",
+  "temas": {
+   "cam-bombero": 0,
+   "ayto-salamanca-bombero": 0
+  },
+  "probable": false
+ }
+]

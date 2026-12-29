@@ -189,7 +189,7 @@ Además, las comunidades pueden crear otras situaciones (**expectativa de destin
 
 ## 9. Ley 2/2007 del Estatuto Jurídico de Castilla y León: estructura y contenido
 
-**Estructura.** La Ley 2/2007 tiene **16 capítulos**, **97 artículos** (más los arts. 38 bis y 44 bis añadidos después), **8 disposiciones adicionales**, **4 transitorias**, **1 derogatoria**, **6 finales** y un **anexo** de categorías profesionales con sus funciones.
+**Estructura.** La Ley 2/2007 tiene **16 capítulos**, **97 artículos** (más los arts. 38 bis y 44 bis añadidos después; el 44 bis figura hoy como **derogado** en el texto consolidado del BOE), **8 disposiciones adicionales**, **4 transitorias**, **1 derogatoria**, **6 finales** y un **anexo** de categorías profesionales con sus funciones.
 
 | Capítulo | Contenido | Artículos |
 |---|---|---|
@@ -243,7 +243,7 @@ Además, las comunidades pueden crear otras situaciones (**expectativa de destin
 
 **Prácticas (art. 31).** Si la convocatoria lo prevé.
 
-**Nombramiento (art. 32).** Adjudicación de plazas por orden de puntuación; el **Consejero competente en sanidad dicta Orden de nombramiento** y la publica en el **BOCYL** (salió en 2023). Quien no tome posesión en plazo pierde sus derechos, salvo fuerza mayor.
+**Nombramiento (art. 32).** Adjudicación de plazas por orden de puntuación; el **Consejero competente en sanidad dicta Orden de nombramiento** y la publica en el **BOCYL** (salió en 2023). Quien no tome posesión en plazo pierde sus derechos, salvo **fuerza mayor o imposibilidad así apreciada** (art. 32.3).
 
 **Promoción interna (art. 33).** Título de igual o superior nivel; oposición, concurso o concurso-oposición; requisito de **dos años** como fijo en la categoría de procedencia y servicio activo; dispensa de titulación para categorías de formación profesional de gestión y servicios con **cinco años** en la categoría de origen y la titulación del grupo inmediatamente inferior, salvo habilitación específica (art. 33.6).
 
@@ -254,7 +254,7 @@ Además, las comunidades pueden crear otras situaciones (**expectativa de destin
 - **Procedimientos ordinarios (art. 35):** **concurso de traslados** (regla general) y **libre designación** (solo en los casos del art. 38).
 - **Concurso de traslados (art. 36):** procedimiento normal de provisión; abierto también al personal fijo de **otros servicios de salud**; hay que permanecer **dos años** en la plaza obtenida antes de concursar de nuevo (salvo supresión). Puede ser **abierto y permanente** (art. 37).
 - **Libre designación (art. 38):** **puestos directivos** y de **Jefe de Servicio y Jefe de Unidad**, según las plantillas.
-- **Otras formas:** traslado por razón del servicio, por **violencia de género**, por **causa de salud** (art. 43: riesgo acreditado con informe del **Servicio de Prevención** y conocimiento del **Comité de Seguridad y Salud** del Área), por **acoso laboral**, por presentar informaciones sobre infracciones (art. 44 bis); promoción interna temporal; comisión de servicios; atribución temporal de funciones; adscripción provisional; movilidad voluntaria interna.
+- **Otras formas:** traslado por razón del servicio, por **violencia de género**, por **causa de salud** (art. 43: riesgo acreditado con informe del **Servicio de Prevención** y conocimiento del **Comité de Seguridad y Salud** del Área), por **acoso laboral**, por presentar informaciones sobre infracciones (el art. 44 bis que lo regulaba figura hoy como derogado en el texto consolidado del BOE); promoción interna temporal; comisión de servicios; atribución temporal de funciones; adscripción provisional; movilidad voluntaria interna.
 
 > **Trampa típica:** "La libre designación **no puede** utilizarse en el Servicio de Salud de CyL" es **falso**: se usa para puestos directivos y Jefes de Servicio y de Unidad (art. 38). Fue la respuesta "incorrecta" pedida en 2026.
 

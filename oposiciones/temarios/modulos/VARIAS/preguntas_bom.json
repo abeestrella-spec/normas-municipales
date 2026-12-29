@@ -1,0 +1,573 @@
+[
+ {
+  "id": "VARIAS-F001",
+  "enunciado": "La primera regla ante cualquier aviso de asistencia técnica es:",
+  "opciones": {
+   "a": "Mirar antes de tocar.",
+   "b": "Cortar la calle.",
+   "c": "Forzar la entrada.",
+   "d": "Echar agua."
+  },
+  "correcta": "a",
+  "cita": "Intervenciones varias, ap. 1",
+  "explicacion": "Después se corta la energía.",
+  "temas": {
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F002",
+  "enunciado": "Una de las llaves que cortan el agua de un edificio desde la calle es la de:",
+  "opciones": {
+   "a": "Bombillo.",
+   "b": "Resbalón.",
+   "c": "Aparato.",
+   "d": "Registro, en la acera."
+  },
+  "correcta": "d",
+  "cita": "Intervenciones varias, ap. 2",
+  "explicacion": "También la general del portal.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F003",
+  "enunciado": "La luz de todo un edificio se corta en:",
+  "opciones": {
+   "a": "La caldera.",
+   "b": "El contador de un vecino.",
+   "c": "La caja general de protección.",
+   "d": "La acometida de agua."
+  },
+  "correcta": "c",
+  "cita": "Intervenciones varias, ap. 2",
+  "explicacion": "La de una vivienda, en su cuadro.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F004",
+  "enunciado": "El elemento que protege de sobrecargas y cortocircuitos en el conjunto de la vivienda es:",
+  "opciones": {
+   "a": "El contador.",
+   "b": "La toma de tierra.",
+   "c": "El diferencial.",
+   "d": "El IGA."
+  },
+  "correcta": "d",
+  "cita": "Intervenciones varias, ap. 2",
+  "explicacion": "Cayó en 2023.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F005",
+  "enunciado": "Ante un fallo en la línea telefónica de un edificio siniestrado, lo indicado es:",
+  "opciones": {
+   "a": "Conectarla a tierra.",
+   "b": "Cortar los cables.",
+   "c": "Sustituir la caja.",
+   "d": "Avisar a la compañía."
+  },
+  "correcta": "d",
+  "cita": "Intervenciones varias, ap. 2",
+  "explicacion": "No suele haber riesgo.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F006",
+  "enunciado": "Para detener una caldera de calefacción se actúa sobre su interruptor y:",
+  "opciones": {
+   "a": "El radiador más alto.",
+   "b": "La chimenea.",
+   "c": "La llave de combustible.",
+   "d": "La bajante."
+  },
+  "correcta": "c",
+  "cita": "Intervenciones varias, ap. 2",
+  "explicacion": "Se corta la energía y el combustible.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F007",
+  "enunciado": "Tras una fuga, el gas que se acumula en las zonas bajas es:",
+  "opciones": {
+   "a": "El gas natural.",
+   "b": "El butano.",
+   "c": "El hidrógeno.",
+   "d": "El metano."
+  },
+  "correcta": "b",
+  "cita": "Intervenciones varias, ap. 2",
+  "explicacion": "El natural sube.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F008",
+  "enunciado": "La llave que corta el gas de todo el edificio es la de:",
+  "opciones": {
+   "a": "Contador individual.",
+   "b": "Acometida.",
+   "c": "Vivienda.",
+   "d": "Aparato."
+  },
+  "correcta": "b",
+  "cita": "Intervenciones varias, ap. 2",
+  "explicacion": "Las otras son parciales.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F009",
+  "enunciado": "El gas de una sola cocina se corta en la llave del:",
+  "opciones": {
+   "a": "Edificio.",
+   "b": "Aparato.",
+   "c": "Portal.",
+   "d": "Gasoducto."
+  },
+  "correcta": "b",
+  "cita": "Intervenciones varias, ap. 2",
+  "explicacion": "Es la más próxima.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F010",
+  "enunciado": "Si no se localiza la llave de paso de una vivienda inundada, se puede cerrar:",
+  "opciones": {
+   "a": "La llave general del portal.",
+   "b": "El sumidero.",
+   "c": "La bajante.",
+   "d": "La llave del gas."
+  },
+  "correcta": "a",
+  "cita": "Intervenciones varias, ap. 2",
+  "explicacion": "Corta el agua de todo el edificio.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F011",
+  "enunciado": "El hueco para colocar la bomba de achique se hace en:",
+  "opciones": {
+   "a": "Junto al cuadro eléctrico.",
+   "b": "El punto más bajo.",
+   "c": "El punto más alto.",
+   "d": "La entrada."
+  },
+  "correcta": "b",
+  "cita": "Intervenciones varias, ap. 3",
+  "explicacion": "Aprovecha la pendiente.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F012",
+  "enunciado": "En un sótano inundado, el agua del interior puede estar:",
+  "opciones": {
+   "a": "Aislando la electricidad.",
+   "b": "Sujetando el muro de contención.",
+   "c": "Limpiando el suelo.",
+   "d": "Reforzando el forjado."
+  },
+  "correcta": "b",
+  "cita": "Intervenciones varias, ap. 3",
+  "explicacion": "Por eso se achica despacio.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F013",
+  "enunciado": "Al achicar aguas residuales se necesitan guantes, traje y:",
+  "opciones": {
+   "a": "Detector de metales.",
+   "b": "Ducha posterior.",
+   "c": "Casco forestal.",
+   "d": "Arnés."
+  },
+  "correcta": "b",
+  "cita": "Intervenciones varias, ap. 3",
+  "explicacion": "Hay riesgo de infección.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F014",
+  "enunciado": "El agua achicada se conduce a:",
+  "opciones": {
+   "a": "El sótano contiguo.",
+   "b": "El hueco del ascensor.",
+   "c": "La vía pública sin control.",
+   "d": "Un desagüe que funcione."
+  },
+  "correcta": "d",
+  "cita": "Intervenciones varias, ap. 3",
+  "explicacion": "Se comprueba antes.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F015",
+  "enunciado": "Antes de achicar, además de cortar la luz, hay que:",
+  "opciones": {
+   "a": "Localizar y cortar la entrada de agua.",
+   "b": "Pintar el nivel.",
+   "c": "Calentar el local.",
+   "d": "Retirar los muebles."
+  },
+  "correcta": "a",
+  "cita": "Intervenciones varias, ap. 3",
+  "explicacion": "Si no, el nivel no baja.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F016",
+  "enunciado": "El gas tóxico que puede aparecer en aguas residuales es:",
+  "opciones": {
+   "a": "El argón.",
+   "b": "El helio.",
+   "c": "El sulfhídrico.",
+   "d": "El propano."
+  },
+  "correcta": "c",
+  "cita": "Intervenciones varias, ap. 3",
+  "explicacion": "Huele a huevos podridos.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F017",
+  "enunciado": "Un sótano inundado cuyos muros están agrietados se achica:",
+  "opciones": {
+   "a": "De noche.",
+   "b": "Despacio y vigilando.",
+   "c": "A máxima velocidad.",
+   "d": "Solo con cubos."
+  },
+  "correcta": "b",
+  "cita": "Intervenciones varias, ap. 3",
+  "explicacion": "Un vaciado rápido puede hundirlo.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F018",
+  "enunciado": "Antes de achicar un garaje se comprueba si hay:",
+  "opciones": {
+   "a": "Cobertura telefónica.",
+   "b": "Permiso de obra.",
+   "c": "Personas, gases o daños en los muros.",
+   "d": "Seguro del edificio."
+  },
+  "correcta": "c",
+  "cita": "Intervenciones varias, ap. 3",
+  "explicacion": "Es parte del reconocimiento.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F019",
+  "enunciado": "Una arqueta o colector se considera:",
+  "opciones": {
+   "a": "Un espacio abierto.",
+   "b": "Un local habitable.",
+   "c": "Una zona segura.",
+   "d": "Un espacio confinado."
+  },
+  "correcta": "d",
+  "cita": "Intervenciones varias, ap. 4",
+  "explicacion": "Se mide el aire antes de entrar.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F020",
+  "enunciado": "El sulfhídrico en alta concentración:",
+  "opciones": {
+   "a": "Se vuelve visible.",
+   "b": "Anula el olfato.",
+   "c": "Huele más fuerte.",
+   "d": "Es inofensivo."
+  },
+  "correcta": "b",
+  "cita": "Intervenciones varias, ap. 4",
+  "explicacion": "Dejar de olerlo no indica que se haya ido.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F021",
+  "enunciado": "En los accidentes en arquetas, muchas víctimas son:",
+  "opciones": {
+   "a": "Niños.",
+   "b": "Conductores.",
+   "c": "Rescatadores.",
+   "d": "Peatones."
+  },
+  "correcta": "c",
+  "cita": "Intervenciones varias, ap. 4",
+  "explicacion": "Entran sin equipo autónomo.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F022",
+  "enunciado": "Para bajar a una arqueta con un trabajador caído es imprescindible:",
+  "opciones": {
+   "a": "Una mascarilla de papel.",
+   "b": "Una bomba.",
+   "c": "Un extintor.",
+   "d": "El equipo autónomo."
+  },
+  "correcta": "d",
+  "cita": "Intervenciones varias, ap. 4",
+  "explicacion": "Y medir antes.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F023",
+  "enunciado": "Ante una rotura de tubería en la calle se avisa a:",
+  "opciones": {
+   "a": "El juzgado.",
+   "b": "La Guardia Civil.",
+   "c": "La compañía eléctrica.",
+   "d": "El servicio municipal de aguas."
+  },
+  "correcta": "d",
+  "cita": "Intervenciones varias, ap. 4",
+  "explicacion": "Tras señalizar.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F024",
+  "enunciado": "Lo primero en una rotura de agua en la calzada es:",
+  "opciones": {
+   "a": "Achicar la calle.",
+   "b": "Señalizar la zona.",
+   "c": "Abrir la arqueta.",
+   "d": "Asfaltar."
+  },
+  "correcta": "b",
+  "cita": "Intervenciones varias, ap. 4",
+  "explicacion": "Puede haber un socavón oculto.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F025",
+  "enunciado": "La medición del aire en un colector se hace:",
+  "opciones": {
+   "a": "Una vez rescatada la víctima.",
+   "b": "Antes de entrar.",
+   "c": "Solo si huele.",
+   "d": "Al salir."
+  },
+  "correcta": "b",
+  "cita": "Intervenciones varias, ap. 4",
+  "explicacion": "El olfato no es fiable.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F026",
+  "enunciado": "El colapso del asfalto por el agua se debe a:",
+  "opciones": {
+   "a": "El tráfico nocturno.",
+   "b": "La dilatación del asfalto.",
+   "c": "El peso del agua en superficie.",
+   "d": "El arrastre del terreno que lo sostiene."
+  },
+  "correcta": "d",
+  "cita": "Intervenciones varias, ap. 4",
+  "explicacion": "Forma un socavón.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F027",
+  "enunciado": "El gas que huele a huevos podridos es:",
+  "opciones": {
+   "a": "El sulfhídrico.",
+   "b": "El dióxido de carbono.",
+   "c": "El monóxido de carbono.",
+   "d": "El metano puro."
+  },
+  "correcta": "a",
+  "cita": "Intervenciones varias, ap. 4",
+  "explicacion": "Es tóxico.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F028",
+  "enunciado": "Un compañero cae inconsciente en un colector. Lo correcto es:",
+  "opciones": {
+   "a": "Bajar con una cuerda y sin equipo.",
+   "b": "Esperar a que despierte.",
+   "c": "No bajar sin equipo autónomo.",
+   "d": "Bajar conteniendo la respiración."
+  },
+  "correcta": "c",
+  "cita": "Intervenciones varias, ap. 4",
+  "explicacion": "Se evita una segunda víctima.",
+  "temas": {
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F029",
+  "enunciado": "Para rescatar a los ocupantes de una cabina, el hueco bajo el guardapiés no debe pasar de:",
+  "opciones": {
+   "a": "1 m.",
+   "b": "10 cm.",
+   "c": "30 cm.",
+   "d": "60 cm."
+  },
+  "correcta": "c",
+  "cita": "Intervenciones varias, ap. 5",
+  "explicacion": "Cayó en 2025.",
+  "temas": {
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F030",
+  "enunciado": "La energía que queda en un muelle comprimido de una máquina parada es:",
+  "opciones": {
+   "a": "Estática inocua.",
+   "b": "Térmica.",
+   "c": "Acumulada.",
+   "d": "Nula."
+  },
+  "correcta": "c",
+  "cita": "Intervenciones varias, ap. 6",
+  "explicacion": "También en aire o aceite a presión.",
+  "temas": {
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F031",
+  "enunciado": "Al abrir una puerta, el orden de actuación va:",
+  "opciones": {
+   "a": "Del menor daño al mayor.",
+   "b": "Del mayor daño al menor.",
+   "c": "De la fuerza a la llave.",
+   "d": "Sin orden."
+  },
+  "correcta": "a",
+  "cita": "Intervenciones varias, ap. 7",
+  "explicacion": "Lo último es la fuerza.",
+  "temas": {
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ },
+ {
+  "id": "VARIAS-F032",
+  "enunciado": "La diferencia entre avispa y abeja al picar es que la avispa:",
+  "opciones": {
+   "a": "Solo pica de noche.",
+   "b": "Puede picar varias veces.",
+   "c": "Muere al picar.",
+   "d": "No tiene veneno."
+  },
+  "correcta": "b",
+  "cita": "Intervenciones varias, ap. 8",
+  "explicacion": "La abeja pierde el aguijón.",
+  "temas": {
+   "ayto-salamanca-bombero": 31
+  },
+  "probable": false
+ }
+]

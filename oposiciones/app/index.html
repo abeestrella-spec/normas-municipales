@@ -114,6 +114,8 @@ footer{color:var(--mute);font-size:14px}
 .blk>summary{padding:16px 18px;font:800 20px 'Libre Franklin',sans-serif;cursor:pointer}
 .blk .in{padding:0 18px 18px}
 select{border:1px solid var(--line);border-radius:10px;background:var(--bg);min-height:44px;padding:8px 10px;max-width:100%}.sgt{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0 18px}.sgt td,.sgt th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;font-variant-numeric:tabular-nums}.sgw{overflow-x:auto}
+.ses{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:15px;margin:0 0 14px;padding:10px 14px;border-radius:10px;background:#00000033}.ses b{overflow-wrap:anywhere}.ses button{min-height:44px;padding:6px 14px;background:transparent;border-color:#ffffff77;color:#fff}.ses button:focus-visible{outline-color:#fff}
+dialog.ent{border:0;border-radius:16px;padding:clamp(20px,4vw,32px);width:min(480px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;background:var(--bg);color:var(--ink)}dialog.ent::backdrop{background:light-dark(#8c1d40,#2a0c16)}dialog.ent h2{font-size:26px;margin-bottom:8px}dialog.ent label{display:block;font-weight:700;margin-top:14px}dialog.ent input{display:block;width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--mute);border-radius:10px;min-height:46px;padding:10px 12px;margin-top:4px}dialog.ent input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}dialog.ent .err{color:var(--ko);font-weight:700;margin:12px 0 0}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .psfig{margin:10px 0;overflow-x:auto}.psfig svg{max-width:100%;height:auto;color:var(--ink)}.psfig.sm svg{max-height:120px;width:auto}.psgrid{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}.psn{min-height:34px;min-width:38px;padding:4px 6px;font-size:14px}.psn.done{background:var(--okbg)}.psn.cur{box-shadow:0 0 0 2px var(--acc) inset}.pstab{border-collapse:collapse;width:100%;margin:12px 0}.pstab td,.pstab th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}.pslist li{margin:0 0 14px}.psscale{display:flex;flex-wrap:wrap;gap:6px}.psscale button{min-height:38px;padding:6px 12px}.psscale button.sel{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}.psstar{display:grid;gap:4px;margin-top:8px}button.pri{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
 </style>
@@ -124,10 +126,20 @@ select{border:1px solid var(--line);border-radius:10px;background:var(--bg);min-
   <div class="who" id="who" role="group" aria-label="Oposición"></div>
   <h1>Centro de oposiciones</h1>
   <p id="lead">El temario completo de cada convocatoria para leer, escuchar y repasar con tarjetas, y los exámenes oficiales corregidos con su plantilla y su penalización.</p>
+  <div class="ses hide" id="ses"><span id="sesW"></span><span id="sesE" role="status"></span><button id="sesS" class="hide">Ver y enviar mi resumen</button><button id="sesC">Corregir mis datos</button></div>
   <nav class="tabs" id="tabs" role="tablist" aria-label="Convocatoria"></nav>
  </div>
 </header>
 
+<dialog class="ent" id="ent" aria-labelledby="entT"><form id="entF" novalidate>
+ <h2 id="entT">Entrar en el Centro</h2>
+ <p style="margin:0">Escribe tu nombre y tu correo para llevar la cuenta de tu trabajo.</p>
+ <label for="entN">Nombre</label><input id="entN" autocomplete="name" maxlength="60">
+ <label for="entM">Correo</label><input id="entM" type="email" autocomplete="email" inputmode="email" maxlength="120">
+ <p class="err hide" id="entE" role="alert"></p>
+ <p class="note">Se anotan tus entradas, los temas que abres, el tiempo de estudio y los resultados de los tests. Lo ven tú y quienes administran el Centro. No hay contraseña: no la escribas aquí.</p>
+ <button class="pri" style="width:100%" type="submit">Entrar</button>
+</form></dialog>
 <main class="band" style="padding-bottom:0"><div class="wrap"><div class="views" id="views">
  <button aria-pressed="true" data-v="study">Estudiar el temario</button><button aria-pressed="false" data-v="test">Hacer tests</button><button aria-pressed="false" data-v="blocks">Resúmenes por bloques</button><button aria-pressed="false" data-v="psico" class="hide">Psicotécnico y entrevista</button><button aria-pressed="false" data-v="seg">Seguimiento</button></div></div></main>
 <section class="band" id="vStudy" style="padding-top:0"><div class="wrap sgrid">
@@ -399,7 +411,7 @@ function pracOf(x){
 function renderTema(){
  const x=TEM[conv.id][cur];if(!x)return;
  segOpen();
- const tabs=[['leer','Leer'],['oir','Escuchar ('+(x.audio.length+(x.nlm?1:0))+')'],['tarj','Tarjetas ('+x.cards.length+')'],['mapa','Mapa mental'],['prac','Practicar ('+pracOf(x).length+')']];
+ const tabs=[['leer','Leer'],['oir','Escuchar ('+(x.audio.length+(x.nlm?1:0))+')'],['tarj','Tarjetas ('+x.cards.length+')'],['mapa','Mapa mental'],['prac','Practicar ('+pracOf(x).length+')'],...(x.cortas&&x.cortas.length?[['cort','Preguntas cortas ('+x.cortas.length+')']]:[])];
  $('tView').innerHTML=`<div class="meta"><span>${esc(conv.title)}</span></div><h2 style="font-size:clamp(24px,3vw,32px);margin-top:6px">Tema ${esc(tn(cur))}${x.tit?'. '+esc(x.tit):''}</h2><p class="note" style="margin-top:8px">${esc(x.epi)}</p><div class="subt" id="subt">${tabs.map(([k,l])=>`<button data-s="${k}" aria-pressed="${sub===k}">${l}</button>`).join('')}</div><div id="sBody"></div>`;
  $('subt').onclick=e=>{const b=e.target.closest('button[data-s]');if(!b)return;sub=b.dataset.s;stopAudio();for(const y of $('subt').children)y.setAttribute('aria-pressed',y===b);renderSub()};
  renderSub();
@@ -431,12 +443,19 @@ function renderSub(){
   draw();
  }
  else if(sub==='mapa'){B.innerHTML='<div class="tree">'+x.mapa.map(mapTree).join('')+'</div><p class="note">Toca cada rama para plegarla o desplegarla.</p>'}
+ else if(sub==='cort'){
+  const LSC='opo-cortas-v1';let CR={};try{CR=JSON.parse(localStorage.getItem(LSC)||'{}')}catch(e){CR={}}
+  const kc=q=>conv.id+'|'+cur+'|'+q[0].slice(0,60);
+  B.innerHTML=`<p class="note">Escribe tu respuesta como en el examen (5 a 10 líneas) y compárala después con la respuesta modelo y las ideas clave que buscaría el tribunal. Tu respuesta se guarda en este dispositivo.</p>`+x.cortas.map((q,i)=>`<details class="blk"><summary>${i+1}. ${esc(q[0])}</summary><div class="in"><textarea data-ci="${i}" rows="6" style="width:100%;box-sizing:border-box;font:inherit;padding:10px" placeholder="Tu respuesta…">${esc(CR[kc(q)]||'')}</textarea><details style="margin-top:10px" data-cm="${i}"><summary><b>Ver respuesta modelo</b></summary><div class="doc"><p>${esc(q[1])}</p>${q[2]&&q[2].length?'<p><b>Ideas clave que debe contener:</b></p><ul>'+q[2].map(c=>`<li>${esc(c)}</li>`).join('')+'</ul>':''}</div></details></div></details>`).join('');
+  B.oninput=ev=>{const t=ev.target.closest('textarea[data-ci]');if(!t)return;CR[kc(x.cortas[+t.dataset.ci])]=t.value;try{localStorage.setItem(LSC,JSON.stringify(CR))}catch(e){}};
+  B.addEventListener('toggle',ev=>{const d=ev.target;if(d.matches&&d.matches('details[data-cm]')&&d.open)segAdd(conv.id,cur,{c:1})},true);
+ }
  else if(sub==='prac'){
   const PX=pracOf(x);if(!PX.length){B.innerHTML='<p class="note">Sin preguntas de práctica para este tema.</p>';return}
   const qs=shuffle(PX);let i=0,ok=0,done=0;
   const draw=()=>{if(i>=qs.length){B.innerHTML=`<h3>Has hecho ${done} preguntas: ${ok} bien.</h3><div class="row"><button class="pri" id="pAg">Otra vez</button></div>`;$('pAg').onclick=renderSub;return}
    const q=qs[i];B.innerHTML=`<p class="note">Pregunta ${i+1} de ${qs.length} · ${q.of?esc(q.of):'de práctica (no oficial)'}${q.p?' · probable en examen':''}</p><p class="q">${esc(q.q)}</p><div class="opts" id="pO">${q.o.map((o,k)=>`<button data-k="${k}"><b>${'abcd'[k]}</b><span>${esc(o)}</span></button>`).join('')}</div><div id="pE" class="expl hide"></div><div class="row"><span class="grow"></span><button class="pri hide" id="pN">Siguiente</button></div>`;
-   $('pO').onclick=ev=>{const b=ev.target.closest('button[data-k]');if(!b||$('pO').dataset.d)return;$('pO').dataset.d=1;const a=+b.dataset.k;done++;if(a===q.c)ok++;segAdd(conv.id,cur,{p:1,k:a===q.c?1:0});[...$('pO').children].forEach(y=>{const k=+y.dataset.k;if(k===q.c)y.classList.add('ok');else if(k===a)y.classList.add('ko')});$('pE').textContent=(q.cita?q.cita+'. ':'')+q.ex;$('pE').classList.remove('hide');$('pN').classList.remove('hide')};
+   $('pO').onclick=ev=>{const b=ev.target.closest('button[data-k]');if(!b||$('pO').dataset.d)return;$('pO').dataset.d=1;const a=+b.dataset.k;done++;if(a===q.c)ok++;segAdd(conv.id,cur,{p:1,k:a===q.c?1:0});[...$('pO').children].forEach(y=>{const k=+y.dataset.k;if(k===q.c)y.classList.add('ok');else if(k===a)y.classList.add('ko')});$('pE').innerHTML=esc((q.cita?q.cita+'. ':'')+q.ex)+(q.url&&/^https:\/\//.test(q.url)?` <a href="${esc(q.url)}" target="_blank" rel="noopener">Ver el artículo en el BOE</a>`:'');$('pE').classList.remove('hide');$('pN').classList.remove('hide')};
    $('pN').onclick=()=>{i++;draw()}};
   draw();
  }
@@ -524,14 +543,15 @@ window.psHome=psHome;window.loadPsico=loadPsico;
 
 // ===== Seguimiento: accesos a cada tema y entrenamiento de cada participante =====
 // Se guarda solo el identificador del participante; el nombre y el correo se piden a la plataforma al mostrarlos.
-const SEGMS=window.__segms||15000,LSG='opo-seg-v1';let SB=null,SP={},SU=null,segT=null,segBusy=false,segLast='',segRows=null,segErr='';
+const SEGMS=window.__segms||15000,LSG='opo-seg-v1';let SB=null,sid=null,sesOk=null,SP={},SU=null,segT=null,segBusy=false,segLast='',segRows=null,segErr='';
 try{SP=JSON.parse(localStorage.getItem(LSG)||'{}')}catch(e){SP={}}
 const hoy=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 function segSum(A,B){ // suma dos registros {m:{conv:{tema:{a,s,p,k,c,e,u}}},d:{dia:{a,s,p,k}},t:[tests],u}
- const R={m:JSON.parse(JSON.stringify(A&&A.m||{})),d:JSON.parse(JSON.stringify(A&&A.d||{})),t:(A&&A.t||[]).concat(B&&B.t||[]).slice(-200),u:Math.max(A&&A.u||0,B&&B.u||0)};
+ const R={m:JSON.parse(JSON.stringify(A&&A.m||{})),d:JSON.parse(JSON.stringify(A&&A.d||{})),t:(A&&A.t||[]).concat(B&&B.t||[]).slice(-200),g:(A&&A.g||[]).concat(B&&B.g||[]).slice(-200),u:Math.max(A&&A.u||0,B&&B.u||0)};
  const add=(x,y)=>{for(const f in y)x[f]=f==='u'?Math.max(x.u||0,y.u):(x[f]||0)+y[f];return x};
  for(const c in B&&B.m||{})for(const t in B.m[c]){R.m[c]=R.m[c]||{};R.m[c][t]=add(R.m[c][t]||{},B.m[c][t])}
  for(const d in B&&B.d||{})R.d[d]=add(R.d[d]||{},B.d[d]);
+ const i=B&&B.i||A&&A.i;if(i)R.i={n:String(i.n||''),m:String(i.m||'')};
  return R;
 }
 function segAdd(c,t,v,test){
@@ -545,27 +565,67 @@ function segOpen(){const k=conv.id+'|'+cur;if(k===segLast||view!=='study')return
 let actT=Date.now();for(const e of ['pointerdown','keydown','scroll','touchmove'])addEventListener(e,()=>{actT=Date.now()},{passive:true,capture:true});
 setInterval(()=>{if(document.hidden||Date.now()-actT>180000)return;if(view==='study'&&cur&&TEM[conv.id])segAdd(conv.id,cur,{s:30});else if(view==='test'&&run&&!$('quiz').classList.contains('hide'))segAdd(conv.id,temaOf(run.qs[run.i],conv),{s:30})},30000);
 async function segFlush(){
- if(!db||!uid||segBusy||!SP.u)return;segBusy=true;
+ if(!db||!sid||segBusy||!SP.u)return;segBusy=true;
  const env=SP;
  try{
-  const ref=db.doc('seguimiento/'+uid),s=await ref.get();
+  const ref=db.doc('seguimiento/'+sid),s=await ref.get();
   if(!s.exists&&s.metadata&&s.metadata.fromCache)throw Error('sin conexión');
   const neu=segSum(s.exists?s.data():{},env);
-  await ref.set(neu);SB=neu;segErr='';
+  if(ID)neu.i={n:ID.n,m:ID.m};await ref.set(neu);SB=neu;segErr='';sesOk=true;
   // lo anotado mientras se guardaba queda pendiente
   if(SP===env)SP={};else SP=segRest(SP,env);
   try{localStorage.setItem(LSG,JSON.stringify(SP))}catch(e){}
- }catch(e){segErr=String(e&&(e.code||e.message)||'error')}
- segBusy=false;if(SP.u&&!segErr){clearTimeout(segT);segT=setTimeout(segFlush,SEGMS)}
+ }catch(e){segErr=String(e&&(e.code||e.message)||'error');sesOk=false}
+ segBusy=false;sesPinta();if(SP.u&&!segErr){clearTimeout(segT);segT=setTimeout(segFlush,SEGMS)}
  if(view==='seg')renderSeg();
 }
 function segRest(A,B){
- const R={m:{},d:{},t:A.t.slice((B.t||[]).length),u:A.u},sub=(x,y)=>{const o={};for(const f in x)if(f==='u')o.u=x.u;else{const v=x[f]-((y&&y[f])||0);if(v)o[f]=v}return o};
+ const R={m:{},d:{},t:A.t.slice((B.t||[]).length),g:(A.g||[]).slice((B.g||[]).length),u:A.u},sub=(x,y)=>{const o={};for(const f in x)if(f==='u')o.u=x.u;else{const v=x[f]-((y&&y[f])||0);if(v)o[f]=v}return o};
  for(const c in A.m)for(const t in A.m[c]){const o=sub(A.m[c][t],B.m[c]&&B.m[c][t]);if(Object.keys(o).some(f=>f!=='u'))(R.m[c]=R.m[c]||{})[t]=o}
  for(const d in A.d){const o=sub(A.d[d],B.d[d]);if(Object.keys(o).length)R.d[d]=o}
  return R;
 }
 addEventListener('visibilitychange',()=>{if(document.hidden)segFlush()});
+// ----- Entrada: cada persona escribe su nombre y su correo; la plataforma no da el correo de los invitados -----
+const LSI='opo-ident-v1';let ID=null,sesIn=false;
+try{const x=JSON.parse(localStorage.getItem(LSI)||'null');if(x&&x.n&&x.m)ID={n:String(x.n),m:String(x.m),k:x.k||x.m}}catch(e){}
+const h32=(t,h)=>{for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(36)};
+const sesSid=()=>ID?'c-'+h32(ID.k,2166136261)+h32(ID.k,40389):null; // k: el primer correo, para no partir la ficha si se corrige
+function sesPinta(){
+ $('ses').classList.toggle('hide',!ID);if(!ID)return;
+ $('sesW').innerHTML='Has entrado como <b>'+esc(ID.n)+'</b> · <b>'+esc(ID.m)+'</b>';
+ const lec=sesOk===false&&(!segErr||/permission|denied|forbidden|grant|rule|unauth/i.test(segErr));
+ $('sesE').textContent=sesOk===null?'Comprobando si se guarda tu actividad…':sesOk?'Tu actividad se está guardando.':lec?'Tu permiso es de lectura: tu actividad se anota solo en este dispositivo.':'Ahora no se ha podido guardar. Se volverá a intentar.';
+ $('sesS').classList.toggle('hide',!lec);
+}
+function sesEntrada(){ // una entrada por visita; recargar antes de 30 minutos no cuenta como otra
+ if(sesIn||!ID)return;sesIn=true;const now=Date.now();let u=0;try{u=+localStorage.getItem('opo-ses-u')||0;localStorage.setItem('opo-ses-u',now)}catch(e){}
+ if(now-u<1800000)return;
+ SP=segSum(SP,{g:[now],i:ID,u:now});try{localStorage.setItem(LSG,JSON.stringify(SP))}catch(e){}
+ clearTimeout(segT);segT=setTimeout(segFlush,500);
+}
+function sesPide(){$('entN').value=ID?ID.n:$('entN').value;$('entM').value=ID?ID.m:$('entM').value;$('entE').classList.add('hide');if(!$('ent').open)$('ent').showModal()}
+$('ent').addEventListener('cancel',e=>{if(!ID)e.preventDefault()});$('ent').addEventListener('close',()=>{if(!ID)$('ent').showModal()});
+$('entF').onsubmit=async e=>{e.preventDefault();const n=$('entN').value.trim(),m=$('entM').value.trim().toLowerCase();
+ const er=!n?'Escribe tu nombre.':!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m)?'Escribe un correo completo, como nombre@correo.es.':'';
+ if(er){$('entE').textContent=er;$('entE').classList.remove('hide');$(!n?'entN':'entM').focus();return}
+ ID={n,m,k:ID?ID.k:m};try{localStorage.setItem(LSI,JSON.stringify(ID))}catch(x){}
+ $('ent').close();SP=segSum(SP,{i:ID,u:Date.now()});try{localStorage.setItem(LSG,JSON.stringify(SP))}catch(x){}
+ sesPinta();sesEntrada();if(SU||db)await sesConecta();
+};
+$('sesC').onclick=sesPide;$('sesS').onclick=()=>{setView('seg');$('vSeg')&&$('vSeg').scrollIntoView()};
+async function sesConecta(){ // decide en qué ficha se guarda, o si no se puede
+ if(!ID)return;
+ if(!db||!SU){sesOk=false;sesPinta();return}
+ const ed=await SU.canEdit();
+ if(!sid)sid=uid||(ed?sesSid():null);
+ if(!sid){sesOk=false;sesPinta();return}
+ if(!SB){try{const g=await db.doc('seguimiento/'+sid).get();if(g.exists)SB=g.data()}catch(e){}}
+ if(!SP.u&&!(SB&&SB.i))SP=segSum(SP,{i:ID,u:Date.now()});
+ if(SP.u)await segFlush();else sesOk=ed||await SU.can('data.write')!==false;
+ sesPinta();if(view==='seg')renderSeg();
+}
+if(ID){sesPinta();sesEntrada()}else sesPide();
 const fmtS=s=>{s=Math.round((+s||0)/60);return s<60?s+' min':Math.floor(s/60)+' h '+String(s%60).padStart(2,'0')+' min'};
 const fmtD=u=>u?new Date(+u).toLocaleString('es-ES',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}):'nunca';
 const cName=c=>{const x=CONV.find(y=>y.id===c);return x?x.name:c};
@@ -573,18 +633,19 @@ const nm=x=>+x||0;
 function segTot(S,c){const r={a:0,s:0,p:0,k:0,c:0,e:0,n:0,u:0};for(const k in S.m||{})if(!c||k===c)for(const t in S.m[k]){const v=S.m[k][t];for(const f of ['a','s','p','k','c','e'])r[f]+=nm(v[f]);r.n++;r.u=Math.max(r.u,nm(v.u))}return r}
 const pc=(k,p)=>p?Math.round(100*k/p)+' %':'—';
 function segDetail(S){
- const cs=Object.keys(S.m||{});if(!cs.length&&!(S.t||[]).length)return '<p class="note">Todavía no hay nada registrado.</p>';
+ const cs=Object.keys(S.m||{}),G=S.g||[];if(!cs.length&&!(S.t||[]).length&&!G.length)return '<p class="note">Todavía no hay nada registrado.</p>';
  const T=segTot(S);
- let h=`<div class="kpis">${[[Object.keys(S.d||{}).length,'días con actividad'],[fmtS(T.s),'de estudio'],[T.a,'accesos a temas'],[T.p,'preguntas hechas'],[pc(T.k,T.p),'de acierto'],[(S.t||[]).length,'tests terminados']].map(([b,s])=>`<div><b>${esc(b)}</b><small>${s}</small></div>`).join('')}</div>`;
+ let h=`<div class="kpis">${[[G.length,'entradas al Centro'],[Object.keys(S.d||{}).length,'días con actividad'],[fmtS(T.s),'de estudio'],[T.a,'accesos a temas'],[T.p,'preguntas hechas'],[pc(T.k,T.p),'de acierto'],[(S.t||[]).length,'tests terminados']].map(([b,s])=>`<div><b>${esc(b)}</b><small>${s}</small></div>`).join('')}</div>`;
  for(const c of cs){const r=segTot(S,c),prog=M.programas[c]||{},tot=Object.keys(prog).length;
   h+=`<details class="blk"${c===conv.id?' open':''}><summary>${esc(cName(c))}</summary><div class="in"><p class="note">${r.n}${tot?' de '+tot:''} temas abiertos o practicados · ${esc(fmtS(r.s))} · ${r.p} preguntas · ${pc(r.k,r.p)} de acierto · última vez: ${esc(fmtD(r.u))}</p><div class="sgw"><table class="sgt"><tr><th>Tema</th><th>Accesos</th><th>Tiempo</th><th>Preguntas</th><th>Acierto</th><th>Tarjetas</th><th>Última vez</th></tr>${Object.keys(S.m[c]).sort((a,b)=>a-b).map(t=>{const v=S.m[c][t];return `<tr><td>${esc(tn(t))}. ${esc(cut((TEM[c]&&TEM[c][t]&&TEM[c][t].tit)||prog[t]||'',60))}</td><td>${nm(v.a)}</td><td>${esc(fmtS(v.s))}</td><td>${nm(v.p)}</td><td>${pc(nm(v.k),nm(v.p))}</td><td>${nm(v.c)}</td><td>${esc(fmtD(v.u))}</td></tr>`}).join('')}</table></div></div></details>`}
+ if(G.length)h+=`<details class="blk"><summary>Últimas entradas</summary><div class="in"><ul>${G.slice(-20).reverse().map(f=>`<li>${esc(fmtD(f))}</li>`).join('')}</ul></div></details>`;
  const L=(S.t||[]).slice(-20).reverse();
  if(L.length)h+=`<h3 style="margin-top:20px">Últimos tests</h3><div class="sgw"><table class="sgt"><tr><th>Fecha</th><th>Oposición</th><th>Tipo</th><th>Aciertos</th><th>Nota</th></tr>${L.map(x=>`<tr><td>${esc(fmtD(x.f))}</td><td>${esc(cName(x.c))}</td><td>${esc(x.l)}</td><td>${nm(x.ok)} de ${nm(x.n)}</td><td>${nm(x.s).toFixed(2).replace('.',',')}</td></tr>`).join('')}</table></div>`;
  return h;
 }
 let segPick=null;
 function segTxt(S){ // resumen en texto para enviarlo por correo o mensaje
- const L=['Mi trabajo en el Centro de oposiciones, a '+new Date().toLocaleDateString('es-ES')];
+ const L=['Mi trabajo en el Centro de oposiciones, a '+new Date().toLocaleDateString('es-ES')];if(ID)L.push(ID.n+' · '+ID.m);if((S.g||[]).length)L.push('Entradas al Centro: '+S.g.length+'. Última: '+fmtD(S.g[S.g.length-1]));
  for(const c of Object.keys(S.m||{})){const t=segTot(S,c);L.push('',cName(c)+': '+t.a+' accesos, '+fmtS(t.s)+', '+t.p+' preguntas'+(t.p?' ('+pc(t.k,t.p)+' de acierto)':''));
   for(const k of Object.keys(S.m[c]).sort((a,b)=>a-b)){const v=S.m[c][k];L.push('- Tema '+k+': '+nm(v.a)+' accesos, '+fmtS(nm(v.s))+(nm(v.p)?', '+nm(v.p)+' preguntas, '+pc(nm(v.k),nm(v.p))+' de acierto':''))}}
  if((S.t||[]).length)L.push('','Tests completos: '+S.t.length);
@@ -595,16 +656,16 @@ async function renderSeg(){
  if(ed&&segRows===null&&db){segRows=[];try{const s=await db.collection('seguimiento').get();segRows=s.docs.map(d=>({id:d.id,...d.data()}))}catch(e){segErr=String(e&&(e.code||e.message)||'error')}}
  if(view!=='seg')return;
  const me=SU?await SU.me():null;
- let h='<h2 style="font-size:26px">Seguimiento</h2><p class="note">Aquí se anota, para cada persona, qué temas abre, cuánto tiempo estudia, cuántas preguntas hace y con qué acierto. Lo ven la propia persona y quien administra el centro. No se guardan aquí las respuestas una a una.</p>';
+ let h='<h2 style="font-size:26px">Seguimiento</h2><p class="note">Aquí se anota, para cada persona, qué temas abre, cuánto tiempo estudia, cuántas preguntas hace y con qué acierto. Lo ven la propia persona y quienes administran el Centro. El nombre y el correo los escribe cada persona al entrar. No se guardan aquí las respuestas una a una.</p>';
  if(ed&&segRows&&segRows.length){
   const ps=await SU.profiles(segRows.map(r=>r.id));
   if(view!=='seg')return;
-  const who=r=>{const p=ps[r.id]||{};return (p.name||'Participante sin nombre visible')+(p.isMe?' (tú)':'')+(p.guest?' · persona invitada':'')};
-  h+=`<div class="row" style="margin-top:0"><h3 class="grow" style="font-size:20px">Participantes</h3><button id="sgR">Actualizar</button></div><div class="sgw"><table class="sgt"><tr><th>Participante</th><th>Correo</th><th>Oposiciones</th><th>Accesos</th><th>Tiempo</th><th>Preguntas</th><th>Acierto</th><th>Tests</th><th>Última vez</th><th></th></tr>${segRows.slice().sort((a,b)=>nm(b.u)-nm(a.u)).map(r=>{const t=segTot(r),p=ps[r.id]||{};return `<tr><td>${esc(who(r))}</td><td>${esc(p.email||'no visible')}</td><td>${esc(Object.keys(r.m||{}).map(cName).join(', '))}</td><td>${t.a}</td><td>${esc(fmtS(t.s))}</td><td>${t.p}</td><td>${pc(t.k,t.p)}</td><td>${(r.t||[]).length}</td><td>${esc(fmtD(r.u))}</td><td><button data-u="${esc(r.id)}">Ver</button></td></tr>`}).join('')}</table></div>`;
+  const who=r=>{const p=ps[r.id]||{};return (r.i&&r.i.n||p.name||'Participante sin nombre visible')+(p.isMe?' (tú)':'')+(p.guest?' · persona invitada':'')};
+  h+=`<div class="row" style="margin-top:0"><h3 class="grow" style="font-size:20px">Participantes</h3><button id="sgR">Actualizar</button></div><div class="sgw"><table class="sgt"><tr><th>Participante</th><th>Correo</th><th>Oposiciones</th><th>Entradas</th><th>Accesos a temas</th><th>Tiempo</th><th>Preguntas</th><th>Acierto</th><th>Tests</th><th>Última vez</th><th></th></tr>${segRows.slice().sort((a,b)=>nm(b.u)-nm(a.u)).map(r=>{const t=segTot(r),p=ps[r.id]||{};return `<tr><td>${esc(who(r))}</td><td>${esc(r.i&&r.i.m||p.email||'no visible')}</td><td>${esc(Object.keys(r.m||{}).map(cName).join(', '))}</td><td>${(r.g||[]).length}</td><td>${t.a}</td><td>${esc(fmtS(t.s))}</td><td>${t.p}</td><td>${pc(t.k,t.p)}</td><td>${(r.t||[]).length}</td><td>${esc(fmtD(r.u))}</td><td><button data-u="${esc(r.id)}">Ver</button></td></tr>`}).join('')}</table></div>`;
   const r=segPick&&segRows.find(x=>x.id===segPick);if(r)h+=`<div class="panel" style="margin-bottom:24px"><h3 style="font-size:20px">${esc(who(r))}</h3>${segDetail(r)}</div>`;
  }
  h+=`<h3 style="font-size:20px;margin-top:10px">Mi actividad${me&&(me.name||me.email)?': '+esc([me.name,me.email].filter(Boolean).join(' · ')):''}</h3>`;
- h+=SP.u&&(!db||!uid||segErr)?'<p class="note">En este acceso no se puede guardar en el registro común. Lo tuyo queda anotado en este dispositivo. Para que lo vea quien coordina, copia el resumen de abajo y envíaselo.</p>':'';
+ h+=SP.u&&(!db||!sid||segErr)?'<p class="note">En este acceso no se puede guardar en el registro común. Lo tuyo queda anotado en este dispositivo. Para que lo vea quien coordina, copia el resumen de abajo y envíaselo.</p>':'';
  const tx=!ed&&(SP.u||SB)?segTxt(mio):'';
  $('gView').innerHTML=h+segDetail(mio)+(tx?`<div class="panel" style="margin-top:24px"><h3 style="font-size:20px">Enviar mi resumen</h3><textarea id="sgT" readonly rows="8" style="width:100%;font:inherit" aria-label="Resumen de mi trabajo">${esc(tx)}</textarea><div class="row"><button class="pri" id="sgC">Copiar resumen</button></div></div>`:'');
  if($('sgC'))$('sgC').onclick=()=>{const T=$('sgT');T.focus();T.select();const ok=()=>{$('sgC').textContent='Copiado'};let d=false;try{d=document.execCommand('copy')}catch(e){}if(d)ok();else if(navigator.clipboard)navigator.clipboard.writeText(T.value).then(ok,()=>{$('sgC').textContent='Copia el texto seleccionado'})};
@@ -622,18 +683,18 @@ async function boot(){
  renderTabs();renderHome();renderTemas();loadBank(conv);
  await loadPsico();psToggleBtn();
  let v0='study';try{v0=localStorage.getItem('opo-view')||'study'}catch(e){}setView(v0);
- const cl=window.claude;if(!cl||!cl.use)return;
+ const cl=window.claude;if(!cl||!cl.use){sesOk=false;sesPinta();return}
  cl.use('tts').then(t=>{tts=t;if(!t){$('bListen').classList.add('hide');return}t.onLine(({id})=>{document.querySelectorAll('.lines p.now').forEach(n=>n.classList.remove('now'));if(id){const n=document.getElementById('ln'+id);if(n){n.classList.add('now');n.scrollIntoView({block:'nearest'})}}});if(view==='study'&&sub==='oir')renderSub();if(view==='blocks')loadBlocks()}).catch(()=>$('bListen').classList.add('hide'));
  cl.use('sample').then(s=>{sample=s}).catch(()=>{});
  try{
   const [d,u]=await Promise.all([cl.use('db'),cl.use('user')]);
-  SU=u;if(d&&u){uid=await u.id();db=d;if(uid){try{const g=await d.doc('seguimiento/'+uid).get();if(g.exists)SB=g.data()}catch(e){}segFlush();if(view==='seg')renderSeg()}
+  SU=u;if(!d||!u){db=d||null;await sesConecta()}if(d&&u){uid=await u.id();db=d;const yo=await u.me();if(!ID&&!$('entN').value)$('entN').value=yo.name||'';if(!ID&&!$('entM').value)$('entM').value=yo.email||'';await sesConecta();if(!uid)return;
    const snap=await db.collection('data/users/'+uid+'/r').get();
    for(const doc of snap.docs){const v=doc.data(),k=doc.id;const loc=hist[k];if(!loc||(v.d||0)>(loc.d||0))hist[k]={...v}}
    try{localStorage.setItem(LS,JSON.stringify(hist))}catch(e){}
    renderHome();renderTemas();
   }
- }catch(e){}
+ }catch(e){if(sesOk===null){sesOk=false;segErr=segErr||'error';sesPinta()}}
 }
 renderTabs();boot();
 }

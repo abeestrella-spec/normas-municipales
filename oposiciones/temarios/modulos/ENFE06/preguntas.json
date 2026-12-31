@@ -1,0 +1,699 @@
+[
+ {
+  "id": "ENFE06-N001",
+  "enunciado": "La tasa de mortalidad neonatal precoz se refiere a los fallecidos:",
+  "opciones": {
+   "a": "Antes de cumplir un año.",
+   "b": "Entre los 28 días y el año.",
+   "c": "En los primeros 27 días de vida.",
+   "d": "En los primeros 6 días de vida (menos de 7 días)."
+  },
+  "correcta": "d",
+  "cita": "Indicadores de mortalidad",
+  "explicacion": "Hasta los 27 días es la neonatal completa, después la posneonatal, y el total del año es la infantil.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE06-N002",
+  "enunciado": "Una pirámide de población con la base más estrecha que el centro es:",
+  "opciones": {
+   "a": "Expansiva.",
+   "b": "Regresiva.",
+   "c": "Estacionaria.",
+   "d": "Progresiva."
+  },
+  "correcta": "b",
+  "cita": "Pirámide de población",
+  "explicacion": "Indica pocos nacimientos y una población envejecida.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE06-N003",
+  "enunciado": "El número medio de hijos por mujer necesario para el reemplazo generacional es:",
+  "opciones": {
+   "a": "3,0.",
+   "b": "2,1.",
+   "c": "1,5.",
+   "d": "1,1."
+  },
+  "correcta": "b",
+  "cita": "Indicadores de fecundidad",
+  "explicacion": "En España el valor de 2025 fue 1,11, muy por debajo.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-N004",
+  "enunciado": "En una localidad nacen 40 niños y mueren 65 personas en un año, y llegan 50 inmigrantes y se van 10 vecinos. El crecimiento real es de:",
+  "opciones": {
+   "a": "65 personas.",
+   "b": "15 personas.",
+   "c": "40 personas.",
+   "d": "−25 personas."
+  },
+  "correcta": "b",
+  "cita": "Crecimiento de la población",
+  "explicacion": "Vegetativo: 40 − 65 = −25. Migratorio: 50 − 10 = 40. La suma es 15.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-N005",
+  "enunciado": "¿Cuál es el denominador de la tasa bruta de natalidad?",
+  "opciones": {
+   "a": "Las mujeres casadas.",
+   "b": "Las mujeres de 15 a 49 años.",
+   "c": "Los nacidos vivos.",
+   "d": "La población total a mitad de año."
+  },
+  "correcta": "d",
+  "cita": "Indicadores de natalidad",
+  "explicacion": "Las mujeres de 15 a 49 son el denominador de la fecundidad.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-N006",
+  "enunciado": "En la transición demográfica, el rápido crecimiento de la población se debe a que:",
+  "opciones": {
+   "a": "Aumentan a la vez natalidad y mortalidad.",
+   "b": "La natalidad desciende antes que la mortalidad.",
+   "c": "La mortalidad desciende antes que la natalidad.",
+   "d": "Desaparecen las migraciones."
+  },
+  "correcta": "c",
+  "cita": "Transición demográfica",
+  "explicacion": "Durante un tiempo nacen muchos y mueren pocos.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-N007",
+  "enunciado": "El índice de envejecimiento relaciona:",
+  "opciones": {
+   "a": "Mayores de 64 años con población activa.",
+   "b": "Mayores de 50 años fallecidos con el total de fallecidos.",
+   "c": "Mayores de 85 años con mayores de 64.",
+   "d": "Mayores de 64 años con menores de 16."
+  },
+  "correcta": "d",
+  "cita": "Índices de estructura",
+  "explicacion": "La segunda opción es parte del índice de dependencia, la tercera el sobreenvejecimiento y la cuarta, Swaroop.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE06-N008",
+  "enunciado": "La mortalidad materna se expresa habitualmente por cada:",
+  "opciones": {
+   "a": "1.000 defunciones.",
+   "b": "100.000 nacidos vivos.",
+   "c": "1.000 habitantes.",
+   "d": "100 mujeres."
+  },
+  "correcta": "b",
+  "cita": "Indicadores de mortalidad",
+  "explicacion": "Es un suceso poco frecuente, por eso se usa un multiplicador mayor.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-N009",
+  "enunciado": "En 2025, según el INE, España tuvo un crecimiento vegetativo:",
+  "opciones": {
+   "a": "Nulo.",
+   "b": "Positivo y creciente.",
+   "c": "Positivo solo por la natalidad.",
+   "d": "Negativo."
+  },
+  "correcta": "d",
+  "cita": "INE, Movimiento Natural de la Población 2025",
+  "explicacion": "Hubo más defunciones que nacimientos. La población crece por la inmigración.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B001",
+  "enunciado": "La demografía dinámica estudia:",
+  "opciones": {
+   "a": "La distribución por edad y sexo en una fecha.",
+   "b": "El tamaño de la población en un momento.",
+   "c": "La natalidad, la mortalidad y las migraciones.",
+   "d": "La densidad de población de un municipio."
+  },
+  "correcta": "c",
+  "cita": "Demografía: concepto y fuentes",
+  "explicacion": "Las otras opciones son propias de la demografía estática.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE06-B002",
+  "enunciado": "¿Qué fuente gestiona cada ayuntamiento y se actualiza de forma continua?",
+  "opciones": {
+   "a": "La Encuesta de Salud.",
+   "b": "El censo de población.",
+   "c": "El padrón municipal.",
+   "d": "El Movimiento Natural de la Población."
+  },
+  "correcta": "c",
+  "cita": "Demografía: concepto y fuentes",
+  "explicacion": "El censo es estatal y se hace cada cierto número de años.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B003",
+  "enunciado": "El Movimiento Natural de la Población, del INE, informa sobre:",
+  "opciones": {
+   "a": "Enfermedades de declaración obligatoria.",
+   "b": "Cambios de domicilio entre municipios.",
+   "c": "Nacimientos, defunciones y matrimonios.",
+   "d": "Ingresos hospitalarios y altas."
+  },
+  "correcta": "c",
+  "cita": "Demografía: concepto y fuentes",
+  "explicacion": "Se basa en los datos del Registro Civil.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B004",
+  "enunciado": "El último censo de población de España, de 2021, se caracterizó por:",
+  "opciones": {
+   "a": "Realizarse solo por correo postal.",
+   "b": "Elaborarse a partir de registros administrativos.",
+   "c": "Limitarse a mayores de 65 años.",
+   "d": "Hacerse casa por casa con encuestadores."
+  },
+  "correcta": "b",
+  "cita": "Demografía: concepto y fuentes",
+  "explicacion": "Se cruzaron registros ya existentes.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B005",
+  "enunciado": "Una enfermera quiere saber cuántas personas mayores de 80 años viven en su zona para planificar domicilios. Utiliza:",
+  "opciones": {
+   "a": "Demografía estática.",
+   "b": "Epidemiología analítica.",
+   "c": "Demografía dinámica.",
+   "d": "Estadística inferencial."
+  },
+  "correcta": "a",
+  "cita": "Demografía: concepto y fuentes",
+  "explicacion": "Describe la composición de la población en un momento.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B006",
+  "enunciado": "Una pirámide en forma de campana corresponde a una población:",
+  "opciones": {
+   "a": "Expansiva.",
+   "b": "En extinción inmediata.",
+   "c": "Regresiva.",
+   "d": "Estacionaria."
+  },
+  "correcta": "d",
+  "cita": "Pirámide de población e índices de estructura",
+  "explicacion": "La natalidad y la mortalidad están equilibradas.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE06-B007",
+  "enunciado": "En una pirámide de población, señale la opción correcta:",
+  "opciones": {
+   "a": "Cada barra indica una causa de muerte.",
+   "b": "La base representa a las personas de más edad.",
+   "c": "Los hombres se representan a la izquierda y las mujeres a la derecha.",
+   "d": "Solo se representa la edad."
+  },
+  "correcta": "c",
+  "cita": "Pirámide de población e índices de estructura",
+  "explicacion": "La base son los más jóvenes y es un doble histograma horizontal.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B008",
+  "enunciado": "Una pirámide expansiva se asocia a:",
+  "opciones": {
+   "a": "Natalidad y mortalidad equilibradas.",
+   "b": "Natalidad baja y población envejecida.",
+   "c": "Emigración de los jóvenes.",
+   "d": "Natalidad alta y población joven."
+  },
+  "correcta": "d",
+  "cita": "Pirámide de población e índices de estructura",
+  "explicacion": "Tiene forma de pagoda o triángulo.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B009",
+  "enunciado": "En un municipio hay 300 personas de 65 y más años y 150 menores de 16. El índice de envejecimiento es:",
+  "opciones": {
+   "a": "200.",
+   "b": "50.",
+   "c": "45.",
+   "d": "150."
+  },
+  "correcta": "a",
+  "cita": "Pirámide de población e índices de estructura",
+  "explicacion": "Se divide 300 entre 150 y se multiplica por 100.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B010",
+  "enunciado": "El índice de dependencia demográfica relaciona:",
+  "opciones": {
+   "a": "Los hombres con las mujeres.",
+   "b": "Las personas con discapacidad con la población total.",
+   "c": "Los menores y los mayores con la población en edad de trabajar.",
+   "d": "Los mayores de 80 años con los de 65."
+  },
+  "correcta": "c",
+  "cita": "Pirámide de población e índices de estructura",
+  "explicacion": "No mide la dependencia para las actividades de la vida diaria.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B011",
+  "enunciado": "Un índice de Friz de 45 corresponde a una población:",
+  "opciones": {
+   "a": "Joven.",
+   "b": "Estacionaria con alta natalidad.",
+   "c": "Envejecida.",
+   "d": "Madura."
+  },
+  "correcta": "c",
+  "cita": "Pirámide de población e índices de estructura",
+  "explicacion": "Por debajo de 60 se considera envejecida y por encima de 160, joven.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B012",
+  "enunciado": "El índice de sobreenvejecimiento mide:",
+  "opciones": {
+   "a": "La relación entre mayores y menores de 16 años.",
+   "b": "La esperanza de vida a los 65 años.",
+   "c": "La proporción de mayores de 65 en la población total.",
+   "d": "La proporción de los más ancianos entre los mayores de 65 años."
+  },
+  "correcta": "d",
+  "cita": "Pirámide de población e índices de estructura",
+  "explicacion": "Relaciona a los de 80 u 85 y más con los de 65 y más.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B013",
+  "enunciado": "El índice de masculinidad se calcula:",
+  "opciones": {
+   "a": "Hombres entre mujeres por 100.",
+   "b": "Nacidos varones entre defunciones.",
+   "c": "Hombres entre población total por 1.000.",
+   "d": "Mujeres entre hombres por 1.000."
+  },
+  "correcta": "a",
+  "cita": "Pirámide de población e índices de estructura",
+  "explicacion": "Un valor de 100 indica el mismo número de hombres que de mujeres.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B014",
+  "enunciado": "El denominador de la tasa de fecundidad general es:",
+  "opciones": {
+   "a": "Las mujeres embarazadas.",
+   "b": "La población total.",
+   "c": "Los nacidos vivos.",
+   "d": "Las mujeres de 15 a 49 años."
+  },
+  "correcta": "d",
+  "cita": "Natalidad y fecundidad",
+  "explicacion": "La tasa de natalidad usa la población total.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE06-B015",
+  "enunciado": "En una ciudad de 50.000 habitantes nacen 350 niños en un año. La tasa bruta de natalidad es:",
+  "opciones": {
+   "a": "0,7 por mil.",
+   "b": "14 por mil.",
+   "c": "7 por mil.",
+   "d": "3,5 por mil."
+  },
+  "correcta": "c",
+  "cita": "Natalidad y fecundidad",
+  "explicacion": "350 entre 50.000, por 1.000.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B016",
+  "enunciado": "El índice sintético de fecundidad expresa:",
+  "opciones": {
+   "a": "La edad media de las madres.",
+   "b": "El número medio de hijas por mujer.",
+   "c": "Los nacimientos por cada mil habitantes.",
+   "d": "El número medio de hijos por mujer."
+  },
+  "correcta": "d",
+  "cita": "Natalidad y fecundidad",
+  "explicacion": "El número medio de hijas es la tasa bruta de reproducción.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B017",
+  "enunciado": "La tasa bruta de reproducción se refiere a:",
+  "opciones": {
+   "a": "El número de abortos por embarazo.",
+   "b": "El número medio de hijos por pareja.",
+   "c": "Los partos por cada mil habitantes.",
+   "d": "El número medio de hijas por mujer."
+  },
+  "correcta": "d",
+  "cita": "Natalidad y fecundidad",
+  "explicacion": "Solo cuenta a las hijas, que podrán tener hijos después.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B018",
+  "enunciado": "La mortalidad posneonatal comprende los fallecimientos:",
+  "opciones": {
+   "a": "Desde la semana 28 hasta el parto.",
+   "b": "Durante los primeros 7 días.",
+   "c": "Desde los 28 días hasta el año de vida.",
+   "d": "Desde el año hasta los 5 años."
+  },
+  "correcta": "c",
+  "cita": "Mortalidad",
+  "explicacion": "La neonatal llega hasta los 28 días.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE06-B019",
+  "enunciado": "La mortalidad perinatal incluye:",
+  "opciones": {
+   "a": "Todas las muertes del primer año.",
+   "b": "Las muertes maternas en el parto.",
+   "c": "Solo las muertes fetales.",
+   "d": "Las muertes fetales tardías y las de la primera semana."
+  },
+  "correcta": "d",
+  "cita": "Mortalidad",
+  "explicacion": "Se refiere a lo que ocurre alrededor del nacimiento.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B020",
+  "enunciado": "Un niño fallece a los 15 días de vida. Su muerte se contabiliza en la mortalidad:",
+  "opciones": {
+   "a": "Perinatal.",
+   "b": "Neonatal tardía.",
+   "c": "Posneonatal.",
+   "d": "Neonatal precoz."
+  },
+  "correcta": "b",
+  "cita": "Mortalidad",
+  "explicacion": "La tardía va de los 7 a los 27 días.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B021",
+  "enunciado": "De 500 personas con una infección mueren 25. El dato 5 % es:",
+  "opciones": {
+   "a": "La letalidad.",
+   "b": "La prevalencia.",
+   "c": "La mortalidad proporcional.",
+   "d": "La tasa bruta de mortalidad."
+  },
+  "correcta": "a",
+  "cita": "Mortalidad",
+  "explicacion": "Relaciona los fallecidos con los enfermos, no con la población.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B022",
+  "enunciado": "En una provincia, 300 de cada 1.000 muertes se deben a tumores. Este dato es:",
+  "opciones": {
+   "a": "Mortalidad proporcional.",
+   "b": "Letalidad por tumores.",
+   "c": "Tasa específica de mortalidad.",
+   "d": "Incidencia de tumores."
+  },
+  "correcta": "a",
+  "cita": "Mortalidad",
+  "explicacion": "Es la parte del total de muertes que se debe a una causa.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B023",
+  "enunciado": "Un índice de Swaroop-Uemura elevado indica:",
+  "opciones": {
+   "a": "Población muy joven.",
+   "b": "Buen nivel sanitario.",
+   "c": "Alta letalidad por infecciones.",
+   "d": "Alta mortalidad infantil."
+  },
+  "correcta": "b",
+  "cita": "Mortalidad",
+  "explicacion": "La mayoría de las muertes se producen a partir de los 50 años.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B024",
+  "enunciado": "Para el cálculo de la mortalidad infantil se utiliza como denominador:",
+  "opciones": {
+   "a": "Los menores de un año censados.",
+   "b": "Las mujeres en edad fértil.",
+   "c": "Los nacidos vivos del año.",
+   "d": "La población total."
+  },
+  "correcta": "c",
+  "cita": "Mortalidad",
+  "explicacion": "El numerador son los fallecidos menores de un año.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B025",
+  "enunciado": "Castilla y León tiene una tasa bruta de mortalidad superior a la de otras comunidades más jóvenes. La causa principal es:",
+  "opciones": {
+   "a": "Un mayor número de accidentes.",
+   "b": "Su estructura de edad más envejecida.",
+   "c": "Un error en el Registro Civil.",
+   "d": "Una asistencia sanitaria peor."
+  },
+  "correcta": "b",
+  "cita": "Mortalidad",
+  "explicacion": "Para comparar hay que usar tasas ajustadas por edad.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE06-B026",
+  "enunciado": "La muerte materna tardía aparte, la mortalidad materna abarca hasta:",
+  "opciones": {
+   "a": "42 días después del parto.",
+   "b": "7 días después del parto.",
+   "c": "90 días después del parto.",
+   "d": "28 días después del parto."
+  },
+  "correcta": "a",
+  "cita": "Mortalidad",
+  "explicacion": "Coincide con la duración del puerperio.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B027",
+  "enunciado": "Un municipio tiene 80 nacimientos, 120 defunciones, 90 inmigrantes y 20 emigrantes. Su crecimiento real es:",
+  "opciones": {
+   "a": "+30.",
+   "b": "−10.",
+   "c": "−40.",
+   "d": "+70."
+  },
+  "correcta": "a",
+  "cita": "Migraciones, crecimiento y transición demográfica",
+  "explicacion": "El saldo vegetativo es −40 y el migratorio, +70.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE06-B028",
+  "enunciado": "El saldo migratorio es la diferencia entre:",
+  "opciones": {
+   "a": "Nacimientos y defunciones.",
+   "b": "Población urbana y rural.",
+   "c": "Población actual y población inicial.",
+   "d": "Inmigración y emigración."
+  },
+  "correcta": "d",
+  "cita": "Migraciones, crecimiento y transición demográfica",
+  "explicacion": "Nacimientos menos defunciones es el crecimiento vegetativo.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B029",
+  "enunciado": "En la transición demográfica, el primer cambio que se produce es:",
+  "opciones": {
+   "a": "El aumento de la emigración.",
+   "b": "El descenso de la natalidad.",
+   "c": "El descenso de la mortalidad.",
+   "d": "El aumento de la mortalidad."
+  },
+  "correcta": "c",
+  "cita": "Migraciones, crecimiento y transición demográfica",
+  "explicacion": "La natalidad baja más tarde y mientras tanto la población crece.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B030",
+  "enunciado": "Según el INE, el número medio de hijos por mujer en España en 2025 fue:",
+  "opciones": {
+   "a": "1,56.",
+   "b": "1,11.",
+   "c": "2,10.",
+   "d": "0,85."
+  },
+  "correcta": "b",
+  "cita": "INE, Movimiento Natural de la Población 2025",
+  "explicacion": "Está muy por debajo del reemplazo, que es de 2,1.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B031",
+  "enunciado": "La edad media a la maternidad en España en 2025 se situó en torno a:",
+  "opciones": {
+   "a": "27,4 años.",
+   "b": "29,1 años.",
+   "c": "36,5 años.",
+   "d": "32,7 años."
+  },
+  "correcta": "d",
+  "cita": "INE, Movimiento Natural de la Población 2025",
+  "explicacion": "La maternidad tardía es una de las tendencias actuales.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE06-B032",
+  "enunciado": "Según el INE, en España en 2025 la esperanza de vida al nacer fue:",
+  "opciones": {
+   "a": "Mayor en los hombres, con 86,53 años.",
+   "b": "Igual en ambos sexos, con 84,05 años.",
+   "c": "Mayor en las mujeres, con 86,53 años.",
+   "d": "Menor de 80 años en ambos sexos."
+  },
+  "correcta": "c",
+  "cita": "INE, Movimiento Natural de la Población 2025",
+  "explicacion": "En los hombres fue de 81,47 años y en el conjunto, de 84,05.",
+  "temas": {
+   "sacyl-enf": 106
+  },
+  "probable": false
+ }
+]

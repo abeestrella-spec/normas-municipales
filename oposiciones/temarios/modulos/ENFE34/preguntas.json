@@ -1,0 +1,614 @@
+[
+ {
+  "id": "ENFE34-N001",
+  "enunciado": "Un paciente abre los ojos a la voz, está confuso y obedece órdenes. Su Glasgow es:",
+  "opciones": {
+   "a": "12.",
+   "b": "11.",
+   "c": "14.",
+   "d": "13."
+  },
+  "correcta": "d",
+  "cita": "Escala de coma de Glasgow",
+  "explicacion": "Ocular 3, verbal 4 y motora 6.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE34-N002",
+  "enunciado": "Una hora después de iniciar la alteplasa, el paciente presenta cefalea intensa y vómitos. Lo primero es:",
+  "opciones": {
+   "a": "Aumentar el ritmo.",
+   "b": "Sentarlo para comer.",
+   "c": "Darle paracetamol y seguir.",
+   "d": "Detener la perfusión y avisar."
+  },
+  "correcta": "d",
+  "cita": "Cuidados tras la fibrinólisis",
+  "explicacion": "Hay que sospechar una hemorragia intracraneal y hacer un TAC urgente.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE34-N003",
+  "enunciado": "Un paciente con tetraplejia tiene cefalea pulsátil, cara roja y 220/120. Tras sentarlo, la enfermera debe:",
+  "opciones": {
+   "a": "Comprobar si la sonda está acodada o la vejiga llena.",
+   "b": "Esperar a que ceda.",
+   "c": "Darle líquidos rápidos.",
+   "d": "Tumbarlo con las piernas elevadas."
+  },
+  "correcta": "a",
+  "cita": "Disreflexia autonómica",
+  "explicacion": "El estímulo por debajo de la lesión más frecuente es la distensión de la vejiga.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE34-N004",
+  "enunciado": "¿Qué actuación es correcta durante una crisis tónico-clónica?",
+  "opciones": {
+   "a": "Sujetar los brazos.",
+   "b": "Proteger la cabeza y medir la duración.",
+   "c": "Dar agua.",
+   "d": "Abrir la boca con un depresor."
+  },
+  "correcta": "b",
+  "cita": "Epilepsia",
+  "explicacion": "Sujetar o introducir objetos provoca lesiones.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-N005",
+  "enunciado": "Tras un golpe en la sien, un joven pierde la conciencia, se recupera y a las dos horas entra en coma. Se sospecha:",
+  "opciones": {
+   "a": "Hematoma epidural.",
+   "b": "Conmoción simple.",
+   "c": "Hematoma subdural crónico.",
+   "d": "Migraña."
+  },
+  "correcta": "a",
+  "cita": "Traumatismo craneoencefálico",
+  "explicacion": "El intervalo lúcido y la evolución rápida son propios de la rotura arterial.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-N006",
+  "enunciado": "Un paciente recuperado de un ictus derecho solo come la mitad derecha del plato. Presenta:",
+  "opciones": {
+   "a": "Afasia motora.",
+   "b": "Disfagia.",
+   "c": "Negligencia del lado izquierdo.",
+   "d": "Apraxia bucal."
+  },
+  "correcta": "c",
+  "cita": "Ictus del hemisferio derecho",
+  "explicacion": "No atiende al espacio izquierdo. Conviene estimularlo desde ese lado y enseñarle a girar la cabeza.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-N007",
+  "enunciado": "Presión arterial media de 90 mmHg y presión intracraneal de 25. La perfusión cerebral es de:",
+  "opciones": {
+   "a": "25 mmHg.",
+   "b": "115 mmHg.",
+   "c": "90 mmHg.",
+   "d": "65 mmHg."
+  },
+  "correcta": "d",
+  "cita": "Presión de perfusión cerebral",
+  "explicacion": "90 − 25 = 65. Está en el rango, pero la presión intracraneal es alta.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-N008",
+  "enunciado": "Hombre de 58 años con debilidad progresiva de manos, fasciculaciones en la lengua y sensibilidad normal. Sugiere:",
+  "opciones": {
+   "a": "Esclerosis lateral amiotrófica.",
+   "b": "Neuropatía diabética.",
+   "c": "Guillain-Barré.",
+   "d": "Esclerosis múltiple."
+  },
+  "correcta": "a",
+  "cita": "ELA",
+  "explicacion": "Afecta a las motoneuronas y respeta la sensibilidad.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-N009",
+  "enunciado": "¿Qué mide mejor la discapacidad tres meses después de un ictus?",
+  "opciones": {
+   "a": "Escala de Rankin modificada.",
+   "b": "Escala RACE.",
+   "c": "Escala de Cincinnati.",
+   "d": "Escala de Ramsay."
+  },
+  "correcta": "a",
+  "cita": "Escalas en el ictus",
+  "explicacion": "RACE y Cincinnati son prehospitalarias, y Ramsay mide la sedación.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-N010",
+  "enunciado": "Ante una fractura vertebral cervical inestable, el paciente se moviliza:",
+  "opciones": {
+   "a": "En bloque y con varias personas.",
+   "b": "Sentándolo primero.",
+   "c": "Con flexión del cuello.",
+   "d": "Tirando de los brazos."
+  },
+  "correcta": "a",
+  "cita": "Lesión medular",
+  "explicacion": "Se mantiene alineado el eje cabeza, cuello y tronco.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B001",
+  "enunciado": "Un paciente no abre los ojos, emite sonidos y responde con extensión anormal. Su Glasgow es:",
+  "opciones": {
+   "a": "3.",
+   "b": "5.",
+   "c": "7.",
+   "d": "9."
+  },
+  "correcta": "b",
+  "cita": "Valoración neurológica",
+  "explicacion": "Ocular 1, verbal 2 y motora 2.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE34-B002",
+  "enunciado": "La flexión anormal de los miembros superiores ante el dolor se denomina:",
+  "opciones": {
+   "a": "Descerebración.",
+   "b": "Localización.",
+   "c": "Retirada.",
+   "d": "Decorticación."
+  },
+  "correcta": "d",
+  "cita": "Valoración neurológica",
+  "explicacion": "Puntúa 3 en la respuesta motora.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B003",
+  "enunciado": "El nervio craneal que inerva la mímica facial es el:",
+  "opciones": {
+   "a": "V.",
+   "b": "XII.",
+   "c": "X.",
+   "d": "VII."
+  },
+  "correcta": "d",
+  "cita": "Valoración neurológica",
+  "explicacion": "El V es el trigémino y el X, el vago.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B004",
+  "enunciado": "Un traumatismo craneoencefálico con Glasgow de 7 se clasifica como:",
+  "opciones": {
+   "a": "Mínimo.",
+   "b": "Grave.",
+   "c": "Moderado.",
+   "d": "Leve."
+  },
+  "correcta": "b",
+  "cita": "Valoración neurológica",
+  "explicacion": "Con 8 puntos o menos suele ser necesaria la intubación.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B005",
+  "enunciado": "Un paciente diestro presenta afasia y debilidad derecha. El hemisferio afectado con mayor probabilidad es:",
+  "opciones": {
+   "a": "El derecho.",
+   "b": "El tronco del encéfalo.",
+   "c": "El izquierdo.",
+   "d": "El cerebelo."
+  },
+  "correcta": "c",
+  "cita": "Ictus",
+  "explicacion": "La lesión derecha causa negligencia izquierda.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE34-B006",
+  "enunciado": "La dosis de alteplasa en el ictus isquémico es de:",
+  "opciones": {
+   "a": "1,9 mg/kg.",
+   "b": "0,09 mg/kg.",
+   "c": "9 mg/kg.",
+   "d": "0,9 mg/kg."
+  },
+  "correcta": "d",
+  "cita": "Ictus",
+  "explicacion": "El máximo es de 90 mg y el 10 % se da en bolo.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B007",
+  "enunciado": "Ante un paciente con déficit neurológico brusco hay que medir de inmediato:",
+  "opciones": {
+   "a": "La glucemia.",
+   "b": "El colesterol.",
+   "c": "La temperatura rectal.",
+   "d": "La diuresis."
+  },
+  "correcta": "a",
+  "cita": "Ictus",
+  "explicacion": "La hipoglucemia puede imitar un ictus.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B008",
+  "enunciado": "En la atención inicial al ictus, el suero que se utiliza es:",
+  "opciones": {
+   "a": "Hipotónico.",
+   "b": "Fisiológico.",
+   "c": "Glucosado al 10 %.",
+   "d": "Glucosado al 5 %."
+  },
+  "correcta": "b",
+  "cita": "Ictus",
+  "explicacion": "El glucosado puede empeorar el daño cerebral.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B009",
+  "enunciado": "Antes de dar de beber por primera vez a un paciente con ictus hay que hacer:",
+  "opciones": {
+   "a": "Un test de Pfeiffer.",
+   "b": "Una prueba de disfagia.",
+   "c": "Una radiografía de abdomen.",
+   "d": "Un electrocardiograma."
+  },
+  "correcta": "b",
+  "cita": "Ictus",
+  "explicacion": "Reduce el riesgo de aspiración.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B010",
+  "enunciado": "Una cefalea brusca, «la peor de mi vida», con rigidez de nuca sugiere:",
+  "opciones": {
+   "a": "Migraña con aura.",
+   "b": "Ictus lacunar.",
+   "c": "Hemorragia subaracnoidea.",
+   "d": "Cefalea tensional."
+  },
+  "correcta": "c",
+  "cita": "Ictus",
+  "explicacion": "El nimodipino previene el vasoespasmo.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B011",
+  "enunciado": "La trombectomía mecánica está indicada en el ictus isquémico por:",
+  "opciones": {
+   "a": "Infarto lacunar.",
+   "b": "Hemorragia intracerebral.",
+   "c": "Oclusión de un gran vaso.",
+   "d": "Ataque isquémico transitorio resuelto."
+  },
+  "correcta": "c",
+  "cita": "Ictus",
+  "explicacion": "En casos seleccionados, hasta las 24 horas.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B012",
+  "enunciado": "Un niño se queda con la mirada fija unos segundos y después sigue jugando. Es una crisis:",
+  "opciones": {
+   "a": "Mioclónica.",
+   "b": "Tónico-clónica.",
+   "c": "Atónica.",
+   "d": "De ausencia."
+  },
+  "correcta": "d",
+  "cita": "Epilepsia",
+  "explicacion": "Pueden repetirse muchas veces al día.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE34-B013",
+  "enunciado": "La fenitoína intravenosa se diluye en:",
+  "opciones": {
+   "a": "Agua destilada.",
+   "b": "Ringer con glucosa.",
+   "c": "Suero glucosado.",
+   "d": "Suero salino."
+  },
+  "correcta": "d",
+  "cita": "Epilepsia",
+  "explicacion": "Precipita en suero glucosado.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B014",
+  "enunciado": "A una paciente con epilepsia se le aconseja:",
+  "opciones": {
+   "a": "Saltarse la medicación si duerme bien.",
+   "b": "Beber alcohol con las comidas.",
+   "c": "Reducir las horas de sueño.",
+   "d": "Ducharse en lugar de bañarse."
+  },
+  "correcta": "d",
+  "cita": "Epilepsia",
+  "explicacion": "Evita el riesgo de ahogamiento.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B015",
+  "enunciado": "¿Qué antiepiléptico se debe evitar en mujeres en edad fértil?",
+  "opciones": {
+   "a": "Lamotrigina.",
+   "b": "Midazolam.",
+   "c": "Valproato.",
+   "d": "Levetiracetam."
+  },
+  "correcta": "c",
+  "cita": "Epilepsia",
+  "explicacion": "Es teratógeno.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B016",
+  "enunciado": "Una mujer de 30 años con pérdida de visión dolorosa en un ojo y hormigueo previo en las piernas. La sospecha es:",
+  "opciones": {
+   "a": "ELA.",
+   "b": "Miastenia.",
+   "c": "Esclerosis múltiple.",
+   "d": "Parkinson."
+  },
+  "correcta": "c",
+  "cita": "Esclerosis múltiple y ELA",
+  "explicacion": "La neuritis óptica es una presentación habitual.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE34-B017",
+  "enunciado": "¿Qué función suele conservarse en la ELA?",
+  "opciones": {
+   "a": "La sensibilidad.",
+   "b": "La respiración.",
+   "c": "La fuerza.",
+   "d": "La deglución."
+  },
+  "correcta": "a",
+  "cita": "Esclerosis múltiple y ELA",
+  "explicacion": "También los movimientos oculares y los esfínteres.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B018",
+  "enunciado": "La parálisis ascendente del síndrome de Guillain-Barré obliga a vigilar sobre todo:",
+  "opciones": {
+   "a": "La audición.",
+   "b": "La respiración.",
+   "c": "La visión.",
+   "d": "La glucemia."
+  },
+  "correcta": "b",
+  "cita": "Esclerosis múltiple y ELA",
+  "explicacion": "Puede afectar al diafragma.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B019",
+  "enunciado": "Para mejorar el efecto de la levodopa se recomienda tomarla:",
+  "opciones": {
+   "a": "Lejos de las comidas ricas en proteínas.",
+   "b": "Solo cuando hay temblor.",
+   "c": "Con un vaso de leche.",
+   "d": "Con el plato de carne."
+  },
+  "correcta": "a",
+  "cita": "Esclerosis múltiple y ELA",
+  "explicacion": "Hay que respetar el horario.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B020",
+  "enunciado": "La debilidad que empeora con el uso repetido del músculo es propia de:",
+  "opciones": {
+   "a": "El ictus.",
+   "b": "La miastenia grave.",
+   "c": "La esclerosis múltiple.",
+   "d": "La ELA."
+  },
+  "correcta": "b",
+  "cita": "Esclerosis múltiple y ELA",
+  "explicacion": "Mejora con el reposo.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B021",
+  "enunciado": "Para disminuir la presión intracraneal, el cabecero se coloca a:",
+  "opciones": {
+   "a": "−15° en Trendelenburg.",
+   "b": "90° con el cuello flexionado.",
+   "c": "30° con la cabeza alineada.",
+   "d": "0° con la cabeza girada."
+  },
+  "correcta": "c",
+  "cita": "Coma y traumatismo craneoencefálico",
+  "explicacion": "Favorece el retorno venoso cerebral.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE34-B022",
+  "enunciado": "Un hombre de 82 años anticoagulado está cada vez más somnoliento tres semanas después de un golpe leve. La sospecha es:",
+  "opciones": {
+   "a": "Hematoma subdural.",
+   "b": "Conmoción.",
+   "c": "Hematoma epidural.",
+   "d": "Meningitis."
+  },
+  "correcta": "a",
+  "cita": "Coma y traumatismo craneoencefálico",
+  "explicacion": "Se debe a la rotura de las venas puente.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B023",
+  "enunciado": "El valor normal de la presión intracraneal en el adulto es de:",
+  "opciones": {
+   "a": "5-15 mmHg.",
+   "b": "25-30 mmHg.",
+   "c": "60-70 mmHg.",
+   "d": "40-50 mmHg."
+  },
+  "correcta": "a",
+  "cita": "Coma y traumatismo craneoencefálico",
+  "explicacion": "Se trata por encima de 22 mmHg.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B024",
+  "enunciado": "Un paciente con hemisección medular derecha presentará:",
+  "opciones": {
+   "a": "Parálisis derecha y pérdida del dolor en el lado izquierdo.",
+   "b": "Parálisis de los cuatro miembros.",
+   "c": "Debilidad solo en los brazos.",
+   "d": "Parálisis izquierda y pérdida del dolor en el derecho."
+  },
+  "correcta": "a",
+  "cita": "Lesión medular",
+  "explicacion": "Es el síndrome de Brown-Séquard.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE34-B025",
+  "enunciado": "Una anestesia en silla de montar con retención urinaria es propia de:",
+  "opciones": {
+   "a": "El shock medular.",
+   "b": "El síndrome de Guillain-Barré.",
+   "c": "El síndrome de la cola de caballo.",
+   "d": "El síndrome medular central."
+  },
+  "correcta": "c",
+  "cita": "Lesión medular",
+  "explicacion": "Es una urgencia quirúrgica.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE34-B026",
+  "enunciado": "La primera medida ante una disreflexia autonómica es:",
+  "opciones": {
+   "a": "Dar analgesia y esperar.",
+   "b": "Sentar al paciente y buscar la causa.",
+   "c": "Tumbarlo con las piernas elevadas.",
+   "d": "Administrar líquidos rápidos."
+  },
+  "correcta": "b",
+  "cita": "Lesión medular",
+  "explicacion": "La causa más frecuente es la vejiga llena.",
+  "temas": {
+   "sacyl-enf": 134
+  },
+  "probable": false
+ }
+]

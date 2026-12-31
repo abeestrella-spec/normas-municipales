@@ -1,0 +1,79 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Epidemiología: cohortes, sesgos y declaración obligatoria",
+   "temas": {
+    "sacyl-enf": [
+     105
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Este es uno de los temas con más peso. Empecemos por los diseños."
+    },
+    {
+     "p": "B",
+     "t": "En casos y controles miro la incidencia."
+    },
+    {
+     "p": "A",
+     "t": "No puede. Usted elige cuántos enfermos entran, así que la incidencia no sale. Para eso están las cohortes."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo lo recuerdo?"
+    },
+    {
+     "p": "A",
+     "t": "Casos y controles, desde la enfermedad hacia atrás. Cohortes, desde la exposición hacia delante."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la odds ratio?"
+    },
+    {
+     "p": "A",
+     "t": "De casos y controles. El riesgo relativo, de cohortes. Si vale más de uno, riesgo. Si vale menos, protege."
+    },
+    {
+     "p": "B",
+     "t": "Una prueba con especificidad del noventa y siete por ciento, ¿cuántos falsos positivos da?"
+    },
+    {
+     "p": "A",
+     "t": "El tres por ciento de los sanos. Y la sensibilidad le habla de los enfermos."
+    },
+    {
+     "p": "B",
+     "t": "Veo un sarampión en el centro de salud. ¿Espero al lunes?"
+    },
+    {
+     "p": "A",
+     "t": "No. Es urgente, antes de veinticuatro horas. En fin de semana, a través del 112."
+    },
+    {
+     "p": "B",
+     "t": "¿Y una tuberculosis?"
+    },
+    {
+     "p": "A",
+     "t": "Sistema especial. No es urgente en la lista de Castilla y León."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas para llevarme."
+    },
+    {
+     "p": "A",
+     "t": "Casos y controles no da incidencia. Hawthorne es de información. Y brotes y sarampión, urgentes."
+    }
+   ]
+  }
+ ]
+}

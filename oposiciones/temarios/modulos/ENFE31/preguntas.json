@@ -1,0 +1,682 @@
+[
+ {
+  "id": "ENFE31-N001",
+  "enunciado": "Hay que administrar 400 mg de un fármaco. La ampolla contiene 500 mg en 10 ml. Se cargan:",
+  "opciones": {
+   "a": "5 ml.",
+   "b": "12,5 ml.",
+   "c": "4 ml.",
+   "d": "8 ml."
+  },
+  "correcta": "d",
+  "cita": "Cálculo de dosis",
+  "explicacion": "400 × 10 / 500 = 8.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE31-N002",
+  "enunciado": "Se pautan 1.000 ml de suero en 8 horas con un sistema normal. El ritmo es de:",
+  "opciones": {
+   "a": "21 gotas por minuto.",
+   "b": "14 gotas por minuto.",
+   "c": "125 gotas por minuto.",
+   "d": "42 gotas por minuto."
+  },
+  "correcta": "d",
+  "cita": "Cálculo de goteo",
+  "explicacion": "Son 125 ml/h, y entre 3 da 41,7. Las 125 serían microgotas.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE31-N003",
+  "enunciado": "Paciente con catéter central que, al desconectarse el sistema, presenta disnea brusca y dolor torácico. Tras clampar, se coloca en:",
+  "opciones": {
+   "a": "Decúbito prono.",
+   "b": "Sedestación.",
+   "c": "Decúbito lateral izquierdo con la cabeza baja.",
+   "d": "Decúbito lateral derecho con la cabeza alta."
+  },
+  "correcta": "c",
+  "cita": "Embolia gaseosa",
+  "explicacion": "Así el aire queda atrapado en el ápex del ventrículo derecho y no pasa a la arteria pulmonar.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE31-N004",
+  "enunciado": "¿Qué volumen se carga para administrar 25 mg de una solución al 2 %?",
+  "opciones": {
+   "a": "12,5 ml.",
+   "b": "2,5 ml.",
+   "c": "0,5 ml.",
+   "d": "1,25 ml."
+  },
+  "correcta": "d",
+  "cita": "Cálculo de porcentajes",
+  "explicacion": "Al 2 % hay 20 mg por ml. 25 / 20 = 1,25.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-N005",
+  "enunciado": "Para lavar un catéter central, la jeringa debe ser de 10 ml o más porque:",
+  "opciones": {
+   "a": "Impide la flebitis.",
+   "b": "Así entra más aire.",
+   "c": "Genera menos presión y evita romper el catéter.",
+   "d": "Es más barata."
+  },
+  "correcta": "c",
+  "cita": "Cuidados del catéter",
+  "explicacion": "Las jeringas pequeñas generan una presión mayor.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-N006",
+  "enunciado": "¿En qué paciente NO se debe poner una inyección intramuscular?",
+  "opciones": {
+   "a": "Paciente con hipertensión controlada.",
+   "b": "Paciente con fiebre.",
+   "c": "Paciente anticoagulado con INR de 4.",
+   "d": "Paciente en ayunas."
+  },
+  "correcta": "c",
+  "cita": "Vía intramuscular",
+  "explicacion": "Puede producirse un hematoma grave.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-N007",
+  "enunciado": "Un paciente con sonda nasogástrica tiene pautado un comprimido de liberación prolongada. La enfermera debe:",
+  "opciones": {
+   "a": "Consultar para cambiarlo por otra forma farmacéutica.",
+   "b": "Partirlo por la mitad.",
+   "c": "Disolverlo en zumo.",
+   "d": "Triturarlo y pasarlo con agua."
+  },
+  "correcta": "a",
+  "cita": "Vía oral y por sonda",
+  "explicacion": "Al triturarlo se libera toda la dosis de golpe.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-N008",
+  "enunciado": "El calibre más apropiado para reanimar un shock hemorrágico es:",
+  "opciones": {
+   "a": "14-16 G.",
+   "b": "20 G.",
+   "c": "24 G.",
+   "d": "22 G."
+  },
+  "correcta": "a",
+  "cita": "Vía venosa periférica",
+  "explicacion": "A menor número, mayor grosor y más flujo.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-N009",
+  "enunciado": "¿Cuántos gramos de glucosa hay en 500 ml de suero glucosado al 10 %?",
+  "opciones": {
+   "a": "10.",
+   "b": "100.",
+   "c": "5.",
+   "d": "50."
+  },
+  "correcta": "d",
+  "cita": "Cálculo de porcentajes",
+  "explicacion": "Al 10 % hay 10 g en 100 ml.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-N010",
+  "enunciado": "Tras poner un corticoide inhalado, se aconseja enjuagarse la boca para evitar:",
+  "opciones": {
+   "a": "La candidiasis oral.",
+   "b": "La xerostomía.",
+   "c": "La caries.",
+   "d": "El broncoespasmo."
+  },
+  "correcta": "a",
+  "cita": "Vía inhalada",
+  "explicacion": "El fármaco depositado favorece el crecimiento de hongos y la ronquera.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B001",
+  "enunciado": "Una compañera le pide que administre una jeringa sin etiquetar que ella ha preparado. La actuación correcta es:",
+  "opciones": {
+   "a": "Administrar solo la mitad.",
+   "b": "No administrarla.",
+   "c": "Administrarla y registrarlo a su nombre.",
+   "d": "Preguntar al paciente qué es."
+  },
+  "correcta": "b",
+  "cita": "Precauciones previas",
+  "explicacion": "Solo se administra lo que uno mismo prepara o está identificado.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE31-B002",
+  "enunciado": "Un paciente se niega a tomar un fármaco. Lo primero que debe hacer la enfermera es:",
+  "opciones": {
+   "a": "Preguntarle el motivo.",
+   "b": "Mezclarlo con la comida.",
+   "c": "Registrar que lo ha tomado.",
+   "d": "Pedir el alta voluntaria."
+  },
+  "correcta": "a",
+  "cita": "Precauciones previas",
+  "explicacion": "Después se informa, se avisa y se registra.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B003",
+  "enunciado": "Entre los medicamentos de alto riesgo, que requieren doble comprobación, se encuentra:",
+  "opciones": {
+   "a": "La insulina.",
+   "b": "El paracetamol.",
+   "c": "La lactulosa.",
+   "d": "El omeprazol."
+  },
+  "correcta": "a",
+  "cita": "Precauciones previas",
+  "explicacion": "También la heparina, los opioides, el potasio y los citostáticos.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B004",
+  "enunciado": "La administración de cloruro potásico concentrado en bolo intravenoso puede causar:",
+  "opciones": {
+   "a": "Parada cardiaca.",
+   "b": "Insuficiencia hepática.",
+   "c": "Hipertensión.",
+   "d": "Hipoglucemia."
+  },
+  "correcta": "a",
+  "cita": "Precauciones previas",
+  "explicacion": "Siempre se diluye y se administra despacio.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B005",
+  "enunciado": "¿Qué forma farmacéutica se puede triturar?",
+  "opciones": {
+   "a": "Un comprimido sublingual.",
+   "b": "Un comprimido normal ranurado.",
+   "c": "Una cápsula de liberación prolongada.",
+   "d": "Un comprimido entérico."
+  },
+  "correcta": "b",
+  "cita": "Las vías",
+  "explicacion": "Las otras formas pierden su efecto o cambian la absorción.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE31-B006",
+  "enunciado": "Al utilizar un inhalador de polvo seco, el paciente debe inspirar:",
+  "opciones": {
+   "a": "Lento y profundo.",
+   "b": "Por la nariz.",
+   "c": "De forma superficial.",
+   "d": "Fuerte y rápido."
+  },
+  "correcta": "d",
+  "cita": "Las vías",
+  "explicacion": "En el cartucho presurizado se inspira lento y profundo.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B007",
+  "enunciado": "Si un paciente tiene pautados un broncodilatador y un corticoide inhalados, se administra:",
+  "opciones": {
+   "a": "Primero el corticoide.",
+   "b": "Primero el broncodilatador.",
+   "c": "Uno cada dos días.",
+   "d": "Los dos en la misma cámara."
+  },
+  "correcta": "b",
+  "cita": "Las vías",
+  "explicacion": "Abre la vía aérea antes del corticoide.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B008",
+  "enunciado": "Antes de colocar un nuevo parche transdérmico hay que:",
+  "opciones": {
+   "a": "Colocarlo sobre el anterior.",
+   "b": "Aplicar calor en la zona.",
+   "c": "Retirar el anterior y cambiar de zona.",
+   "d": "Afeitar y frotar con alcohol la piel."
+  },
+  "correcta": "c",
+  "cita": "Las vías",
+  "explicacion": "La piel debe estar sana, limpia y seca.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B009",
+  "enunciado": "La posición adecuada para administrar un supositorio es:",
+  "opciones": {
+   "a": "Decúbito lateral izquierdo.",
+   "b": "Fowler.",
+   "c": "Trendelenburg.",
+   "d": "Decúbito prono."
+  },
+  "correcta": "a",
+  "cita": "Las vías",
+  "explicacion": "Sigue la anatomía del recto y el sigma.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B010",
+  "enunciado": "El ángulo de inserción de la aguja en la vía intradérmica es de:",
+  "opciones": {
+   "a": "45°.",
+   "b": "30°.",
+   "c": "90°.",
+   "d": "10-15°."
+  },
+  "correcta": "d",
+  "cita": "Intradérmica, subcutánea e intramuscular",
+  "explicacion": "Con el bisel hacia arriba.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE31-B011",
+  "enunciado": "El punto de inyección intramuscular más seguro en el adulto es:",
+  "opciones": {
+   "a": "El recto anterior.",
+   "b": "El dorsoglúteo.",
+   "c": "El ventroglúteo.",
+   "d": "El deltoides."
+  },
+  "correcta": "c",
+  "cita": "Intradérmica, subcutánea e intramuscular",
+  "explicacion": "No tiene grandes vasos ni nervios cerca.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B012",
+  "enunciado": "En la inyección dorsoglútea, el nervio que puede lesionarse es:",
+  "opciones": {
+   "a": "El femoral.",
+   "b": "El ciático.",
+   "c": "El circunflejo.",
+   "d": "El mediano."
+  },
+  "correcta": "b",
+  "cita": "Intradérmica, subcutánea e intramuscular",
+  "explicacion": "Por eso se elige el cuadrante superior externo.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B013",
+  "enunciado": "La técnica en Z se utiliza para:",
+  "opciones": {
+   "a": "Inyectar mayor volumen.",
+   "b": "Acelerar la absorción.",
+   "c": "Evitar que el fármaco salga al tejido subcutáneo.",
+   "d": "Localizar una vena."
+  },
+  "correcta": "c",
+  "cita": "Intradérmica, subcutánea e intramuscular",
+  "explicacion": "Es útil con fármacos irritantes, como el hierro.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B014",
+  "enunciado": "Antes de inyectar una jeringa precargada de enoxaparina se debe:",
+  "opciones": {
+   "a": "Eliminar la burbuja.",
+   "b": "Aspirar para comprobar.",
+   "c": "Mantener la burbuja de aire.",
+   "d": "Frotar la zona."
+  },
+  "correcta": "c",
+  "cita": "Intradérmica, subcutánea e intramuscular",
+  "explicacion": "Tampoco se frota después de inyectar.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B015",
+  "enunciado": "El volumen máximo recomendado en el deltoides de un adulto es de:",
+  "opciones": {
+   "a": "5 ml.",
+   "b": "4 ml.",
+   "c": "1-2 ml.",
+   "d": "0,1 ml."
+  },
+  "correcta": "c",
+  "cita": "Intradérmica, subcutánea e intramuscular",
+  "explicacion": "En el ventroglúteo se admiten hasta 5 ml.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B016",
+  "enunciado": "Un reservorio subcutáneo se punciona con aguja:",
+  "opciones": {
+   "a": "De Huber.",
+   "b": "De Tuohy.",
+   "c": "De Vim-Silverman.",
+   "d": "De Veress."
+  },
+  "correcta": "a",
+  "cita": "Vía intravenosa",
+  "explicacion": "No daña la membrana del reservorio.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE31-B017",
+  "enunciado": "La punta de un PICC debe quedar situada en:",
+  "opciones": {
+   "a": "La vena basílica.",
+   "b": "La vena axilar.",
+   "c": "El ventrículo derecho.",
+   "d": "La vena cava superior."
+  },
+  "correcta": "d",
+  "cita": "Vía intravenosa",
+  "explicacion": "Se comprueba antes de usarlo.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B018",
+  "enunciado": "El apósito transparente de un catéter venoso central se cambia, si está limpio y seco, cada:",
+  "opciones": {
+   "a": "2 días.",
+   "b": "24 horas.",
+   "c": "30 días.",
+   "d": "7 días."
+  },
+  "correcta": "d",
+  "cita": "Vía intravenosa",
+  "explicacion": "El de gasa se cambia cada 2 días.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B019",
+  "enunciado": "Zona de punción caliente, roja y dolorosa, con un cordón palpable. La complicación es:",
+  "opciones": {
+   "a": "Hematoma.",
+   "b": "Flebitis.",
+   "c": "Infiltración.",
+   "d": "Embolia gaseosa."
+  },
+  "correcta": "b",
+  "cita": "Vía intravenosa",
+  "explicacion": "Hay que retirar el catéter.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B020",
+  "enunciado": "¿Qué suero es hipertónico?",
+  "opciones": {
+   "a": "Ringer lactato.",
+   "b": "Salino al 0,45 %.",
+   "c": "Salino al 0,9 %.",
+   "d": "Glucosado al 10 %."
+  },
+  "correcta": "d",
+  "cita": "Vía intravenosa",
+  "explicacion": "El salino al 0,9 % y el Ringer lactato son isotónicos.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B021",
+  "enunciado": "Un catéter de color verde corresponde a un calibre de:",
+  "opciones": {
+   "a": "14 G.",
+   "b": "22 G.",
+   "c": "18 G.",
+   "d": "20 G."
+  },
+  "correcta": "c",
+  "cita": "Vía intravenosa",
+  "explicacion": "El de 20 G es rosa y el de 22 G, azul.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B022",
+  "enunciado": "Los equipos de infusión de nutrición parenteral con lípidos se cambian cada:",
+  "opciones": {
+   "a": "7 días.",
+   "b": "24 horas.",
+   "c": "4 días.",
+   "d": "72 horas."
+  },
+  "correcta": "b",
+  "cita": "Vía intravenosa",
+  "explicacion": "Los lípidos favorecen el crecimiento de microorganismos.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B023",
+  "enunciado": "Para la inserción de una vía periférica, no se debe elegir el brazo que:",
+  "opciones": {
+   "a": "Tiene una fístula arteriovenosa.",
+   "b": "Está más hidratado.",
+   "c": "Es el no dominante.",
+   "d": "Tiene venas visibles."
+  },
+  "correcta": "a",
+  "cita": "Vía intravenosa",
+  "explicacion": "Tampoco el del lado de una mastectomía con vaciamiento axilar.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B024",
+  "enunciado": "La vía intraósea no debe utilizarse en:",
+  "opciones": {
+   "a": "Un paciente en parada.",
+   "b": "Un adulto.",
+   "c": "Un hueso fracturado.",
+   "d": "Un niño mayor de 6 años."
+  },
+  "correcta": "c",
+  "cita": "Otras vías",
+  "explicacion": "El fármaco se escaparía por la fractura.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE31-B025",
+  "enunciado": "La administración intratecal de vincristina:",
+  "opciones": {
+   "a": "Es mortal.",
+   "b": "Requiere una dosis doble.",
+   "c": "Se reserva para niños.",
+   "d": "Es la vía de elección."
+  },
+  "correcta": "a",
+  "cita": "Otras vías",
+  "explicacion": "Solo se administra por vía intravenosa.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B026",
+  "enunciado": "Se pautan 500 ml de suero en 4 horas con un sistema de goteo normal. El ritmo es de:",
+  "opciones": {
+   "a": "21 gotas por minuto.",
+   "b": "125 gotas por minuto.",
+   "c": "42 gotas por minuto.",
+   "d": "62 gotas por minuto."
+  },
+  "correcta": "c",
+  "cita": "Cálculo de dosis",
+  "explicacion": "125 ml/h entre 3.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE31-B027",
+  "enunciado": "Una ampolla de adrenalina 1:1.000 de 1 ml contiene:",
+  "opciones": {
+   "a": "0,1 mg.",
+   "b": "100 mg.",
+   "c": "10 mg.",
+   "d": "1 mg."
+  },
+  "correcta": "d",
+  "cita": "Cálculo de dosis",
+  "explicacion": "La dilución 1:10.000 contiene 0,1 mg por ml.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B028",
+  "enunciado": "Un paciente de 80 kg recibe dopamina a 5 mcg/kg/min. La dosis por hora es de:",
+  "opciones": {
+   "a": "24 mg.",
+   "b": "2,4 mg.",
+   "c": "40 mg.",
+   "d": "400 mg."
+  },
+  "correcta": "a",
+  "cita": "Cálculo de dosis",
+  "explicacion": "5 × 80 × 60 son 24.000 mcg.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B029",
+  "enunciado": "Se prescriben 5.000 UI de heparina y el vial contiene 1.000 UI por ml. El volumen es de:",
+  "opciones": {
+   "a": "50 ml.",
+   "b": "5 ml.",
+   "c": "2 ml.",
+   "d": "0,5 ml."
+  },
+  "correcta": "b",
+  "cita": "Cálculo de dosis",
+  "explicacion": "5.000 entre 1.000.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE31-B030",
+  "enunciado": "Un suero debe pasar a 30 ml por hora con microgotero. El ritmo es de:",
+  "opciones": {
+   "a": "60 microgotas por minuto.",
+   "b": "10 microgotas por minuto.",
+   "c": "30 microgotas por minuto.",
+   "d": "90 microgotas por minuto."
+  },
+  "correcta": "c",
+  "cita": "Cálculo de dosis",
+  "explicacion": "Las microgotas por minuto coinciden con los ml por hora.",
+  "temas": {
+   "sacyl-enf": 131
+  },
+  "probable": false
+ }
+]

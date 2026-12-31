@@ -1,0 +1,801 @@
+[
+ {
+  "id": "ENFG8-N001",
+  "enunciado": "La Clasificación Internacional de la Atención Primaria (CIAP-2) se estructura en:",
+  "opciones": {
+   "a": "21 capítulos y 5 componentes.",
+   "b": "13 dominios y 48 clases.",
+   "c": "26 capítulos y códigos de extensión.",
+   "d": "17 capítulos y 7 componentes."
+  },
+  "correcta": "d",
+  "cita": "CIAP-2, WONCA",
+  "explicacion": "Los 13 dominios son de la NANDA-I y los 26 capítulos, de la CIE-11.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG8-N002",
+  "enunciado": "La CIE-11 está vigente desde:",
+  "opciones": {
+   "a": "El 1 de enero de 2022.",
+   "b": "El 25 de mayo de 2019.",
+   "c": "El 1 de enero de 2025.",
+   "d": "El 1 de enero de 2016."
+  },
+  "correcta": "a",
+  "cita": "OMS, nota descriptiva de la CIE-11",
+  "explicacion": "Se aprobó en mayo de 2019 y entró en vigor en 2022. En 2016 empezó a usarse en España la CIE-10-ES.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG8-N003",
+  "enunciado": "En la CIAP-2, un código que comienza por la letra K se refiere al aparato:",
+  "opciones": {
+   "a": "Urinario.",
+   "b": "Circulatorio.",
+   "c": "Digestivo.",
+   "d": "Locomotor."
+  },
+  "correcta": "b",
+  "cita": "CIAP-2, capítulos",
+  "explicacion": "El digestivo es D, el locomotor L y el urinario U.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-N004",
+  "enunciado": "La NANDA-I 2024-2026 contiene:",
+  "opciones": {
+   "a": "7 dominios, 34 clases y 612 diagnósticos.",
+   "b": "7 campos, 30 clases y 614 diagnósticos.",
+   "c": "13 dominios, 48 clases y 277 diagnósticos.",
+   "d": "13 dominios, 47 clases y 267 diagnósticos."
+  },
+  "correcta": "c",
+  "cita": "NANDA-I 2024-2026",
+  "explicacion": "La segunda opción es la edición de 2021-2023. Las cifras 612 y 614 son de NOC y NIC.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG8-N005",
+  "enunciado": "En las notas SOAP, el valor de la tensión arterial medida en la consulta se anota en:",
+  "opciones": {
+   "a": "La A.",
+   "b": "La P.",
+   "c": "La S.",
+   "d": "La O."
+  },
+  "correcta": "d",
+  "cita": "Historia clínica orientada por problemas",
+  "explicacion": "Es un dato objetivo. En la S va lo que refiere el paciente.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-N006",
+  "enunciado": "El conjunto mínimo de datos del informe de cuidados de enfermería está regulado en:",
+  "opciones": {
+   "a": "El Real Decreto 954/2015.",
+   "b": "El Real Decreto 1093/2010.",
+   "c": "El Real Decreto 69/2015.",
+   "d": "La Ley 44/2003."
+  },
+  "correcta": "b",
+  "cita": "RD 1093/2010",
+  "explicacion": "El 69/2015 regula el RAE-CMBD y el 954/2015, la indicación enfermera.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-N007",
+  "enunciado": "Los Grupos Relacionados por el Diagnóstico (GRD) agrupan pacientes según:",
+  "opciones": {
+   "a": "El nivel de dependencia para el autocuidado.",
+   "b": "La similitud clínica y el consumo de recursos esperado.",
+   "c": "La unidad de hospitalización.",
+   "d": "La gravedad en el triaje."
+  },
+  "correcta": "b",
+  "cita": "Sistemas de clasificación de pacientes",
+  "explicacion": "Se obtienen a partir del CMBD y sirven para gestión y comparación.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-N008",
+  "enunciado": "Al detectar un error en una hoja de enfermería en papel, lo correcto es:",
+  "opciones": {
+   "a": "Cubrirlo con corrector líquido.",
+   "b": "Tacharlo con una línea, dejarlo legible y firmar la corrección.",
+   "c": "Borrarlo si aún no lo ha visto nadie.",
+   "d": "Arrancar la hoja y copiarla de nuevo."
+  },
+  "correcta": "b",
+  "cita": "Buenas prácticas de registro",
+  "explicacion": "El registro es un documento legal. Lo escrito debe poder leerse siempre.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-N009",
+  "enunciado": "¿Qué clasificación publica la OMS para describir el funcionamiento y la discapacidad?",
+  "opciones": {
+   "a": "La NOC.",
+   "b": "La CIF.",
+   "c": "La NANDA-I.",
+   "d": "La CIAP-2."
+  },
+  "correcta": "b",
+  "cita": "Familia de clasificaciones de la OMS",
+  "explicacion": "La CIAP-2 es de la WONCA y las otras dos son de lenguaje enfermero.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-N010",
+  "enunciado": "Para la codificación de las altas hospitalarias, en España se utiliza:",
+  "opciones": {
+   "a": "El DSM-5.",
+   "b": "La CIE-11.",
+   "c": "La CIE-10-ES.",
+   "d": "La CIAP-2."
+  },
+  "correcta": "c",
+  "cita": "RAE-CMBD, RD 69/2015",
+  "explicacion": "La CIE-10-ES se usa desde 2016. La CIE-11 está vigente en la OMS, pero no se ha implantado para el CMBD.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B001",
+  "enunciado": "La función principal de la historia clínica es:",
+  "opciones": {
+   "a": "Investigadora.",
+   "b": "Jurídica.",
+   "c": "Asistencial.",
+   "d": "Docente."
+  },
+  "correcta": "c",
+  "cita": "La historia clínica como sistema de información",
+  "explicacion": "Las demás son funciones secundarias.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG8-B002",
+  "enunciado": "La historia clínica orientada por problemas fue propuesta por:",
+  "opciones": {
+   "a": "Donabedian.",
+   "b": "Henderson.",
+   "c": "Gordon.",
+   "d": "Weed."
+  },
+  "correcta": "d",
+  "cita": "La historia clínica como sistema de información",
+  "explicacion": "Es el modelo propio de atención primaria.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B003",
+  "enunciado": "En el esquema SOAP, «me duele la espalda desde ayer» se anota en:",
+  "opciones": {
+   "a": "Subjetivo.",
+   "b": "Análisis.",
+   "c": "Plan.",
+   "d": "Objetivo."
+  },
+  "correcta": "a",
+  "cita": "La historia clínica como sistema de información",
+  "explicacion": "Es lo que refiere el paciente.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B004",
+  "enunciado": "En el esquema SOAP, la letra A corresponde a:",
+  "opciones": {
+   "a": "Antecedentes.",
+   "b": "Análisis.",
+   "c": "Alta.",
+   "d": "Alergias."
+  },
+  "correcta": "b",
+  "cita": "La historia clínica como sistema de información",
+  "explicacion": "Es la valoración del problema.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B005",
+  "enunciado": "La historia clínica que ordena la información por fechas, sin agrupar por problemas, es:",
+  "opciones": {
+   "a": "La de episodios.",
+   "b": "La codificada.",
+   "c": "La orientada por problemas.",
+   "d": "La cronológica."
+  },
+  "correcta": "d",
+  "cita": "La historia clínica como sistema de información",
+  "explicacion": "Es la clásica del hospital.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B006",
+  "enunciado": "Poder saber quién ha consultado una historia clínica electrónica y cuándo se llama:",
+  "opciones": {
+   "a": "Poscoordinación.",
+   "b": "Conciliación.",
+   "c": "Trazabilidad.",
+   "d": "Interoperabilidad."
+  },
+  "correcta": "c",
+  "cita": "La historia clínica como sistema de información",
+  "explicacion": "Cada acceso queda registrado.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B007",
+  "enunciado": "La Historia Clínica Digital del SNS permite:",
+  "opciones": {
+   "a": "Consultar informes desde otra comunidad autónoma.",
+   "b": "Acceder a la historia de cualquier familiar.",
+   "c": "Sustituir la historia del hospital.",
+   "d": "Modificar la historia de otra comunidad."
+  },
+  "correcta": "a",
+  "cita": "La historia clínica como sistema de información",
+  "explicacion": "Ofrece un conjunto mínimo de informes.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B008",
+  "enunciado": "La historia clínica electrónica de atención primaria en Sacyl es:",
+  "opciones": {
+   "a": "Jimena.",
+   "b": "SISNOT.",
+   "c": "Gacela Care.",
+   "d": "MedoraCyL."
+  },
+  "correcta": "d",
+  "cita": "Qué se usa en Sacyl",
+  "explicacion": "Jimena es la del hospital.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG8-B009",
+  "enunciado": "La aplicación de Sacyl para registrar los cuidados de enfermería en el hospital es:",
+  "opciones": {
+   "a": "Sacyl Conecta.",
+   "b": "La receta electrónica.",
+   "c": "Gacela Care.",
+   "d": "MedoraCyL."
+  },
+  "correcta": "c",
+  "cita": "Qué se usa en Sacyl",
+  "explicacion": "Incluye planes con NANDA, NOC y NIC.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B010",
+  "enunciado": "Un ciudadano quiere consultar sus informes por internet en Castilla y León. Utiliza:",
+  "opciones": {
+   "a": "El CMBD.",
+   "b": "La Carpeta del Paciente.",
+   "c": "Gacela Care.",
+   "d": "SISNOT."
+  },
+  "correcta": "b",
+  "cita": "Qué se usa en Sacyl",
+  "explicacion": "También puede usar Sacyl Conecta.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B011",
+  "enunciado": "La valoración inicial de enfermería en hospitalización suele exigirse en las primeras:",
+  "opciones": {
+   "a": "24 horas.",
+   "b": "2 horas.",
+   "c": "72 horas.",
+   "d": "96 horas."
+  },
+  "correcta": "a",
+  "cita": "Registros específicos de enfermería",
+  "explicacion": "Se realiza por patrones o necesidades.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG8-B012",
+  "enunciado": "¿Cuál de estas anotaciones es correcta en un registro de enfermería?",
+  "opciones": {
+   "a": "«Ha pasado buena noche, supongo».",
+   "b": "«Refiere dolor de 7 sobre 10 en la rodilla derecha».",
+   "c": "«Familia pesada».",
+   "d": "«Paciente muy quejica»."
+  },
+  "correcta": "b",
+  "cita": "Registros específicos de enfermería",
+  "explicacion": "Los registros deben ser objetivos y sin juicios.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B013",
+  "enunciado": "El momento más adecuado para registrar la administración de un fármaco es:",
+  "opciones": {
+   "a": "Al día siguiente.",
+   "b": "Al terminar el turno.",
+   "c": "Inmediatamente después de administrarlo.",
+   "d": "Antes de prepararlo."
+  },
+  "correcta": "c",
+  "cita": "Registros específicos de enfermería",
+  "explicacion": "Evita omisiones y duplicados.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B014",
+  "enunciado": "El Conjunto Mínimo Básico de Datos (CMBD) recoge:",
+  "opciones": {
+   "a": "Solo los datos económicos.",
+   "b": "Las notas completas de enfermería.",
+   "c": "Las quejas de los usuarios.",
+   "d": "Datos administrativos y clínicos de cada episodio."
+  },
+  "correcta": "d",
+  "cita": "Registros específicos de enfermería",
+  "explicacion": "De él se obtienen los GRD.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B015",
+  "enunciado": "El registro RAE-CMBD está regulado por:",
+  "opciones": {
+   "a": "El Real Decreto 69/2015.",
+   "b": "La Ley 41/2002.",
+   "c": "El Real Decreto 1093/2010.",
+   "d": "El Real Decreto 954/2015."
+  },
+  "correcta": "a",
+  "cita": "Registros específicos de enfermería",
+  "explicacion": "El RD 1093/2010 fija el conjunto mínimo de los informes clínicos.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B016",
+  "enunciado": "¿Qué dato no debe faltar en la hoja de medicación?",
+  "opciones": {
+   "a": "El precio del fármaco.",
+   "b": "La hora y la vía de administración.",
+   "c": "El diagnóstico del compañero de habitación.",
+   "d": "El laboratorio fabricante."
+  },
+  "correcta": "b",
+  "cita": "Registros específicos de enfermería",
+  "explicacion": "También la dosis y quién administra.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B017",
+  "enunciado": "La CIAP-2 fue elaborada por:",
+  "opciones": {
+   "a": "La OMS.",
+   "b": "El Ministerio de Sanidad.",
+   "c": "La NANDA.",
+   "d": "La WONCA."
+  },
+  "correcta": "d",
+  "cita": "CIAP-2: la clasificación de atención primaria",
+  "explicacion": "Es la organización mundial de médicos de familia.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG8-B018",
+  "enunciado": "La CIAP-2 consta de:",
+  "opciones": {
+   "a": "13 dominios y 48 clases.",
+   "b": "26 capítulos.",
+   "c": "17 capítulos y 7 componentes.",
+   "d": "7 capítulos y 17 componentes."
+  },
+  "correcta": "c",
+  "cita": "CIAP-2: la clasificación de atención primaria",
+  "explicacion": "Es una clasificación biaxial.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B019",
+  "enunciado": "En la CIAP-2, la letra P corresponde al capítulo:",
+  "opciones": {
+   "a": "Piel.",
+   "b": "Pulmón.",
+   "c": "Páncreas.",
+   "d": "Psicológico."
+  },
+  "correcta": "d",
+  "cita": "CIAP-2: la clasificación de atención primaria",
+  "explicacion": "La piel es la S y el respiratorio, la R.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B020",
+  "enunciado": "En la CIAP-2, los problemas sociales se codifican con la letra:",
+  "opciones": {
+   "a": "S.",
+   "b": "Z.",
+   "c": "Y.",
+   "d": "A."
+  },
+  "correcta": "b",
+  "cita": "CIAP-2: la clasificación de atención primaria",
+  "explicacion": "La A es el capítulo general e inespecífico.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B021",
+  "enunciado": "En la CIAP-2, el código R05 (tos) pertenece al componente de:",
+  "opciones": {
+   "a": "Signos y síntomas.",
+   "b": "Resultados de pruebas.",
+   "c": "Diagnósticos y enfermedades.",
+   "d": "Medicación y tratamientos."
+  },
+  "correcta": "a",
+  "cita": "CIAP-2: la clasificación de atención primaria",
+  "explicacion": "Los números 01 a 29.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B022",
+  "enunciado": "En la CIAP-2, los diagnósticos y enfermedades se codifican con los números:",
+  "opciones": {
+   "a": "30-49.",
+   "b": "01-29.",
+   "c": "70-99.",
+   "d": "63-69."
+  },
+  "correcta": "c",
+  "cita": "CIAP-2: la clasificación de atención primaria",
+  "explicacion": "Es el componente 7.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B023",
+  "enunciado": "El código T90 de la CIAP-2 corresponde a:",
+  "opciones": {
+   "a": "Hipertensión no complicada.",
+   "b": "Diabetes no insulinodependiente.",
+   "c": "Asma.",
+   "d": "Embarazo."
+  },
+  "correcta": "b",
+  "cita": "CIAP-2: la clasificación de atención primaria",
+  "explicacion": "La T agrupa lo endocrino, metabólico y nutricional.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B024",
+  "enunciado": "En la CIAP-2, la letra W corresponde a:",
+  "opciones": {
+   "a": "Aparato urinario.",
+   "b": "Embarazo, parto y planificación familiar.",
+   "c": "Sangre.",
+   "d": "Genital masculino."
+  },
+  "correcta": "b",
+  "cita": "CIAP-2: la clasificación de atención primaria",
+  "explicacion": "La U es urinario y la Y, genital masculino.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B025",
+  "enunciado": "Son comunes a todos los capítulos de la CIAP-2 los componentes:",
+  "opciones": {
+   "a": "Solo el 5.",
+   "b": "1 y 7.",
+   "c": "1 a 3.",
+   "d": "2 a 6."
+  },
+  "correcta": "d",
+  "cita": "CIAP-2: la clasificación de atención primaria",
+  "explicacion": "Los componentes 1 y 7 son propios de cada capítulo.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B026",
+  "enunciado": "La Clasificación Internacional de Enfermedades la publica:",
+  "opciones": {
+   "a": "La Unión Europea.",
+   "b": "La Universidad de Iowa.",
+   "c": "La WONCA.",
+   "d": "La OMS."
+  },
+  "correcta": "d",
+  "cita": "CIE-11: la clasificación de la OMS",
+  "explicacion": "Permite comparar morbilidad y mortalidad.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG8-B027",
+  "enunciado": "La CIE-11 se organiza en:",
+  "opciones": {
+   "a": "13 dominios.",
+   "b": "17 capítulos.",
+   "c": "7 componentes.",
+   "d": "26 capítulos."
+  },
+  "correcta": "d",
+  "cita": "CIE-11: la clasificación de la OMS",
+  "explicacion": "Además tiene una sección de funcionamiento y otra de extensión.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B028",
+  "enunciado": "La posibilidad de combinar códigos de la CIE-11 para añadir gravedad o lateralidad se denomina:",
+  "opciones": {
+   "a": "Biaxialidad.",
+   "b": "Poscoordinación.",
+   "c": "Agrupación.",
+   "d": "Trazabilidad."
+  },
+  "correcta": "b",
+  "cita": "CIE-11: la clasificación de la OMS",
+  "explicacion": "Aporta más detalle al diagnóstico.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B029",
+  "enunciado": "¿Qué trastorno se incorporó en la CIE-11?",
+  "opciones": {
+   "a": "La depresión mayor.",
+   "b": "La diabetes tipo 2.",
+   "c": "La epilepsia.",
+   "d": "El trastorno por uso de videojuegos."
+  },
+  "correcta": "d",
+  "cita": "CIE-11: la clasificación de la OMS",
+  "explicacion": "Los otros ya figuraban en ediciones anteriores.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B030",
+  "enunciado": "Respecto a los códigos de la CIE-11, el segundo carácter es siempre:",
+  "opciones": {
+   "a": "Un punto.",
+   "b": "Una letra.",
+   "c": "Un guion.",
+   "d": "Un número."
+  },
+  "correcta": "b",
+  "cita": "CIE-11: la clasificación de la OMS",
+  "explicacion": "Los códigos comienzan en 1A00.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B031",
+  "enunciado": "¿Cuál es un capítulo nuevo de la CIE-11?",
+  "opciones": {
+   "a": "Enfermedades de la piel.",
+   "b": "Trastornos del sueño y la vigilia.",
+   "c": "Enfermedades del aparato digestivo.",
+   "d": "Neoplasias."
+  },
+  "correcta": "b",
+  "cita": "CIE-11: la clasificación de la OMS",
+  "explicacion": "También medicina tradicional e inmunología.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B032",
+  "enunciado": "La clasificación que recoge las intervenciones enfermeras es:",
+  "opciones": {
+   "a": "CIF.",
+   "b": "NOC.",
+   "c": "NIC.",
+   "d": "NANDA-I."
+  },
+  "correcta": "c",
+  "cita": "NANDA, NOC y NIC",
+  "explicacion": "La NOC recoge los resultados.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG8-B033",
+  "enunciado": "La NANDA-I 2024-2026 se organiza en:",
+  "opciones": {
+   "a": "13 dominios.",
+   "b": "17 capítulos.",
+   "c": "11 patrones.",
+   "d": "26 capítulos."
+  },
+  "correcta": "a",
+  "cita": "NANDA, NOC y NIC",
+  "explicacion": "Los 11 patrones son los de Gordon.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B034",
+  "enunciado": "Las clasificaciones NOC y NIC se desarrollan en:",
+  "opciones": {
+   "a": "La Universidad de Stanford.",
+   "b": "La OMS.",
+   "c": "La Universidad de Iowa.",
+   "d": "La WONCA."
+  },
+  "correcta": "c",
+  "cita": "NANDA, NOC y NIC",
+  "explicacion": "La NANDA-I la publica NANDA Internacional.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B035",
+  "enunciado": "SNOMED CT es:",
+  "opciones": {
+   "a": "Un registro de cuidados.",
+   "b": "Una escala de dependencia.",
+   "c": "Una clasificación de enfermedades.",
+   "d": "Una terminología clínica."
+  },
+  "correcta": "d",
+  "cita": "NANDA, NOC y NIC",
+  "explicacion": "No es una clasificación.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B036",
+  "enunciado": "La CIF de la OMS describe:",
+  "opciones": {
+   "a": "Los resultados enfermeros.",
+   "b": "Los motivos de consulta.",
+   "c": "Las causas de muerte.",
+   "d": "El funcionamiento y la discapacidad."
+  },
+  "correcta": "d",
+  "cita": "NANDA, NOC y NIC",
+  "explicacion": "Complementa a la CIE.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG8-B037",
+  "enunciado": "Un diagnóstico enfermero describe:",
+  "opciones": {
+   "a": "Una enfermedad.",
+   "b": "Un tratamiento médico.",
+   "c": "Una respuesta humana ante un problema de salud.",
+   "d": "Una causa de muerte."
+  },
+  "correcta": "c",
+  "cita": "NANDA, NOC y NIC",
+  "explicacion": "Por eso no sustituye al diagnóstico médico.",
+  "temas": {
+   "sacyl-enf": 8
+  },
+  "probable": false
+ }
+]

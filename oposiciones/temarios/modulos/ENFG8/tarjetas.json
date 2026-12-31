@@ -1,0 +1,162 @@
+[
+ {
+  "id": "ENFG8-001",
+  "pregunta": "¿Qué es la historia clínica según la Ley 41/2002?",
+  "respuesta": "El conjunto de documentos con datos, valoraciones e informaciones sobre la situación y la evolución clínica del paciente a lo largo del proceso asistencial",
+  "cita": "art. 3 Ley 41/2002",
+  "seccion": "1. La historia clínica como sistema de información",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFG8-002",
+  "pregunta": "¿Quién propuso la historia orientada por problemas?",
+  "respuesta": "Lawrence Weed, en 1968",
+  "cita": "Modelos de historia clínica",
+  "seccion": "1. La historia clínica como sistema de información",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFG8-003",
+  "pregunta": "¿Qué significa SOAP?",
+  "respuesta": "Subjetivo, objetivo, análisis y plan",
+  "cita": "Notas de evolución",
+  "seccion": "1. La historia clínica como sistema de información",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFG8-004",
+  "pregunta": "¿Qué aplicación se usa en atención primaria en Sacyl?",
+  "respuesta": "MedoraCyL",
+  "cita": "Sistemas de información de Sacyl",
+  "seccion": "2. Qué se usa en Sacyl",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFG8-005",
+  "pregunta": "¿Qué aplicación registra los cuidados de enfermería en el hospital?",
+  "respuesta": "Gacela Care",
+  "cita": "Sistemas de información de Sacyl",
+  "seccion": "2. Qué se usa en Sacyl",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFG8-006",
+  "pregunta": "¿Qué norma fija el conjunto mínimo de datos del informe de cuidados?",
+  "respuesta": "El Real Decreto 1093/2010",
+  "cita": "RD 1093/2010",
+  "seccion": "3. Registros específicos de enfermería",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFG8-007",
+  "pregunta": "¿Qué norma regula el registro de actividad CMBD?",
+  "respuesta": "El Real Decreto 69/2015",
+  "cita": "RD 69/2015",
+  "seccion": "3. Registros específicos de enfermería",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFG8-008",
+  "pregunta": "¿Cómo se corrige un error en un registro en papel?",
+  "respuesta": "Se tacha con una línea que deje leerlo y se firma",
+  "cita": "Buenas prácticas de registro",
+  "seccion": "3. Registros específicos de enfermería",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ENFG8-009",
+  "pregunta": "¿Qué agrupan los GRD?",
+  "respuesta": "Pacientes con consumo de recursos similar",
+  "cita": "Sistemas de clasificación de pacientes",
+  "seccion": "3. Registros específicos de enfermería",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFG8-010",
+  "pregunta": "¿Quién elabora la CIAP?",
+  "respuesta": "La WONCA",
+  "cita": "CIAP-2",
+  "seccion": "4. CIAP-2: la clasificación de atención primaria",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFG8-011",
+  "pregunta": "¿Cuántos capítulos y componentes tiene la CIAP-2?",
+  "respuesta": "17 capítulos y 7 componentes",
+  "cita": "CIAP-2",
+  "seccion": "4. CIAP-2: la clasificación de atención primaria",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFG8-012",
+  "pregunta": "¿Qué letra corresponde a problemas sociales en la CIAP-2?",
+  "respuesta": "La Z",
+  "cita": "CIAP-2",
+  "seccion": "4. CIAP-2: la clasificación de atención primaria",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFG8-013",
+  "pregunta": "¿Qué códigos usa el componente de signos y síntomas?",
+  "respuesta": "Del 01 al 29",
+  "cita": "CIAP-2",
+  "seccion": "4. CIAP-2: la clasificación de atención primaria",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFG8-014",
+  "pregunta": "¿Incluye la CIAP-2 criterios de inclusión y exclusión?",
+  "respuesta": "Sí",
+  "cita": "Examen de Sacyl de 22-10-2023",
+  "seccion": "4. CIAP-2: la clasificación de atención primaria",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ENFG8-015",
+  "pregunta": "¿Tiene la CIAP-2 un capítulo de enfermedades de transmisión sexual?",
+  "respuesta": "No",
+  "cita": "Examen de Sacyl de 16-4-2023",
+  "seccion": "4. CIAP-2: la clasificación de atención primaria",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ENFG8-016",
+  "pregunta": "¿Desde cuándo está vigente la CIE-11?",
+  "respuesta": "Desde el 1 de enero de 2022",
+  "cita": "OMS",
+  "seccion": "5. CIE-11: la clasificación de la OMS",
+  "nivel": "basico"
+ },
+ {
+  "id": "ENFG8-017",
+  "pregunta": "¿Qué clasificación usan los hospitales españoles para codificar altas?",
+  "respuesta": "La CIE-10-ES",
+  "cita": "RAE-CMBD",
+  "seccion": "5. CIE-11: la clasificación de la OMS",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ENFG8-018",
+  "pregunta": "¿Qué es la poscoordinación de la CIE-11?",
+  "respuesta": "Combinar códigos para añadir detalles como gravedad o lateralidad",
+  "cita": "OMS, nota descriptiva de 2026",
+  "seccion": "5. CIE-11: la clasificación de la OMS",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFG8-019",
+  "pregunta": "¿Cuántos diagnósticos tiene la NANDA-I 2024-2026?",
+  "respuesta": "277, en 13 dominios y 48 clases",
+  "cita": "NANDA-I 2024-2026",
+  "seccion": "6. NANDA, NOC y NIC",
+  "nivel": "clave"
+ },
+ {
+  "id": "ENFG8-020",
+  "pregunta": "¿Es SNOMED CT una clasificación?",
+  "respuesta": "No, es una terminología clínica",
+  "cita": "Terminologías clínicas",
+  "seccion": "6. NANDA, NOC y NIC",
+  "nivel": "trampa"
+ }
+]

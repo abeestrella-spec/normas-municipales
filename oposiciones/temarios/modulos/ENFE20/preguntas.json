@@ -1,0 +1,597 @@
+[
+ {
+  "id": "ENFE20-N001",
+  "enunciado": "Serología: HBsAg negativo, anti-HBc negativo y anti-HBs positivo. La persona:",
+  "opciones": {
+   "a": "Tiene una hepatitis B aguda.",
+   "b": "Pasó la enfermedad de forma natural.",
+   "c": "Está vacunada frente a la hepatitis B.",
+   "d": "Es portadora crónica."
+  },
+  "correcta": "c",
+  "cita": "Marcadores de hepatitis B",
+  "explicacion": "Si la hubiera pasado, tendría también anti-HBc positivo.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE20-N002",
+  "enunciado": "Un paciente en tratamiento antituberculoso refiere que no distingue bien el rojo y el verde. El fármaco implicado es:",
+  "opciones": {
+   "a": "Pirazinamida.",
+   "b": "Isoniazida.",
+   "c": "Rifampicina.",
+   "d": "Etambutol."
+  },
+  "correcta": "d",
+  "cita": "Efectos adversos de los antituberculosos",
+  "explicacion": "Produce neuritis óptica. Hay que avisar para suspenderlo.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE20-N003",
+  "enunciado": "Líquido cefalorraquídeo turbio, con predominio de polimorfonucleares y glucosa baja. Indica meningitis:",
+  "opciones": {
+   "a": "Por enterovirus.",
+   "b": "Vírica.",
+   "c": "Bacteriana.",
+   "d": "Aséptica."
+  },
+  "correcta": "c",
+  "cita": "Líquido cefalorraquídeo",
+  "explicacion": "En la vírica es claro, con linfocitos y glucosa normal.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE20-N004",
+  "enunciado": "Una mujer que toma anticonceptivos orales empieza tratamiento con rifampicina. Hay que advertirle de que:",
+  "opciones": {
+   "a": "Debe suspender la rifampicina.",
+   "b": "Tiene que tomar vitamina K.",
+   "c": "Debe usar otro método, porque baja la eficacia anticonceptiva.",
+   "d": "No necesita ningún cambio."
+  },
+  "correcta": "c",
+  "cita": "Interacciones de la rifampicina",
+  "explicacion": "Es un potente inductor enzimático. También tiñe de naranja la orina.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE20-N005",
+  "enunciado": "En la prueba de Mantoux, la técnica correcta forma:",
+  "opciones": {
+   "a": "Un hematoma en el deltoides.",
+   "b": "Una zona sin relieve.",
+   "c": "Una pápula en la piel del antebrazo.",
+   "d": "Un nódulo subcutáneo en el abdomen."
+  },
+  "correcta": "c",
+  "cita": "Prueba de la tuberculina",
+  "explicacion": "Si no aparece la pápula, la inyección ha sido demasiado profunda y hay que repetirla.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-N006",
+  "enunciado": "Un trabajador sufre una exposición de riesgo al VIH. La profilaxis posexposición:",
+  "opciones": {
+   "a": "Se toma en una sola dosis.",
+   "b": "Solo se da si aparece fiebre.",
+   "c": "Puede empezar en las dos semanas siguientes.",
+   "d": "Debe iniciarse lo antes posible y antes de 72 horas."
+  },
+  "correcta": "d",
+  "cita": "Profilaxis posexposición",
+  "explicacion": "Dura 28 días y su eficacia baja con las horas.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-N007",
+  "enunciado": "¿A quién se da quimioprofilaxis en un caso de enfermedad meningocócica?",
+  "opciones": {
+   "a": "A los que tocaron sus objetos.",
+   "b": "A los convivientes y contactos próximos.",
+   "c": "Solo a los mayores de 65 años.",
+   "d": "A todo el personal del hospital."
+  },
+  "correcta": "b",
+  "cita": "Control de la enfermedad meningocócica",
+  "explicacion": "El meningococo no se transmite por fómites. Importa el contacto estrecho con secreciones.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-N008",
+  "enunciado": "Un paciente con VIH y CD4 de 500, sin otras infecciones, ingresa por una fractura. Necesita:",
+  "opciones": {
+   "a": "Precauciones estándar.",
+   "b": "Aislamiento por gotas.",
+   "c": "Aislamiento inverso.",
+   "d": "Aislamiento de contacto."
+  },
+  "correcta": "a",
+  "cita": "Precauciones estándar",
+  "explicacion": "El VIH no exige aislamiento y su inmunidad no está muy deteriorada.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-N009",
+  "enunciado": "¿Qué hepatitis tiene mayor tendencia a hacerse crónica en el adulto?",
+  "opciones": {
+   "a": "La C.",
+   "b": "La B.",
+   "c": "La A.",
+   "d": "La E."
+  },
+  "correcta": "a",
+  "cita": "Hepatitis víricas",
+  "explicacion": "Se cronifica en más de la mitad de los casos. La B del adulto, en un 5-10 %.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-N010",
+  "enunciado": "Para recoger un esputo en sospecha de tuberculosis, lo mejor es:",
+  "opciones": {
+   "a": "Primera muestra de la mañana, tres días distintos.",
+   "b": "Una única muestra después de comer.",
+   "c": "Muestra tras el antiséptico bucal.",
+   "d": "Saliva recogida a cualquier hora."
+  },
+  "correcta": "a",
+  "cita": "Baciloscopia",
+  "explicacion": "La primera de la mañana concentra más bacilos, y repetir aumenta el rendimiento.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-N011",
+  "enunciado": "¿Qué postura facilita la punción lumbar?",
+  "opciones": {
+   "a": "Decúbito lateral con rodillas y cabeza flexionadas hacia el tronco.",
+   "b": "Decúbito prono con la espalda extendida.",
+   "c": "Decúbito supino con las piernas en alto.",
+   "d": "Sentado con la espalda recta."
+  },
+  "correcta": "a",
+  "cita": "Punción lumbar",
+  "explicacion": "La flexión abre los espacios entre las vértebras.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B001",
+  "enunciado": "Un paciente presenta HBsAg positivo y anti-HBc IgM positivo. La interpretación correcta es:",
+  "opciones": {
+   "a": "Hepatitis A aguda.",
+   "b": "Hepatitis B aguda.",
+   "c": "Hepatitis B pasada.",
+   "d": "Vacunación previa."
+  },
+  "correcta": "b",
+  "cita": "Hepatitis víricas",
+  "explicacion": "La IgM frente al core indica infección reciente.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE20-B002",
+  "enunciado": "Una serología con anti-HBs y anti-HBc positivos y HBsAg negativo indica:",
+  "opciones": {
+   "a": "Infección pasada con inmunidad.",
+   "b": "Ausencia de contacto con el virus.",
+   "c": "Infección crónica activa.",
+   "d": "Inmunidad por vacuna."
+  },
+  "correcta": "a",
+  "cita": "Hepatitis víricas",
+  "explicacion": "En la vacunada solo aparece el anti-HBs.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B003",
+  "enunciado": "El virus de la hepatitis D solo puede infectar a personas con:",
+  "opciones": {
+   "a": "Hepatitis C.",
+   "b": "Hepatitis A.",
+   "c": "Hepatitis B.",
+   "d": "Hepatitis E."
+  },
+  "correcta": "c",
+  "cita": "Hepatitis víricas",
+  "explicacion": "La vacuna de la hepatitis B también protege de la D.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B004",
+  "enunciado": "La hepatitis B se considera crónica cuando el HBsAg persiste más de:",
+  "opciones": {
+   "a": "24 meses.",
+   "b": "6 meses.",
+   "c": "3 meses.",
+   "d": "1 mes."
+  },
+  "correcta": "b",
+  "cita": "Hepatitis víricas",
+  "explicacion": "La cronicidad es mucho mayor si se contagia el recién nacido.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B005",
+  "enunciado": "¿Para qué hepatitis vírica no existe vacuna?",
+  "opciones": {
+   "a": "La hepatitis E.",
+   "b": "La hepatitis C.",
+   "c": "La hepatitis A.",
+   "d": "La hepatitis B."
+  },
+  "correcta": "b",
+  "cita": "Hepatitis víricas",
+  "explicacion": "Se trata con antivirales de acción directa, con más del 95 % de curación.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B006",
+  "enunciado": "El marcador que indica alta replicación y contagiosidad de la hepatitis B es:",
+  "opciones": {
+   "a": "HBeAg.",
+   "b": "Anti-HBs.",
+   "c": "Anti-HBc IgG.",
+   "d": "Anti-HBe."
+  },
+  "correcta": "a",
+  "cita": "Hepatitis víricas",
+  "explicacion": "El anti-HBs indica inmunidad.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B007",
+  "enunciado": "En la prueba de Mantoux de un paciente se observan 20 mm de eritema y 3 mm de induración. El resultado que se registra es:",
+  "opciones": {
+   "a": "17 mm.",
+   "b": "20 mm.",
+   "c": "23 mm.",
+   "d": "3 mm."
+  },
+  "correcta": "d",
+  "cita": "Tuberculosis",
+  "explicacion": "Solo se mide la induración.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE20-B008",
+  "enunciado": "La lectura de la tuberculina se realiza a las:",
+  "opciones": {
+   "a": "48-72 horas.",
+   "b": "6-12 horas.",
+   "c": "24 horas.",
+   "d": "7-10 días."
+  },
+  "correcta": "a",
+  "cita": "Tuberculosis",
+  "explicacion": "Se mide el diámetro transversal al eje del antebrazo.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B009",
+  "enunciado": "La persona con infección tuberculosa latente:",
+  "opciones": {
+   "a": "Tiene la radiografía alterada.",
+   "b": "No tiene síntomas ni contagia.",
+   "c": "Tiene tos y contagia.",
+   "d": "No tiene síntomas, pero contagia."
+  },
+  "correcta": "b",
+  "cita": "Tuberculosis",
+  "explicacion": "Su Mantoux o IGRA es positivo.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B010",
+  "enunciado": "La ventaja del IGRA frente a la tuberculina es que:",
+  "opciones": {
+   "a": "Distingue la infección de la enfermedad.",
+   "b": "No necesita extracción de sangre.",
+   "c": "No se altera con la vacuna BCG.",
+   "d": "Permite ver la lesión pulmonar."
+  },
+  "correcta": "c",
+  "cita": "Tuberculosis",
+  "explicacion": "Es un análisis de sangre.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B011",
+  "enunciado": "Para prevenir la neuropatía por isoniazida se administra:",
+  "opciones": {
+   "a": "Vitamina B6.",
+   "b": "Ácido fólico.",
+   "c": "Vitamina K.",
+   "d": "Vitamina B12."
+  },
+  "correcta": "a",
+  "cita": "Tuberculosis",
+  "explicacion": "También hay que vigilar la función hepática.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B012",
+  "enunciado": "Un paciente con tuberculosis se alarma porque su orina es naranja. El responsable es:",
+  "opciones": {
+   "a": "El etambutol.",
+   "b": "La rifampicina.",
+   "c": "La pirazinamida.",
+   "d": "La isoniazida."
+  },
+  "correcta": "b",
+  "cita": "Tuberculosis",
+  "explicacion": "Es un efecto esperable y sin gravedad.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B013",
+  "enunciado": "El tratamiento directamente observado se utiliza en la tuberculosis para:",
+  "opciones": {
+   "a": "Asegurar la adherencia y evitar resistencias.",
+   "b": "Acortar el tratamiento a un mes.",
+   "c": "Evitar el estudio de contactos.",
+   "d": "Reducir la dosis de los fármacos."
+  },
+  "correcta": "a",
+  "cita": "Tuberculosis",
+  "explicacion": "Un profesional o persona formada presencia la toma.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B014",
+  "enunciado": "Un paciente con tuberculosis bacilífera debe salir a hacerse una radiografía. Llevará:",
+  "opciones": {
+   "a": "Mascarilla quirúrgica.",
+   "b": "Mascarilla FFP3 con válvula.",
+   "c": "Ninguna protección.",
+   "d": "Pantalla facial."
+  },
+  "correcta": "a",
+  "cita": "Tuberculosis",
+  "explicacion": "El personal que lo atiende usa FFP2.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B015",
+  "enunciado": "La fase inicial del tratamiento de la tuberculosis dura 2 meses e incluye:",
+  "opciones": {
+   "a": "Isoniazida, rifampicina, pirazinamida y etambutol.",
+   "b": "Estreptomicina y etambutol.",
+   "c": "Isoniazida y rifampicina.",
+   "d": "Pirazinamida y vitamina B6."
+  },
+  "correcta": "a",
+  "cita": "Tuberculosis",
+  "explicacion": "En los 4 meses siguientes se mantienen isoniazida y rifampicina.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B016",
+  "enunciado": "El sida se define por una enfermedad definitoria o por una cifra de linfocitos CD4 inferior a:",
+  "opciones": {
+   "a": "500 por mm³.",
+   "b": "1.000 por mm³.",
+   "c": "800 por mm³.",
+   "d": "200 por mm³."
+  },
+  "correcta": "d",
+  "cita": "VIH y sida",
+  "explicacion": "Por debajo aumenta el riesgo de infecciones oportunistas.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE20-B017",
+  "enunciado": "¿Cuál de las siguientes situaciones transmite el VIH?",
+  "opciones": {
+   "a": "La lactancia de una madre con carga viral detectable.",
+   "b": "La picadura de un mosquito.",
+   "c": "Compartir la vajilla.",
+   "d": "Un abrazo."
+  },
+  "correcta": "a",
+  "cita": "VIH y sida",
+  "explicacion": "Las tres vías son la sexual, la sanguínea y la vertical.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B018",
+  "enunciado": "Una persona con VIH mantiene carga viral indetectable. Su riesgo de transmitirlo por vía sexual es:",
+  "opciones": {
+   "a": "Del 50 %.",
+   "b": "Igual que sin tratamiento.",
+   "c": "Nulo.",
+   "d": "Alto, si no usa preservativo."
+  },
+  "correcta": "c",
+  "cita": "VIH y sida",
+  "explicacion": "Se resume como indetectable igual a intransmisible.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B019",
+  "enunciado": "¿Cuándo se inicia el tratamiento antirretroviral?",
+  "opciones": {
+   "a": "Cuando los CD4 bajan de 500.",
+   "b": "En cuanto se diagnostica, con cualquier cifra de CD4.",
+   "c": "Tras un año de seguimiento.",
+   "d": "Al aparecer la primera infección oportunista."
+  },
+  "correcta": "b",
+  "cita": "VIH y sida",
+  "explicacion": "Se indica a todas las personas con VIH.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B020",
+  "enunciado": "Con un test de VIH de cuarta generación, el periodo ventana es de hasta:",
+  "opciones": {
+   "a": "6 días.",
+   "b": "6 semanas.",
+   "c": "6 meses.",
+   "d": "12 meses."
+  },
+  "correcta": "b",
+  "cita": "VIH y sida",
+  "explicacion": "Con las pruebas rápidas es de 3 meses.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B021",
+  "enunciado": "Al flexionar la cadera a 90°, el paciente no puede extender la rodilla por el dolor. Es el signo de:",
+  "opciones": {
+   "a": "Homans.",
+   "b": "Babinski.",
+   "c": "Kernig.",
+   "d": "Brudzinski."
+  },
+  "correcta": "c",
+  "cita": "Meningitis",
+  "explicacion": "En el de Brudzinski se flexiona el cuello.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE20-B022",
+  "enunciado": "En la sospecha de meningitis bacteriana con sepsis, el antibiótico:",
+  "opciones": {
+   "a": "Se administra cuanto antes.",
+   "b": "Se da tras la TC en todos los casos.",
+   "c": "Se retrasa hasta el resultado del cultivo.",
+   "d": "Se reserva para la confirmación."
+  },
+  "correcta": "a",
+  "cita": "Meningitis",
+  "explicacion": "El retraso empeora el pronóstico.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B023",
+  "enunciado": "Una punción lumbar está contraindicada si existe:",
+  "opciones": {
+   "a": "Rigidez de nuca.",
+   "b": "Fotofobia.",
+   "c": "Hipertensión intracraneal.",
+   "d": "Fiebre."
+  },
+  "correcta": "c",
+  "cita": "Meningitis",
+  "explicacion": "Hay riesgo de herniación cerebral.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE20-B024",
+  "enunciado": "Al extraer hemocultivos con palomilla, se llena primero el frasco:",
+  "opciones": {
+   "a": "Aerobio.",
+   "b": "De menor volumen.",
+   "c": "De hongos.",
+   "d": "Anaerobio."
+  },
+  "correcta": "a",
+  "cita": "Procedimientos y prevención común",
+  "explicacion": "El aire del sistema pasa así al frasco aerobio.",
+  "temas": {
+   "sacyl-enf": 120
+  },
+  "probable": true
+ }
+]

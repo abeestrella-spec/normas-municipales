@@ -1,0 +1,648 @@
+[
+ {
+  "id": "ENFE41-N001",
+  "enunciado": "A los 10 minutos de iniciar una transfusión, el paciente tiene dolor lumbar, fiebre, hipotensión y orina oscura. Lo primero es:",
+  "opciones": {
+   "a": "Dar paracetamol y continuar.",
+   "b": "Bajar el ritmo.",
+   "c": "Pedir una analítica y esperar.",
+   "d": "Detener la transfusión."
+  },
+  "correcta": "d",
+  "cita": "Reacción hemolítica aguda",
+  "explicacion": "Cada mililitro más de sangre incompatible agrava el cuadro. Después se mantiene la vía con suero y equipo nuevo.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE41-N002",
+  "enunciado": "¿Qué hematíes puede recibir un paciente del grupo A negativo?",
+  "opciones": {
+   "a": "B negativo y O negativo.",
+   "b": "A positivo y O positivo.",
+   "c": "AB negativo.",
+   "d": "A negativo y O negativo."
+  },
+  "correcta": "d",
+  "cita": "Compatibilidad ABO y Rh",
+  "explicacion": "Tiene anti-B y no debe recibir Rh positivo salvo urgencia vital.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE41-N003",
+  "enunciado": "Tras una transfusión, un paciente presenta disnea, 190/100, crepitantes e ingurgitación yugular. Se sospecha:",
+  "opciones": {
+   "a": "TACO.",
+   "b": "Púrpura postransfusional.",
+   "c": "TRALI.",
+   "d": "Reacción febril no hemolítica."
+  },
+  "correcta": "a",
+  "cita": "Sobrecarga circulatoria",
+  "explicacion": "En la TRALI no hay sobrecarga y la tensión suele bajar.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE41-N004",
+  "enunciado": "¿Qué consejo sobre el hierro oral es correcto?",
+  "opciones": {
+   "a": "Dejarlo en cuanto la hemoglobina sea normal.",
+   "b": "Suspenderlo si las heces son negras.",
+   "c": "Separarlo del café y de la leche.",
+   "d": "Tomarlo con un vaso de leche."
+  },
+  "correcta": "c",
+  "cita": "Tratamiento con hierro",
+  "explicacion": "Las heces negras son esperables y el tratamiento sigue para rellenar los depósitos.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-N005",
+  "enunciado": "Una paciente con anemia, VCM de 118, hormigueo en los pies y torpeza al andar tiene probablemente déficit de:",
+  "opciones": {
+   "a": "Hierro.",
+   "b": "Ácido fólico.",
+   "c": "Vitamina B12.",
+   "d": "Eritropoyetina."
+  },
+  "correcta": "c",
+  "cita": "Anemia megaloblástica",
+  "explicacion": "El de fólico también agranda el hematíe, pero no da clínica neurológica.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-N006",
+  "enunciado": "En un paciente con 300 neutrófilos/µl está desaconsejado:",
+  "opciones": {
+   "a": "Tomar la temperatura rectal.",
+   "b": "Lavarse las manos.",
+   "c": "Comer alimentos cocinados.",
+   "d": "Usar habitación individual."
+  },
+  "correcta": "a",
+  "cita": "Cuidados en la neutropenia",
+  "explicacion": "Puede lesionar la mucosa y provocar una bacteriemia.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-N007",
+  "enunciado": "Un paciente lleva 7 días con heparina. Las plaquetas bajan de 240.000 a 90.000 y tiene una trombosis. Se debe:",
+  "opciones": {
+   "a": "Aumentar la heparina.",
+   "b": "Cambiar a otra heparina de bajo peso.",
+   "c": "Suspender toda heparina y avisar.",
+   "d": "Transfundir plaquetas de rutina."
+  },
+  "correcta": "c",
+  "cita": "Trombopenia inducida por heparina",
+  "explicacion": "Es una reacción inmune y se sustituye por otro anticoagulante.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-N008",
+  "enunciado": "La bolsa de hematíes empezó a las 10:00. A las 14:00 queda un tercio. La enfermera debe:",
+  "opciones": {
+   "a": "Calentarla para que pase más deprisa.",
+   "b": "Desechar lo que queda según el protocolo.",
+   "c": "Terminarla en una hora.",
+   "d": "Guardarla en la nevera de la planta."
+  },
+  "correcta": "b",
+  "cita": "Seguridad transfusional",
+  "explicacion": "Pasadas cuatro horas aumenta el riesgo de contaminación bacteriana.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-N009",
+  "enunciado": "Un niño con hemofilia A se golpea la rodilla, que está hinchada y dolorosa. Lo prioritario es:",
+  "opciones": {
+   "a": "Administrar factor VIII cuanto antes.",
+   "b": "Hacer ejercicio con la rodilla.",
+   "c": "Aplicar calor.",
+   "d": "Dar ácido acetilsalicílico."
+  },
+  "correcta": "a",
+  "cita": "Hemartros",
+  "explicacion": "El factor precoz limita el daño articular. Se añaden frío y reposo.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-N010",
+  "enunciado": "¿Qué dato apoya el diagnóstico de mieloma múltiple?",
+  "opciones": {
+   "a": "Déficit de factor IX.",
+   "b": "Calcio alto, anemia, creatinina elevada y dolor óseo.",
+   "c": "Células de Reed-Sternberg.",
+   "d": "Cromosoma Filadelfia."
+  },
+  "correcta": "b",
+  "cita": "Mieloma múltiple",
+  "explicacion": "Son los cuatro elementos del acrónimo CRAB.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B001",
+  "enunciado": "La célula sanguínea que aumenta en las alergias y parasitosis es:",
+  "opciones": {
+   "a": "El neutrófilo.",
+   "b": "El eosinófilo.",
+   "c": "La plaqueta.",
+   "d": "El monocito."
+  },
+  "correcta": "b",
+  "cita": "La sangre",
+  "explicacion": "Los neutrófilos aumentan en infecciones bacterianas.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE41-B002",
+  "enunciado": "Un recuento normal de plaquetas en el adulto es de:",
+  "opciones": {
+   "a": "15.000-40.000/µl.",
+   "b": "150.000-400.000/µl.",
+   "c": "1-2 millones/µl.",
+   "d": "4.000-11.000/µl."
+  },
+  "correcta": "b",
+  "cita": "La sangre",
+  "explicacion": "De 4.000 a 11.000 es el valor de los leucocitos.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B003",
+  "enunciado": "Los leucocitos que se clasifican como agranulocitos son:",
+  "opciones": {
+   "a": "Eosinófilos y linfocitos.",
+   "b": "Neutrófilos y basófilos.",
+   "c": "Linfocitos y monocitos.",
+   "d": "Basófilos y monocitos."
+  },
+  "correcta": "c",
+  "cita": "La sangre",
+  "explicacion": "Los granulocitos son neutrófilos, eosinófilos y basófilos.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B004",
+  "enunciado": "Según la OMS, una mujer adulta no embarazada tiene anemia con hemoglobina inferior a:",
+  "opciones": {
+   "a": "11 g/dl.",
+   "b": "14 g/dl.",
+   "c": "13 g/dl.",
+   "d": "12 g/dl."
+  },
+  "correcta": "d",
+  "cita": "Anemias",
+  "explicacion": "En hombres es 13 y en embarazadas, 11.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE41-B005",
+  "enunciado": "Anemia con VCM bajo y ferritina baja corresponde a:",
+  "opciones": {
+   "a": "Talasemia.",
+   "b": "Anemia ferropénica.",
+   "c": "Déficit de B12.",
+   "d": "Anemia hemolítica."
+  },
+  "correcta": "b",
+  "cita": "Anemias",
+  "explicacion": "En la talasemia la ferritina es normal.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B006",
+  "enunciado": "Las uñas en forma de cuchara (coiloniquia) son propias de:",
+  "opciones": {
+   "a": "El déficit de fólico.",
+   "b": "La hemofilia.",
+   "c": "La leucemia.",
+   "d": "La ferropenia."
+  },
+  "correcta": "d",
+  "cita": "Anemias",
+  "explicacion": "También puede aparecer pica.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B007",
+  "enunciado": "Una anemia con ictericia, LDH alta y Coombs positivo es:",
+  "opciones": {
+   "a": "Hemolítica autoinmune.",
+   "b": "Ferropénica.",
+   "c": "Aplásica.",
+   "d": "Por enfermedad renal."
+  },
+  "correcta": "a",
+  "cita": "Anemias",
+  "explicacion": "Se destruyen los hematíes.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B008",
+  "enunciado": "La anemia perniciosa se debe a la falta de:",
+  "opciones": {
+   "a": "Factor intrínseco.",
+   "b": "Hierro.",
+   "c": "Vitamina C.",
+   "d": "Eritropoyetina."
+  },
+  "correcta": "a",
+  "cita": "Anemias",
+  "explicacion": "Impide absorber la vitamina B12.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B009",
+  "enunciado": "Durante la administración de hierro intravenoso y hasta 30 minutos después se debe vigilar:",
+  "opciones": {
+   "a": "La diuresis.",
+   "b": "La glucemia.",
+   "c": "La aparición de una reacción alérgica.",
+   "d": "La agudeza visual."
+  },
+  "correcta": "c",
+  "cita": "Anemias",
+  "explicacion": "Hay que tener preparado el material de reanimación.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B010",
+  "enunciado": "Una crisis de dolor intenso en un paciente con anemia falciforme se trata con:",
+  "opciones": {
+   "a": "Frío local y ayuno.",
+   "b": "Hierro oral.",
+   "c": "Vitamina K.",
+   "d": "Hidratación, oxígeno y analgesia."
+  },
+  "correcta": "d",
+  "cita": "Anemias",
+  "explicacion": "El frío y la deshidratación la desencadenan.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B011",
+  "enunciado": "En la hemofilia B falta el factor:",
+  "opciones": {
+   "a": "VIII.",
+   "b": "XII.",
+   "c": "IX.",
+   "d": "VII."
+  },
+  "correcta": "c",
+  "cita": "Hemorragias e insuficiencia medular",
+  "explicacion": "En la hemofilia A falta el VIII.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE41-B012",
+  "enunciado": "Las petequias y el sangrado de encías orientan a:",
+  "opciones": {
+   "a": "Trombopenia.",
+   "b": "Trombosis venosa.",
+   "c": "Anemia ferropénica.",
+   "d": "Hemofilia."
+  },
+  "correcta": "a",
+  "cita": "Hemorragias e insuficiencia medular",
+  "explicacion": "El déficit de factores causa hemartros y hematomas profundos.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B013",
+  "enunciado": "El trastorno hemorrágico hereditario más frecuente es:",
+  "opciones": {
+   "a": "La hemofilia B.",
+   "b": "La talasemia.",
+   "c": "La enfermedad de Von Willebrand.",
+   "d": "La hemofilia A."
+  },
+  "correcta": "c",
+  "cita": "Hemorragias e insuficiencia medular",
+  "explicacion": "Afecta a hombres y mujeres.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B014",
+  "enunciado": "Un paciente con sepsis sangra por los puntos de punción, con plaquetas bajas y dímero D muy alto. Presenta:",
+  "opciones": {
+   "a": "Púrpura trombopénica inmune.",
+   "b": "Déficit de vitamina C.",
+   "c": "Coagulación intravascular diseminada.",
+   "d": "Hemofilia adquirida."
+  },
+  "correcta": "c",
+  "cita": "Hemorragias e insuficiencia medular",
+  "explicacion": "Coexisten trombos y hemorragia.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B015",
+  "enunciado": "Un paciente en quimioterapia tiene 38,5 °C y 400 neutrófilos/µl. El antibiótico debe administrarse en:",
+  "opciones": {
+   "a": "6 horas.",
+   "b": "Una hora.",
+   "c": "24 horas.",
+   "d": "48 horas."
+  },
+  "correcta": "b",
+  "cita": "Hemorragias e insuficiencia medular",
+  "explicacion": "Antes se extraen hemocultivos.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B016",
+  "enunciado": "La enfermedad del injerto contra el huésped afecta sobre todo a:",
+  "opciones": {
+   "a": "Corazón, cerebro y bazo.",
+   "b": "Hueso, músculo y tiroides.",
+   "c": "Riñón, pulmón y ojo.",
+   "d": "Piel, hígado e intestino."
+  },
+  "correcta": "d",
+  "cita": "Hemorragias e insuficiencia medular",
+  "explicacion": "Es propia del trasplante alogénico.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B017",
+  "enunciado": "La leucemia más frecuente en la infancia es:",
+  "opciones": {
+   "a": "La mieloide aguda.",
+   "b": "La mieloide crónica.",
+   "c": "La linfática crónica.",
+   "d": "La linfoblástica aguda."
+  },
+  "correcta": "d",
+  "cita": "Leucemias, linfomas y mieloma",
+  "explicacion": "Tiene una alta tasa de curación.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE41-B018",
+  "enunciado": "El cromosoma Filadelfia es característico de la leucemia:",
+  "opciones": {
+   "a": "Linfática crónica.",
+   "b": "Mieloide crónica.",
+   "c": "Linfoblástica del adulto mayor.",
+   "d": "De células peludas."
+  },
+  "correcta": "b",
+  "cita": "Leucemias, linfomas y mieloma",
+  "explicacion": "Se trata con imatinib.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B019",
+  "enunciado": "¿Cuál es un síntoma B de los linfomas?",
+  "opciones": {
+   "a": "El picor.",
+   "b": "El sudor nocturno.",
+   "c": "La cefalea.",
+   "d": "La astenia."
+  },
+  "correcta": "b",
+  "cita": "Leucemias, linfomas y mieloma",
+  "explicacion": "Los otros son la fiebre y la pérdida de peso.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B020",
+  "enunciado": "El donante universal de plasma es el grupo:",
+  "opciones": {
+   "a": "AB.",
+   "b": "A.",
+   "c": "B.",
+   "d": "O negativo."
+  },
+  "correcta": "a",
+  "cita": "Grupos sanguíneos",
+  "explicacion": "No tiene anticuerpos anti-A ni anti-B.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE41-B021",
+  "enunciado": "Un paciente del grupo O puede recibir hematíes de:",
+  "opciones": {
+   "a": "Cualquier grupo.",
+   "b": "Grupo O.",
+   "c": "Grupo A.",
+   "d": "Grupo B."
+  },
+  "correcta": "b",
+  "cita": "Grupos sanguíneos",
+  "explicacion": "Su plasma tiene anti-A y anti-B.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B022",
+  "enunciado": "El receptor universal de hematíes es el grupo:",
+  "opciones": {
+   "a": "O positivo.",
+   "b": "A negativo.",
+   "c": "O negativo.",
+   "d": "AB positivo."
+  },
+  "correcta": "d",
+  "cita": "Grupos sanguíneos",
+  "explicacion": "No tiene anticuerpos anti-A, anti-B ni anti-D.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B023",
+  "enunciado": "El único suero compatible en la misma vía que los hematíes es:",
+  "opciones": {
+   "a": "Ringer lactato.",
+   "b": "Glucosado al 5 %.",
+   "c": "Glucosalino.",
+   "d": "Salino al 0,9 %."
+  },
+  "correcta": "d",
+  "cita": "Transfusión",
+  "explicacion": "El glucosado produce hemólisis y el Ringer, coágulos.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE41-B024",
+  "enunciado": "Los concentrados de plaquetas se conservan a:",
+  "opciones": {
+   "a": "−25 °C.",
+   "b": "2-6 °C en reposo.",
+   "c": "37 °C.",
+   "d": "20-24 °C en agitación."
+  },
+  "correcta": "d",
+  "cita": "Transfusión",
+  "explicacion": "Duran entre 5 y 7 días.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B025",
+  "enunciado": "Una unidad de hematíes en un adulto de 70 kg eleva la hemoglobina aproximadamente:",
+  "opciones": {
+   "a": "5 g/dl.",
+   "b": "1 g/dl.",
+   "c": "3 g/dl.",
+   "d": "0,1 g/dl."
+  },
+  "correcta": "b",
+  "cita": "Transfusión",
+  "explicacion": "Por eso se transfunde de una en una y se vuelve a valorar.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B026",
+  "enunciado": "La enfermera debe permanecer junto al paciente al iniciar una transfusión durante los primeros:",
+  "opciones": {
+   "a": "60 minutos.",
+   "b": "4 horas.",
+   "c": "2 minutos.",
+   "d": "15 minutos."
+  },
+  "correcta": "d",
+  "cita": "Transfusión",
+  "explicacion": "Las reacciones más graves aparecen pronto.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE41-B027",
+  "enunciado": "Tras iniciar una transfusión aparecen habones y picor sin otros síntomas. La primera medida es:",
+  "opciones": {
+   "a": "Retirar la vía venosa.",
+   "b": "Detener la transfusión.",
+   "c": "Administrar hierro.",
+   "d": "Aumentar el ritmo."
+  },
+  "correcta": "b",
+  "cita": "Reacciones a la transfusión",
+  "explicacion": "Se mantiene la vía con suero fisiológico y equipo nuevo.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE41-B028",
+  "enunciado": "Un paciente presenta disnea, fiebre e hipotensión 3 horas después de recibir plasma, sin sobrecarga. Se sospecha:",
+  "opciones": {
+   "a": "TRALI.",
+   "b": "Sobrecarga de hierro.",
+   "c": "TACO.",
+   "d": "Reacción alérgica leve."
+  },
+  "correcta": "a",
+  "cita": "Reacciones a la transfusión",
+  "explicacion": "En la TACO la tensión está alta.",
+  "temas": {
+   "sacyl-enf": 141
+  },
+  "probable": false
+ }
+]

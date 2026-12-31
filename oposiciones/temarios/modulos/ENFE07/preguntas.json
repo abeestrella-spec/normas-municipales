@@ -1,0 +1,665 @@
+[
+ {
+  "id": "ENFE07-N001",
+  "enunciado": "Según Lalonde, el determinante con mayor influencia en la salud es:",
+  "opciones": {
+   "a": "El sistema de asistencia sanitaria.",
+   "b": "La biología humana.",
+   "c": "El estilo de vida.",
+   "d": "El medio ambiente."
+  },
+  "correcta": "c",
+  "cita": "Informe Lalonde, 1974",
+  "explicacion": "Le atribuyó un 43 %. El sistema sanitario era el de menor peso, un 11 %.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE07-N002",
+  "enunciado": "En un brote hay 200 enfermos y mueren 10. La tasa de letalidad es del:",
+  "opciones": {
+   "a": "5 %.",
+   "b": "20 %.",
+   "c": "2 %.",
+   "d": "10 %."
+  },
+  "correcta": "a",
+  "cita": "Indicadores de salud",
+  "explicacion": "10 / 200 × 100 = 5 %.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE07-N003",
+  "enunciado": "En la priorización de problemas, la trascendencia se refiere a:",
+  "opciones": {
+   "a": "La posibilidad de prevenirlo.",
+   "b": "La gravedad del problema y su repercusión social.",
+   "c": "El número de personas afectadas.",
+   "d": "Los euros que cuesta resolverlo."
+  },
+  "correcta": "b",
+  "cita": "Criterios de priorización",
+  "explicacion": "Las otras opciones definen magnitud, vulnerabilidad y coste.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE07-N004",
+  "enunciado": "El concepto «sentido de coherencia» pertenece al modelo:",
+  "opciones": {
+   "a": "De Leavell y Clark.",
+   "b": "Salutogénico de Antonovsky.",
+   "c": "De creencias en salud.",
+   "d": "De Lalonde."
+  },
+  "correcta": "b",
+  "cita": "Modelo salutogénico",
+  "explicacion": "Es la capacidad de comprender, manejar y dar significado a lo que ocurre.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-N005",
+  "enunciado": "Los años potenciales de vida perdidos (AVPP) miden:",
+  "opciones": {
+   "a": "La mortalidad prematura.",
+   "b": "La morbilidad hospitalaria.",
+   "c": "La calidad de vida.",
+   "d": "La discapacidad."
+  },
+  "correcta": "a",
+  "cita": "Indicadores de salud",
+  "explicacion": "Suman los años que faltaban hasta una edad fijada. La discapacidad se incorpora en los AVAD.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-N006",
+  "enunciado": "En la fórmula de Hanlon, si la factibilidad vale 0:",
+  "opciones": {
+   "a": "El problema pasa a ser prioritario.",
+   "b": "La puntuación no varía.",
+   "c": "Se duplica la magnitud.",
+   "d": "El problema queda descartado para la intervención."
+  },
+  "correcta": "d",
+  "cita": "Método de Hanlon",
+  "explicacion": "La factibilidad multiplica al resto, así que un cero anula el resultado.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-N007",
+  "enunciado": "La prevención primaria actúa en el periodo:",
+  "opciones": {
+   "a": "De resultados.",
+   "b": "Patogénico clínico.",
+   "c": "Prepatogénico.",
+   "d": "Patogénico subclínico."
+  },
+  "correcta": "c",
+  "cita": "Historia natural de la enfermedad",
+  "explicacion": "Interviene antes de que empiece la enfermedad.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-N008",
+  "enunciado": "Según la Encuesta de Salud de España 2023, el consumo diario de tabaco es:",
+  "opciones": {
+   "a": "Mayor en mujeres que en hombres.",
+   "b": "Mayor en hombres que en mujeres.",
+   "c": "Superior al 30 % de la población.",
+   "d": "Igual en ambos sexos."
+  },
+  "correcta": "b",
+  "cita": "Encuesta de Salud de España 2023",
+  "explicacion": "20,2 % en hombres y 13,3 % en mujeres, con un total del 16,6 %.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-N009",
+  "enunciado": "¿Cuál es un factor de riesgo no modificable?",
+  "opciones": {
+   "a": "El sedentarismo.",
+   "b": "La edad.",
+   "c": "El tabaquismo.",
+   "d": "La hipertensión."
+  },
+  "correcta": "b",
+  "cita": "Factores de riesgo",
+  "explicacion": "Sobre los otros tres se puede intervenir.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-N010",
+  "enunciado": "Una diferencia en salud entre grupos sociales que es evitable e injusta se denomina:",
+  "opciones": {
+   "a": "Letalidad.",
+   "b": "Variabilidad.",
+   "c": "Inequidad.",
+   "d": "Ineficiencia."
+  },
+  "correcta": "c",
+  "cita": "Determinantes sociales de la salud",
+  "explicacion": "La desigualdad describe la diferencia. La inequidad añade el juicio de que es injusta.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B001",
+  "enunciado": "¿Quién definió la salud pública como la ciencia y el arte de prevenir enfermedades, prolongar la vida y fomentar la salud mediante el esfuerzo organizado de la comunidad?",
+  "opciones": {
+   "a": "Hanlon.",
+   "b": "Lalonde.",
+   "c": "Antonovsky.",
+   "d": "Winslow."
+  },
+  "correcta": "d",
+  "cita": "Salud pública, salud y enfermedad",
+  "explicacion": "Es una definición de 1920.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE07-B002",
+  "enunciado": "La Ley General de Salud Pública vigente en España es:",
+  "opciones": {
+   "a": "La Ley 16/2003.",
+   "b": "La Ley 41/2002.",
+   "c": "La Ley 33/2011.",
+   "d": "La Ley 14/1986."
+  },
+  "correcta": "c",
+  "cita": "Salud pública, salud y enfermedad",
+  "explicacion": "La 14/1986 es la General de Sanidad, la 16/2003 la de Cohesión y la 41/2002 la de autonomía del paciente.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B003",
+  "enunciado": "En Castilla y León, la salud pública y la seguridad alimentaria se regulan en:",
+  "opciones": {
+   "a": "La Ley 8/2003.",
+   "b": "La Ley 10/2010.",
+   "c": "La Ley 2/2007.",
+   "d": "La Ley 8/2010."
+  },
+  "correcta": "b",
+  "cita": "Salud pública, salud y enfermedad",
+  "explicacion": "La 8/2003 trata de los derechos de los pacientes y la 8/2010, de la ordenación del sistema.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B004",
+  "enunciado": "La definición de salud de la OMS de 1946 ha sido criticada por ser:",
+  "opciones": {
+   "a": "Utópica, estática y subjetiva.",
+   "b": "Contraria al bienestar social.",
+   "c": "Aplicable solo a enfermos crónicos.",
+   "d": "Demasiado biológica."
+  },
+  "correcta": "a",
+  "cita": "Salud pública, salud y enfermedad",
+  "explicacion": "Habla de un «completo bienestar», difícil de alcanzar y de medir.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE07-B005",
+  "enunciado": "¿Quién propuso añadir a la definición de salud la capacidad de funcionamiento?",
+  "opciones": {
+   "a": "Geoffrey Rose.",
+   "b": "John Snow.",
+   "c": "Milton Terris.",
+   "d": "Marc Lalonde."
+  },
+  "correcta": "c",
+  "cita": "Salud pública, salud y enfermedad",
+  "explicacion": "También propuso suprimir la palabra «completo».",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B006",
+  "enunciado": "En la historia natural de la enfermedad, el periodo prepatogénico se caracteriza por:",
+  "opciones": {
+   "a": "La interacción de agente, huésped y ambiente, sin enfermedad aún.",
+   "b": "La fase subclínica con lesiones.",
+   "c": "La aparición de secuelas.",
+   "d": "La presencia de síntomas claros."
+  },
+  "correcta": "a",
+  "cita": "Salud pública, salud y enfermedad",
+  "explicacion": "En él actúa la prevención primaria.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B007",
+  "enunciado": "La historia natural de la enfermedad fue descrita por:",
+  "opciones": {
+   "a": "Dahlgren y Whitehead.",
+   "b": "Wilson y Jungner.",
+   "c": "Glaser y Strauss.",
+   "d": "Leavell y Clark."
+  },
+  "correcta": "d",
+  "cita": "Salud pública, salud y enfermedad",
+  "explicacion": "Los segundos describieron los determinantes en capas y los terceros, los criterios de cribado.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B008",
+  "enunciado": "El modelo salutogénico se pregunta sobre todo:",
+  "opciones": {
+   "a": "Qué genera salud.",
+   "b": "Qué microbio causa la enfermedad.",
+   "c": "Cuánto cuesta el sistema sanitario.",
+   "d": "Cómo rescatar al enfermo grave."
+  },
+  "correcta": "a",
+  "cita": "Salud pública, salud y enfermedad",
+  "explicacion": "Fue propuesto por Antonovsky en 1979.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B009",
+  "enunciado": "El enfoque «One Health» integra la salud:",
+  "opciones": {
+   "a": "Infantil, adulta y geriátrica.",
+   "b": "Pública, privada y militar.",
+   "c": "Humana, animal y ambiental.",
+   "d": "Física, mental y laboral."
+  },
+  "correcta": "c",
+  "cita": "Salud pública, salud y enfermedad",
+  "explicacion": "Las tres dependen unas de otras.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B010",
+  "enunciado": "Según Marc Lalonde, el determinante de la salud con menor influencia es:",
+  "opciones": {
+   "a": "El sistema sanitario.",
+   "b": "El medio ambiente.",
+   "c": "La biología humana.",
+   "d": "El estilo de vida."
+  },
+  "correcta": "a",
+  "cita": "Determinantes de la salud",
+  "explicacion": "Pese a ello, era el que recibía la mayor parte del gasto.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE07-B011",
+  "enunciado": "¿En qué año publicó Marc Lalonde su informe sobre los determinantes de la salud?",
+  "opciones": {
+   "a": "1974.",
+   "b": "1946.",
+   "c": "1986.",
+   "d": "1991."
+  },
+  "correcta": "a",
+  "cita": "Determinantes de la salud",
+  "explicacion": "1986 es la Carta de Ottawa y 1991, el modelo de Dahlgren y Whitehead.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B012",
+  "enunciado": "El modelo que representa los determinantes en capas en forma de arcoíris es de:",
+  "opciones": {
+   "a": "Walker y Avant.",
+   "b": "Frame y Carlson.",
+   "c": "Dahlgren y Whitehead.",
+   "d": "Leavell y Clark."
+  },
+  "correcta": "c",
+  "cita": "Determinantes de la salud",
+  "explicacion": "En el centro sitúa la edad, el sexo y la genética.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B013",
+  "enunciado": "En el modelo de Dahlgren y Whitehead, la capa más externa corresponde a:",
+  "opciones": {
+   "a": "Las condiciones socioeconómicas, culturales y ambientales.",
+   "b": "Las redes sociales y comunitarias.",
+   "c": "Los estilos de vida.",
+   "d": "La edad, el sexo y la genética."
+  },
+  "correcta": "a",
+  "cita": "Determinantes de la salud",
+  "explicacion": "Las capas van de lo individual a lo general.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B014",
+  "enunciado": "Según la OMS, no es uno de los principales factores de riesgo de las enfermedades no transmisibles:",
+  "opciones": {
+   "a": "El consumo de agua no potable.",
+   "b": "El consumo de tabaco.",
+   "c": "La contaminación del aire.",
+   "d": "La inactividad física."
+  },
+  "correcta": "a",
+  "cita": "Determinantes de la salud",
+  "explicacion": "También figuran el uso nocivo del alcohol y la dieta no saludable.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B015",
+  "enunciado": "Dentro de los determinantes de Lalonde, la herencia genética pertenece a:",
+  "opciones": {
+   "a": "El sistema sanitario.",
+   "b": "El estilo de vida.",
+   "c": "El medio ambiente.",
+   "d": "La biología humana."
+  },
+  "correcta": "d",
+  "cita": "Determinantes de la salud",
+  "explicacion": "También incluye la edad y el sexo.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B016",
+  "enunciado": "Un indicador que suma los años perdidos por muerte prematura y los vividos con discapacidad es:",
+  "opciones": {
+   "a": "AVAC.",
+   "b": "AVAD.",
+   "c": "AVPP.",
+   "d": "Esperanza de vida."
+  },
+  "correcta": "b",
+  "cita": "Indicadores de salud",
+  "explicacion": "Mide la carga de enfermedad. El AVPP solo cuenta la muerte prematura.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE07-B017",
+  "enunciado": "Para comparar el coste y los resultados de dos tratamientos en evaluación económica se usan los:",
+  "opciones": {
+   "a": "Índices de Friz.",
+   "b": "Percentiles.",
+   "c": "AVPP.",
+   "d": "AVAC."
+  },
+  "correcta": "d",
+  "cita": "Indicadores de salud",
+  "explicacion": "Son los años de vida ajustados por calidad.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B018",
+  "enunciado": "En una población de 10.000 personas enferman 400 y mueren 8 por esa enfermedad. La letalidad es del:",
+  "opciones": {
+   "a": "8 %.",
+   "b": "4 %.",
+   "c": "0,08 %.",
+   "d": "2 %."
+  },
+  "correcta": "d",
+  "cita": "Indicadores de salud",
+  "explicacion": "Se divide 8 entre 400. Entre 10.000 sería la mortalidad.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B019",
+  "enunciado": "¿Qué indicador informa de la cantidad y también de la calidad de los años vividos?",
+  "opciones": {
+   "a": "La tasa bruta de mortalidad.",
+   "b": "La tasa de natalidad.",
+   "c": "Los años de vida saludable.",
+   "d": "La incidencia acumulada."
+  },
+  "correcta": "c",
+  "cita": "Indicadores de salud",
+  "explicacion": "Son los años que se espera vivir sin limitaciones.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B020",
+  "enunciado": "La base de datos clínicos de atención primaria del Sistema Nacional de Salud es:",
+  "opciones": {
+   "a": "CMBD.",
+   "b": "BDCAP.",
+   "c": "SIVIRA.",
+   "d": "EPINE."
+  },
+  "correcta": "b",
+  "cita": "Indicadores de salud",
+  "explicacion": "SIVIRA vigila infecciones respiratorias y EPINE, infecciones hospitalarias.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B021",
+  "enunciado": "Según la Encuesta de Salud de España 2023, señale la afirmación correcta:",
+  "opciones": {
+   "a": "El consumo diario de alcohol es mayor en mujeres.",
+   "b": "Fuman a diario más hombres que mujeres.",
+   "c": "La obesidad supera al sobrepeso.",
+   "d": "Fuman a diario más mujeres que hombres."
+  },
+  "correcta": "b",
+  "cita": "Encuesta de Salud de España 2023",
+  "explicacion": "El tabaco diario es del 20,2 % en hombres y del 13,3 % en mujeres.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE07-B022",
+  "enunciado": "En la Encuesta de Salud de España 2023, el exceso de peso en adultos afecta aproximadamente al:",
+  "opciones": {
+   "a": "75 %.",
+   "b": "35 %.",
+   "c": "25 %.",
+   "d": "55 %."
+  },
+  "correcta": "d",
+  "cita": "Encuesta de Salud de España 2023",
+  "explicacion": "Suma el sobrepeso, 39,8 %, y la obesidad, 15,2 %.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B023",
+  "enunciado": "Los datos de hipertensión de las encuestas de salud suelen ser inferiores a los reales porque:",
+  "opciones": {
+   "a": "Solo se pregunta a menores de 40 años.",
+   "b": "Muchas personas no saben que la padecen.",
+   "c": "La hipertensión produce siempre síntomas.",
+   "d": "Se mide la tensión con aparatos sin calibrar."
+  },
+  "correcta": "b",
+  "cita": "Encuesta de Salud de España 2023",
+  "explicacion": "Son datos declarados por los encuestados, no medidos.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B024",
+  "enunciado": "La pregunta «¿a cuántas personas afecta el problema?» corresponde al criterio de:",
+  "opciones": {
+   "a": "Vulnerabilidad.",
+   "b": "Magnitud.",
+   "c": "Trascendencia.",
+   "d": "Coste."
+  },
+  "correcta": "b",
+  "cita": "Priorización de problemas de salud",
+  "explicacion": "La trascendencia mira la gravedad y la preocupación social.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE07-B025",
+  "enunciado": "Un problema muy frecuente para el que no existe ninguna intervención eficaz tiene:",
+  "opciones": {
+   "a": "Baja magnitud y alta vulnerabilidad.",
+   "b": "Baja magnitud y baja trascendencia.",
+   "c": "Alta magnitud y alta vulnerabilidad.",
+   "d": "Alta magnitud y baja vulnerabilidad."
+  },
+  "correcta": "d",
+  "cita": "Priorización de problemas de salud",
+  "explicacion": "La vulnerabilidad es la posibilidad de modificar el problema.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B026",
+  "enunciado": "En el método de Hanlon, con A = 6, B = 8, C = 1 y D = 1, la puntuación es:",
+  "opciones": {
+   "a": "15.",
+   "b": "48.",
+   "c": "14.",
+   "d": "7."
+  },
+  "correcta": "c",
+  "cita": "Priorización de problemas de salud",
+  "explicacion": "La fórmula es (A + B) × C × D.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B027",
+  "enunciado": "En el método de Hanlon, el componente B valora:",
+  "opciones": {
+   "a": "El coste del programa.",
+   "b": "La factibilidad de la solución.",
+   "c": "La severidad del problema.",
+   "d": "La magnitud del problema."
+  },
+  "correcta": "c",
+  "cita": "Priorización de problemas de salud",
+  "explicacion": "A es la magnitud, C la eficacia de la solución y D la factibilidad.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B028",
+  "enunciado": "Las siglas PEARL, en el método de Hanlon, sirven para valorar:",
+  "opciones": {
+   "a": "La magnitud.",
+   "b": "La eficacia.",
+   "c": "La severidad.",
+   "d": "La factibilidad."
+  },
+  "correcta": "d",
+  "cita": "Priorización de problemas de salud",
+  "explicacion": "Pertinencia, economía, aceptabilidad, recursos y legalidad.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE07-B029",
+  "enunciado": "La primera etapa de la planificación sanitaria es:",
+  "opciones": {
+   "a": "La fijación de objetivos.",
+   "b": "La priorización.",
+   "c": "El análisis de la situación.",
+   "d": "La evaluación."
+  },
+  "correcta": "c",
+  "cita": "Priorización de problemas de salud",
+  "explicacion": "Sin conocer los problemas no se puede priorizar.",
+  "temas": {
+   "sacyl-enf": 107
+  },
+  "probable": false
+ }
+]

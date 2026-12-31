@@ -1,0 +1,597 @@
+[
+ {
+  "id": "ENFE27-N001",
+  "enunciado": "Un paciente de 60 kg se quema a las 10:00 el 30 % de su superficie. Llega a las 12:00. Según Parkland, antes de las 18:00 debe recibir:",
+  "opciones": {
+   "a": "7.200 ml.",
+   "b": "1.800 ml.",
+   "c": "3.600 ml.",
+   "d": "2.700 ml."
+  },
+  "correcta": "c",
+  "cita": "Fórmula de Parkland",
+  "explicacion": "4 × 60 × 30 = 7.200 ml. La mitad se da en las 8 primeras horas desde la quemadura, no desde la llegada.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE27-N002",
+  "enunciado": "Paciente en asistolia con vía venosa. Tras iniciar la RCP se administra:",
+  "opciones": {
+   "a": "Amiodarona 300 mg.",
+   "b": "Una descarga de 200 J.",
+   "c": "Atropina 3 mg.",
+   "d": "Adrenalina 1 mg cuanto antes."
+  },
+  "correcta": "d",
+  "cita": "ERC 2025",
+  "explicacion": "La asistolia no se desfibrila, la amiodarona es para ritmos desfibrilables y la atropina ya no se recomienda.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE27-N003",
+  "enunciado": "Hipotensión, yugulares llenas y tonos cardiacos apagados tras una puñalada en el tórax sugieren:",
+  "opciones": {
+   "a": "Taponamiento cardiaco.",
+   "b": "Shock neurogénico.",
+   "c": "Shock hipovolémico.",
+   "d": "Shock séptico."
+  },
+  "correcta": "a",
+  "cita": "Tríada de Beck",
+  "explicacion": "En la hipovolemia las yugulares están vacías.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE27-N004",
+  "enunciado": "Durante la RCP con el paciente ya intubado:",
+  "opciones": {
+   "a": "Se comprime sin pausas y se ventila 10 veces por minuto.",
+   "b": "Se ventila 30 veces por minuto.",
+   "c": "Se detienen las compresiones en cada ventilación.",
+   "d": "Se mantiene la relación 30:2."
+  },
+  "correcta": "a",
+  "cita": "Soporte vital avanzado",
+  "explicacion": "La relación 30:2 se usa mientras no hay una vía aérea avanzada.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-N005",
+  "enunciado": "En un paciente rescatado de un garaje con humo, la saturación por pulsioximetría es del 99 %. La enfermera debe:",
+  "opciones": {
+   "a": "Administrar oxígeno al 100 % y medir la carboxihemoglobina.",
+   "b": "Descartar la intoxicación por el valor normal.",
+   "c": "Retirar el oxígeno.",
+   "d": "Dar carbón activado."
+  },
+  "correcta": "a",
+  "cita": "Intoxicación por monóxido de carbono",
+  "explicacion": "El pulsioxímetro confunde la carboxihemoglobina con oxihemoglobina.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-N006",
+  "enunciado": "Un paciente politraumatizado tiene hematoma detrás de la oreja y sale líquido claro por la nariz. Está contraindicada:",
+  "opciones": {
+   "a": "La vía orogástrica.",
+   "b": "La elevación de la cabeza a 30 grados.",
+   "c": "La medición de la glucemia.",
+   "d": "La sonda nasogástrica."
+  },
+  "correcta": "d",
+  "cita": "Fractura de base de cráneo",
+  "explicacion": "La sonda podría entrar en el cráneo. Se usa la vía orogástrica.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-N007",
+  "enunciado": "En una quemadura reciente por agua caliente en el antebrazo, lo primero es:",
+  "opciones": {
+   "a": "Romper las ampollas.",
+   "b": "Aplicar hielo.",
+   "c": "Poner una pomada.",
+   "d": "Enfriar con agua corriente 20 minutos."
+  },
+  "correcta": "d",
+  "cita": "Primera asistencia al quemado",
+  "explicacion": "El hielo produce más daño y la pomada dificulta la valoración.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-N008",
+  "enunciado": "Tras una picadura, un paciente presenta urticaria, estridor y tensión de 70/40. El primer fármaco es:",
+  "opciones": {
+   "a": "Dexclorfeniramina.",
+   "b": "Salbutamol.",
+   "c": "Adrenalina intramuscular.",
+   "d": "Metilprednisolona intravenosa."
+  },
+  "correcta": "c",
+  "cita": "Anafilaxia",
+  "explicacion": "Los demás son complementarios y no deben retrasarla.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-N009",
+  "enunciado": "Un adulto atragantado no puede toser ni hablar y está consciente. Se realizan:",
+  "opciones": {
+   "a": "Un barrido a ciegas con el dedo.",
+   "b": "Treinta compresiones torácicas.",
+   "c": "Cinco golpes en la espalda y cinco compresiones abdominales.",
+   "d": "Dos ventilaciones."
+  },
+  "correcta": "c",
+  "cita": "Obstrucción de la vía aérea",
+  "explicacion": "Las compresiones torácicas de RCP se inician si pierde la conciencia. El barrido a ciegas puede empeorar la obstrucción.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-N010",
+  "enunciado": "¿Qué tóxico NO se adsorbe con carbón activado?",
+  "opciones": {
+   "a": "El paracetamol.",
+   "b": "El diazepam.",
+   "c": "La aspirina.",
+   "d": "El litio."
+  },
+  "correcta": "d",
+  "cita": "Carbón activado",
+  "explicacion": "Tampoco adsorbe hierro, alcoholes ni cáusticos.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B001",
+  "enunciado": "La tríada letal del politraumatizado está formada por:",
+  "opciones": {
+   "a": "Hipotensión, yugulares llenas y tonos apagados.",
+   "b": "Hipertermia, alcalosis e hipertensión.",
+   "c": "Hipoxia, hiperglucemia y fiebre.",
+   "d": "Hipotermia, acidosis y coagulopatía."
+  },
+  "correcta": "d",
+  "cita": "Politraumatizado",
+  "explicacion": "Cada componente agrava a los otros dos.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE27-B002",
+  "enunciado": "En un neumotórax abierto, el apósito se fija por:",
+  "opciones": {
+   "a": "Dos lados.",
+   "b": "Un lado.",
+   "c": "Tres lados.",
+   "d": "Los cuatro lados."
+  },
+  "correcta": "c",
+  "cita": "Politraumatizado",
+  "explicacion": "Permite la salida del aire.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B003",
+  "enunciado": "Un paciente llega con un cuchillo clavado en el abdomen. Lo correcto es:",
+  "opciones": {
+   "a": "Empujarlo para frenar la hemorragia.",
+   "b": "Moverlo para valorar la profundidad.",
+   "c": "Fijarlo sin retirarlo.",
+   "d": "Retirarlo con cuidado."
+  },
+  "correcta": "c",
+  "cita": "Politraumatizado",
+  "explicacion": "Puede estar taponando un vaso.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B004",
+  "enunciado": "Para conservar un dedo amputado se debe:",
+  "opciones": {
+   "a": "Sumergirlo en alcohol.",
+   "b": "Ponerlo en contacto directo con hielo.",
+   "c": "Envolverlo en gasa húmeda, en una bolsa y sobre hielo.",
+   "d": "Congelarlo."
+  },
+  "correcta": "c",
+  "cita": "Politraumatizado",
+  "explicacion": "El contacto directo con el hielo daña el tejido.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B005",
+  "enunciado": "Una quemadura blanquecina, seca, dura e indolora es:",
+  "opciones": {
+   "a": "De primer grado.",
+   "b": "Epidérmica.",
+   "c": "Subdérmica o de tercer grado.",
+   "d": "Dérmica superficial."
+  },
+  "correcta": "c",
+  "cita": "Quemados",
+  "explicacion": "Destruye las terminaciones nerviosas.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE27-B006",
+  "enunciado": "Un adulto se quema toda la pierna derecha y el brazo derecho. La superficie quemada es:",
+  "opciones": {
+   "a": "27 %.",
+   "b": "36 %.",
+   "c": "13,5 %.",
+   "d": "18 %."
+  },
+  "correcta": "a",
+  "cita": "Quemados",
+  "explicacion": "18 % de la pierna y 9 % del brazo.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B007",
+  "enunciado": "Tras una quemadura eléctrica es prioritario:",
+  "opciones": {
+   "a": "Vendar y dar el alta.",
+   "b": "Aplicar pomada antibiótica.",
+   "c": "Dar líquidos por boca.",
+   "d": "Monitorizar el electrocardiograma."
+  },
+  "correcta": "d",
+  "cita": "Quemados",
+  "explicacion": "El daño interno suele ser mayor que el visible.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B008",
+  "enunciado": "Un quemado en un espacio cerrado presenta ronquera y hollín en la nariz. Hay que prever:",
+  "opciones": {
+   "a": "Intubación precoz.",
+   "b": "Oxígeno a bajo flujo.",
+   "c": "Solo vigilancia en casa.",
+   "d": "Alta con analgesia."
+  },
+  "correcta": "a",
+  "cita": "Quemados",
+  "explicacion": "Indica una lesión por inhalación.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B009",
+  "enunciado": "Gasto cardiaco bajo, resistencias altas y yugulares vacías corresponden al shock:",
+  "opciones": {
+   "a": "Hipovolémico.",
+   "b": "Cardiogénico.",
+   "c": "Obstructivo.",
+   "d": "Neurogénico."
+  },
+  "correcta": "a",
+  "cita": "Shock",
+  "explicacion": "En los otros dos con gasto bajo, las yugulares están llenas.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE27-B010",
+  "enunciado": "La embolia pulmonar masiva produce un shock de tipo:",
+  "opciones": {
+   "a": "Obstructivo.",
+   "b": "Hipovolémico.",
+   "c": "Distributivo.",
+   "d": "Anafiláctico."
+  },
+  "correcta": "a",
+  "cita": "Shock",
+  "explicacion": "También el taponamiento y el neumotórax a tensión.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B011",
+  "enunciado": "Un paciente séptico sigue con hipotensión tras los líquidos. El vasopresor de primera elección es:",
+  "opciones": {
+   "a": "Noradrenalina.",
+   "b": "Adrenalina intramuscular.",
+   "c": "Atropina.",
+   "d": "Dobutamina."
+  },
+  "correcta": "a",
+  "cita": "Shock",
+  "explicacion": "La tensión arterial media objetivo es de unos 65 mmHg.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B012",
+  "enunciado": "En la sospecha de sepsis, los hemocultivos se extraen:",
+  "opciones": {
+   "a": "Antes del antibiótico.",
+   "b": "Solo si hay hipotermia.",
+   "c": "A las 24 horas.",
+   "d": "Después de la primera dosis."
+  },
+  "correcta": "a",
+  "cita": "Shock",
+  "explicacion": "Sin que esto retrase el antibiótico.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B013",
+  "enunciado": "Un paciente de 70 kg en shock orina 15 ml en una hora. Esta diuresis es:",
+  "opciones": {
+   "a": "La esperada.",
+   "b": "Excesiva.",
+   "c": "Normal.",
+   "d": "Insuficiente."
+  },
+  "correcta": "d",
+  "cita": "Shock",
+  "explicacion": "El objetivo es de 0,5 ml/kg/h, es decir, 35 ml.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B014",
+  "enunciado": "El antídoto de la intoxicación por paracetamol es:",
+  "opciones": {
+   "a": "Naloxona.",
+   "b": "Atropina.",
+   "c": "N-acetilcisteína.",
+   "d": "Flumazenilo."
+  },
+  "correcta": "c",
+  "cita": "Intoxicaciones",
+  "explicacion": "Protege el hígado.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE27-B015",
+  "enunciado": "Un agricultor presenta miosis, sialorrea, diarrea, broncorrea y bradicardia. El tratamiento es:",
+  "opciones": {
+   "a": "Fomepizol.",
+   "b": "Glucagón.",
+   "c": "Vitamina K.",
+   "d": "Atropina y oximas."
+  },
+  "correcta": "d",
+  "cita": "Intoxicaciones",
+  "explicacion": "Es una intoxicación por organofosforados.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B016",
+  "enunciado": "Un niño ha bebido un producto desatascador. ¿Qué está contraindicado?",
+  "opciones": {
+   "a": "Provocar el vómito.",
+   "b": "Vigilar la vía aérea.",
+   "c": "Retirarle la ropa manchada.",
+   "d": "Llamar a Toxicología."
+  },
+  "correcta": "a",
+  "cita": "Intoxicaciones",
+  "explicacion": "Tampoco se da carbón, ni se lava, ni se neutraliza.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B017",
+  "enunciado": "El glucagón se utiliza como antídoto en la intoxicación por:",
+  "opciones": {
+   "a": "Digoxina.",
+   "b": "Betabloqueantes.",
+   "c": "Hierro.",
+   "d": "Heparina."
+  },
+  "correcta": "b",
+  "cita": "Intoxicaciones",
+  "explicacion": "La heparina se revierte con protamina.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B018",
+  "enunciado": "La profundidad de las compresiones torácicas en el adulto debe ser de:",
+  "opciones": {
+   "a": "7 a 8 cm.",
+   "b": "3 a 4 cm.",
+   "c": "2 a 3 cm.",
+   "d": "5 a 6 cm."
+  },
+  "correcta": "d",
+  "cita": "Parada y soporte vital básico",
+  "explicacion": "Con una frecuencia de 100 a 120 por minuto.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE27-B019",
+  "enunciado": "Una persona inconsciente hace respiraciones agónicas (gasping). Hay que:",
+  "opciones": {
+   "a": "Darle agua.",
+   "b": "Ponerla en posición lateral.",
+   "c": "Esperar dos minutos.",
+   "d": "Iniciar la RCP."
+  },
+  "correcta": "d",
+  "cita": "Parada y soporte vital básico",
+  "explicacion": "El gasping no es una respiración normal.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B020",
+  "enunciado": "En una embarazada con atragantamiento grave y consciente, las compresiones se hacen en:",
+  "opciones": {
+   "a": "El tórax.",
+   "b": "El abdomen.",
+   "c": "El epigastrio.",
+   "d": "El hipocondrio."
+  },
+  "correcta": "a",
+  "cita": "Parada y soporte vital básico",
+  "explicacion": "También en personas con obesidad.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B021",
+  "enunciado": "¿Cuál es un ritmo no desfibrilable?",
+  "opciones": {
+   "a": "Actividad eléctrica sin pulso.",
+   "b": "Taquicardia ventricular sin pulso.",
+   "c": "Fibrilación ventricular.",
+   "d": "Torsión de puntas sin pulso."
+  },
+  "correcta": "a",
+  "cita": "Soporte vital avanzado",
+  "explicacion": "La asistolia tampoco se desfibrila.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE27-B022",
+  "enunciado": "La dosis de amiodarona tras la tercera descarga es de:",
+  "opciones": {
+   "a": "100 mg.",
+   "b": "1 mg.",
+   "c": "150 mg.",
+   "d": "300 mg."
+  },
+  "correcta": "d",
+  "cita": "Soporte vital avanzado",
+  "explicacion": "Tras la quinta se dan 150 mg.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B023",
+  "enunciado": "¿Cuál no forma parte de las causas reversibles de parada (4 H y 4 T)?",
+  "opciones": {
+   "a": "Hipovolemia.",
+   "b": "Neumotórax a tensión.",
+   "c": "Hipoxia.",
+   "d": "Hiperglucemia."
+  },
+  "correcta": "d",
+  "cita": "Soporte vital avanzado",
+  "explicacion": "Las otras tres se deben buscar durante la RCP.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B024",
+  "enunciado": "Durante la RCP de un paciente intubado, la capnografía sube de golpe de 15 a 40 mmHg. Sugiere:",
+  "opciones": {
+   "a": "Recuperación de la circulación.",
+   "b": "Desconexión del tubo.",
+   "c": "Intubación esofágica.",
+   "d": "Fatiga del reanimador."
+  },
+  "correcta": "a",
+  "cita": "Soporte vital avanzado",
+  "explicacion": "Hay que comprobarlo en la valoración del ritmo.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE27-B025",
+  "enunciado": "Tras recuperar la circulación, la saturación de oxígeno objetivo es de:",
+  "opciones": {
+   "a": "80-85 %.",
+   "b": "94-98 %.",
+   "c": "88-92 %.",
+   "d": "100 % en todo momento."
+  },
+  "correcta": "b",
+  "cita": "Cuidados tras la resucitación",
+  "explicacion": "Se evitan la hipoxemia y la hiperoxemia.",
+  "temas": {
+   "sacyl-enf": 127
+  },
+  "probable": true
+ }
+]

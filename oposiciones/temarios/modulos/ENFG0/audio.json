@@ -1,0 +1,63 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Cómo es la oposición de Enfermería de Sacyl",
+   "temas": {
+    "sacyl-enf": [
+     0
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Empezamos por las reglas del juego. Son noventa preguntas en ciento treinta minutos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cada fallo resta un tercio, como en otras oposiciones?"
+    },
+    {
+     "p": "A",
+     "t": "No, aquí resta un cuarto. Es un error frecuente. Los blancos no restan."
+    },
+    {
+     "p": "B",
+     "t": "Entonces apruebo con la mitad de los puntos."
+    },
+    {
+     "p": "A",
+     "t": "Tampoco. El corte es el sesenta por ciento de la media de las diez mejores notas. Si el examen es difícil, baja."
+    },
+    {
+     "p": "B",
+     "t": "¿Me puedo dejar algún tema?"
+    },
+    {
+     "p": "A",
+     "t": "No conviene. El tribunal suele poner al menos una pregunta de cada tema. De la parte general habrá quince como máximo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el concurso?"
+    },
+    {
+     "p": "A",
+     "t": "Cien puntos. Sesenta por experiencia, a cero treinta el mes en la sanidad pública, y cuarenta por formación, docencia e investigación."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas para llevarme."
+    },
+    {
+     "p": "A",
+     "t": "Una, el error resta un cuarto. Dos, el corte depende de las diez mejores notas. Tres, haga todos los exámenes oficiales, porque las preguntas se repiten."
+    }
+   ]
+  }
+ ]
+}

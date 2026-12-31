@@ -1,0 +1,682 @@
+[
+ {
+  "id": "ENFE04-N001",
+  "enunciado": "En una distribución con asimetría positiva o a la derecha se cumple que:",
+  "opciones": {
+   "a": "Media < mediana < moda.",
+   "b": "Mediana < moda < media.",
+   "c": "Moda < mediana < media.",
+   "d": "Media = mediana = moda."
+  },
+  "correcta": "c",
+  "cita": "Distribuciones de frecuencias",
+  "explicacion": "La media se desplaza hacia la cola, que está a la derecha. El segundo orden es el de la asimetría negativa.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-N002",
+  "enunciado": "El intervalo de confianza al 95 % de un riesgo relativo es 0,85-1,40. Se concluye que:",
+  "opciones": {
+   "a": "La exposición es un factor de riesgo significativo.",
+   "b": "La asociación no es estadísticamente significativa.",
+   "c": "El tamaño de la muestra es excesivo.",
+   "d": "La exposición es un factor protector significativo."
+  },
+  "correcta": "b",
+  "cita": "Intervalos de confianza",
+  "explicacion": "El intervalo incluye el 1, que indica ausencia de asociación.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-N003",
+  "enunciado": "Para comparar la tensión arterial media de los mismos pacientes antes y después de un programa de ejercicio, con distribución normal, se usa:",
+  "opciones": {
+   "a": "La U de Mann-Whitney.",
+   "b": "La t de Student para datos apareados.",
+   "c": "La prueba de chi-cuadrado.",
+   "d": "El ANOVA de un factor."
+  },
+  "correcta": "b",
+  "cita": "Pruebas estadísticas",
+  "explicacion": "Son dos medidas de las mismas personas. Mann-Whitney es para grupos independientes y chi-cuadrado, para cualitativas.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-N004",
+  "enunciado": "No detectar una diferencia que realmente existe es un error:",
+  "opciones": {
+   "a": "Sistemático.",
+   "b": "Tipo II.",
+   "c": "Tipo I.",
+   "d": "De confusión."
+  },
+  "correcta": "b",
+  "cita": "Contraste de hipótesis",
+  "explicacion": "Se acepta una hipótesis nula que es falsa. Su probabilidad es β.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-N005",
+  "enunciado": "Los días de ingreso de cinco pacientes son 1, 2, 2, 5 y 15. La mediana es:",
+  "opciones": {
+   "a": "2.",
+   "b": "15.",
+   "c": "3.",
+   "d": "5."
+  },
+  "correcta": "a",
+  "cita": "Medidas de tendencia central",
+  "explicacion": "Ordenados los datos, el valor central es el tercero, 2. La media es 5.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-N006",
+  "enunciado": "En una distribución normal, aproximadamente el 95 % de los valores está entre la media y:",
+  "opciones": {
+   "a": "± 0,5 desviaciones típicas.",
+   "b": "± 1,96 desviaciones típicas.",
+   "c": "± 1 desviación típica.",
+   "d": "± 3 desviaciones típicas."
+  },
+  "correcta": "b",
+  "cita": "Distribución normal",
+  "explicacion": "Con una desviación se abarca el 68 % y con tres, el 99,7 %.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-N007",
+  "enunciado": "El grupo sanguíneo es una variable:",
+  "opciones": {
+   "a": "Cuantitativa continua.",
+   "b": "Cualitativa ordinal.",
+   "c": "Cualitativa nominal.",
+   "d": "Cuantitativa discreta."
+  },
+  "correcta": "c",
+  "cita": "Tipos de variables",
+  "explicacion": "Son categorías sin orden entre ellas.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-N008",
+  "enunciado": "¿Qué coeficiente de correlación indica una relación lineal más fuerte?",
+  "opciones": {
+   "a": "+0,10.",
+   "b": "−0,30.",
+   "c": "+0,60.",
+   "d": "−0,90."
+  },
+  "correcta": "d",
+  "cita": "Correlación de Pearson",
+  "explicacion": "La fuerza la da el valor absoluto. El signo solo indica el sentido.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-N009",
+  "enunciado": "La desviación típica es:",
+  "opciones": {
+   "a": "El valor que más se repite.",
+   "b": "El cuadrado de la varianza.",
+   "c": "La raíz cuadrada de la varianza.",
+   "d": "La diferencia entre el máximo y el mínimo."
+  },
+  "correcta": "c",
+  "cita": "Medidas de dispersión",
+  "explicacion": "La diferencia entre extremos es el rango y el valor más repetido, la moda.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-N010",
+  "enunciado": "Para estudiar si existe relación entre ser fumador (sí o no) y tener flebitis (sí o no) se utiliza:",
+  "opciones": {
+   "a": "t de Student.",
+   "b": "Correlación de Pearson.",
+   "c": "Kruskal-Wallis.",
+   "d": "Chi-cuadrado."
+  },
+  "correcta": "d",
+  "cita": "Pruebas estadísticas",
+  "explicacion": "Son dos variables cualitativas. Las demás requieren al menos una cuantitativa u ordinal.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-N011",
+  "enunciado": "Aumentar el tamaño de la muestra reduce:",
+  "opciones": {
+   "a": "La variable de confusión.",
+   "b": "El sesgo de selección.",
+   "c": "El error aleatorio.",
+   "d": "El error sistemático."
+  },
+  "correcta": "c",
+  "cita": "Tipos de error",
+  "explicacion": "Los sesgos son fallos del diseño y persisten aunque haya más casos.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B001",
+  "enunciado": "El número de caídas de un paciente en un año es una variable:",
+  "opciones": {
+   "a": "Cuantitativa discreta.",
+   "b": "Cualitativa nominal.",
+   "c": "Cuantitativa continua.",
+   "d": "Cualitativa ordinal."
+  },
+  "correcta": "a",
+  "cita": "Variables y escalas de medida",
+  "explicacion": "Solo admite números enteros.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-B002",
+  "enunciado": "El estadio de una úlcera por presión (I, II, III y IV) es una variable:",
+  "opciones": {
+   "a": "Cuantitativa discreta.",
+   "b": "Cuantitativa continua.",
+   "c": "Cualitativa ordinal.",
+   "d": "Cualitativa nominal."
+  },
+  "correcta": "c",
+  "cita": "Variables y escalas de medida",
+  "explicacion": "Son categorías con un orden.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B003",
+  "enunciado": "La glucemia capilar expresada en mg/dl es una variable:",
+  "opciones": {
+   "a": "Cualitativa ordinal.",
+   "b": "Dicotómica.",
+   "c": "Cuantitativa discreta.",
+   "d": "Cuantitativa continua."
+  },
+  "correcta": "d",
+  "cita": "Variables y escalas de medida",
+  "explicacion": "Puede tomar cualquier valor dentro de un intervalo.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B004",
+  "enunciado": "En un estudio sobre el efecto del ejercicio en la tensión arterial, la variable dependiente es:",
+  "opciones": {
+   "a": "La edad.",
+   "b": "La tensión arterial.",
+   "c": "El ejercicio.",
+   "d": "El centro de salud."
+  },
+  "correcta": "b",
+  "cita": "Variables y escalas de medida",
+  "explicacion": "La dependiente es el efecto que se mide y la independiente, la exposición.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B005",
+  "enunciado": "Una variable que se relaciona con la exposición y con el efecto y falsea la asociación es:",
+  "opciones": {
+   "a": "De confusión.",
+   "b": "Ordinal.",
+   "c": "Independiente.",
+   "d": "Dependiente."
+  },
+  "correcta": "a",
+  "cita": "Variables y escalas de medida",
+  "explicacion": "El café y el cáncer de pulmón parecen asociados a causa del tabaco.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B006",
+  "enunciado": "Las edades de cinco pacientes son 40, 42, 44, 46 y 98 años. ¿Qué medida resume mejor el grupo?",
+  "opciones": {
+   "a": "La varianza.",
+   "b": "La media.",
+   "c": "La mediana.",
+   "d": "El rango."
+  },
+  "correcta": "c",
+  "cita": "Tendencia central, posición y dispersión",
+  "explicacion": "El valor extremo eleva la media, pero no afecta a la mediana.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-B007",
+  "enunciado": "La única medida de tendencia central aplicable a una variable nominal es:",
+  "opciones": {
+   "a": "La moda.",
+   "b": "La mediana.",
+   "c": "El percentil 50.",
+   "d": "La media."
+  },
+  "correcta": "a",
+  "cita": "Tendencia central, posición y dispersión",
+  "explicacion": "Las categorías no se pueden sumar ni ordenar.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B008",
+  "enunciado": "Calcule la media de los valores 4, 6, 6, 8 y 11:",
+  "opciones": {
+   "a": "7.",
+   "b": "7,5.",
+   "c": "8.",
+   "d": "6."
+  },
+  "correcta": "a",
+  "cita": "Tendencia central, posición y dispersión",
+  "explicacion": "La suma es 35 y se divide entre 5.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B009",
+  "enunciado": "El percentil 50 coincide con:",
+  "opciones": {
+   "a": "La mediana y el segundo cuartil.",
+   "b": "La moda y el tercer cuartil.",
+   "c": "La media y el primer cuartil.",
+   "d": "El rango intercuartílico."
+  },
+  "correcta": "a",
+  "cita": "Tendencia central, posición y dispersión",
+  "explicacion": "Deja por debajo a la mitad de los casos.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B010",
+  "enunciado": "Un lactante está en el percentil 10 de peso. Esto significa que:",
+  "opciones": {
+   "a": "Pesa un 10 % menos de lo normal.",
+   "b": "Pesa más que el 90 % de los niños de su edad y sexo.",
+   "c": "Ha perdido el 10 % de su peso.",
+   "d": "Pesa más que el 10 % de los niños de su edad y sexo."
+  },
+  "correcta": "d",
+  "cita": "Tendencia central, posición y dispersión",
+  "explicacion": "El percentil indica el porcentaje que queda por debajo.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B011",
+  "enunciado": "Para comparar la variabilidad del peso y de la talla de un grupo se usa:",
+  "opciones": {
+   "a": "El coeficiente de variación.",
+   "b": "El rango.",
+   "c": "La desviación típica.",
+   "d": "La varianza."
+  },
+  "correcta": "a",
+  "cita": "Tendencia central, posición y dispersión",
+  "explicacion": "No tiene unidades, por lo que permite comparar variables distintas.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-B012",
+  "enunciado": "El rango intercuartílico es la diferencia entre:",
+  "opciones": {
+   "a": "El valor máximo y el mínimo.",
+   "b": "La media y la mediana.",
+   "c": "El percentil 75 y el percentil 25.",
+   "d": "El percentil 90 y el percentil 10."
+  },
+  "correcta": "c",
+  "cita": "Tendencia central, posición y dispersión",
+  "explicacion": "Acompaña a la mediana cuando la distribución es asimétrica.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B013",
+  "enunciado": "La raíz cuadrada de la varianza es:",
+  "opciones": {
+   "a": "La desviación típica.",
+   "b": "El error estándar.",
+   "c": "El coeficiente de variación.",
+   "d": "El rango."
+  },
+  "correcta": "a",
+  "cita": "Tendencia central, posición y dispersión",
+  "explicacion": "Se expresa en las mismas unidades que la variable.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B014",
+  "enunciado": "En una distribución normal, entre la media y más o menos una desviación típica se encuentra aproximadamente:",
+  "opciones": {
+   "a": "El 50 % de los casos.",
+   "b": "El 68 % de los casos.",
+   "c": "El 99 % de los casos.",
+   "d": "El 95 % de los casos."
+  },
+  "correcta": "b",
+  "cita": "Distribución normal y representación gráfica",
+  "explicacion": "El 95 % corresponde a 1,96 desviaciones.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-B015",
+  "enunciado": "La tensión sistólica de una población es normal, con media 120 y desviación típica 10. Aproximadamente el 95 % tendrá entre:",
+  "opciones": {
+   "a": "100 y 140.",
+   "b": "115 y 125.",
+   "c": "110 y 130.",
+   "d": "90 y 150."
+  },
+  "correcta": "a",
+  "cita": "Distribución normal y representación gráfica",
+  "explicacion": "Son dos desviaciones típicas a cada lado.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B016",
+  "enunciado": "Una distribución más apuntada que la normal se llama:",
+  "opciones": {
+   "a": "Bimodal.",
+   "b": "Platicúrtica.",
+   "c": "Leptocúrtica.",
+   "d": "Mesocúrtica."
+  },
+  "correcta": "c",
+  "cita": "Distribución normal y representación gráfica",
+  "explicacion": "La platicúrtica es más plana y la mesocúrtica, igual que la normal.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B017",
+  "enunciado": "¿Qué gráfico es adecuado para representar el peso, una variable continua?",
+  "opciones": {
+   "a": "Histograma.",
+   "b": "Diagrama de sectores.",
+   "c": "Diagrama de barras separadas.",
+   "d": "Pictograma."
+  },
+  "correcta": "a",
+  "cita": "Distribución normal y representación gráfica",
+  "explicacion": "En el histograma las barras van juntas.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B018",
+  "enunciado": "El diagrama de caja y bigotes muestra:",
+  "opciones": {
+   "a": "La mediana, los cuartiles y los valores extremos.",
+   "b": "La relación entre dos variables cualitativas.",
+   "c": "La media y el error estándar.",
+   "d": "La supervivencia acumulada."
+  },
+  "correcta": "a",
+  "cita": "Distribución normal y representación gráfica",
+  "explicacion": "Resume la posición y la dispersión.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B019",
+  "enunciado": "Para ver la relación entre la edad y la tensión arterial de cada paciente se utiliza:",
+  "opciones": {
+   "a": "Un histograma.",
+   "b": "Un diagrama de caja.",
+   "c": "Una nube de puntos.",
+   "d": "Un diagrama de sectores."
+  },
+  "correcta": "c",
+  "cita": "Distribución normal y representación gráfica",
+  "explicacion": "Cada punto representa los dos valores de un paciente.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B020",
+  "enunciado": "La diferencia de medias entre dos grupos tiene un intervalo de confianza al 95 % de 2 a 8. Se concluye que:",
+  "opciones": {
+   "a": "La diferencia es significativa, porque no incluye el 0.",
+   "b": "No se puede saber sin conocer la moda.",
+   "c": "No es significativa, porque no incluye el 1.",
+   "d": "No es significativa, porque el intervalo es ancho."
+  },
+  "correcta": "a",
+  "cita": "Intervalos de confianza y contraste de hipótesis",
+  "explicacion": "En diferencias, el valor sin efecto es el 0; en razones, el 1.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-B021",
+  "enunciado": "El error estándar de la media disminuye cuando:",
+  "opciones": {
+   "a": "Se eleva el nivel de confianza.",
+   "b": "Aumenta la variabilidad.",
+   "c": "Aumenta el tamaño de la muestra.",
+   "d": "Disminuye el tamaño de la muestra."
+  },
+  "correcta": "c",
+  "cita": "Intervalos de confianza y contraste de hipótesis",
+  "explicacion": "Es la desviación típica dividida entre la raíz del tamaño muestral.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B022",
+  "enunciado": "Un estudio obtiene p = 0,30 con un nivel de significación de 0,05. Lo correcto es:",
+  "opciones": {
+   "a": "Aceptar la hipótesis alternativa.",
+   "b": "Rechazar la hipótesis nula.",
+   "c": "No rechazar la hipótesis nula.",
+   "d": "Afirmar que los tratamientos son iguales."
+  },
+  "correcta": "c",
+  "cita": "Intervalos de confianza y contraste de hipótesis",
+  "explicacion": "No encontrar diferencias no demuestra la igualdad.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B023",
+  "enunciado": "La potencia de un estudio es la probabilidad de:",
+  "opciones": {
+   "a": "Rechazar la hipótesis nula cuando es cierta.",
+   "b": "No detectar una diferencia que existe.",
+   "c": "Detectar una diferencia que existe.",
+   "d": "Obtener una muestra representativa."
+  },
+  "correcta": "c",
+  "cita": "Intervalos de confianza y contraste de hipótesis",
+  "explicacion": "Se calcula como 1 menos beta.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B024",
+  "enunciado": "Un sesgo de medida en un estudio:",
+  "opciones": {
+   "a": "Solo afecta a estudios cualitativos.",
+   "b": "Desaparece con una muestra mayor.",
+   "c": "Es un error aleatorio.",
+   "d": "No se corrige aumentando la muestra."
+  },
+  "correcta": "d",
+  "cita": "Intervalos de confianza y contraste de hipótesis",
+  "explicacion": "Es un error sistemático y procede del diseño.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B025",
+  "enunciado": "Para comparar la glucemia media de dos grupos independientes con distribución normal se usa:",
+  "opciones": {
+   "a": "La t de Student.",
+   "b": "La prueba de Friedman.",
+   "c": "La chi-cuadrado.",
+   "d": "La prueba de Wilcoxon."
+  },
+  "correcta": "a",
+  "cita": "Elección de la prueba estadística",
+  "explicacion": "Si no hubiera normalidad, se usaría la U de Mann-Whitney.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE04-B026",
+  "enunciado": "Para comparar el dolor medio de cuatro grupos independientes con distribución normal se usa:",
+  "opciones": {
+   "a": "ANOVA.",
+   "b": "Kaplan-Meier.",
+   "c": "t de Student apareada.",
+   "d": "Correlación de Pearson."
+  },
+  "correcta": "a",
+  "cita": "Elección de la prueba estadística",
+  "explicacion": "Con más de dos grupos se usa el análisis de la varianza.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B027",
+  "enunciado": "El equivalente no paramétrico de la t de Student para datos apareados es:",
+  "opciones": {
+   "a": "U de Mann-Whitney.",
+   "b": "Kruskal-Wallis.",
+   "c": "Wilcoxon.",
+   "d": "Spearman."
+  },
+  "correcta": "c",
+  "cita": "Elección de la prueba estadística",
+  "explicacion": "Mann-Whitney se usa con grupos independientes.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B028",
+  "enunciado": "¿Qué prueba comprueba si una variable sigue una distribución normal?",
+  "opciones": {
+   "a": "Kappa.",
+   "b": "Kolmogorov-Smirnov.",
+   "c": "Log-rank.",
+   "d": "Friedman."
+  },
+  "correcta": "b",
+  "cita": "Elección de la prueba estadística",
+  "explicacion": "También se usa Shapiro-Wilk en muestras pequeñas.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE04-B029",
+  "enunciado": "Un coeficiente de Pearson de −0,85 entre horas de ejercicio y peso indica:",
+  "opciones": {
+   "a": "Una relación inversa y fuerte.",
+   "b": "Ausencia de relación.",
+   "c": "Una relación directa y fuerte.",
+   "d": "Que el ejercicio causa la pérdida de peso."
+  },
+  "correcta": "a",
+  "cita": "Elección de la prueba estadística",
+  "explicacion": "El signo indica el sentido; la correlación no demuestra causalidad.",
+  "temas": {
+   "sacyl-enf": 104
+  },
+  "probable": false
+ }
+]

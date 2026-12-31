@@ -1,0 +1,682 @@
+[
+ {
+  "id": "ENFE21-N001",
+  "enunciado": "En la escala de Barthel, una puntuación de 25 indica una dependencia:",
+  "opciones": {
+   "a": "Grave.",
+   "b": "Total.",
+   "c": "Leve.",
+   "d": "Moderada."
+  },
+  "correcta": "a",
+  "cita": "Índice de Barthel",
+  "explicacion": "Total es menos de 20, grave de 20 a 35, moderada de 40 a 55 y leve desde 60.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE21-N002",
+  "enunciado": "¿Qué escala es adecuada para el cribado de depresión en una persona mayor sin demencia?",
+  "opciones": {
+   "a": "Pfeiffer.",
+   "b": "Yesavage.",
+   "c": "Tinetti.",
+   "d": "Lawton."
+  },
+  "correcta": "b",
+  "cita": "Valoración geriátrica integral",
+  "explicacion": "Pfeiffer valora la cognición, Tinetti la marcha y Lawton las actividades instrumentales.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE21-N003",
+  "enunciado": "Un mayor puntúa 18 en el MNA. Su estado nutricional es:",
+  "opciones": {
+   "a": "Riesgo de malnutrición.",
+   "b": "Malnutrición.",
+   "c": "Sobrepeso.",
+   "d": "Normal."
+  },
+  "correcta": "a",
+  "cita": "Mini Nutritional Assessment",
+  "explicacion": "El riesgo va de 17 a 23,5. Por debajo de 17 hay malnutrición.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE21-N004",
+  "enunciado": "Un mayor con creatinina normal puede tener el filtrado glomerular bajo porque:",
+  "opciones": {
+   "a": "Aumenta su masa renal.",
+   "b": "Tiene menos masa muscular y produce menos creatinina.",
+   "c": "Bebe más agua.",
+   "d": "Elimina más creatinina."
+  },
+  "correcta": "b",
+  "cita": "Envejecimiento renal",
+  "explicacion": "Por eso se calcula el filtrado estimado y se ajustan las dosis.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-N005",
+  "enunciado": "¿Qué capacidad suele mantenerse mejor en el envejecimiento normal?",
+  "opciones": {
+   "a": "La atención dividida.",
+   "b": "La velocidad de respuesta.",
+   "c": "La memoria reciente.",
+   "d": "El vocabulario."
+  },
+  "correcta": "d",
+  "cita": "Inteligencia cristalizada",
+  "explicacion": "Depende de la experiencia. Las otras tres tienden a disminuir.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-N006",
+  "enunciado": "Manejar el dinero y la medicación son actividades:",
+  "opciones": {
+   "a": "Instrumentales.",
+   "b": "Reflejas.",
+   "c": "Avanzadas.",
+   "d": "Básicas."
+  },
+  "correcta": "a",
+  "cita": "Valoración funcional",
+  "explicacion": "Las básicas son comer, asearse, vestirse o usar el retrete.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-N007",
+  "enunciado": "No era un área del Plan Gerontológico Nacional:",
+  "opciones": {
+   "a": "Participación.",
+   "b": "Cultura y ocio.",
+   "c": "Pensiones.",
+   "d": "La vivienda colectiva obligatoria."
+  },
+  "correcta": "d",
+  "cita": "Plan Gerontológico Nacional, 1992",
+  "explicacion": "Las cinco áreas fueron pensiones, salud, servicios sociales, cultura y ocio, y participación.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-N008",
+  "enunciado": "En Katz, un paciente clasificado como A es:",
+  "opciones": {
+   "a": "Independiente en todas las funciones.",
+   "b": "Dependiente para bañarse.",
+   "c": "No clasificable.",
+   "d": "Dependiente en todas las funciones."
+  },
+  "correcta": "a",
+  "cita": "Índice de Katz",
+  "explicacion": "La escala va de la A, independiente, a la G, dependiente en las seis funciones.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-N009",
+  "enunciado": "Al hablar con una persona con presbiacusia conviene:",
+  "opciones": {
+   "a": "Dirigirse solo al acompañante.",
+   "b": "Gritar cerca del oído.",
+   "c": "Hablar en tono agudo.",
+   "d": "Situarse de frente, con voz clara y grave, sin gritar."
+  },
+  "correcta": "d",
+  "cita": "Comunicación con la persona mayor",
+  "explicacion": "Pierde los sonidos agudos, y gritar los eleva y distorsiona el mensaje.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-N010",
+  "enunciado": "Una mujer de 82 años que vive sola y es autónoma, camina a 0,6 m/s y ha perdido peso sin querer. Se considera:",
+  "opciones": {
+   "a": "Gran dependiente.",
+   "b": "Sana.",
+   "c": "Frágil.",
+   "d": "Paciente geriátrica."
+  },
+  "correcta": "c",
+  "cita": "Fragilidad",
+  "explicacion": "Es independiente, pero su velocidad de marcha y su pérdida de peso anuncian riesgo de discapacidad.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B001",
+  "enunciado": "Señale la opción falsa sobre el envejecimiento:",
+  "opciones": {
+   "a": "Ocurre al mismo ritmo en todas las personas.",
+   "b": "Reduce la reserva funcional.",
+   "c": "Es progresivo.",
+   "d": "Es universal."
+  },
+  "correcta": "a",
+  "cita": "Envejecer",
+  "explicacion": "Es heterogéneo entre personas y entre órganos.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE21-B002",
+  "enunciado": "Una persona de 84 años es independiente, pero tiene alto riesgo de discapacidad. Se considera un anciano:",
+  "opciones": {
+   "a": "Sano.",
+   "b": "Geriátrico.",
+   "c": "Frágil.",
+   "d": "Enfermo."
+  },
+  "correcta": "c",
+  "cita": "Envejecer",
+  "explicacion": "El paciente geriátrico ya es dependiente.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B003",
+  "enunciado": "La teoría social que defiende que mantener roles y ocupaciones favorece el envejecimiento es la de:",
+  "opciones": {
+   "a": "La desvinculación.",
+   "b": "Los radicales libres.",
+   "c": "Los telómeros.",
+   "d": "La actividad."
+  },
+  "correcta": "d",
+  "cita": "Envejecer",
+  "explicacion": "Es de Havighurst.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B004",
+  "enunciado": "La teoría de la desvinculación fue formulada por:",
+  "opciones": {
+   "a": "Atchley.",
+   "b": "Havighurst.",
+   "c": "Folstein.",
+   "d": "Cumming y Henry."
+  },
+  "correcta": "d",
+  "cita": "Envejecer",
+  "explicacion": "Sostiene que el mayor y la sociedad se alejan de forma mutua.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B005",
+  "enunciado": "La Década del Envejecimiento Saludable declarada por la OMS y Naciones Unidas abarca:",
+  "opciones": {
+   "a": "2011-2020.",
+   "b": "2026-2035.",
+   "c": "2021-2030.",
+   "d": "2016-2025."
+  },
+  "correcta": "c",
+  "cita": "Envejecer",
+  "explicacion": "Su centro es la capacidad funcional.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B006",
+  "enunciado": "¿Qué cambio se produce en el envejecimiento normal?",
+  "opciones": {
+   "a": "Aumento del agua corporal.",
+   "b": "Aumento de la masa muscular.",
+   "c": "Aumento de la capacidad vital.",
+   "d": "Aumento del volumen residual."
+  },
+  "correcta": "d",
+  "cita": "Cambios fisiológicos",
+  "explicacion": "La capacidad vital disminuye.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE21-B007",
+  "enunciado": "Los fármacos liposolubles actúan más tiempo en el anciano porque:",
+  "opciones": {
+   "a": "Aumenta la proporción de grasa.",
+   "b": "Aumenta el agua corporal.",
+   "c": "Disminuye la grasa.",
+   "d": "Aumenta el filtrado glomerular."
+  },
+  "correcta": "a",
+  "cita": "Cambios fisiológicos",
+  "explicacion": "El tejido graso los acumula.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B008",
+  "enunciado": "La valvulopatía más frecuente en la persona mayor es:",
+  "opciones": {
+   "a": "La estenosis tricuspídea.",
+   "b": "La insuficiencia pulmonar.",
+   "c": "La estenosis mitral.",
+   "d": "La estenosis aórtica."
+  },
+  "correcta": "d",
+  "cita": "Cambios fisiológicos",
+  "explicacion": "Se debe a la calcificación de la válvula.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B009",
+  "enunciado": "La pérdida de audición propia de la edad afecta primero a:",
+  "opciones": {
+   "a": "Todas las frecuencias por igual.",
+   "b": "Los sonidos fuertes.",
+   "c": "Los sonidos agudos.",
+   "d": "Los sonidos graves."
+  },
+  "correcta": "c",
+  "cita": "Cambios fisiológicos",
+  "explicacion": "Se llama presbiacusia.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B010",
+  "enunciado": "Un hombre de 86 años está confuso desde ayer, sin fiebre ni tos. Una causa que hay que descartar es:",
+  "opciones": {
+   "a": "Una presbicia.",
+   "b": "Una sarcopenia.",
+   "c": "Una neumonía.",
+   "d": "Un arco senil."
+  },
+  "correcta": "c",
+  "cita": "Cambios fisiológicos",
+  "explicacion": "En el mayor las enfermedades se presentan de forma atípica.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B011",
+  "enunciado": "La mayor facilidad para deshidratarse de las personas mayores se debe a:",
+  "opciones": {
+   "a": "El menor contenido de agua y la menor sensación de sed.",
+   "b": "El aumento de la función renal.",
+   "c": "La mayor sudoración.",
+   "d": "El aumento de la masa muscular."
+  },
+  "correcta": "a",
+  "cita": "Cambios fisiológicos",
+  "explicacion": "Conviene ofrecer líquidos aunque no los pidan.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B012",
+  "enunciado": "En cuanto al sueño, es propio del envejecimiento normal:",
+  "opciones": {
+   "a": "Un sueño más superficial y fragmentado.",
+   "b": "La desaparición de los despertares.",
+   "c": "Dormir doce horas seguidas.",
+   "d": "Un aumento del sueño profundo."
+  },
+  "correcta": "a",
+  "cita": "Cambios fisiológicos",
+  "explicacion": "Se debe valorar antes de recurrir a fármacos.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B013",
+  "enunciado": "La capacidad para resolver con rapidez problemas nuevos corresponde a la inteligencia:",
+  "opciones": {
+   "a": "Emocional.",
+   "b": "Cristalizada.",
+   "c": "Social.",
+   "d": "Fluida."
+  },
+  "correcta": "d",
+  "cita": "Cambios psicológicos, sociales y patológicos",
+  "explicacion": "Disminuye con la edad; la cristalizada se mantiene.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE21-B014",
+  "enunciado": "El trato desigual a una persona por su edad se denomina:",
+  "opciones": {
+   "a": "Desvinculación.",
+   "b": "Edadismo.",
+   "c": "Etnocentrismo.",
+   "d": "Regresión."
+  },
+  "correcta": "b",
+  "cita": "Cambios psicológicos, sociales y patológicos",
+  "explicacion": "Incluye el lenguaje infantil y las decisiones tomadas sin contar con ella.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B015",
+  "enunciado": "Según Erikson, la crisis de la vejez es:",
+  "opciones": {
+   "a": "Generatividad frente a estancamiento.",
+   "b": "Intimidad frente a aislamiento.",
+   "c": "Integridad frente a desesperación.",
+   "d": "Identidad frente a confusión."
+  },
+  "correcta": "c",
+  "cita": "Cambios psicológicos, sociales y patológicos",
+  "explicacion": "La generatividad es propia de la edad adulta media.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B016",
+  "enunciado": "Se habla de polimedicación cuando una persona toma de forma habitual al menos:",
+  "opciones": {
+   "a": "5 fármacos.",
+   "b": "2 fármacos.",
+   "c": "3 fármacos.",
+   "d": "12 fármacos."
+  },
+  "correcta": "a",
+  "cita": "Cambios psicológicos, sociales y patológicos",
+  "explicacion": "Aumenta el riesgo de caídas, interacciones y errores.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B017",
+  "enunciado": "Las esferas de la valoración geriátrica integral son:",
+  "opciones": {
+   "a": "Preventiva, curativa, paliativa y social.",
+   "b": "Aguda, crónica, frágil y terminal.",
+   "c": "Física, económica, legal y espiritual.",
+   "d": "Clínica, funcional, mental y social."
+  },
+  "correcta": "d",
+  "cita": "Valoración geriátrica integral",
+  "explicacion": "Finaliza con un plan de intervención.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE21-B018",
+  "enunciado": "Un paciente con 45 puntos en el índice de Barthel tiene una dependencia:",
+  "opciones": {
+   "a": "Total.",
+   "b": "Grave.",
+   "c": "Leve.",
+   "d": "Moderada."
+  },
+  "correcta": "d",
+  "cita": "Valoración geriátrica integral",
+  "explicacion": "El intervalo es de 40 a 55.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B019",
+  "enunciado": "Un paciente que se desplaza en silla de ruedas y es independiente en todo lo demás obtiene en Barthel un máximo de:",
+  "opciones": {
+   "a": "80.",
+   "b": "60.",
+   "c": "100.",
+   "d": "90."
+  },
+  "correcta": "d",
+  "cita": "Valoración geriátrica integral",
+  "explicacion": "No puntúa por caminar ni por escaleras.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B020",
+  "enunciado": "¿Cuál de estas escalas valora la situación social?",
+  "opciones": {
+   "a": "Lawton y Brody.",
+   "b": "Pfeiffer.",
+   "c": "Tinetti.",
+   "d": "Gijón."
+  },
+  "correcta": "d",
+  "cita": "Valoración geriátrica integral",
+  "explicacion": "También la escala OARS de recursos sociales.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B021",
+  "enunciado": "Un paciente comete 5 errores en el cuestionario de Pfeiffer y sabe leer. El resultado indica:",
+  "opciones": {
+   "a": "Sospecha de deterioro cognitivo.",
+   "b": "Situación normal.",
+   "c": "Riesgo de caídas.",
+   "d": "Depresión."
+  },
+  "correcta": "a",
+  "cita": "Valoración geriátrica integral",
+  "explicacion": "El punto de corte es de 3 o más errores.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B022",
+  "enunciado": "La versión corta del MNA da 10 puntos. El estado nutricional es de:",
+  "opciones": {
+   "a": "Riesgo de malnutrición.",
+   "b": "Desnutrición.",
+   "c": "Normalidad.",
+   "d": "Obesidad."
+  },
+  "correcta": "a",
+  "cita": "Valoración geriátrica integral",
+  "explicacion": "Entre 8 y 11 hay riesgo.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B023",
+  "enunciado": "En el SPPB, una puntuación inferior a 10 sugiere:",
+  "opciones": {
+   "a": "Fragilidad.",
+   "b": "Desnutrición.",
+   "c": "Riesgo social.",
+   "d": "Demencia."
+  },
+  "correcta": "a",
+  "cita": "Valoración geriátrica integral",
+  "explicacion": "Valora equilibrio, velocidad de la marcha y levantarse de la silla.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B024",
+  "enunciado": "¿Qué escala valora la capacidad de una persona para usar el teléfono o hacer la compra?",
+  "opciones": {
+   "a": "Norton.",
+   "b": "Lawton y Brody.",
+   "c": "Barthel.",
+   "d": "Katz."
+  },
+  "correcta": "b",
+  "cita": "Valoración geriátrica integral",
+  "explicacion": "Son actividades instrumentales.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B025",
+  "enunciado": "En el deterioro funcional habitual, la última función que se pierde es:",
+  "opciones": {
+   "a": "El vestido.",
+   "b": "El uso del retrete.",
+   "c": "El baño.",
+   "d": "La alimentación."
+  },
+  "correcta": "d",
+  "cita": "Valoración geriátrica integral",
+  "explicacion": "La primera suele ser el baño.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B026",
+  "enunciado": "La intervención más eficaz en una persona frágil es:",
+  "opciones": {
+   "a": "La restricción de proteínas.",
+   "b": "El reposo en cama.",
+   "c": "El ejercicio multicomponente.",
+   "d": "La sujeción preventiva."
+  },
+  "correcta": "c",
+  "cita": "Cuidados según la situación",
+  "explicacion": "Se une a la nutrición y a la revisión de fármacos.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE21-B027",
+  "enunciado": "La Ley 39/2006 establece como grado II de dependencia:",
+  "opciones": {
+   "a": "La gran dependencia.",
+   "b": "La dependencia leve.",
+   "c": "La dependencia moderada.",
+   "d": "La dependencia severa."
+  },
+  "correcta": "d",
+  "cita": "Cuidados según la situación",
+  "explicacion": "El I es moderada y el III, gran dependencia.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B028",
+  "enunciado": "El Plan Gerontológico Nacional se publicó en:",
+  "opciones": {
+   "a": "1992.",
+   "b": "2003.",
+   "c": "1978.",
+   "d": "2006."
+  },
+  "correcta": "a",
+  "cita": "El Plan Gerontológico Nacional",
+  "explicacion": "Lo elaboró el INSERSO.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE21-B029",
+  "enunciado": "¿Cuál de las siguientes es un área del Plan Gerontológico Nacional?",
+  "opciones": {
+   "a": "Medio ambiente.",
+   "b": "Investigación biomédica.",
+   "c": "Defensa del consumidor.",
+   "d": "Cultura y ocio."
+  },
+  "correcta": "d",
+  "cita": "El Plan Gerontológico Nacional",
+  "explicacion": "Las otras son pensiones, salud, servicios sociales y participación.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE21-B030",
+  "enunciado": "La ley de atención y protección a las personas mayores de Castilla y León es la:",
+  "opciones": {
+   "a": "Ley 41/2002.",
+   "b": "Ley 39/2006.",
+   "c": "Ley 5/2003.",
+   "d": "Ley 8/2010."
+  },
+  "correcta": "c",
+  "cita": "El Plan Gerontológico Nacional",
+  "explicacion": "La Ley 39/2006 es la estatal de dependencia.",
+  "temas": {
+   "sacyl-enf": 121
+  },
+  "probable": false
+ }
+]

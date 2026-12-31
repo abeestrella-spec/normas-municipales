@@ -1,0 +1,34 @@
+#C Variables y escalas de medida
+!El número de caídas de un paciente en un año es una variable: | Cuantitativa discreta | Cuantitativa continua | Cualitativa ordinal | Cualitativa nominal | Solo admite números enteros
+El estadio de una úlcera por presión (I, II, III y IV) es una variable: | Cualitativa ordinal | Cualitativa nominal | Cuantitativa discreta | Cuantitativa continua | Son categorías con un orden
+La glucemia capilar expresada en mg/dl es una variable: | Cuantitativa continua | Cuantitativa discreta | Cualitativa ordinal | Dicotómica | Puede tomar cualquier valor dentro de un intervalo
+En un estudio sobre el efecto del ejercicio en la tensión arterial, la variable dependiente es: | La tensión arterial | El ejercicio | La edad | El centro de salud | La dependiente es el efecto que se mide y la independiente, la exposición
+Una variable que se relaciona con la exposición y con el efecto y falsea la asociación es: | De confusión | Independiente | Dependiente | Ordinal | El café y el cáncer de pulmón parecen asociados a causa del tabaco
+#C Tendencia central, posición y dispersión
+!Las edades de cinco pacientes son 40, 42, 44, 46 y 98 años. ¿Qué medida resume mejor el grupo? | La mediana | La media | El rango | La varianza | El valor extremo eleva la media, pero no afecta a la mediana
+La única medida de tendencia central aplicable a una variable nominal es: | La moda | La media | La mediana | El percentil 50 | Las categorías no se pueden sumar ni ordenar
+Calcule la media de los valores 4, 6, 6, 8 y 11: | 7 | 6 | 8 | 7,5 | La suma es 35 y se divide entre 5
+El percentil 50 coincide con: | La mediana y el segundo cuartil | La media y el primer cuartil | La moda y el tercer cuartil | El rango intercuartílico | Deja por debajo a la mitad de los casos
+Un lactante está en el percentil 10 de peso. Esto significa que: | Pesa más que el 10 % de los niños de su edad y sexo | Pesa un 10 % menos de lo normal | Pesa más que el 90 % de los niños de su edad y sexo | Ha perdido el 10 % de su peso | El percentil indica el porcentaje que queda por debajo
+!Para comparar la variabilidad del peso y de la talla de un grupo se usa: | El coeficiente de variación | La varianza | La desviación típica | El rango | No tiene unidades, por lo que permite comparar variables distintas
+El rango intercuartílico es la diferencia entre: | El percentil 75 y el percentil 25 | El valor máximo y el mínimo | La media y la mediana | El percentil 90 y el percentil 10 | Acompaña a la mediana cuando la distribución es asimétrica
+La raíz cuadrada de la varianza es: | La desviación típica | El error estándar | El coeficiente de variación | El rango | Se expresa en las mismas unidades que la variable
+#C Distribución normal y representación gráfica
+!En una distribución normal, entre la media y más o menos una desviación típica se encuentra aproximadamente: | El 68 % de los casos | El 50 % de los casos | El 95 % de los casos | El 99 % de los casos | El 95 % corresponde a 1,96 desviaciones
+La tensión sistólica de una población es normal, con media 120 y desviación típica 10. Aproximadamente el 95 % tendrá entre: | 100 y 140 | 110 y 130 | 90 y 150 | 115 y 125 | Son dos desviaciones típicas a cada lado
+Una distribución más apuntada que la normal se llama: | Leptocúrtica | Platicúrtica | Mesocúrtica | Bimodal | La platicúrtica es más plana y la mesocúrtica, igual que la normal
+¿Qué gráfico es adecuado para representar el peso, una variable continua? | Histograma | Diagrama de sectores | Diagrama de barras separadas | Pictograma | En el histograma las barras van juntas
+El diagrama de caja y bigotes muestra: | La mediana, los cuartiles y los valores extremos | La media y el error estándar | La relación entre dos variables cualitativas | La supervivencia acumulada | Resume la posición y la dispersión
+Para ver la relación entre la edad y la tensión arterial de cada paciente se utiliza: | Una nube de puntos | Un diagrama de sectores | Un histograma | Un diagrama de caja | Cada punto representa los dos valores de un paciente
+#C Intervalos de confianza y contraste de hipótesis
+!La diferencia de medias entre dos grupos tiene un intervalo de confianza al 95 % de 2 a 8. Se concluye que: | La diferencia es significativa, porque no incluye el 0 | No es significativa, porque no incluye el 1 | No es significativa, porque el intervalo es ancho | No se puede saber sin conocer la moda | En diferencias, el valor sin efecto es el 0; en razones, el 1
+El error estándar de la media disminuye cuando: | Aumenta el tamaño de la muestra | Aumenta la variabilidad | Disminuye el tamaño de la muestra | Se eleva el nivel de confianza | Es la desviación típica dividida entre la raíz del tamaño muestral
+Un estudio obtiene p = 0,30 con un nivel de significación de 0,05. Lo correcto es: | No rechazar la hipótesis nula | Rechazar la hipótesis nula | Afirmar que los tratamientos son iguales | Aceptar la hipótesis alternativa | No encontrar diferencias no demuestra la igualdad
+La potencia de un estudio es la probabilidad de: | Detectar una diferencia que existe | Rechazar la hipótesis nula cuando es cierta | No detectar una diferencia que existe | Obtener una muestra representativa | Se calcula como 1 menos beta
+Un sesgo de medida en un estudio: | No se corrige aumentando la muestra | Desaparece con una muestra mayor | Es un error aleatorio | Solo afecta a estudios cualitativos | Es un error sistemático y procede del diseño
+#C Elección de la prueba estadística
+!Para comparar la glucemia media de dos grupos independientes con distribución normal se usa: | La t de Student | La chi-cuadrado | La prueba de Wilcoxon | La prueba de Friedman | Si no hubiera normalidad, se usaría la U de Mann-Whitney
+Para comparar el dolor medio de cuatro grupos independientes con distribución normal se usa: | ANOVA | t de Student apareada | Correlación de Pearson | Kaplan-Meier | Con más de dos grupos se usa el análisis de la varianza
+El equivalente no paramétrico de la t de Student para datos apareados es: | Wilcoxon | U de Mann-Whitney | Kruskal-Wallis | Spearman | Mann-Whitney se usa con grupos independientes
+¿Qué prueba comprueba si una variable sigue una distribución normal? | Kolmogorov-Smirnov | Log-rank | Friedman | Kappa | También se usa Shapiro-Wilk en muestras pequeñas
+Un coeficiente de Pearson de −0,85 entre horas de ejercicio y peso indica: | Una relación inversa y fuerte | Una relación directa y fuerte | Ausencia de relación | Que el ejercicio causa la pérdida de peso | El signo indica el sentido; la correlación no demuestra causalidad

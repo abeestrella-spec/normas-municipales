@@ -1,0 +1,631 @@
+[
+ {
+  "id": "ENFE42-N001",
+  "enunciado": "Una mujer de 68 años tiene dolor intenso de un ojo, vómitos, halos y la pupila en midriasis media. Se sospecha:",
+  "opciones": {
+   "a": "Catarata.",
+   "b": "Hiposfagma.",
+   "c": "Glaucoma agudo de ángulo cerrado.",
+   "d": "Conjuntivitis vírica."
+  },
+  "correcta": "c",
+  "cita": "Ojo rojo",
+  "explicacion": "Es una urgencia. La conjuntivitis no baja la visión ni causa vómitos.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE42-N002",
+  "enunciado": "Un paciente tiene hipoacusia en el oído izquierdo. El Rinne izquierdo es negativo y el Weber va a la izquierda. La pérdida es:",
+  "opciones": {
+   "a": "Neurosensorial en el izquierdo.",
+   "b": "Neurosensorial en los dos.",
+   "c": "De conducción en el izquierdo.",
+   "d": "De conducción en el derecho."
+  },
+  "correcta": "c",
+  "cita": "Acumetría",
+  "explicacion": "En la de conducción, el Weber se desplaza al oído enfermo y el hueso se oye mejor que el aire.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE42-N003",
+  "enunciado": "Un paciente debe ponerse un colirio y una pomada en el mismo ojo. Lo correcto es:",
+  "opciones": {
+   "a": "Primero el colirio, esperar unos 5 minutos y después la pomada.",
+   "b": "Mezclarlos.",
+   "c": "Primero la pomada y enseguida el colirio.",
+   "d": "Los dos a la vez para ahorrar tiempo."
+  },
+  "correcta": "a",
+  "cita": "Administración oftálmica",
+  "explicacion": "La pomada deja una capa que impide la absorción de la gota.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE42-N004",
+  "enunciado": "Tras la cirugía de cataratas, el paciente debe acudir de urgencia si:",
+  "opciones": {
+   "a": "Nota una leve sensación de arenilla el primer día.",
+   "b": "Tiene dolor creciente y pierde visión.",
+   "c": "Lagrimea un poco.",
+   "d": "Le molesta el sol."
+  },
+  "correcta": "b",
+  "cita": "Endoftalmitis",
+  "explicacion": "Es una infección grave del interior del ojo.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-N005",
+  "enunciado": "¿Qué paciente con glaucoma debe avisar antes de usar timolol en colirio?",
+  "opciones": {
+   "a": "El que tiene alergia al polen sin asma.",
+   "b": "El que tiene miopía.",
+   "c": "El que tiene asma.",
+   "d": "El que tiene artrosis."
+  },
+  "correcta": "c",
+  "cita": "Betabloqueantes tópicos",
+  "explicacion": "Se absorbe y puede causar broncoespasmo y bradicardia.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-N006",
+  "enunciado": "Está contraindicada la irrigación del oído en un paciente con:",
+  "opciones": {
+   "a": "Presbiacusia.",
+   "b": "Audífono en el otro oído.",
+   "c": "Tapón de cera reblandecido.",
+   "d": "Perforación del tímpano."
+  },
+  "correcta": "d",
+  "cita": "Extracción de cerumen",
+  "explicacion": "El agua pasaría al oído medio y podría infectarlo.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-N007",
+  "enunciado": "Un trozo de metal está clavado en el globo ocular. La actuación correcta es:",
+  "opciones": {
+   "a": "Extraerlo con pinzas.",
+   "b": "Tapar con un vendaje compresivo.",
+   "c": "Lavar a chorro fuerte.",
+   "d": "No retirarlo, cubrir sin presionar y derivar de urgencia."
+  },
+  "correcta": "d",
+  "cita": "Traumatismo ocular penetrante",
+  "explicacion": "Retirarlo o apretar puede vaciar el contenido del ojo.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-N008",
+  "enunciado": "Para instilar gotas en el oído de un niño de 18 meses, el pabellón se tracciona:",
+  "opciones": {
+   "a": "No se mueve.",
+   "b": "Hacia arriba y atrás.",
+   "c": "Hacia delante.",
+   "d": "Hacia abajo y atrás."
+  },
+  "correcta": "d",
+  "cita": "Gotas óticas",
+  "explicacion": "En el menor de 3 años el conducto tiene otra dirección.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-N009",
+  "enunciado": "¿Qué dato distingue la otitis externa de la media?",
+  "opciones": {
+   "a": "El tímpano abombado.",
+   "b": "La fiebre alta.",
+   "c": "El dolor al presionar el trago.",
+   "d": "El catarro previo."
+  },
+  "correcta": "c",
+  "cita": "Otitis",
+  "explicacion": "Los otros tres orientan a la otitis media.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-N010",
+  "enunciado": "Un miope de 10 dioptrías ve destellos y una sombra lateral fija, sin dolor. Se debe:",
+  "opciones": {
+   "a": "Citar en un mes.",
+   "b": "Derivar de urgencia a oftalmología.",
+   "c": "Cambiar la graduación.",
+   "d": "Aplicar calor."
+  },
+  "correcta": "b",
+  "cita": "Desprendimiento de retina",
+  "explicacion": "Cuanto antes se opere, más visión se conserva.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B001",
+  "enunciado": "Un joven ve mal de lejos y bien de cerca. Su defecto se corrige con lentes:",
+  "opciones": {
+   "a": "Cilíndricas.",
+   "b": "Divergentes.",
+   "c": "Convergentes.",
+   "d": "Prismáticas."
+  },
+  "correcta": "b",
+  "cita": "Defectos de refracción y párpados",
+  "explicacion": "Es una miopía.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE42-B002",
+  "enunciado": "La pérdida de acomodación a partir de los 40-45 años se llama:",
+  "opciones": {
+   "a": "Ambliopía.",
+   "b": "Astigmatismo.",
+   "c": "Hipermetropía.",
+   "d": "Presbicia."
+  },
+  "correcta": "d",
+  "cita": "Defectos de refracción y párpados",
+  "explicacion": "Dificulta la visión de cerca.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B003",
+  "enunciado": "Un bulto en el párpado, crónico y sin dolor, es:",
+  "opciones": {
+   "a": "Una blefaritis.",
+   "b": "Un hiposfagma.",
+   "c": "Un chalazión.",
+   "d": "Un orzuelo."
+  },
+  "correcta": "c",
+  "cita": "Defectos de refracción y párpados",
+  "explicacion": "El orzuelo es agudo y doloroso.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B004",
+  "enunciado": "Un paciente presenta picor intenso en los dos ojos, lagrimeo y visión normal en primavera. La sospecha es:",
+  "opciones": {
+   "a": "Queratitis.",
+   "b": "Conjuntivitis bacteriana.",
+   "c": "Glaucoma agudo.",
+   "d": "Conjuntivitis alérgica."
+  },
+  "correcta": "d",
+  "cita": "Ojo rojo",
+  "explicacion": "El picor es el síntoma principal.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE42-B005",
+  "enunciado": "Una portadora de lentillas tiene dolor, fotofobia y tinción positiva con fluoresceína. Presenta:",
+  "opciones": {
+   "a": "Conjuntivitis alérgica.",
+   "b": "Hiposfagma.",
+   "c": "Queratitis.",
+   "d": "Blefaritis."
+  },
+  "correcta": "c",
+  "cita": "Ojo rojo",
+  "explicacion": "La fluoresceína tiñe los defectos de la córnea.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B006",
+  "enunciado": "En la conjuntivitis, el ojo se limpia:",
+  "opciones": {
+   "a": "Frotando con una toalla.",
+   "b": "Del externo al interno, con la misma gasa.",
+   "c": "Con alcohol diluido.",
+   "d": "Del ángulo interno al externo, con una gasa por ojo."
+  },
+  "correcta": "d",
+  "cita": "Ojo rojo",
+  "explicacion": "Evita contaminar el lagrimal y el otro ojo.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B007",
+  "enunciado": "Una úlcera corneal en forma de rama (dendrítica) se debe a:",
+  "opciones": {
+   "a": "Estafilococo.",
+   "b": "Alergia al polen.",
+   "c": "Herpes simple.",
+   "d": "Un cuerpo extraño."
+  },
+  "correcta": "c",
+  "cita": "Ojo rojo",
+  "explicacion": "No se dan corticoides sin valoración del oftalmólogo.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B008",
+  "enunciado": "La presión intraocular normal es de:",
+  "opciones": {
+   "a": "2-8 mmHg.",
+   "b": "10-21 mmHg.",
+   "c": "40-50 mmHg.",
+   "d": "25-35 mmHg."
+  },
+  "correcta": "b",
+  "cita": "Glaucoma, retina y cristalino",
+  "explicacion": "Por encima aumenta el riesgo de glaucoma.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE42-B009",
+  "enunciado": "El glaucoma de ángulo abierto afecta primero a:",
+  "opciones": {
+   "a": "La visión de los colores.",
+   "b": "La acomodación.",
+   "c": "La visión central.",
+   "d": "La visión periférica."
+  },
+  "correcta": "d",
+  "cita": "Glaucoma, retina y cristalino",
+  "explicacion": "Evoluciona sin síntomas.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B010",
+  "enunciado": "¿Qué fármaco está contraindicado en el glaucoma de ángulo cerrado?",
+  "opciones": {
+   "a": "Pilocarpina.",
+   "b": "Acetazolamida.",
+   "c": "Manitol.",
+   "d": "Atropina en colirio."
+  },
+  "correcta": "d",
+  "cita": "Glaucoma, retina y cristalino",
+  "explicacion": "Los midriáticos aumentan el cierre del ángulo.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B011",
+  "enunciado": "Una opacidad del cristalino con pérdida de visión lenta y sin dolor es:",
+  "opciones": {
+   "a": "Glaucoma.",
+   "b": "Desprendimiento de retina.",
+   "c": "Degeneración macular.",
+   "d": "Catarata."
+  },
+  "correcta": "d",
+  "cita": "Glaucoma, retina y cristalino",
+  "explicacion": "Se trata con facoemulsificación.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B012",
+  "enunciado": "La pérdida de la visión central, con líneas que se ven torcidas, orienta a:",
+  "opciones": {
+   "a": "Glaucoma crónico.",
+   "b": "Catarata incipiente.",
+   "c": "Miopía.",
+   "d": "Degeneración macular."
+  },
+  "correcta": "d",
+  "cita": "Glaucoma, retina y cristalino",
+  "explicacion": "Se controla con la rejilla de Amsler.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B013",
+  "enunciado": "Tras una cirugía de retina con gas dentro del ojo, el paciente no puede:",
+  "opciones": {
+   "a": "Ducharse sentado.",
+   "b": "Viajar en avión.",
+   "c": "Ver la televisión.",
+   "d": "Caminar."
+  },
+  "correcta": "b",
+  "cita": "Glaucoma, retina y cristalino",
+  "explicacion": "El gas se expande con la altitud.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B014",
+  "enunciado": "Un colirio se instila en:",
+  "opciones": {
+   "a": "El centro de la córnea.",
+   "b": "El fondo de saco conjuntival inferior.",
+   "c": "El ángulo externo cerrado.",
+   "d": "El borde del párpado superior."
+  },
+  "correcta": "b",
+  "cita": "Técnicas en el ojo",
+  "explicacion": "El envase no debe tocar el ojo.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE42-B015",
+  "enunciado": "Entre dos colirios diferentes en el mismo ojo se debe esperar:",
+  "opciones": {
+   "a": "12 horas.",
+   "b": "5 minutos.",
+   "c": "10 segundos.",
+   "d": "1 hora."
+  },
+  "correcta": "b",
+  "cita": "Técnicas en el ojo",
+  "explicacion": "La pomada se aplica al final.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B016",
+  "enunciado": "En una quemadura ocular química, el lavado se mantiene hasta que el pH es de:",
+  "opciones": {
+   "a": "8,5-9.",
+   "b": "7-7,4.",
+   "c": "5,5-6.",
+   "d": "4-5."
+  },
+  "correcta": "b",
+  "cita": "Técnicas en el ojo",
+  "explicacion": "Se requieren al menos 30 minutos.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B017",
+  "enunciado": "¿Qué sustancia penetra más en el ojo y produce lesiones más graves?",
+  "opciones": {
+   "a": "El suero fisiológico.",
+   "b": "El agua jabonosa.",
+   "c": "Un álcali, como la cal.",
+   "d": "Un ácido débil."
+  },
+  "correcta": "c",
+  "cita": "Técnicas en el ojo",
+  "explicacion": "Los ácidos coagulan las proteínas y limitan su avance.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B018",
+  "enunciado": "Vértigo, acúfenos y pérdida de audición en crisis son propios de:",
+  "opciones": {
+   "a": "La otitis externa.",
+   "b": "La presbiacusia.",
+   "c": "La enfermedad de Ménière.",
+   "d": "El tapón de cera."
+  },
+  "correcta": "c",
+  "cita": "Oído",
+  "explicacion": "Se aconseja poca sal y evitar la cafeína.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE42-B019",
+  "enunciado": "Niño con catarro previo, fiebre y tímpano rojo y abombado. El diagnóstico es:",
+  "opciones": {
+   "a": "Otitis media aguda.",
+   "b": "Mastoiditis crónica.",
+   "c": "Tapón de cera.",
+   "d": "Otitis externa."
+  },
+  "correcta": "a",
+  "cita": "Oído",
+  "explicacion": "Si el tímpano se perfora, el dolor se alivia.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B020",
+  "enunciado": "Un Rinne positivo en ambos oídos y un Weber que se desvía a la derecha indican:",
+  "opciones": {
+   "a": "Hipoacusia neurosensorial izquierda.",
+   "b": "Audición normal.",
+   "c": "Hipoacusia neurosensorial derecha.",
+   "d": "Hipoacusia de conducción izquierda."
+  },
+  "correcta": "a",
+  "cita": "Oído",
+  "explicacion": "En la neurosensorial se desplaza al oído sano.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B021",
+  "enunciado": "El agua para extraer un tapón de cera debe estar a:",
+  "opciones": {
+   "a": "37 °C.",
+   "b": "20 °C.",
+   "c": "10 °C.",
+   "d": "50 °C."
+  },
+  "correcta": "a",
+  "cita": "Oído",
+  "explicacion": "El agua fría provoca vértigo.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B022",
+  "enunciado": "Para comunicarse con una persona con hipoacusia es adecuado:",
+  "opciones": {
+   "a": "Hablar de frente, despacio y con buena luz.",
+   "b": "Hablar mientras se escribe.",
+   "c": "Gritar cerca del oído.",
+   "d": "Taparse la boca."
+  },
+  "correcta": "a",
+  "cita": "Oído",
+  "explicacion": "Facilita la lectura de los labios.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B023",
+  "enunciado": "En el adulto, para instilar gotas óticas se tracciona el pabellón:",
+  "opciones": {
+   "a": "Hacia delante.",
+   "b": "Hacia arriba y atrás.",
+   "c": "Hacia abajo y delante.",
+   "d": "Hacia abajo y atrás."
+  },
+  "correcta": "b",
+  "cita": "Oído",
+  "explicacion": "En menores de 3 años se tracciona hacia abajo y atrás.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B024",
+  "enunciado": "Un paciente con epistaxis debe colocarse:",
+  "opciones": {
+   "a": "Tumbado boca arriba.",
+   "b": "Sentado con la cabeza hacia delante.",
+   "c": "En Trendelenburg.",
+   "d": "Sentado con la cabeza hacia atrás."
+  },
+  "correcta": "b",
+  "cita": "Nariz y garganta",
+  "explicacion": "Evita tragar o aspirar la sangre.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFE42-B025",
+  "enunciado": "¿Cuál es un criterio de Centor para una faringoamigdalitis bacteriana?",
+  "opciones": {
+   "a": "La ausencia de tos.",
+   "b": "La rinorrea.",
+   "c": "La afonía.",
+   "d": "La presencia de tos."
+  },
+  "correcta": "a",
+  "cita": "Nariz y garganta",
+  "explicacion": "Los otros son fiebre, exudado y ganglios anteriores dolorosos.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B026",
+  "enunciado": "Un niño operado de amígdalas traga con mucha frecuencia mientras duerme. Hay que sospechar:",
+  "opciones": {
+   "a": "Dolor de oídos.",
+   "b": "Sangrado.",
+   "c": "Hambre.",
+   "d": "Reflujo."
+  },
+  "correcta": "b",
+  "cita": "Nariz y garganta",
+  "explicacion": "Es un signo precoz de hemorragia.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFE42-B027",
+  "enunciado": "Al tomar un frotis faríngeo se debe evitar tocar:",
+  "opciones": {
+   "a": "La pared posterior de la faringe.",
+   "b": "Las amígdalas.",
+   "c": "El exudado.",
+   "d": "La lengua y la úvula."
+  },
+  "correcta": "d",
+  "cita": "Nariz y garganta",
+  "explicacion": "Contamina la muestra y provoca náuseas.",
+  "temas": {
+   "sacyl-enf": 142
+  },
+  "probable": false
+ }
+]

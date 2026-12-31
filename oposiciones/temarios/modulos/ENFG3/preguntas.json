@@ -1,0 +1,376 @@
+[
+ {
+  "id": "ENFG3-N001",
+  "enunciado": "¿Qué término corresponde a «el soporte de cualquier tipo o clase que contiene un conjunto de datos e informaciones de carácter asistencial»?",
+  "opciones": {
+   "a": "Historia clínica.",
+   "b": "Información clínica.",
+   "c": "Documentación clínica.",
+   "d": "Certificado médico."
+  },
+  "correcta": "c",
+  "cita": "Ley 41/2002, art. 3",
+  "explicacion": "La información es el dato y la historia es el conjunto de documentos.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG3-N002",
+  "enunciado": "Una enfermera consulta por curiosidad la historia de una conocida a la que no atiende. Esta conducta:",
+  "opciones": {
+   "a": "Es legal porque trabaja en el centro.",
+   "b": "Solo es ilegal si copia los datos.",
+   "c": "Es legal si no lo cuenta.",
+   "d": "Vulnera la ley y puede tener consecuencias disciplinarias y penales."
+  },
+  "correcta": "d",
+  "cita": "Ley 41/2002, arts. 7 y 16",
+  "explicacion": "El acceso exige una finalidad asistencial u otra prevista en la ley, y queda registrado.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG3-N003",
+  "enunciado": "Un paciente adulto y capaz dice que no quiere saber su diagnóstico. Se debe:",
+  "opciones": {
+   "a": "Darle el alta.",
+   "b": "Informarle de todos modos.",
+   "c": "Informar solo a la familia.",
+   "d": "Respetarlo, dejar constancia y obtener igualmente su consentimiento para intervenir."
+  },
+  "correcta": "d",
+  "cita": "Ley 41/2002, art. 9.1",
+  "explicacion": "La renuncia tiene límites: su salud, la de terceros, la colectividad y las exigencias del caso.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B001",
+  "enunciado": "Según el artículo 3 de la Ley 41/2002, el «conjunto organizado de profesionales, instalaciones y medios técnicos que realiza actividades y presta servicios» es:",
+  "opciones": {
+   "a": "El centro sanitario.",
+   "b": "El servicio sanitario.",
+   "c": "La historia clínica.",
+   "d": "El médico responsable."
+  },
+  "correcta": "a",
+  "cita": "Ley 41/2002, de autonomía del paciente",
+  "explicacion": "La definición se refiere al cuidado de la salud de pacientes y usuarios.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG3-B002",
+  "enunciado": "La persona que requiere asistencia sanitaria y está sometida a cuidados profesionales es, según la Ley 41/2002:",
+  "opciones": {
+   "a": "El paciente.",
+   "b": "El usuario.",
+   "c": "El beneficiario.",
+   "d": "El representante."
+  },
+  "correcta": "a",
+  "cita": "Ley 41/2002, de autonomía del paciente",
+  "explicacion": "El usuario utiliza servicios de promoción, prevención e información.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B003",
+  "enunciado": "El profesional que coordina la información y la asistencia sanitaria del paciente es:",
+  "opciones": {
+   "a": "El médico responsable.",
+   "b": "El jefe de admisión.",
+   "c": "El trabajador social.",
+   "d": "El director del centro."
+  },
+  "correcta": "a",
+  "cita": "Ley 41/2002, de autonomía del paciente",
+  "explicacion": "Es el interlocutor principal del paciente.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B004",
+  "enunciado": "La información asistencial se da, como regla general, de forma:",
+  "opciones": {
+   "a": "Telefónica.",
+   "b": "Escrita ante testigos.",
+   "c": "Escrita y firmada.",
+   "d": "Verbal, con constancia en la historia clínica."
+  },
+  "correcta": "d",
+  "cita": "Ley 41/2002, de autonomía del paciente",
+  "explicacion": "Artículo 4 de la Ley 41/2002.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B005",
+  "enunciado": "Una paciente autoriza que se informe a su hermano, pero no a su marido. El profesional debe:",
+  "opciones": {
+   "a": "Informar al marido por ser el cónyuge.",
+   "b": "Informar a los dos.",
+   "c": "No informar a ninguno.",
+   "d": "Informar solo al hermano."
+  },
+  "correcta": "d",
+  "cita": "Ley 41/2002, de autonomía del paciente",
+  "explicacion": "Se informa a los allegados en la medida en que lo permite el paciente.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B006",
+  "enunciado": "El médico no informa a un paciente porque conocer su situación puede perjudicar gravemente su salud. Esto se denomina:",
+  "opciones": {
+   "a": "Secreto compartido.",
+   "b": "Necesidad terapéutica.",
+   "c": "Obstinación terapéutica.",
+   "d": "Consentimiento tácito."
+  },
+  "correcta": "b",
+  "cita": "Ley 41/2002, de autonomía del paciente",
+  "explicacion": "Debe constar en la historia y comunicarse a las personas vinculadas.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B007",
+  "enunciado": "El documento que emite el médico responsable al finalizar cada proceso asistencial es:",
+  "opciones": {
+   "a": "La hoja clínico-estadística.",
+   "b": "El consentimiento informado.",
+   "c": "El informe de alta médica.",
+   "d": "El certificado médico."
+  },
+  "correcta": "c",
+  "cita": "Ley 41/2002, de autonomía del paciente",
+  "explicacion": "Incluye el diagnóstico y las recomendaciones terapéuticas.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B008",
+  "enunciado": "Para participar en un proyecto docente, el paciente tiene derecho a:",
+  "opciones": {
+   "a": "Elegir a los alumnos.",
+   "b": "Cobrar una compensación fija.",
+   "c": "Ser advertido previamente.",
+   "d": "Recibir un informe del juez."
+  },
+  "correcta": "c",
+  "cita": "Ley 41/2002, de autonomía del paciente",
+  "explicacion": "No puede suponer un riesgo adicional para su salud.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B009",
+  "enunciado": "¿Cuál de estas actuaciones exige consentimiento por escrito?",
+  "opciones": {
+   "a": "Una intervención quirúrgica.",
+   "b": "Una cura superficial.",
+   "c": "La medición de la glucemia capilar.",
+   "d": "La toma de la tensión arterial."
+  },
+  "correcta": "a",
+  "cita": "Ley 41/2002, de autonomía del paciente",
+  "explicacion": "También los procedimientos invasores.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B010",
+  "enunciado": "En los menores emancipados o mayores de 16 años, en situaciones sin grave riesgo, el consentimiento por representación:",
+  "opciones": {
+   "a": "Lo da el centro.",
+   "b": "Es obligatorio.",
+   "c": "No cabe.",
+   "d": "Lo decide el juez."
+  },
+  "correcta": "c",
+  "cita": "Ley 41/2002, de autonomía del paciente",
+  "explicacion": "Artículo 9.4 de la Ley 41/2002.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B011",
+  "enunciado": "Antes de recabar el consentimiento escrito, el médico debe informar de:",
+  "opciones": {
+   "a": "La vida laboral de los profesionales.",
+   "b": "El número de camas.",
+   "c": "Las contraindicaciones.",
+   "d": "El coste de la prueba."
+  },
+  "correcta": "c",
+  "cita": "Ley 41/2002, de autonomía del paciente",
+  "explicacion": "También de los riesgos probables y las consecuencias relevantes.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B012",
+  "enunciado": "La Ley 41/2002 se aplica en:",
+  "opciones": {
+   "a": "Solo centros de Castilla y León.",
+   "b": "Solo hospitales.",
+   "c": "Solo centros públicos.",
+   "d": "Centros públicos y privados."
+  },
+  "correcta": "d",
+  "cita": "Ley 41/2002, de autonomía del paciente",
+  "explicacion": "Es una ley básica estatal.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B013",
+  "enunciado": "Un paciente rechaza el tratamiento, pero hay cuidados paliativos que el centro puede prestarle y los acepta. En ese caso:",
+  "opciones": {
+   "a": "Pierde su derecho a la asistencia.",
+   "b": "Se avisa a la policía.",
+   "c": "No procede el alta forzosa.",
+   "d": "Se tramita el alta forzosa."
+  },
+  "correcta": "c",
+  "cita": "Ley 41/2002, de autonomía del paciente",
+  "explicacion": "Artículo 21 de la Ley 41/2002.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B014",
+  "enunciado": "Cuando se accede a la historia clínica con fines de investigación, por regla general:",
+  "opciones": {
+   "a": "No es posible el acceso.",
+   "b": "Se separan los datos identificativos de los clínicos.",
+   "c": "Se necesita autorización del hospital de origen.",
+   "d": "Se facilita la historia completa con nombres."
+  },
+  "correcta": "b",
+  "cita": "La historia clínica",
+  "explicacion": "Se preserva el anonimato, salvo consentimiento del paciente.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG3-B015",
+  "enunciado": "¿Cuál de estos documentos es exigible en la historia clínica solo cuando hay hospitalización o así se dispone?",
+  "opciones": {
+   "a": "El informe clínico de alta.",
+   "b": "La anamnesis y la exploración física.",
+   "c": "La evolución.",
+   "d": "Las órdenes médicas."
+  },
+  "correcta": "a",
+  "cita": "La historia clínica",
+  "explicacion": "También el consentimiento informado, el informe de anestesia o el de quirófano.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B016",
+  "enunciado": "La responsabilidad de la custodia de la historia clínica en un centro corresponde a:",
+  "opciones": {
+   "a": "El paciente.",
+   "b": "La dirección del centro.",
+   "c": "El servicio de informática.",
+   "d": "La enfermera de la unidad."
+  },
+  "correcta": "b",
+  "cita": "La historia clínica",
+  "explicacion": "La gestión la realiza la unidad de admisión y documentación clínica.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B017",
+  "enunciado": "Según el Decreto 101/2005, un paciente que ya ha accedido a unos datos de su historia no puede, salvo causa justificada, volver a acceder a los mismos hasta que pasen:",
+  "opciones": {
+   "a": "Cinco años.",
+   "b": "Doce meses.",
+   "c": "Un mes.",
+   "d": "Tres meses."
+  },
+  "correcta": "b",
+  "cita": "Decreto 101/2005, de la historia clínica en Castilla y León",
+  "explicacion": "Artículo 14.4.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": true
+ },
+ {
+  "id": "ENFG3-B018",
+  "enunciado": "Según el Decreto 101/2005, ¿qué documento se conserva de forma indefinida?",
+  "opciones": {
+   "a": "Las órdenes médicas.",
+   "b": "La hoja de interconsulta.",
+   "c": "El informe clínico de alta.",
+   "d": "El gráfico de constantes."
+  },
+  "correcta": "c",
+  "cita": "Decreto 101/2005, de la historia clínica en Castilla y León",
+  "explicacion": "También el consentimiento informado y los informes de quirófano y de anestesia.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "ENFG3-B019",
+  "enunciado": "En la carpeta de la historia clínica, según el Decreto 101/2005, NO debe figurar:",
+  "opciones": {
+   "a": "El diagnóstico.",
+   "b": "Los datos del centro.",
+   "c": "El nombre y los apellidos.",
+   "d": "El número de historia."
+  },
+  "correcta": "a",
+  "cita": "Decreto 101/2005, de la historia clínica en Castilla y León",
+  "explicacion": "Protege la confidencialidad del paciente.",
+  "temas": {
+   "sacyl-enf": 3
+  },
+  "probable": false
+ }
+]

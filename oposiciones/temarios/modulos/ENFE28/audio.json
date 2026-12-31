@@ -1,0 +1,79 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "El accidente del autobús",
+   "temas": {
+    "sacyl-enf": [
+     128
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Autobús volcado, treinta heridos. Es usted la primera en llegar. ¿Qué hace?"
+    },
+    {
+     "p": "B",
+     "t": "Corro al que más grita."
+    },
+    {
+     "p": "A",
+     "t": "No. Primero seguridad, y avisar: qué ha pasado, cuántos heridos y qué hace falta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y después?"
+    },
+    {
+     "p": "A",
+     "t": "START. Con voz fuerte: quien pueda caminar, que venga aquí. Esos son verdes."
+    },
+    {
+     "p": "B",
+     "t": "Me acerco al primero. Respira dieciocho veces por minuto, relleno capilar de cuatro segundos."
+    },
+    {
+     "p": "A",
+     "t": "Más de dos segundos, rojo. No siga mirando y pase al siguiente."
+    },
+    {
+     "p": "B",
+     "t": "Este no respira."
+    },
+    {
+     "p": "A",
+     "t": "Abra la vía aérea. Si respira, rojo. Si no, negro."
+    },
+    {
+     "p": "B",
+     "t": "En una pregunta sobre el manual de Sacyl ponía un herido en coma. Marqué rojo."
+    },
+    {
+     "p": "A",
+     "t": "En ese manual es prioridad dos, amarillo. Ha caído tres veces."
+    },
+    {
+     "p": "B",
+     "t": "¿Dónde cuelgo la tarjeta?"
+    },
+    {
+     "p": "A",
+     "t": "Muñeca, tobillo o cuello. En la ropa, nunca."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas para llevarme."
+    },
+    {
+     "p": "A",
+     "t": "Treinta, dos y obedece. Coma, amarillo si preguntan por el manual. Y no evacuar todo al mismo hospital."
+    }
+   ]
+  }
+ ]
+}

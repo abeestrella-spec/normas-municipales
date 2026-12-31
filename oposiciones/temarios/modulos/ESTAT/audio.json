@@ -1,0 +1,360 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "El Estatuto Marco: clasificación, provisión, situaciones y faltas",
+   "temas": {
+    "sacyl-aux": [
+     8
+    ],
+    "sacyl-adm": [
+     6
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy vamos con el Estatuto Marco, la Ley 55/2003. Es la ley que te dirá qué eres cuando apruebes."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Eso está claro: seré funcionaria de Sacyl."
+    },
+    {
+     "p": "A",
+     "t": "No exactamente. Serás personal estatutario. La ley dice que es una relación funcionarial especial. Se parece a la del funcionario, pero con reglas propias para centros que funcionan las veinticuatro horas: guardias, turnos, jornada complementaria. Y en lo que no prevea, se aplican las normas de función pública."
+    },
+    {
+     "p": "B",
+     "t": "Relación funcionarial especial. ¿Y cuál es el objeto de la ley?"
+    },
+    {
+     "p": "A",
+     "t": "Establecer las bases reguladoras de esa relación funcionarial especial del personal estatutario de los servicios de salud del Sistema Nacional de Salud. Lo preguntaron en noviembre de 2026."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los principios? Supongo que mérito, capacidad y antigüedad."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado. El artículo 4 dice igualdad, mérito, capacidad y publicidad en el acceso. La antigüedad no está. Otros principios: estabilidad en el empleo, libre circulación en el Sistema Nacional de Salud, dedicación prioritaria al servicio público y participación de los sindicatos."
+    },
+    {
+     "p": "B",
+     "t": "Pasemos a la clasificación. Sanitarios y no sanitarios."
+    },
+    {
+     "p": "A",
+     "t": "Casi. Hay tres criterios: la función, el título y el nombramiento. Por la función: sanitario y de gestión y servicios. Por el título: formación universitaria, formación profesional y otro personal. Por el nombramiento: fijo y temporal."
+    },
+    {
+     "p": "B",
+     "t": "El fijo es el que lleva más de tres años."
+    },
+    {
+     "p": "A",
+     "t": "No. El artículo 8 dice que el fijo es el que, una vez superado el proceso selectivo, obtiene un nombramiento para desempeñar con carácter permanente sus funciones. Superar el proceso y nombramiento permanente. Esa es la clave."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los temporales? Interinos, eventuales y sustitutos."
+    },
+    {
+     "p": "A",
+     "t": "Eso era antes de 2022. Desde el Real Decreto-ley 12/2022, el Estatuto Marco habla de interinos y sustitutos. Hay interinidad en tres casos: plaza vacante, hasta tres años; programas temporales, hasta tres años; y exceso o acumulación de tareas, hasta nueve meses dentro de un período de dieciocho."
+    },
+    {
+     "p": "B",
+     "t": "Nueve en dieciocho. ¿Y el sustituto?"
+    },
+    {
+     "p": "A",
+     "t": "Cubre vacaciones, permisos y ausencias con reserva de plaza, la exención de guardias y las reducciones de jornada."
+    },
+    {
+     "p": "B",
+     "t": "Ahora la provisión. Aquí sí sé que todo va por oposición."
+    },
+    {
+     "p": "A",
+     "t": "El artículo 31 dice que, con carácter general, el sistema es el concurso-oposición. La oposición o el concurso se usan cuando son más adecuados. Y los principios de la provisión del artículo 29 suelen preguntarse con la respuesta todas son correctas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los requisitos para presentarse?"
+    },
+    {
+     "p": "A",
+     "t": "Nacionalidad, titulación, capacidad funcional, dieciocho años cumplidos y no superar la edad de jubilación forzosa, y no haber sido separado del servicio en los seis años anteriores. Además hay un cupo no inferior al cinco por ciento para personas con discapacidad."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo se publican los nombramientos de fijos? En el BOE."
+    },
+    {
+     "p": "A",
+     "t": "El Estatuto Marco dice: en la forma que determine cada servicio de salud. Lo preguntaron así en Sacyl Administrativo. En Castilla y León, por Orden del Consejero en el BOCYL, pero eso es la Ley 2/2007."
+    },
+    {
+     "p": "B",
+     "t": "Promoción interna: basta con tener el título."
+    },
+    {
+     "p": "A",
+     "t": "Hace falta el título de igual o superior nivel, estar en servicio activo y tener al menos dos años como fijo en la categoría de procedencia. Para categorías de formación profesional de gestión y servicios puedes acceder sin ese título con cinco años en la categoría de origen y la titulación del grupo inmediatamente inferior, salvo que se exija una habilitación específica. Y los de promoción interna eligen plaza antes que los de turno libre."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la promoción interna temporal?"
+    },
+    {
+     "p": "A",
+     "t": "Es voluntaria y temporal. Cobras las retribuciones de las funciones que haces, salvo los trienios, que siguen siendo los de tu nombramiento original. Y no consolidas nada."
+    },
+    {
+     "p": "B",
+     "t": "Retribuciones. El complemento específico retribuye el nivel del puesto."
+    },
+    {
+     "p": "A",
+     "t": "No, ese es el complemento de destino. Ha salido en 2023 y en 2026. El específico retribuye la dificultad técnica, la dedicación, la responsabilidad, la peligrosidad o la penosidad. Las básicas son sueldo, trienios y dos pagas extraordinarias."
+    },
+    {
+     "p": "B",
+     "t": "Situaciones administrativas. Activo y excedencia."
+    },
+    {
+     "p": "A",
+     "t": "Son seis en el artículo 62: servicio activo, servicios especiales, servicios bajo otro régimen jurídico, excedencia por servicios en el sector público, excedencia voluntaria y suspensión de funciones."
+    },
+    {
+     "p": "B",
+     "t": "Para la excedencia voluntaria basta con pedirla."
+    },
+    {
+     "p": "A",
+     "t": "Por interés particular necesitas cinco años de servicios inmediatamente anteriores, y está subordinada a las necesidades del servicio. Permaneces en ella al menos dos años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la suspensión?"
+    },
+    {
+     "p": "A",
+     "t": "La suspensión firme te priva de funciones y derechos. Pierdes el puesto si dura más de seis meses. Ojo con los seises: seis meses para perder el puesto, seis años como máximo de suspensión por sanción, y seis años sin poder presentarte tras una separación del servicio."
+    },
+    {
+     "p": "B",
+     "t": "Y las faltas prescriben a los tres años."
+    },
+    {
+     "p": "A",
+     "t": "Muy graves, cuatro años; graves, dos; leves, seis meses. Y las anotaciones de sanciones se cancelan con los mismos plazos: cuatro años las muy graves. Salió en 2026. Una curiosidad que conecta con prevención: negarse a usar los medios de protección es falta muy grave."
+    },
+    {
+     "p": "B",
+     "t": "Mucho número otra vez."
+    },
+    {
+     "p": "A",
+     "t": "Por eso, tres ideas para llevarse."
+    },
+    {
+     "p": "A",
+     "t": "Primera idea: el personal estatutario tiene una relación funcionarial especial; el fijo es quien supera el proceso y obtiene nombramiento permanente; y los interinos por exceso de tareas duran nueve meses en dieciocho."
+    },
+    {
+     "p": "A",
+     "t": "Segunda idea: la selección es, por regla general, concurso-oposición; la promoción interna exige dos años como fijo; y el complemento de destino retribuye el nivel del puesto."
+    },
+    {
+     "p": "A",
+     "t": "Tercera idea: la suspensión firme hace perder el puesto si pasa de seis meses, y faltas, sanciones y anotaciones van por cuatro años, dos años y seis meses."
+    },
+    {
+     "p": "B",
+     "t": "Relación especial, concurso-oposición, seis meses. ¡Hasta la próxima!"
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "La Ley 2/2007 del Estatuto Jurídico del personal de Sacyl",
+   "temas": {
+    "sacyl-aux": [
+     2
+    ],
+    "sacyl-adm": [
+     7
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy la ley de casa: la Ley 2/2007, de 7 de marzo, del Estatuto Jurídico del personal estatutario del Servicio de Salud de Castilla y León."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Esta ley copia el Estatuto Marco, ¿no? Me salto lo repetido."
+    },
+    {
+     "p": "A",
+     "t": "La desarrolla, y tiene cosas propias que el tribunal busca precisamente para pillar. Empecemos por la estructura: dieciséis capítulos y un anexo de categorías."
+    },
+    {
+     "p": "B",
+     "t": "Dieciséis. ¿Hace falta saberlos?"
+    },
+    {
+     "p": "A",
+     "t": "Algunos. En promoción interna preguntaron qué no está en el capítulo noveno. El nueve es tiempo de trabajo: jornada, vacaciones, permisos. El diez son las situaciones administrativas. El ocho, las retribuciones. El quince, el régimen disciplinario."
+    },
+    {
+     "p": "B",
+     "t": "Nueve tiempo, diez situaciones. Vale. ¿Quién manda en materia de personal?"
+    },
+    {
+     "p": "A",
+     "t": "Tres órganos superiores: la Junta, el Consejero de Sanidad y el Consejero de Hacienda. La Junta aprueba la oferta de empleo público y resuelve la separación del servicio. El Consejero de Sanidad convoca las pruebas, nombra al personal fijo y resuelve los concursos."
+    },
+    {
+     "p": "B",
+     "t": "La clasificación del artículo 17: universitarios y de formación profesional."
+    },
+    {
+     "p": "A",
+     "t": "Esa es la del artículo 18, por el título. El artículo 17 clasifica por la función: personal sanitario y personal de gestión y servicios. En 2026 el tribunal mezcló las dos. Lee si dice función o título."
+    },
+    {
+     "p": "B",
+     "t": "¿Y yo, como auxiliar administrativa, dónde estaré?"
+    },
+    {
+     "p": "A",
+     "t": "Según el anexo, la categoría Auxiliar Administrativo es personal de gestión y servicios, del nivel Técnico de Formación Profesional. El celador, en cambio, está en otro personal."
+    },
+    {
+     "p": "B",
+     "t": "Requisitos para presentarse: dieciocho años, como en el Estatuto Marco."
+    },
+    {
+     "p": "A",
+     "t": "Aquí está la diferencia que más cae. La Ley 2/2007, en su redacción de 2024, exige dieciséis años cumplidos, con remisión al TREBEP. El Estatuto Marco dice dieciocho. Si el enunciado cita la ley de Castilla y León, dieciséis."
+    },
+    {
+     "p": "B",
+     "t": "Uy. ¿Y el plazo para presentar solicitudes?"
+    },
+    {
+     "p": "A",
+     "t": "Como mínimo, veinte días naturales. Las convoca el Consejero y se publican en el BOCYL. El sistema general es el concurso-oposición."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién nombra a los fijos?"
+    },
+    {
+     "p": "A",
+     "t": "El Consejero competente en sanidad, mediante Orden publicada en el BOCYL. Artículo 32. Salió en 2023."
+    },
+    {
+     "p": "B",
+     "t": "Y para ser fijo: aprobar, nombramiento y tomar posesión."
+    },
+    {
+     "p": "A",
+     "t": "Te falta uno. La Ley 2/2007 exige cuatro requisitos: superar el proceso, nombramiento, juramento o promesa de acatar la Constitución, el Estatuto de Autonomía y las leyes, y toma de posesión en plazo de una plaza adscrita a un Área de Salud."
+    },
+    {
+     "p": "B",
+     "t": "El juramento. Apuntado. Provisión de puestos: todo por libre designación."
+    },
+    {
+     "p": "A",
+     "t": "Al revés. El procedimiento normal es el concurso de traslados, abierto también a personal de otros servicios de salud. La libre designación es solo para puestos directivos y para Jefes de Servicio y de Unidad. En 2026 pidieron la afirmación incorrecta, y era que la libre designación no puede usarse. Sí puede, en esos casos."
+    },
+    {
+     "p": "B",
+     "t": "¿Puedo concursar cada año?"
+    },
+    {
+     "p": "A",
+     "t": "Tienes que permanecer dos años en la plaza obtenida, salvo supresión. Y hay otras formas de movilidad: por violencia de género, por acoso laboral, y por causa de salud, con informe del Servicio de Prevención y conocimiento del Comité de Seguridad y Salud del Área."
+    },
+    {
+     "p": "B",
+     "t": "Retribuciones: igual que el Estatuto Marco."
+    },
+    {
+     "p": "A",
+     "t": "Casi. Hay un complemento propio de Castilla y León: el complemento de actividad, que retribuye la cantidad y calidad del trabajo y el uso racional de los recursos. Y el de destino sigue siendo el que retribuye el nivel del puesto."
+    },
+    {
+     "p": "B",
+     "t": "¿Situaciones propias?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. La expectativa de destino: para quien se queda sin destino tras una reasignación de efectivos. Máximo un año, y luego excedencia forzosa. Se cobran las básicas, el complemento de destino, el cincuenta por ciento del específico y el de carrera."
+    },
+    {
+     "p": "B",
+     "t": "Yo tenía apuntado setenta y cinco por ciento."
+    },
+    {
+     "p": "A",
+     "t": "Una pregunta de promoción interna de 2023 se dio por buena con setenta y cinco, pero el texto vigente que hemos consultado dice cincuenta. Estudia el texto vigente. También existe la excedencia voluntaria incentivada: cinco años sin trabajar en el sector público, a cambio de una mensualidad por año de servicio, con un máximo de doce."
+    },
+    {
+     "p": "B",
+     "t": "¿Y faltas propias?"
+    },
+    {
+     "p": "A",
+     "t": "Cinco faltas graves propias. Por ejemplo, consignar datos falsos en documentos, el acoso laboral o el incumplimiento de la programación funcional del centro que perjudique a los usuarios. Esta última salió en 2023. Y un detalle: en atención primaria, en el traslado forzoso, localidad significa Zona Básica de Salud."
+    },
+    {
+     "p": "B",
+     "t": "Una duda sobre los tribunales. ¿Puede formarlo gente de mi misma categoría?"
+    },
+    {
+     "p": "A",
+     "t": "Los miembros actúan a título individual, deben ser empleados públicos fijos con titulación igual o superior, y el órgano no puede estar formado mayoritariamente por personal de la misma categoría. Además, en la oferta de empleo hay un cupo para personas con discapacidad igual o superior al treinta y tres por ciento."
+    },
+    {
+     "p": "B",
+     "t": "Título individual y no mayoría de la misma categoría. Entendido."
+    },
+    {
+     "p": "B",
+     "t": "Hoy he aprendido que no se puede saltar nada."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Tres ideas para llevarse."
+    },
+    {
+     "p": "A",
+     "t": "Primera idea: la Ley 2/2007 tiene dieciséis capítulos; el nueve es tiempo de trabajo y el diez, situaciones. Por la función, el personal es sanitario o de gestión y servicios."
+    },
+    {
+     "p": "A",
+     "t": "Segunda idea: en Castilla y León la edad mínima es dieciséis años, el plazo de solicitudes veinte días naturales, y el Consejero nombra a los fijos por Orden en el BOCYL; para ser fijo hace falta también juramento o promesa."
+    },
+    {
+     "p": "A",
+     "t": "Tercera idea: el concurso de traslados es la regla; la libre designación, para directivos y jefaturas; y la expectativa de destino dura un año con el cincuenta por ciento del específico."
+    },
+    {
+     "p": "B",
+     "t": "Dieciséis capítulos, dieciséis años. Así no se me olvida. ¡Hasta luego!"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "La organización territorial del Estado y las Comunidades Autónomas",
+   "temas": {
+    "sacyl-adm": [
+     1
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy vemos cómo se reparte el poder en el territorio: municipios, provincias y Comunidades Autónomas."
+    },
+    {
+     "p": "B",
+     "t": "El famoso Título Octavo de la Constitución."
+    },
+    {
+     "p": "A",
+     "t": "Ese. Artículos ciento treinta y siete a ciento cincuenta y ocho. Imagina un edificio de tres plantas: el ayuntamiento, la diputación y la Comunidad. Y encima, el Estado."
+    },
+    {
+     "p": "B",
+     "t": "¿Y todas mandan lo mismo?"
+    },
+    {
+     "p": "A",
+     "t": "No. Todas tienen autonomía para gestionar sus intereses, dice el artículo ciento treinta y siete. Pero autonomía no es soberanía. La soberanía es del pueblo español."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y qué principios hay?"
+    },
+    {
+     "p": "A",
+     "t": "Solidaridad, igualdad y unidad de mercado. Y una frase que cae: las diferencias entre Estatutos no pueden suponer privilegios económicos o sociales. Artículo ciento treinta y ocho."
+    },
+    {
+     "p": "B",
+     "t": "Ahora la provincia. Eso de cambiar los límites provinciales... ¿se hace con ley normal?"
+    },
+    {
+     "p": "A",
+     "t": "No. Con ley orgánica de las Cortes Generales. Ha caído en la Junta en dos mil dieciséis y en dos mil veintiséis, y en Sacyl Administrativo. Ni ley ordinaria, ni el Senado solo, ni la Comunidad."
+    },
+    {
+     "p": "B",
+     "t": "Ley orgánica. Me lo grabo."
+    },
+    {
+     "p": "A",
+     "t": "Además, la provincia es una agrupación de municipios y una división territorial para las actividades del Estado. Y los concejales los eligen los vecinos por sufragio universal, igual, libre, directo y secreto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo nacieron las Comunidades?"
+    },
+    {
+     "p": "A",
+     "t": "Por dos caminos. La vía lenta, del artículo ciento cuarenta y tres, y la rápida, del ciento cincuenta y uno."
+    },
+    {
+     "p": "B",
+     "t": "Castilla y León fue por la rápida, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "No, por la lenta. Por el ciento cuarenta y tres. Su primer Estatuto es la Ley Orgánica cuatro de mil novecientos ochenta y tres."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué hacía falta en la vía lenta?"
+    },
+    {
+     "p": "A",
+     "t": "Que lo pidieran todas las Diputaciones y dos tercios de los municipios, que sumaran la mayoría del censo de cada provincia. En seis meses. Si fallaba, había que esperar cinco años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en la rápida?"
+    },
+    {
+     "p": "A",
+     "t": "Tres cuartos de los municipios y un referéndum con la mayoría absoluta de los electores de cada provincia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las Comunidades pueden unirse en una federación?"
+    },
+    {
+     "p": "A",
+     "t": "Nunca. Lo prohíbe el artículo ciento cuarenta y cinco. Pueden firmar convenios entre ellas, eso sí."
+    },
+    {
+     "p": "B",
+     "t": "Pasemos al Estatuto."
+    },
+    {
+     "p": "A",
+     "t": "El Estatuto es la norma institucional básica de cada Comunidad. Se aprueba por ley orgánica. Y tiene un contenido mínimo: el nombre, el territorio, las instituciones con su sede y las competencias."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para reformarlo basta con que lo apruebe el parlamento autonómico?"
+    },
+    {
+     "p": "A",
+     "t": "No. Siempre hace falta la aprobación de las Cortes Generales mediante ley orgánica. Artículo ciento cuarenta y siete punto tres. Pregunta de la Junta de dos mil veinticuatro."
+    },
+    {
+     "p": "B",
+     "t": "Ahora las competencias. Esto me cuesta."
+    },
+    {
+     "p": "A",
+     "t": "Piensa en dos listas. El artículo ciento cuarenta y ocho dice lo que podían asumir las Comunidades: urbanismo, asistencia social, sanidad e higiene, turismo... El ciento cuarenta y nueve dice lo que es exclusivo del Estado."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es lo que más cae del ciento cuarenta y nueve?"
+    },
+    {
+     "p": "A",
+     "t": "La inmigración y la extranjería, que son del Estado. La legislación laboral, que es del Estado aunque la ejecuten las Comunidades. Y las bases del régimen jurídico de las Administraciones y el procedimiento administrativo común."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo que no está en ninguna lista?"
+    },
+    {
+     "p": "A",
+     "t": "Es la cláusula residual. Si el Estatuto lo asume, es de la Comunidad. Si no, es del Estado. Y el Derecho del Estado es supletorio."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el Estado puede pasar competencias suyas a las Comunidades?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, con una ley orgánica de transferencia o delegación, artículo ciento cincuenta punto dos, si la materia lo permite. También hay leyes marco y leyes de armonización."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién vigila a las Comunidades?"
+    },
+    {
+     "p": "A",
+     "t": "Depende de qué. Sus leyes, el Tribunal Constitucional. Sus reglamentos y su administración, los tribunales de lo contencioso. Sus cuentas, el Tribunal de Cuentas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el famoso ciento cincuenta y cinco?"
+    },
+    {
+     "p": "A",
+     "t": "Si una Comunidad incumple gravemente, el Gobierno primero requiere a su Presidente. Si no hace caso, necesita la aprobación del Senado por mayoría absoluta."
+    },
+    {
+     "p": "B",
+     "t": "Mayoría absoluta del Senado. ¿Y el dinero?"
+    },
+    {
+     "p": "A",
+     "t": "Las Comunidades tienen autonomía financiera. Pueden colaborar con el Estado en la recaudación, la gestión y la liquidación de sus tributos. Las tres cosas. Y existe el Fondo de Compensación Interterritorial, para gastos de inversión."
+    },
+    {
+     "p": "B",
+     "t": "Inversión, no gasto corriente."
+    },
+    {
+     "p": "B",
+     "t": "Antes de cerrar, una duda. ¿Todas las Comunidades tienen las mismas instituciones?"
+    },
+    {
+     "p": "A",
+     "t": "Hoy, sí. El artículo ciento cincuenta y dos de la Constitución se pensó para las de la vía rápida, pero todas lo siguen: una Asamblea Legislativa elegida por sufragio universal, un Consejo de Gobierno, un Presidente elegido por la Asamblea y nombrado por el Rey, y un Tribunal Superior de Justicia."
+    },
+    {
+     "p": "B",
+     "t": "En Castilla y León: las Cortes, la Junta, el Presidente y el Tribunal Superior de Justicia, con sede en Burgos."
+    },
+    {
+     "p": "A",
+     "t": "Las tres primeras sí. La sede del Tribunal Superior no la vamos a ver aquí; eso queda para el módulo del Estatuto. Céntrate en lo que dice la Constitución."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y el Estado tiene un representante en cada Comunidad?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, el Delegado del Gobierno, artículo ciento cincuenta y cuatro. Dirige la Administración del Estado en el territorio y la coordina con la autonómica. Lo veremos con detalle en el próximo episodio."
+    },
+    {
+     "p": "B",
+     "t": "Una más. La ley de armonización, ¿quién decide que hace falta?"
+    },
+    {
+     "p": "A",
+     "t": "Las Cortes Generales, por mayoría absoluta de cada Cámara. Es una ley excepcional, para cuando el interés general exige igualar las normas autonómicas."
+    },
+    {
+     "p": "B",
+     "t": "Hagamos un repaso rápido. Dime una pregunta y yo contesto."
+    },
+    {
+     "p": "A",
+     "t": "Venga. ¿Quién controla los reglamentos de la Junta de Castilla y León?"
+    },
+    {
+     "p": "B",
+     "t": "El Tribunal Constitucional."
+    },
+    {
+     "p": "A",
+     "t": "No. El Constitucional controla las leyes. Los reglamentos y los actos de la administración autonómica los controla la jurisdicción contencioso-administrativa. Otra: ¿se pueden federar Castilla y León y Asturias?"
+    },
+    {
+     "p": "B",
+     "t": "No, nunca. Solo convenios o acuerdos de cooperación."
+    },
+    {
+     "p": "A",
+     "t": "Correcto. Y los acuerdos de cooperación necesitan autorización de las Cortes Generales."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Tres ideas para llevarse. Una: los límites provinciales solo se cambian por ley orgánica de las Cortes Generales. Dos: Castilla y León accedió por el artículo ciento cuarenta y tres, y su Estatuto se reforma siempre con ley orgánica de las Cortes Generales. Tres: inmigración y legislación laboral son del Estado; el artículo ciento cincuenta y cinco exige mayoría absoluta del Senado."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "La Administración General del Estado: ministerios, delegados y subdelegados",
+   "temas": {
+    "jcyl-aux": [
+     2
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy, la Administración General del Estado. Lo que en la calle llamamos \"el Estado\": ministerios, delegaciones del Gobierno, subdelegaciones."
+    },
+    {
+     "p": "B",
+     "t": "Cuando renuevo el DNI o pido algo en la Subdelegación de Salamanca, estoy ahí."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. La regula la Ley cuarenta de dos mil quince, de Régimen Jurídico del Sector Público, a partir del artículo cincuenta y cuatro."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo está organizada?"
+    },
+    {
+     "p": "A",
+     "t": "En tres bloques: la organización central, la territorial y la del exterior. Artículo cincuenta y cinco."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y quién manda en la organización central?"
+    },
+    {
+     "p": "A",
+     "t": "Hay órganos superiores y órganos directivos. Los superiores son solo dos: los Ministros y los Secretarios de Estado."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los Subsecretarios? Suenan a muy importantes."
+    },
+    {
+     "p": "A",
+     "t": "Lo son, pero son directivos, no superiores. Esa es la trampa clásica. Los directivos son: Subsecretarios y Secretarios generales; Secretarios generales técnicos y Directores generales; y Subdirectores generales."
+    },
+    {
+     "p": "B",
+     "t": "Superiores: Ministros y Secretarios de Estado. El resto, directivos."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Y hay una norma de igualdad nueva, el artículo cincuenta y cinco bis: en los nombramientos de cada ministerio, ningún sexo puede pasar del sesenta por ciento ni bajar del cuarenta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién decide cuántos ministerios hay?"
+    },
+    {
+     "p": "A",
+     "t": "El Presidente del Gobierno, por Real Decreto. En cambio, las Direcciones generales, las Subsecretarías y las Subdirecciones se crean por Real Decreto del Consejo de Ministros. Y lo que está por debajo, por orden del Ministro."
+    },
+    {
+     "p": "B",
+     "t": "¿Todos los ministerios son iguales por dentro?"
+    },
+    {
+     "p": "A",
+     "t": "Todos tienen, como mínimo, una Subsecretaría y, dependiendo de ella, una Secretaría General Técnica. Lo demás varía."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué hace el Subsecretario?"
+    },
+    {
+     "p": "A",
+     "t": "Es como el gerente del ministerio. Tiene la representación ordinaria, dirige los servicios comunes y la jefatura superior de todo el personal. Y para serlo, como regla, hay que ser funcionario de carrera del subgrupo A uno."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la Secretaría General Técnica?"
+    },
+    {
+     "p": "A",
+     "t": "Se ocupa de las normas, la asistencia jurídica y las publicaciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién está por encima de quién?"
+    },
+    {
+     "p": "A",
+     "t": "Los Ministros mandan sobre los Secretarios de Estado y los Subsecretarios. Luego van Subsecretario, Director general y Subdirector general. Los Secretarios generales tienen categoría de Subsecretario. Los Secretarios generales técnicos, de Director general."
+    },
+    {
+     "p": "B",
+     "t": "Ahora la parte territorial."
+    },
+    {
+     "p": "A",
+     "t": "En cada Comunidad Autónoma hay una Delegación del Gobierno. Normalmente en la ciudad donde está el gobierno autonómico. En Castilla y León, en Valladolid."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el Delegado qué rango tiene?"
+    },
+    {
+     "p": "A",
+     "t": "Rango de Subsecretario. Representa al Gobierno de la Nación en la Comunidad. Lo nombra el Consejo de Ministros por Real Decreto, a propuesta del Presidente del Gobierno."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el Subdelegado también lo nombra el Consejo de Ministros?"
+    },
+    {
+     "p": "A",
+     "t": "No, y esta cae. Al Subdelegado lo nombra el Delegado del Gobierno, por libre designación, entre funcionarios del subgrupo A uno. Tiene nivel de Subdirector general. Hay uno por provincia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué hace el Subdelegado de Salamanca?"
+    },
+    {
+     "p": "A",
+     "t": "Dirige las Fuerzas y Cuerpos de Seguridad del Estado en la provincia, la protección civil y los servicios integrados."
+    },
+    {
+     "p": "B",
+     "t": "¿Servicios integrados?"
+    },
+    {
+     "p": "A",
+     "t": "Los servicios del Estado en el territorio pueden estar integrados en la Delegación, y entonces dependen del Delegado o Subdelegado a través de la Secretaría General. O no integrados, y dependen directamente del ministerio en Madrid."
+    },
+    {
+     "p": "B",
+     "t": "Una duda. ¿El Delegado del Gobierno representa al Estado en la Comunidad?"
+    },
+    {
+     "p": "A",
+     "t": "Representa al Gobierno. La representación ordinaria del Estado en la Comunidad la tiene el Presidente autonómico. Es otro matiz que el tribunal usa."
+    },
+    {
+     "p": "B",
+     "t": "¿Y fuera de España?"
+    },
+    {
+     "p": "A",
+     "t": "Los embajadores y los representantes permanentes ante organizaciones internacionales son órganos directivos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué es eso del sector público institucional?"
+    },
+    {
+     "p": "A",
+     "t": "Además de los ministerios, el Estado actúa con entidades con personalidad propia: organismos públicos, como los organismos autónomos; autoridades independientes; sociedades mercantiles estatales; consorcios; fundaciones. Lo enumera el artículo ochenta y cuatro."
+    },
+    {
+     "p": "B",
+     "t": "¿Y un organismo autónomo es privado?"
+    },
+    {
+     "p": "A",
+     "t": "No. Es de derecho público, con personalidad jurídica propia, tesorería y patrimonio propios y autonomía de gestión. Artículo noventa y ocho."
+    },
+    {
+     "p": "B",
+     "t": "Entendido."
+    },
+    {
+     "p": "B",
+     "t": "Me falta el Ministro. ¿Qué hace exactamente?"
+    },
+    {
+     "p": "A",
+     "t": "Es el jefe del departamento. Tiene la potestad reglamentaria en su materia, fija los objetivos, resuelve recursos y nombra y separa a los directivos cuando no le toca al Consejo de Ministros. Y una cosa que cae en los temas de función pública: el Ministro es quien impone la separación del servicio por falta muy grave."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el Secretario de Estado?"
+    },
+    {
+     "p": "A",
+     "t": "Dirige un sector concreto del ministerio. Por ejemplo, en un ministerio grande puede haber una Secretaría de Estado de Sanidad y otra distinta. Es órgano superior, igual que el Ministro."
+    },
+    {
+     "p": "B",
+     "t": "¿Y existe algún órgano donde se junten todos esos cargos?"
+    },
+    {
+     "p": "A",
+     "t": "La Comisión General de Secretarios de Estado y Subsecretarios. Prepara las reuniones del Consejo de Ministros. Pero ojo: no puede adoptar acuerdos por delegación del Gobierno."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo que se habla en el Consejo de Ministros es público?"
+    },
+    {
+     "p": "A",
+     "t": "No. Las deliberaciones del Consejo de Ministros son secretas. Lo dice la Ley del Gobierno."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Hagamos el repaso al revés: pregúntame tú."
+    },
+    {
+     "p": "A",
+     "t": "¿Con qué norma se crea una Dirección General?"
+    },
+    {
+     "p": "B",
+     "t": "Real Decreto del Presidente."
+    },
+    {
+     "p": "A",
+     "t": "No. Con Real Decreto del Presidente se fija el número de ministerios y Secretarías de Estado. Las Direcciones Generales se crean por Real Decreto del Consejo de Ministros. Otra: ¿qué nivel tiene un Subdelegado?"
+    },
+    {
+     "p": "B",
+     "t": "Subdirector general."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. ¿Y quién lo nombra?"
+    },
+    {
+     "p": "B",
+     "t": "El Delegado del Gobierno, entre funcionarios A uno."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: órganos superiores de la AGE, solo Ministros y Secretarios de Estado. Dos: todo ministerio tiene Subsecretaría y Secretaría General Técnica, y el Subsecretario lleva el personal. Tres: el Delegado del Gobierno tiene rango de Subsecretario y lo nombra el Consejo de Ministros; el Subdelegado, nivel de Subdirector general, y lo nombra el Delegado."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1042 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Tema 33: construcciones fundamentales, arco capaz y potencia",
+   "temas": {
+    "sec-dibujo": [
+     33
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, empezamos geometría plana con el tema treinta y tres: construcciones fundamentales, ángulos en la circunferencia, potencia, eje y centro radical y arco capaz."
+    },
+    {
+     "p": "B",
+     "t": "Mucho título. ¿Cuál es el hilo?"
+    },
+    {
+     "p": "A",
+     "t": "El hilo es el lugar geométrico: el conjunto de todos los puntos que cumplen una propiedad, y solo ellos. Mediatriz, bisectriz, circunferencia, arco capaz. Casi todo problema se resuelve cruzando dos lugares."
+    },
+    {
+     "p": "B",
+     "t": "Mediatriz: puntos que equidistan de dos rectas."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado. Mediatriz: puntos que equidistan de dos puntos. La bisectriz es la que equidista de dos rectas."
+    },
+    {
+     "p": "B",
+     "t": "Vale, lo he dicho al revés. ¿Algo de historia para la introducción?"
+    },
+    {
+     "p": "A",
+     "t": "Euclides ordenó estas construcciones en los Elementos, hacia el 300 antes de Cristo. Y un detalle que el tribunal agradece: el decreto de Bachillerato de Castilla y León cita a Tales, Pitágoras, Euclides e Hipatia de Alejandría. Nombra a Hipatia y conecta con la perspectiva de género, que aparece en el criterio 1.1."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué no se puede hacer con regla y compás?"
+    },
+    {
+     "p": "A",
+     "t": "Los tres problemas clásicos: duplicar el cubo, trisecar el ángulo, que demostró imposible Wantzel en 1837, y cuadrar el círculo, imposible desde que Lindemann probó en 1882 que pi es trascendente. Y una curiosidad: Mascheroni demostró en 1797 que basta el compás."
+    },
+    {
+     "p": "B",
+     "t": "Proporcionalidad. La media proporcional de a y b es a más b partido por dos."
+    },
+    {
+     "p": "A",
+     "t": "Eso es la media aritmética. La media proporcional es la raíz de a por b. Se construye con una semicircunferencia sobre a más b y la perpendicular en el punto de unión: es el teorema de la altura."
+    },
+    {
+     "p": "B",
+     "t": "Y la sección áurea."
+    },
+    {
+     "p": "A",
+     "t": "Divides un segmento en media y extrema razón; la razón es fi, uno coma seiscientos dieciocho. Construcción: perpendicular en B de la mitad del segmento, unes con A, restas y llevas. Pacioli la llamó divina proporción en 1509."
+    },
+    {
+     "p": "B",
+     "t": "Ángulos en la circunferencia."
+    },
+    {
+     "p": "A",
+     "t": "El central mide lo mismo que su arco. El inscrito, la mitad. El semiinscrito, también la mitad. El interior, la semisuma de los arcos. El exterior, la semidiferencia. Y la consecuencia estrella: todos los inscritos que abarcan el mismo arco son iguales, y el inscrito en una semicircunferencia es recto."
+    },
+    {
+     "p": "B",
+     "t": "De ahí sale el arco capaz."
+    },
+    {
+     "p": "A",
+     "t": "Exacto: el lugar de los puntos desde los que se ve un segmento bajo un ángulo dado. Para construirlo: mediatriz del segmento; en el extremo A, construyes el ángulo alfa con el segmento; trazas la perpendicular a ese lado por A; donde corta a la mediatriz está el centro."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué funciona?"
+    },
+    {
+     "p": "A",
+     "t": "Porque el lado del ángulo que construiste es tangente a la circunferencia en A. El ángulo entre tangente y cuerda es semiinscrito y mide alfa, igual que todos los inscritos. Si el ángulo es de noventa grados, el centro es el punto medio: el arco capaz es una semicircunferencia."
+    },
+    {
+     "p": "B",
+     "t": "¿Para qué sirve en la vida real?"
+    },
+    {
+     "p": "A",
+     "t": "Para construir triángulos dados un lado y el ángulo opuesto. Para trazar tangentes. En topografía, el problema de Snellius-Pothenot. Y en el aula: ¿desde qué puntos del patio se ve la portería bajo treinta grados?"
+    },
+    {
+     "p": "B",
+     "t": "Ahora la potencia. Me asusta."
+    },
+    {
+     "p": "A",
+     "t": "Es sencilla. Por un punto P trazas cualquier secante que corta a la circunferencia en A y B. El producto PA por PB es siempre el mismo. Ese número es la potencia, y vale d al cuadrado menos r al cuadrado."
+    },
+    {
+     "p": "B",
+     "t": "Siempre positiva."
+    },
+    {
+     "p": "A",
+     "t": "No. Positiva si P está fuera; nula si está sobre la circunferencia; negativa si está dentro. Y si está fuera, es igual al cuadrado del segmento de tangente."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el eje radical?"
+    },
+    {
+     "p": "A",
+     "t": "Es el lugar de los puntos que tienen la misma potencia respecto a dos circunferencias. Es una recta perpendicular a la línea de centros. Si se cortan, pasa por los puntos de corte; si son tangentes, es la tangente común. Si no se cortan, usas una circunferencia auxiliar que corte a las dos: las dos cuerdas comunes se cortan en un punto del eje, y por ahí trazas la perpendicular a la línea de centros."
+    },
+    {
+     "p": "B",
+     "t": "Y el centro radical es el corte de los tres ejes de tres circunferencias."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Y si los centros están alineados, los ejes son paralelos y el centro radical es impropio. Todo esto lo usarás en las tangencias de Apolonio, en el tema treinta y ocho. Lo pide el criterio 2.3 de Dibujo Técnico dos: resolver tangencias aplicando la potencia."
+    },
+    {
+     "p": "B",
+     "t": "Una duda: ¿cómo divido un segmento en partes iguales sin medir?"
+    },
+    {
+     "p": "A",
+     "t": "Con Tales. Por un extremo trazas una semirrecta auxiliar, llevas sobre ella tantos segmentos iguales como partes quieras, unes el último con el otro extremo y trazas paralelas. Sirve también para partes proporcionales y para construir escalas, como vimos en el tema treinta y seis."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la cuarta proporcional?"
+    },
+    {
+     "p": "A",
+     "t": "Sobre los lados de un ángulo llevas a y b en uno y c en el otro; unes los extremos de a y c, y la paralela por el extremo de b te da x. Si c es igual a b, tienes la tercera proporcional."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo justifico estas construcciones en el tema escrito?"
+    },
+    {
+     "p": "A",
+     "t": "Siempre con la propiedad que hay detrás: la mediatriz porque sus puntos equidistan; el arco capaz porque los ángulos inscritos son iguales; la potencia porque los triángulos que forman dos secantes son semejantes. El tribunal valora el conocimiento científico, y justificar es demostrarlo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y algún ejemplo artístico?"
+    },
+    {
+     "p": "A",
+     "t": "El cuaderno de Villard de Honnecourt, del siglo trece, con construcciones para canteros; el manual de Durero de 1525; las lacerías de la Alhambra y las techumbres mudéjares de Castilla y León."
+    },
+    {
+     "p": "B",
+     "t": "Resumen."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: todo se apoya en lugares geométricos; mediatriz para dos puntos, bisectriz para dos rectas. Dos: el inscrito vale la mitad del arco, y de ahí el arco capaz, con mediatriz, tangente en A y perpendicular. Tres: la potencia es d al cuadrado menos r al cuadrado, y el eje radical une los puntos de igual potencia y es perpendicular a la línea de centros."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Tema 34: los polígonos",
+   "temas": {
+    "sec-dibujo": [
+     34
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema treinta y cuatro: los polígonos. Propiedades y construcciones."
+    },
+    {
+     "p": "B",
+     "t": "Este me gusta, es muy de lámina."
+    },
+    {
+     "p": "A",
+     "t": "Sí, pero en el tema escrito hay que demostrar rigor. Empecemos por las fórmulas. La suma de los ángulos interiores de un polígono de n lados es n menos dos por ciento ochenta. El número de diagonales, n por n menos tres, partido por dos. Y el ángulo central de un regular, trescientos sesenta entre n."
+    },
+    {
+     "p": "B",
+     "t": "Un hexágono tiene seis diagonales."
+    },
+    {
+     "p": "A",
+     "t": "Haz la cuenta: seis por tres, dieciocho, entre dos, nueve. Nueve diagonales."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Triángulos y puntos notables."
+    },
+    {
+     "p": "A",
+     "t": "Mediatrices: circuncentro, centro de la circunscrita. Bisectrices: incentro, centro de la inscrita. Alturas: ortocentro. Medianas: baricentro, que divide cada mediana en razón dos a uno. Ortocentro, baricentro y circuncentro están en la recta de Euler, de 1765."
+    },
+    {
+     "p": "B",
+     "t": "El circuncentro siempre está dentro del triángulo."
+    },
+    {
+     "p": "A",
+     "t": "No. En el acutángulo, dentro; en el rectángulo, en el punto medio de la hipotenusa; en el obtusángulo, fuera."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo se construye un triángulo con datos raros, como lado, ángulo opuesto y altura?"
+    },
+    {
+     "p": "A",
+     "t": "Con el arco capaz: el vértice está en el arco capaz del lado bajo ese ángulo, y en una paralela al lado a la distancia de la altura. Donde se cortan, el vértice. Puede haber cero, una o dos soluciones."
+    },
+    {
+     "p": "B",
+     "t": "Cuadriláteros."
+    },
+    {
+     "p": "A",
+     "t": "Paralelogramos, trapecios y trapezoides. Dos propiedades de examen: un cuadrilátero es inscriptible si sus ángulos opuestos son suplementarios, y es circunscriptible si las sumas de lados opuestos son iguales, que es el teorema de Pitot."
+    },
+    {
+     "p": "B",
+     "t": "Polígonos regulares. Se pueden construir todos con regla y compás."
+    },
+    {
+     "p": "A",
+     "t": "No. Gauss demostró en 1796 que el de diecisiete lados sí, y con Wantzel en 1837 quedó la condición: n debe ser una potencia de dos por primos de Fermat distintos: tres, cinco, diecisiete, doscientos cincuenta y siete y sesenta y cinco mil quinientos treinta y siete. El heptágono no. El eneágono tampoco, porque nueve es tres por tres y el primo se repite."
+    },
+    {
+     "p": "B",
+     "t": "Entonces el heptágono se hace aproximado."
+    },
+    {
+     "p": "A",
+     "t": "Sí: su lado es casi la mitad del lado del triángulo inscrito. Cero coma ochocientos sesenta y seis del radio, frente a cero coma ochocientos sesenta y ocho exacto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el pentágono?"
+    },
+    {
+     "p": "A",
+     "t": "Ese es exacto. Inscrito, por el método de Ptolomeo: dos diámetros perpendiculares, el punto medio M de un radio, arco con centro en M y radio hasta el extremo superior C, que corta al otro radio en N. CN es el lado del pentágono y ON el del decágono. Dado el lado, usas la sección áurea: la diagonal es el lado por fi."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el método general?"
+    },
+    {
+     "p": "A",
+     "t": "Divides el diámetro en n partes, haces dos arcos de radio el diámetro desde los extremos, y unes su corte con la segunda división. Es aproximado: conviene compensar el error al cerrar."
+    },
+    {
+     "p": "B",
+     "t": "Estrellados. La estrella de seis puntas es un estrellado."
+    },
+    {
+     "p": "A",
+     "t": "Es un falso estrellado: son dos triángulos superpuestos. Un estrellado verdadero n sobre p exige que n y p sean primos entre sí. El pentagrama es cinco sobre dos; el heptágono tiene dos, siete sobre dos y siete sobre tres."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la equivalencia?"
+    },
+    {
+     "p": "A",
+     "t": "Equivalentes son figuras de igual área. No confundas: igual es misma forma y tamaño; semejante, misma forma; equivalente, misma área. Para pasar un rectángulo a cuadrado equivalente, el lado es la media proporcional de sus lados. En 2026 cayó en el práctico un cuadrado equivalente a la figura afín de una circunferencia."
+    },
+    {
+     "p": "B",
+     "t": "Arte y polígonos."
+    },
+    {
+     "p": "A",
+     "t": "Solo tres regulares teselan el plano solos: triángulo, cuadrado y hexágono. Kepler, en 1619, estudió las ocho semirregulares. Y luego la Alhambra, las techumbres mudéjares de Castilla y León, los rosetones góticos, el Homenaje al cuadrado de Albers, Vasarely, Escher. Y la naturaleza: el panal hexagonal."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en el aula?"
+    },
+    {
+     "p": "A",
+     "t": "El decreto propone literalmente una situación de aprendizaje con el rosetón de un edificio emblemático de la comunidad. Visita, croquis, análisis del polígono generador, construcción exacta y rediseño en vectorial."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el octógono dado el lado?"
+    },
+    {
+     "p": "A",
+     "t": "Trazas la mediatriz del lado; sobre ella, el punto a la mitad del lado desde el punto medio es el centro del cuadrado de ese lado; con centro ahí y radio hasta un extremo, cortas la mediatriz y tienes el centro del octógono. Es exacto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el hexágono dado el lado?"
+    },
+    {
+     "p": "A",
+     "t": "El más fácil: el lado es igual al radio. Arcos desde los extremos con radio el lado y donde se cortan está el centro."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué fórmulas de ángulos me piden?"
+    },
+    {
+     "p": "A",
+     "t": "El ángulo interior de un regular es n menos dos por ciento ochenta, entre n: sesenta en el triángulo, noventa en el cuadrado, ciento ocho en el pentágono, ciento veinte en el hexágono, ciento treinta y cinco en el octógono. Y los exteriores de un convexo suman siempre trescientos sesenta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la circunferencia de los nueve puntos?"
+    },
+    {
+     "p": "A",
+     "t": "Pasa por los pies de las alturas, los puntos medios de los lados y los puntos medios entre el ortocentro y los vértices. Feuerbach, 1822. Es un buen detalle de ampliación para un tema de nivel."
+    },
+    {
+     "p": "B",
+     "t": "¿Y algo de naturaleza?"
+    },
+    {
+     "p": "A",
+     "t": "El panal: el hexágono encierra la mayor superficie con el menor perímetro entre los polígonos que teselan; es la conjetura del panal, demostrada por Thomas Hales en 1999."
+    },
+    {
+     "p": "B",
+     "t": "Resumen."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: fórmulas básicas, n menos dos por ciento ochenta y n por n menos tres entre dos. Dos: solo son construibles los regulares que cumplen Gauss-Wantzel; heptágono y eneágono son aproximados. Tres: el pentágono se apoya en la sección áurea, y un estrellado verdadero exige n y p primos entre sí."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "Tema 35: transformaciones geométricas",
+   "temas": {
+    "sec-dibujo": [
+     35
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema treinta y cinco: transformaciones geométricas en el plano. Giros, traslaciones, homotecia e inversión."
+    },
+    {
+     "p": "B",
+     "t": "Una transformación es mover una figura."
+    },
+    {
+     "p": "A",
+     "t": "Es más general: es una regla que asocia a cada punto otro punto. Mover es solo un tipo. Y la gran idea viene de Felix Klein, en el Programa de Erlangen de 1872: cada geometría se define por las propiedades que una familia de transformaciones deja invariantes."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se clasifican?"
+    },
+    {
+     "p": "A",
+     "t": "Isométricas o movimientos, que conservan forma y tamaño: traslación, giro, simetría central y axial. Isomórficas, que conservan la forma: homotecia y semejanza. Y anamórficas, que la cambian: afinidad, homología, inversión."
+    },
+    {
+     "p": "B",
+     "t": "Traslación: vector. Giro: centro y ángulo."
+    },
+    {
+     "p": "A",
+     "t": "Y sentido, positivo el antihorario. Un truco de examen: para hallar el centro de un giro que lleva AB a A prima B prima, cortas las mediatrices de A A prima y B B prima."
+    },
+    {
+     "p": "B",
+     "t": "Las simetrías son todas directas."
+    },
+    {
+     "p": "A",
+     "t": "No. La simetría axial es un movimiento inverso: invierte el sentido de la figura, como un espejo. La central sí es directa: es un giro de ciento ochenta grados."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué pasa si hago dos simetrías seguidas?"
+    },
+    {
+     "p": "A",
+     "t": "Pregunta de oro. Si los ejes son paralelos, obtienes una traslación de módulo el doble de la distancia entre ejes. Si se cortan, un giro de ángulo el doble del que forman."
+    },
+    {
+     "p": "B",
+     "t": "Así que ejes a treinta grados dan un giro de treinta."
+    },
+    {
+     "p": "A",
+     "t": "De sesenta. El doble. Es el error típico."
+    },
+    {
+     "p": "B",
+     "t": "Homotecia."
+    },
+    {
+     "p": "A",
+     "t": "Centro O y razón k: O A prima igual a k por O A. Si k es positiva, la imagen queda del mismo lado; si es negativa, al otro lado. Las rectas homólogas son paralelas y las áreas se multiplican por k al cuadrado. Y dos circunferencias cualesquiera son homotéticas, con dos centros: el exterior, por donde pasan las tangentes comunes exteriores, y el interior."
+    },
+    {
+     "p": "B",
+     "t": "Ahora la inversión, que no la entiendo."
+    },
+    {
+     "p": "A",
+     "t": "Centro O y potencia k: O A por O A prima igual a k, con los puntos alineados con O. Si k es positiva, la circunferencia de radio raíz de k tiene sus puntos dobles. Para invertir un punto exterior P: trazas las tangentes desde P, unes los puntos de tangencia, y esa cuerda corta a OP en P prima."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué gracia tiene?"
+    },
+    {
+     "p": "A",
+     "t": "Que transforma rectas en circunferencias y al revés. Una recta que no pasa por O se convierte en una circunferencia que pasa por O. Una circunferencia que pasa por O, en una recta. Y conserva los ángulos, así que conserva las tangencias. Por eso sirve para resolver tangencias de Apolonio."
+    },
+    {
+     "p": "B",
+     "t": "Entonces una circunferencia que no pasa por O se convierte en una recta."
+    },
+    {
+     "p": "A",
+     "t": "No: en otra circunferencia que tampoco pasa por O. Solo las que pasan por el centro se vuelven rectas."
+    },
+    {
+     "p": "B",
+     "t": "¿Alguna aplicación tangible?"
+    },
+    {
+     "p": "A",
+     "t": "El inversor de Peaucellier, de 1864, que convierte un giro en un movimiento recto exacto. Y Escher: su serie Límite circular, de 1958 a 1960, usa el disco de Poincaré, donde las simetrías son inversiones."
+    },
+    {
+     "p": "B",
+     "t": "¿Y resolver problemas con transformaciones?"
+    },
+    {
+     "p": "A",
+     "t": "Tres clásicos. Herón: el camino más corto de A a B tocando una recta; reflejas A y unes con B. El triángulo equilátero con vértices en dos rectas: giras una recta sesenta grados. Y el cuadrado inscrito en un triángulo: dibujas uno cualquiera y lo amplías por homotecia."
+    },
+    {
+     "p": "B",
+     "t": "Mosaicos."
+    },
+    {
+     "p": "A",
+     "t": "Siete tipos de frisos y diecisiete grupos de mosaicos, clasificados por Fedorov en 1891 y Pólya en 1924. Que la Alhambra tenga los diecisiete es una afirmación discutida; dilo con prudencia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en clase?"
+    },
+    {
+     "p": "A",
+     "t": "Teselas a lo Escher en tercero de ESO: red cuadrada o hexagonal, mordisco y pegado por traslación o giro, y transformación en una figura. En Bachillerato, producto de simetrías y homotecias para variantes de un logotipo, y GeoGebra para explorar la inversión."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es la simetría con deslizamiento?"
+    },
+    {
+     "p": "A",
+     "t": "Una simetría axial seguida de una traslación paralela al eje. Piensa en las huellas al caminar por la arena: izquierda, derecha, izquierda. Es la cuarta isometría básica, y junto con traslación, giro y simetría genera todos los frisos y mosaicos."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo construyo una homotecia con razón fraccionaria, como dos tercios?"
+    },
+    {
+     "p": "A",
+     "t": "Unes el centro con cada vértice y aplicas Tales para tomar dos tercios de cada distancia. Pero en cuanto tengas un punto, usa el paralelismo: los lados homólogos son paralelos, así que basta con trazar paralelas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo hallo los centros de homotecia de dos circunferencias?"
+    },
+    {
+     "p": "A",
+     "t": "Trazas dos radios paralelos: del mismo sentido para el centro exterior y de sentido contrario para el interior. Unes sus extremos y donde corta a la línea de centros está el centro de homotecia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la inversión de un punto interior?"
+    },
+    {
+     "p": "A",
+     "t": "Perpendicular a OP por P hasta la circunferencia de inversión, punto T. Tangente en T. Donde corta a la recta OP está P prima, fuera. Es el mismo triángulo rectángulo que en el caso exterior, al revés."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la semejanza en general?"
+    },
+    {
+     "p": "A",
+     "t": "Es una homotecia seguida de un movimiento. Por eso dos figuras semejantes tienen ángulos iguales y lados proporcionales, y por eso toda escala es una semejanza. El pantógrafo, del siglo diecisiete, es la homotecia hecha mecanismo: cuando amplías un boceto con él, estás aplicando este tema."
+    },
+    {
+     "p": "B",
+     "t": "Resumen."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: dos simetrías axiales dan una traslación si los ejes son paralelos y un giro si se cortan, siempre con el doble. Dos: en la homotecia, rectas homólogas paralelas y áreas por k al cuadrado. Tres: la inversión cambia rectas por circunferencias que pasan por el centro y conserva ángulos y tangencias."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "titulo": "Tema 37: geometría proyectiva, homología y afinidad",
+   "temas": {
+    "sec-dibujo": [
+     37
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema treinta y siete: geometría proyectiva, homografía, homología y afinidad. Es el tema más abstracto, pero tiene una aplicación directa: los sistemas de representación."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué estudia la proyectiva?"
+    },
+    {
+     "p": "A",
+     "t": "Las propiedades que se conservan al proyectar y cortar, es decir, lo que hace el ojo o una cámara. Las distancias y los ángulos no se conservan. Se conservan la alineación, la incidencia y la razón doble."
+    },
+    {
+     "p": "B",
+     "t": "Historia."
+    },
+    {
+     "p": "A",
+     "t": "Los pintores del Renacimiento: Brunelleschi, Alberti con De pictura en 1435, Piero della Francesca. Luego Desargues, en 1639, introduce los puntos del infinito. Pascal, en 1640, su hexágono. Monge, la descriptiva en 1799. Y Poncelet, en 1822, el tratado que funda la proyectiva moderna. Klein, en 1872, la pone en la cima."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es un punto del infinito?"
+    },
+    {
+     "p": "A",
+     "t": "Añadimos un punto para cada dirección. Dos paralelas se cortan en su punto impropio. Así dos rectas del plano siempre se cortan. Todos los puntos impropios de un plano forman la recta impropia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la razón doble?"
+    },
+    {
+     "p": "A",
+     "t": "Es el invariante proyectivo de cuatro puntos alineados. Cuando vale menos uno, tenemos una cuaterna armónica."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con la homología."
+    },
+    {
+     "p": "A",
+     "t": "Se define con un centro, un eje y un par de puntos homólogos. Dos reglas: puntos homólogos alineados con el centro, y rectas homólogas que se cortan en el eje."
+    },
+    {
+     "p": "B",
+     "t": "Rectas homólogas alineadas con el centro."
+    },
+    {
+     "p": "A",
+     "t": "Al revés: los puntos se alinean con el centro; las rectas se cortan en el eje. Es la confusión más frecuente."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo hallo el homólogo de un punto P?"
+    },
+    {
+     "p": "A",
+     "t": "Unes A con P y prolongas hasta el eje: punto M. Unes M con A prima. Unes el centro con P. Donde se cortan, P prima. Es el teorema de Desargues en acción."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las rectas límite?"
+    },
+    {
+     "p": "A",
+     "t": "Son las homólogas de la recta impropia. Son paralelas al eje. Y su propiedad clave: la distancia del centro a una recta límite es igual a la distancia del eje a la otra."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué le pasa a una circunferencia en una homología?"
+    },
+    {
+     "p": "A",
+     "t": "Se convierte en una cónica. Si no corta a la recta límite, en una elipse. Si es tangente, en una parábola. Si es secante, en una hipérbola. Por eso las cónicas son perspectivas de la circunferencia."
+    },
+    {
+     "p": "B",
+     "t": "La afinidad es una homología con el eje en el infinito."
+    },
+    {
+     "p": "A",
+     "t": "No: con el centro en el infinito. Por eso los puntos afines se unen por paralelas a una dirección. Si el eje es impropio, tienes una homotecia; si son impropios los dos, una traslación."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué conserva la afinidad?"
+    },
+    {
+     "p": "A",
+     "t": "El paralelismo y la razón simple; el punto medio va al punto medio. Y las áreas se multiplican por la razón. La simetría axial es una afinidad ortogonal de razón menos uno. Y la elipse es la figura afín de su circunferencia principal."
+    },
+    {
+     "p": "B",
+     "t": "¿Y dónde se aplica en Dibujo?"
+    },
+    {
+     "p": "A",
+     "t": "En todas partes. En diédrico, una figura plana y su abatimiento son afines. La base de un prisma y una sección plana, afines. La base de una pirámide y una sección, homológicas, con centro en el vértice. Y en perspectiva cónica, la figura y su perspectiva son homológicas."
+    },
+    {
+     "p": "B",
+     "t": "Entonces la sección de un prisma es homológica."
+    },
+    {
+     "p": "A",
+     "t": "Afín. En el prisma las aristas son paralelas: centro impropio. Homología es para la pirámide."
+    },
+    {
+     "p": "B",
+     "t": "¿Y arte?"
+    },
+    {
+     "p": "A",
+     "t": "Las anamorfosis: la calavera de Los embajadores de Holbein, de 1533. La bóveda de San Ignacio de Andrea Pozzo. Y hoy, las anamorfosis urbanas de Felice Varini o el arte callejero en 3D. Y cayó en el práctico de 2026: triángulo homólogo con centro, eje, recta límite y un par de puntos."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo lo enseño?"
+    },
+    {
+     "p": "A",
+     "t": "Con sombras. Una linterna es un centro propio; el sol, un centro impropio. La sombra de un triángulo de alambre en el suelo es su homólogo o su afín, y los lados se cortan en la recta del suelo bajo el triángulo. Luego GeoGebra para ver nacer elipses, parábolas e hipérbolas."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué son las formas fundamentales?"
+    },
+    {
+     "p": "A",
+     "t": "Las de primera categoría: la serie rectilínea, el haz de rectas y el haz de planos. Las de segunda: la forma plana y la radiación. Y la de tercera, el espacio. Y el principio de dualidad: en el plano puedes cambiar punto por recta y el teorema sigue siendo cierto, como Pascal y Brianchon."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuántos pares definen una homografía?"
+    },
+    {
+     "p": "A",
+     "t": "Una proyectividad entre series, tres pares. Una homografía plana, cuatro pares de puntos sin tres alineados. La homología, como caso particular, con centro, eje y un par."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se construyen las rectas límite?"
+    },
+    {
+     "p": "A",
+     "t": "Trazas por A una recta cualquiera, que corta al eje en E; su homóloga es E A prima. Por el centro trazas una paralela a la primera recta; corta a la homóloga en un punto de la recta límite R L prima, que es la paralela al eje por ahí. La otra sale por la propiedad de distancias."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la restitución perspectiva?"
+    },
+    {
+     "p": "A",
+     "t": "Es una homología que lleva un cuadrilátero a un cuadrado: la recta límite une los puntos de fuga y el centro los ve bajo noventa grados. Es lo que hacen los programas que enderezan fotos de fachadas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la elipse a partir de diámetros conjugados?"
+    },
+    {
+     "p": "A",
+     "t": "La elipse es afín de su circunferencia principal, y los diámetros perpendiculares de la circunferencia se transforman en diámetros conjugados. Con un par de conjugados, el método de Rytz da los ejes: giras un semidiámetro noventa grados, unes con el otro extremo y una circunferencia auxiliar te da direcciones y longitudes."
+    },
+    {
+     "p": "B",
+     "t": "Resumen."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: en la homología, puntos homólogos alineados con el centro y rectas homólogas cortándose en el eje; rectas límite paralelas al eje. Dos: la afinidad es la homología de centro impropio y conserva el paralelismo. Tres: abatimientos y secciones de prismas son afinidades; secciones de pirámides y perspectiva cónica, homologías."
+    }
+   ]
+  },
+  {
+   "id": "ep5",
+   "titulo": "Tema 38: tangencias y enlaces",
+   "temas": {
+    "sec-dibujo": [
+     38
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema treinta y ocho: tangencias y enlaces. Aplicaciones."
+    },
+    {
+     "p": "B",
+     "t": "Tangente es que toca en un punto."
+    },
+    {
+     "p": "A",
+     "t": "Y que en ese punto tiene la misma dirección. Por eso pasar de una línea a otra no hace esquina. Un enlace es una sucesión de arcos y rectas tangentes. Están en una llave inglesa, en un logotipo, en una letra o en una autovía."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué pide el currículo?"
+    },
+    {
+     "p": "A",
+     "t": "El criterio 2.3 de Dibujo Técnico uno pide resolver tangencias indicando la construcción auxiliar y los puntos de enlace. Y el de Dibujo Técnico dos, aplicar la potencia. En el práctico, lo primero que mira el tribunal es si marcas centros y puntos de tangencia."
+    },
+    {
+     "p": "B",
+     "t": "Propiedades básicas."
+    },
+    {
+     "p": "A",
+     "t": "La tangente es perpendicular al radio en el punto de tangencia. Si dos circunferencias son tangentes, el punto de contacto está alineado con los centros. Y la distancia entre centros es la suma de radios si son exteriores y la diferencia si son interiores."
+    },
+    {
+     "p": "B",
+     "t": "Lugares de centros."
+    },
+    {
+     "p": "A",
+     "t": "Para pasar por dos puntos: la mediatriz. Para ser tangente a dos rectas que se cortan: las bisectrices. Tangente a una recta con radio dado: paralelas a esa distancia. Tangente a una circunferencia con radio dado: concéntricas de radio R más rho o R menos rho."
+    },
+    {
+     "p": "B",
+     "t": "Tangentes desde un punto exterior."
+    },
+    {
+     "p": "A",
+     "t": "Unes el punto con el centro, trazas la circunferencia de diámetro ese segmento, que es el arco capaz de noventa grados, y sus cortes con la dada son los puntos de tangencia."
+    },
+    {
+     "p": "B",
+     "t": "Y las tangentes comunes exteriores se hacen con una auxiliar de radio suma."
+    },
+    {
+     "p": "A",
+     "t": "No. Exteriores: auxiliar de radio diferencia, r uno menos r dos. Interiores: radio suma. Y otra vía: las exteriores pasan por el centro de homotecia exterior."
+    },
+    {
+     "p": "B",
+     "t": "Apolonio."
+    },
+    {
+     "p": "A",
+     "t": "Apolonio de Perga planteó trazar circunferencias tangentes a tres elementos, que pueden ser puntos, rectas o circunferencias. Hay diez casos. Su libro se perdió; Viète lo reconstruyó en 1600. El caso de tres circunferencias puede tener ocho soluciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se resuelven?"
+    },
+    {
+     "p": "A",
+     "t": "Por potencia, por dilatación y por inversión. El caso punto, punto, recta por potencia: prolongas la recta que une los dos puntos hasta cortar a la recta dada en P. La tangente desde P mide la raíz de PA por PB, la media proporcional. La llevas sobre la recta a ambos lados y tienes los puntos de tangencia. Los centros, en la mediatriz de AB y en las perpendiculares a la recta. Dos soluciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la dilatación?"
+    },
+    {
+     "p": "A",
+     "t": "Aumentas o disminuyes los radios y desplazas las rectas la misma cantidad, hasta que una circunferencia se reduce a su centro. Así, recta, recta, circunferencia se convierte en punto, recta, recta, y este en punto, punto, recta tomando el simétrico respecto a la bisectriz. Al final deshaces la dilatación."
+    },
+    {
+     "p": "B",
+     "t": "Enlaces. Para unir dos circunferencias por fuera con un arco de radio rho, centros con radios R menos rho."
+    },
+    {
+     "p": "A",
+     "t": "Por fuera es R más rho para cada una. El enlace interior, el que las contiene, usa rho menos R. Y los puntos de enlace están en las rectas que unen el centro del arco con los centros dados."
+    },
+    {
+     "p": "B",
+     "t": "Aplicaciones."
+    },
+    {
+     "p": "A",
+     "t": "Arcos arquitectónicos, que conectan con Historia del Arte y el patrimonio de Castilla y León: medio punto en San Martín de Frómista, herradura en San Pedro de la Nave, apuntado en la catedral de Burgos, conopial en San Gregorio de Valladolid. Diseño de piezas, logotipos y tipografía. Y carreteras, donde entre recta y curva se mete una clotoide."
+    },
+    {
+     "p": "B",
+     "t": "¿Errores típicos?"
+    },
+    {
+     "p": "A",
+     "t": "No marcar centros ni puntos de tangencia. Trazar el arco a ojo y dejar un pico. Confundir suma y diferencia de radios. Olvidar soluciones. Y borrar las construcciones auxiliares, que hay que dejar en línea fina."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en clase?"
+    },
+    {
+     "p": "A",
+     "t": "Diseña el logotipo del departamento: análisis de un logotipo o de una portada, fichas de tangencias, diseño propio con tres enlaces a mano y luego en vectorial, y, si hay láser o plotter de corte, producto final."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo hago una circunferencia tangente a una recta en un punto y que pase por otro punto?"
+    },
+    {
+     "p": "A",
+     "t": "Perpendicular a la recta en el punto de tangencia, y mediatriz entre los dos puntos. Donde se cortan, el centro. Dos lugares geométricos que se cruzan, como siempre."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la inscrita en un triángulo?"
+    },
+    {
+     "p": "A",
+     "t": "Centro en el incentro, corte de bisectrices, y radio la distancia a un lado. Las exinscritas, con una bisectriz interior y dos exteriores."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el caso punto, punto, circunferencia?"
+    },
+    {
+     "p": "A",
+     "t": "Por eje radical. Trazas una circunferencia auxiliar por los dos puntos que corte a la dada. La cuerda común y la recta de los dos puntos se cortan en el centro radical. Desde ahí trazas las tangentes a la circunferencia dada: tienes los puntos de tangencia. Los centros, en la mediatriz de los puntos y en los radios a esos puntos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el arco carpanel?"
+    },
+    {
+     "p": "A",
+     "t": "Es un arco de tres o más centros enlazados, como medio óvalo. Muy usado en puentes y portadas renacentistas. Y la herradura tiene el centro por encima de la línea de arranques."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en CAD cómo se hace todo esto?"
+    },
+    {
+     "p": "A",
+     "t": "Con los comandos de empalme y de círculo tangente, tangente, radio. Pero ojo: el programa te da el resultado y no el porqué. Por eso en clase primero a mano, justificando el lugar geométrico, y después en digital, como pide el bloque de sistemas CAD."
+    },
+    {
+     "p": "B",
+     "t": "Resumen."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: tangente perpendicular al radio y punto de contacto alineado con los centros; marca siempre centros y puntos de enlace. Dos: para las tangentes comunes, auxiliar de radio diferencia para las exteriores y suma para las interiores. Tres: Apolonio tiene diez casos y se resuelve por potencia, dilatación o inversión."
+    }
+   ]
+  },
+  {
+   "id": "ep6",
+   "titulo": "Tema 39: cónicas y curvas técnicas",
+   "temas": {
+    "sec-dibujo": [
+     39
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Último de geometría plana: tema treinta y nueve, curvas cónicas y curvas técnicas."
+    },
+    {
+     "p": "B",
+     "t": "Las cónicas salen de cortar un cono."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. Menecmo las descubrió en el siglo cuarto antes de Cristo y Apolonio les puso nombre: elipse, parábola e hipérbola. Si el plano forma con el eje un ángulo mayor que el semiángulo del cono, elipse; igual, parábola; menor, hipérbola. Perpendicular al eje, circunferencia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo se unen esa idea y los focos?"
+    },
+    {
+     "p": "A",
+     "t": "Con el teorema de Dandelin, de 1822: las esferas inscritas en el cono y tangentes al plano lo tocan en los focos."
+    },
+    {
+     "p": "B",
+     "t": "Elipse: la suma de distancias a los focos es constante."
+    },
+    {
+     "p": "A",
+     "t": "Igual a dos a, el eje mayor. Y la relación es a al cuadrado igual a b al cuadrado más c al cuadrado. Para hallar los focos: centro en un extremo del eje menor, radio a, y cortas el eje mayor."
+    },
+    {
+     "p": "B",
+     "t": "En la hipérbola, lo mismo: a al cuadrado igual a b al cuadrado más c al cuadrado."
+    },
+    {
+     "p": "A",
+     "t": "No. En la hipérbola es c al cuadrado igual a a al cuadrado más b al cuadrado. La diferencia de distancias a los focos es dos a, y tiene asíntotas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la parábola?"
+    },
+    {
+     "p": "A",
+     "t": "Puntos que equidistan del foco y de la directriz. Excentricidad uno. La elipse tiene excentricidad menor que uno y la hipérbola, mayor."
+    },
+    {
+     "p": "B",
+     "t": "Tangentes."
+    },
+    {
+     "p": "A",
+     "t": "En la elipse, la tangente es la bisectriz exterior del ángulo de los radios vectores. En la hipérbola, la interior. En la parábola, la bisectriz entre el radio vector y la perpendicular a la directriz. Y para tangentes desde un punto exterior, se usa la circunferencia focal: centro en un foco y radio dos a."
+    },
+    {
+     "p": "B",
+     "t": "¿Trazado?"
+    },
+    {
+     "p": "A",
+     "t": "Por puntos con la definición focal, por afinidad con dos circunferencias concéntricas, o con el método del jardinero, una cuerda y dos estacas. El decreto dice trazado con y sin herramientas digitales, así que también GeoGebra."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la intersección de una recta con una cónica?"
+    },
+    {
+     "p": "A",
+     "t": "Se reduce a un problema de Apolonio: buscas circunferencias que pasan por un foco y son tangentes a la circunferencia focal del otro, con centro en la recta. Lo pide el criterio 2.4 de Dibujo Técnico dos."
+    },
+    {
+     "p": "B",
+     "t": "Curvas técnicas. El óvalo es una elipse dibujada con compás."
+    },
+    {
+     "p": "A",
+     "t": "Ese es el error que más penaliza. El óvalo está hecho de cuatro arcos de circunferencia y tiene dos ejes. La elipse es una cónica de curvatura que cambia continuamente. La plaza de San Pedro de Bernini es un óvalo, no una elipse. Y el ovoide tiene un solo eje."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se construye el óvalo dados los ejes?"
+    },
+    {
+     "p": "A",
+     "t": "Con centro en el centro y radio el semieje mayor, llevas esa medida a la prolongación del eje menor. Con centro en el extremo del menor, cortas la cuerda que une los extremos de los ejes. Trazas la mediatriz del trozo que queda y te da dos centros; los simétricos, los otros dos. Unes centros para hallar los puntos de enlace y trazas los arcos."
+    },
+    {
+     "p": "B",
+     "t": "Espirales."
+    },
+    {
+     "p": "A",
+     "t": "Las de varios centros, como la voluta jónica de Vitruvio. La de Arquímedes, donde el radio crece uniforme con el ángulo, como el surco de un vinilo. Y la logarítmica, la spira mirabilis de Bernoulli, la del nautilus."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las cíclicas?"
+    },
+    {
+     "p": "A",
+     "t": "La cicloide: un punto de una rueda que gira sin deslizar sobre una recta. Huygens la estudió en 1673 y es la solución de la braquistócrona. Epicicloide si rueda por fuera de otra circunferencia, hipocicloide si por dentro. La evolvente, el hilo que se desenrolla: es el perfil de casi todos los engranajes. Y la hélice, en roscas, muelles y escaleras de caracol."
+    },
+    {
+     "p": "B",
+     "t": "Ejemplos en arquitectura."
+    },
+    {
+     "p": "A",
+     "t": "La torre de Shújov, hiperboloide. Torroja en la Zarzuela. Candela y los paraboloides hiperbólicos de Los Manantiales, en 1958. Los arcos catenarios de Gaudí en las Teresianas. Y el arco de Saint Louis."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para clase?"
+    },
+    {
+     "p": "A",
+     "t": "Cónicas en mi ciudad: linterna contra la pared para ver las cuatro curvas, trazado por puntos, el jardinero en el patio y caza fotográfica: ¿óvalo o elipse? ¿catenaria o parábola?"
+    },
+    {
+     "p": "B",
+     "t": "¿Qué son la circunferencia principal y las focales?"
+    },
+    {
+     "p": "A",
+     "t": "La principal tiene centro en el centro de la cónica y radio a: es el lugar de los pies de las perpendiculares desde los focos a las tangentes. Las focales tienen centro en un foco y radio dos a: lugar de los simétricos del otro foco respecto a las tangentes. En la parábola, la principal es la tangente en el vértice y la focal es la directriz."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las propiedades ópticas?"
+    },
+    {
+     "p": "A",
+     "t": "Un rayo que sale de un foco de la elipse se refleja y pasa por el otro: salas de los susurros, y la litotricia, que rompe cálculos renales. En la parábola, los rayos paralelos al eje se concentran en el foco: antenas y hornos solares."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se dibuja la cicloide?"
+    },
+    {
+     "p": "A",
+     "t": "Rectificas la circunferencia sobre la recta, divides circunferencia y segmento en doce partes, sitúas las doce posiciones del centro y, con radio r desde cada una, cortas la paralela a la base que corresponde a cada división. Unes los puntos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y Kepler y Galileo?"
+    },
+    {
+     "p": "A",
+     "t": "Kepler, en 1609, demostró que las órbitas son elipses con el Sol en un foco, y Galileo, en 1638, que un proyectil sin rozamiento describe una parábola. Dos ejemplos perfectos para la introducción."
+    },
+    {
+     "p": "B",
+     "t": "Resumen."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: elipse, suma dos a, con a al cuadrado igual a b al cuadrado más c al cuadrado; hipérbola, diferencia dos a, con c al cuadrado igual a a al cuadrado más b al cuadrado; parábola, foco igual a directriz. Dos: tangente a la elipse, bisectriz exterior; a la hipérbola, interior. Tres: un óvalo no es una elipse; es una curva técnica de cuatro arcos."
+    }
+   ]
+  }
+ ]
+}

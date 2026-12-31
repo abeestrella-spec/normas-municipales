@@ -1,0 +1,159 @@
+{
+ "_instrucciones": "Lista de fuentes que pueden usar los agentes OPO. Cambia 'usar' a true/false y 'prioridad' (1 = la primera que se consulta). Los agentes solo leen fuentes con usar=true y, entre ellas, siguen tu prioridad; el ranking automático de NotebookLM (actividad reciente y nº de fuentes) solo decide entre las que dejes sin prioridad. Para añadir una, copia un bloque y pon su enlace.",
+ "fuentes": [
+  {
+   "id": "oficial-examenes",
+   "nombre": "Exámenes, plantillas y convocatorias oficiales (Sacyl, Junta, Ayto. Salamanca)",
+   "tipo": "repositorio",
+   "ruta": "oposiciones/fuentes/texto/",
+   "oposiciones": [
+    "auxiliar-administrativo"
+   ],
+   "usar": true,
+   "prioridad": 1
+  },
+  {
+   "id": "boe-bocyl",
+   "nombre": "BOE y BOCYL (texto vigente de las normas)",
+   "tipo": "api",
+   "ruta": "oposiciones/tools/vigencia.py",
+   "oposiciones": [
+    "todas"
+   ],
+   "usar": true,
+   "prioridad": 1
+  },
+  {
+   "id": "eclap-temario-aux",
+   "nombre": "Temario oficial gratuito ECLAP, Cuerpo Auxiliar JCyL (temas 1-9)",
+   "tipo": "repositorio",
+   "ruta": "oposiciones/fuentes/texto/jcyl/eclap-auxiliar-temario/",
+   "oposiciones": [
+    "auxiliar-administrativo"
+   ],
+   "usar": true,
+   "prioridad": 2
+  },
+  {
+   "id": "drive-pdf-a-md",
+   "nombre": "Drive: 000_PDF A MD PARA LLM",
+   "tipo": "drive",
+   "ruta": "https://drive.google.com/drive/folders/1JkBud4NgZB2kNcmk-kzo2cKDwfkE08-z",
+   "oposiciones": [
+    "todas"
+   ],
+   "usar": true,
+   "prioridad": null
+  },
+  {
+   "id": "gemini-informe",
+   "nombre": "Informe Gemini: guía de oposiciones administrativas Salamanca/JCyL/Sacyl 2026 (sin verificar)",
+   "tipo": "drive",
+   "ruta": "https://docs.google.com/document/d/1gBhW7n57eh3D8sHNvbgtvhr31u-z7opjpzkzXmbK7WI",
+   "oposiciones": [
+    "auxiliar-administrativo"
+   ],
+   "usar": true,
+   "prioridad": 3
+  },
+  {
+   "id": "academia-pl",
+   "nombre": "Drive: material de academia online Policía Local (uso privado, no copiar)",
+   "tipo": "drive",
+   "ruta": "https://drive.google.com/drive/folders/1pJqpmfffIViNHF_qijzWyOyoNGO-Scoa",
+   "oposiciones": [
+    "policia-local"
+   ],
+   "usar": true,
+   "prioridad": null
+  },
+  {
+   "id": "ayto-policia-oficial",
+   "nombre": "Convocatorias y exámenes oficiales de Agente de Policía Local (Ayto. Salamanca)",
+   "tipo": "repositorio",
+   "ruta": "oposiciones/fuentes/texto/ayto-salamanca-policia/",
+   "oposiciones": [
+    "policia-local"
+   ],
+   "usar": true,
+   "prioridad": 1
+  },
+  {
+   "id": "normas-municipales-db",
+   "nombre": "Fichas de normativa municipal y policial (database.json)",
+   "tipo": "repositorio",
+   "ruta": "database.json",
+   "oposiciones": [
+    "policia-local"
+   ],
+   "usar": true,
+   "prioridad": null
+  },
+  {
+   "id": "notebooklm-secundaria-1",
+   "nombre": "NotebookLM Secundaria Bellas Artes · cuaderno 1",
+   "tipo": "notebooklm",
+   "ruta": "https://notebook.google.com/notebook/749402f4-2c7c-45a9-87aa-a40105d7f636",
+   "oposiciones": [
+    "secundaria-bellas-artes"
+   ],
+   "usar": true,
+   "prioridad": null
+  },
+  {
+   "id": "notebooklm-secundaria-2",
+   "nombre": "NotebookLM Secundaria Bellas Artes · cuaderno 2",
+   "tipo": "notebooklm",
+   "ruta": "https://notebook.google.com/notebook/21d100da-aed4-43fe-9416-67725bd5669d",
+   "oposiciones": [
+    "secundaria-bellas-artes"
+   ],
+   "usar": true,
+   "prioridad": null
+  },
+  {
+   "id": "notebooklm-secundaria-3",
+   "nombre": "NotebookLM Secundaria Bellas Artes · cuaderno 3",
+   "tipo": "notebooklm",
+   "ruta": "https://notebook.google.com/notebook/0a1bd8b3-fb16-4b49-85f9-75f01c3a94a4",
+   "oposiciones": [
+    "secundaria-bellas-artes"
+   ],
+   "usar": true,
+   "prioridad": null
+  },
+  {
+   "id": "notebooklm-secundaria-4",
+   "nombre": "NotebookLM Secundaria Bellas Artes · cuaderno 4",
+   "tipo": "notebooklm",
+   "ruta": "https://notebook.google.com/notebook/801da36f-6119-428e-be72-c18ef02d0d5a",
+   "oposiciones": [
+    "secundaria-bellas-artes"
+   ],
+   "usar": true,
+   "prioridad": null
+  },
+  {
+   "id": "notebooklm-secundaria-5",
+   "nombre": "NotebookLM Secundaria Bellas Artes · cuaderno 5",
+   "tipo": "notebooklm",
+   "ruta": "https://notebook.google.com/notebook/8355f45a-de12-497d-83a4-e1d03d8229d6",
+   "oposiciones": [
+    "secundaria-bellas-artes"
+   ],
+   "usar": true,
+   "prioridad": null
+  },
+  {
+   "id": "notebooklm-secundaria-6",
+   "nombre": "NotebookLM Secundaria Bellas Artes · cuaderno 6",
+   "tipo": "notebooklm",
+   "ruta": "https://notebook.google.com/notebook/b3f40a20-f703-49e7-b291-2e12b15ec2e7",
+   "oposiciones": [
+    "secundaria-bellas-artes"
+   ],
+   "usar": true,
+   "prioridad": null
+  }
+ ]
+}

@@ -1,0 +1,1053 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "La Ley 39/2015 por dentro: ámbito, interesados y relación electrónica",
+   "temas": {
+    "sacyl-aux": [
+     11
+    ],
+    "sacyl-adm": [
+     15
+    ],
+    "jcyl-aux": [
+     20,
+     23
+    ],
+    "ayto-aux": [
+     8,
+     9
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy empezamos con la ley que más cae en todos los exámenes: la Ley 39 de 2015, del Procedimiento Administrativo Común."
+    },
+    {
+     "p": "B",
+     "t": "La famosa LPAC. Tengo entendido que sale en todos los exámenes."
+    },
+    {
+     "p": "A",
+     "t": "En los trece exámenes oficiales que hemos analizado. Así que merece la pena. Empecemos por lo básico. ¿Qué regula esta ley?"
+    },
+    {
+     "p": "B",
+     "t": "Pues el procedimiento, ¿no? Cómo se pide algo a la Administración."
+    },
+    {
+     "p": "A",
+     "t": "Eso, y algo más. El artículo 1 dice que regula los requisitos de validez y eficacia de los actos, el procedimiento común, incluido el sancionador y el de responsabilidad patrimonial, y los principios para hacer leyes y reglamentos."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y cómo está organizada?"
+    },
+    {
+     "p": "A",
+     "t": "Ciento treinta y tres artículos. Un título preliminar con solo dos artículos, y seis títulos más. Ojo, que el tribunal ya ha preguntado cuántos artículos tiene el título preliminar. La respuesta es dos."
+    },
+    {
+     "p": "B",
+     "t": "Dos. Apuntado. ¿Y cuándo entró en vigor?"
+    },
+    {
+     "p": "A",
+     "t": "El 2 de octubre de 2016, al año de publicarse. Pero la parte de registros electrónicos, apoderamientos y archivo único no produjo efectos hasta el 2 de abril de 2021."
+    },
+    {
+     "p": "B",
+     "t": "Pasemos a quién se aplica. Yo diría que a todas las Administraciones y a las empresas públicas."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado, ahí hay trampa. Se aplica a todo el sector público: Estado, Comunidades Autónomas, Entidades Locales y sector público institucional. Pero las entidades de derecho privado, como una sociedad mercantil pública, no son Administración Pública. Solo se les aplica la ley en lo que diga expresamente y cuando ejercen potestades administrativas."
+    },
+    {
+     "p": "B",
+     "t": "O sea, son sector público, pero no Administración."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Y las universidades públicas se rigen por su normativa y, de forma supletoria, por esta ley. Lo mismo los colegios profesionales, cuando ejercen funciones públicas."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con los interesados. ¿Quién puede actuar ante la Administración?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 3. Las personas físicas o jurídicas con capacidad de obrar según el Código Civil. Los menores, para lo que puedan hacer sin sus padres o tutores. Y los grupos de afectados o entidades sin personalidad, solo cuando una ley lo diga expresamente."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién es interesado? Supongo que solo el que presenta la solicitud."
+    },
+    {
+     "p": "A",
+     "t": "No solo. Artículo 4. Tres grupos. Uno: quien promueve el procedimiento. Dos: quien, sin haberlo iniciado, tiene derechos que pueden verse afectados. Y tres: quien tiene intereses legítimos y se persona antes de la resolución definitiva."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la diferencia entre el dos y el tres?"
+    },
+    {
+     "p": "A",
+     "t": "Esa es la pregunta del millón. El que tiene derechos es interesado aunque no se presente. El que solo tiene intereses legítimos tiene que personarse. Piensa en una licencia de bar: el vecino dueño del local de al lado puede tener derechos afectados; una asociación vecinal, intereses legítimos, y debe personarse."
+    },
+    {
+     "p": "B",
+     "t": "Entendido. ¿Y si alguien presenta una denuncia? Ya es interesado, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "No. Presentar una denuncia no da por sí sola la condición de interesado. Es el artículo 62. Y comparecer en información pública, tampoco."
+    },
+    {
+     "p": "B",
+     "t": "Ahora la representación. Mi madre quiere que yo le haga los papeles."
+    },
+    {
+     "p": "A",
+     "t": "Puede. Pero hay cinco actos en los que hay que acreditar la representación: formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir y renunciar. Para el mero trámite, se presume."
+    },
+    {
+     "p": "B",
+     "t": "Y si no la acredito, ¿se pierde todo?"
+    },
+    {
+     "p": "A",
+     "t": "No. Tienes diez días para subsanarlo. Y un truco: esa misma lista de cinco actos es la de los casos en que se exige firma, según el artículo 11. Para lo demás basta con identificarse."
+    },
+    {
+     "p": "B",
+     "t": "Qué bien, una lista para dos artículos. ¿Y los poderes en el registro de apoderamientos?"
+    },
+    {
+     "p": "A",
+     "t": "Valen un máximo de cinco años desde la inscripción, y se pueden prorrogar."
+    },
+    {
+     "p": "B",
+     "t": "Ahora lo electrónico. Yo creía que ya todos estamos obligados a hacerlo todo por internet."
+    },
+    {
+     "p": "A",
+     "t": "Es el error típico. Las personas físicas pueden elegir en todo momento, y cambiar de opción. Están obligados, según el artículo 14.2, las personas jurídicas, las entidades sin personalidad, los profesionales con colegiación obligatoria, siempre notarios y registradores, quienes representen a un obligado y los empleados públicos en los trámites que hagan como tales."
+    },
+    {
+     "p": "B",
+     "t": "Entonces una enfermera del Sacyl que pide un permiso..."
+    },
+    {
+     "p": "A",
+     "t": "Está obligada, porque lo hace como empleada pública. Y si un obligado presenta algo en papel, se le requiere para que lo presente electrónicamente, y vale la fecha de esa subsanación."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quien no sabe manejar el ordenador?"
+    },
+    {
+     "p": "A",
+     "t": "Tiene derecho a ser asistido. Un funcionario habilitado puede firmar por él con su propio sistema, si se identifica y da su consentimiento expreso. Hay un registro de funcionarios habilitados."
+    },
+    {
+     "p": "B",
+     "t": "Me queda el registro. ¿Dónde puedo presentar un escrito?"
+    },
+    {
+     "p": "A",
+     "t": "En el registro electrónico de cualquier Administración, en Correos, en los consulados y en las oficinas de asistencia en materia de registros. Si lo llevas en papel, lo digitalizan y te devuelven el original."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las copias auténticas?"
+    },
+    {
+     "p": "A",
+     "t": "Tienen la misma validez que el original y valen en todas las Administraciones. Si las pides, te las dan en quince días. Ojo: las copias auténticas de documentos privados solo tienen efectos administrativos."
+    },
+    {
+     "p": "B",
+     "t": "Y el archivo electrónico único guarda todo, supongo."
+    },
+    {
+     "p": "A",
+     "t": "Guarda los documentos de los procedimientos finalizados. Ha salido en examen."
+    },
+    {
+     "p": "B",
+     "t": "Una duda más. ¿Qué derechos tiene cualquier persona frente a la Administración, aunque no tenga un expediente abierto?"
+    },
+    {
+     "p": "A",
+     "t": "Los del artículo 13. Comunicarse por el Punto de Acceso General electrónico, ser asistido en lo electrónico, usar la lengua oficial de su comunidad, acceder a la información pública, ser tratado con respeto, exigir responsabilidades, tener medios de identificación y firma y la protección de sus datos personales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en qué se diferencian de los del artículo 53?"
+    },
+    {
+     "p": "A",
+     "t": "Los del 13 son de todas las personas. Los del 53 son de quien ya es interesado en un procedimiento concreto: conocer el estado de su expediente, saber quién lo tramita, no presentar originales, alegar antes de la audiencia o ir acompañado de un asesor."
+    },
+    {
+     "p": "B",
+     "t": "Y supongo que tampoco tengo que llevar papeles que ya tiene la Administración."
+    },
+    {
+     "p": "A",
+     "t": "Exacto, artículo 28. La Administración los consulta salvo que te opongas. Pero en las potestades sancionadoras o de inspección no cabe oposición."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Primera: las entidades de derecho privado son sector público, pero no Administración Pública."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: solicitudes, declaraciones responsables, recursos, desistir y renunciar exigen firma y acreditar la representación; lo demás, identificarse."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: las personas físicas eligen el canal; las jurídicas, los colegiados y los empleados públicos están obligados a lo electrónico."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Hasta el próximo episodio."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Resolver a tiempo: plazos, silencio administrativo y cómputo",
+   "temas": {
+    "sacyl-aux": [
+     11
+    ],
+    "sacyl-adm": [
+     15,
+     17
+    ],
+    "jcyl-aux": [
+     13
+    ],
+    "ayto-aux": [
+     7,
+     19
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy toca el tema de los relojes: cuánto tiene la Administración para resolver y qué pasa si no lo hace."
+    },
+    {
+     "p": "B",
+     "t": "El silencio administrativo. Siempre me lío."
+    },
+    {
+     "p": "A",
+     "t": "Vamos paso a paso. Primero, la obligación de resolver. Artículo 21. La Administración debe dictar resolución expresa y notificarla en todos los procedimientos, se inicien como se inicien."
+    },
+    {
+     "p": "B",
+     "t": "¿En todos, todos?"
+    },
+    {
+     "p": "A",
+     "t": "Hay dos excepciones: cuando el procedimiento termina por pacto o convenio, y cuando solo hay que presentar una declaración responsable o una comunicación."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuánto plazo tiene?"
+    },
+    {
+     "p": "A",
+     "t": "El que diga la norma del procedimiento. Pero esa norma no puede pasar de seis meses, salvo que lo diga una ley o el Derecho de la Unión Europea. Y si la norma no dice nada, tres meses."
+    },
+    {
+     "p": "B",
+     "t": "Seis meses máximo, tres si no hay nada. ¿Desde cuándo se cuenta?"
+    },
+    {
+     "p": "A",
+     "t": "Si se inicia de oficio, desde el acuerdo de iniciación. Si es a solicitud, desde que la solicitud entra en el registro electrónico de la Administración competente para tramitarla. No desde que la entregas en cualquier oficina."
+    },
+    {
+     "p": "B",
+     "t": "¿Y ese plazo se puede parar?"
+    },
+    {
+     "p": "A",
+     "t": "Se puede suspender, por ejemplo, mientras el interesado subsana un defecto, o mientras se espera un informe preceptivo, con un máximo de tres meses. Y se suspende obligatoriamente si alguien promueve una recusación, o si se acuerdan actuaciones complementarias."
+    },
+    {
+     "p": "B",
+     "t": "Vamos al silencio. Si no me contestan, me lo han denegado."
+    },
+    {
+     "p": "A",
+     "t": "Ese es el error más común. En los procedimientos iniciados a solicitud, la regla general es el silencio estimatorio. Es decir, positivo. Si vence el plazo y no te notifican, puedes entender concedido lo que pediste."
+    },
+    {
+     "p": "B",
+     "t": "¿De verdad? Pues siempre había oído lo contrario."
+    },
+    {
+     "p": "A",
+     "t": "Porque hay excepciones importantes, en las que el silencio es negativo. Apúntalas: el derecho de petición; lo que te dé facultades sobre el dominio público o el servicio público; lo que pueda dañar el medio ambiente; la responsabilidad patrimonial; y los recursos y la revisión de oficio pedida por el interesado."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué es eso del doble silencio?"
+    },
+    {
+     "p": "A",
+     "t": "Imagina: pides algo, no te contestan y es silencio negativo. Recurres en alzada y tampoco te contestan. En ese caso el recurso se entiende estimado. Salvo en las materias de la lista anterior."
+    },
+    {
+     "p": "B",
+     "t": "Qué curioso. ¿Y qué valor tiene el silencio positivo?"
+    },
+    {
+     "p": "A",
+     "t": "Es un verdadero acto administrativo. Si después la Administración resuelve por escrito, solo puede confirmarlo. En cambio, el silencio negativo solo sirve para poder recurrir, y la resolución tardía puede decir lo que quiera."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en los procedimientos que empieza la Administración?"
+    },
+    {
+     "p": "A",
+     "t": "Ahí no hay silencio positivo. Si el procedimiento podía darte algo favorable, se entiende desestimado. Si era una sanción o algo de gravamen, se produce la caducidad y se archiva."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Ahora los plazos. Diez días son diez días."
+    },
+    {
+     "p": "A",
+     "t": "Diez días hábiles. Artículo 30. Se excluyen sábados, domingos y festivos. Y se cuentan desde el día siguiente a la notificación."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los meses?"
+    },
+    {
+     "p": "A",
+     "t": "De fecha a fecha. Te notifican el 15 de marzo, un mes termina el 15 de abril. Si te notifican el 31 de enero, termina el último día de febrero, porque no hay 31."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el último día cae en domingo?"
+    },
+    {
+     "p": "A",
+     "t": "Se pasa al primer día hábil siguiente. Y otro detalle preguntado: si un día es hábil donde vive el interesado e inhábil donde está el órgano, o al revés, se considera inhábil en todo caso."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el registro electrónico funciona en domingo?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, funciona todos los días a todas horas. Pero lo que presentas en domingo se entiende presentado en la primera hora del primer día hábil siguiente."
+    },
+    {
+     "p": "B",
+     "t": "Entonces, si necesito más tiempo, pido que me dupliquen el plazo."
+    },
+    {
+     "p": "A",
+     "t": "No. La ampliación es como máximo de la mitad del plazo. Hay que pedirla y concederla antes de que venza, y nunca se amplía un plazo ya vencido. Contra el acuerdo no cabe recurso."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la tramitación de urgencia?"
+    },
+    {
+     "p": "A",
+     "t": "Los plazos se reducen a la mitad, salvo los de presentar solicitudes y recursos. Tampoco cabe recurso contra ese acuerdo. Y fíjate en que, aunque no se recurran, ambos acuerdos deben motivarse."
+    },
+    {
+     "p": "B",
+     "t": "Y por cierto, ¿quién responde si un expediente se atasca?"
+    },
+    {
+     "p": "A",
+     "t": "Los titulares de las unidades administrativas y el personal que tramita son responsables directos, según el artículo 20. Y el incumplimiento del plazo de resolver puede dar lugar a responsabilidad disciplinaria."
+    },
+    {
+     "p": "B",
+     "t": "Una pregunta práctica. Si el plazo es por horas, ¿cómo se cuenta?"
+    },
+    {
+     "p": "A",
+     "t": "De hora en hora y de minuto en minuto desde la notificación, y solo horas de días hábiles. Un plazo por horas no puede pasar de veinticuatro: si no, se expresa en días."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién decide qué días son festivos?"
+    },
+    {
+     "p": "A",
+     "t": "La Administración del Estado y cada Comunidad Autónoma aprueban su calendario de días inhábiles antes de empezar el año, incluyendo los festivos locales. Y ojo: que un día sea inhábil a efectos de plazos no obliga a cerrar la oficina."
+    },
+    {
+     "p": "B",
+     "t": "Otra duda. ¿Cómo demuestro que mi solicitud se ha estimado por silencio?"
+    },
+    {
+     "p": "A",
+     "t": "Con cualquier medio de prueba, incluido el certificado de silencio, que la Administración debe expedir de oficio en quince días desde que vence el plazo para resolver. También puedes pedirlo tú en cualquier momento."
+    },
+    {
+     "p": "B",
+     "t": "¿Y desde cuándo produce efectos ese silencio?"
+    },
+    {
+     "p": "A",
+     "t": "Desde que vence el plazo máximo sin notificar resolución. Y se puede hacer valer ante cualquier persona, pública o privada."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Primera: plazo máximo para resolver, el de la norma, nunca más de seis meses salvo ley; si no dice nada, tres meses."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: a solicitud, el silencio es positivo como regla; negativo en petición, dominio público, medio ambiente, responsabilidad patrimonial y recursos."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: días hábiles sin sábados; ampliación hasta la mitad y nunca de un plazo vencido; urgencia a la mitad salvo solicitudes y recursos."
+    },
+    {
+     "p": "B",
+     "t": "Me lo llevo. Gracias, Lucía."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "El acto administrativo: requisitos, efectos, notificación y nulidad",
+   "temas": {
+    "sacyl-aux": [
+     11
+    ],
+    "sacyl-adm": [
+     16
+    ],
+    "jcyl-aux": [
+     12
+    ],
+    "ayto-aux": [
+     7,
+     19
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hoy, Marcos, el acto administrativo. Es lo que la Administración decide: una licencia, una multa, un nombramiento."
+    },
+    {
+     "p": "B",
+     "t": "¿La ley lo define?"
+    },
+    {
+     "p": "A",
+     "t": "No. Lo define la doctrina: una declaración de una Administración en ejercicio de una potestad administrativa distinta de la reglamentaria. Un reglamento no es un acto: es una norma."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué requisitos tiene?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 34: lo dicta el órgano competente, siguiendo el procedimiento, y su contenido debe ser determinado y adecuado a los fines. Artículo 35: motivación. Artículo 36: forma escrita, por medios electrónicos."
+    },
+    {
+     "p": "B",
+     "t": "La motivación. ¿Todos los actos se motivan?"
+    },
+    {
+     "p": "A",
+     "t": "No todos. Los que limitan derechos; los que resuelven recursos o revisión de oficio, y los que los inadmiten; los que se apartan del criterio anterior o de un dictamen; las medidas provisionales; la urgencia y la ampliación de plazos; los que rechazan pruebas; los sancionadores y de responsabilidad patrimonial; y los discrecionales. Es de los artículos más preguntados."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las propuestas de resolución?"
+    },
+    {
+     "p": "A",
+     "t": "Solo se motivan, por esta lista, las de los procedimientos sancionadores. Trampa habitual."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el jefe decide algo de palabra?"
+    },
+    {
+     "p": "A",
+     "t": "Si hace falta dejar constancia escrita, la firma el titular del órgano inferior o el funcionario que lo recibe, indicando de qué autoridad procede."
+    },
+    {
+     "p": "B",
+     "t": "He oído hablar de la inderogabilidad singular. Suena a latín."
+    },
+    {
+     "p": "A",
+     "t": "Es sencillo. Una resolución concreta no puede saltarse un reglamento, aunque la dicte el mismo órgano que aprobó el reglamento o uno superior. Si lo hace, es nula."
+    },
+    {
+     "p": "B",
+     "t": "Ahora la eficacia. Un acto produce efectos desde que me lo notifican."
+    },
+    {
+     "p": "A",
+     "t": "Error típico, y el artículo más preguntado de la ley: el 39. Los actos se presumen válidos y producen efectos desde la fecha en que se dictan, salvo que en ellos se diga otra cosa."
+    },
+    {
+     "p": "B",
+     "t": "Pero si no me lo han notificado, ¿cómo me va a afectar?"
+    },
+    {
+     "p": "A",
+     "t": "Por eso el mismo artículo dice que la eficacia queda demorada cuando lo exija el contenido o cuando esté supeditada a notificación, publicación o aprobación superior. Y la retroactividad solo cabe en dos casos: cuando el acto sustituye a uno anulado y cuando es favorable al interesado."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con la notificación. Datos, que es lo que preguntan."
+    },
+    {
+     "p": "A",
+     "t": "El órgano debe cursarla en diez días desde que dicta el acto. Debe incluir el texto íntegro, si pone fin a la vía administrativa, los recursos, el órgano y el plazo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el cartero no me encuentra?"
+    },
+    {
+     "p": "A",
+     "t": "Puede recogerla cualquier persona mayor de catorce años que esté en el domicilio y se identifique. Si no hay nadie, se repite una sola vez, dentro de los tres días siguientes, en otra franja horaria: si fue por la mañana, por la tarde, con al menos tres horas de diferencia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la electrónica? Si no la abro, no me la han notificado."
+    },
+    {
+     "p": "A",
+     "t": "Otro error. Si estás obligado o la elegiste, pasados diez días naturales sin abrirla se entiende rechazada, y el trámite se da por hecho. Naturales, no hábiles."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si no saben dónde estoy?"
+    },
+    {
+     "p": "A",
+     "t": "Anuncio en el Boletín Oficial del Estado, artículo 44. Además, la publicación sustituye a la notificación cuando el acto va a una pluralidad indeterminada de personas, o en oposiciones y concursos, en el medio que diga la convocatoria."
+    },
+    {
+     "p": "B",
+     "t": "Me queda la nulidad. ¿Es lo mismo nulo que anulable?"
+    },
+    {
+     "p": "A",
+     "t": "No. La nulidad de pleno derecho es para vicios muy graves y es una lista cerrada, artículo 47: lesionar derechos fundamentales amparables; órgano manifiestamente incompetente por materia o territorio; contenido imposible; constitutivo de delito; prescindir total y absolutamente del procedimiento; adquirir derechos sin requisitos esenciales; y los que diga una ley."
+    },
+    {
+     "p": "B",
+     "t": "Entonces, si un jefe de servicio firma algo que le tocaba al director general, es nulo."
+    },
+    {
+     "p": "A",
+     "t": "No, y esa es la trampa. La incompetencia por jerarquía no está en la lista: es anulable, y el superior puede convalidarla. Anulable es cualquier otra infracción del ordenamiento, incluida la desviación de poder."
+    },
+    {
+     "p": "B",
+     "t": "¿Y un defecto de forma?"
+    },
+    {
+     "p": "A",
+     "t": "Solo anula si el acto carece de requisitos formales indispensables o produce indefensión. Y actuar fuera de plazo solo invalida si lo impone la naturaleza del plazo."
+    },
+    {
+     "p": "B",
+     "t": "¿Los reglamentos también pueden ser anulables?"
+    },
+    {
+     "p": "A",
+     "t": "No. Los reglamentos ilegales son siempre nulos de pleno derecho: si vulneran normas superiores, regulan materias reservadas a la ley o establecen retroactividad desfavorable."
+    },
+    {
+     "p": "B",
+     "t": "Ha dicho que la invalidez tiene límites. ¿A qué se refiere?"
+    },
+    {
+     "p": "A",
+     "t": "A cuatro reglas para no tirar todo a la basura. Independencia: si un acto es inválido, no arrastra a los posteriores que no dependan de él. Conversión: el acto nulo que contiene los elementos de otro distinto produce los efectos de ese otro. Conservación: se mantienen los trámites que habrían sido iguales sin el vicio. Y convalidación: los anulables se arreglan subsanando el vicio."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién convalida si el problema fue de competencia?"
+    },
+    {
+     "p": "A",
+     "t": "El órgano competente, cuando sea superior jerárquico del que dictó el acto. Si lo que faltaba era una autorización, se convalida otorgándola. La convalidación produce efectos desde su fecha."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la notificación defectuosa no vale nada?"
+    },
+    {
+     "p": "A",
+     "t": "Si tiene el texto íntegro pero le falta, por ejemplo, la indicación de los recursos, surte efecto desde que el interesado demuestra que conoce el contenido o interpone el recurso que proceda."
+    },
+    {
+     "p": "B",
+     "t": "Me sirve. Y si la publicación pudiera dañar a alguien, por datos de salud, por ejemplo..."
+    },
+    {
+     "p": "A",
+     "t": "Se publica solo una somera indicación del contenido y el lugar donde el interesado puede conocerlo completo. Es el artículo 46."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Primera: los actos producen efectos desde que se dictan; la notificación solo demora la eficacia cuando el acto depende de ella."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: notificación en papel, mayor de catorce años y segundo intento en tres días; electrónica, rechazada a los diez días naturales; desconocido, al BOE."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: nulidad es lista cerrada; todo lo demás, incluida la desviación de poder y la incompetencia jerárquica, es anulable y convalidable."
+    },
+    {
+     "p": "B",
+     "t": "Clarísimo. Gracias, Lucía."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "titulo": "Las fases del procedimiento: iniciación, ordenación, instrucción y finalización",
+   "temas": {
+    "sacyl-aux": [
+     11
+    ],
+    "sacyl-adm": [
+     17
+    ],
+    "jcyl-aux": [
+     13
+    ],
+    "ayto-aux": [
+     8
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy recorremos un expediente de principio a fin. Cuatro fases: iniciación, ordenación, instrucción y finalización."
+    },
+    {
+     "p": "B",
+     "t": "Empezamos por la iniciación. Se inicia cuando yo lo pido."
+    },
+    {
+     "p": "A",
+     "t": "O de oficio. Artículo 54. De oficio puede ser por propia iniciativa del órgano, por orden superior, por petición razonada de otro órgano o por denuncia."
+    },
+    {
+     "p": "B",
+     "t": "La petición razonada, ¿obliga?"
+    },
+    {
+     "p": "A",
+     "t": "No vincula, pero si no se inicia hay que comunicar los motivos al órgano que la hizo. Y los procedimientos sancionadores se inician siempre de oficio, con instructor y órgano que resuelve distintos."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué debe llevar mi solicitud?"
+    },
+    {
+     "p": "A",
+     "t": "Nombre y apellidos, medio o lugar para notificaciones, hechos, razones y petición, lugar y fecha, firma, y el órgano al que se dirige con su código. Si falta algo, te dan diez días para subsanar, con el aviso de que, si no, se te tiene por desistido."
+    },
+    {
+     "p": "B",
+     "t": "¿Y se puede alargar?"
+    },
+    {
+     "p": "A",
+     "t": "Hasta cinco días más, salvo en procedimientos selectivos o de concurrencia competitiva, como una oposición o una subvención por concurso."
+    },
+    {
+     "p": "B",
+     "t": "Antes de empezar, ¿la Administración puede tomar medidas urgentes?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, medidas provisionales. Una vez iniciado, las adopta el órgano que resuelve, con proporcionalidad, efectividad y menor onerosidad. Antes de iniciar, en urgencia inaplazable, y el acuerdo de iniciación debe llegar en quince días para confirmarlas."
+    },
+    {
+     "p": "B",
+     "t": "Como cerrar definitivamente un bar insalubre."
+    },
+    {
+     "p": "A",
+     "t": "Cerrar temporalmente. Las medidas provisionales son temporales. Una suspensión definitiva no es medida provisional. Ha caído así en examen."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la declaración responsable?"
+    },
+    {
+     "p": "A",
+     "t": "Declaras que cumples los requisitos y que tienes la documentación. Puedes empezar la actividad desde el día que la presentas, y luego la Administración comprueba. Si mentiste en algo esencial, no puedes seguir."
+    },
+    {
+     "p": "B",
+     "t": "Segunda fase: ordenación. Aquí sale el expediente."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 70, de los más preguntados. Es el conjunto ordenado de documentos y actuaciones que sirven de antecedente y fundamento a la resolución, y las diligencias para ejecutarla. Es electrónico, lleva índice numerado y copia electrónica certificada de la resolución."
+    },
+    {
+     "p": "B",
+     "t": "Y entran todas las notas y borradores."
+    },
+    {
+     "p": "A",
+     "t": "Al revés: no forman parte la información auxiliar o de apoyo, las notas, borradores, opiniones o resúmenes. Salvo los informes pedidos antes de resolver."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si planteo una cuestión incidental, se para todo?"
+    },
+    {
+     "p": "A",
+     "t": "No se para nada, salvo la recusación. Y los trámites que te tocan a ti, en diez días."
+    },
+    {
+     "p": "B",
+     "t": "Tercera fase: instrucción. Alegaciones, prueba, informes..."
+    },
+    {
+     "p": "A",
+     "t": "Las alegaciones, en cualquier momento anterior al trámite de audiencia. La prueba, entre diez y treinta días, y un periodo extraordinario de hasta diez. Los informes, salvo que se diga otra cosa, son facultativos y no vinculantes, y se emiten en diez días."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la audiencia? Diez a veinte días, creo."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado: no inferior a diez ni superior a quince. Ese veinte es el de la información pública, que es como mínimo de veinte días. El tribunal juega a cruzarlos."
+    },
+    {
+     "p": "B",
+     "t": "Audiencia diez a quince; información pública, veinte. ¿Siempre hay audiencia?"
+    },
+    {
+     "p": "A",
+     "t": "Se puede prescindir cuando no se tengan en cuenta más hechos ni pruebas que los que aportó el propio interesado. Y va inmediatamente antes de la propuesta de resolución."
+    },
+    {
+     "p": "B",
+     "t": "Cuarta fase: finalización."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 84: resolución, desistimiento, renuncia, caducidad y la imposibilidad material de continuar. Además, la terminación convencional."
+    },
+    {
+     "p": "B",
+     "t": "Desistir y renunciar es lo mismo."
+    },
+    {
+     "p": "A",
+     "t": "No. Desistes de la solicitud y puedes volver a pedirlo. Renuncias al derecho. Y si el procedimiento se paraliza por tu culpa, te avisan y, a los tres meses, caducidad."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en las multas, si pago antes?"
+    },
+    {
+     "p": "A",
+     "t": "Si reconoces la responsabilidad, o pagas voluntariamente, en sanciones solo pecuniarias hay reducciones de al menos el veinte por ciento cada una, acumulables, a cambio de renunciar a recurrir en vía administrativa."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la tramitación simplificada?"
+    },
+    {
+     "p": "A",
+     "t": "Se resuelve en treinta días, con alegaciones en cinco días y audiencia solo si la resolución va a ser desfavorable."
+    },
+    {
+     "p": "B",
+     "t": "¿Puede la Administración juntar varios expedientes parecidos?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, es la acumulación, artículo 57: cuando guardan identidad sustancial o íntima conexión y los tramita y resuelve el mismo órgano. Contra ese acuerdo no cabe recurso."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si antes de resolver falta algo importante?"
+    },
+    {
+     "p": "A",
+     "t": "El órgano que resuelve puede acordar actuaciones complementarias, motivadamente. Se practican en no más de quince días y el interesado tiene siete para alegar. Mientras tanto, el plazo para resolver queda suspendido."
+    },
+    {
+     "p": "B",
+     "t": "Y la resolución, ¿qué tiene que decir?"
+    },
+    {
+     "p": "A",
+     "t": "Decide todas las cuestiones planteadas y las que deriven del expediente. Si el procedimiento lo inició el interesado, debe ser congruente con lo que pidió y nunca puede empeorar su situación inicial. Además, indica los recursos, el órgano y el plazo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si la ley no dice nada sobre el caso?"
+    },
+    {
+     "p": "A",
+     "t": "La Administración nunca puede dejar de resolver por silencio, oscuridad o insuficiencia de la ley. Lo que sí puede es inadmitir solicitudes de derechos no previstos o manifiestamente infundadas."
+    },
+    {
+     "p": "B",
+     "t": "Y para ejecutar lo resuelto, si yo no cumplo..."
+    },
+    {
+     "p": "A",
+     "t": "Ejecución forzosa, previo apercibimiento: apremio sobre el patrimonio, ejecución subsidiaria a tu costa, multa coercitiva o compulsión sobre las personas. Siempre el medio menos restrictivo de la libertad. Y para entrar en un domicilio, consentimiento o autorización judicial."
+    },
+    {
+     "p": "B",
+     "t": "Si me presento en la información pública, ¿ya soy interesado?"
+    },
+    {
+     "p": "A",
+     "t": "No. El artículo 83.3 dice que comparecer en ese trámite no otorga, por sí mismo, la condición de interesado. Eso sí, quien presente alegaciones tiene derecho a una respuesta razonada, que puede ser común para todas las que planteen cuestiones iguales."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Primera: subsanar en diez días, ampliable cinco, salvo en procesos selectivos o de concurrencia."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: el expediente no incluye notas, borradores ni opiniones, salvo los informes pedidos antes de resolver; y solo la recusación suspende."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: prueba de diez a treinta días; audiencia de diez a quince; información pública, mínimo veinte."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Ahora ya sé recorrer un expediente."
+    }
+   ]
+  },
+  {
+   "id": "ep5",
+   "titulo": "Revisión de oficio y recursos administrativos, con sanciones y responsabilidad",
+   "temas": {
+    "sacyl-aux": [
+     11
+    ],
+    "sacyl-adm": [
+     18
+    ],
+    "jcyl-aux": [
+     12
+    ],
+    "ayto-aux": [
+     10
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Último episodio de la ley 39, Marcos. Qué puede hacer la Administración para corregir sus actos, y qué puedes hacer tú para impugnarlos."
+    },
+    {
+     "p": "B",
+     "t": "Empecemos por la Administración. ¿Puede anular sus propios actos?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, por cuatro vías. Primera, la revisión de oficio de actos nulos: en cualquier momento, por iniciativa propia o a solicitud del interesado, con dictamen favorable del Consejo de Estado o del órgano consultivo autonómico. En Castilla y León, el Consejo Consultivo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el acto solo es anulable?"
+    },
+    {
+     "p": "A",
+     "t": "Segunda vía: la declaración de lesividad. Para actos favorables y anulables. La Administración debe declararlo lesivo antes de cuatro años desde que se dictó, y luego impugnarlo ante el juzgado de lo contencioso. En un Ayuntamiento lo declara el Pleno."
+    },
+    {
+     "p": "B",
+     "t": "¿La lesividad se puede recurrir?"
+    },
+    {
+     "p": "A",
+     "t": "No es recurrible. Y si pasan seis meses desde que se inicia sin declararla, caduca. Igual que la revisión de oficio iniciada de oficio: seis meses sin resolver, caducidad."
+    },
+    {
+     "p": "B",
+     "t": "¿Las otras dos vías?"
+    },
+    {
+     "p": "A",
+     "t": "La revocación de actos de gravamen o desfavorables, mientras no haya pasado el plazo de prescripción. Y la rectificación de errores materiales, de hecho o aritméticos, en cualquier momento."
+    },
+    {
+     "p": "B",
+     "t": "Revocación hasta la prescripción, errores en cualquier momento."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto, y el tribunal los cruza a menudo. Vamos con los recursos. ¿Qué se puede recurrir?"
+    },
+    {
+     "p": "B",
+     "t": "Cualquier acto."
+    },
+    {
+     "p": "A",
+     "t": "Las resoluciones y los actos de trámite cualificados: los que deciden el fondo, impiden continuar, causan indefensión o perjuicio irreparable. Y contra los reglamentos no cabe recurso administrativo: se van directamente al contencioso."
+    },
+    {
+     "p": "B",
+     "t": "Si me equivoco de nombre al poner el recurso, ¿me lo inadmiten?"
+    },
+    {
+     "p": "A",
+     "t": "No. El error en la calificación no impide tramitarlo si se deduce su verdadero carácter. Ha salido en el Ayuntamiento de Salamanca y en la Junta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y mientras recurro, se para la ejecución?"
+    },
+    {
+     "p": "A",
+     "t": "No, salvo que se acuerde la suspensión. Pero si pides la suspensión y no te contestan en un mes, se entiende suspendida."
+    },
+    {
+     "p": "B",
+     "t": "Ahora los tres recursos. Alzada."
+    },
+    {
+     "p": "A",
+     "t": "Contra actos que no ponen fin a la vía administrativa. Se presenta ante el órgano que dictó el acto o ante el superior, y resuelve el superior. Plazo: un mes si el acto es expreso. Resolver: tres meses. Si se presenta ante el inferior, debe remitirlo en diez días con su informe y copia del expediente."
+    },
+    {
+     "p": "B",
+     "t": "Y contra la resolución de la alzada, reposición."
+    },
+    {
+     "p": "A",
+     "t": "No. Contra la alzada no cabe ningún otro recurso administrativo, salvo el extraordinario de revisión. Ya se va al contencioso."
+    },
+    {
+     "p": "B",
+     "t": "Reposición, entonces."
+    },
+    {
+     "p": "A",
+     "t": "Contra actos que ponen fin a la vía administrativa. Es potestativo: puedes ponerlo o ir directo al juzgado. Se presenta y lo resuelve el mismo órgano. Un mes para ponerlo, un mes para resolver. Y no cabe una segunda reposición."
+    },
+    {
+     "p": "B",
+     "t": "Creía que la reposición eran veinte días."
+    },
+    {
+     "p": "A",
+     "t": "No, un mes. Es una trampa clásica. Y el extraordinario de revisión, contra actos firmes, por causas tasadas: error de hecho de los documentos, en cuatro años; documentos esenciales nuevos, documentos o testimonios falsos, o delito declarado por sentencia, en tres meses. Se resuelve en tres meses."
+    },
+    {
+     "p": "B",
+     "t": "Un ejemplo práctico, por favor."
+    },
+    {
+     "p": "A",
+     "t": "Una aspirante del Sacyl no está de acuerdo con su nota. El tribunal de la oposición no pone fin a la vía administrativa: alzada en un mes ante el órgano al que está adscrito. Si en tres meses no le contestan, desestimada, y al contencioso."
+    },
+    {
+     "p": "B",
+     "t": "Me queda lo de sanciones y responsabilidad."
+    },
+    {
+     "p": "A",
+     "t": "Brevemente. Sanciones: sin ley no hay infracción; tipicidad, culpabilidad, proporcionalidad, irretroactividad salvo lo favorable, y no castigar dos veces lo mismo. Si la ley no dice nada, las infracciones muy graves prescriben a los tres años, las graves a los dos y las leves a los seis meses. Las sanciones leves, al año."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la responsabilidad patrimonial?"
+    },
+    {
+     "p": "A",
+     "t": "Derecho a ser indemnizado por daños del funcionamiento normal o anormal de los servicios públicos, salvo fuerza mayor. Daño efectivo, evaluable e individualizado. Se reclama en un año; si es un daño físico, desde la curación o las secuelas. Silencio negativo, y la resolución pone fin a la vía administrativa."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué causas de inadmisión tiene un recurso?"
+    },
+    {
+     "p": "A",
+     "t": "Cinco, artículo 116: que sea incompetente el órgano y el competente pertenezca a otra Administración; falta de legitimación; que el acto no sea recurrible; que haya pasado el plazo; y que carezca manifiestamente de fundamento."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la resolución del recurso puede empeorar mi situación?"
+    },
+    {
+     "p": "A",
+     "t": "No. Es la prohibición de reforma peyorativa: la resolución será congruente y nunca podrá agravar la situación inicial del recurrente. Si hay un vicio de forma, se ordena retrotraer el procedimiento al momento del vicio."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si aparecen documentos nuevos en el recurso?"
+    },
+    {
+     "p": "A",
+     "t": "Se da audiencia a los interesados entre diez y quince días. Pero el propio recurso, los informes y las propuestas no cuentan como documentos nuevos. Ni lo que el recurrente pudo aportar antes y no aportó."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué actos ponen fin a la vía administrativa, para saber cuál elegir?"
+    },
+    {
+     "p": "A",
+     "t": "Las resoluciones de alzada; las de órganos sin superior jerárquico; las de responsabilidad patrimonial; los acuerdos finalizadores; y los que diga una norma. En la Administración del Estado, además, los de ministros y secretarios de Estado."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Primera: actos nulos, revisión en cualquier momento con dictamen favorable; anulables favorables, lesividad en cuatro años."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: alzada, un mes para recurrir y tres para resolver, ante el superior; reposición, potestativa, un mes y un mes, ante el mismo órgano."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: contra reglamentos y contra la resolución de una alzada no cabe recurso administrativo ordinario."
+    },
+    {
+     "p": "B",
+     "t": "Terminado. Gracias, Lucía."
+    }
+   ]
+  }
+ ]
+}

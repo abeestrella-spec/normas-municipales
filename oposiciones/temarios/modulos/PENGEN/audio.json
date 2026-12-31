@@ -1,0 +1,374 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor a Policía Local"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "El Código Penal por dentro: principios, delito, tentativa y quién responde",
+   "temas": {
+    "pl-ayto": [
+     25
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy empezamos el bloque penal. Y empezamos por la base: la parte general del Código Penal."
+    },
+    {
+     "p": "B",
+     "t": "La parte que todo el mundo se salta para ir directo a los robos y a las lesiones."
+    },
+    {
+     "p": "A",
+     "t": "Pues es un error. Sin la parte general no sabes si hay tentativa, si el que vigilaba la esquina es cómplice o si al detenido le favorece una ley nueva. Y en la calle eso lo vas a necesitar en cada atestado."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Qué ley es exactamente el Código Penal?"
+    },
+    {
+     "p": "A",
+     "t": "La Ley Orgánica 10 de 1995, de 23 de noviembre. Orgánica porque toca derechos fundamentales. Apúntate otra fecha: desde la reforma de 2015 ya no hay faltas. Todo son delitos: graves, menos graves y leves."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que si alguien me dice falta de hurto, está desfasado."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Hoy se dice delito leve de hurto. Y ojo, que la última reforma es de abril de 2026, la Ley Orgánica 1 de 2026, de multirreincidencia. Ha tocado la reincidencia, el hurto y la estafa. Lo veremos en su sitio."
+    },
+    {
+     "p": "B",
+     "t": "Empecemos por los principios. Legalidad, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. Artículo 1: no se castiga nada que no esté previsto como delito por una ley anterior. Y artículo 2: tampoco hay pena sin ley previa. Ahora viene la pregunta de examen. ¿Qué pasa si sale una ley nueva más favorable?"
+    },
+    {
+     "p": "B",
+     "t": "Se aplica a los juicios que estén pendientes, pero si ya hay sentencia firme, mala suerte."
+    },
+    {
+     "p": "A",
+     "t": "Ahí está el error típico. La ley favorable se aplica aunque haya sentencia firme y la persona esté cumpliendo condena. Y si hay duda sobre cuál es más favorable, se oye al reo. Eso es el artículo 2.2."
+    },
+    {
+     "p": "B",
+     "t": "Apuntado: incluso con sentencia firme. ¿Y qué es eso del momento del delito?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 7. Para saber qué ley se aplica, el delito se comete cuando el sujeto actúa o deja de hacer lo que debía. No cuando se produce el resultado. Si alguien dispara en diciembre y la víctima muere en febrero, manda la ley de diciembre."
+    },
+    {
+     "p": "B",
+     "t": "Entendido. ¿Y si un hecho encaja en dos artículos a la vez?"
+    },
+    {
+     "p": "A",
+     "t": "Concurso de normas, artículo 8. Cuatro reglas por orden: especialidad, subsidiariedad, consunción y, si nada de eso sirve, la más grave. Truco para memorizar: Es Su Con Gra."
+    },
+    {
+     "p": "B",
+     "t": "Es Su Con Gra. Me vale. Ahora, ¿qué es un delito según el Código?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 10: acciones y omisiones dolosas o imprudentes penadas por la ley. Dolo es saber y querer. Imprudencia es no tener el cuidado debido. Y la imprudencia solo se castiga cuando la ley lo dice expresamente, artículo 12."
+    },
+    {
+     "p": "B",
+     "t": "Por eso hay homicidio imprudente pero no hurto imprudente."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Otra cosa que cae: si la pena puede ser a la vez leve y menos grave, el delito es leve. Si puede ser grave y menos grave, es grave. Artículo 13.4."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con la tentativa, que en la calle la veo mucho."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 16. Hay tentativa cuando el sujeto empieza a ejecutar el delito con hechos exteriores y el resultado no llega por causas ajenas a su voluntad. El clásico: está forzando la puerta de un coche y llegáis vosotros."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué pena tiene?"
+    },
+    {
+     "p": "A",
+     "t": "La inferior en uno o dos grados a la del delito consumado. Artículo 62. ¿Y si el ladrón se arrepiente y se va él solo?"
+    },
+    {
+     "p": "B",
+     "t": "Entonces también es tentativa, pero con atenuante."
+    },
+    {
+     "p": "A",
+     "t": "No. Eso es desistimiento voluntario, y queda exento por el delito intentado. Solo responde de lo que ya haya hecho si es otro delito, por ejemplo los daños en la cerradura."
+    },
+    {
+     "p": "B",
+     "t": "Vale, desistir exime. ¿Y la conspiración y todo eso?"
+    },
+    {
+     "p": "A",
+     "t": "Actos preparatorios. Conspiración: dos o más se ponen de acuerdo y deciden cometerlo. Proposición: uno que ya lo ha decidido invita a otros. Provocación: incitar directamente en público o por un medio de difusión. Y la clave: solo se castigan cuando la ley lo prevé expresamente."
+    },
+    {
+     "p": "B",
+     "t": "Pasemos a quién responde. Autores, cómplices y encubridores, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Otro fallo típico. El artículo 27 dice solo autores y cómplices. El encubrimiento hoy es un delito aparte contra la Administración de Justicia."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Quiénes son autores?"
+    },
+    {
+     "p": "A",
+     "t": "El que lo hace solo, los que lo hacen juntos y el que usa a otro como instrumento. Y además se consideran autores el inductor y el cooperador necesario, el que pone un acto sin el cual el delito no se habría cometido."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el cómplice?"
+    },
+    {
+     "p": "A",
+     "t": "El que coopera con actos anteriores o simultáneos que no son imprescindibles. El que vigila la esquina suele ser cómplice. Y al cómplice se le pone la pena inferior en grado, artículo 63."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el que roba el móvil tiene trece años?"
+    },
+    {
+     "p": "A",
+     "t": "El Código Penal no se aplica a menores de 18. La Ley Orgánica 5 de 2000 se aplica de 14 a 18. Y al menor de 14 no se le exige responsabilidad penal: se aplican las normas de protección de menores."
+    },
+    {
+     "p": "B",
+     "t": "Última de este bloque: ¿qué diferencia hay entre autoridad y funcionario?"
+    },
+    {
+     "p": "A",
+     "t": "Autoridad es quien tiene mando o ejerce jurisdicción propia. Funcionario público es quien participa en el ejercicio de funciones públicas por ley, elección o nombramiento. Tú, como policía local, serás funcionario y agente de la autoridad. El alcalde es autoridad."
+    },
+    {
+     "p": "B",
+     "t": "Una duda. ¿Y las empresas? ¿Puede ir a juicio una sociedad?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, desde 2010 las personas jurídicas pueden responder penalmente, pero solo en los delitos en que el Código lo dice. Lo que nunca responde penalmente es una Administración pública. El Ayuntamiento de Salamanca, por ejemplo, no puede ser condenado como persona jurídica. Eso lo dice el artículo 31 quinquies."
+    },
+    {
+     "p": "B",
+     "t": "Y una cosa más: ¿qué es un documento para el Código Penal? Lo pregunto por los vídeos de las cámaras."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 26: todo soporte material que exprese o incorpore datos, hechos o narraciones con eficacia probatoria o relevancia jurídica. Un vídeo o un mensaje pueden serlo. Por eso hay que custodiarlos bien en el atestado."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: la ley penal favorable se aplica incluso con sentencia firme. Dos: tentativa es pena inferior en uno o dos grados, y el desistimiento voluntario exime. Tres: responden autores y cómplices; inductor y cooperador necesario se consideran autores."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Eximentes, atenuantes, agravantes, penas, medidas de seguridad y responsabilidad civil",
+   "temas": {
+    "pl-ayto": [
+     25
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Segunda parte del tema 25. Hoy toca lo que modifica la responsabilidad y las consecuencias del delito: penas, medidas de seguridad y responsabilidad civil."
+    },
+    {
+     "p": "B",
+     "t": "Empezamos por las eximentes. Son las del artículo 20, ¿verdad?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, siete. Te las digo en orden: anomalía psíquica, intoxicación plena, alteración de la percepción desde la infancia, legítima defensa, estado de necesidad, miedo insuperable y cumplimiento de un deber o ejercicio legítimo de un derecho, oficio o cargo."
+    },
+    {
+     "p": "B",
+     "t": "La última es la del policía que usa la fuerza en una detención."
+    },
+    {
+     "p": "A",
+     "t": "Exacto, siempre que sea necesaria y proporcionada. Vamos a la legítima defensa, que cae seguro. ¿Requisitos?"
+    },
+    {
+     "p": "B",
+     "t": "Agresión ilegítima, proporcionalidad exacta del medio y falta de provocación."
+    },
+    {
+     "p": "A",
+     "t": "Casi. No es proporcionalidad exacta. La ley dice necesidad racional del medio empleado. Y falta de provocación suficiente. Además, en defensa de la morada, la simple entrada indebida ya es agresión ilegítima."
+    },
+    {
+     "p": "B",
+     "t": "Necesidad racional, no proporcionalidad exacta. ¿Y el estado de necesidad?"
+    },
+    {
+     "p": "A",
+     "t": "Tres requisitos: que el mal causado no sea mayor que el que se evita, que la situación no la haya provocado el sujeto a propósito, y que no tenga por su oficio o cargo obligación de sacrificarse. Ese último es para ti: un policía no puede alegar estado de necesidad para no afrontar el riesgo propio de su trabajo."
+    },
+    {
+     "p": "B",
+     "t": "Pasamos a atenuantes."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 21. Eximente incompleta, grave adicción, arrebato u obcecación, confesión, reparación del daño, dilaciones indebidas y la analógica. Las dos que más se preguntan son la confesión y la reparación por sus plazos."
+    },
+    {
+     "p": "B",
+     "t": "La confesión vale hasta el juicio, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "No. La confesión tiene que ser antes de saber que el procedimiento se dirige contra él. Lo de antes del juicio oral es la reparación del daño. Esas dos se cruzan siempre en el examen."
+    },
+    {
+     "p": "B",
+     "t": "Vale: confesión, antes de saber; reparación, antes del juicio. ¿Agravantes?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 22. Alevosía, disfraz o abuso de superioridad, precio, discriminación, ensañamiento, abuso de confianza, prevalerse del carácter público y reincidencia."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué diferencia hay entre alevosía y ensañamiento?"
+    },
+    {
+     "p": "A",
+     "t": "La alevosía busca asegurar el golpe sin riesgo para el agresor, por ejemplo atacar por la espalda. El ensañamiento es aumentar deliberada e inhumanamente el sufrimiento de la víctima. Una va de seguridad, la otra de crueldad."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la reincidencia?"
+    },
+    {
+     "p": "A",
+     "t": "Condena firme anterior por un delito del mismo título y de la misma naturaleza. No cuentan los antecedentes cancelados ni los de delitos leves, salvo la nueva multirreincidencia de delitos leves que introdujo la Ley Orgánica 1 de 2026."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el parentesco?"
+    },
+    {
+     "p": "A",
+     "t": "Es la circunstancia mixta del artículo 23. Puede atenuar o agravar. Ahora, las penas. Artículo 32: privativas de libertad, privativas de otros derechos y multa."
+    },
+    {
+     "p": "B",
+     "t": "La prisión va de seis meses a veinte años."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado. De tres meses a veinte años. La localización permanente, hasta seis meses. Y la multa, de diez días a dos años, con una cuota diaria de dos a cuatrocientos euros."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si no paga la multa?"
+    },
+    {
+     "p": "A",
+     "t": "Un día de privación de libertad por cada dos cuotas no pagadas. Artículo 53. Otra pregunta clásica: ¿la detención es una pena?"
+    },
+    {
+     "p": "B",
+     "t": "No, es una medida cautelar."
+    },
+    {
+     "p": "A",
+     "t": "Bien. Artículo 34: la detención y la prisión preventiva no son penas, ni tampoco las multas administrativas. Una multa de tráfico no es una pena."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo de graves, menos graves y leves?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 33. La prisión de más de cinco años es pena grave; de tres meses a cinco años, menos grave. La multa de hasta tres meses es leve; la de más de tres meses, menos grave. Y la prisión de diez años o más lleva como accesoria la inhabilitación absoluta."
+    },
+    {
+     "p": "B",
+     "t": "Antes de seguir: ¿cómo se aplican las atenuantes y agravantes en la pena?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 66. Con una atenuante, la pena va a su mitad inferior. Con dos o más atenuantes, o una muy cualificada, y ninguna agravante, se puede bajar uno o dos grados. Con una o dos agravantes, mitad superior. Con más de dos agravantes y ninguna atenuante, se puede subir un grado. Y si hay de las dos, se compensan."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en los delitos leves también?"
+    },
+    {
+     "p": "A",
+     "t": "No. En los delitos leves y en los imprudentes el juez aplica la pena a su prudente arbitrio, sin esas reglas. La única excepción nueva son los tipos agravados por multirreincidencia de delitos leves."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo de la suspensión de la pena? Siempre oigo que si es menos de dos años no se entra en prisión."
+    },
+    {
+     "p": "A",
+     "t": "Se puede suspender, no es automático. Artículo 80: penas privativas de libertad no superiores a dos años, que sea la primera vez que delinque y que haya pagado la responsabilidad civil o se comprometa a hacerlo. El plazo de suspensión es de dos a cinco años. Si vuelve a delinquir en ese plazo, se le puede revocar."
+    },
+    {
+     "p": "B",
+     "t": "Medidas de seguridad. ¿En qué se diferencian de las penas?"
+    },
+    {
+     "p": "A",
+     "t": "La pena mira la culpabilidad. La medida mira la peligrosidad criminal, exteriorizada en un hecho delictivo. Y nunca puede ser más grave ni más larga que la pena que correspondería. Privativas de libertad hay tres: centro psiquiátrico, centro de deshabituación y centro educativo especial."
+    },
+    {
+     "p": "B",
+     "t": "Y no privativas, la libertad vigilada, la custodia familiar..."
+    },
+    {
+     "p": "A",
+     "t": "La expulsión de extranjeros no residentes legalmente, la inhabilitación profesional y la privación de conducir o de armas. Último bloque: responsabilidad civil. ¿Qué comprende?"
+    },
+    {
+     "p": "B",
+     "t": "Restitución, reparación e indemnización."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto, artículo 110. Y la indemnización incluye perjuicios materiales y morales. ¿Quién paga si un policía local causa daños con un delito estando de servicio?"
+    },
+    {
+     "p": "B",
+     "t": "El Ayuntamiento, directamente."
+    },
+    {
+     "p": "A",
+     "t": "Subsidiariamente. Artículo 121: el municipio responde en defecto del funcionario, si el daño es consecuencia directa del servicio público. Y recuerda: quien actúa en legítima defensa no paga nada, pero quien actúa en estado de necesidad sí puede generar responsabilidad civil."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: legítima defensa exige agresión ilegítima, necesidad racional del medio y falta de provocación suficiente. Dos: prisión de tres meses a veinte años, multa de diez días a dos años, y la detención no es pena. Tres: la responsabilidad civil es restitución, reparación e indemnización, y el Ayuntamiento responde de forma subsidiaria."
+    }
+   ]
+  }
+ ]
+}

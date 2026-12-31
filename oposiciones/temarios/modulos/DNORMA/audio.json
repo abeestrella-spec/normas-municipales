@@ -1,0 +1,509 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Tema 31: normas, croquis y acotación",
+   "temas": {
+    "sec-dibujo": [
+     31
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy toca el tema treinta y uno de Dibujo: normas DIN, UNE e ISO, y croquis y acotación. Parece un tema seco, pero si lo cuentas bien es de los que más lucen."
+    },
+    {
+     "p": "B",
+     "t": "Pues a mí me parece una lista de siglas. ¿Por dónde empiezo?"
+    },
+    {
+     "p": "A",
+     "t": "Por una idea: el dibujo técnico es un lenguaje. Y un lenguaje necesita gramática. Esa gramática es la normalización. Un plano hecho en Valladolid tiene que poder fabricarse en Alemania o en China sin una sola llamada de teléfono."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Y la norma es obligatoria, ¿no? Si no, nadie la cumpliría."
+    },
+    {
+     "p": "A",
+     "t": "Ahí tienes la primera trampa. La Ley de Industria, la Ley 21 de 1992, en su artículo 8, dice que la norma es una especificación técnica de aplicación repetitiva cuya observancia no es obligatoria. Lo obligatorio es el reglamento técnico, que se aprueba por una disposición."
+    },
+    {
+     "p": "B",
+     "t": "O sea, la norma es voluntaria, y se vuelve obligatoria cuando un reglamento o un contrato la cita."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Y la misma ley define normalización como la actividad que unifica criterios y permite un lenguaje común. Esa frase, lenguaje común, enlaza con el currículo: en Dibujo Técnico uno, el criterio 4.4 habla del dibujo técnico como lenguaje universal."
+    },
+    {
+     "p": "B",
+     "t": "Bien. Ahora las siglas. DIN es alemana."
+    },
+    {
+     "p": "A",
+     "t": "Sí. Nace en 1917 como comité de normas de la industria alemana y adopta el nombre DIN en 1975. Su norma estrella es la DIN 476, de 1922, la de los formatos de papel A, propuesta por Walter Porstmann."
+    },
+    {
+     "p": "B",
+     "t": "¿Y UNE?"
+    },
+    {
+     "p": "A",
+     "t": "UNE significa Una Norma Española. El antecedente es IRANOR, de 1945. Luego AENOR, en 1986. Y desde 2017 la normalización la hace la Asociación Española de Normalización, que se llama UNE, mientras AENOR se queda con la certificación."
+    },
+    {
+     "p": "B",
+     "t": "¿E ISO?"
+    },
+    {
+     "p": "A",
+     "t": "ISO se funda en 1947 y tiene su sede en Ginebra. Y un detalle bonito: ISO no son siglas, viene del griego isos, igual."
+    },
+    {
+     "p": "B",
+     "t": "Entonces, cuando veo UNE guion EN guion ISO, ¿qué significa?"
+    },
+    {
+     "p": "A",
+     "t": "Que es una norma española que adopta una norma europea, que a su vez es idéntica a una internacional. La cadena es ISO, EN, UNE. Y el año del código es el de la edición española."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuáles tengo que saber sí o sí?"
+    },
+    {
+     "p": "A",
+     "t": "La serie 128 para los principios de representación: la parte 1 de 2020, la parte 2 de 2022 para las líneas, y la parte 3 de 2022 para vistas, secciones y cortes. La UNE-EN ISO 129-1 de 2019 para la acotación. La 5457 para formatos y la 5455 para escalas. Y, ojo, en el examen cítalas por código y título, no hace falta más."
+    },
+    {
+     "p": "B",
+     "t": "Los formatos me los sé: el A4 es 210 por 297."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Y el A0 mide un metro cuadrado, con los lados en proporción uno a raíz de dos. ¿Sabes por qué raíz de dos?"
+    },
+    {
+     "p": "B",
+     "t": "¿Porque es bonita?"
+    },
+    {
+     "p": "A",
+     "t": "Porque es la única proporción que se mantiene cuando partes el rectángulo por la mitad. Si doblas un A3, obtienes dos A4 con la misma forma. Es un ejemplo estupendo para empezar la clase."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con las líneas. El eje de simetría es de trazos, ¿verdad?"
+    },
+    {
+     "p": "A",
+     "t": "No. Ese es el error típico. El eje es de trazo y punto, fino. Las líneas de trazos son para las aristas ocultas. La continua gruesa, para contornos vistos. La continua fina, para cotas y rayados. Y los grosores van en progresión raíz de dos, con una relación de dos a uno entre gruesa y fina."
+    },
+    {
+     "p": "B",
+     "t": "Apuntado. Ahora el croquis. ¿No es lo mismo que un boceto?"
+    },
+    {
+     "p": "A",
+     "t": "No. El boceto es exploratorio, de la fase creativa; piensa en los cuadernos de Leonardo. El croquis es a mano alzada, pero proporcionado y completo: con él se podría fabricar la pieza. Y el plano ya va delineado y a escala. El croquis es el puente entre la idea y el plano."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo se hace un buen croquis?"
+    },
+    {
+     "p": "A",
+     "t": "Primero analizas la pieza y la descompones en volúmenes simples. Eliges el alzado, que es la vista con más información y menos ocultas. Decides el número mínimo de vistas. Encajas en el formato con rectángulos suaves. Trazas ejes, luego contornos, luego detalles. Repasas. Y al final acotas y revisas."
+    },
+    {
+     "p": "B",
+     "t": "Acotar. Ahí me lío. Si el plano está a escala uno a dos y la arista mide cuarenta milímetros en el papel, pongo cuarenta."
+    },
+    {
+     "p": "A",
+     "t": "Error. La cota indica siempre la medida real. Si está a uno a dos, la pieza mide ochenta. Pones ochenta."
+    },
+    {
+     "p": "B",
+     "t": "Vale, vale. ¿Más principios?"
+    },
+    {
+     "p": "A",
+     "t": "Cada elemento se acota una sola vez y en la vista que mejor lo muestra. Se acota sobre aristas vistas, no ocultas. En milímetros, sin escribir la unidad. Ni faltan cotas ni sobran. Y las cotas pequeñas más cerca de la pieza, para no cruzar líneas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los sistemas?"
+    },
+    {
+     "p": "A",
+     "t": "En serie, que acumula errores. En paralelo, desde una referencia común. Progresiva, con una sola línea y origen marcado. Combinada. Y por coordenadas, muy útil en control numérico. Y recuerda los símbolos: diámetro, radio, cuadrado, radio esférico. Una cota entre paréntesis es auxiliar, solo informativa."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo lo llevo al aula?"
+    },
+    {
+     "p": "A",
+     "t": "Con un objeto real. Cada grupo croquiza y acota una pieza, y otro grupo intenta fabricarla en cartón solo con el croquis. Las diferencias muestran qué cotas faltaban. Ahí entienden de golpe para qué sirve la norma."
+    },
+    {
+     "p": "B",
+     "t": "Me gusta. Resúmeme."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: la norma es voluntaria y el reglamento técnico obligatorio; la cadena actual es ISO, EN, UNE. Dos: el croquis es a mano alzada, proporcionado y completo; no es un boceto. Tres: se acota una sola vez, en la vista más clara y con la medida real, sea cual sea la escala."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Tema 32: convencionalismos, cortes, secciones y roturas",
+   "temas": {
+    "sec-dibujo": [
+     32
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, tema treinta y dos: convencionalismos gráficos, secciones, cortes y roturas. Es un tema muy visual."
+    },
+    {
+     "p": "B",
+     "t": "Empieza por lo raro: ¿qué es un convencionalismo?"
+    },
+    {
+     "p": "A",
+     "t": "Una forma de representar que acuerda la norma y que no coincide con la proyección exacta, pero es más clara o más rápida. Por ejemplo, una rosca se dibuja con dos líneas, no con su hélice. Un nervio cortado a lo largo no se raya. Es economía comunicativa."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Antes de los cortes, las vistas. En el sistema europeo, el perfil izquierdo va a la izquierda del alzado."
+    },
+    {
+     "p": "A",
+     "t": "Al revés. En el sistema europeo, el del primer diedro, el perfil izquierdo va a la derecha del alzado, y la planta va debajo. En el americano, el del tercer diedro, la planta va arriba y el perfil izquierdo a la izquierda. Truco: en europeo la vista sale por el lado contrario."
+    },
+    {
+     "p": "B",
+     "t": "Ya. ¿Y la norma de todo esto?"
+    },
+    {
+     "p": "A",
+     "t": "La UNE-EN ISO 128-3 de 2022: vistas, secciones y cortes."
+    },
+    {
+     "p": "B",
+     "t": "Corte y sección son lo mismo, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "No, y el tribunal lo nota. La sección es solo la cara cortada, la rebanada. El corte es esa cara más todo lo que se ve detrás del plano."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se indica dónde corto?"
+    },
+    {
+     "p": "A",
+     "t": "Con una línea fina de trazo y punto, gruesa en los extremos y en los cambios de dirección, con flechas que indican hacia dónde se mira y letras, por ejemplo A-A. Si el corte va por el plano de simetría y es evidente, se puede omitir."
+    },
+    {
+     "p": "B",
+     "t": "Tipos de corte."
+    },
+    {
+     "p": "A",
+     "t": "Total, con un plano que atraviesa toda la pieza. Semicorte, para piezas simétricas: media vista exterior y media cortada. Por planos paralelos, el quebrado. Por planos concurrentes, el girado, para bridas y piezas de revolución. Parcial, para enseñar solo un detalle. Y sucesivos."
+    },
+    {
+     "p": "B",
+     "t": "En el semicorte, separo las dos mitades con una línea gruesa."
+    },
+    {
+     "p": "A",
+     "t": "No. Se separan por el eje, con trazo y punto. Una línea gruesa diría que ahí hay una arista, y no la hay. Y en la mitad sin cortar no se dibujan las ocultas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en el corte quebrado se dibuja el escalón entre planos?"
+    },
+    {
+     "p": "A",
+     "t": "Tampoco. Se representa como si fuera un único plano."
+    },
+    {
+     "p": "B",
+     "t": "Secciones."
+    },
+    {
+     "p": "A",
+     "t": "La abatida se gira sobre la propia vista y lleva contorno fino. La desplazada se dibuja fuera, con contorno grueso y su designación. Y las sucesivas, para piezas de sección variable, como un gancho."
+    },
+    {
+     "p": "B",
+     "t": "El rayado lo tengo: líneas finas a cuarenta y cinco grados."
+    },
+    {
+     "p": "A",
+     "t": "Bien. Y la misma pieza se raya igual en todos sus cortes. Las piezas contiguas cambian de dirección o de separación. Si una cifra cae dentro, se interrumpe el rayado. Y las secciones muy finas pueden ennegrecerse."
+    },
+    {
+     "p": "B",
+     "t": "¿Hay cosas que no se rayan?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, y es pregunta clásica. Cuando el plano las corta a lo largo, no se rayan los nervios, los ejes macizos, los tornillos, las tuercas, las chavetas, los pasadores, las bolas o los radios de una rueda. Si los rayaras, parecería una pieza maciza continua."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el nervio se corta transversalmente?"
+    },
+    {
+     "p": "A",
+     "t": "Entonces sí se raya."
+    },
+    {
+     "p": "B",
+     "t": "Roturas."
+    },
+    {
+     "p": "A",
+     "t": "Para piezas largas, como ejes o perfiles. Se quita la parte central y se marca con una línea fina a mano alzada o en zigzag. Y la cota indica la longitud real, no la dibujada."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las roscas?"
+    },
+    {
+     "p": "A",
+     "t": "En vista, la cresta en línea gruesa y el fondo en fina. En la vista de frente, el fondo es un arco fino de unos tres cuartos de circunferencia. Y las piezas adyacentes o las posiciones extremas de una pieza móvil, con trazo y doble punto."
+    },
+    {
+     "p": "B",
+     "t": "Antes de seguir: ¿qué vistas especiales hay, además de las seis principales?"
+    },
+    {
+     "p": "A",
+     "t": "La vista particular, cuando no puede ir en su sitio: se indica con una flecha y una letra. La parcial, que dibuja solo una parte. La local, de un detalle como un chavetero. La auxiliar, sobre un plano paralelo a una cara oblicua, para verla en verdadera magnitud. Y el detalle ampliado, con un círculo y una letra, dibujado aparte a mayor escala."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué diferencia hay entre plano de conjunto y plano de despiece?"
+    },
+    {
+     "p": "A",
+     "t": "El de conjunto muestra el mecanismo montado, con cada pieza numerada y una lista de elementos. Las piezas contiguas se rayan en distinto sentido y los elementos normalizados, como los tornillos, no se cortan. El de despiece representa cada pieza sola, totalmente acotada, con su escala y su material: es el plano de taller."
+    },
+    {
+     "p": "B",
+     "t": "¿Y errores típicos del alumnado?"
+    },
+    {
+     "p": "A",
+     "t": "Rayar distinto la misma pieza, olvidar lo que se ve detrás del plano de corte, separar el semicorte con línea gruesa y acotar la longitud acortada de una rotura."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en la oposición me pueden pedir esto?"
+    },
+    {
+     "p": "A",
+     "t": "En la parte práctica de 2024 y 2026 se pidió croquis y plano de taller con perspectiva; en 2026, además, una isométrica de un corte. Así que esto se usa. En el tema escrito, un dibujo pequeño de un semicorte bien hecho vale más que una lámina."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en clase?"
+    },
+    {
+     "p": "A",
+     "t": "Corta una manzana o un pimiento: ves la diferencia entre sección y corte enseguida. Luego, una pieza en CAD con la herramienta de sección, y después a mano. Y un reto final: el plano de conjunto de un sacapuntas, con piezas rayadas en distinto sentido y el tornillo sin rayar."
+    },
+    {
+     "p": "B",
+     "t": "Resumen, por favor."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: sección es solo la cara cortada; corte es la cara más lo que hay detrás. Dos: en el semicorte, las mitades se separan por el eje, y en el corte quebrado no se dibuja el escalón. Tres: rayado fino a cuarenta y cinco grados, igual para la misma pieza, y sin rayar nervios, ejes y tornillos cortados a lo largo."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "Tema 36: escalas y campos de aplicación",
+   "temas": {
+    "sec-dibujo": [
+     36
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hoy, Marcos, el tema treinta y seis: escalas y campos de aplicación. Corto, pero con mucho juego didáctico."
+    },
+    {
+     "p": "B",
+     "t": "Escala es lo que se reduce un dibujo."
+    },
+    {
+     "p": "A",
+     "t": "Casi. Escala es la razón entre la medida en el dibujo y la medida real. Dibujo partido por realidad. Puede reducir, puede ser natural, uno a uno, o puede ampliar."
+    },
+    {
+     "p": "B",
+     "t": "Entonces cinco a uno es de reducción."
+    },
+    {
+     "p": "A",
+     "t": "No. El primer número siempre es el dibujo. Cinco a uno significa que el dibujo es cinco veces mayor: ampliación. Uno a cinco es reducción."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Qué norma?"
+    },
+    {
+     "p": "A",
+     "t": "La UNE-EN ISO 5455 de 1996, que es la ISO 5455 de 1979. Recomienda una serie basada en uno, dos y cinco por potencias de diez. Ampliación: cincuenta a uno, veinte, diez, cinco y dos a uno. Reducción: uno a dos, a cinco, a diez, a veinte, a cincuenta, a cien, y así hasta uno a diez mil."
+    },
+    {
+     "p": "B",
+     "t": "¿Y uno a veinticinco? Lo he visto en planos de arquitectura."
+    },
+    {
+     "p": "A",
+     "t": "Se usa por tradición, pero no está en esa serie recomendada. Buena pregunta para no caer en ella."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué el tema lo relaciona con la semejanza?"
+    },
+    {
+     "p": "A",
+     "t": "Porque dos figuras a distinta escala son semejantes: mismos ángulos y lados proporcionales. Geométricamente es una homotecia. Y ojo con las áreas: si la escala es uno a dos, el área dibujada no es la mitad."
+    },
+    {
+     "p": "B",
+     "t": "¿No?"
+    },
+    {
+     "p": "A",
+     "t": "Es la cuarta parte. Las áreas van con el cuadrado de la razón y los volúmenes con el cubo. En un plano a uno a cien, un centímetro cuadrado son diez mil centímetros cuadrados: un metro cuadrado."
+    },
+    {
+     "p": "B",
+     "t": "Escala numérica y escala gráfica. ¿Para qué quiero la gráfica si ya tengo el número?"
+    },
+    {
+     "p": "A",
+     "t": "Porque la gráfica sigue siendo válida si amplías o reduces el plano, por ejemplo al fotocopiar o en pantalla. La numérica deja de ser cierta. Por eso los mapas siempre la llevan."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se construye?"
+    },
+    {
+     "p": "A",
+     "t": "Ejemplo: uno a doscientos cincuenta. Un metro real son cuatro milímetros. Tomas cinco metros, veinte milímetros, y los llevas varias veces a la derecha del cero. A la izquierda pones un segmento más, la contraescala o talón, y lo divides en cinco partes con Tales. Con el compás tomas una medida, apoyas una punta en un entero y lees las unidades en el talón."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la escala transversal?"
+    },
+    {
+     "p": "A",
+     "t": "Es una mejora para apreciar centésimas de la unidad: un rectángulo dividido en diez franjas con diagonales en la contraescala. Por semejanza, cada franja avanza una décima de la subdivisión."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo elijo la escala de un plano?"
+    },
+    {
+     "p": "A",
+     "t": "Mides el tamaño total de las vistas con sus cotas, mides el espacio útil del formato, calculas la razón, y eliges la normalizada inmediatamente inferior. Si te sale cero coma cuatro, ¿cuál eliges?"
+    },
+    {
+     "p": "B",
+     "t": "Uno a dos, que es cero coma cinco."
+    },
+    {
+     "p": "A",
+     "t": "No cabe: cero coma cinco es mayor que cero coma cuatro. Eliges uno a cinco. Y si los detalles quedan pequeños, añades un detalle ampliado."
+    },
+    {
+     "p": "B",
+     "t": "Campos de aplicación."
+    },
+    {
+     "p": "A",
+     "t": "Mecánica, uno a uno, uno a dos, y ampliaciones para detalles. Relojería y electrónica, diez a uno o más. Arquitectura: detalles a uno a cinco o uno a veinte, plantas a uno a cincuenta o uno a cien, emplazamiento a uno a quinientos. Urbanismo, uno a mil a uno a cinco mil. Y cartografía: el Mapa Topográfico Nacional a uno a cincuenta mil, cuya primera hoja es de 1875."
+    },
+    {
+     "p": "B",
+     "t": "Hazme un par de cuentas, que en el examen me bloqueo."
+    },
+    {
+     "p": "A",
+     "t": "Siete centímetros y medio en un plano a uno a doscientos: multiplicas por doscientos, mil quinientos centímetros, quince metros. Una pieza de dieciocho milímetros a cinco a uno: noventa milímetros en el papel. Y en un mapa, cuatro coma dos centímetros son veintiún kilómetros: veintiún kilómetros son dos millones cien mil centímetros; divides y sale uno a quinientos mil."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si tengo un dibujo a uno a dos y lo quiero a uno a cinco?"
+    },
+    {
+     "p": "A",
+     "t": "Divides un quinto entre un medio: dos quintos, cero coma cuatro. Cada medida se multiplica por cero coma cuatro. El error típico es multiplicar por dos coma cinco y que el dibujo crezca, cuando la nueva escala es más pequeña."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué instrumentos hay?"
+    },
+    {
+     "p": "A",
+     "t": "El escalímetro, una regla triangular con seis escalas; cada una vale para sus múltiplos por diez. Y el pantógrafo, del siglo diecisiete, que es una homotecia hecha mecanismo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en CAD?"
+    },
+    {
+     "p": "A",
+     "t": "En CAD se dibuja siempre a uno a uno, en medidas reales. La escala se aplica al imprimir o en las ventanas del espacio papel. Y en impresión 3D, cuidado: una pared de veinte centímetros a uno a doscientos mide un milímetro."
+    },
+    {
+     "p": "B",
+     "t": "¿Hay algo de arte aquí?"
+    },
+    {
+     "p": "A",
+     "t": "Mucho. Conviene distinguir escala y proporción. La escala jerárquica del románico, donde el tamaño indica importancia. La escala monumental de Oldenburg y Van Bruggen. Ron Mueck, que cambia la escala humana para inquietarnos. Y el Modulor de Le Corbusier, de 1948, que es a la vez escala y proporción."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en clase?"
+    },
+    {
+     "p": "A",
+     "t": "Mi aula a escala. Miden el aula, eligen uno a cincuenta para un A3, construyen la escala gráfica y prueban con recortables si cabe un piano. El decreto pide entender la escala no solo como concepto abstracto, sino en la vida cotidiana; es el criterio 2.2 de Dibujo Técnico Aplicado."
+    },
+    {
+     "p": "B",
+     "t": "Resumen."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: escala es dibujo partido por realidad; cinco a uno amplía y uno a cinco reduce. Dos: la serie normalizada se basa en uno, dos y cinco por potencias de diez, y se elige la inmediatamente inferior a la razón calculada. Tres: la escala gráfica sobrevive a ampliaciones y reducciones, y las áreas cambian con el cuadrado de la razón."
+    }
+   ]
+  }
+ ]
+}

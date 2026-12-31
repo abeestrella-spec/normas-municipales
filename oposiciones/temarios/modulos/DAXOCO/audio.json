@@ -1,0 +1,930 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Tema 48: axonometría ortogonal, tipos y escalas",
+   "temas": {
+    "sec-dibujo": [
+     48
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, abrimos el bloque de sistemas de representación con el tema cuarenta y ocho: sistema axonométrico ortogonal, isométrica, dimétrica, trimétrica, escalas gráficas y reducciones."
+    },
+    {
+     "p": "B",
+     "t": "Este me gusta, porque la isométrica sale en todos los prácticos, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Exacto. En los resúmenes publicados de Castilla y León, en dos mil veinticuatro se pidió una isométrica a escala tres a dos con coeficiente de reducción, y en dos mil veintiséis una isométrica uno a uno sin coeficiente. Así que este tema lo vas a usar dos veces: en el tema escrito y en la parte práctica."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Empecemos por lo básico. ¿Qué es exactamente una axonometría ortogonal?"
+    },
+    {
+     "p": "A",
+     "t": "Es una proyección cilíndrica ortogonal sobre un único plano, el plano del cuadro, que está inclinado respecto a los tres ejes del triedro. Los rayos son paralelos entre sí y perpendiculares al cuadro. Por eso se conservan el paralelismo y el punto medio, pero las longitudes se acortan."
+    },
+    {
+     "p": "B",
+     "t": "Y ahí entra el triángulo de trazas."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. El plano del cuadro corta a los tres ejes en tres puntos: X, Y y Z. El triángulo que forman es el triángulo de trazas. Y la propiedad estrella es esta: las proyecciones de los ejes son las alturas de ese triángulo, y el origen proyectado, O prima, es su ortocentro."
+    },
+    {
+     "p": "B",
+     "t": "Las medianas, ¿no? O prima es el baricentro."
+    },
+    {
+     "p": "A",
+     "t": "No, no. Ese es el error típico. Son las alturas, y O prima es el ortocentro. Piensa en el eje Z: es perpendicular al plano XOY, que contiene el lado XY. Al proyectar ortogonalmente, la proyección del eje Z sale perpendicular a XY. Es el teorema de las tres perpendiculares. Solo en la isométrica coinciden ortocentro, baricentro e incentro, porque el triángulo es equilátero."
+    },
+    {
+     "p": "B",
+     "t": "Entendido. ¿Y cómo es ese triángulo, puede ser de cualquier forma?"
+    },
+    {
+     "p": "A",
+     "t": "Siempre acutángulo. Por eso los ángulos entre los ejes proyectados son obtusos, entre noventa y ciento ochenta grados, y suman trescientos sesenta."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con los coeficientes de reducción."
+    },
+    {
+     "p": "A",
+     "t": "El coeficiente de un eje es el coseno del ángulo que ese eje forma con el plano del cuadro. Un segmento de diez centímetros sobre un eje inclinado se proyecta más corto: diez por ese coseno. Y aquí viene la fórmula que tienes que escribir sí o sí: la suma de los cuadrados de los tres coeficientes vale dos."
+    },
+    {
+     "p": "B",
+     "t": "¿Dos? Pensaba que uno, como los cosenos directores."
+    },
+    {
+     "p": "A",
+     "t": "Buena duda. Los cosenos directores de la normal suman uno al cuadrado. Pero cada coeficiente es el seno del ángulo del eje con esa normal. Tres menos uno, dos. Te sirve también para comprobar: si tus coeficientes no cumplen eso, hay un error."
+    },
+    {
+     "p": "B",
+     "t": "Entonces en la isométrica, los tres iguales: tres por c al cuadrado igual a dos."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. c es la raíz de dos tercios, cero coma ochocientos dieciséis. Y cada eje forma con el cuadro treinta y cinco grados y dieciséis minutos."
+    },
+    {
+     "p": "B",
+     "t": "Y los ejes, a treinta grados entre sí."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado otra vez. A ciento veinte grados entre sí. Los treinta grados son con la horizontal del papel, para trazarlos con el cartabón."
+    },
+    {
+     "p": "B",
+     "t": "Uy, es verdad. ¿Y la dimétrica?"
+    },
+    {
+     "p": "A",
+     "t": "Dos coeficientes iguales y uno distinto. La dimétrica normalizada en la ISO cinco mil cuatrocientos cincuenta y seis, parte tres, tiene el eje Z vertical y los otros dos a unos siete y cuarenta y dos grados con la horizontal. Las proporciones son uno, uno y un medio, con la mitad en el eje de cuarenta y dos grados. Sirve cuando una cara concentra la información: se ve casi de frente."
+    },
+    {
+     "p": "B",
+     "t": "Y la trimétrica, todo distinto."
+    },
+    {
+     "p": "A",
+     "t": "Tres coeficientes distintos, tres ángulos distintos, triángulo de trazas escaleno. Es la más natural, pero la más laboriosa. El criterio tres punto cinco de Dibujo Técnico uno lo resume: disponer los ejes en función de la importancia relativa de las caras."
+    },
+    {
+     "p": "B",
+     "t": "Ahora las escalas. Aquí siempre me lío entre escala y coeficiente."
+    },
+    {
+     "p": "A",
+     "t": "Son dos cosas distintas que se multiplican. La medida que llevas al papel es la medida real, por la escala del dibujo, por el coeficiente del eje. Ejemplo: una arista de cuarenta milímetros en isométrica a escala tres a dos con coeficiente: cuarenta por uno coma cinco por cero coma ochocientos dieciséis, unos cuarenta y nueve milímetros."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el enunciado dice sin coeficiente?"
+    },
+    {
+     "p": "A",
+     "t": "Entonces es un dibujo isométrico: mides las longitudes reales sobre los ejes. La figura es igual de forma, pero un veintidós y medio por ciento más grande. Uno coma dos dos cinco veces. Lee bien el enunciado."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la escala isométrica gráfica?"
+    },
+    {
+     "p": "A",
+     "t": "Trazas una horizontal y desde un punto dos rectas, una a cuarenta y cinco grados y otra a treinta. Sobre la de cuarenta y cinco llevas las medidas reales. Desde cada división bajas una vertical hasta la de treinta. Esas divisiones son la escala isométrica: cada unidad mide cero coma ochocientos dieciséis."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué funciona?"
+    },
+    {
+     "p": "A",
+     "t": "Porque coseno de cuarenta y cinco entre coseno de treinta da exactamente cero coma ochocientos dieciséis. Eso, dicho en el examen, demuestra que no lo has memorizado sin entenderlo."
+    },
+    {
+     "p": "B",
+     "t": "Y para coeficientes cualesquiera, Tales."
+    },
+    {
+     "p": "A",
+     "t": "Eso. Y para los coeficientes irracionales de una dimétrica o trimétrica, el abatimiento de una cara del triedro: tomas un lado del triángulo de trazas como charnela, el origen abatido cae en la semicircunferencia de ese lado y en la prolongación de la altura. Allí mides en verdadera magnitud y devuelves con perpendiculares a la charnela. Es una afinidad."
+    },
+    {
+     "p": "B",
+     "t": "Última cosa: circunferencias."
+    },
+    {
+     "p": "A",
+     "t": "Una circunferencia horizontal se ve como elipse. El eje mayor es horizontal, perpendicular al eje Z, y mide el diámetro real en la perspectiva con reducción. En el aula se usa el óvalo isométrico de cuatro centros: los dos vértices de ciento veinte grados del rombo, y los cortes de las rectas que los unen con los puntos medios opuestos con la diagonal mayor."
+    },
+    {
+     "p": "B",
+     "t": "¿Y vale en la dimétrica?"
+    },
+    {
+     "p": "A",
+     "t": "No. Solo en el rombo isométrico. En las demás, elipse por puntos."
+    },
+    {
+     "p": "B",
+     "t": "Perfecto. ¿Tres ideas para llevarme?"
+    },
+    {
+     "p": "A",
+     "t": "Una: los ejes son las alturas del triángulo de trazas y O prima es el ortocentro. Dos: la suma de los cuadrados de los coeficientes es dos, y en la isométrica c vale cero coma ochocientos dieciséis. Tres: la medida dibujada es real por escala por coeficiente, y el dibujo isométrico sin coeficiente sale uno coma dos dos cinco veces mayor."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Tema 49: punto, recta, plano, intersecciones y sólidos en axonometría ortogonal",
+   "temas": {
+    "sec-dibujo": [
+     49
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Seguimos con la axonometría ortogonal, Marcos. Tema cuarenta y nueve: punto, recta y plano, intersecciones y representación de figuras planas y sólidos."
+    },
+    {
+     "p": "B",
+     "t": "Si el cuarenta y ocho era cómo medir, este es cómo razonar, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Muy bien dicho. Y la clave de todo el tema es una sola idea: una proyección axonométrica sola no basta."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo que no basta? Si yo dibujo un punto en la perspectiva, ahí está."
+    },
+    {
+     "p": "A",
+     "t": "Ahí está su imagen, pero todos los puntos del rayo proyectante tienen la misma imagen. Infinitos puntos. Para saber cuál es, añadimos una proyección secundaria: la proyección del punto sobre el plano horizontal XOY, también dibujada en axonometría. Lo llamamos P prima uno."
+    },
+    {
+     "p": "B",
+     "t": "Como la planta en diédrico."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. P prima y P prima uno están siempre en una paralela al eje Z, y la distancia entre ellas es la cota reducida."
+    },
+    {
+     "p": "B",
+     "t": "Y para dibujarlo por coordenadas, llevo x sobre el eje X, y sobre el eje Y, paralelas, y subo z."
+    },
+    {
+     "p": "A",
+     "t": "Eso es, siempre con medidas reducidas, o con las reales si es dibujo isométrico. Y fíjate en las posiciones: si el punto está en el suelo, P prima y P prima uno coinciden; si está en el plano XOZ, su P prima uno cae sobre el eje X."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con la recta."
+    },
+    {
+     "p": "A",
+     "t": "Una recta se define por dos puntos, con sus dos proyecciones. Lo interesante son las trazas, los puntos donde corta a los planos coordenados. La traza horizontal es facilísima: donde se cortan r prima y r prima uno."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué?"
+    },
+    {
+     "p": "A",
+     "t": "Porque un punto del suelo coincide con su proyección sobre el suelo. Y para la traza con el plano vertical XOZ: donde r prima uno corta al eje X, subes en paralelo al eje Z hasta tocar r prima."
+    },
+    {
+     "p": "B",
+     "t": "Y una recta horizontal se dibuja horizontal en el papel."
+    },
+    {
+     "p": "A",
+     "t": "Aquí te pillo. Horizontal en axonometría quiere decir paralela al plano XOY. Su proyección directa es paralela a su proyección secundaria, pero en el papel puede tener cualquier inclinación."
+    },
+    {
+     "p": "B",
+     "t": "Vale, apuntado como trampa. ¿Y el plano?"
+    },
+    {
+     "p": "A",
+     "t": "El plano se da por sus trazas con los tres planos coordenados: h, v y w. Dos trazas se cortan siempre sobre un eje. Si corta a los tres ejes, sus trazas forman un triángulo. Y para la pertenencia: una recta está en un plano si sus trazas están en las trazas del plano."
+    },
+    {
+     "p": "B",
+     "t": "Y planos paralelos, trazas paralelas."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Todo eso sale de que la proyección cilíndrica conserva la incidencia y el paralelismo. Es una afinidad del espacio sobre el plano."
+    },
+    {
+     "p": "B",
+     "t": "Intersecciones. Dos planos."
+    },
+    {
+     "p": "A",
+     "t": "Lo más sencillo del tema. Cortas la traza horizontal de uno con la del otro: punto uno. Cortas las trazas verticales: punto dos. La recta uno dos es la intersección."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si las trazas no se cortan en el papel?"
+    },
+    {
+     "p": "A",
+     "t": "Plano auxiliar, por ejemplo uno horizontal. Corta a los dos planos en rectas paralelas a sus trazas horizontales, y donde esas rectas se cortan tienes otro punto de la intersección."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la intersección de una recta con un plano?"
+    },
+    {
+     "p": "A",
+     "t": "Por la recta haces pasar un plano proyectante vertical. Su traza horizontal es r prima uno, la proyección secundaria de la recta. Hallas la intersección de ese plano con el dado, y donde esa intersección corta a la recta está el punto buscado. Es exactamente la misma lógica que en diédrico."
+    },
+    {
+     "p": "B",
+     "t": "Me suena del tema cuarenta y uno."
+    },
+    {
+     "p": "A",
+     "t": "Bien relacionado. Ahora figuras planas. Dos caminos: por coordenadas, o abatiendo el plano coordenado sobre el cuadro, dibujando la figura en verdadera magnitud y devolviéndola con una afinidad."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en el examen cuál uso?"
+    },
+    {
+     "p": "A",
+     "t": "Para un polígono sencillo, coordenadas: es lo más seguro. Para figuras complicadas, abatimiento. Y en los sólidos, el método estrella es el de la caja: dibujas el prisma envolvente con las medidas máximas de la pieza, y vas tallando, restando volúmenes."
+    },
+    {
+     "p": "B",
+     "t": "Eso es lo que se hace en el práctico de la isométrica a partir de vistas."
+    },
+    {
+     "p": "A",
+     "t": "Justo. Empieza por la caja en línea fina, numera los vértices clave en las vistas y en la perspectiva, y deja las auxiliares. Si te equivocas en una cota, el tribunal ve el método y puede puntuar."
+    },
+    {
+     "p": "B",
+     "t": "Una pregunta: la esfera en isométrica se ve como elipse, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "No, ese es otro error típico. En axonometría ortogonal el contorno de la esfera es una circunferencia. El cilindro de rayos que la envuelve es perpendicular al cuadro y la toca según un círculo máximo paralelo al cuadro. Radio R en perspectiva, o uno coma dos dos cinco R en dibujo isométrico. Lo que sí son elipses son los círculos máximos coordenados que dibujas dentro."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la sección de un prisma por un plano?"
+    },
+    {
+     "p": "A",
+     "t": "Para cada arista vertical, desde su pie trazas una paralela al eje X hasta la traza horizontal del plano, y desde allí una paralela a la traza vertical. Donde corta a la arista, tienes un vértice. Y comprueba: los lados de la sección y los de la base deben cortarse sobre la traza horizontal del plano. Es una afinidad."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué tal en clase?"
+    },
+    {
+     "p": "A",
+     "t": "Funciona muy bien dar a cada grupo una pieza impresa en tres dimensiones: dibujan sus vistas, se las pasan a otro grupo, y ese grupo tiene que hacer la isométrica sin ver la pieza. Luego comparan con la pieza real y analizan los errores."
+    },
+    {
+     "p": "B",
+     "t": "Genial. ¿Las tres ideas?"
+    },
+    {
+     "p": "A",
+     "t": "Una: cada punto necesita su proyección directa y su proyección secundaria, en la misma paralela al eje Z. Dos: las intersecciones se resuelven como en diédrico, con trazas y planos auxiliares, sobre todo el proyectante vertical. Tres: los sólidos se dibujan por el método de la caja, y la esfera en axonometría ortogonal tiene contorno circular."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "Tema 50: axonometría oblicua, caballera y militar",
+   "temas": {
+    "sec-dibujo": [
+     50
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema cincuenta, Marcos: sistema axonométrico oblicuo. Fundamentos, escalas y reducciones, figuras planas y sólidos."
+    },
+    {
+     "p": "B",
+     "t": "La caballera. La que hacíamos en el instituto."
+    },
+    {
+     "p": "A",
+     "t": "Esa. Y la militar, que el decreto no nombra pero el temario sí. Empecemos por la definición: es una proyección cilíndrica oblicua. Los rayos son paralelos entre sí, pero no perpendiculares al cuadro."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué ganamos con eso?"
+    },
+    {
+     "p": "A",
+     "t": "Que podemos poner el cuadro paralelo a un plano coordenado, y todo lo que esté en ese plano se ve en verdadera magnitud. Si el cuadro es el plano vertical XOZ, es la caballera: las caras frontales se ven tal cual. Si es el horizontal, es la militar: la planta se ve tal cual."
+    },
+    {
+     "p": "B",
+     "t": "O sea, en la militar se deforma la planta."
+    },
+    {
+     "p": "A",
+     "t": "Al revés. En la militar la planta está en verdadera magnitud. Lo que se deforma son las caras verticales. Es un error que cae mucho."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y por qué puedo elegir los ejes que quiera? En la isométrica no podía."
+    },
+    {
+     "p": "A",
+     "t": "Por el teorema de Pohlke. Tres segmentos cualesquiera en un plano que salen de un punto, sin estar los tres en una recta, se pueden considerar la proyección paralela de tres segmentos iguales y perpendiculares. Lo enunció Karl Pohlke en mil ochocientos cincuenta y tres y lo demostró Schwarz en mil ochocientos sesenta y cuatro."
+    },
+    {
+     "p": "B",
+     "t": "Entonces en la caballera también se cumple lo de la suma de cuadrados igual a dos."
+    },
+    {
+     "p": "A",
+     "t": "No. Eso solo vale en la ortogonal. En la caballera los ejes X y Z no se reducen, coeficiente uno, y el eje Y tiene el coeficiente que tú elijas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y de qué depende ese coeficiente?"
+    },
+    {
+     "p": "A",
+     "t": "De la inclinación de los rayos. Si forman un ángulo beta con el cuadro, el coeficiente es la cotangente de beta. Con rayos a cuarenta y cinco grados, coeficiente uno, y el cubo parece alargado. Con un medio, la llamada perspectiva de gabinete, queda más natural."
+    },
+    {
+     "p": "B",
+     "t": "Pero el eje Y lo dibujo siempre a cuarenta y cinco grados, así que el coeficiente es uno."
+    },
+    {
+     "p": "A",
+     "t": "Otro error típico. El ángulo del eje en el papel y el coeficiente son independientes. El ángulo depende de hacia dónde van los rayos, y el coeficiente de cuánto se inclinan. Puedes dibujar el eje a cuarenta y cinco grados con coeficiente un medio, dos tercios o el que quieras."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo construyo la escala de reducción?"
+    },
+    {
+     "p": "A",
+     "t": "Con Tales. Dos rectas desde un punto: en una llevas q unidades, en la otra p unidades, unes los extremos y trazas paralelas. Así tienes cualquier coeficiente p partido por q. Y en el examen, escríbelo en la lámina: caballera, eje a ciento treinta y cinco grados, coeficiente un medio."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo oriento la pieza?"
+    },
+    {
+     "p": "A",
+     "t": "Dos reglas. La cara con más información o con curvas, de frente, porque así las circunferencias se trazan con compás. Y la dimensión más pequeña, en profundidad, para que la deformación se note menos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si tengo una circunferencia horizontal en caballera?"
+    },
+    {
+     "p": "A",
+     "t": "Se ve como elipse dentro de un paralelogramo. Método de los ocho puntos: los cuatro puntos medios de los lados, más cuatro sobre las diagonales. Para estos últimos llevas, sobre la arista frontal, cero coma siete cero siete por el radio desde el centro, que sacas con una semicircunferencia auxiliar, y trazas paralelas al eje Y hasta las diagonales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el óvalo de cuatro centros, como en isométrica?"
+    },
+    {
+     "p": "A",
+     "t": "No funciona bien en caballera. Da errores apreciables. Y otra cosa fina: las medianas del paralelogramo no son los ejes de la elipse, son diámetros conjugados. Si necesitas los ejes, construcción de Rytz."
+    },
+    {
+     "p": "B",
+     "t": "Explícamela rápido."
+    },
+    {
+     "p": "A",
+     "t": "Tienes dos semidiámetros conjugados, O P y O Q. Giras O P noventa grados y obtienes P prima. Unes P prima con Q y buscas el punto medio M. Circunferencia de centro M que pase por el centro O: corta a la recta P prima Q en dos puntos, U y V. O U y O V son las direcciones de los ejes. Y las longitudes se cruzan: el semieje sobre O U mide Q V, y el semieje sobre O V mide Q U."
+    },
+    {
+     "p": "B",
+     "t": "Se cruzan. Apuntado. ¿Y los sólidos?"
+    },
+    {
+     "p": "A",
+     "t": "Método de la caja otra vez. Lo bonito de la caballera es que la cara frontal se copia del alzado tal cual. Luego trasladas en profundidad paralelo al eje Y. Un cilindro con el eje perpendicular al cuadro es facilísimo: dos circunferencias con compás y las tangentes comunes."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la esfera, circunferencia como en la ortogonal?"
+    },
+    {
+     "p": "A",
+     "t": "No: en la oblicua el contorno de la esfera es una elipse, porque el cilindro de rayos es oblicuo. Por eso la caballera no se usa para objetos esféricos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la militar dónde se usa?"
+    },
+    {
+     "p": "A",
+     "t": "Urbanismo, jardines, interiores, planos de evacuación. Coges la planta tal cual, la giras treinta o cuarenta y cinco grados, y levantas las alturas en vertical, con coeficiente uno o reducido. Auguste Choisy, en su Historia de la arquitectura de mil ochocientos noventa y nueve, la usó vista desde abajo para enseñar a la vez planta y estructura."
+    },
+    {
+     "p": "B",
+     "t": "Muy bien. Tres ideas."
+    },
+    {
+     "p": "A",
+     "t": "Una: en la caballera la cara frontal está en verdadera magnitud y en la militar la planta; y por Pohlke los ejes y coeficientes son libres. Dos: el ángulo del eje oblicuo y el coeficiente son independientes, y el coeficiente es la cotangente del ángulo de los rayos con el cuadro. Tres: las circunferencias no frontales se hacen por ocho puntos, con diámetros conjugados y, si hace falta, Rytz."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "titulo": "Tema 51: sombras propias y arrojadas",
+   "temas": {
+    "sec-dibujo": [
+     51
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hoy, Marcos, un tema que une el dibujo técnico y el artístico: el cincuenta y uno, sombras propias y arrojadas en los distintos sistemas de representación."
+    },
+    {
+     "p": "B",
+     "t": "Para alguien de Bellas Artes, la sombra es claroscuro. ¿Qué tiene de geométrico?"
+    },
+    {
+     "p": "A",
+     "t": "Todo. La sombra de un punto es la intersección del rayo de luz que pasa por él con la superficie que recibe la sombra. Es una proyección: el foco hace de centro de proyección y el suelo o la pared, de plano de proyección."
+    },
+    {
+     "p": "B",
+     "t": "Y hay dos tipos de foco."
+    },
+    {
+     "p": "A",
+     "t": "El impropio, como el sol, con rayos paralelos: es una proyección cilíndrica. Y el propio o puntual, una vela, una farola, con rayos que salen de un punto: proyección central. Con un foco extenso aparecen umbra y penumbra, que en técnico no usamos pero en artístico sí: indican si la luz es dura o suave, como dice el decreto de Dibujo Artístico uno."
+    },
+    {
+     "p": "B",
+     "t": "Ahora los nombres. Sombra propia, arrojada..."
+    },
+    {
+     "p": "A",
+     "t": "Sombra propia: la parte del cuerpo que no recibe luz porque mira hacia el otro lado. Arrojada, o proyectada, que es la palabra del decreto: la que el cuerpo produce sobre otra superficie. Y la separatriz: la línea que separa en el cuerpo la luz de la sombra propia. Ahí los rayos son tangentes."
+    },
+    {
+     "p": "B",
+     "t": "Y para dibujar, primero la arrojada y luego la propia."
+    },
+    {
+     "p": "A",
+     "t": "Al revés en sólidos curvos: primero la separatriz, y la sombra arrojada es la sombra de la separatriz. En poliedros puedes hacer la envolvente de las sombras de los vértices, y las aristas que forman su contorno son la separatriz."
+    },
+    {
+     "p": "B",
+     "t": "Dame los principios que se repiten en todos los sistemas."
+    },
+    {
+     "p": "A",
+     "t": "Uno: la sombra de una recta sobre un plano pasa por el punto donde la recta toca el plano. Dos: con luz paralela, un segmento paralelo al plano da una sombra paralela e igual. Tres: con luz paralela, las sombras de las verticales sobre el suelo son paralelas a la proyección horizontal del rayo; con foco puntual, convergen en el pie del foco. Y cuatro: la sombra se quiebra en la arista entre dos planos, por ejemplo entre el suelo y una pared."
+    },
+    {
+     "p": "B",
+     "t": "Vamos al diédrico."
+    },
+    {
+     "p": "A",
+     "t": "Se usa la luz convencional: un rayo paralelo a la diagonal del cubo. Sus dos proyecciones forman cuarenta y cinco grados con la línea de tierra. El rayo real forma con el suelo unos treinta y cinco grados y dieciséis minutos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y dónde cae la sombra de un punto?"
+    },
+    {
+     "p": "A",
+     "t": "Donde el rayo toque primero a un plano de proyección. Con la luz convencional hay un truco: si la cota es mayor que el alejamiento, la sombra cae en el plano vertical, desplazada a la derecha y hacia abajo una distancia igual al alejamiento. Si el alejamiento es mayor, cae en el horizontal."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la otra traza?"
+    },
+    {
+     "p": "A",
+     "t": "Es la sombra virtual. No se ve, pero sirve para hallar el punto de quiebre cuando una sombra pasa de un plano a otro."
+    },
+    {
+     "p": "B",
+     "t": "¿En axonometría?"
+    },
+    {
+     "p": "A",
+     "t": "La luz se da con un rayo l y su proyección l uno sobre el suelo. Sombra de un punto: por el punto, paralela a l; por su proyección, paralela a l uno; donde se cortan, la sombra. Con un foco puntual, igual pero uniendo con F y con su pie F uno."
+    },
+    {
+     "p": "B",
+     "t": "Y en cónica las sombras con sol son paralelas."
+    },
+    {
+     "p": "A",
+     "t": "Error típico. En cónica las rectas paralelas concurren. Los rayos del sol fugan en un punto L, y sus proyecciones horizontales en un punto L uno de la línea del horizonte, en la vertical de L. Las sombras de los postes convergen en L uno. Solo son paralelas si el sol es lateral, con rayos paralelos al cuadro."
+    },
+    {
+     "p": "B",
+     "t": "Y L está siempre por encima del horizonte, porque el sol está arriba."
+    },
+    {
+     "p": "A",
+     "t": "Otra trampa. Si el sol está de frente, delante del observador y detrás del cuadro, L está por encima del horizonte y las sombras vienen hacia ti. Pero si el sol está a tu espalda, L queda por debajo del horizonte y las sombras se alejan hacia L uno."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la construcción del poste?"
+    },
+    {
+     "p": "A",
+     "t": "Unes L uno con el pie del poste y prolongas. Unes L con la cabeza del poste y prolongas. Donde se cortan, la sombra de la cabeza. Con farola, lo mismo con F uno y F."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si la sombra llega a una pared?"
+    },
+    {
+     "p": "A",
+     "t": "Avanza por el suelo hasta el pie de la pared, y allí se quiebra. Con luz paralela, la sombra de una vertical sobre una pared vertical es vertical: sube hasta cortar el rayo que pasa por la cabeza."
+    },
+    {
+     "p": "B",
+     "t": "Para el arte, ¿qué cito?"
+    },
+    {
+     "p": "A",
+     "t": "Leonardo, que llamaba ombra primitiva a la propia y derivativa a la arrojada. Caravaggio y La vocación de san Mateo, mil quinientos noventa y nueve a mil seiscientos. Georges de La Tour, con la vela como foco puntual. De Chirico en mil novecientos catorce, con sus sombras largas e inquietantes. Y Gombrich, que dedicó un libro y una exposición a la sombra arrojada en mil novecientos noventa y cinco."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas, por favor."
+    },
+    {
+     "p": "A",
+     "t": "Una: la sombra de un punto es la intersección del rayo con la superficie; con sol es una proyección cilíndrica y con foco puntual, central. Dos: primero la separatriz; la sombra arrojada es la sombra de la separatriz. Tres: en cónica, con sol de frente L va sobre el horizonte, con sol detrás va debajo, y solo con sol lateral las sombras son paralelas."
+    }
+   ]
+  },
+  {
+   "id": "ep5",
+   "titulo": "Tema 52: sistema cónico, elementos y métodos",
+   "temas": {
+    "sec-dibujo": [
+     52
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Llegamos al sistema cónico, Marcos. Tema cincuenta y dos: fundamentos, punto, recta y plano, y métodos perspectivos."
+    },
+    {
+     "p": "B",
+     "t": "La perspectiva del Renacimiento."
+    },
+    {
+     "p": "A",
+     "t": "Esa. Brunelleschi con su tablilla del baptisterio de Florencia, hacia mil cuatrocientos trece a mil cuatrocientos veinticinco; Masaccio en la Trinidad; y Alberti, que la pone por escrito en De pictura, en mil cuatrocientos treinta y cinco. Después Piero della Francesca, Durero, Vignola, Desargues, Taylor... hasta Panofsky, que la llama forma simbólica."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Técnicamente, ¿qué es?"
+    },
+    {
+     "p": "A",
+     "t": "Una proyección central. El centro es el ojo, el punto de vista, y el plano de proyección es el cuadro. La perspectiva de un punto es donde el rayo visual corta al cuadro."
+    },
+    {
+     "p": "B",
+     "t": "Dame los elementos."
+    },
+    {
+     "p": "A",
+     "t": "Plano del cuadro, vertical. Plano geometral, el suelo. Línea de tierra, donde se cortan. Punto de vista, el ojo. Punto principal, la proyección del ojo sobre el cuadro. Distancia principal, la del ojo al cuadro. Línea del horizonte, a la altura del ojo. Y los puntos de distancia, en el horizonte, a una distancia del punto principal igual a la distancia principal."
+    },
+    {
+     "p": "B",
+     "t": "Las perpendiculares al cuadro fugan en el punto de vista."
+    },
+    {
+     "p": "A",
+     "t": "En el punto principal, no en el punto de vista. El punto de vista es el ojo, fuera del cuadro. Es una confusión muy frecuente."
+    },
+    {
+     "p": "B",
+     "t": "Uf. ¿Y el cono visual?"
+    },
+    {
+     "p": "A",
+     "t": "Por convenio, unos sesenta grados de abertura total. Lo que queda fuera se ve deformado aunque esté bien construido."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué conserva la perspectiva?"
+    },
+    {
+     "p": "A",
+     "t": "La incidencia, la alineación y la razón doble. No conserva el paralelismo, salvo para rectas paralelas al cuadro, ni las medidas, ni la razón simple. Por eso el punto medio de un segmento en profundidad no está en el punto medio de su dibujo."
+    },
+    {
+     "p": "B",
+     "t": "Punto, recta y plano."
+    },
+    {
+     "p": "A",
+     "t": "El punto se da con su perspectiva y la de su pie en el suelo, en la misma vertical. La recta, con su traza, donde corta al cuadro, y su punto de fuga, que es donde corta al cuadro la paralela a la recta trazada por el ojo. Y por eso todas las paralelas tienen el mismo punto de fuga."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las posiciones?"
+    },
+    {
+     "p": "A",
+     "t": "Perpendiculares al cuadro, al punto principal. Horizontales, a la línea del horizonte. Horizontales a cuarenta y cinco grados, a los puntos de distancia. Paralelas al cuadro, sin fuga. Y una inclinada en un plano vertical fuga en la vertical del punto de fuga de su proyección horizontal: arriba si sube al alejarse, abajo si baja."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el plano?"
+    },
+    {
+     "p": "A",
+     "t": "Traza y línea de fuga, que son paralelas. Los planos horizontales tienen como línea de fuga el horizonte. Una recta está en un plano si su traza está en la traza del plano y su fuga en la línea de fuga."
+    },
+    {
+     "p": "B",
+     "t": "Los métodos. ¿Cuántos hay?"
+    },
+    {
+     "p": "A",
+     "t": "Te doy cinco. El de los rayos visuales o del arquitecto: planta, punto de estación, rayos desde el ojo a cada vértice, y donde cortan a la traza del cuadro bajas al dibujo. El de los puntos de distancia, para la frontal: la diagonal a cuarenta y cinco grados, que fuga en el punto de distancia, convierte anchura en profundidad."
+    },
+    {
+     "p": "B",
+     "t": "Ese es el del cuadrado con un lado en la línea de tierra."
+    },
+    {
+     "p": "A",
+     "t": "Ese. El tercero, puntos métricos, para la oblicua: para cada dirección con fuga F hay un punto M en el horizonte con F M igual a la distancia real de F al ojo. Lo sacas con el punto de vista abatido. Llevas las medidas reales sobre la línea de tierra desde la traza, hacia el lado de F, y las unes con M."
+    },
+    {
+     "p": "B",
+     "t": "Lo de hacia el lado de F me lo apunto."
+    },
+    {
+     "p": "A",
+     "t": "Cuarto: el abatimiento del geometral, que es una homología. Eje la línea de tierra, centro el punto de vista abatido, recta límite la línea del horizonte. Así enlazas con el tema treinta y siete. Y quinto, la cuadrícula, la construcción legítima de Alberti."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las alturas? Yo las mido directamente."
+    },
+    {
+     "p": "A",
+     "t": "Solo están en verdadera magnitud en el cuadro. Para un objeto alejado, llevas la altura a una línea de alturas en el cuadro y vuelves hacia un punto de fuga. Medir a ojo es un error grave."
+    },
+    {
+     "p": "B",
+     "t": "Por último, tipos."
+    },
+    {
+     "p": "A",
+     "t": "Frontal, con un punto de fuga, el principal. Oblicua, con dos en el horizonte. Y de cuadro inclinado, con tres: vista de pájaro o de rana. Y el decreto, en el criterio tres punto seis de Dibujo Técnico Aplicado uno, pide valorar el método, la orientación de las caras respecto al cuadro y la repercusión del punto de vista. Úsalo como guion."
+    },
+    {
+     "p": "B",
+     "t": "Una duda práctica: ¿cómo elijo la distancia y la altura del horizonte?"
+    },
+    {
+     "p": "A",
+     "t": "Piensa en el efecto. Con el horizonte a la altura de los ojos, la vista es natural. Si lo bajas, el objeto se vuelve monumental, es la vista de rana. Si lo subes, ves la planta, vista de pájaro. Y con una distancia principal corta, la perspectiva se fuerza y los bordes se deforman; con una distancia grande, queda suave, casi como una axonometría."
+    },
+    {
+     "p": "B",
+     "t": "¿Y algún cuadro para ilustrarlo?"
+    },
+    {
+     "p": "A",
+     "t": "La Escuela de Atenas de Rafael, perspectiva frontal con el punto principal entre Platón y Aristóteles. Y Las Meninas de Velázquez, de mil seiscientos cincuenta y seis, con el punto de fuga en la puerta del fondo, junto a José Nieto."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas."
+    },
+    {
+     "p": "A",
+     "t": "Una: el sistema cónico es una proyección central; las perpendiculares al cuadro fugan en el punto principal y las horizontales a cuarenta y cinco grados en los puntos de distancia. Dos: toda recta se dibuja uniendo su traza con su fuga, y todo plano tiene traza y línea de fuga paralelas. Tres: los métodos principales son rayos visuales, puntos de distancia, puntos métricos, homología y cuadrícula, y las alturas solo se miden en el cuadro."
+    }
+   ]
+  },
+  {
+   "id": "ep6",
+   "titulo": "Tema 53: perspectiva cónica, intersecciones, figuras y sólidos",
+   "temas": {
+    "sec-dibujo": [
+     53
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Cerramos el bloque con el tema cincuenta y tres, Marcos: perspectiva cónica, intersecciones, figuras planas y sólidos."
+    },
+    {
+     "p": "B",
+     "t": "Este es el más práctico, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. Y el decreto de Dibujo Técnico dos lo dice claro: representación de sólidos y formas tridimensionales a partir de sus vistas. Empecemos por las herramientas."
+    },
+    {
+     "p": "B",
+     "t": "La línea de alturas."
+    },
+    {
+     "p": "A",
+     "t": "Eso. Para levantar una altura en un punto del suelo, lo llevas hasta la línea de tierra uniendo con un punto de fuga cualquiera, levantas allí la altura real, y vuelves hacia el mismo punto de fuga. La vertical del punto corta esa recta a la altura buscada."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la regla del horizonte?"
+    },
+    {
+     "p": "A",
+     "t": "Si el horizonte está a uno sesenta, cualquier persona de uno sesenta de pie en el suelo tiene los ojos en la línea del horizonte, esté cerca o lejos. Es la comprobación más rápida de que la escala es coherente."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo divido en partes iguales un segmento que se aleja?"
+    },
+    {
+     "p": "A",
+     "t": "Por un extremo trazas una paralela a la línea de tierra, que sí conserva medidas, y aplicas Tales. Unes la última división con el otro extremo y prolongas hasta el horizonte: ese es un punto de fuga auxiliar. Desde él, unes las demás divisiones."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para repetir postes iguales?"
+    },
+    {
+     "p": "A",
+     "t": "Método de la diagonal: unes la cabeza del primero con el punto medio del segundo y prolongas hasta el suelo; ahí va el pie del tercero. Y así sucesivamente."
+    },
+    {
+     "p": "B",
+     "t": "Intersecciones."
+    },
+    {
+     "p": "A",
+     "t": "Dos planos: unes el punto común de sus trazas con el punto común de sus líneas de fuga. El ejemplo bonito es la limatesa de un tejado. Recta con plano: plano auxiliar que contenga la recta, normalmente vertical, y lo cortas con el plano dado."
+    },
+    {
+     "p": "B",
+     "t": "Ahora la circunferencia. Esa siempre me sale rara."
+    },
+    {
+     "p": "A",
+     "t": "La perspectiva de una circunferencia es una cónica: el cono de rayos visuales cortado por el cuadro. Si la circunferencia está entera delante del plano neutro, una elipse; si es tangente, una parábola; si lo corta, una hipérbola. En la práctica, elipses."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo la construyo?"
+    },
+    {
+     "p": "A",
+     "t": "Ocho puntos. Cuadrado circunscrito en perspectiva, diagonales y medianas. Los puntos medios de los lados son cuatro puntos de tangencia. Y sobre el lado frontal marcas cero coma siete cero siete por el radio a cada lado del centro, lo llevas en profundidad y cortas las diagonales: otros cuatro."
+    },
+    {
+     "p": "B",
+     "t": "Y el centro de la elipse es la perspectiva del centro."
+    },
+    {
+     "p": "A",
+     "t": "No. Trampa clásica. La perspectiva del centro, que es el cruce de las diagonales del cuadrado, queda más lejos del observador que el centro de la elipse. La mitad cercana de la circunferencia se ve más grande."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si la circunferencia es paralela al cuadro?"
+    },
+    {
+     "p": "A",
+     "t": "Entonces se ve como circunferencia, con compás. Las figuras en planos frontales se ven semejantes, reducidas."
+    },
+    {
+     "p": "B",
+     "t": "Planos inclinados, como un tejado."
+    },
+    {
+     "p": "A",
+     "t": "Las horizontales del faldón fugan en un punto de la línea del horizonte. Las rectas de máxima pendiente fugan en la vertical de la fuga de su proyección horizontal. En un tejado a dos aguas, un faldón fuga por encima del horizonte y el otro por debajo, en la misma vertical."
+    },
+    {
+     "p": "B",
+     "t": "Sólidos."
+    },
+    {
+     "p": "A",
+     "t": "El cubo en oblicua: una arista vertical en el cuadro, que está en verdadera magnitud; sus extremos hacia F uno y F dos; anchuras con los puntos métricos o con rayos visuales; y comprobar que las paralelas concurren. Pirámide: vértice en la vertical del cruce de diagonales de la base. Cilindro: dos elipses por ocho puntos y las tangentes verticales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la esfera es un círculo?"
+    },
+    {
+     "p": "A",
+     "t": "Solo si su centro está en el rayo principal. En general su contorno es una elipse alargada hacia fuera. Por eso las esferas y columnas de los bordes se deforman cuando la distancia es corta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el cuadro inclinado?"
+    },
+    {
+     "p": "A",
+     "t": "Tres puntos de fuga, porque las verticales también fugan. Y aquí va un puente precioso entre temas: los tres puntos de fuga forman un triángulo acutángulo cuyo ortocentro es el punto principal. Igual que el triángulo de trazas de la axonometría, con O prima de ortocentro."
+    },
+    {
+     "p": "B",
+     "t": "¡Qué bueno! ¿Y los reflejos?"
+    },
+    {
+     "p": "A",
+     "t": "En el agua, el reflejo de un punto está en su vertical, a la misma distancia por debajo de la superficie que el punto por encima. Fuga en los mismos puntos que el objeto."
+    },
+    {
+     "p": "B",
+     "t": "Para el arte, ¿a quién cito?"
+    },
+    {
+     "p": "A",
+     "t": "Uccello y sus estudios del cáliz y el mazzocchio; Piero y la Flagelación; Durero y el grabado del laúd; Andrea Pozzo y el techo de San Ignacio; y Escher con Relatividad, de mil novecientos cincuenta y tres."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo lo llevo al aula?"
+    },
+    {
+     "p": "A",
+     "t": "Una propuesta: fotografiar una plaza porticada del entorno, buscar en la foto el horizonte y los puntos de fuga, y después dibujarla desde un plano sencillo con el método del arquitecto. Los arcos, por ocho puntos; los soportales, con el método de la diagonal. Y como cierre, una viñeta de cómic con un punto de vista expresivo, que conecta con el criterio tres punto siete de Dibujo Técnico Aplicado uno."
+    },
+    {
+     "p": "B",
+     "t": "Tres ideas para terminar."
+    },
+    {
+     "p": "A",
+     "t": "Una: las alturas solo se miden en el cuadro, con línea de alturas, y la línea del horizonte corta a las figuras de pie a la altura del ojo. Dos: la circunferencia se convierte en una elipse que se construye por ocho puntos, y la perspectiva del centro no es el centro de la elipse. Tres: las intersecciones se resuelven con trazas, fugas y planos auxiliares, y en cuadro inclinado el punto principal es el ortocentro del triángulo de fugas."
+    }
+   ]
+  }
+ ]
+}

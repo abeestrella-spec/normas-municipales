@@ -1,0 +1,474 @@
+[
+ {
+  "id": "PRL-001",
+  "pregunta": "¿Qué norma es la base de la prevención de riesgos laborales?",
+  "respuesta": "La Ley 31/1995, de 8 de noviembre (LPRL).",
+  "cita": "Ley 31/1995",
+  "seccion": "1. Idea general: para qué sirve la prevención de riesgos laborales",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-002",
+  "pregunta": "¿Cuál es el objeto de la LPRL?",
+  "respuesta": "Promover la seguridad y la salud de los trabajadores mediante medidas y actividades de prevención de riesgos derivados del trabajo.",
+  "cita": "art. 2.1 Ley 31/1995",
+  "seccion": "2. Objeto, carácter y ámbito de aplicación de la LPRL",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-003",
+  "pregunta": "¿Qué carácter tienen las disposiciones laborales de la LPRL?",
+  "respuesta": "Derecho necesario mínimo indisponible: los convenios pueden mejorarlas, no empeorarlas.",
+  "cita": "art. 2.2 Ley 31/1995",
+  "seccion": "2. Objeto, carácter y ámbito de aplicación de la LPRL",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-004",
+  "pregunta": "¿Se aplica la LPRL al personal estatutario y funcionario?",
+  "respuesta": "Sí, con sus peculiaridades; el «empresario» es la Administración.",
+  "cita": "art. 3.1 Ley 31/1995",
+  "seccion": "2. Objeto, carácter y ámbito de aplicación de la LPRL",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-005",
+  "pregunta": "¿A qué actividades no se aplica la LPRL?",
+  "respuesta": "Policía, seguridad y resguardo aduanero; protección civil y peritaje forense en catástrofes; Fuerzas Armadas y actividades militares de la Guardia Civil.",
+  "cita": "art. 3.2 Ley 31/1995",
+  "seccion": "2. Objeto, carácter y ámbito de aplicación de la LPRL",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-006",
+  "pregunta": "¿Qué es la prevención?",
+  "respuesta": "Conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa para evitar o disminuir los riesgos del trabajo.",
+  "cita": "art. 4.1 Ley 31/1995",
+  "seccion": "3. Definiciones legales (art. 4)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-007",
+  "pregunta": "¿Qué es el riesgo laboral?",
+  "respuesta": "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo (gravedad = probabilidad y severidad).",
+  "cita": "art. 4.2 Ley 31/1995",
+  "seccion": "3. Definiciones legales (art. 4)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-008",
+  "pregunta": "¿Qué son los daños derivados del trabajo?",
+  "respuesta": "Enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo.",
+  "cita": "art. 4.3 Ley 31/1995",
+  "seccion": "3. Definiciones legales (art. 4)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-009",
+  "pregunta": "¿Qué es un riesgo laboral grave e inminente?",
+  "respuesta": "El que resulte probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave.",
+  "cita": "art. 4.4 Ley 31/1995",
+  "seccion": "3. Definiciones legales (art. 4)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-010",
+  "pregunta": "¿Qué es un equipo de trabajo?",
+  "respuesta": "Cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo.",
+  "cita": "art. 4.6 Ley 31/1995",
+  "seccion": "3. Definiciones legales (art. 4)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-011",
+  "pregunta": "¿Qué es un EPI?",
+  "respuesta": "Cualquier equipo destinado a ser llevado o sujetado por el trabajador para protegerle de uno o varios riesgos.",
+  "cita": "art. 4.8 Ley 31/1995",
+  "seccion": "3. Definiciones legales (art. 4)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-012",
+  "pregunta": "¿A quién corresponde la vigilancia y control de la normativa de prevención?",
+  "respuesta": "A la Inspección de Trabajo y Seguridad Social.",
+  "cita": "art. 9 Ley 31/1995",
+  "seccion": "4. Las Administraciones públicas y la prevención (arts. 5-13)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-013",
+  "pregunta": "¿Qué es el INSHT (hoy INSST)?",
+  "respuesta": "El órgano científico técnico especializado de la AGE en seguridad y salud.",
+  "cita": "art. 8 Ley 31/1995",
+  "seccion": "4. Las Administraciones públicas y la prevención (arts. 5-13)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-014",
+  "pregunta": "¿Qué puede ordenar el Inspector ante un riesgo grave e inminente?",
+  "respuesta": "La paralización inmediata de los trabajos.",
+  "cita": "art. 44 Ley 31/1995",
+  "seccion": "4. Las Administraciones públicas y la prevención (arts. 5-13)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-015",
+  "pregunta": "¿Qué derecho básico reconoce el art. 14 LPRL?",
+  "respuesta": "El derecho a una protección eficaz en seguridad y salud en el trabajo.",
+  "cita": "art. 14.1 Ley 31/1995",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-016",
+  "pregunta": "¿Puede recaer el coste de las medidas de seguridad en el trabajador?",
+  "respuesta": "No.",
+  "cita": "art. 14.5 Ley 31/1995",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-017",
+  "pregunta": "¿Qué protección va primero según el art. 15?",
+  "respuesta": "La colectiva, antes que la individual.",
+  "cita": "art. 15.1.h Ley 31/1995",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-018",
+  "pregunta": "¿Cuál es el primer principio de la acción preventiva?",
+  "respuesta": "Evitar los riesgos; después, evaluar los que no se puedan evitar.",
+  "cita": "art. 15.1 Ley 31/1995",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-019",
+  "pregunta": "¿Cuáles son los instrumentos esenciales del plan de prevención?",
+  "respuesta": "La evaluación de riesgos y la planificación de la actividad preventiva.",
+  "cita": "art. 16 Ley 31/1995",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-020",
+  "pregunta": "¿Cuándo deben usarse los EPI?",
+  "respuesta": "Cuando los riesgos no se puedan evitar o limitar suficientemente con protección colectiva u organización.",
+  "cita": "art. 17.2 Ley 31/1995",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-021",
+  "pregunta": "¿Cuándo se imparte la formación preventiva?",
+  "respuesta": "Al contratar y cuando cambien funciones o tecnologías, dentro de la jornada si es posible y sin coste para el trabajador.",
+  "cita": "art. 19 Ley 31/1995",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-022",
+  "pregunta": "¿La vigilancia de la salud exige siempre consentimiento?",
+  "respuesta": "Por regla general sí, pero hay excepciones (reconocimientos imprescindibles, peligro para otros, exigencia legal).",
+  "cita": "art. 22.1 Ley 31/1995",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-023",
+  "pregunta": "¿Qué conoce el empresario de la vigilancia de la salud?",
+  "respuesta": "Solo las conclusiones sobre la aptitud, no los datos médicos sin consentimiento expreso.",
+  "cita": "art. 22.4 Ley 31/1995",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-024",
+  "pregunta": "¿Qué medidas prevé el art. 26 para la trabajadora embarazada en riesgo?",
+  "respuesta": "Adaptar condiciones o tiempo, cambio de puesto y, si no es posible, suspensión por riesgo durante el embarazo.",
+  "cita": "art. 26 Ley 31/1995",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-025",
+  "pregunta": "¿Qué puede hacer el trabajador ante un riesgo grave e inminente?",
+  "respuesta": "Interrumpir su actividad y abandonar el lugar de trabajo.",
+  "cita": "art. 21 Ley 31/1995",
+  "seccion": "5. Derechos de los trabajadores y deberes del empresario (arts. 14-28)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-026",
+  "pregunta": "¿Cuál es la obligación general del trabajador en prevención?",
+  "respuesta": "Velar por su propia seguridad y salud y por la de las personas a las que pueda afectar su actividad.",
+  "cita": "art. 29.1 Ley 31/1995",
+  "seccion": "6. Obligaciones de los trabajadores (art. 29)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-027",
+  "pregunta": "Cite tres obligaciones concretas del trabajador.",
+  "respuesta": "Usar correctamente los equipos de protección, no desactivar dispositivos de seguridad e informar de inmediato de los riesgos.",
+  "cita": "art. 29.2 Ley 31/1995",
+  "seccion": "6. Obligaciones de los trabajadores (art. 29)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-028",
+  "pregunta": "¿Qué es incumplir las obligaciones preventivas para el personal estatutario?",
+  "respuesta": "Falta disciplinaria (negarse a usar medios de protección es muy grave en el Estatuto Marco).",
+  "cita": "art. 29.3 Ley 31/1995; art. 72 Ley 55/2003",
+  "seccion": "6. Obligaciones de los trabajadores (art. 29)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-029",
+  "pregunta": "¿En qué capítulo de la LPRL se regulan los servicios de prevención?",
+  "respuesta": "En el capítulo IV.",
+  "cita": "Ley 31/1995, capítulo IV",
+  "seccion": "7. Servicios de prevención (capítulo IV, arts. 30-32 bis)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-030",
+  "pregunta": "¿Qué es un servicio de prevención?",
+  "respuesta": "El conjunto de medios humanos y materiales necesarios para realizar las actividades preventivas.",
+  "cita": "art. 31.2 Ley 31/1995",
+  "seccion": "7. Servicios de prevención (capítulo IV, arts. 30-32 bis)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-031",
+  "pregunta": "¿Qué modalidades de organización preventiva puede elegir el empresario?",
+  "respuesta": "Designar trabajadores, servicio de prevención propio o concertarlo con una entidad ajena.",
+  "cita": "art. 30.1 Ley 31/1995",
+  "seccion": "7. Servicios de prevención (capítulo IV, arts. 30-32 bis)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-032",
+  "pregunta": "¿Cuántos Delegados de Prevención hay en empresas de 31 a 49 trabajadores?",
+  "respuesta": "Uno, elegido por y entre los Delegados de Personal.",
+  "cita": "art. 35.2 Ley 31/1995",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-033",
+  "pregunta": "¿Cuántos Delegados de Prevención con 50 a 100 trabajadores?",
+  "respuesta": "Dos.",
+  "cita": "art. 35.2 Ley 31/1995",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-034",
+  "pregunta": "¿Cuál es el órgano paritario y colegiado de consulta regular y periódica?",
+  "respuesta": "El Comité de Seguridad y Salud.",
+  "cita": "art. 38.1 Ley 31/1995",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-035",
+  "pregunta": "¿Desde cuántos trabajadores se constituye el Comité de Seguridad y Salud?",
+  "respuesta": "Desde 50 trabajadores; se reúne trimestralmente.",
+  "cita": "art. 38 Ley 31/1995",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-036",
+  "pregunta": "¿Cuenta el tiempo de reuniones del Comité con cargo al crédito horario?",
+  "respuesta": "No: es tiempo de trabajo efectivo sin imputarlo al crédito horario.",
+  "cita": "art. 37.1 Ley 31/1995",
+  "seccion": "8. Consulta y participación de los trabajadores (capítulo V, arts. 33-40)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-037",
+  "pregunta": "¿Qué responsabilidades derivan del incumplimiento preventivo?",
+  "respuesta": "Administrativas, civiles y penales.",
+  "cita": "art. 42 Ley 31/1995",
+  "seccion": "9. Responsabilidades (capítulo VII)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-038",
+  "pregunta": "¿Qué norma regula la valoración del puesto de trabajo por causa de salud en Sacyl?",
+  "respuesta": "La Orden SAN/1037/2014, de 27 de noviembre (texto no verificado).",
+  "cita": "Examen Sacyl 2022",
+  "seccion": "10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-039",
+  "pregunta": "¿Quién puede iniciar de oficio la valoración del puesto por causa de salud?",
+  "respuesta": "La Gerencia en la que presta servicio el trabajador.",
+  "cita": "Exámenes Sacyl 2023 y 2026",
+  "seccion": "10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-040",
+  "pregunta": "¿Quién revisa y actualiza el procedimiento de protección del embarazo y la lactancia?",
+  "respuesta": "El Servicio de Seguridad y Salud en el Trabajo.",
+  "cita": "art. 67 Orden SAN/1204/2026; exámenes 2023 y 2026",
+  "seccion": "10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-041",
+  "pregunta": "¿Cuándo se pide expediente sancionador al agresor según el procedimiento de agresiones?",
+  "respuesta": "Si no cabe denuncia penal, el trabajador consiente, el agresor está identificado y no es menor ni inimputable.",
+  "cita": "Examen Sacyl Auxiliar 2026",
+  "seccion": "10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-042",
+  "pregunta": "¿Qué órgano de participación en prevención existe en las Áreas de Salud de Sacyl?",
+  "respuesta": "El Comité de Seguridad y Salud.",
+  "cita": "Examen Sacyl 2026; art. 43 Ley 2/2007",
+  "seccion": "10. Procedimientos propios de la Gerencia Regional de Salud que pregunta el tribunal",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-043",
+  "pregunta": "¿Qué temperatura fija el RD 486/1997 para trabajos sedentarios de oficina?",
+  "respuesta": "Entre 17 y 27 ºC.",
+  "cita": "RD 486/1997, anexo III",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-044",
+  "pregunta": "¿Qué humedad relativa se exige?",
+  "respuesta": "Entre el 30 y el 70 % (50 % mínimo con electricidad estática).",
+  "cita": "RD 486/1997, anexo III",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-045",
+  "pregunta": "¿Cuántos lux para tareas de exigencia visual alta?",
+  "respuesta": "500 lux.",
+  "cita": "RD 486/1997, anexo IV",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-046",
+  "pregunta": "¿Qué espacio mínimo por trabajador fija el RD 486/1997?",
+  "respuesta": "2 m² libres y 10 m³ no ocupados; 3 m de altura (2,5 m en oficinas).",
+  "cita": "RD 486/1997, anexo I",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-047",
+  "pregunta": "¿Quién es «trabajador» a efectos del RD 488/1997?",
+  "respuesta": "Quien usa la pantalla habitualmente y durante una parte relevante de su trabajo normal.",
+  "cita": "art. 2.c RD 488/1997",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-048",
+  "pregunta": "¿Fija el RD 488/1997 minutos concretos de pausa?",
+  "respuesta": "No; la periodicidad y duración pueden fijarse en convenio y según la evaluación.",
+  "cita": "art. 3.4 RD 488/1997",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-049",
+  "pregunta": "¿Cuándo se ofrece la vigilancia de la salud a quien usa pantallas?",
+  "respuesta": "Antes de empezar, periódicamente y cuando aparezcan trastornos.",
+  "cita": "art. 4 RD 488/1997",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-050",
+  "pregunta": "¿Es obligatorio el reposapiés para todos?",
+  "respuesta": "No: se pone a disposición de quienes lo deseen.",
+  "cita": "RD 488/1997, anexo",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "PRL-051",
+  "pregunta": "¿Qué tres riesgos evalúa el empresario en el trabajo con pantallas?",
+  "respuesta": "Vista, problemas físicos y carga mental.",
+  "cita": "art. 3 RD 488/1997",
+  "seccion": "11. Seguridad y salud en el puesto de trabajo de oficina (Junta Auxiliar, tema 28)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-052",
+  "pregunta": "Definición de salud de la OMS",
+  "respuesta": "Completo bienestar físico, mental y social, no solo ausencia de enfermedad.",
+  "cita": "Constitución OMS (no verificado)",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-053",
+  "pregunta": "¿Qué es condición de trabajo?",
+  "respuesta": "Característica que puede influir significativamente en la generación de riesgos.",
+  "cita": "art. 4.7 LPRL",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-054",
+  "pregunta": "Cuatro grupos de condiciones incluidas",
+  "respuesta": "Locales y equipos; agentes; procedimientos de uso; organización y otras.",
+  "cita": "art. 4.7 LPRL",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-055",
+  "pregunta": "Riesgo laboral",
+  "respuesta": "Posibilidad de sufrir un daño derivado del trabajo.",
+  "cita": "art. 4.2 LPRL",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-056",
+  "pregunta": "Cómo se valora un riesgo",
+  "respuesta": "Probabilidad y severidad.",
+  "cita": "art. 4.2 LPRL",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-057",
+  "pregunta": "Daños derivados del trabajo",
+  "respuesta": "Enfermedades, patologías o lesiones con motivo u ocasión del trabajo.",
+  "cita": "art. 4.3 LPRL",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "nivel": "clave"
+ },
+ {
+  "id": "PRL-058",
+  "pregunta": "Artículo CE de seguridad e higiene en el trabajo",
+  "respuesta": "Art. 40.2.",
+  "cita": "art. 40.2 CE",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "nivel": "basico"
+ },
+ {
+  "id": "PRL-059",
+  "pregunta": "LPRL y policía",
+  "respuesta": "No se aplica en actividades cuyas particularidades lo impidan; inspira la normativa específica.",
+  "cita": "art. 3.2 LPRL",
+  "seccion": "12. Trabajo, salud y condiciones de trabajo: los conceptos de partida (Policía Local, tema 21)",
+  "nivel": "trampa"
+ }
+]

@@ -1,0 +1,690 @@
+[
+ {
+  "id": "ADME-001",
+  "pregunta": "¿Desde cuándo es la administración electrónica la forma ordinaria de funcionar?",
+  "respuesta": "Desde la entrada en vigor de las Leyes 39 y 40/2015 (2016): el procedimiento común es electrónico.",
+  "cita": "LPAC y LRJSP",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-002",
+  "pregunta": "¿Cuándo entró en vigor el RD 203/2021?",
+  "respuesta": "El 2 de abril de 2021.",
+  "cita": "disp. final 5.ª RD 203/2021",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-003",
+  "pregunta": "¿Qué RD regula hoy el Esquema Nacional de Seguridad?",
+  "respuesta": "El RD 311/2022, de 3 de mayo (sustituye al RD 3/2010).",
+  "cita": "RD 311/2022",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-004",
+  "pregunta": "Principios del art. 2 RD 203/2021",
+  "respuesta": "Neutralidad tecnológica y adaptabilidad, accesibilidad, facilidad de uso, interoperabilidad, proporcionalidad, personalización y proactividad.",
+  "cita": "art. 2 RD 203/2021",
+  "seccion": "2. Principios y derechos en la relación electrónica con la Administración",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-005",
+  "pregunta": "¿'Operabilidad' es un principio del RD 203/2021?",
+  "respuesta": "No. El principio es interoperabilidad.",
+  "cita": "art. 2 RD 203/2021",
+  "seccion": "2. Principios y derechos en la relación electrónica con la Administración",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-006",
+  "pregunta": "¿Pueden las personas físicas elegir canal?",
+  "respuesta": "Sí, en todo momento, y cambiarlo después, salvo que estén obligadas.",
+  "cita": "art. 14.1 LPAC",
+  "seccion": "2. Principios y derechos en la relación electrónica con la Administración",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-007",
+  "pregunta": "Obligados a relacionarse electrónicamente",
+  "respuesta": "Personas jurídicas, entidades sin personalidad, colegiados obligatorios (incluidos notarios y registradores), sus representantes y empleados públicos en trámites como tales.",
+  "cita": "art. 14.2 LPAC",
+  "seccion": "2. Principios y derechos en la relación electrónica con la Administración",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-008",
+  "pregunta": "¿Un empleado público está obligado para todo trámite?",
+  "respuesta": "No: solo en los que realice por razón de su condición de empleado público.",
+  "cita": "art. 14.2.e LPAC",
+  "seccion": "2. Principios y derechos en la relación electrónica con la Administración",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-009",
+  "pregunta": "Obligado que presenta en papel: ¿qué fecha cuenta?",
+  "respuesta": "Se le requiere para subsanar electrónicamente; cuenta la fecha de la subsanación.",
+  "cita": "art. 68.4 LPAC",
+  "seccion": "2. Principios y derechos en la relación electrónica con la Administración",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-010",
+  "pregunta": "Plazo para subsanar la presentación presencial de un obligado (RD 203/2021)",
+  "respuesta": "Diez días, con advertencia de desistimiento.",
+  "cita": "art. 14.1 RD 203/2021",
+  "seccion": "2. Principios y derechos en la relación electrónica con la Administración",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-011",
+  "pregunta": "Derechos electrónicos del art. 13 LPAC",
+  "respuesta": "Comunicarse por el PAGe, ser asistido en el uso de medios electrónicos, obtener medios de identificación y firma, protección de datos.",
+  "cita": "art. 13 LPAC",
+  "seccion": "2. Principios y derechos en la relación electrónica con la Administración",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-012",
+  "pregunta": "¿A quién se asiste en el uso de medios electrónicos?",
+  "respuesta": "A los interesados no obligados que lo soliciten.",
+  "cita": "art. 12.2 LPAC",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-013",
+  "pregunta": "Requisitos para que un funcionario firme por el interesado",
+  "respuesta": "Que el interesado se identifique y preste consentimiento expreso, con constancia.",
+  "cita": "art. 12.2 LPAC",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-014",
+  "pregunta": "¿Quién consta, como mínimo, en el registro de funcionarios habilitados?",
+  "respuesta": "Los que presten servicios en las oficinas de asistencia en materia de registros.",
+  "cita": "art. 12.3 LPAC",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-015",
+  "pregunta": "Canales de asistencia del art. 4 RD 203/2021",
+  "respuesta": "Presencial, portales y sedes, redes sociales, telefónico, correo electrónico y otros.",
+  "cita": "art. 4 RD 203/2021",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-016",
+  "pregunta": "¿Qué entrega el funcionario habilitado tras firmar por el interesado?",
+  "respuesta": "La documentación acreditativa del trámite y copia del documento de consentimiento.",
+  "cita": "art. 30.1 RD 203/2021",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-017",
+  "pregunta": "Canales de asistencia electrónica en CyL según la Ley 2/2010",
+  "respuesta": "Oficinas de asistencia en materia de registro y servicio telefónico de información (012).",
+  "cita": "art. 44.2 Ley 2/2010",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-018",
+  "pregunta": "¿Qué se entrega al no obligado que comparece en una oficina de la Junta para recibir su notificación?",
+  "respuesta": "Copia auténtica en papel de la notificación electrónica.",
+  "cita": "art. 25 Decreto 13/2021",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-019",
+  "pregunta": "¿Responde la funcionaria habilitada del contenido de lo presentado?",
+  "respuesta": "No.",
+  "cita": "art. 24 Decreto 13/2021",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-020",
+  "pregunta": "Definición de portal de internet",
+  "respuesta": "Punto de acceso electrónico de titularidad pública que permite el acceso por internet a la información publicada y, en su caso, a la sede.",
+  "cita": "art. 39 LRJSP",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-021",
+  "pregunta": "Definición de sede electrónica",
+  "respuesta": "Dirección electrónica disponible por redes de telecomunicaciones cuya titularidad es de una Administración u organismo en ejercicio de sus competencias.",
+  "cita": "art. 38.1 LRJSP",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-022",
+  "pregunta": "¿Quién responde de la integridad, veracidad y actualización de la sede?",
+  "respuesta": "Su titular.",
+  "cita": "art. 38.2 LRJSP",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-023",
+  "pregunta": "¿Con qué se identifica la sede?",
+  "respuesta": "Con certificados cualificados de autenticación de sitio web o equivalente.",
+  "cita": "art. 38.6 LRJSP",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-024",
+  "pregunta": "Tres servicios mínimos de la sede",
+  "respuesta": "Trámites con plazos máximos, sugerencias y quejas, verificación de documentos por CSV (también directorio de oficinas de asistencia).",
+  "cita": "art. 11.2 RD 203/2021",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-025",
+  "pregunta": "¿Qué es la Carpeta Ciudadana?",
+  "respuesta": "El área personalizada del interesado en su relación con el sector público estatal.",
+  "cita": "art. 8 RD 203/2021",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-026",
+  "pregunta": "¿Qué publica la sede sobre plazos?",
+  "respuesta": "Fecha y hora oficial, calendario de días inhábiles e incidencias técnicas con ampliaciones.",
+  "cita": "art. 11.1 RD 203/2021",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-027",
+  "pregunta": "Portal de 'información publicada' frente a sede de 'trámites'",
+  "respuesta": "Portal = información; sede = actuaciones que requieren identificación.",
+  "cita": "arts. 38-39 LRJSP; art. 9 RD 203/2021",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-028",
+  "pregunta": "¿Para qué basta identificarse?",
+  "respuesta": "Para cualquier actuación, salvo las que exigen firma.",
+  "cita": "art. 11.1 LPAC",
+  "seccion": "5. Identificación y firma electrónica",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-029",
+  "pregunta": "Actuaciones que exigen firma",
+  "respuesta": "Formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir y renunciar.",
+  "cita": "art. 11.2 LPAC",
+  "seccion": "5. Identificación y firma electrónica",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-030",
+  "pregunta": "Sistemas de identificación de los interesados",
+  "respuesta": "Certificados cualificados de firma, certificados cualificados de sello y otros sistemas con registro previo.",
+  "cita": "art. 9.2 LPAC",
+  "seccion": "5. Identificación y firma electrónica",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-031",
+  "pregunta": "¿Cuándo es eficaz un sistema 'otro' de identificación?",
+  "respuesta": "A los dos meses de comunicarlo a la Secretaría General de Administración Digital.",
+  "cita": "art. 9.2.c LPAC",
+  "seccion": "5. Identificación y firma electrónica",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-032",
+  "pregunta": "Definición de actuación administrativa automatizada",
+  "respuesta": "La realizada íntegramente por medios electrónicos sin intervención directa de un empleado público.",
+  "cita": "art. 41.1 LRJSP",
+  "seccion": "5. Identificación y firma electrónica",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-033",
+  "pregunta": "¿Con qué se firman las actuaciones automatizadas?",
+  "respuesta": "Con sello electrónico o código seguro de verificación (CSV).",
+  "cita": "art. 42 LRJSP",
+  "seccion": "5. Identificación y firma electrónica",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-034",
+  "pregunta": "¿Qué es un entorno cerrado de comunicación entre Administraciones distintas?",
+  "respuesta": "Un sistema de intercambio cuyas garantías se fijan por convenio.",
+  "cita": "art. 44 LRJSP",
+  "seccion": "5. Identificación y firma electrónica",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-035",
+  "pregunta": "Registro donde se inscriben los poderes apud acta",
+  "respuesta": "Registro electrónico general de apoderamientos de cada Administración.",
+  "cita": "art. 6 LPAC",
+  "seccion": "5. Identificación y firma electrónica",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-036",
+  "pregunta": "¿Cuándo se notifica siempre electrónicamente?",
+  "respuesta": "Cuando el interesado está obligado a relacionarse por medios electrónicos.",
+  "cita": "art. 41.1 LPAC",
+  "seccion": "6. El procedimiento administrativo electrónico: garantías y fases",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-037",
+  "pregunta": "¿Cuándo nunca se notifica electrónicamente?",
+  "respuesta": "Si el acto va con elementos no convertibles o contiene medios de pago.",
+  "cita": "art. 41.2 LPAC",
+  "seccion": "6. El procedimiento administrativo electrónico: garantías y fases",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-038",
+  "pregunta": "¿El aviso al correo electrónico es la notificación?",
+  "respuesta": "No; si falta, la notificación es válida igualmente.",
+  "cita": "art. 41.6 LPAC",
+  "seccion": "6. El procedimiento administrativo electrónico: garantías y fases",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-039",
+  "pregunta": "Plazo para entender rechazada una notificación electrónica",
+  "respuesta": "Diez días naturales desde la puesta a disposición sin acceder.",
+  "cita": "art. 43.2 LPAC",
+  "seccion": "6. El procedimiento administrativo electrónico: garantías y fases",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-040",
+  "pregunta": "Lugares de práctica de la notificación electrónica",
+  "respuesta": "Comparecencia en sede o Dirección Electrónica Habilitada única (DEHú), o ambas.",
+  "cita": "art. 43.1 LPAC",
+  "seccion": "6. El procedimiento administrativo electrónico: garantías y fases",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-041",
+  "pregunta": "Si se notifica por sede y DEHú, ¿cuál cuenta?",
+  "respuesta": "La que se produzca primero.",
+  "cita": "art. 41.7 LPAC; art. 42.1 RD 203/2021",
+  "seccion": "6. El procedimiento administrativo electrónico: garantías y fases",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-042",
+  "pregunta": "Plazo de emisión de informes por medios electrónicos",
+  "respuesta": "Diez días, salvo otra norma o plazo.",
+  "cita": "art. 80.2 LPAC",
+  "seccion": "6. El procedimiento administrativo electrónico: garantías y fases",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-043",
+  "pregunta": "¿Qué puede hacer la Administración si su sistema falla?",
+  "respuesta": "Ampliar los plazos no vencidos, publicando incidencia y ampliación en la sede.",
+  "cita": "art. 32.4 LPAC",
+  "seccion": "6. El procedimiento administrativo electrónico: garantías y fases",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-044",
+  "pregunta": "¿Qué comunica la Administración al interesado electrónico al iniciar el procedimiento?",
+  "respuesta": "Fecha de inicio del cómputo, recepción, plazo máximo, efectos del silencio y suspensiones.",
+  "cita": "art. 21.4 LPAC; art. 41 RD 203/2021",
+  "seccion": "6. El procedimiento administrativo electrónico: garantías y fases",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-045",
+  "pregunta": "Tiempo que se conservan los originales en papel no devueltos",
+  "respuesta": "Seis meses a disposición del interesado.",
+  "cita": "art. 53.1 RD 203/2021",
+  "seccion": "7. Documentos, copias, expediente y archivo electrónico",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-046",
+  "pregunta": "¿Qué produce la digitalización en una oficina de asistencia?",
+  "respuesta": "Una copia electrónica auténtica.",
+  "cita": "art. 39.3 RD 203/2021",
+  "seccion": "7. Documentos, copias, expediente y archivo electrónico",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-047",
+  "pregunta": "Sistemas que deben ubicarse en la UE",
+  "respuesta": "Censo electoral, padrones municipales, datos fiscales y datos de usuarios del Sistema Nacional de Salud.",
+  "cita": "art. 46 bis LRJSP",
+  "seccion": "7. Documentos, copias, expediente y archivo electrónico",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-048",
+  "pregunta": "¿Qué recoge el archivo electrónico único?",
+  "respuesta": "Los documentos de los procedimientos finalizados.",
+  "cita": "art. 17.1 LPAC",
+  "seccion": "7. Documentos, copias, expediente y archivo electrónico",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-049",
+  "pregunta": "¿Cómo se relacionan entre sí las Administraciones?",
+  "respuesta": "A través de medios electrónicos que aseguren interoperabilidad y seguridad.",
+  "cita": "art. 3.2 LRJSP",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-050",
+  "pregunta": "¿Por qué sistema se interconectan los registros?",
+  "respuesta": "Por el Sistema de Interconexión de Registros (SIR).",
+  "cita": "art. 60 RD 203/2021",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-051",
+  "pregunta": "¿Quién gestiona el SIR?",
+  "respuesta": "El Ministerio competente en transformación digital, con el de política territorial.",
+  "cita": "art. 60 RD 203/2021",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-052",
+  "pregunta": "ORVE frente a SIR",
+  "respuesta": "ORVE es la aplicación de oficina para digitalizar y registrar; SIR es el sistema que interconecta los registros.",
+  "cita": "Herramienta técnica AGE (no verificado en BOE)",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-053",
+  "pregunta": "Valor de las transmisiones por plataformas de intermediación",
+  "respuesta": "Tienen la consideración de certificados administrativos.",
+  "cita": "art. 61.1 RD 203/2021",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-054",
+  "pregunta": "¿Qué debe hacer la Administración que quiere usar datos cedidos para otra finalidad compatible?",
+  "respuesta": "Comunicarlo antes a la Administración cedente.",
+  "cita": "art. 155.3 LRJSP",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-055",
+  "pregunta": "Remisión de expedientes entre Administraciones",
+  "respuesta": "Puede hacerse enviando por un nodo de interoperabilidad el enlace al expediente.",
+  "cita": "art. 63 RD 203/2021",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-056",
+  "pregunta": "Documento demasiado grande para el SIR",
+  "respuesta": "Se pone a disposición en un repositorio de intercambio de ficheros.",
+  "cita": "art. 39.4 RD 203/2021",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-057",
+  "pregunta": "Antes de desarrollar una aplicación, ¿qué consulta la Administración?",
+  "respuesta": "El directorio general de aplicaciones (Centro de Transferencia de Tecnología).",
+  "cita": "art. 157.3 LRJSP",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-058",
+  "pregunta": "Principio por el que una Administración garantiza la coherencia de las actuaciones de otras",
+  "respuesta": "Coordinación.",
+  "cita": "art. 140.1.e LRJSP",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-059",
+  "pregunta": "Diferencia entre cooperación y colaboración",
+  "respuesta": "Colaboración es un deber; cooperación es voluntaria, con compromisos específicos.",
+  "cita": "art. 140.1.c-d LRJSP",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-060",
+  "pregunta": "Principio de relaciones interadministrativas preguntado en Salamanca 2021",
+  "respuesta": "Solidaridad interterritorial.",
+  "cita": "art. 140.1.i LRJSP",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-061",
+  "pregunta": "¿Son convenios los protocolos generales de actuación?",
+  "respuesta": "No, si solo contienen declaraciones de intención sin compromisos exigibles.",
+  "cita": "art. 47.1 LRJSP",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-062",
+  "pregunta": "Duración máxima de un convenio",
+  "respuesta": "Cuatro años, prorrogables por unanimidad hasta cuatro años más.",
+  "cita": "art. 49.h LRJSP",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-063",
+  "pregunta": "¿Cuándo se perfecciona un convenio?",
+  "respuesta": "Por la prestación del consentimiento de las partes.",
+  "cita": "art. 48.8 LRJSP",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-064",
+  "pregunta": "Definición de interoperabilidad",
+  "respuesta": "Capacidad de los sistemas y procedimientos de compartir datos e intercambiar información y conocimiento.",
+  "cita": "anexo RD 4/2010; art. 2 RD 203/2021",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-065",
+  "pregunta": "ENI según el art. 156.1 LRJSP",
+  "respuesta": "Criterios y recomendaciones de seguridad, conservación y normalización de la información, formatos y aplicaciones.",
+  "cita": "art. 156.1 LRJSP",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-066",
+  "pregunta": "ENS según el art. 156.2 LRJSP",
+  "respuesta": "Política de seguridad: principios básicos y requisitos mínimos.",
+  "cita": "art. 156.2 LRJSP",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-067",
+  "pregunta": "Dimensiones de la interoperabilidad",
+  "respuesta": "Organizativa, semántica y técnica, más la temporal.",
+  "cita": "arts. 1.2 y 6 RD 4/2010",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-068",
+  "pregunta": "Principios específicos del ENI",
+  "respuesta": "Interoperabilidad como cualidad integral, carácter multidimensional y enfoque de soluciones multilaterales.",
+  "cita": "art. 4 RD 4/2010",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-069",
+  "pregunta": "Interoperabilidad semántica",
+  "respuesta": "Que la información sea interpretable de forma automática y reutilizable por otras aplicaciones.",
+  "cita": "anexo RD 4/2010",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-070",
+  "pregunta": "Red de comunicaciones preferente de las Administraciones",
+  "respuesta": "La Red SARA.",
+  "cita": "art. 13 RD 4/2010",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-071",
+  "pregunta": "Sincronización de la hora oficial",
+  "respuesta": "Con el Real Instituto y Observatorio de la Armada.",
+  "cita": "art. 15 RD 4/2010",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-072",
+  "pregunta": "Inventario de procedimientos y servicios",
+  "respuesta": "Sistema de Información Administrativa (SIA).",
+  "cita": "art. 9 RD 4/2010",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-073",
+  "pregunta": "Inventario de órganos y oficinas",
+  "respuesta": "Directorio Común de Unidades Orgánicas y Oficinas, con codificación unívoca.",
+  "cita": "art. 9 RD 4/2010",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-074",
+  "pregunta": "¿Dónde se publican los activos semánticos?",
+  "respuesta": "En el Centro de Interoperabilidad Semántica.",
+  "cita": "art. 10 RD 4/2010",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-075",
+  "pregunta": "Estándares que usan las Administraciones",
+  "respuesta": "Abiertos y, complementariamente, de uso generalizado.",
+  "cita": "art. 11 RD 4/2010",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-076",
+  "pregunta": "Licencia que se procura para reutilizar aplicaciones",
+  "respuesta": "Licencia Pública de la Unión Europea.",
+  "cita": "art. 16 RD 4/2010",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-077",
+  "pregunta": "¿Son obligatorias las Normas Técnicas de Interoperabilidad?",
+  "respuesta": "Sí, son de obligado cumplimiento.",
+  "cita": "disp. adic. 1.ª RD 4/2010",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-078",
+  "pregunta": "¿Cada cuánto se actualiza el ENI?",
+  "respuesta": "De manera permanente.",
+  "cita": "art. 29 RD 4/2010",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-079",
+  "pregunta": "¿Cuándo funciona el registro electrónico autonómico de CyL?",
+  "respuesta": "Todos los días del año, durante las 24 horas.",
+  "cita": "art. 48.1 Ley 2/2010",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-080",
+  "pregunta": "Sede electrónica de la Administración de CyL",
+  "respuesta": "www.tramitacastillayleon.jcyl.es.",
+  "cita": "art. 9.k Decreto 12/2024",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-081",
+  "pregunta": "¿Quién gestiona la sede de la Junta?",
+  "respuesta": "El Servicio 012; la dirige la consejería competente en información y atención al ciudadano.",
+  "cita": "arts. 4 y 9.k Decreto 12/2024",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "ADME-082",
+  "pregunta": "Principios de la sede del art. 7.5 Decreto 7/2013",
+  "respuesta": "Accesibilidad, igualdad y usabilidad.",
+  "cita": "art. 7.5 Decreto 7/2013 (no verificado en BOCYL)",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ADME-083",
+  "pregunta": "¿A quién se remite el informe anual sobre administración electrónica de la Junta?",
+  "respuesta": "A las Cortes de Castilla y León; incluye análisis de quejas y sugerencias.",
+  "cita": "art. 43 Ley 2/2010",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-084",
+  "pregunta": "Medio de identificación que la Ley 2/2010 admite en todo caso",
+  "respuesta": "La firma del DNI electrónico.",
+  "cita": "art. 49 Ley 2/2010",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-085",
+  "pregunta": "Acceso directo en la sede para contactar con las unidades responsables",
+  "respuesta": "'Contacta'.",
+  "cita": "art. 13 Decreto 12/2024",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "ADME-086",
+  "pregunta": "Decreto de política de seguridad de la información de la Junta",
+  "respuesta": "Decreto 22/2021, de 30 de septiembre.",
+  "cita": "Decreto 22/2021",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "nivel": "basico"
+ }
+]

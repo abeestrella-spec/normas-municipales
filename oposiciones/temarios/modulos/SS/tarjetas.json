@@ -1,0 +1,994 @@
+[
+ {
+  "id": "SS-001",
+  "pregunta": "¿Qué norma es la LGSS?",
+  "respuesta": "Real Decreto Legislativo 8/2015, de 30 de octubre (texto refundido de la Ley General de la Seguridad Social).",
+  "cita": "RDLeg 8/2015",
+  "seccion": "1. El sistema español de Seguridad Social: qué es y de dónde sale",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-002",
+  "pregunta": "Artículo de la Constitución sobre el régimen público de Seguridad Social",
+  "respuesta": "Art. 41 CE.",
+  "cita": "art. 41 CE",
+  "seccion": "1. El sistema español de Seguridad Social: qué es y de dónde sale",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-003",
+  "pregunta": "Competencia del Estado en Seguridad Social (art. 149.1.17.ª CE)",
+  "respuesta": "Legislación básica y régimen económico, sin perjuicio de la ejecución por las CCAA.",
+  "cita": "art. 149.1.17.ª CE",
+  "seccion": "1. El sistema español de Seguridad Social: qué es y de dónde sale",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-004",
+  "pregunta": "Principios del sistema (art. 2)",
+  "respuesta": "Universalidad, unidad, solidaridad e igualdad.",
+  "cita": "art. 2 LGSS",
+  "seccion": "1. El sistema español de Seguridad Social: qué es y de dónde sale",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-005",
+  "pregunta": "¿Es válido renunciar a derechos de Seguridad Social?",
+  "respuesta": "No: es nulo todo pacto de renuncia.",
+  "cita": "art. 3 LGSS",
+  "seccion": "1. El sistema español de Seguridad Social: qué es y de dónde sale",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-006",
+  "pregunta": "Colectivos incluidos en el nivel contributivo (art. 7.1)",
+  "respuesta": "Cuenta ajena, autónomos mayores de 18, socios de cooperativas de trabajo, estudiantes y funcionarios.",
+  "cita": "art. 7.1 LGSS",
+  "seccion": "2. Campo de aplicación y estructura del sistema",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-007",
+  "pregunta": "Nivel no contributivo: quién está incluido",
+  "respuesta": "Españoles residentes y extranjeros con residencia legal.",
+  "cita": "art. 7.2 LGSS",
+  "seccion": "2. Campo de aplicación y estructura del sistema",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-008",
+  "pregunta": "Familiares no considerados trabajadores por cuenta ajena",
+  "respuesta": "Cónyuge y parientes hasta 2.º grado que convivan con el empresario y estén a su cargo, salvo prueba en contrario.",
+  "cita": "art. 12 LGSS",
+  "seccion": "2. Campo de aplicación y estructura del sistema",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-009",
+  "pregunta": "Regímenes especiales del art. 10",
+  "respuesta": "Autónomos, trabajadores del mar, funcionarios públicos civiles y militares, estudiantes y los que determine el Ministerio.",
+  "cita": "art. 10.2 LGSS",
+  "seccion": "2. Campo de aplicación y estructura del sistema",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-010",
+  "pregunta": "¿Son los trabajadores ferroviarios régimen especial?",
+  "respuesta": "No.",
+  "cita": "art. 10 LGSS",
+  "seccion": "2. Campo de aplicación y estructura del sistema",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-011",
+  "pregunta": "Regímenes especiales regidos por ley específica",
+  "respuesta": "Trabajadores del mar y funcionarios.",
+  "cita": "art. 10.3 LGSS",
+  "seccion": "2. Campo de aplicación y estructura del sistema",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-012",
+  "pregunta": "¿Para qué materias se crean los sistemas especiales?",
+  "respuesta": "Solo encuadramiento, afiliación, forma de cotización o recaudación.",
+  "cita": "art. 11 LGSS",
+  "seccion": "2. Campo de aplicación y estructura del sistema",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-013",
+  "pregunta": "Dos sistemas especiales del Régimen General",
+  "respuesta": "Empleados de hogar y trabajadores por cuenta ajena agrarios.",
+  "cita": "art. 136.2.a LGSS",
+  "seccion": "2. Campo de aplicación y estructura del sistema",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-014",
+  "pregunta": "¿Está en el Régimen General el personal de notarías y registros?",
+  "respuesta": "Sí, expresamente.",
+  "cita": "art. 136.2 LGSS",
+  "seccion": "3. El Régimen General: quién entra y quién no",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-015",
+  "pregunta": "¿Y los conductores de turismos al servicio de particulares?",
+  "respuesta": "Sí, expresamente incluidos.",
+  "cita": "art. 136.2 LGSS",
+  "seccion": "3. El Régimen General: quién entra y quién no",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-016",
+  "pregunta": "¿Incluye el Régimen General a los funcionarios en prácticas?",
+  "respuesta": "Sí, salvo que estén en Clases Pasivas u otro régimen por ley.",
+  "cita": "art. 136.2 LGSS",
+  "seccion": "3. El Régimen General: quién entra y quién no",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-017",
+  "pregunta": "Exclusiones del Régimen General (art. 137)",
+  "respuesta": "Trabajos ocasionales amistosos, benévolos o de buena vecindad; los de régimen especial; eméritos.",
+  "cita": "art. 137 LGSS",
+  "seccion": "3. El Régimen General: quién entra y quién no",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-018",
+  "pregunta": "Concepto de empresario a efectos de Seguridad Social",
+  "respuesta": "Toda persona o entidad, pública o privada, aunque no tenga ánimo de lucro, por cuya cuenta trabajen otros.",
+  "cita": "art. 138.3 LGSS",
+  "seccion": "3. El Régimen General: quién entra y quién no",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-019",
+  "pregunta": "Principios de gestión de la Seguridad Social",
+  "respuesta": "Simplificación, racionalización, economía de costes, solidaridad financiera y unidad de caja, eficacia social y descentralización.",
+  "cita": "art. 66.1 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-020",
+  "pregunta": "Entidades gestoras",
+  "respuesta": "INSS, INGESA e IMSERSO (y el ISM para el mar).",
+  "cita": "art. 66 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-021",
+  "pregunta": "¿Qué gestiona el INSS?",
+  "respuesta": "Las prestaciones económicas, salvo las del IMSERSO.",
+  "cita": "art. 66.1.a LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-022",
+  "pregunta": "¿Qué gestiona el IMSERSO?",
+  "respuesta": "Pensiones no contributivas de invalidez y jubilación y servicios complementarios.",
+  "cita": "art. 66.1.c LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-023",
+  "pregunta": "Naturaleza de las entidades gestoras",
+  "respuesta": "Entidades de derecho público con capacidad jurídica para sus fines.",
+  "cita": "art. 68.1 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-024",
+  "pregunta": "¿Es la TGSS una entidad gestora?",
+  "respuesta": "No: es un servicio común con personalidad jurídica propia.",
+  "cita": "art. 74 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-025",
+  "pregunta": "Funciones de la TGSS",
+  "respuesta": "Unifica recursos (caja única), recauda, paga, gestiona inscripción, afiliación, altas y bajas.",
+  "cita": "art. 74 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-026",
+  "pregunta": "¿Qué son las mutuas colaboradoras?",
+  "respuesta": "Asociaciones privadas de empresarios, sin ánimo de lucro, con responsabilidad mancomunada, autorizadas por el Ministerio.",
+  "cita": "art. 80.1 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-027",
+  "pregunta": "Requisitos de constitución de una mutua",
+  "respuesta": "50 empresarios, 30.000 trabajadores, 20 millones de cotización por contingencias profesionales, fianza y autorización.",
+  "cita": "art. 81.1 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-028",
+  "pregunta": "Órganos de gobierno de las mutuas",
+  "respuesta": "Junta General, Junta Directiva y Director Gerente.",
+  "cita": "art. 85 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-029",
+  "pregunta": "¿Qué es la Comisión de Control y Seguimiento de una mutua?",
+  "respuesta": "Órgano de participación institucional (no de gobierno).",
+  "cita": "art. 85 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-030",
+  "pregunta": "Cinco materias que gestionan las mutuas",
+  "respuesta": "Contingencias profesionales, IT común, riesgo embarazo y lactancia, cese de actividad, menores con cáncer.",
+  "cita": "art. 80.2 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-031",
+  "pregunta": "¿Cuándo se inscribe la empresa?",
+  "respuesta": "Antes de iniciar su actividad, como requisito previo e indispensable.",
+  "cita": "art. 138.1 LGSS",
+  "seccion": "5. Inscripción de empresas, afiliación, altas y bajas",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-032",
+  "pregunta": "Características de la afiliación",
+  "respuesta": "Obligatoria y única para toda la vida y todo el sistema.",
+  "cita": "art. 15 LGSS",
+  "seccion": "5. Inscripción de empresas, afiliación, altas y bajas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-033",
+  "pregunta": "Formas de practicar la afiliación",
+  "respuesta": "A petición de los obligados, a instancia del interesado o de oficio.",
+  "cita": "art. 16 LGSS",
+  "seccion": "5. Inscripción de empresas, afiliación, altas y bajas",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-034",
+  "pregunta": "Plazo para solicitar el alta",
+  "respuesta": "Antes del inicio de la prestación de servicios, nunca más de 60 días antes.",
+  "cita": "art. 32.3 RD 84/1996",
+  "seccion": "5. Inscripción de empresas, afiliación, altas y bajas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-035",
+  "pregunta": "Plazo para la baja y variaciones de datos",
+  "respuesta": "6 días naturales desde el cese o la variación.",
+  "cita": "art. 32.3 RD 84/1996",
+  "seccion": "5. Inscripción de empresas, afiliación, altas y bajas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-036",
+  "pregunta": "¿Tienen efecto retroactivo las altas fuera de plazo?",
+  "respuesta": "No.",
+  "cita": "art. 140.2 LGSS",
+  "seccion": "5. Inscripción de empresas, afiliación, altas y bajas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-037",
+  "pregunta": "Efectos de la baja no comunicada",
+  "respuesta": "Sigue la obligación de cotizar hasta que la TGSS conozca el cese.",
+  "cita": "art. 35 RD 84/1996",
+  "seccion": "5. Inscripción de empresas, afiliación, altas y bajas",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-038",
+  "pregunta": "¿Qué contingencias cubre el alta de pleno derecho?",
+  "respuesta": "Accidente de trabajo, enfermedad profesional y desempleo (y asistencia sanitaria).",
+  "cita": "art. 166.4 LGSS",
+  "seccion": "5. Inscripción de empresas, afiliación, altas y bajas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-039",
+  "pregunta": "Situación del trabajador durante la huelga",
+  "respuesta": "Alta especial.",
+  "cita": "art. 166.7 LGSS",
+  "seccion": "5. Inscripción de empresas, afiliación, altas y bajas",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-040",
+  "pregunta": "Traslado a centro de otra provincia del mismo empresario",
+  "respuesta": "Baja en la provincia de origen y alta en la de destino.",
+  "cita": "art. 29 RD 84/1996",
+  "seccion": "5. Inscripción de empresas, afiliación, altas y bajas",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-041",
+  "pregunta": "¿Cuándo nace la obligación de cotizar?",
+  "respuesta": "Con el inicio del trabajo, incluido el periodo de prueba.",
+  "cita": "art. 144.1 LGSS",
+  "seccion": "6. Cotización: bases y tipos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-042",
+  "pregunta": "¿Se cotiza durante la incapacidad temporal?",
+  "respuesta": "Sí, la obligación continúa.",
+  "cita": "art. 144.4 LGSS",
+  "seccion": "6. Cotización: bases y tipos",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-043",
+  "pregunta": "¿Se cotiza durante la huelga?",
+  "respuesta": "No: se suspende la obligación de cotizar.",
+  "cita": "art. 144.5 LGSS",
+  "seccion": "6. Cotización: bases y tipos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-044",
+  "pregunta": "¿Quién es el sujeto responsable del ingreso de las cuotas?",
+  "respuesta": "El empresario (su aportación y la del trabajador).",
+  "cita": "art. 142 LGSS",
+  "seccion": "6. Cotización: bases y tipos",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-045",
+  "pregunta": "Base de cotización: definición",
+  "respuesta": "Remuneración total mensual; las pagas extraordinarias se prorratean en 12 meses.",
+  "cita": "art. 147.1 LGSS",
+  "seccion": "6. Cotización: bases y tipos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-046",
+  "pregunta": "¿Cotizan las horas extraordinarias?",
+  "respuesta": "No, salvo para accidentes de trabajo y enfermedades profesionales.",
+  "cita": "art. 147.2.e LGSS",
+  "seccion": "6. Cotización: bases y tipos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-047",
+  "pregunta": "Tope mínimo de cotización",
+  "respuesta": "SMI vigente incrementado en un sexto.",
+  "cita": "art. 19.2 LGSS",
+  "seccion": "6. Cotización: bases y tipos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-048",
+  "pregunta": "¿Quién fija el tope máximo y los tipos?",
+  "respuesta": "La Ley de Presupuestos Generales del Estado cada año.",
+  "cita": "art. 19 LGSS",
+  "seccion": "6. Cotización: bases y tipos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-049",
+  "pregunta": "Tipo de contingencias comunes",
+  "respuesta": "28,30 %: 23,60 % empresa y 4,70 % trabajador.",
+  "cita": "art. 4.a Orden PJC/297/2026",
+  "seccion": "6. Cotización: bases y tipos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-050",
+  "pregunta": "¿Quién paga las primas de accidentes de trabajo?",
+  "respuesta": "Solo el empresario.",
+  "cita": "art. 146.1 LGSS",
+  "seccion": "6. Cotización: bases y tipos",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-051",
+  "pregunta": "Mecanismo de Equidad Intergeneracional en 2026",
+  "respuesta": "0,90 puntos: 0,75 empresa y 0,15 trabajador.",
+  "cita": "DT 43.ª LGSS",
+  "seccion": "6. Cotización: bases y tipos",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-052",
+  "pregunta": "Plazo reglamentario de ingreso de cuotas",
+  "respuesta": "Mes siguiente al del devengo.",
+  "cita": "art. 56 RD 1415/2004",
+  "seccion": "7. Recaudación: plazos, recargos, aplazamiento y vía ejecutiva",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-053",
+  "pregunta": "Recargo si se presentó la liquidación y se paga en el primer mes",
+  "respuesta": "10 %.",
+  "cita": "art. 30 LGSS",
+  "seccion": "7. Recaudación: plazos, recargos, aplazamiento y vía ejecutiva",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-054",
+  "pregunta": "Recargo si no se presentó la liquidación y se paga tras el plazo de la reclamación",
+  "respuesta": "35 %.",
+  "cita": "art. 30 LGSS",
+  "seccion": "7. Recaudación: plazos, recargos, aplazamiento y vía ejecutiva",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-055",
+  "pregunta": "¿Cuándo se exigen intereses de demora?",
+  "respuesta": "Pasados 15 días desde la notificación de la providencia de apremio.",
+  "cita": "art. 31 LGSS",
+  "seccion": "7. Recaudación: plazos, recargos, aplazamiento y vía ejecutiva",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-056",
+  "pregunta": "Prescripción de las deudas de cuotas",
+  "respuesta": "4 años.",
+  "cita": "art. 24 LGSS",
+  "seccion": "7. Recaudación: plazos, recargos, aplazamiento y vía ejecutiva",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-057",
+  "pregunta": "¿Qué no puede comprender el aplazamiento?",
+  "respuesta": "La aportación de los trabajadores y las cuotas de contingencias profesionales.",
+  "cita": "art. 23 LGSS",
+  "seccion": "7. Recaudación: plazos, recargos, aplazamiento y vía ejecutiva",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-058",
+  "pregunta": "¿Quién concede el aplazamiento?",
+  "respuesta": "La TGSS.",
+  "cita": "art. 23 LGSS",
+  "seccion": "7. Recaudación: plazos, recargos, aplazamiento y vía ejecutiva",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-059",
+  "pregunta": "Valor de la providencia de apremio",
+  "respuesta": "Título ejecutivo suficiente, con la fuerza de una sentencia.",
+  "cita": "art. 38.2 LGSS",
+  "seccion": "7. Recaudación: plazos, recargos, aplazamiento y vía ejecutiva",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-060",
+  "pregunta": "Recurso contra la providencia de apremio",
+  "respuesta": "Alzada, por motivos tasados (pago, prescripción, error...).",
+  "cita": "art. 38.3 LGSS",
+  "seccion": "7. Recaudación: plazos, recargos, aplazamiento y vía ejecutiva",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-061",
+  "pregunta": "Prestaciones que no tiene el Régimen General",
+  "respuesta": "Cese de actividad y prestaciones no contributivas.",
+  "cita": "art. 155.1 LGSS",
+  "seccion": "8. La acción protectora: contingencias y prestaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-062",
+  "pregunta": "Definición de accidente de trabajo",
+  "respuesta": "Lesión corporal sufrida con ocasión o por consecuencia del trabajo por cuenta ajena.",
+  "cita": "art. 156.1 LGSS",
+  "seccion": "8. La acción protectora: contingencias y prestaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-063",
+  "pregunta": "¿Es accidente de trabajo el in itinere?",
+  "respuesta": "Sí.",
+  "cita": "art. 156.2.a LGSS",
+  "seccion": "8. La acción protectora: contingencias y prestaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-064",
+  "pregunta": "Presunción de accidente de trabajo",
+  "respuesta": "Lesiones durante el tiempo y en el lugar de trabajo.",
+  "cita": "art. 156.3 LGSS",
+  "seccion": "8. La acción protectora: contingencias y prestaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-065",
+  "pregunta": "Imprudencia temeraria vs profesional",
+  "respuesta": "Temeraria: no es accidente de trabajo. Profesional: sí.",
+  "cita": "art. 156.4 y 5 LGSS",
+  "seccion": "8. La acción protectora: contingencias y prestaciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-066",
+  "pregunta": "¿Es fuerza mayor extraña la insolación o el rayo?",
+  "respuesta": "No; es accidente de trabajo.",
+  "cita": "art. 156.4.a LGSS",
+  "seccion": "8. La acción protectora: contingencias y prestaciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-067",
+  "pregunta": "Enfermedad profesional",
+  "respuesta": "Contraída por el trabajo en actividades del cuadro oficial y por sus elementos o sustancias.",
+  "cita": "art. 157 LGSS",
+  "seccion": "8. La acción protectora: contingencias y prestaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-068",
+  "pregunta": "¿Se pueden retener o embargar las prestaciones?",
+  "respuesta": "No, salvo obligaciones alimenticias y deudas con la Seguridad Social.",
+  "cita": "art. 44.1 LGSS",
+  "seccion": "8. La acción protectora: contingencias y prestaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-069",
+  "pregunta": "Pagas de las pensiones",
+  "respuesta": "14: 12 mensuales y extras en junio y noviembre.",
+  "cita": "art. 46 LGSS",
+  "seccion": "8. La acción protectora: contingencias y prestaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-070",
+  "pregunta": "Prescripción del reconocimiento de prestaciones",
+  "respuesta": "5 años.",
+  "cita": "art. 53 LGSS",
+  "seccion": "8. La acción protectora: contingencias y prestaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-071",
+  "pregunta": "Caducidad de las prestaciones a tanto alzado",
+  "respuesta": "1 año desde la notificación.",
+  "cita": "art. 54.1 LGSS",
+  "seccion": "8. La acción protectora: contingencias y prestaciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-072",
+  "pregunta": "Plazo para reintegrar prestaciones indebidas",
+  "respuesta": "4 años desde su cobro.",
+  "cita": "art. 55.3 LGSS",
+  "seccion": "8. La acción protectora: contingencias y prestaciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-073",
+  "pregunta": "¿Exigen carencia las prestaciones por accidente no laboral?",
+  "respuesta": "No: ningún accidente ni la enfermedad profesional la exigen.",
+  "cita": "art. 165.4 LGSS",
+  "seccion": "9. Requisitos generales y responsabilidad en orden a las prestaciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-074",
+  "pregunta": "¿Quién responde de las prestaciones si el empresario no cotizó?",
+  "respuesta": "El empresario, aunque la entidad anticipa y se subroga.",
+  "cita": "art. 167 LGSS",
+  "seccion": "9. Requisitos generales y responsabilidad en orden a las prestaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-075",
+  "pregunta": "Recargo de prestaciones por falta de medidas de seguridad",
+  "respuesta": "30 a 50 %, a cargo exclusivo del empresario.",
+  "cita": "art. 164 LGSS",
+  "seccion": "9. Requisitos generales y responsabilidad en orden a las prestaciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-076",
+  "pregunta": "Duración máxima de la incapacidad temporal",
+  "respuesta": "365 días prorrogables 180 más.",
+  "cita": "art. 169.1.a LGSS",
+  "seccion": "10. Incapacidad temporal",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-077",
+  "pregunta": "Plazo para considerar recaída",
+  "respuesta": "180 días naturales desde el alta.",
+  "cita": "art. 169.2 LGSS",
+  "seccion": "10. Incapacidad temporal",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-078",
+  "pregunta": "Carencia de IT por enfermedad común",
+  "respuesta": "180 días en los 5 años anteriores.",
+  "cita": "art. 172 LGSS",
+  "seccion": "10. Incapacidad temporal",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-079",
+  "pregunta": "IT por enfermedad común: desde cuándo y quién paga",
+  "respuesta": "Desde el día 4; del 4 al 15 el empresario; desde el 16, INSS o mutua.",
+  "cita": "art. 173.1 LGSS",
+  "seccion": "10. Incapacidad temporal",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-080",
+  "pregunta": "IT por accidente de trabajo: desde cuándo",
+  "respuesta": "Desde el día siguiente a la baja (el día de la baja, salario a cargo de la empresa).",
+  "cita": "art. 173.1 LGSS",
+  "seccion": "10. Incapacidad temporal",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-081",
+  "pregunta": "Plazo de extinción de la IT",
+  "respuesta": "545 días naturales.",
+  "cita": "art. 174.1 LGSS",
+  "seccion": "10. Incapacidad temporal",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-082",
+  "pregunta": "Nuevas situaciones especiales de IT desde 1-12-2026",
+  "respuesta": "Trastorno menopáusico limitante y lesiones por violencia de género.",
+  "cita": "art. 169.1 LGSS (RDL 31/2026)",
+  "seccion": "10. Incapacidad temporal",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-083",
+  "pregunta": "Plazo de disconformidad con el alta del INSS tras 365 días",
+  "respuesta": "4 días naturales.",
+  "cita": "art. 170.2 LGSS",
+  "seccion": "10. Incapacidad temporal",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-084",
+  "pregunta": "Duración del permiso por nacimiento (desde 26-11-2026)",
+  "respuesta": "20 semanas por progenitor (34 monoparental), 6 obligatorias (RDL 42/2026, convalidado el 22-12-2026).",
+  "cita": "art. 49.a TREBEP",
+  "seccion": "11. Nacimiento y cuidado de menor y corresponsabilidad en el cuidado del lactante",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-085",
+  "pregunta": "Carencia para nacimiento: menor de 21 años",
+  "respuesta": "Ninguna.",
+  "cita": "art. 178.1.a LGSS",
+  "seccion": "11. Nacimiento y cuidado de menor y corresponsabilidad en el cuidado del lactante",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-086",
+  "pregunta": "Carencia para nacimiento: 21 a 25 años",
+  "respuesta": "90 días en 7 años o 180 en la vida laboral.",
+  "cita": "art. 178.1.b LGSS",
+  "seccion": "11. Nacimiento y cuidado de menor y corresponsabilidad en el cuidado del lactante",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-087",
+  "pregunta": "Carencia para nacimiento: 26 o más años",
+  "respuesta": "180 días en 7 años o 360 en la vida laboral.",
+  "cita": "art. 178.1.c LGSS",
+  "seccion": "11. Nacimiento y cuidado de menor y corresponsabilidad en el cuidado del lactante",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-088",
+  "pregunta": "Cuantía del subsidio por nacimiento",
+  "respuesta": "100 % de la base reguladora.",
+  "cita": "art. 179.1 LGSS",
+  "seccion": "11. Nacimiento y cuidado de menor y corresponsabilidad en el cuidado del lactante",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-089",
+  "pregunta": "Duración del subsidio no contributivo por nacimiento",
+  "respuesta": "6 semanas (más 14 días en casos especiales).",
+  "cita": "art. 182 LGSS",
+  "seccion": "11. Nacimiento y cuidado de menor y corresponsabilidad en el cuidado del lactante",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-090",
+  "pregunta": "Corresponsabilidad en el cuidado del lactante: edad",
+  "respuesta": "Hasta que el menor cumpla 12 meses.",
+  "cita": "art. 183 LGSS",
+  "seccion": "11. Nacimiento y cuidado de menor y corresponsabilidad en el cuidado del lactante",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-091",
+  "pregunta": "Naturaleza del riesgo durante el embarazo",
+  "respuesta": "Contingencia profesional.",
+  "cita": "art. 186 LGSS",
+  "seccion": "12. Riesgo durante el embarazo y la lactancia natural; cuidado de menores con cáncer u otra enfermedad grave",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-092",
+  "pregunta": "Cuantía del riesgo durante el embarazo",
+  "respuesta": "100 % de la base reguladora de IT por contingencias profesionales.",
+  "cita": "art. 187.3 LGSS",
+  "seccion": "12. Riesgo durante el embarazo y la lactancia natural; cuidado de menores con cáncer u otra enfermedad grave",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-093",
+  "pregunta": "¿Quién paga el riesgo durante el embarazo?",
+  "respuesta": "Entidad gestora o mutua que cubra los riesgos profesionales.",
+  "cita": "art. 187.4 LGSS",
+  "seccion": "12. Riesgo durante el embarazo y la lactancia natural; cuidado de menores con cáncer u otra enfermedad grave",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-094",
+  "pregunta": "Riesgo durante la lactancia: hasta cuándo",
+  "respuesta": "Hasta que el hijo cumpla 9 meses.",
+  "cita": "art. 189 LGSS",
+  "seccion": "12. Riesgo durante el embarazo y la lactancia natural; cuidado de menores con cáncer u otra enfermedad grave",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-095",
+  "pregunta": "Cuidado de menores con cáncer: reducción mínima",
+  "respuesta": "Al menos el 50 % de la jornada.",
+  "cita": "art. 190.1 LGSS",
+  "seccion": "12. Riesgo durante el embarazo y la lactancia natural; cuidado de menores con cáncer u otra enfermedad grave",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-096",
+  "pregunta": "Cuidado de menores con cáncer: edad",
+  "respuesta": "Menor de 18; hasta 23 si diagnóstico antes de los 18; 26 con discapacidad del 65 %.",
+  "cita": "art. 190 LGSS",
+  "seccion": "12. Riesgo durante el embarazo y la lactancia natural; cuidado de menores con cáncer u otra enfermedad grave",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-097",
+  "pregunta": "Definición de incapacidad permanente",
+  "respuesta": "Reducciones anatómicas o funcionales graves, objetivas y previsiblemente definitivas tras el tratamiento.",
+  "cita": "art. 193.1 LGSS",
+  "seccion": "13. Incapacidad permanente contributiva y lesiones permanentes no incapacitantes",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-098",
+  "pregunta": "Grados de incapacidad permanente",
+  "respuesta": "Parcial, total, absoluta y gran incapacidad.",
+  "cita": "art. 194 LGSS",
+  "seccion": "13. Incapacidad permanente contributiva y lesiones permanentes no incapacitantes",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-099",
+  "pregunta": "Prestación de la incapacidad permanente parcial",
+  "respuesta": "Cantidad a tanto alzado.",
+  "cita": "art. 196.1 LGSS",
+  "seccion": "13. Incapacidad permanente contributiva y lesiones permanentes no incapacitantes",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-100",
+  "pregunta": "Carencia de la IP parcial por enfermedad común",
+  "respuesta": "1.800 días en los 10 años anteriores.",
+  "cita": "art. 195.2 LGSS",
+  "seccion": "13. Incapacidad permanente contributiva y lesiones permanentes no incapacitantes",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-101",
+  "pregunta": "Gran incapacidad",
+  "respuesta": "IP que necesita ayuda de otra persona para actos esenciales; pensión más complemento.",
+  "cita": "art. 194 y 196.4 LGSS",
+  "seccion": "13. Incapacidad permanente contributiva y lesiones permanentes no incapacitantes",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-102",
+  "pregunta": "Lesiones permanentes no incapacitantes",
+  "respuesta": "Por AT o EP, según baremo, indemnización a tanto alzado una vez.",
+  "cita": "arts. 201-203 LGSS",
+  "seccion": "13. Incapacidad permanente contributiva y lesiones permanentes no incapacitantes",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-103",
+  "pregunta": "Edad de jubilación en 2026",
+  "respuesta": "66 años y 10 meses, o 65 con 38 años y 3 meses cotizados.",
+  "cita": "DT 7.ª LGSS",
+  "seccion": "14. Jubilación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-104",
+  "pregunta": "Periodo mínimo para la jubilación",
+  "respuesta": "15 años, 2 de ellos en los últimos 15.",
+  "cita": "art. 205.1.b LGSS",
+  "seccion": "14. Jubilación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-105",
+  "pregunta": "Porcentaje por los 15 primeros años",
+  "respuesta": "50 %.",
+  "cita": "art. 210.1 LGSS",
+  "seccion": "14. Jubilación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-106",
+  "pregunta": "Jubilación anticipada involuntaria: requisitos",
+  "respuesta": "Hasta 4 años antes, 33 años cotizados, 6 meses como demandante.",
+  "cita": "art. 207 LGSS",
+  "seccion": "14. Jubilación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-107",
+  "pregunta": "Jubilación anticipada voluntaria: requisitos",
+  "respuesta": "Hasta 2 años antes, 35 años cotizados.",
+  "cita": "art. 208 LGSS",
+  "seccion": "14. Jubilación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-108",
+  "pregunta": "Jubilación parcial: reducción de jornada",
+  "respuesta": "Entre el 25 y el 75 %.",
+  "cita": "art. 215 LGSS",
+  "seccion": "14. Jubilación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-109",
+  "pregunta": "Demora de la jubilación",
+  "respuesta": "4 % adicional por año, tanto alzado o combinación.",
+  "cita": "art. 210.2 LGSS",
+  "seccion": "14. Jubilación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-110",
+  "pregunta": "Prestaciones por muerte y supervivencia",
+  "respuesta": "Auxilio por defunción, viudedad, prestación temporal de viudedad, orfandad y en favor de familiares.",
+  "cita": "art. 216 LGSS",
+  "seccion": "15. Muerte y supervivencia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-111",
+  "pregunta": "Carencia de viudedad (causante en alta)",
+  "respuesta": "500 días en los 5 años anteriores.",
+  "cita": "art. 219.1 LGSS",
+  "seccion": "15. Muerte y supervivencia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-112",
+  "pregunta": "Pareja de hecho: convivencia exigida",
+  "respuesta": "5 años de convivencia e inscripción 2 años antes; con hijos comunes basta acreditar 2 años de convivencia.",
+  "cita": "art. 221 LGSS",
+  "seccion": "15. Muerte y supervivencia",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-113",
+  "pregunta": "Orfandad: edad",
+  "respuesta": "Menores de 21 o incapacitados; hasta 25 si no trabajan o ganan menos del SMI.",
+  "cita": "art. 224 LGSS",
+  "seccion": "15. Muerte y supervivencia",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-114",
+  "pregunta": "¿Es compatible la viudedad con un salario?",
+  "respuesta": "Sí, con cualquier renta del trabajo.",
+  "cita": "art. 223 LGSS",
+  "seccion": "15. Muerte y supervivencia",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-115",
+  "pregunta": "Días cotizados por parto",
+  "respuesta": "112 días por parto (14 más por hijo desde el segundo).",
+  "cita": "art. 235 LGSS",
+  "seccion": "16. Protección a la familia",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-116",
+  "pregunta": "Excedencia por cuidado de hijo: años que computan como cotizados",
+  "respuesta": "Los 3 primeros.",
+  "cita": "art. 237 LGSS",
+  "seccion": "16. Protección a la familia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SS-117",
+  "pregunta": "¿Es la 'prestación por cuidado de hijo' una prestación familiar?",
+  "respuesta": "No.",
+  "cita": "art. 351 LGSS",
+  "seccion": "16. Protección a la familia",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-118",
+  "pregunta": "Asignación por hijo a cargo con discapacidad",
+  "respuesta": "Menor de 18 con 33 % o mayor con 65 %.",
+  "cita": "art. 351.a LGSS",
+  "seccion": "16. Protección a la familia",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-119",
+  "pregunta": "¿Dónde actúan las entidades gestoras?",
+  "respuesta": "En régimen descentralizado, en los distintos ámbitos territoriales.",
+  "cita": "art. 67.2 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-120",
+  "pregunta": "¿Pueden las entidades locales gestionar centros asistenciales de la Seguridad Social?",
+  "respuesta": "Sí.",
+  "cita": "art. 67.3 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-121",
+  "pregunta": "¿Cómo participan los interesados en la gestión?",
+  "respuesta": "A través de órganos con representantes de sindicatos, empresarios y Administración.",
+  "cita": "art. 69 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-122",
+  "pregunta": "¿A qué sector pertenecen las mutuas?",
+  "respuesta": "Al sector público estatal de carácter administrativo, aunque son privadas.",
+  "cita": "art. 80.4 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SS-123",
+  "pregunta": "Ámbito territorial de las mutuas",
+  "respuesta": "Todo el territorio del Estado.",
+  "cita": "art. 80.1 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "basico"
+ },
+ {
+  "id": "SS-124",
+  "pregunta": "Colaboración obligatoria de las empresas",
+  "respuesta": "Pagar por delegación la incapacidad temporal a sus trabajadores.",
+  "cita": "art. 102 LGSS",
+  "seccion": "4. La gestión de la Seguridad Social: entidades gestoras y colaboración",
+  "nivel": "basico"
+ }
+]

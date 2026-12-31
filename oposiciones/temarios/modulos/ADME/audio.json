@@ -1,0 +1,551 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Derechos, asistencia y puntos de acceso electrónicos",
+   "temas": {
+    "jcyl-aux": [
+     20,
+     22
+    ],
+    "ayto-aux": [
+     27
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy toca administración electrónica. Empezamos por los derechos y por la ayuda que damos a quien no se maneja con el ordenador."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Esto lo tengo claro: desde 2016 todo el mundo tiene que hacer los trámites por internet."
+    },
+    {
+     "p": "A",
+     "t": "Primer error, y muy común. Las personas físicas pueden elegir en todo momento si se relacionan por medios electrónicos o en papel. Y pueden cambiar de opinión. Lo dice el artículo 14.1 de la Ley 39 de 2015."
+    },
+    {
+     "p": "B",
+     "t": "Entonces, ¿quién está obligado?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 14.2 da la lista. Las personas jurídicas, como una empresa o una asociación. Las entidades sin personalidad jurídica, como una comunidad de propietarios. Los profesionales de colegiación obligatoria cuando actúan como tales, incluidos notarios y registradores. Quien represente a un obligado. Y los empleados públicos en los trámites que hagan por su condición de empleado."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que yo, cuando apruebe, tendré que pedirlo todo por internet."
+    },
+    {
+     "p": "A",
+     "t": "Lo que pidas como empleado público, sí: un permiso, un concurso de traslados. Pero si pides una beca para tu hija, eres una persona física más y eliges. En Salamanca preguntaron quién estaba obligado y la respuesta era todas las anteriores: notarios, empleados públicos y personas jurídicas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si una empresa presenta un papel en el registro?"
+    },
+    {
+     "p": "A",
+     "t": "No se rechaza sin más. Se le requiere para que lo subsane por vía electrónica. Y ojo: la fecha que cuenta es la de la subsanación, no la del papel. El Real Decreto 203 de 2021 le da diez días para subsanar."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Ahora la asistencia. Si viene una señora mayor que no tiene certificado, ¿qué hago?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 12 de la Ley 39 obliga a asistir a los no obligados que lo pidan. Sobre todo en tres cosas: identificación y firma, presentación en el registro electrónico y obtención de copias auténticas."
+    },
+    {
+     "p": "B",
+     "t": "Y si no tiene ningún medio, firmo yo por ella con mi certificado."
+    },
+    {
+     "p": "A",
+     "t": "Puede hacerlo un funcionario habilitado, sí. Pero con dos requisitos: que ella se identifique ante ti y que dé su consentimiento expreso. Expreso, Marcos, no vale que asienta con la cabeza. Tiene que quedar constancia por si luego hay un conflicto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cualquier funcionario está habilitado?"
+    },
+    {
+     "p": "A",
+     "t": "Cada Administración tiene un registro de funcionarios habilitados. En él tienen que estar, como mínimo, los que trabajan en las oficinas de asistencia en materia de registros. En la Junta, todo el personal funcionario de esas oficinas está habilitado, según el Decreto 13 de 2021."
+    },
+    {
+     "p": "B",
+     "t": "¿Y le doy algún papel a la señora?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. Un recibo y copia del documento de consentimiento firmado. Y los papeles que traiga se digitalizan como copias auténticas. Además, la funcionaria no responde del contenido de lo que se presenta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y una empresa puede venir a que le firme yo?"
+    },
+    {
+     "p": "A",
+     "t": "No. La asistencia es para los no obligados. La empresa está obligada a relacionarse electrónicamente."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué canales se presta la asistencia?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 4 del Real Decreto 203 enumera: presencial, portales y sedes electrónicas, redes sociales, teléfono, correo electrónico y cualquier otro. En Castilla y León, la Ley 2 de 2010, artículo 44, cita dos: las oficinas de asistencia en materia de registro y el servicio telefónico de información, que es el 012."
+    },
+    {
+     "p": "B",
+     "t": "El 012 solo da información general, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "No solo. El Decreto 12 de 2024 le encarga asistencia en administración electrónica: resolver incidencias, guiar en el uso de la sede, ayudar con el certificado y el DNI electrónico, configurar el navegador. Y además gestiona la propia sede electrónica de la Junta."
+    },
+    {
+     "p": "B",
+     "t": "Hablando de sede. Portal y sede son lo mismo, ¿verdad?"
+    },
+    {
+     "p": "A",
+     "t": "No, y es pregunta fija. El portal de internet es el punto de acceso que permite acceder a la información publicada. Artículo 39 de la Ley 40. La sede electrónica es una dirección electrónica donde se hacen los trámites que exigen identificación. Artículo 38."
+    },
+    {
+     "p": "B",
+     "t": "Entonces jcyl.es es un portal y tramitacastillayleon es la sede."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Esa pregunta del portal ha salido en la Junta y en el Ayuntamiento de Salamanca, casi con las mismas palabras."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué tiene que tener la sede?"
+    },
+    {
+     "p": "A",
+     "t": "Su titular responde de la integridad, veracidad y actualización. Se identifica con un certificado cualificado de sitio web. Y debe ofrecer, entre otras cosas, los trámites con sus plazos máximos, un enlace para sugerencias y quejas, la comprobación de documentos con código seguro de verificación y el directorio de oficinas de asistencia. También publica la fecha y hora oficial y el calendario de días inhábiles."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la Carpeta Ciudadana?"
+    },
+    {
+     "p": "A",
+     "t": "Es el área personal del interesado frente al sector público estatal. Ahí ves tus expedientes y notificaciones. El Punto de Acceso General, en cambio, es la puerta única a todas las sedes de una Administración."
+    },
+    {
+     "p": "B",
+     "t": "Una más. ¿Los principios del Real Decreto 203? Yo me sé transparencia y eficacia."
+    },
+    {
+     "p": "A",
+     "t": "Esos son de la Ley 40, artículo 3. El artículo 2 del Real Decreto 203 recoge neutralidad tecnológica, accesibilidad, facilidad de uso, interoperabilidad, proporcionalidad y personalización y proactividad. En la Junta pusieron 'operabilidad' como trampa. No existe."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en la sede de la Junta hay algún principio propio?"
+    },
+    {
+     "p": "A",
+     "t": "El Decreto 7 de 2013 pide que la información y los servicios de la sede respeten la accesibilidad, la igualdad y la usabilidad. Lo tenemos de un resumen oficial, no del boletín, así que repásalo con el texto si puedes. Y el registro electrónico autonómico funciona todos los días del año, las veinticuatro horas. Artículo 48 de la Ley 2 de 2010."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo sabe el ciudadano qué pasa con su expediente?"
+    },
+    {
+     "p": "A",
+     "t": "Tiene derecho a conocer el estado de la tramitación en cualquier momento. Si se relaciona electrónicamente, lo consulta en el Punto de Acceso General o en la sede. Y la Ley 2 de 2010 añade que la Junta hace cada año un informe sobre la administración electrónica, que va a las Cortes y analiza las quejas y sugerencias de los usuarios."
+    },
+    {
+     "p": "B",
+     "t": "Me queda una duda. Si la señora no quiere notificaciones electrónicas, ¿qué hago?"
+    },
+    {
+     "p": "A",
+     "t": "Si no está obligada, puede pedir papel. Y si comparece espontáneamente en una oficina de la Junta, se le entrega copia auténtica en papel de su notificación electrónica. Lo dice el artículo 25 del Decreto 13 de 2021."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse."
+    },
+    {
+     "p": "B",
+     "t": "Venga."
+    },
+    {
+     "p": "A",
+     "t": "Una: las personas físicas eligen; los del artículo 14.2 están obligados, y si presentan en papel cuenta la fecha de subsanación. Dos: la asistencia es para no obligados, con funcionario habilitado, identificación y consentimiento expreso. Tres: el portal es información publicada, la sede es trámites con identificación, y en Castilla y León la sede es tramitacastillayleon, gestionada por el 012."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Identificación, firma y procedimiento electrónico",
+   "temas": {
+    "ayto-aux": [
+     8,
+     27
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy vamos con identificación, firma y procedimiento electrónico. Es el tema 8 del Ayuntamiento y parte del 27."
+    },
+    {
+     "p": "B",
+     "t": "Perfecto. Yo pensaba que para todo hay que firmar con certificado."
+    },
+    {
+     "p": "A",
+     "t": "Pues no. La regla del artículo 11 de la Ley 39 es que para cualquier actuación basta con identificarse. Identificarse es demostrar quién eres. Firmar es manifestar tu voluntad sobre un documento concreto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuándo hay que firmar?"
+    },
+    {
+     "p": "A",
+     "t": "En cinco casos. Formular solicitudes. Presentar declaraciones responsables o comunicaciones. Interponer recursos. Desistir de acciones. Y renunciar a derechos."
+    },
+    {
+     "p": "B",
+     "t": "Entonces, para consultar cómo va mi expediente…"
+    },
+    {
+     "p": "A",
+     "t": "Basta identificarte. Y si firmas, tu identidad se da por acreditada con la propia firma."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué sistemas de identificación valen?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 9.2 da tres grupos. Los certificados electrónicos cualificados de firma, de prestadores incluidos en la lista de confianza, como el de la Fábrica Nacional o el DNI electrónico. Los certificados cualificados de sello electrónico, pensados para entidades. Y cualquier otro sistema que la Administración considere válido, con registro previo como usuario."
+    },
+    {
+     "p": "B",
+     "t": "Ese tercer grupo vale desde el primer día."
+    },
+    {
+     "p": "A",
+     "t": "No. Hay que comunicarlo a la Secretaría General de Administración Digital y es eficaz cuando pasan dos meses. Además, la Administración siempre tiene que admitir los certificados de los dos primeros grupos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la Administración cómo firma?"
+    },
+    {
+     "p": "A",
+     "t": "Se identifica con sello electrónico. Las actuaciones con intervención humana las firma el titular del órgano o el empleado público. Y las actuaciones automatizadas se firman con sello electrónico o con código seguro de verificación."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es una actuación automatizada?"
+    },
+    {
+     "p": "A",
+     "t": "La que se hace íntegramente por medios electrónicos sin que intervenga de forma directa un empleado público. Por ejemplo, un certificado de estar al corriente que te descargas al momento. Antes hay que fijar qué órgano responde de la programación, la supervisión y a efectos de impugnación. Artículo 41 de la Ley 40."
+    },
+    {
+     "p": "B",
+     "t": "Y el código seguro de verificación sirve para que el ciudadano se identifique."
+    },
+    {
+     "p": "A",
+     "t": "Error. El CSV sirve para firmar actuaciones automatizadas y para comprobar en la sede que una copia en papel es auténtica. No identifica al ciudadano."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con el procedimiento. ¿Hay un procedimiento electrónico distinto del normal?"
+    },
+    {
+     "p": "A",
+     "t": "No. El procedimiento común ya es electrónico. Lo que cambia es la forma de cada fase. En la iniciación, la solicitud entra en el registro electrónico, que funciona las veinticuatro horas, y se da un recibo automático."
+    },
+    {
+     "p": "B",
+     "t": "¿Y luego?"
+    },
+    {
+     "p": "A",
+     "t": "Ordenación: el expediente se forma en formato electrónico, con índice numerado, y se impulsa de oficio. Instrucción: los actos se hacen de oficio y por medios electrónicos, y los informes se emiten en diez días. Finalización: resolución firmada electrónicamente, que puede ser automatizada."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las garantías?"
+    },
+    {
+     "p": "A",
+     "t": "El interesado conoce el estado de la tramitación, accede a los documentos y obtiene copias, identifica al personal responsable y no tiene que presentar originales. Además se le comunica la fecha de inicio del cómputo, el plazo máximo para resolver y el sentido del silencio. Y la abstención y la recusación funcionan igual que en papel."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si se cae la sede el último día del plazo?"
+    },
+    {
+     "p": "A",
+     "t": "La Administración puede ampliar los plazos no vencidos y debe publicar en la sede la incidencia y la ampliación. Artículo 32.4 de la Ley 39."
+    },
+    {
+     "p": "B",
+     "t": "Ahora las notificaciones. Me llega un correo que dice que tengo una notificación. Ese correo es la notificación."
+    },
+    {
+     "p": "A",
+     "t": "No, es solo un aviso. Si el aviso no llega, la notificación sigue siendo válida. La notificación se practica en la sede electrónica o en la Dirección Electrónica Habilitada única, la DEHú, o en las dos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si se usan las dos?"
+    },
+    {
+     "p": "A",
+     "t": "Cuenta la que se produzca primero."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuándo se entiende hecha?"
+    },
+    {
+     "p": "A",
+     "t": "Cuando accedes al contenido. Y si pasan diez días naturales desde que está a tu disposición sin que entres, se entiende rechazada y el procedimiento sigue."
+    },
+    {
+     "p": "B",
+     "t": "Diez días hábiles, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Naturales. Es una de las trampas más repetidas. Y otra: nunca se notifica electrónicamente si el acto va con medios de pago, como un cheque, o con elementos que no se pueden convertir a formato electrónico."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si soy obligado y no quiero notificaciones electrónicas?"
+    },
+    {
+     "p": "A",
+     "t": "Si estás obligado, siempre se te notifica por vía electrónica. Los no obligados pueden pedir papel o comparecer en una oficina y pedir allí su notificación."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué pasa con los papeles que entrego en la oficina?"
+    },
+    {
+     "p": "A",
+     "t": "Se digitalizan y salen copias electrónicas auténticas. Si no se te pueden devolver en el momento, se guardan seis meses a tu disposición. Artículo 53 del Real Decreto 203."
+    },
+    {
+     "p": "B",
+     "t": "Y una cosa del tema 27: ¿dónde están los ordenadores de la Administración?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 46 bis de la Ley 40 exige que los sistemas del censo electoral, los padrones municipales, los datos fiscales y los usuarios del Sistema Nacional de Salud se ubiquen dentro de la Unión Europea. Es un dato que el tribunal puede preguntar."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la representación? Si mi gestor actúa por mí…"
+    },
+    {
+     "p": "A",
+     "t": "Cada Administración tiene un registro electrónico general de apoderamientos, donde se inscriben los poderes generales apud acta, presenciales o electrónicos. En la Junta, las oficinas de asistencia inscriben los apud acta presenciales."
+    },
+    {
+     "p": "B",
+     "t": "Y en la notificación electrónica, ¿qué pasa si me equivoco y no entro nunca?"
+    },
+    {
+     "p": "A",
+     "t": "Que a los diez días naturales se entiende rechazada, se deja constancia y se tiene por efectuado el trámite. El procedimiento sigue adelante sin ti. Por eso es tan importante dar un correo o un móvil para los avisos."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse."
+    },
+    {
+     "p": "B",
+     "t": "Dime."
+    },
+    {
+     "p": "A",
+     "t": "Una: basta identificarse; se firma solo para solicitar, declarar o comunicar, recurrir, desistir y renunciar. Dos: actuación automatizada, sin intervención directa de empleado, firmada con sello o CSV. Tres: notificación en sede o DEHú, practicada al acceder, rechazada a los diez días naturales, y el aviso no es la notificación."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "SIR, ORVE, relaciones interadministrativas y Esquema Nacional de Interoperabilidad",
+   "temas": {
+    "ayto-aux": [
+     28,
+     29
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Último episodio de administración electrónica: cómo se hablan las Administraciones entre sí. SIR, ORVE y el Esquema Nacional de Interoperabilidad."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Para mí el SIR y ORVE son lo mismo."
+    },
+    {
+     "p": "A",
+     "t": "Pues no, y es la trampa de este tema. El SIR es el Sistema de Interconexión de Registros: conecta los registros de todas las Administraciones. ORVE es una aplicación, la Oficina de Registro Virtual, que usa la oficina para digitalizar el papel, registrarlo y mandarlo por el SIR."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién gestiona el SIR? ¿Cada comunidad el suyo?"
+    },
+    {
+     "p": "A",
+     "t": "No. Lo gestiona la Administración General del Estado, el Ministerio de transformación digital con el de política territorial. Artículo 60 del Real Decreto 203 de 2021."
+    },
+    {
+     "p": "B",
+     "t": "Ponme un ejemplo con ORVE."
+    },
+    {
+     "p": "A",
+     "t": "Un vecino de Ciudad Rodrigo trae al Ayuntamiento un escrito para la Seguridad Social. La auxiliar lo escanea en ORVE, lo firma como copia auténtica, le da el recibo y le devuelve el papel. En minutos llega al registro de la Seguridad Social por el SIR. La Junta pone ORVE gratis a disposición de las entidades locales de Castilla y León."
+    },
+    {
+     "p": "B",
+     "t": "¿Y por qué no se manda el papel por correo, como siempre?"
+    },
+    {
+     "p": "A",
+     "t": "Porque el artículo 3.2 de la Ley 40 obliga a las Administraciones a relacionarse entre sí por medios electrónicos. Y si el documento pesa demasiado para el SIR, se deja en un repositorio de intercambio de ficheros."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los datos? Si el Ayuntamiento necesita saber si estoy al corriente con Hacienda…"
+    },
+    {
+     "p": "A",
+     "t": "Lo consulta por una plataforma de intermediación. Esa transmisión tiene valor de certificado administrativo. Por eso no te pueden pedir papeles que ya tiene la Administración. Y si quien recibe los datos quiere usarlos para otra finalidad compatible, debe comunicarlo antes a quien se los cedió."
+    },
+    {
+     "p": "B",
+     "t": "Del tema 28 me suenan también los principios de las relaciones entre Administraciones. Coordinación y cooperación son sinónimos."
+    },
+    {
+     "p": "A",
+     "t": "No lo son. La cooperación es voluntaria: dos o más Administraciones asumen compromisos para una acción común. La coordinación es una obligación: una Administración, sobre todo la del Estado, garantiza la coherencia de las actuaciones de las demás. En Salamanca preguntaron justo eso, y la respuesta era coordinación."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué otros principios hay?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 140 de la Ley 40 cita lealtad institucional, adecuación a las competencias, colaboración, cooperación, coordinación, eficiencia, responsabilidad, garantía e igualdad de derechos y solidaridad interterritorial. Esta última también cayó en Salamanca."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los convenios? ¿Duran lo que quieran las partes?"
+    },
+    {
+     "p": "A",
+     "t": "No. Máximo cuatro años, salvo que una norma diga otra cosa, y se pueden prorrogar por unanimidad hasta cuatro años más. Se perfeccionan con el consentimiento de las partes. Y un protocolo general de actuación, que solo expresa buenas intenciones, no es un convenio."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con el ENI. ¿Qué es la interoperabilidad, en cristiano?"
+    },
+    {
+     "p": "A",
+     "t": "Que el ordenador del Ayuntamiento entienda lo que le manda el de la Junta. La definición oficial: capacidad de los sistemas y procedimientos de compartir datos e intercambiar información y conocimiento."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el ENI y el ENS? Los dos son de seguridad."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado, el tribunal intercambia las definiciones. Según el artículo 156 de la Ley 40, el ENI es el conjunto de criterios y recomendaciones de seguridad, conservación y normalización de la información, los formatos y las aplicaciones. El ENS es la política de seguridad: principios básicos y requisitos mínimos. El ENI está en el Real Decreto 4 de 2010; el ENS vigente, en el Real Decreto 311 de 2022."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué principios tiene el ENI?"
+    },
+    {
+     "p": "A",
+     "t": "Tres específicos. La interoperabilidad como cualidad integral, desde que se concibe un servicio y en todo su ciclo de vida. El carácter multidimensional. Y el enfoque de soluciones multilaterales: compartir, reutilizar y colaborar."
+    },
+    {
+     "p": "B",
+     "t": "Multidimensional, ¿qué dimensiones?"
+    },
+    {
+     "p": "A",
+     "t": "Organizativa, semántica y técnica. Y se añade la temporal, que tiene que ver con la conservación a lo largo del tiempo. La semántica es que la información se pueda interpretar de forma automática por otras aplicaciones. La técnica es la de interfaces, interconexión e integración de datos."
+    },
+    {
+     "p": "B",
+     "t": "Me suenan siglas raras: SARA, SIA…"
+    },
+    {
+     "p": "A",
+     "t": "Red SARA es la red de comunicaciones que las Administraciones usan preferentemente para hablar entre sí. El SIA es el Sistema de Información Administrativa, el inventario de procedimientos y servicios. Y el Directorio Común de Unidades Orgánicas y Oficinas da un código único a cada órgano y oficina."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la hora oficial la da Red SARA?"
+    },
+    {
+     "p": "A",
+     "t": "No. Se sincroniza con el Real Instituto y Observatorio de la Armada. Otra trampa clásica."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué estándares usan las Administraciones?"
+    },
+    {
+     "p": "A",
+     "t": "Estándares abiertos y, de forma complementaria, los de uso generalizado por los ciudadanos. Así nadie queda discriminado por su elección tecnológica."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las aplicaciones? ¿Cada uno se hace la suya?"
+    },
+    {
+     "p": "A",
+     "t": "Antes de comprar o desarrollar una, hay que consultar el Centro de Transferencia de Tecnología. Si hay una solución reutilizable, se usa, salvo que se justifique por eficiencia. Para las licencias se procura la Licencia Pública de la Unión Europea."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las Normas Técnicas de Interoperabilidad son recomendaciones?"
+    },
+    {
+     "p": "A",
+     "t": "Son de obligado cumplimiento. Hay de documento electrónico, digitalización, expediente electrónico, política de firma, intermediación de datos, copiado auténtico y la del intercambio de asientos entre entidades registrales, que es la del SIR. Y el ENI se actualiza de manera permanente."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse."
+    },
+    {
+     "p": "B",
+     "t": "Adelante."
+    },
+    {
+     "p": "A",
+     "t": "Una: las Administraciones se relacionan por medios electrónicos; el SIR conecta registros y ORVE es la aplicación que digitaliza y envía. Dos: coordinación es obligación de coherencia; cooperación es voluntaria; convenios de hasta cuatro años más cuatro. Tres: ENI, criterios y recomendaciones con dimensiones organizativa, semántica, técnica y temporal; Red SARA para comunicarse y el Observatorio de la Armada para la hora."
+    }
+   ]
+  }
+ ]
+}

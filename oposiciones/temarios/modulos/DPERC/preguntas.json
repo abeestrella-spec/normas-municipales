@@ -1,0 +1,4404 @@
+[
+ {
+  "id": "DP01-N001",
+  "enunciado": "Según la Gestalt, la ley general que tiende a organizar lo percibido de la forma más simple y estable es la de:",
+  "opciones": {
+   "a": "destino común",
+   "b": "cierre",
+   "c": "pregnancia",
+   "d": "proximidad"
+  },
+  "correcta": "c",
+  "cita": "Tema 1, apdo. 1.4.2",
+  "explicacion": "La pregnancia es la ley general. El cierre es un caso concreto (completar contornos); proximidad y destino común son leyes de agrupación.",
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "probable": true
+ },
+ {
+  "id": "DP01-N002",
+  "enunciado": "El fenómeno phi, estudiado por Wertheimer en 1912, consiste en:",
+  "opciones": {
+   "a": "la inversión figura-fondo",
+   "b": "la constancia del color con distinta iluminación",
+   "c": "la ilusión de longitud de las flechas",
+   "d": "la percepción de movimiento aparente entre estímulos que se alternan"
+  },
+  "correcta": "d",
+  "cita": "Tema 1, apdo. 1.4.2",
+  "explicacion": "Es el movimiento aparente, base del cine. La inversión figura-fondo es Rubin; la longitud de las flechas, Müller-Lyer.",
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "probable": true
+ },
+ {
+  "id": "DP01-N003",
+  "enunciado": "La idea de que la percepción es una 'inferencia inconsciente' se debe a:",
+  "opciones": {
+   "a": "James J. Gibson",
+   "b": "Hermann von Helmholtz",
+   "c": "David Marr",
+   "d": "Kurt Koffka"
+  },
+  "correcta": "b",
+  "cita": "Tema 1, apdo. 1.4.1",
+  "explicacion": "Helmholtz (1856-1867). Gibson defiende lo contrario (percepción directa); Koffka es gestaltista; Marr propone etapas computacionales.",
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "probable": true
+ },
+ {
+  "id": "DP01-N004",
+  "enunciado": "El concepto de 'affordance' pertenece a la teoría:",
+  "opciones": {
+   "a": "psicoanalítica de Kris",
+   "b": "constructivista de Gregory",
+   "c": "ecológica de Gibson",
+   "d": "computacional de Marr"
+  },
+  "correcta": "c",
+  "cita": "Tema 1, apdo. 1.4.4",
+  "explicacion": "Gibson (1979). Marr habla de esbozos; Gregory de hipótesis; Kris de regresión al servicio del yo.",
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "probable": true
+ },
+ {
+  "id": "DP01-N005",
+  "enunciado": "En el modelo de Marr, la representación que recoge la orientación de las superficies desde el punto de vista del observador es:",
+  "opciones": {
+   "a": "el modelo 3D",
+   "b": "el esbozo 2½ D",
+   "c": "el esbozo primario",
+   "d": "el geón"
+  },
+  "correcta": "b",
+  "cita": "Tema 1, apdo. 1.4.5",
+  "explicacion": "El esbozo primario recoge bordes; el modelo 3D es independiente del punto de vista; los geones son de Biederman.",
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "probable": true
+ },
+ {
+  "id": "DP01-N006",
+  "enunciado": "Los experimentos de Yarbus sobre el cuadro de Repin demostraron que:",
+  "opciones": {
+   "a": "la mirada recorre el cuadro de forma continua",
+   "b": "solo se mira el centro geométrico del cuadro",
+   "c": "el recorrido de la mirada cambia según la tarea o pregunta del observador",
+   "d": "todos los observadores miran igual una obra"
+  },
+  "correcta": "c",
+  "cita": "Tema 1, apdo. 1.5.1",
+  "explicacion": "Las fijaciones dependen de la intención. La mirada se mueve a saltos (sacadas), no de forma continua, ni igual en todos.",
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "probable": true
+ },
+ {
+  "id": "DP01-N007",
+  "enunciado": "La copa que puede verse como dos perfiles enfrentados ilustra la relación:",
+  "opciones": {
+   "a": "de semejanza",
+   "b": "de gradiente de textura",
+   "c": "de destino común",
+   "d": "figura-fondo"
+  },
+  "correcta": "d",
+  "cita": "Tema 1, apdo. 1.4.2",
+  "explicacion": "Es la copa de Rubin (1915). Las otras opciones son leyes o claves distintas.",
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "probable": true
+ },
+ {
+  "id": "DP01-N008",
+  "enunciado": "La afirmación 'no existe el ojo inocente', con el modelo de 'esquema y corrección', corresponde a:",
+  "opciones": {
+   "a": "Zeki, Inner Vision (1999)",
+   "b": "Gombrich, Arte e ilusión (1960)",
+   "c": "Ruskin, The Elements of Drawing (1857)",
+   "d": "Arnheim, Arte y percepción visual (1954)"
+  },
+  "correcta": "b",
+  "cita": "Tema 1, apdo. 1.4.7",
+  "explicacion": "Gombrich discute la 'inocencia del ojo' que defendía Ruskin. Arnheim habla de campos de fuerzas; Zeki de neuroestética.",
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "probable": true
+ },
+ {
+  "id": "DP01-N009",
+  "enunciado": "Las neuronas de la corteza visual primaria que responden a bordes de una orientación concreta fueron descubiertas por:",
+  "opciones": {
+   "a": "Treisman y Gelade",
+   "b": "Bruner y Goodman",
+   "c": "Hubel y Wiesel",
+   "d": "Simons y Chabris"
+  },
+  "correcta": "c",
+  "cita": "Tema 1, apdo. 1.3",
+  "explicacion": "Hubel y Wiesel (Nobel 1981). Treisman y Gelade: integración de rasgos; Bruner y Goodman: New Look; Simons y Chabris: ceguera por falta de atención.",
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "probable": true
+ },
+ {
+  "id": "DP01-N010",
+  "enunciado": "En el dibujo, el proceso perceptivo que corresponde al encaje (medir proporciones, comparar ángulos, ver espacios negativos) es:",
+  "opciones": {
+   "a": "la exploración",
+   "b": "la selección",
+   "c": "la síntesis",
+   "d": "el análisis"
+  },
+  "correcta": "d",
+  "cita": "Tema 1, apdo. 1.5.3",
+  "explicacion": "Analizar es descomponer en rasgos. Explorar es recorrer; seleccionar es encuadrar y elegir; sintetizar es esquematizar.",
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "probable": true
+ },
+ {
+  "id": "DP01-N011",
+  "enunciado": "Percibir una puerta entreabierta como rectangular aunque la retina reciba un trapecio es un ejemplo de:",
+  "opciones": {
+   "a": "paralaje de movimiento",
+   "b": "constancia de forma",
+   "c": "ilusión de Ponzo",
+   "d": "pregnancia"
+  },
+  "correcta": "b",
+  "cita": "Tema 1, apdo. 1.6",
+  "explicacion": "Es una constancia. La de Ponzo es una ilusión de tamaño; la pregnancia es una ley de organización; el paralaje es una clave de profundidad.",
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "probable": true
+ },
+ {
+  "id": "DP01-N012",
+  "enunciado": "El triángulo de Kanizsa (1955) es un ejemplo de:",
+  "opciones": {
+   "a": "ilusión de movimiento",
+   "b": "figura imposible",
+   "c": "figura reversible",
+   "d": "contornos subjetivos"
+  },
+  "correcta": "d",
+  "cita": "Tema 1, apdo. 1.6",
+  "explicacion": "Se ve un triángulo sin contorno real. Figura imposible es Penrose; reversible, Necker o Rubin.",
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "probable": true
+ },
+ {
+  "id": "DP02-N001",
+  "enunciado": "Los rasgos del pensamiento divergente según Guilford son:",
+  "opciones": {
+   "a": "dominio, ámbito y persona",
+   "b": "persona, proceso, producto y ambiente",
+   "c": "fluidez, flexibilidad, originalidad y elaboración",
+   "d": "preparación, incubación, iluminación y verificación"
+  },
+  "correcta": "c",
+  "cita": "Tema 2, apdo. 2.4",
+  "explicacion": "Las demás son las fases de Wallas, las cuatro P de Rhodes y el enfoque de Csikszentmihalyi.",
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "DP02-N002",
+  "enunciado": "Las operaciones plásticas recogidas en EPVA 1.º ESO (Decreto 39/2022) son:",
+  "opciones": {
+   "a": "copiar, pegar, deformar y borrar",
+   "b": "investigar, planificar, realizar y difundir",
+   "c": "reproducir, aislar, transformar y asociar",
+   "d": "observar, encajar, sombrear y colorear"
+  },
+  "correcta": "c",
+  "cita": "Tema 2, apdo. 2.5",
+  "explicacion": "Así figuran en el bloque C. La última opción mezcla fases del proceso creativo, no operaciones plásticas.",
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "DP02-N003",
+  "enunciado": "La teoría componencial de la creatividad, que destaca la motivación intrínseca, se debe a:",
+  "opciones": {
+   "a": "Graham Wallas",
+   "b": "Edward de Bono",
+   "c": "Mel Rhodes",
+   "d": "Teresa Amabile"
+  },
+  "correcta": "d",
+  "cita": "Tema 2, apdo. 2.4",
+  "explicacion": "Amabile (1983). Wallas: fases; Rhodes: cuatro P; De Bono: pensamiento lateral.",
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "DP02-N004",
+  "enunciado": "En el enfoque sistémico de Csikszentmihalyi, el 'ámbito' o campo es:",
+  "opciones": {
+   "a": "el conjunto de expertos que deciden qué se incorpora al dominio",
+   "b": "las reglas y obras de una disciplina",
+   "c": "el estado de concentración absorta",
+   "d": "el producto creativo"
+  },
+  "correcta": "a",
+  "cita": "Tema 2, apdo. 2.4",
+  "explicacion": "Las reglas y obras son el dominio; la concentración es el flujo.",
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "DP02-N005",
+  "enunciado": "Según Munari, la capacidad de usar fantasía e invención de forma finalizada para resolver un problema es:",
+  "opciones": {
+   "a": "la creatividad",
+   "b": "la invención",
+   "c": "la imaginación",
+   "d": "la fantasía"
+  },
+  "correcta": "a",
+  "cita": "Tema 2, apdo. 2.3",
+  "explicacion": "Fantasía es pensar lo que no existe; invención, producir algo nuevo sin atender a su uso; imaginación, visualizar.",
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "DP02-N006",
+  "enunciado": "La técnica que usa analogías para 'hacer extraño lo familiar y familiar lo extraño' es:",
+  "opciones": {
+   "a": "los seis sombreros",
+   "b": "la sinéctica",
+   "c": "el SCAMPER",
+   "d": "el mapa mental"
+  },
+  "correcta": "b",
+  "cita": "Tema 2, apdo. 2.7",
+  "explicacion": "Sinéctica, William J. J. Gordon (1961).",
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "DP02-N007",
+  "enunciado": "Un alumno que no se atreve a dibujar por miedo a hacerlo mal sufre un bloqueo:",
+  "opciones": {
+   "a": "ambiental",
+   "b": "emocional",
+   "c": "cultural",
+   "d": "perceptivo"
+  },
+  "correcta": "b",
+  "cita": "Tema 2, apdo. 2.6",
+  "explicacion": "Según Adams, el miedo al error o al ridículo es un bloqueo emocional.",
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "DP02-N008",
+  "enunciado": "La distinción entre tipo visual y tipo háptico en la expresión gráfica se debe a:",
+  "opciones": {
+   "a": "J. P. Guilford",
+   "b": "Herbert Read",
+   "c": "Howard Gardner",
+   "d": "Viktor Lowenfeld"
+  },
+  "correcta": "d",
+  "cita": "Tema 2, apdo. 2.2",
+  "explicacion": "Lowenfeld. Read escribió Educación por el arte; Gardner, las inteligencias múltiples.",
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "DP02-N009",
+  "enunciado": "Las fases preparación, incubación, iluminación y verificación fueron propuestas por:",
+  "opciones": {
+   "a": "Graham Wallas (1926)",
+   "b": "Alex Osborn (1953)",
+   "c": "Bruno Munari (1981)",
+   "d": "E. P. Torrance (1966)"
+  },
+  "correcta": "a",
+  "cita": "Tema 2, apdo. 2.5",
+  "explicacion": "Munari propuso la metodología proyectual; Osborn el brainstorming; Torrance los tests de pensamiento creativo.",
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "DP02-N010",
+  "enunciado": "Para Margaret Boden, la creatividad que cambia las reglas de un estilo (como el cubismo) es:",
+  "opciones": {
+   "a": "combinatoria",
+   "b": "transformacional",
+   "c": "psicológica",
+   "d": "exploratoria"
+  },
+  "correcta": "b",
+  "cita": "Tema 2, apdo. 2.3",
+  "explicacion": "Combinatoria asocia ideas; exploratoria explora un estilo; psicológica es lo nuevo para quien lo produce.",
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "probable": false
+ },
+ {
+  "id": "DP03-N001",
+  "enunciado": "La función del lenguaje centrada en el receptor, propia de la publicidad, es la:",
+  "opciones": {
+   "a": "poética",
+   "b": "referencial",
+   "c": "fática",
+   "d": "conativa o apelativa"
+  },
+  "correcta": "d",
+  "cita": "Tema 3, apdo. 3.2",
+  "explicacion": "La referencial se centra en el referente; la fática en el contacto; la poética en la forma del mensaje.",
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "DP03-N002",
+  "enunciado": "Según Peirce, la huella de un pie en la arena es:",
+  "opciones": {
+   "a": "un símbolo",
+   "b": "un índice",
+   "c": "un pictograma",
+   "d": "un icono"
+  },
+  "correcta": "b",
+  "cita": "Tema 3, apdo. 3.3",
+  "explicacion": "Tiene una conexión física con su causa. El icono se basa en la semejanza y el símbolo en la convención.",
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "DP03-N003",
+  "enunciado": "En la terminología de Barthes, el pie de foto que fija uno de los sentidos posibles de la imagen cumple una función de:",
+  "opciones": {
+   "a": "connotación",
+   "b": "anclaje",
+   "c": "relevo",
+   "d": "denotación"
+  },
+  "correcta": "b",
+  "cita": "Tema 3, apdo. 3.3",
+  "explicacion": "El relevo se da cuando texto e imagen se complementan (cómic). Connotación y denotación son niveles de significado.",
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "DP03-N004",
+  "enunciado": "Para Wucius Wong, la dirección, la posición, el espacio y la gravedad son elementos:",
+  "opciones": {
+   "a": "prácticos",
+   "b": "conceptuales",
+   "c": "visuales",
+   "d": "de relación"
+  },
+  "correcta": "d",
+  "cita": "Tema 3, apdo. 3.5",
+  "explicacion": "Conceptuales: punto, línea, plano, volumen; visuales: forma, medida, color, textura; prácticos: representación, significado, función.",
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "DP03-N005",
+  "enunciado": "En la escala de iconicidad de Villafañe, el grado 1 corresponde a:",
+  "opciones": {
+   "a": "la representación no figurativa",
+   "b": "la imagen natural",
+   "c": "el pictograma",
+   "d": "la fotografía en blanco y negro"
+  },
+  "correcta": "a",
+  "cita": "Tema 3, apdo. 3.4",
+  "explicacion": "La imagen natural es el 11; la fotografía en blanco y negro, el 7; el pictograma, el 4.",
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "DP03-N006",
+  "enunciado": "La técnica visual que Dondis considera fundamental es:",
+  "opciones": {
+   "a": "el contraste",
+   "b": "la simetría",
+   "c": "la economía",
+   "d": "la secuencialidad"
+  },
+  "correcta": "a",
+  "cita": "Tema 3, apdo. 3.6",
+  "explicacion": "Las demás son técnicas de su lista de pares, pero el contraste es la técnica maestra.",
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "DP03-N007",
+  "enunciado": "La distinción entre artes del espacio y artes del tiempo se debe a:",
+  "opciones": {
+   "a": "Wagner, La obra de arte del futuro (1849)",
+   "b": "Horacio, Arte poética",
+   "c": "Jenkins, Convergence Culture (2006)",
+   "d": "Lessing, Laocoonte (1766)"
+  },
+  "correcta": "d",
+  "cita": "Tema 3, apdo. 3.7",
+  "explicacion": "Horacio formuló el ut pictura poesis; Wagner la obra de arte total; Jenkins la narrativa transmedia.",
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "DP03-N008",
+  "enunciado": "Un rasgo del lenguaje visual frente al verbal es que es:",
+  "opciones": {
+   "a": "lineal",
+   "b": "simultáneo",
+   "c": "totalmente arbitrario",
+   "d": "monosémico"
+  },
+  "correcta": "b",
+  "cita": "Tema 3, apdo. 3.4",
+  "explicacion": "Se percibe de golpe; el verbal es lineal. El visual es en gran parte motivado y polisémico.",
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "DP03-N009",
+  "enunciado": "El libro de Kandinsky publicado en 1926 en la colección de la Bauhaus es:",
+  "opciones": {
+   "a": "La sintaxis de la imagen",
+   "b": "De lo espiritual en el arte",
+   "c": "Cuaderno de bocetos pedagógico",
+   "d": "Punto y línea sobre el plano"
+  },
+  "correcta": "d",
+  "cita": "Tema 3, apdo. 3.5",
+  "explicacion": "De lo espiritual es de 1911; el Cuaderno es de Klee (1925); La sintaxis de la imagen, de Dondis (1973).",
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "probable": false
+ },
+ {
+  "id": "DP04-N001",
+  "enunciado": "La frase 'el medio es el mensaje' pertenece a:",
+  "opciones": {
+   "a": "Marshall McLuhan",
+   "b": "Harold Lasswell",
+   "c": "Umberto Eco",
+   "d": "Walter Benjamin"
+  },
+  "correcta": "a",
+  "cita": "Tema 4, apdo. 4.4",
+  "explicacion": "McLuhan (1964). Eco escribió Apocalípticos e integrados; Lasswell la fórmula de los cinco elementos; Benjamin el ensayo sobre el aura.",
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "DP04-N002",
+  "enunciado": "El concepto de 'industria cultural' se asocia a:",
+  "opciones": {
+   "a": "Shannon y Weaver",
+   "b": "McCombs y Shaw",
+   "c": "Adorno y Horkheimer",
+   "d": "Katz y Lazarsfeld"
+  },
+  "correcta": "c",
+  "cita": "Tema 4, apdo. 4.4",
+  "explicacion": "Escuela de Fráncfort. McCombs y Shaw: agenda-setting; Katz y Lazarsfeld: doble flujo; Shannon y Weaver: modelo matemático.",
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "DP04-N003",
+  "enunciado": "Según Benjamin (1936), la reproducción técnica hace perder a la obra:",
+  "opciones": {
+   "a": "su función informativa",
+   "b": "su valor de exhibición",
+   "c": "su aura",
+   "d": "su código cromático"
+  },
+  "correcta": "c",
+  "cita": "Tema 4, apdo. 4.3",
+  "explicacion": "El aura es su unicidad; de hecho aumenta su valor de exhibición.",
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "DP04-N004",
+  "enunciado": "La teoría según la cual los medios no dicen qué pensar, pero sí sobre qué pensar, es:",
+  "opciones": {
+   "a": "la espiral del silencio",
+   "b": "la aguja hipodérmica",
+   "c": "la agenda-setting",
+   "d": "los usos y gratificaciones"
+  },
+  "correcta": "c",
+  "cita": "Tema 4, apdo. 4.4",
+  "explicacion": "McCombs y Shaw (1972). La espiral del silencio es de Noelle-Neumann.",
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "DP04-N005",
+  "enunciado": "Para McLuhan, un medio 'caliente' es el que:",
+  "opciones": {
+   "a": "exige mucha participación",
+   "b": "es de baja definición",
+   "c": "tiene alta definición y exige poca participación",
+   "d": "es interactivo"
+  },
+  "correcta": "c",
+  "cita": "Tema 4, apdo. 4.4",
+  "explicacion": "Radio o cine son calientes; la televisión de la época o el cómic, fríos.",
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "DP04-N006",
+  "enunciado": "El código que analiza en un anuncio el plano, el punto de vista y el equilibrio es el:",
+  "opciones": {
+   "a": "espacial o compositivo",
+   "b": "cromático",
+   "c": "tipográfico",
+   "d": "sonoro"
+  },
+  "correcta": "a",
+  "cita": "Tema 4, apdo. 4.5",
+  "explicacion": "Encuadre, angulación y equilibrio son códigos espaciales y compositivos.",
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "DP04-N007",
+  "enunciado": "La publicidad que presenta a las mujeres de forma vejatoria es ilícita según:",
+  "opciones": {
+   "a": "el Decreto 39/2022",
+   "b": "el art. 1 de la Ley 13/2022",
+   "c": "la Declaración de Grünwald",
+   "d": "el art. 3.a) de la Ley 34/1988, General de Publicidad"
+  },
+  "correcta": "d",
+  "cita": "Tema 4, apdo. 4.5",
+  "explicacion": "Lo dice el art. 3.a) de la Ley General de Publicidad. El Decreto 39/2022 es el currículo de ESO; Grünwald es una declaración de la UNESCO.",
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "DP04-N008",
+  "enunciado": "En la fórmula de Lasswell, la pregunta 'por qué canal' se refiere al:",
+  "opciones": {
+   "a": "medio",
+   "b": "emisor",
+   "c": "contenido",
+   "d": "efecto"
+  },
+  "correcta": "a",
+  "cita": "Tema 4, apdo. 4.4",
+  "explicacion": "Quién = emisor; qué = contenido; por qué canal = medio; a quién = audiencia; con qué efecto = efecto.",
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "DP04-N009",
+  "enunciado": "La obra de Richard Hamilton de 1956 considerada precursora del Pop Art es:",
+  "opciones": {
+   "a": "¿Qué es lo que hace que los hogares de hoy sean tan diferentes, tan atractivos?",
+   "b": "Whaam!",
+   "c": "Tu cuerpo es un campo de batalla",
+   "d": "Díptico de Marilyn"
+  },
+  "correcta": "a",
+  "cita": "Tema 4, apdo. 4.8",
+  "explicacion": "Díptico de Marilyn es de Warhol; Whaam!, de Lichtenstein; la última, de Barbara Kruger.",
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "probable": false
+ },
+ {
+  "id": "DP05-N001",
+  "enunciado": "Según Villafañe, toda imagen implica:",
+  "opciones": {
+   "a": "selección de la realidad, elementos plásticos y sintaxis",
+   "b": "figura, fondo y contorno",
+   "c": "emisor, canal y receptor",
+   "d": "denotación, connotación y anclaje"
+  },
+  "correcta": "a",
+  "cita": "Tema 5, apdo. 5.3",
+  "explicacion": "Las demás opciones son elementos de la comunicación, de la Gestalt o de Barthes.",
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "DP05-N002",
+  "enunciado": "El experimento 'takete/maluma' fue realizado inicialmente por:",
+  "opciones": {
+   "a": "Fechner (1876)",
+   "b": "Berlyne (1971)",
+   "c": "Wolfgang Köhler (1929)",
+   "d": "Ramachandran y Hubbard (2001)"
+  },
+  "correcta": "c",
+  "cita": "Tema 5, apdo. 5.2",
+  "explicacion": "Ramachandran y Hubbard lo repitieron con bouba/kiki.",
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "DP05-N003",
+  "enunciado": "Es un factor subjetivo de la apreciación formal:",
+  "opciones": {
+   "a": "la ley de proximidad",
+   "b": "el contraste con el fondo",
+   "c": "las expectativas del observador",
+   "d": "el tamaño de la forma"
+  },
+  "correcta": "c",
+  "cita": "Tema 5, apdo. 5.6",
+  "explicacion": "Las otras tres dependen del estímulo o de leyes perceptivas comunes.",
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "DP05-N004",
+  "enunciado": "La medida estética M = O/C fue propuesta por:",
+  "opciones": {
+   "a": "Gustav Fechner",
+   "b": "Rudolf Arnheim",
+   "c": "George D. Birkhoff",
+   "d": "Daniel Berlyne"
+  },
+  "correcta": "c",
+  "cita": "Tema 5, apdo. 5.5",
+  "explicacion": "Birkhoff (1933). Berlyne propuso la curva en U invertida; Fechner fundó la estética experimental.",
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "DP05-N005",
+  "enunciado": "El nivel de Panofsky que interpreta el significado intrínseco de la obra en su contexto cultural es el:",
+  "opciones": {
+   "a": "iconológico",
+   "b": "preiconográfico",
+   "c": "semiótico",
+   "d": "iconográfico"
+  },
+  "correcta": "a",
+  "cita": "Tema 5, apdo. 5.7",
+  "explicacion": "El preiconográfico identifica formas; el iconográfico, temas convencionales.",
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "DP05-N006",
+  "enunciado": "El efecto Kuleshov muestra que:",
+  "opciones": {
+   "a": "las caras se procesan en un área específica",
+   "b": "la forma angulosa se asocia a sonidos agudos",
+   "c": "la complejidad media agrada más",
+   "d": "el significado de un plano depende del contexto del montaje"
+  },
+  "correcta": "d",
+  "cita": "Tema 5, apdo. 5.6",
+  "explicacion": "Las otras opciones remiten a takete/maluma, al área fusiforme y a Berlyne.",
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "DP05-N007",
+  "enunciado": "Los tres modos de relación con la imagen según Aumont son:",
+  "opciones": {
+   "a": "simbólico, epistémico y estético",
+   "b": "icónico, indicial y simbólico",
+   "c": "representativo, expresivo y apelativo",
+   "d": "objetivo, subjetivo y mixto"
+  },
+  "correcta": "a",
+  "cita": "Tema 5, apdo. 5.3",
+  "explicacion": "La segunda es la clasificación de signos de Peirce.",
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "DP05-N008",
+  "enunciado": "La hipótesis del 'mundo carpinteado' explica diferencias culturales en la ilusión de:",
+  "opciones": {
+   "a": "Necker",
+   "b": "Müller-Lyer",
+   "c": "Rubin",
+   "d": "Kanizsa"
+  },
+  "correcta": "b",
+  "cita": "Tema 5, apdo. 5.6",
+  "explicacion": "Segall, Campbell y Herskovits (1966) estudiaron la sensibilidad a la ilusión de Müller-Lyer.",
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "probable": false
+ },
+ {
+  "id": "DP06-N001",
+  "enunciado": "Según Arnheim, un elemento pesa visualmente más si está:",
+  "opciones": {
+   "a": "alejado del centro del formato",
+   "b": "sobre el eje vertical central",
+   "c": "rodeado de otros elementos",
+   "d": "en un color frío y apagado"
+  },
+  "correcta": "a",
+  "cita": "Tema 6, apdo. 6.4",
+  "explicacion": "Principio de la palanca; el aislamiento y los colores cálidos y saturados aumentan el peso.",
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "DP06-N002",
+  "enunciado": "La regla de los tercios sitúa los puntos fuertes en:",
+  "opciones": {
+   "a": "1/3 y 2/3 del formato",
+   "b": "el centro y las esquinas",
+   "c": "0,382 y 0,618 del formato",
+   "d": "la diagonal principal"
+  },
+  "correcta": "a",
+  "cita": "Tema 6, apdo. 6.6",
+  "explicacion": "0,382 y 0,618 corresponden a la sección áurea.",
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "DP06-N003",
+  "enunciado": "Wölfflin asoció la forma abierta, que desborda el marco, al:",
+  "opciones": {
+   "a": "Neoclasicismo",
+   "b": "Románico",
+   "c": "Renacimiento",
+   "d": "Barroco"
+  },
+  "correcta": "d",
+  "cita": "Tema 6, apdo. 6.5",
+  "explicacion": "La forma cerrada es renacentista.",
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "DP06-N004",
+  "enunciado": "La composición de La balsa de la Medusa (Géricault) se basa en:",
+  "opciones": {
+   "a": "un esquema circular",
+   "b": "una retícula ortogonal",
+   "c": "una simetría axial",
+   "d": "dos pirámides en diagonal"
+  },
+  "correcta": "d",
+  "cita": "Tema 6, apdo. 6.6",
+  "explicacion": "Las pirámides dinámicas culminan en la figura que agita el paño.",
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "DP06-N005",
+  "enunciado": "La proporción de las hojas de la serie A (ISO 216) es:",
+  "opciones": {
+   "a": "4:3",
+   "b": "1:√2",
+   "c": "16:9",
+   "d": "1:1,618"
+  },
+  "correcta": "b",
+  "cita": "Tema 6, apdo. 6.3",
+  "explicacion": "1:1,618 es la áurea; 4:3 y 16:9 son formatos de pantalla.",
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "DP06-N006",
+  "enunciado": "Según Kandinsky, la parte superior del plano básico se asocia a:",
+  "opciones": {
+   "a": "quietud absoluta",
+   "b": "profundidad",
+   "c": "densidad y peso",
+   "d": "ligereza y soltura"
+  },
+  "correcta": "d",
+  "cita": "Tema 6, apdo. 6.7",
+  "explicacion": "La inferior se asocia a densidad y peso.",
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "DP06-N007",
+  "enunciado": "La 'línea de la belleza' en forma de S fue defendida por:",
+  "opciones": {
+   "a": "John Thomas Smith",
+   "b": "Jay Hambidge",
+   "c": "Le Corbusier",
+   "d": "William Hogarth"
+  },
+  "correcta": "d",
+  "cita": "Tema 6, apdo. 6.6",
+  "explicacion": "Smith nombró la regla de los tercios; Hambidge, la simetría dinámica; Le Corbusier, el Modulor.",
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "DP06-N008",
+  "enunciado": "Un equilibrio en el que pesos distintos se compensan por posición, color o tamaño es:",
+  "opciones": {
+   "a": "radial",
+   "b": "axial",
+   "c": "simétrico",
+   "d": "asimétrico u oculto"
+  },
+  "correcta": "d",
+  "cita": "Tema 6, apdo. 6.5",
+  "explicacion": "Simétrico y axial son lo mismo; radial organiza en torno a un centro.",
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "DP07-N001",
+  "enunciado": "Una estructura cuyas líneas dividen el espacio e interactúan con los módulos es, según Wong:",
+  "opciones": {
+   "a": "informal",
+   "b": "inactiva",
+   "c": "invisible",
+   "d": "activa"
+  },
+  "correcta": "d",
+  "cita": "Tema 7, apdo. 7.3",
+  "explicacion": "En la inactiva las líneas solo sirven para colocar los módulos.",
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "probable": false
+ },
+ {
+  "id": "DP07-N002",
+  "enunciado": "Los polígonos regulares que teselan el plano por sí solos son:",
+  "opciones": {
+   "a": "triángulo equilátero, cuadrado y hexágono",
+   "b": "cuadrado, hexágono y octógono",
+   "c": "triángulo, pentágono y octógono",
+   "d": "cuadrado, pentágono y hexágono"
+  },
+  "correcta": "a",
+  "cita": "Tema 7, apdo. 7.4",
+  "explicacion": "El pentágono y el octógono regulares no teselan solos.",
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "probable": false
+ },
+ {
+  "id": "DP07-N003",
+  "enunciado": "La interrelación en la que solo es visible la parte común a dos formas es:",
+  "opciones": {
+   "a": "intersección",
+   "b": "sustracción",
+   "c": "penetración",
+   "d": "unión"
+  },
+  "correcta": "a",
+  "cita": "Tema 7, apdo. 7.8",
+  "explicacion": "Sustracción: una forma invisible resta; unión: se fusionan; penetración: ambas transparentes.",
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "probable": false
+ },
+ {
+  "id": "DP07-N004",
+  "enunciado": "La escultura que hace del vacío el protagonista en la 'desocupación de la esfera' es de:",
+  "opciones": {
+   "a": "Julio González",
+   "b": "Baltasar Lobo",
+   "c": "Jorge Oteiza",
+   "d": "Constantin Brâncuşi"
+  },
+  "correcta": "c",
+  "cita": "Tema 7, apdo. 7.5",
+  "explicacion": "González 'dibuja en el espacio'; Lobo y Brâncuşi trabajan volúmenes sintéticos.",
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "probable": false
+ },
+ {
+  "id": "DP07-N005",
+  "enunciado": "El Manifiesto realista (1920) que reivindica el espacio como material escultórico es de:",
+  "opciones": {
+   "a": "Naum Gabo y Antoine Pevsner",
+   "b": "Gropius y Moholy-Nagy",
+   "c": "Marinetti y Boccioni",
+   "d": "Breton y Dalí"
+  },
+  "correcta": "a",
+  "cita": "Tema 7, apdo. 7.5",
+  "explicacion": "Marinetti: futurismo; Gropius: Bauhaus; Breton: surrealismo.",
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "probable": false
+ },
+ {
+  "id": "DP07-N006",
+  "enunciado": "La recomendación de tratar la naturaleza 'por el cilindro, la esfera y el cono' es de:",
+  "opciones": {
+   "a": "Wucius Wong",
+   "b": "Paul Cézanne",
+   "c": "Pablo Picasso",
+   "d": "Leonardo da Vinci"
+  },
+  "correcta": "b",
+  "cita": "Tema 7, apdo. 7.7",
+  "explicacion": "Carta de Cézanne a Émile Bernard (1904).",
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "probable": false
+ },
+ {
+  "id": "DP07-N007",
+  "enunciado": "En el modelado 3D, las operaciones booleanas equivalen a las interrelaciones de:",
+  "opciones": {
+   "a": "superposición y coincidencia",
+   "b": "gradación y radiación",
+   "c": "unión, sustracción e intersección",
+   "d": "toque y distanciamiento"
+  },
+  "correcta": "c",
+  "cita": "Tema 7, apdo. 7.8",
+  "explicacion": "Unión, diferencia e intersección; gradación y radiación son estructuras, no interrelaciones.",
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "probable": false
+ },
+ {
+  "id": "DP07-N008",
+  "enunciado": "La obra Sobre el crecimiento y la forma (1917) es de:",
+  "opciones": {
+   "a": "Benoît Mandelbrot",
+   "b": "D'Arcy W. Thompson",
+   "c": "Ernst Haeckel",
+   "d": "Karl Blossfeldt"
+  },
+  "correcta": "b",
+  "cita": "Tema 7, apdo. 7.6",
+  "explicacion": "Haeckel: Formas artísticas de la naturaleza; Blossfeldt: Formas originarias del arte; Mandelbrot: geometría fractal.",
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "probable": false
+ },
+ {
+  "id": "DP10-N001",
+  "enunciado": "Para Arnheim, el dinamismo de una forma inmóvil se explica como:",
+  "opciones": {
+   "a": "movimiento físico real",
+   "b": "persistencia retiniana",
+   "c": "efecto del montaje",
+   "d": "tensión dirigida percibida"
+  },
+  "correcta": "d",
+  "cita": "Tema 10, apdo. 8.2",
+  "explicacion": "No hay movimiento físico: el sistema visual percibe fuerzas.",
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "DP10-N002",
+  "enunciado": "El Discóbolo de Mirón ejemplifica el concepto de:",
+  "opciones": {
+   "a": "movimiento real",
+   "b": "momento fecundo",
+   "c": "ritmo uniforme",
+   "d": "ley de la frontalidad"
+  },
+  "correcta": "b",
+  "cita": "Tema 10, apdo. 8.2",
+  "explicacion": "Congela el instante de máxima tensión que permite imaginar antes y después (Lessing).",
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "DP10-N003",
+  "enunciado": "Los móviles de Calder son un ejemplo de movimiento:",
+  "opciones": {
+   "a": "sugerido",
+   "b": "real",
+   "c": "del espectador",
+   "d": "aparente"
+  },
+  "correcta": "b",
+  "cita": "Tema 10, apdo. 8.4",
+  "explicacion": "La obra se mueve físicamente; el op art produce movimiento aparente.",
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "DP10-N004",
+  "enunciado": "La cronofotografía con fusil fotográfico (1882) se debe a:",
+  "opciones": {
+   "a": "Étienne-Jules Marey",
+   "b": "Eadweard Muybridge",
+   "c": "Marcel Duchamp",
+   "d": "Giacomo Balla"
+  },
+  "correcta": "a",
+  "cita": "Tema 10, apdo. 8.4",
+  "explicacion": "Muybridge hizo El caballo en movimiento (1878) con varias cámaras.",
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "DP10-N005",
+  "enunciado": "Un ritmo en el que los motivos aumentan o disminuyen gradualmente es:",
+  "opciones": {
+   "a": "alterno",
+   "b": "progresivo (creciente o decreciente)",
+   "c": "libre",
+   "d": "uniforme"
+  },
+  "correcta": "b",
+  "cita": "Tema 10, apdo. 8.5",
+  "explicacion": "El uniforme repite iguales; el alterno alterna; el libre es irregular.",
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "DP10-N006",
+  "enunciado": "El número de grupos de simetría de los mosaicos del plano es:",
+  "opciones": {
+   "a": "7",
+   "b": "17",
+   "c": "32",
+   "d": "12"
+  },
+  "correcta": "b",
+  "cita": "Tema 10, apdo. 8.5",
+  "explicacion": "Fiódorov (1891). Los frisos tienen 7 grupos.",
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "DP10-N007",
+  "enunciado": "Es un recurso propio de la forma estática:",
+  "opciones": {
+   "a": "la composición abierta",
+   "b": "el desenfoque",
+   "c": "la simetría axial y la frontalidad",
+   "d": "la diagonal"
+  },
+  "correcta": "c",
+  "cita": "Tema 10, apdo. 8.3",
+  "explicacion": "Las otras sugieren movimiento.",
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "DP10-N008",
+  "enunciado": "La obra futurista que repite las patas del perro para sugerir movimiento es:",
+  "opciones": {
+   "a": "Desnudo bajando una escalera n.º 2, de Duchamp (1912)",
+   "b": "El caballo en movimiento, de Muybridge (1878)",
+   "c": "Dinamismo de un perro con correa, de Balla (1912)",
+   "d": "Formas únicas de continuidad en el espacio, de Boccioni (1913)"
+  },
+  "correcta": "c",
+  "cita": "Tema 10, apdo. 8.4",
+  "explicacion": "Boccioni es escultura; Duchamp no fue futurista en sentido estricto; Muybridge es fotografía.",
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "DP10-N009",
+  "enunciado": "Ejemplo de ritmo uniforme en el patrimonio de Castilla y León:",
+  "opciones": {
+   "a": "el Pórtico de la Gloria",
+   "b": "las arquerías del acueducto de Segovia",
+   "c": "La Tourette",
+   "d": "la Mezquita de Córdoba"
+  },
+  "correcta": "b",
+  "cita": "Tema 10, apdo. 8.7",
+  "explicacion": "El Pórtico de la Gloria está en Galicia; la Mezquita en Andalucía (ritmo alterno); La Tourette en Francia.",
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "DPERC-B001",
+  "enunciado": "La diferencia entre sensación y percepción consiste en que la sensación es:",
+  "opciones": {
+   "a": "el registro fisiológico de un estímulo",
+   "b": "la interpretación del estímulo con la memoria",
+   "c": "el uso de lo percibido para razonar",
+   "d": "la organización de los estímulos en formas"
+  },
+  "correcta": "a",
+  "cita": "Tema 1, apdo. 1.2",
+  "explicacion": "La percepción organiza e interpreta las sensaciones; la cognición usa lo percibido con la memoria, el lenguaje y el razonamiento.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B002",
+  "enunciado": "El procesamiento descendente (top-down) en la percepción es el que está guiado por:",
+  "opciones": {
+   "a": "los rasgos simples como bordes y colores",
+   "b": "lo que sabemos y esperamos",
+   "c": "la cantidad de luz que llega a la retina",
+   "d": "el movimiento de los ojos en sacadas"
+  },
+  "correcta": "b",
+  "cita": "Tema 1, apdo. 1.2",
+  "explicacion": "El ascendente (bottom-up) va de los rasgos simples al objeto; el descendente, de los conceptos y expectativas a lo que vemos.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B003",
+  "enunciado": "La obra de Rudolf Arnheim que sostiene que la percepción ya es pensamiento es:",
+  "opciones": {
+   "a": "Arte e ilusión (1960)",
+   "b": "Ojo y cerebro. Psicología de la visión (1966)",
+   "c": "El pensamiento visual (1969)",
+   "d": "Visión interior (1999)"
+  },
+  "correcta": "c",
+  "cita": "Arnheim, Visual Thinking (1969); Tema 1, apdo. 1.2",
+  "explicacion": "Arte e ilusión es de Gombrich, Ojo y cerebro de Gregory y Visión interior de Zeki.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B004",
+  "enunciado": "El punto ciego de la retina corresponde a:",
+  "opciones": {
+   "a": "la fóvea, donde se concentran los conos",
+   "b": "la zona periférica de la retina, rica en bastones",
+   "c": "el quiasma, donde se cruzan las fibras",
+   "d": "la salida del nervio óptico, sin receptores"
+  },
+  "correcta": "d",
+  "cita": "Tema 1, apdo. 1.3",
+  "explicacion": "En el punto ciego no hay fotorreceptores y el cerebro rellena el hueco.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B005",
+  "enunciado": "Los conos de la retina se concentran sobre todo en:",
+  "opciones": {
+   "a": "la fóvea, para la visión diurna y el detalle",
+   "b": "la periferia, para la visión nocturna o escotópica",
+   "c": "el punto ciego, junto al nervio óptico",
+   "d": "el cristalino, que enfoca la imagen"
+  },
+  "correcta": "a",
+  "cita": "Tema 1, apdo. 1.3",
+  "explicacion": "Los bastones predominan en la periferia (visión escotópica); los conos en la fóvea (visión fotópica).",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B006",
+  "enunciado": "En el modelo de las dos vías corticales, la vía ventral se ocupa de:",
+  "opciones": {
+   "a": "el «dónde»: posición y movimiento",
+   "b": "el «qué»: reconocer objetos, caras y colores",
+   "c": "el «cómo»: guiar la acción del cuerpo",
+   "d": "el enfoque y la acomodación del cristalino"
+  },
+  "correcta": "b",
+  "cita": "Ungerleider y Mishkin (1982); Tema 1, apdo. 1.3",
+  "explicacion": "La vía dorsal, hacia el parietal, se ocupa del dónde y el cómo.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B007",
+  "enunciado": "Según George Berkeley (1709), la distancia:",
+  "opciones": {
+   "a": "se percibe directamente en la luz estructurada",
+   "b": "es una hipótesis que el cerebro pone a prueba",
+   "c": "no se ve, se aprende asociando vista y tacto",
+   "d": "se calcula en el esbozo 2½ D del modelo de Marr"
+  },
+  "correcta": "c",
+  "cita": "Berkeley, Ensayo sobre una nueva teoría de la visión (1709); Tema 1, apdo. 1.4.1",
+  "explicacion": "Es una tesis empirista. La percepción directa es de Gibson; la hipótesis, de Gregory.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B008",
+  "enunciado": "Que dos curvas que se cruzan se vean como dos líneas y no como cuatro trozos ilustra la ley de:",
+  "opciones": {
+   "a": "proximidad",
+   "b": "semejanza",
+   "c": "destino común",
+   "d": "continuidad"
+  },
+  "correcta": "d",
+  "cita": "Tema 1, apdo. 1.4.2 (tabla de leyes)",
+  "explicacion": "La buena continuación hace seguir las líneas en su dirección más suave.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B009",
+  "enunciado": "Una bandada de pájaros que vuela en la misma dirección se percibe como grupo por la ley de:",
+  "opciones": {
+   "a": "destino común",
+   "b": "cierre",
+   "c": "simetría",
+   "d": "experiencia"
+  },
+  "correcta": "a",
+  "cita": "Tema 1, apdo. 1.4.2",
+  "explicacion": "Lo que se mueve en la misma dirección se agrupa.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B010",
+  "enunciado": "El experimento de Bruner y Goodman (1947) con monedas, propio del New Look, mostró que:",
+  "opciones": {
+   "a": "las ilusiones son hipótesis equivocadas",
+   "b": "las necesidades influyen en lo que se percibe",
+   "c": "el todo es distinto de la suma de las partes",
+   "d": "la textura se hace más fina con la distancia"
+  },
+  "correcta": "b",
+  "cita": "Tema 1, apdo. 1.4.3",
+  "explicacion": "Los niños de familias pobres sobrestimaban más el tamaño de las monedas.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B011",
+  "enunciado": "Para Richard Gregory, autor de Ojo y cerebro (1966), las ilusiones ópticas son:",
+  "opciones": {
+   "a": "defectos ópticos del cristalino",
+   "b": "percepciones directas del entorno",
+   "c": "hipótesis perceptivas equivocadas",
+   "d": "errores del esbozo primario de Marr"
+  },
+  "correcta": "c",
+  "cita": "Gregory, Eye and Brain (1966); Tema 1, apdo. 1.4.3",
+  "explicacion": "Gregory entiende las percepciones como hipótesis; es un constructivismo heredero de Helmholtz.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B012",
+  "enunciado": "El concepto de gradiente de textura como clave de profundidad pertenece a:",
+  "opciones": {
+   "a": "David Marr",
+   "b": "Hermann von Helmholtz",
+   "c": "Max Wertheimer",
+   "d": "James J. Gibson"
+  },
+  "correcta": "d",
+  "cita": "Gibson (1950 y 1979); Tema 1, apdo. 1.4.4",
+  "explicacion": "La textura se hace más fina y densa con la distancia; el dibujante lo usa en suelos y empedrados.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B013",
+  "enunciado": "Irving Biederman (1987) propuso que reconocemos los objetos descomponiéndolos en volúmenes simples llamados:",
+  "opciones": {
+   "a": "geones",
+   "b": "gestalten",
+   "c": "affordances",
+   "d": "esbozos"
+  },
+  "correcta": "a",
+  "cita": "Tema 1, apdo. 1.4.5",
+  "explicacion": "Es lo mismo que propone el encaje con cilindros, conos y cubos.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B014",
+  "enunciado": "Según Margaret Livingstone, el sol de Impresión, sol naciente de Monet parece vibrar porque:",
+  "opciones": {
+   "a": "es el único color cálido de todo el cuadro",
+   "b": "tiene casi la misma luminosidad que el cielo",
+   "c": "está pintado con mezcla óptica de puntos",
+   "d": "está situado en el centro geométrico"
+  },
+  "correcta": "b",
+  "cita": "Livingstone, Vision and Art (2002); Tema 1, apdo. 1.4.6",
+  "explicacion": "Es un efecto de isoluminancia: el sol y el cielo difieren en color pero no en luminosidad.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B015",
+  "enunciado": "Según Semir Zeki, el área visual especializada en el movimiento, que estimularía el arte cinético, es:",
+  "opciones": {
+   "a": "V1",
+   "b": "V4",
+   "c": "V5",
+   "d": "la fóvea"
+  },
+  "correcta": "c",
+  "cita": "Zeki, Visión interior (1999); Tema 1, apdo. 1.4.6",
+  "explicacion": "V4 se asocia al color (y al fauvismo); V1 es la corteza visual primaria.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B016",
+  "enunciado": "La teoría de la integración de rasgos de Treisman y Gelade (1980) explica que:",
+  "opciones": {
+   "a": "lo que no atendemos a menudo no lo vemos",
+   "b": "las fijaciones cambian según la pregunta",
+   "c": "la visión periférica capta las sombras difusas",
+   "d": "un rasgo simple distinto se detecta al instante"
+  },
+  "correcta": "d",
+  "cita": "Tema 1, apdo. 1.5.2 (selección)",
+  "explicacion": "Es el efecto pop-out. La ceguera por falta de atención es el experimento de Simons y Chabris (1999).",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B017",
+  "enunciado": "El experimento del «gorila invisible» de Simons y Chabris (1999) ilustra:",
+  "opciones": {
+   "a": "la ceguera por falta de atención",
+   "b": "la constancia de tamaño de los objetos",
+   "c": "el efecto pop-out",
+   "d": "la ley de cierre"
+  },
+  "correcta": "a",
+  "cita": "Tema 1, apdo. 1.5.2",
+  "explicacion": "Lo que no atendemos, a menudo no lo vemos: la selección filtra la información.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B018",
+  "enunciado": "La serie de litografías El toro (1945-1946) de Picasso se usa en el aula como ejemplo del proceso perceptivo de:",
+  "opciones": {
+   "a": "exploración",
+   "b": "síntesis",
+   "c": "selección",
+   "d": "constancia"
+  },
+  "correcta": "b",
+  "cita": "Tema 1, apdo. 1.5.4",
+  "explicacion": "Recorre el camino del análisis detallado a la síntesis de unas pocas líneas.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B019",
+  "enunciado": "Charles Wheatstone construyó en 1838 un instrumento basado en la disparidad retiniana llamado:",
+  "opciones": {
+   "a": "fusil fotográfico",
+   "b": "zoótropo",
+   "c": "estereoscopio",
+   "d": "cámara lúcida"
+  },
+  "correcta": "c",
+  "cita": "Tema 1, apdo. 1.6 (claves binoculares)",
+  "explicacion": "La disparidad retiniana o estereopsis es una clave binocular de profundidad. El fusil fotográfico es de Marey.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B020",
+  "enunciado": "La calavera deformada de Los embajadores (1533) de Holbein es un ejemplo de:",
+  "opciones": {
+   "a": "trampantojo",
+   "b": "imagen doble",
+   "c": "mezcla óptica",
+   "d": "anamorfosis"
+  },
+  "correcta": "d",
+  "cita": "Tema 1, apdo. 1.7",
+  "explicacion": "Solo se reconoce desde un punto de vista oblicuo. El trampantojo de Pozzo engaña desde un punto marcado en el suelo.",
+  "seccion": "1. Tema 1. La percepción visual. Teorías. Procesos: exploración, selección, análisis y síntesis de la realidad",
+  "probable": true,
+  "temas": {
+   "sec-dibujo": 1
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B021",
+  "enunciado": "El cubo de Necker (1832) pertenece, según la clasificación del módulo, al grupo de las:",
+  "opciones": {
+   "a": "figuras ambiguas o reversibles",
+   "b": "figuras imposibles",
+   "c": "ilusiones geométricas de longitud",
+   "d": "ilusiones de contorno subjetivo"
+  },
+  "correcta": "a",
+  "cita": "Para recordar, n.º 3; Tema 1, apdo. 1.6",
+  "explicacion": "Puede verse en dos orientaciones. Las figuras imposibles son el triángulo de Penrose o Escher; el contorno subjetivo, Kanizsa.",
+  "seccion": "9. Para recordar",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+   ]
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B022",
+  "enunciado": "Las cuatro P de la creatividad de Mel Rhodes (1961) son:",
+  "opciones": {
+   "a": "preparación, proceso, producto y prueba",
+   "b": "persona, proceso, producto y ambiente",
+   "c": "percepción, persona, plan y producto",
+   "d": "proyecto, proceso, práctica y público"
+  },
+  "correcta": "b",
+  "cita": "Para recordar, n.º 4; Rhodes (1961)",
+  "explicacion": "La cuarta P es press, la presión o influencia del ambiente.",
+  "seccion": "9. Para recordar",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+   ]
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B023",
+  "enunciado": "En el resumen del tema 6, la sección áurea divide un segmento en las proporciones aproximadas de:",
+  "opciones": {
+   "a": "0,333 y 0,666",
+   "b": "0,5 y 0,5",
+   "c": "0,382 y 0,618",
+   "d": "0,25 y 0,75"
+  },
+  "correcta": "c",
+  "cita": "Para recordar, n.º 11; Tema 6, apdo. 6.6",
+  "explicacion": "0,333 y 0,666 son los tercios: cercanos, pero no iguales a la sección áurea.",
+  "seccion": "9. Para recordar",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+   ]
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B024",
+  "enunciado": "La fotografía de 1878 que demostró que el caballo al galope tiene un instante con las cuatro patas en el aire es obra de:",
+  "opciones": {
+   "a": "Étienne-Jules Marey",
+   "b": "Henri Cartier-Bresson",
+   "c": "Louis Daguerre",
+   "d": "Eadweard Muybridge"
+  },
+  "correcta": "d",
+  "cita": "Para recordar, n.º 14; Tema 10, apdo. 8.4",
+  "explicacion": "Marey hizo cronofotografía con fusil fotográfico (1882).",
+  "seccion": "9. Para recordar",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+   ]
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B025",
+  "enunciado": "Según el resumen del tema 4, la alfabetización mediática en el aula de Dibujo se concreta en:",
+  "opciones": {
+   "a": "leer, verificar y producir imágenes",
+   "b": "copiar, colorear y exponer imágenes",
+   "c": "memorizar teorías de la comunicación",
+   "d": "evitar el uso de redes sociales"
+  },
+  "correcta": "a",
+  "cita": "Para recordar, n.º 9; Tema 4, apdo. 4.7",
+  "explicacion": "Leer (denotación y connotación), verificar (búsqueda inversa, fuentes) y producir mensajes responsables.",
+  "seccion": "9. Para recordar",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10
+   ]
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B026",
+  "enunciado": "La teoría de la empatía (Einfühlung), según la cual proyectamos sentimientos en las formas, se debe a:",
+  "opciones": {
+   "a": "Wilhelm Worringer",
+   "b": "Theodor Lipps",
+   "c": "Rudolf Arnheim",
+   "d": "Viktor Lowenfeld"
+  },
+  "correcta": "b",
+  "cita": "Tema 2, apdo. 2.2",
+  "explicacion": "Worringer opuso la necesidad de empatía a la de abstracción en Abstracción y naturaleza (1908).",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B027",
+  "enunciado": "En Abstracción y naturaleza (1908), Worringer vincula el arte geométrico con culturas que:",
+  "opciones": {
+   "a": "buscan imitar fielmente la naturaleza",
+   "b": "dominan la perspectiva lineal",
+   "c": "sienten el mundo como inestable",
+   "d": "practican la pintura al aire libre"
+  },
+  "correcta": "c",
+  "cita": "Worringer, Abstraktion und Einfühlung (1908); Tema 2, apdo. 2.2",
+  "explicacion": "La necesidad de abstracción se opone a la necesidad de empatía del arte naturalista.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B028",
+  "enunciado": "La expresión action painting, aplicada a Pollock, fue acuñada en 1952 por:",
+  "opciones": {
+   "a": "Clement Greenberg",
+   "b": "Louis Vauxcelles",
+   "c": "André Breton",
+   "d": "Harold Rosenberg"
+  },
+  "correcta": "d",
+  "cita": "Tema 2, apdo. 2.2",
+  "explicacion": "Vauxcelles bautizó a los fauves; Breton escribió el Manifiesto del surrealismo.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B029",
+  "enunciado": "Según la definición operativa del temario, la creatividad exige dos condiciones:",
+  "opciones": {
+   "a": "novedad y adecuación",
+   "b": "talento y libertad",
+   "c": "rapidez y cantidad",
+   "d": "técnica y originalidad"
+  },
+  "correcta": "a",
+  "cita": "Tema 2, apdo. 2.3",
+  "explicacion": "La novedad sin adecuación es ocurrencia; la adecuación sin novedad, rutina.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B030",
+  "enunciado": "Para Margaret Boden, la creatividad psicológica es la que:",
+  "opciones": {
+   "a": "es nueva para toda la humanidad",
+   "b": "es nueva para quien la produce",
+   "c": "cambia las reglas de un estilo",
+   "d": "combina ideas ya conocidas"
+  },
+  "correcta": "b",
+  "cita": "Boden, The Creative Mind (1990); Tema 2, apdo. 2.3",
+  "explicacion": "Es la que se trabaja en el aula. La histórica es nueva para la humanidad.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B031",
+  "enunciado": "Según Bruno Munari, la fantasía es la capacidad de:",
+  "opciones": {
+   "a": "resolver un problema con un fin concreto",
+   "b": "visualizar lo que se ha pensado",
+   "c": "pensar lo que no existe, sin límites",
+   "d": "producir algo nuevo sin pensar en su uso"
+  },
+  "correcta": "c",
+  "cita": "Munari, Fantasía (1977); Tema 2, apdo. 2.3",
+  "explicacion": "Lo finalizado es la creatividad; visualizar es la imaginación; lo nuevo sin uso, la invención.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B032",
+  "enunciado": "Los Tests de Pensamiento Creativo de 1966, con pruebas de completar figuras, se deben a:",
+  "opciones": {
+   "a": "J. P. Guilford",
+   "b": "Teresa Amabile",
+   "c": "Howard Gardner",
+   "d": "E. Paul Torrance"
+  },
+  "correcta": "d",
+  "cita": "Tema 2, apdo. 2.4",
+  "explicacion": "Guilford impulsó el estudio científico de la creatividad en 1950.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B033",
+  "enunciado": "La expresión «regresión al servicio del yo» para explicar la creatividad pertenece a:",
+  "opciones": {
+   "a": "Ernst Kris",
+   "b": "Sigmund Freud",
+   "c": "Carl Rogers",
+   "d": "Robert Sternberg"
+  },
+  "correcta": "a",
+  "cita": "Tema 2, apdo. 2.4 (teoría psicoanalítica)",
+  "explicacion": "Freud habló de sublimación; Kris, de regresión al servicio del yo.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B034",
+  "enunciado": "La teoría de la inversión, según la cual la persona creativa «compra barato y vende caro», es de:",
+  "opciones": {
+   "a": "Wallas y Osborn",
+   "b": "Sternberg y Lubart",
+   "c": "Rhodes y Guilford",
+   "d": "Treisman y Gelade"
+  },
+  "correcta": "b",
+  "cita": "Sternberg y Lubart, Defying the Crowd (1995); Tema 2, apdo. 2.4",
+  "explicacion": "La persona creativa apuesta por ideas desprestigiadas y las hace valiosas.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B035",
+  "enunciado": "El estado de concentración absorta en una tarea con un reto equilibrado, descrito por Csikszentmihalyi, se llama:",
+  "opciones": {
+   "a": "incubación",
+   "b": "iluminación",
+   "c": "flujo",
+   "d": "insight"
+  },
+  "correcta": "c",
+  "cita": "Csikszentmihalyi, Flow (1990); Tema 2, apdo. 2.4",
+  "explicacion": "Incubación e iluminación son fases del modelo de Wallas.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B036",
+  "enunciado": "Según la neurociencia citada en el temario, la creatividad implica la cooperación de:",
+  "opciones": {
+   "a": "el hemisferio derecho en exclusiva",
+   "b": "solo la corteza visual primaria del lóbulo occipital",
+   "c": "la vía dorsal y el quiasma óptico",
+   "d": "la red por defecto y la de control ejecutivo"
+  },
+  "correcta": "d",
+  "cita": "Beaty y colaboradores (2018); Tema 2, apdo. 2.4",
+  "explicacion": "La creatividad no está en el hemisferio derecho: una red genera ideas y otra las evalúa.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B037",
+  "enunciado": "La metodología proyectual que va del problema a la solución pasando por recopilación de datos, experimentación y modelos fue propuesta en ¿Cómo nacen los objetos? por:",
+  "opciones": {
+   "a": "Bruno Munari",
+   "b": "Graham Wallas",
+   "c": "Alex Osborn",
+   "d": "Edward de Bono"
+  },
+  "correcta": "a",
+  "cita": "Munari, ¿Cómo nacen los objetos? (1981); Tema 2, apdo. 2.5",
+  "explicacion": "Munari insiste en que la creatividad no es improvisación sin método.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B038",
+  "enunciado": "El proceso de creación del Guernica (1937) se documenta especialmente gracias a:",
+  "opciones": {
+   "a": "el diario personal escrito por Picasso en 1937",
+   "b": "los bocetos y las fotografías de Dora Maar",
+   "c": "las radiografías hechas en el Prado",
+   "d": "las cartas de Picasso a Braque"
+  },
+  "correcta": "b",
+  "cita": "Tema 2, apdo. 2.5",
+  "explicacion": "Se conservan decenas de bocetos y las fotos de Dora Maar de los estados del lienzo (Museo Reina Sofía).",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B039",
+  "enunciado": "La clasificación de bloqueos creativos en perceptivos, emocionales, culturales, ambientales e intelectuales procede de:",
+  "opciones": {
+   "a": "Mel Rhodes",
+   "b": "Bob Eberle",
+   "c": "James L. Adams",
+   "d": "William J. J. Gordon"
+  },
+  "correcta": "c",
+  "cita": "Adams, Conceptual Blockbusting (1974); Tema 2, apdo. 2.6",
+  "explicacion": "Eberle creó SCAMPER y Gordon la sinéctica.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B040",
+  "enunciado": "Una regla básica de la lluvia de ideas de Alex Osborn es:",
+  "opciones": {
+   "a": "evaluar cada idea antes de pasar a otra",
+   "b": "trabajar siempre de forma individual",
+   "c": "partir de una única respuesta correcta",
+   "d": "cantidad antes que calidad y sin críticas"
+  },
+  "correcta": "d",
+  "cita": "Osborn, Applied Imagination (1953); Tema 2, apdo. 2.7",
+  "explicacion": "También se combinan y mejoran las ideas ajenas.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B041",
+  "enunciado": "En el acrónimo SCAMPER de Bob Eberle, la E significa:",
+  "opciones": {
+   "a": "eliminar",
+   "b": "evaluar",
+   "c": "exagerar",
+   "d": "experimentar"
+  },
+  "correcta": "a",
+  "cita": "Eberle (1971); Tema 2, apdo. 2.7",
+  "explicacion": "Sustituir, Combinar, Adaptar, Modificar, Poner otros usos, Eliminar, Reordenar.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B042",
+  "enunciado": "Las cartas con instrucciones para desbloquear el proceso creativo llamadas Oblique Strategies (1975) son de:",
+  "opciones": {
+   "a": "Edward de Bono y Tony Buzan",
+   "b": "Brian Eno y Peter Schmidt",
+   "c": "Max Ernst y André Breton",
+   "d": "Josef Albers y Johannes Itten"
+  },
+  "correcta": "b",
+  "cita": "Tema 2, apdo. 2.7",
+  "explicacion": "Son un ejemplo de estrategia basada en restricciones.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B043",
+  "enunciado": "El frottage y el grattage, técnicas basadas en el azar, se asocian a:",
+  "opciones": {
+   "a": "Marcel Duchamp",
+   "b": "Hannah Höch",
+   "c": "Max Ernst",
+   "d": "Jackson Pollock"
+  },
+  "correcta": "c",
+  "cita": "Tema 2, apdo. 2.7",
+  "explicacion": "Duchamp es el ready-made y Höch el fotomontaje.",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B044",
+  "enunciado": "Las 58 versiones de Las Meninas que pintó Picasso en 1957 son un ejemplo de la estrategia de:",
+  "opciones": {
+   "a": "automatismo psíquico surrealista",
+   "b": "ready-made",
+   "c": "cadáver exquisito",
+   "d": "variaciones sobre un tema"
+  },
+  "correcta": "d",
+  "cita": "Tema 2, apdo. 2.7",
+  "explicacion": "Otro ejemplo son los Estudios de Bacon sobre el Inocencio X de Velázquez (1953).",
+  "seccion": "2. Tema 2. Expresividad y creatividad. Factores que intervienen en el proceso creativo. Estrategias",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 2
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B045",
+  "enunciado": "Donis A. Dondis reclamó en La sintaxis de la imagen (1973) la necesidad de enseñar:",
+  "opciones": {
+   "a": "la alfabetidad visual",
+   "b": "la semiología de Saussure",
+   "c": "la perspectiva lineal",
+   "d": "la teoría de la información"
+  },
+  "correcta": "a",
+  "cita": "Dondis, A Primer of Visual Literacy (1973); Tema 3, apdo. 3.1",
+  "explicacion": "Igual que se enseña a leer textos, hay que enseñar a leer y escribir imágenes.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B046",
+  "enunciado": "En el modelo de comunicación, otro cartel pegado encima del nuestro o una mala legibilidad son ejemplos de:",
+  "opciones": {
+   "a": "código",
+   "b": "ruido",
+   "c": "canal",
+   "d": "contexto"
+  },
+  "correcta": "b",
+  "cita": "Shannon y Weaver (1949); Tema 3, apdo. 3.2",
+  "explicacion": "El ruido es lo que perturba la comunicación; el canal es el medio físico.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B047",
+  "enunciado": "El destello de un banner o la mirada a cámara que mantiene la atención cumplen la función:",
+  "opciones": {
+   "a": "referencial",
+   "b": "poética",
+   "c": "fática",
+   "d": "metalingüística"
+  },
+  "correcta": "c",
+  "cita": "Jakobson (1960); Tema 3, apdo. 3.2",
+  "explicacion": "La función fática busca establecer o mantener el contacto.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B048",
+  "enunciado": "La obra de Magritte «Esto no es una pipa» ejemplifica, en las funciones de Jakobson, la función:",
+  "opciones": {
+   "a": "fática o de contacto",
+   "b": "conativa",
+   "c": "referencial",
+   "d": "metalingüística"
+  },
+  "correcta": "d",
+  "cita": "Tema 3, apdo. 3.2",
+  "explicacion": "El código habla de sí mismo: la representación no es el objeto.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B049",
+  "enunciado": "Ferdinand de Saussure definió el signo como la unión de:",
+  "opciones": {
+   "a": "significante y significado",
+   "b": "icono, índice y símbolo",
+   "c": "denotación y connotación",
+   "d": "anclaje y relevo"
+  },
+  "correcta": "a",
+  "cita": "Saussure, Curso de lingüística general (1916); Tema 3, apdo. 3.3",
+  "explicacion": "Icono, índice y símbolo es la clasificación de Peirce; las otras parejas son de Barthes.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B050",
+  "enunciado": "Según Peirce, la paloma como signo de la paz es:",
+  "opciones": {
+   "a": "un icono",
+   "b": "un símbolo",
+   "c": "un índice",
+   "d": "un pictograma"
+  },
+  "correcta": "b",
+  "cita": "Tema 3, apdo. 3.3",
+  "explicacion": "Es una relación convencional que hay que aprender.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B051",
+  "enunciado": "En «Retórica de la imagen» (1964), Roland Barthes analizó un anuncio de:",
+  "opciones": {
+   "a": "sopa Campbell",
+   "b": "Coca-Cola",
+   "c": "pasta Panzani",
+   "d": "tabaco Marlboro"
+  },
+  "correcta": "c",
+  "cita": "Tema 3, apdo. 3.3",
+  "explicacion": "Distinguió la denotación de la connotación (la italianidad, la frescura).",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B052",
+  "enunciado": "Cuando texto e imagen se complementan y hacen avanzar el relato, como en el cómic, Barthes habla de:",
+  "opciones": {
+   "a": "anclaje",
+   "b": "denotación",
+   "c": "metonimia",
+   "d": "relevo"
+  },
+  "correcta": "d",
+  "cita": "Tema 3, apdo. 3.3",
+  "explicacion": "En el anclaje el texto fija uno de los significados posibles, como un pie de foto.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B053",
+  "enunciado": "El pictograma de un cubierto en una señal de restaurante es, según Peirce:",
+  "opciones": {
+   "a": "un icono",
+   "b": "un símbolo",
+   "c": "un índice",
+   "d": "un indicio"
+  },
+  "correcta": "a",
+  "cita": "Tema 3, apdo. 3.3 (trampa típica)",
+  "explicacion": "Se parece a lo que representa; el corazón como amor sería un símbolo.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B054",
+  "enunciado": "Los tres niveles del mensaje visual según Dondis son:",
+  "opciones": {
+   "a": "denotativo, connotativo e iconológico",
+   "b": "representacional, abstracto y simbólico",
+   "c": "preiconográfico, iconográfico e iconológico",
+   "d": "referencial, expresivo y poético"
+  },
+  "correcta": "b",
+  "cita": "Tema 3, apdo. 3.4",
+  "explicacion": "Los niveles iconográficos son de Panofsky; los otros términos, de Barthes y Jakobson.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B055",
+  "enunciado": "La escala de iconicidad de Abraham Moles tiene:",
+  "opciones": {
+   "a": "11 grados",
+   "b": "7 grados",
+   "c": "12 grados",
+   "d": "17 grados"
+  },
+  "correcta": "c",
+  "cita": "Tema 3, apdo. 3.4",
+  "explicacion": "La de Villafañe tiene 11 grados.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B056",
+  "enunciado": "Según Wong, el punto, la línea, el plano y el volumen son elementos:",
+  "opciones": {
+   "a": "visuales",
+   "b": "de relación",
+   "c": "prácticos",
+   "d": "conceptuales"
+  },
+  "correcta": "d",
+  "cita": "Wong, Fundamentos del diseño; Tema 3, apdo. 3.5",
+  "explicacion": "Son elementos que no se ven, se intuyen. Forma, medida, color y textura son visuales.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B057",
+  "enunciado": "La imagen de la línea activa que «sale a pasear» aparece en:",
+  "opciones": {
+   "a": "el Cuaderno de bocetos pedagógico de Paul Klee",
+   "b": "Punto y línea sobre el plano de Kandinsky",
+   "c": "La sintaxis de la imagen de Donis A. Dondis",
+   "d": "Fundamentos del diseño de Wucius Wong"
+  },
+  "correcta": "a",
+  "cita": "Klee, Pädagogisches Skizzenbuch (1925); Tema 3, apdo. 3.5",
+  "explicacion": "Para Klee la línea es un punto en movimiento.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B058",
+  "enunciado": "Roy Lichtenstein amplió en obras como Whaam! (1963):",
+  "opciones": {
+   "a": "las pinceladas puntillistas de Seurat",
+   "b": "los puntos Ben-Day de la impresión",
+   "c": "los píxeles de las pantallas digitales",
+   "d": "los lunares de Yayoi Kusama"
+  },
+  "correcta": "b",
+  "cita": "Tema 3, apdo. 3.5 (el punto)",
+  "explicacion": "Las tramas de semitono y los puntos Ben-Day son un uso del punto como elemento visual.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B059",
+  "enunciado": "La serie Jazz (1947), con papeles recortados, se cita como ejemplo del uso del plano por:",
+  "opciones": {
+   "a": "Paul Klee",
+   "b": "Piet Mondrian",
+   "c": "Henri Matisse",
+   "d": "Hannah Höch"
+  },
+  "correcta": "c",
+  "cita": "Tema 3, apdo. 3.5 (el plano)",
+  "explicacion": "Los planos organizan el espacio y crean profundidad por superposición y tamaño.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B060",
+  "enunciado": "Una textura que se percibe con la vista pero no se puede tocar, como la imitación de madera en un dibujo, es:",
+  "opciones": {
+   "a": "táctil",
+   "b": "matérica",
+   "c": "orgánica",
+   "d": "visual"
+  },
+  "correcta": "d",
+  "cita": "Tema 3, apdo. 3.5 (textura)",
+  "explicacion": "La táctil se toca (collage, materia); la visual solo se ve.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B061",
+  "enunciado": "En retórica visual, la figura que toma la parte o la causa por el todo o el efecto es la:",
+  "opciones": {
+   "a": "metonimia",
+   "b": "metáfora",
+   "c": "hipérbole",
+   "d": "antítesis"
+  },
+  "correcta": "a",
+  "cita": "Tema 3, apdo. 3.6",
+  "explicacion": "La metáfora sustituye un elemento por otro con el que comparte rasgos; la hipérbole exagera.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B062",
+  "enunciado": "La fórmula ut pictura poesis, que hermanó pintura y poesía durante siglos, procede de:",
+  "opciones": {
+   "a": "Lessing",
+   "b": "Horacio",
+   "c": "Aristóteles",
+   "d": "Wagner"
+  },
+  "correcta": "b",
+  "cita": "Horacio, Arte poética; Tema 3, apdo. 3.7",
+  "explicacion": "Lessing, en cambio, separó las artes del espacio y del tiempo.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B063",
+  "enunciado": "El manuscrito iluminado del año 970 conservado en la Biblioteca Histórica de Santa Cruz de Valladolid es el:",
+  "opciones": {
+   "a": "Beato de Liébana de Gerona",
+   "b": "Códice Calixtino",
+   "c": "Beato de Valcavado",
+   "d": "Libro de horas de Valladolid"
+  },
+  "correcta": "c",
+  "cita": "Tema 3, apdo. 3.7",
+  "explicacion": "Es un ejemplo del patrimonio de Castilla y León sobre la relación imagen-palabra.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B064",
+  "enunciado": "Una y tres sillas (1965), que reúne objeto, fotografía y definición verbal, es obra de:",
+  "opciones": {
+   "a": "Marcel Duchamp",
+   "b": "René Magritte",
+   "c": "Joan Brossa",
+   "d": "Joseph Kosuth"
+  },
+  "correcta": "d",
+  "cita": "Tema 3, apdo. 3.7",
+  "explicacion": "Es una obra de arte conceptual sobre imagen y palabra.",
+  "seccion": "3. Tema 3. Lenguaje y comunicación. Lenguaje visual: elementos formales y sintaxis. Interacción entre los distintos lenguajes",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 3
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B065",
+  "enunciado": "Manuel Castells llamó a la estructura social de la era de la información:",
+  "opciones": {
+   "a": "sociedad red",
+   "b": "aldea global",
+   "c": "sociedad del espectáculo",
+   "d": "industria cultural"
+  },
+  "correcta": "a",
+  "cita": "Castells, La era de la información (1996-1998); Tema 4, apdo. 4.2",
+  "explicacion": "Aldea global es de McLuhan; sociedad del espectáculo, de Debord; industria cultural, de Adorno y Horkheimer.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B066",
+  "enunciado": "En los medios digitales, el término prosumidor designa a quien:",
+  "opciones": {
+   "a": "solo recibe mensajes de forma pasiva",
+   "b": "consume y a la vez produce contenidos",
+   "c": "programa los algoritmos de las redes",
+   "d": "edita un periódico impreso"
+  },
+  "correcta": "b",
+  "cita": "Tema 4, apdo. 4.2",
+  "explicacion": "Frente a pocos emisores y muchos receptores, en las redes todos pueden emitir.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B067",
+  "enunciado": "La Biblia de 42 líneas, hito de la imprenta de tipos móviles, se fecha hacia:",
+  "opciones": {
+   "a": "1605",
+   "b": "1826",
+   "c": "1455",
+   "d": "1891"
+  },
+  "correcta": "c",
+  "cita": "Tema 4, apdo. 4.3",
+  "explicacion": "1605: Relation de Estrasburgo; h. 1826: fotografía de Niépce; 1891: cartel de Toulouse-Lautrec.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B068",
+  "enunciado": "La primera proyección pública de pago de los hermanos Lumière tuvo lugar en París el:",
+  "opciones": {
+   "a": "14 de julio de 1889",
+   "b": "1 de enero de 1900",
+   "c": "28 de diciembre de 1905",
+   "d": "28 de diciembre de 1895"
+  },
+  "correcta": "d",
+  "cita": "Tema 4, apdo. 4.3",
+  "explicacion": "Es la fecha convencional del nacimiento del cine.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B069",
+  "enunciado": "Televisión Española inició sus emisiones en:",
+  "opciones": {
+   "a": "1956",
+   "b": "1936",
+   "c": "1924",
+   "d": "1964"
+  },
+  "correcta": "a",
+  "cita": "Tema 4, apdo. 4.3",
+  "explicacion": "1936 es el año de las emisiones regulares de la BBC; 1924, el de Radio Barcelona.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B070",
+  "enunciado": "La teoría de la aguja hipodérmica sostiene que:",
+  "opciones": {
+   "a": "la influencia pasa por líderes de opinión",
+   "b": "los medios inyectan mensajes en un público pasivo",
+   "c": "el público elige los medios según sus necesidades",
+   "d": "quien se cree minoritario tiende a callar"
+  },
+  "correcta": "b",
+  "cita": "Tema 4, apdo. 4.4",
+  "explicacion": "Las otras opciones describen el doble flujo, los usos y gratificaciones y la espiral del silencio.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B071",
+  "enunciado": "La teoría de los efectos limitados y del doble flujo de la comunicación se asocia a:",
+  "opciones": {
+   "a": "Harold Lasswell",
+   "b": "Marshall McLuhan",
+   "c": "Paul Lazarsfeld",
+   "d": "Guy Debord"
+  },
+  "correcta": "c",
+  "cita": "Lazarsfeld y otros, The People's Choice (1944); Tema 4, apdo. 4.4",
+  "explicacion": "La influencia de los medios pasa por líderes de opinión del entorno cercano.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B072",
+  "enunciado": "A las tres funciones de los medios de Lasswell, Charles Wright añadió la de:",
+  "opciones": {
+   "a": "persuasión comercial",
+   "b": "vigilancia",
+   "c": "correlación",
+   "d": "entretenimiento"
+  },
+  "correcta": "d",
+  "cita": "Tema 4, apdo. 4.4",
+  "explicacion": "Lasswell propuso vigilancia del entorno, correlación y transmisión de la herencia cultural.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B073",
+  "enunciado": "En Apocalípticos e integrados (1964), Umberto Eco propone ante la cultura de masas:",
+  "opciones": {
+   "a": "analizarla con seriedad, sin condena ni aceptación",
+   "b": "rechazarla como industria que adormece la crítica",
+   "c": "aceptarla como expresión popular sin juzgarla",
+   "d": "sustituirla por la educación artística clásica"
+  },
+  "correcta": "a",
+  "cita": "Tema 4, apdo. 4.4",
+  "explicacion": "Eco se sitúa entre quienes la condenan (apocalípticos) y quienes la aceptan sin crítica (integrados).",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B074",
+  "enunciado": "La teoría de la espiral del silencio (1974) se debe a:",
+  "opciones": {
+   "a": "Laura Mulvey y John Berger",
+   "b": "Elisabeth Noelle-Neumann",
+   "c": "Elihu Katz",
+   "d": "Eli Pariser"
+  },
+  "correcta": "b",
+  "cita": "Tema 4, apdo. 4.4",
+  "explicacion": "Quien cree que su opinión es minoritaria tiende a callar.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B075",
+  "enunciado": "La sociedad del espectáculo (1967), sobre las relaciones sociales mediadas por imágenes, es obra de:",
+  "opciones": {
+   "a": "John Berger",
+   "b": "Walter Benjamin",
+   "c": "Guy Debord",
+   "d": "Theodor W. Adorno"
+  },
+  "correcta": "c",
+  "cita": "Tema 4, apdo. 4.4",
+  "explicacion": "Berger escribió Modos de ver (1972).",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B076",
+  "enunciado": "La idea de male gaze (mirada masculina) en el cine fue acuñada en 1975 por:",
+  "opciones": {
+   "a": "John Berger",
+   "b": "Barbara Kruger",
+   "c": "Elisabeth Noelle-Neumann",
+   "d": "Laura Mulvey"
+  },
+  "correcta": "d",
+  "cita": "Tema 4, apdo. 4.4",
+  "explicacion": "Berger había analizado en Modos de ver la mirada masculina sobre la mujer en la publicidad y el desnudo.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B077",
+  "enunciado": "El concepto de burbuja de filtro (2011), ligado a la personalización algorítmica, se debe a:",
+  "opciones": {
+   "a": "Eli Pariser",
+   "b": "Manuel Castells",
+   "c": "Henry Jenkins",
+   "d": "Maxwell McCombs"
+  },
+  "correcta": "a",
+  "cita": "Tema 4, apdo. 4.4",
+  "explicacion": "Jenkins es la narrativa transmedia; McCombs, la agenda-setting.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B078",
+  "enunciado": "El modelo publicitario AIDA significa:",
+  "opciones": {
+   "a": "análisis, idea, diseño y anuncio",
+   "b": "atención, interés, deseo y acción",
+   "c": "atención, imagen, difusión y audiencia",
+   "d": "argumento, interés, decisión y adquisición"
+  },
+  "correcta": "b",
+  "cita": "Tema 4, apdo. 4.5 (publicidad)",
+  "explicacion": "Se atribuye a Elias St. Elmo Lewis (finales del siglo XIX).",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B079",
+  "enunciado": "En el análisis de un anuncio, el código que estudia las distancias entre personajes y con el espectador es el:",
+  "opciones": {
+   "a": "kinésico",
+   "b": "escenográfico",
+   "c": "proxémico",
+   "d": "tipográfico"
+  },
+  "correcta": "c",
+  "cita": "Tema 4, apdo. 4.5 (tabla de códigos)",
+  "explicacion": "El kinésico estudia gestos y posturas; el escenográfico, decorado y vestuario.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B080",
+  "enunciado": "La ley que regula hoy los servicios de comunicación audiovisual, incluidas las plataformas de intercambio de vídeos, es la:",
+  "opciones": {
+   "a": "Ley 34/1988, de 11 de noviembre, General de Publicidad",
+   "b": "Ley 7/2010, de Comunicación Audiovisual",
+   "c": "Ley 3/1991, de Competencia Desleal",
+   "d": "Ley 13/2022, General de Comunicación Audiovisual"
+  },
+  "correcta": "d",
+  "cita": "Ley 13/2022, de 7 de julio; Tema 4, apdo. 4.5 (marco legal)",
+  "explicacion": "La Ley 34/1988 regula la publicidad ilícita.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B081",
+  "enunciado": "El «instante decisivo» (1952) como concepto fotográfico se asocia a:",
+  "opciones": {
+   "a": "Henri Cartier-Bresson",
+   "b": "Robert Capa",
+   "c": "Ansel Adams y Fred Archer",
+   "d": "Cindy Sherman"
+  },
+  "correcta": "a",
+  "cita": "Tema 4, apdo. 4.6 (fotografía)",
+  "explicacion": "Capa es autor de Muerte de un miliciano (1936).",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B082",
+  "enunciado": "La declaración de la UNESCO de 1982 que defendió la educación en medios es la Declaración de:",
+  "opciones": {
+   "a": "Bolonia",
+   "b": "Grünwald",
+   "c": "Salamanca",
+   "d": "Incheon"
+  },
+  "correcta": "b",
+  "cita": "Tema 4, apdo. 4.7",
+  "explicacion": "Hoy la UNESCO habla de alfabetización mediática e informacional.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B083",
+  "enunciado": "El colectivo español que desde 1964 reinterpretó la historia del arte con lenguaje pop fue:",
+  "opciones": {
+   "a": "El Paso",
+   "b": "Dau al Set de Barcelona",
+   "c": "Equipo Crónica",
+   "d": "Equipo 57"
+  },
+  "correcta": "c",
+  "cita": "Tema 4, apdo. 4.8",
+  "explicacion": "El Paso (1957) es el grupo del arte informal.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B084",
+  "enunciado": "La obra Sin título (Tu cuerpo es un campo de batalla), de 1989, que usa el lenguaje del cartel publicitario, es de:",
+  "opciones": {
+   "a": "Cindy Sherman",
+   "b": "Guerrilla Girls",
+   "c": "Hannah Höch",
+   "d": "Barbara Kruger"
+  },
+  "correcta": "d",
+  "cita": "Tema 4, apdo. 4.8",
+  "explicacion": "Las Guerrilla Girls hicieron en 1989 su cartel sobre las mujeres en el Metropolitan.",
+  "seccion": "4. Tema 4. Los medios de comunicación de masas. Códigos en la comunicación visual. Funciones sociales y culturales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 4
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B085",
+  "enunciado": "Para Arnheim, la diferencia entre figura (shape) y forma (form) es que la forma es:",
+  "opciones": {
+   "a": "la configuración en cuanto representa algo",
+   "b": "el límite que separa la figura del fondo",
+   "c": "la organización interna de las partes",
+   "d": "el tamaño y la posición de la figura"
+  },
+  "correcta": "a",
+  "cita": "Arnheim, Arte y percepción visual; Tema 5, apdo. 5.2",
+  "explicacion": "El límite es el contorno; la organización interna, la estructura.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B086",
+  "enunciado": "El hueco entre dos figuras, en la clasificación de la forma por su relación con el fondo, es una forma:",
+  "opciones": {
+   "a": "abierta",
+   "b": "negativa",
+   "c": "orgánica",
+   "d": "artificial"
+  },
+  "correcta": "b",
+  "cita": "Tema 5, apdo. 5.2 (clasificación)",
+  "explicacion": "Las positivas son llenas (la silueta) y las negativas, vacíos.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B087",
+  "enunciado": "El experimento «bouba/kiki», réplica del de Köhler, fue realizado en 2001 por:",
+  "opciones": {
+   "a": "Bruner y Goodman",
+   "b": "Simons y Chabris",
+   "c": "Ramachandran y Hubbard",
+   "d": "Moshe Bar y Maital Neta"
+  },
+  "correcta": "c",
+  "cita": "Tema 5, apdo. 5.2",
+  "explicacion": "Mostró correspondencias formales similares en distintas lenguas.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B088",
+  "enunciado": "El reflejo en un espejo es, según la clasificación del temario, una imagen:",
+  "opciones": {
+   "a": "mental",
+   "b": "creada",
+   "c": "simbólica",
+   "d": "natural"
+  },
+  "correcta": "d",
+  "cita": "Tema 5, apdo. 5.3",
+  "explicacion": "La mental es la que imaginamos o recordamos; la creada, el dibujo, la foto o la imagen digital.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B089",
+  "enunciado": "En la escala de iconicidad de Villafañe, la fotografía en color ocupa el grado:",
+  "opciones": {
+   "a": "8",
+   "b": "11",
+   "c": "6",
+   "d": "4"
+  },
+  "correcta": "a",
+  "cita": "Villafañe (1985); Tema 5, apdo. 5.4",
+  "explicacion": "11: imagen natural; 6: pintura realista; 4: pictograma.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B090",
+  "enunciado": "La película El sol del membrillo (1992), de Víctor Erice, muestra pintando a:",
+  "opciones": {
+   "a": "Joaquín Sorolla",
+   "b": "Antonio López",
+   "c": "Esteban Vicente",
+   "d": "Antonio Saura"
+  },
+  "correcta": "b",
+  "cita": "Tema 5, apdo. 5.4",
+  "explicacion": "Se cita como ejemplo de realismo de alta iconicidad.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B091",
+  "enunciado": "La serie de árboles de Mondrian (Árbol rojo, Árbol gris, Manzano en flor) ilustra:",
+  "opciones": {
+   "a": "el paso del cubismo al impresionismo de color",
+   "b": "la aplicación de la perspectiva aérea",
+   "c": "el paso de lo figurativo a la abstracción",
+   "d": "el uso de la mezcla óptica de color"
+  },
+  "correcta": "c",
+  "cita": "Tema 5, apdo. 5.4",
+  "explicacion": "Muestra la abstracción como síntesis formal progresiva (1908-1912).",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B092",
+  "enunciado": "Pájaro en el espacio (1923), que reduce el ave a la idea de vuelo, es de:",
+  "opciones": {
+   "a": "Henry Moore",
+   "b": "Naum Gabo",
+   "c": "Julio González Pellicer",
+   "d": "Constantin Brâncuşi"
+  },
+  "correcta": "d",
+  "cita": "Tema 5, apdo. 5.4",
+  "explicacion": "Es un ejemplo de abstracción como síntesis de la forma.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B093",
+  "enunciado": "Daniel Berlyne describió la relación entre preferencia estética y complejidad como:",
+  "opciones": {
+   "a": "una curva en U invertida",
+   "b": "una relación lineal creciente",
+   "c": "una relación lineal decreciente",
+   "d": "una medida M = O/C"
+  },
+  "correcta": "a",
+  "cita": "Berlyne, Aesthetics and Psychobiology (1971); Tema 5, apdo. 5.5",
+  "explicacion": "Agrada lo medianamente complejo. M = O/C es la medida de Birkhoff.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B094",
+  "enunciado": "Gustav Fechner, pionero de la estética experimental, estudió en 1876:",
+  "opciones": {
+   "a": "el reconocimiento de rostros",
+   "b": "la preferencia por ciertos rectángulos",
+   "c": "los movimientos oculares ante cuadros",
+   "d": "la preferencia por objetos curvos"
+  },
+  "correcta": "b",
+  "cita": "Fechner, Vorschule der Ästhetik (1876); Tema 5, apdo. 5.5",
+  "explicacion": "Entre ellos el áureo, con resultados discutidos después. Los objetos curvos los estudiaron Bar y Neta (2006).",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B095",
+  "enunciado": "En la figura ambigua rata-hombre (Bugelski y Alampay, 1961), quien ha visto antes imágenes de animales tiende a ver la rata. Es un ejemplo de:",
+  "opciones": {
+   "a": "constancia de forma",
+   "b": "ley de proximidad",
+   "c": "disposición perceptiva o expectativa",
+   "d": "efecto de desplazamiento del pico"
+  },
+  "correcta": "c",
+  "cita": "Tema 5, apdo. 5.6",
+  "explicacion": "Es un factor subjetivo de la apreciación formal (set perceptivo).",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B096",
+  "enunciado": "Hermann Rorschach convirtió en 1921 las manchas de tinta en:",
+  "opciones": {
+   "a": "un método de enseñanza del dibujo",
+   "b": "una ilusión de contorno subjetivo",
+   "c": "una técnica de estampación artística",
+   "d": "un test psicológico de proyección"
+  },
+  "correcta": "d",
+  "cita": "Tema 5, apdo. 5.6",
+  "explicacion": "Ante formas ambiguas proyectamos contenidos propios.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B097",
+  "enunciado": "La tendencia a ver caras en enchufes o nubes se llama:",
+  "opciones": {
+   "a": "pareidolia",
+   "b": "anamorfosis",
+   "c": "sinestesia",
+   "d": "isoluminancia"
+  },
+  "correcta": "a",
+  "cita": "Tema 5, apdo. 5.6",
+  "explicacion": "El cerebro tiene un área especializada en rostros, el área fusiforme de las caras (Kanwisher, 1997).",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B098",
+  "enunciado": "Según Lowenfeld, el alumnado de 12 a 14 años se encuentra en la etapa:",
+  "opciones": {
+   "a": "esquemática",
+   "b": "pseudonaturalista",
+   "c": "preesquemática",
+   "d": "del garabateo"
+  },
+  "correcta": "b",
+  "cita": "Lowenfeld y Brittain, Desarrollo de la capacidad creadora; Tema 5, apdo. 5.6",
+  "explicacion": "Es una etapa muy crítica con los propios dibujos, que valora el realismo.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B099",
+  "enunciado": "El debate sobre si las imágenes mentales son representaciones parecidas a imágenes enfrentó a Kosslyn con:",
+  "opciones": {
+   "a": "Rudolf Arnheim",
+   "b": "Ernst Gombrich",
+   "c": "Zenon Pylyshyn",
+   "d": "Semir Zeki"
+  },
+  "correcta": "c",
+  "cita": "Tema 5, apdo. 5.7",
+  "explicacion": "Pylyshyn sostenía que todo se reduce a descripciones proposicionales.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B100",
+  "enunciado": "En los niveles de Panofsky, identificar «un hombre con un cuchillo» corresponde al nivel:",
+  "opciones": {
+   "a": "iconográfico",
+   "b": "iconológico",
+   "c": "simbólico",
+   "d": "preiconográfico"
+  },
+  "correcta": "d",
+  "cita": "Panofsky, Estudios sobre iconología (1939); Tema 5, apdo. 5.7",
+  "explicacion": "Reconocer el tema convencional (Judit y Holofernes) es el nivel iconográfico.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B101",
+  "enunciado": "El Atlas Mnemosyne (1924-1929), sobre la pervivencia de las imágenes, es obra de:",
+  "opciones": {
+   "a": "Aby Warburg",
+   "b": "Erwin Panofsky",
+   "c": "Alois Riegl",
+   "d": "Ernst Kris"
+  },
+  "correcta": "a",
+  "cita": "Tema 5, apdo. 5.7",
+  "explicacion": "Warburg estudió la memoria y la transmisión de las imágenes.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B102",
+  "enunciado": "Según Ramachandran y Hirstein, la caricatura se reconoce mejor que la imagen fiel por el principio de:",
+  "opciones": {
+   "a": "constancia de forma",
+   "b": "desplazamiento del pico",
+   "c": "pregnancia o buena forma",
+   "d": "isomorfismo"
+  },
+  "correcta": "b",
+  "cita": "Ramachandran y Hirstein, The Science of Art (1999); Tema 5, apdo. 5.7",
+  "explicacion": "La caricatura exagera los rasgos distintivos.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B103",
+  "enunciado": "David Freedberg y Vittorio Gallese (2007) relacionaron la empatía ante la obra de arte con:",
+  "opciones": {
+   "a": "los detectores de rasgos de V1",
+   "b": "la teoría de la inversión",
+   "c": "las neuronas espejo",
+   "d": "el área V4 del color"
+  },
+  "correcta": "c",
+  "cita": "Tema 5, apdo. 5.7",
+  "explicacion": "Citan el gesto de los Esclavos de Miguel Ángel o los cortes de Fontana.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B104",
+  "enunciado": "La serie Untitled Film Stills (1977-1980), sobre la imagen como construcción de identidad, es de:",
+  "opciones": {
+   "a": "Barbara Kruger",
+   "b": "Frida Kahlo",
+   "c": "Louise Bourgeois",
+   "d": "Cindy Sherman"
+  },
+  "correcta": "d",
+  "cita": "Tema 5, apdo. 5.7 (psicología social de la imagen)",
+  "explicacion": "Sherman se fotografía encarnando estereotipos femeninos del cine.",
+  "seccion": "5. Tema 5. Forma e imagen. Factores objetivos y subjetivos en la apreciación formal. Psicología de la imagen",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 5
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B105",
+  "enunciado": "El formato horizontal o apaisado se asocia expresivamente a:",
+  "opciones": {
+   "a": "estabilidad, reposo y amplitud",
+   "b": "elevación, tensión y espiritualidad",
+   "c": "neutralidad y estatismo",
+   "d": "ruptura y dinamismo"
+  },
+  "correcta": "a",
+  "cita": "Tema 6, apdo. 6.3 (tabla de formatos)",
+  "explicacion": "El vertical expresa elevación; el cuadrado, neutralidad; el irregular, ruptura.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B106",
+  "enunciado": "El Tondo Doni (h. 1506-1507) es un ejemplo de formato:",
+  "opciones": {
+   "a": "irregular",
+   "b": "circular",
+   "c": "cuadrado",
+   "d": "vertical"
+  },
+  "correcta": "b",
+  "cita": "Tema 6, apdo. 6.3",
+  "explicacion": "El tondo expresa unidad, perfección y giro.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B107",
+  "enunciado": "Los lienzos recortados (shaped canvas) se asocian a:",
+  "opciones": {
+   "a": "Edgar Degas",
+   "b": "Piet Mondrian",
+   "c": "Frank Stella",
+   "d": "Jackson Pollock"
+  },
+  "correcta": "c",
+  "cita": "Tema 6, apdo. 6.3",
+  "explicacion": "Son formatos irregulares que expresan ruptura y dinamismo.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B108",
+  "enunciado": "Degas, influido por la fotografía y la estampa japonesa, daba sensación de instantánea mediante:",
+  "opciones": {
+   "a": "la composición simétrica y central",
+   "b": "el formato circular",
+   "c": "la perspectiva con punto de fuga central",
+   "d": "el corte de figuras en los bordes"
+  },
+  "correcta": "d",
+  "cita": "Tema 6, apdo. 6.3 (encuadre)",
+  "explicacion": "Ejemplo: La clase de danza (1874).",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B109",
+  "enunciado": "Según Arnheim, el esqueleto estructural de un formato rectangular está formado por:",
+  "opciones": {
+   "a": "el centro, los ejes y las diagonales",
+   "b": "los tercios y sus cruces",
+   "c": "la retícula modular del diseño suizo",
+   "d": "el punto de fuga y la línea de horizonte"
+  },
+  "correcta": "a",
+  "cita": "Arnheim, Arte y percepción visual (1954); Tema 6, apdo. 6.4",
+  "explicacion": "Un elemento sobre esas líneas parece estable; fuera de ellas, genera tensión.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B110",
+  "enunciado": "La obra en la que Arnheim desarrolla la tensión entre composición centrada y excéntrica es:",
+  "opciones": {
+   "a": "El pensamiento visual (1969)",
+   "b": "El poder del centro (1982)",
+   "c": "Arte e ilusión (1960)",
+   "d": "La sintaxis de la imagen (1973)"
+  },
+  "correcta": "b",
+  "cita": "Tema 6, apdo. 6.4",
+  "explicacion": "Arte e ilusión es de Gombrich y La sintaxis de la imagen, de Dondis.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B111",
+  "enunciado": "El principio de la palanca en la composición explica que:",
+  "opciones": {
+   "a": "los elementos grandes deben ir siempre en el centro del formato",
+   "b": "la simetría es la única forma de equilibrio",
+   "c": "un elemento pequeño y lejano equilibra uno grande cercano",
+   "d": "el peso visual no depende de la posición"
+  },
+  "correcta": "c",
+  "cita": "Tema 6, apdo. 6.4",
+  "explicacion": "Funciona como una balanza romana.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B112",
+  "enunciado": "En el peso visual, a igualdad de tamaño, pesa más un color:",
+  "opciones": {
+   "a": "frío y apagado",
+   "b": "neutro y claro",
+   "c": "frío y desaturado",
+   "d": "cálido y saturado"
+  },
+  "correcta": "d",
+  "cita": "Tema 6, apdo. 6.4 (tabla de peso visual)",
+  "explicacion": "El rojo pesa más que un azul apagado.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B113",
+  "enunciado": "El equilibrio radial, en el que los elementos se organizan alrededor de un centro, se ejemplifica en:",
+  "opciones": {
+   "a": "los rosetones góticos",
+   "b": "las fachadas clásicas",
+   "c": "la estampa japonesa",
+   "d": "La clase de danza de Degas"
+  },
+  "correcta": "a",
+  "cita": "Tema 6, apdo. 6.5",
+  "explicacion": "También los mandalas. Las fachadas clásicas son equilibrio simétrico.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B114",
+  "enunciado": "Los biombos de los Pinos de Hasegawa Tōhaku se citan como ejemplo de:",
+  "opciones": {
+   "a": "la composición en aspa o X",
+   "b": "el vacío o espacio negativo como protagonista",
+   "c": "el trazado regulador áureo de Pacioli",
+   "d": "la jerarquía central del Pantocrátor románico"
+  },
+  "correcta": "b",
+  "cita": "Tema 6, apdo. 6.5",
+  "explicacion": "En la pintura de tinta japonesa los vacíos también componen.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B115",
+  "enunciado": "En La última cena de Leonardo, composición simétrica, el punto de fuga se sitúa en:",
+  "opciones": {
+   "a": "la mano de Judas",
+   "b": "la ventana izquierda",
+   "c": "la cabeza de Cristo",
+   "d": "el borde inferior"
+  },
+  "correcta": "c",
+  "cita": "Tema 6, apdo. 6.6 (tabla de esquemas)",
+  "explicacion": "Refuerza el orden, la solemnidad y la jerarquía.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B116",
+  "enunciado": "La Virgen del prado (1505-1506) de Rafael es ejemplo de esquema:",
+  "opciones": {
+   "a": "en X o aspa",
+   "b": "diagonal ascendente",
+   "c": "reticular modular",
+   "d": "triangular o piramidal"
+  },
+  "correcta": "d",
+  "cita": "Tema 6, apdo. 6.6",
+  "explicacion": "Transmite estabilidad, monumentalidad y unidad.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B117",
+  "enunciado": "Los fusilamientos del 3 de mayo (1814) de Goya se organizan, según el temario, mediante un esquema:",
+  "opciones": {
+   "a": "en X por cruce de diagonales",
+   "b": "triangular o piramidal estable",
+   "c": "circular envolvente",
+   "d": "reticular"
+  },
+  "correcta": "a",
+  "cita": "Tema 6, apdo. 6.6",
+  "explicacion": "El esquema en aspa genera fuerza centrípeta y tensión.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B118",
+  "enunciado": "El nombre de «regla de los tercios» aparece por escrito en 1797 en la obra de:",
+  "opciones": {
+   "a": "Luca Pacioli",
+   "b": "John Thomas Smith",
+   "c": "Jay Hambidge",
+   "d": "William Hogarth"
+  },
+  "correcta": "b",
+  "cita": "Smith, Remarks on Rural Scenery (1797); Tema 6, apdo. 6.6",
+  "explicacion": "Pacioli escribió De divina proportione (1509); Hambidge, la simetría dinámica (1920).",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B119",
+  "enunciado": "El sistema de medidas basado en la figura humana y la sección áurea, propuesto en 1948, es:",
+  "opciones": {
+   "a": "la simetría dinámica de Hambidge",
+   "b": "la retícula de Müller-Brockmann",
+   "c": "el Modulor de Le Corbusier",
+   "d": "el canon de Policleto"
+  },
+  "correcta": "c",
+  "cita": "Tema 6, apdo. 6.6",
+  "explicacion": "Müller-Brockmann publicó Sistemas de retículas en 1981.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B120",
+  "enunciado": "En pantallas, el recorrido de lectura habitual en páginas con mucho texto se describe con la forma de la letra:",
+  "opciones": {
+   "a": "Z",
+   "b": "S",
+   "c": "L",
+   "d": "F"
+  },
+  "correcta": "d",
+  "cita": "Tema 6, apdo. 6.7 (diseño gráfico)",
+  "explicacion": "El recorrido en Z se asocia a páginas con poco texto.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B121",
+  "enunciado": "En la imagen en movimiento, dejar espacio en la dirección en la que mira o se mueve el personaje se llama:",
+  "opciones": {
+   "a": "aire o espacio de mirada",
+   "b": "fuera de campo",
+   "c": "profundidad de campo",
+   "d": "encuadre en contrapicado"
+  },
+  "correcta": "a",
+  "cita": "Tema 6, apdo. 6.7",
+  "explicacion": "Es una de las claves compositivas del encuadre audiovisual.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B122",
+  "enunciado": "En la composición, una diagonal ascendente es la que va de:",
+  "opciones": {
+   "a": "arriba a la izquierda a abajo a la derecha",
+   "b": "abajo a la izquierda a arriba a la derecha",
+   "c": "el centro hacia las cuatro esquinas",
+   "d": "arriba a la derecha a abajo a la izquierda"
+  },
+  "correcta": "b",
+  "cita": "Tema 6, apdo. 6.7 (la línea)",
+  "explicacion": "Se percibe como subida; la descendente, como caída.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B123",
+  "enunciado": "Nighthawks (1942) de Edward Hopper se cita como ejemplo de la expresividad de:",
+  "opciones": {
+   "a": "el acento de color saturado",
+   "b": "la composición radial",
+   "c": "el espacio vacío como soledad",
+   "d": "la clave tonal alta"
+  },
+  "correcta": "c",
+  "cita": "Tema 6, apdo. 6.7",
+  "explicacion": "El vacío da aire, respiro o aislamiento expresivo.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B124",
+  "enunciado": "La composición all-over, sin centro ni jerarquía, se asocia a:",
+  "opciones": {
+   "a": "Rafael",
+   "b": "Piero della Francesca",
+   "c": "Yasujirō Ozu",
+   "d": "Jackson Pollock"
+  },
+  "correcta": "d",
+  "cita": "Tema 6, apdo. 6.8",
+  "explicacion": "Es una de las formas en que la composición del siglo XX se independiza de la representación.",
+  "seccion": "6. Tema 6. Forma y composición. Expresividad de los elementos formales en el campo visual",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 6
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B125",
+  "enunciado": "La forma tridimensional se diferencia de la bidimensional en que:",
+  "opciones": {
+   "a": "se percibe desde muchos puntos de vista y con el tacto",
+   "b": "solo puede sugerir el volumen mediante el claroscuro y la perspectiva",
+   "c": "se percibe de un vistazo desde un único punto",
+   "d": "su espacio es siempre ilusorio"
+  },
+  "correcta": "a",
+  "cita": "Tema 7, apdo. 7.2 (tabla)",
+  "explicacion": "La bidimensional se ve de un vistazo y su volumen y espacio son sugeridos.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B126",
+  "enunciado": "Según Wong, una estructura con cierta regularidad pero con irregularidades es:",
+  "opciones": {
+   "a": "formal",
+   "b": "semiformal",
+   "c": "informal",
+   "d": "inactiva"
+  },
+  "correcta": "b",
+  "cita": "Wong, Fundamentos del diseño; Tema 7, apdo. 7.3",
+  "explicacion": "La formal es regular y matemática; la informal no tiene líneas estructurales.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B127",
+  "enunciado": "Una estructura cuyas líneas sirven para colocar los módulos pero no los dividen ni se ven es:",
+  "opciones": {
+   "a": "activa",
+   "b": "semiformal",
+   "c": "inactiva",
+   "d": "visible"
+  },
+  "correcta": "c",
+  "cita": "Tema 7, apdo. 7.3",
+  "explicacion": "En la activa las líneas dividen el espacio e interactúan con los módulos.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B128",
+  "enunciado": "En la terminología del diseño modular, la agrupación de módulos que se repite como unidad es el:",
+  "opciones": {
+   "a": "submódulo",
+   "b": "motivo",
+   "c": "intervalo",
+   "d": "supermódulo"
+  },
+  "correcta": "d",
+  "cita": "Tema 7, apdo. 7.4",
+  "explicacion": "El submódulo es una parte del módulo.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B129",
+  "enunciado": "Una red que combina varios polígonos regulares, como octógonos y cuadrados, es una red:",
+  "opciones": {
+   "a": "semirregular",
+   "b": "regular",
+   "c": "deformada",
+   "d": "informal"
+  },
+  "correcta": "a",
+  "cita": "Tema 7, apdo. 7.4",
+  "explicacion": "Las regulares usan un solo polígono (triángulo, cuadrado o hexágono).",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B130",
+  "enunciado": "La obra de Escher que convierte progresivamente el fondo en figura es:",
+  "opciones": {
+   "a": "Belvedere (1958)",
+   "b": "Día y noche (1938)",
+   "c": "Cascada (1961)",
+   "d": "Relatividad (1953)"
+  },
+  "correcta": "b",
+  "cita": "Tema 7, apdo. 7.4",
+  "explicacion": "Belvedere y Cascada son figuras imposibles.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B131",
+  "enunciado": "La Guitarra (1912) de Picasso, construida con planos de cartón, ejemplifica la organización tridimensional por:",
+  "opciones": {
+   "a": "masa o bloque",
+   "b": "líneas o barras",
+   "c": "planos",
+   "d": "módulos apilados"
+  },
+  "correcta": "c",
+  "cita": "Tema 7, apdo. 7.5",
+  "explicacion": "Los planos delimitan el espacio por plegado, corte o ensamblaje.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B132",
+  "enunciado": "La expresión «dibujar en el espacio» con hierro forjado se asocia a:",
+  "opciones": {
+   "a": "Constantin Brâncuşi",
+   "b": "Henry Moore",
+   "c": "Sol LeWitt",
+   "d": "Julio González"
+  },
+  "correcta": "d",
+  "cita": "Tema 7, apdo. 7.5 (líneas o barras)",
+  "explicacion": "Es organización tridimensional por líneas.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B133",
+  "enunciado": "Pierced Form (1931), que perfora la masa, es obra de:",
+  "opciones": {
+   "a": "Barbara Hepworth",
+   "b": "Louise Bourgeois",
+   "c": "Naum Gabo",
+   "d": "Jorge Oteiza"
+  },
+  "correcta": "a",
+  "cita": "Tema 7, apdo. 7.5 (espacio y vacío)",
+  "explicacion": "Junto con Henry Moore, Hepworth hizo del hueco un elemento activo.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B134",
+  "enunciado": "El Peine del viento (San Sebastián, 1977) es una obra de:",
+  "opciones": {
+   "a": "Jorge Oteiza",
+   "b": "Eduardo Chillida",
+   "c": "Julio González",
+   "d": "Baltasar Lobo"
+  },
+  "correcta": "b",
+  "cita": "Tema 7, apdo. 7.5",
+  "explicacion": "Chillida trabaja el espacio interior y el horizonte.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B135",
+  "enunciado": "Incomplete Open Cubes (1974), un ejemplo de estructura modular tridimensional, es de:",
+  "opciones": {
+   "a": "Donald Judd",
+   "b": "Buckminster Fuller",
+   "c": "Sol LeWitt",
+   "d": "Carl Andre"
+  },
+  "correcta": "c",
+  "cita": "Tema 7, apdo. 7.5",
+  "explicacion": "Fuller es el autor de las cúpulas geodésicas.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B136",
+  "enunciado": "El escultor zamorano con museo en Zamora que trabajó la síntesis de volúmenes orgánicos es:",
+  "opciones": {
+   "a": "Gregorio Fernández",
+   "b": "Esteban Vicente",
+   "c": "Pablo Serrano",
+   "d": "Baltasar Lobo"
+  },
+  "correcta": "d",
+  "cita": "Tema 7, apdo. 7.5 (patrimonio de Castilla y León)",
+  "explicacion": "Nació en Cerecinos de Campos (1910) y murió en París (1993).",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B137",
+  "enunciado": "El término morfología, para el estudio de la forma de los seres vivos, lo introdujo:",
+  "opciones": {
+   "a": "Goethe",
+   "b": "D'Arcy Thompson",
+   "c": "Ernst Haeckel",
+   "d": "Charles Darwin"
+  },
+  "correcta": "a",
+  "cita": "Tema 7, apdo. 7.6",
+  "explicacion": "Lo introdujo a finales del siglo XVIII.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B138",
+  "enunciado": "Las láminas de radiolarios de Formas artísticas de la naturaleza (1899-1904), que influyeron en el modernismo, son de:",
+  "opciones": {
+   "a": "Karl Blossfeldt",
+   "b": "Ernst Haeckel",
+   "c": "Benoît Mandelbrot",
+   "d": "D'Arcy Thompson"
+  },
+  "correcta": "b",
+  "cita": "Tema 7, apdo. 7.6",
+  "explicacion": "Blossfeldt publicó fotografías de plantas en Formas originarias del arte (1928).",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B139",
+  "enunciado": "La autosemejanza en helechos, costas y ramificaciones fue estudiada por Mandelbrot como geometría:",
+  "opciones": {
+   "a": "proyectiva",
+   "b": "descriptiva",
+   "c": "fractal",
+   "d": "áurea"
+  },
+  "correcta": "c",
+  "cita": "Mandelbrot, La geometría fractal de la naturaleza (1982); Tema 7, apdo. 7.6",
+  "explicacion": "Es uno de los modelos de estructura natural.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B140",
+  "enunciado": "Gaudí estudió las catenarias mediante:",
+  "opciones": {
+   "a": "paraboloides hiperbólicos de hormigón armado",
+   "b": "tensoestructuras de cables y membranas",
+   "c": "cúpulas geodésicas de barras",
+   "d": "una maqueta polifunicular para la Colonia Güell"
+  },
+  "correcta": "d",
+  "cita": "Tema 7, apdo. 7.6",
+  "explicacion": "Los paraboloides son de Candela, las tensoestructuras de Frei Otto y las geodésicas de Fuller.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B141",
+  "enunciado": "El restaurante Los Manantiales (Xochimilco, 1958), con paraboloides hiperbólicos de hormigón, es de:",
+  "opciones": {
+   "a": "Félix Candela",
+   "b": "Frei Otto",
+   "c": "Antoni Gaudí",
+   "d": "Louis Kahn"
+  },
+  "correcta": "a",
+  "cita": "Tema 7, apdo. 7.6",
+  "explicacion": "Frei Otto hizo la cubierta del Estadio Olímpico de Múnich (1972).",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B142",
+  "enunciado": "En las interrelaciones de Wong, cuando dos formas se superponen y ambas son transparentes de modo que se ven los dos contornos, hay:",
+  "opciones": {
+   "a": "superposición",
+   "b": "penetración",
+   "c": "unión",
+   "d": "coincidencia"
+  },
+  "correcta": "b",
+  "cita": "Tema 7, apdo. 7.8 (tabla)",
+  "explicacion": "En la superposición una forma oculta parcialmente a la otra.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B143",
+  "enunciado": "La interrelación de Wong en la que una forma invisible resta una parte de la visible es la:",
+  "opciones": {
+   "a": "intersección",
+   "b": "unión",
+   "c": "sustracción",
+   "d": "distanciamiento"
+  },
+  "correcta": "c",
+  "cita": "Tema 7, apdo. 7.8",
+  "explicacion": "En la intersección solo se ve la parte común.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B144",
+  "enunciado": "Las líneas que recorren la superficie de un volumen como meridianos y paralelos (cross-contour) son un recurso para analizar:",
+  "opciones": {
+   "a": "la silueta y los espacios negativos",
+   "b": "las proporciones mediante cánones",
+   "c": "la intersección de dos sólidos",
+   "d": "la superficie de la forma"
+  },
+  "correcta": "d",
+  "cita": "Tema 7, apdo. 7.7 (recursos de análisis)",
+  "explicacion": "Equivalen a las mallas de alambre del modelado digital.",
+  "seccion": "7. Tema 7. La forma bidimensional y tridimensional: organización y estructura. Recursos para su análisis. Interacciones formales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 7
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B145",
+  "enunciado": "Según los fundamentos perceptivos del estatismo y el dinamismo, la línea oblicua se percibe como:",
+  "opciones": {
+   "a": "a punto de caer o de levantarse",
+   "b": "la posición de reposo",
+   "c": "un equilibrio activo y estable",
+   "d": "una forma neutra sin tensión"
+  },
+  "correcta": "a",
+  "cita": "Tema 10, apdo. 8.2",
+  "explicacion": "La horizontal es reposo y la vertical, equilibrio activo.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B146",
+  "enunciado": "Lessing aconsejaba al artista elegir el instante que más deja imaginar el antes y el después, al que se llama:",
+  "opciones": {
+   "a": "instante decisivo",
+   "b": "momento fecundo",
+   "c": "momento de iluminación",
+   "d": "punto de máxima tensión"
+  },
+  "correcta": "b",
+  "cita": "Lessing, Laocoonte (1766); Tema 10, apdo. 8.2",
+  "explicacion": "El instante decisivo es un concepto fotográfico de Cartier-Bresson.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B147",
+  "enunciado": "La ley de la frontalidad es característica de la forma estática en:",
+  "opciones": {
+   "a": "la escultura helenística",
+   "b": "el arte cinético",
+   "c": "la escultura egipcia",
+   "d": "la escultura barroca"
+  },
+  "correcta": "c",
+  "cita": "Tema 10, apdo. 8.3",
+  "explicacion": "Figuras sedentes y bloques compactos, como las estatuas de Kefrén.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B148",
+  "enunciado": "Los Penetrables de Jesús Rafael Soto ejemplifican el tipo de movimiento:",
+  "opciones": {
+   "a": "real o físico",
+   "b": "sugerido",
+   "c": "aparente",
+   "d": "del espectador"
+  },
+  "correcta": "d",
+  "cita": "Tema 10, apdo. 8.4 (tipos de movimiento)",
+  "explicacion": "La obra cambia al desplazarse quien la mira.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B149",
+  "enunciado": "Una obra de op art que parece vibrar aunque esté quieta muestra un movimiento:",
+  "opciones": {
+   "a": "virtual o aparente",
+   "b": "real",
+   "c": "del espectador",
+   "d": "representado por líneas cinéticas"
+  },
+  "correcta": "a",
+  "cita": "Tema 10, apdo. 8.4",
+  "explicacion": "El sistema visual percibe movimiento en una obra inmóvil.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B150",
+  "enunciado": "El rapto de las sabinas (1579-1583) de Giambologna es ejemplo de:",
+  "opciones": {
+   "a": "ley de la frontalidad",
+   "b": "figura serpentinata",
+   "c": "contrapposto clásico",
+   "d": "composición cerrada"
+  },
+  "correcta": "b",
+  "cita": "Tema 10, apdo. 8.4 (tabla de recursos)",
+  "explicacion": "Las curvas y espirales sugieren movimiento.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B151",
+  "enunciado": "El contrapposto como recurso de dinamismo se ejemplifica en:",
+  "opciones": {
+   "a": "la estatua de Kefrén",
+   "b": "la Victoria de Samotracia",
+   "c": "el Doríforo de Policleto",
+   "d": "el Cristo muerto de Mantegna"
+  },
+  "correcta": "c",
+  "cita": "Tema 10, apdo. 8.4",
+  "explicacion": "La Victoria ejemplifica ropajes al viento; el Cristo muerto, el escorzo.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B152",
+  "enunciado": "Desnudo bajando una escalera n.º 2 (1912) sugiere el movimiento mediante:",
+  "opciones": {
+   "a": "el desenfoque y el barrido fotográfico",
+   "b": "el giro real de sus piezas",
+   "c": "la vibración del op art",
+   "d": "la repetición secuencial de la figura"
+  },
+  "correcta": "d",
+  "cita": "Tema 10, apdo. 8.4",
+  "explicacion": "Es obra de Marcel Duchamp.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B153",
+  "enunciado": "Formas únicas de continuidad en el espacio (1913), que usa la deformación y el estiramiento, es de:",
+  "opciones": {
+   "a": "Umberto Boccioni",
+   "b": "Giacomo Balla",
+   "c": "Gino Severini",
+   "d": "Naum Gabo"
+  },
+  "correcta": "a",
+  "cita": "Tema 10, apdo. 8.4",
+  "explicacion": "Balla pintó Dinamismo de un perro con correa (1912).",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B154",
+  "enunciado": "El Manifiesto futurista de Marinetti se publicó en Le Figaro en:",
+  "opciones": {
+   "a": "1912",
+   "b": "1909",
+   "c": "1919",
+   "d": "1905"
+  },
+  "correcta": "b",
+  "cita": "Tema 10, apdo. 8.4",
+  "explicacion": "Afirmaba que un automóvil rugiente es más bello que la Victoria de Samotracia.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B155",
+  "enunciado": "El nombre de «móviles» para las obras de Calder lo propuso:",
+  "opciones": {
+   "a": "Jean Tinguely",
+   "b": "Naum Gabo",
+   "c": "Marcel Duchamp",
+   "d": "Victor Vasarely"
+  },
+  "correcta": "c",
+  "cita": "Tema 10, apdo. 8.4",
+  "explicacion": "Lo propuso a principios de los años treinta.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B156",
+  "enunciado": "La exposición Le Mouvement (1955), clave del arte cinético, se celebró en París en la galería:",
+  "opciones": {
+   "a": "Durand-Ruel",
+   "b": "Kahnweiler",
+   "c": "Maeght",
+   "d": "Denise René"
+  },
+  "correcta": "d",
+  "cita": "Tema 10, apdo. 8.4",
+  "explicacion": "Allí se consolidó el arte cinético.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B157",
+  "enunciado": "En el ritmo, el elemento que rompe la pauta y crea un punto de interés se llama:",
+  "opciones": {
+   "a": "acento",
+   "b": "intervalo",
+   "c": "motivo",
+   "d": "pauta"
+  },
+  "correcta": "a",
+  "cita": "Tema 10, apdo. 8.5 (elementos del ritmo)",
+  "explicacion": "El intervalo es el espacio entre repeticiones; el motivo, la forma repetida.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B158",
+  "enunciado": "La alternancia de dovelas rojas y blancas en los arcos de la mezquita de Córdoba es un ejemplo de ritmo:",
+  "opciones": {
+   "a": "uniforme",
+   "b": "alterno",
+   "c": "radial",
+   "d": "libre"
+  },
+  "correcta": "b",
+  "cita": "Tema 10, apdo. 8.7",
+  "explicacion": "Alternan dos o más motivos dentro del orden.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B159",
+  "enunciado": "La sucesión 1, 1, 2, 3, 5, 8, 13, presente en la filotaxis, aparece en el Liber abaci (1202) de:",
+  "opciones": {
+   "a": "Luca Pacioli",
+   "b": "Evgraf Fiódorov",
+   "c": "Leonardo de Pisa (Fibonacci)",
+   "d": "D'Arcy Wentworth Thompson"
+  },
+  "correcta": "c",
+  "cita": "Tema 10, apdo. 8.6",
+  "explicacion": "Las espirales del girasol y de la piña aparecen en números consecutivos de la serie.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B160",
+  "enunciado": "Alan Turing explicó las rayas de la cebra o las manchas del leopardo como patrones de:",
+  "opciones": {
+   "a": "simetría con deslizamiento",
+   "b": "proporción áurea",
+   "c": "crecimiento fractal",
+   "d": "reacción-difusión"
+  },
+  "correcta": "d",
+  "cita": "Turing, The Chemical Basis of Morphogenesis (1952); Tema 10, apdo. 8.6",
+  "explicacion": "Es un ejemplo de ritmo en la naturaleza.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B161",
+  "enunciado": "Los paneles de vidrio ondulatorios de ritmo musical del convento de La Tourette se deben a:",
+  "opciones": {
+   "a": "Iannis Xenakis",
+   "b": "Paul Klee",
+   "c": "Carlos Cruz-Diez",
+   "d": "Eusebio Sempere"
+  },
+  "correcta": "a",
+  "cita": "Tema 10, apdo. 8.7 (arquitectura)",
+  "explicacion": "La Tourette (1953-1960) es obra de Le Corbusier.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B162",
+  "enunciado": "El logotipo swoosh de Nike (1971), ejemplo de forma dinámica, fue diseñado por:",
+  "opciones": {
+   "a": "Raymond Loewy",
+   "b": "Carolyn Davidson",
+   "c": "Otl Aicher",
+   "d": "Paul Rand"
+  },
+  "correcta": "b",
+  "cita": "Tema 10, apdo. 8.7 (diseño)",
+  "explicacion": "Loewy es figura del streamlining de los años treinta.",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B163",
+  "enunciado": "Berlín, sinfonía de una gran ciudad (1927), ejemplo de ritmo creado por el montaje, es de:",
+  "opciones": {
+   "a": "Dziga Vertov",
+   "b": "Serguéi Eisenstein",
+   "c": "Walter Ruttmann",
+   "d": "Norman McLaren"
+  },
+  "correcta": "c",
+  "cita": "Tema 10, apdo. 8.7 (imagen en movimiento)",
+  "explicacion": "Vertov dirigió El hombre de la cámara (1929).",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ },
+ {
+  "id": "DPERC-B164",
+  "enunciado": "Amorfa, fuga en dos colores (1912), ejemplo de analogía entre ritmo visual y musical, es de:",
+  "opciones": {
+   "a": "Wassily Kandinsky",
+   "b": "Paul Klee",
+   "c": "Piet Mondrian",
+   "d": "František Kupka"
+  },
+  "correcta": "d",
+  "cita": "Tema 10, apdo. 8.5",
+  "explicacion": "Mondrian pintó Broadway Boogie-Woogie (1942-1943).",
+  "seccion": "8. Tema 10. Forma estática y forma dinámica. El ritmo. Su expresión en la naturaleza y en las artes visuales",
+  "probable": false,
+  "temas": {
+   "sec-dibujo": 10
+  },
+  "origen": "nueva"
+ }
+]

@@ -1,0 +1,577 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "El documento administrativo: concepto, clases, redacción y copias",
+   "temas": {
+    "sacyl-aux": [
+     15
+    ],
+    "jcyl-aux": [
+     24
+    ],
+    "ayto-aux": [
+     26
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy empezamos por lo más básico del trabajo de oficina: el documento. Qué es, qué tipos hay y cómo se escribe bien."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Pues documento es un papel firmado, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Ese es el primer error. Un documento no tiene por qué ser papel. La Ley 16 de 1985, del Patrimonio Histórico, dice en su artículo 49 que es toda expresión en lenguaje natural o convencional, gráfica, sonora o en imagen, recogida en cualquier soporte, incluso los soportes informáticos."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que un PDF o la grabación de una llamada al 012 también son documentos."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Y la misma ley excluye una cosa: los ejemplares no originales de ediciones. Un libro del que se imprimen mil copias no es documento a efectos de patrimonio documental."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la ley de archivos de Castilla y León dice lo mismo?"
+    },
+    {
+     "p": "A",
+     "t": "Casi. La Ley 6 de 1991 añade que el documento es testimonio de hechos que afectan a personas o grupos. Y excluye los ejemplares múltiples de obras editadas y los bienes artísticos, arqueológicos o etnográficos."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y cuándo un documento es administrativo?"
+    },
+    {
+     "p": "A",
+     "t": "Cuando lo emite válidamente un órgano de una Administración. Lo dice el artículo 26 de la Ley 39 de 2015. Y se emite por escrito y por medios electrónicos, salvo que su naturaleza pida otra forma."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué necesita un documento electrónico para ser válido?"
+    },
+    {
+     "p": "A",
+     "t": "Cinco cosas. Un formato identificable, por ejemplo PDF. Datos que lo identifiquen. Una referencia temporal, es decir, fecha y hora. Los metadatos mínimos. Y las firmas electrónicas que correspondan."
+    },
+    {
+     "p": "B",
+     "t": "Entonces todos llevan firma."
+    },
+    {
+     "p": "A",
+     "t": "No todos. Los documentos meramente informativos y los que no forman parte de un expediente no necesitan firma. Eso sí, hay que identificar de dónde vienen. Esta pregunta ha salido en la Junta."
+    },
+    {
+     "p": "B",
+     "t": "Apuntado. Ahora las clases. Me suenan muchas palabras: oficio, certificado, informe…"
+    },
+    {
+     "p": "A",
+     "t": "La clasificación que más pregunta el tribunal es por su función. Decisión, transmisión, constancia y juicio. Y además los documentos de los ciudadanos."
+    },
+    {
+     "p": "B",
+     "t": "Decisión será la resolución."
+    },
+    {
+     "p": "A",
+     "t": "Y el acuerdo. Transmisión: los que comunican algo, como la notificación o el oficio. Constancia: los que dejan prueba, como el certificado, el acta o la diligencia. Y juicio: los que dan una opinión técnica, como el informe."
+    },
+    {
+     "p": "B",
+     "t": "Pues yo habría dicho que el certificado es de transmisión, porque se lo das a alguien."
+    },
+    {
+     "p": "A",
+     "t": "Error típico. El certificado acredita que algo consta en un archivo o registro. Por eso es de constancia. Así lo dio por bueno la Junta en 2024. Y si te preguntan qué documento usarías para comunicar hechos a otros órganos, la respuesta es el oficio. Eso cayó en Sacyl."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las notas que tomo en mi libreta? ¿Van al expediente?"
+    },
+    {
+     "p": "A",
+     "t": "No. Son información auxiliar o de apoyo. El artículo 70.4 de la Ley 39 deja fuera del expediente las notas, borradores, opiniones y resúmenes. Con una excepción: los informes, preceptivos o facultativos, que se piden antes de resolver sí entran."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué es exactamente el expediente?"
+    },
+    {
+     "p": "A",
+     "t": "El conjunto ordenado de documentos y actuaciones que sirven de antecedente y fundamento a la resolución, y las diligencias para ejecutarla. Hoy tiene formato electrónico, lleva un índice numerado y una copia electrónica certificada de la resolución."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuando se manda a otro sitio, por ejemplo al juzgado?"
+    },
+    {
+     "p": "A",
+     "t": "Va completo, foliado, autentificado y con un índice autentificado. Fíjate: índice numerado. En un examen pusieron índice no numerado para pillar."
+    },
+    {
+     "p": "B",
+     "t": "Hablemos de escribir. ¿Hay reglas?"
+    },
+    {
+     "p": "A",
+     "t": "Tres partes: encabezamiento, cuerpo y pie. En el pie, lugar, fecha, firma y, si es una resolución, el pie de recursos. Y estilo claro: frases cortas, sin arcaísmos. La Ley 2 de 2010 de Castilla y León pide que las resoluciones se redacten en términos claros y sencillos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo del lenguaje no sexista? ¿Es obligatorio?"
+    },
+    {
+     "p": "A",
+     "t": "La Ley Orgánica 3 de 2007, de igualdad, pide a los poderes públicos implantar un lenguaje no sexista en el ámbito administrativo. Es el artículo 14.11. Las técnicas concretas vienen en guías, que son recomendaciones."
+    },
+    {
+     "p": "B",
+     "t": "Dame ejemplos."
+    },
+    {
+     "p": "A",
+     "t": "En vez de los ciudadanos, la ciudadanía. En vez de el interesado, la persona interesada. En vez de los funcionarios, el personal funcionario. Y los cargos en femenino cuando los ocupa una mujer: la jefa de servicio."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo sé si una frase es sexista?"
+    },
+    {
+     "p": "A",
+     "t": "Con la regla de inversión. Cambias el género y miras si la frase suena bien. Los médicos y sus mujeres, invertido, las médicas y sus maridos. Si chirría, había sexismo. Esa fue pregunta literal de Sacyl."
+    },
+    {
+     "p": "B",
+     "t": "Una última. ¿Una fotocopia vale como el original?"
+    },
+    {
+     "p": "A",
+     "t": "Una fotocopia simple, no. Una copia auténtica, sí: tiene la misma validez y eficacia que el original, artículo 27. Pero si es copia de un documento privado, solo surte efectos administrativos. Y si pides una copia auténtica, te la deben dar en quince días."
+    },
+    {
+     "p": "B",
+     "t": "Antes de cerrar: ¿qué es la diligencia? Siempre me lío."
+    },
+    {
+     "p": "A",
+     "t": "La diligencia deja constancia de una actuación concreta dentro del expediente. Por ejemplo: se hace constar que hoy se ha recibido el informe técnico. Es de constancia, como el acta, que recoge lo que pasó en una reunión."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el interesado trae el original en papel porque se lo piden?"
+    },
+    {
+     "p": "A",
+     "t": "Como regla, no se exigen originales, artículo 28. Solo si una norma lo pide de forma excepcional. Y lo que ya tiene cualquier Administración no hay que aportarlo: la Administración lo consulta, salvo que el interesado se oponga."
+    },
+    {
+     "p": "B",
+     "t": "Quince días. Me lo grabo."
+    },
+    {
+     "p": "A",
+     "t": "Pues vamos con las tres ideas para llevarse."
+    },
+    {
+     "p": "B",
+     "t": "Venga."
+    },
+    {
+     "p": "A",
+     "t": "Una: documento es cualquier expresión en cualquier soporte, incluso informático. Dos: las clases son decisión, transmisión, constancia y juicio; el certificado es de constancia y el oficio, de transmisión. Tres: la copia auténtica vale como el original, pero la de un documento privado solo tiene efectos administrativos, y se expide en quince días."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "El registro y las oficinas de asistencia de la Junta",
+   "temas": {
+    "sacyl-aux": [
+     16
+    ],
+    "jcyl-aux": [
+     21
+    ],
+    "ayto-aux": [
+     19,
+     26
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy vamos a la ventanilla. El registro. Es lo que más vas a hacer si te toca una oficina."
+    },
+    {
+     "p": "B",
+     "t": "Registrar es poner un sello de entrada, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Era. Hoy registrar es dejar constancia oficial de lo que entra y sale de la Administración. Sirve de garantía, porque fija la fecha y hora con la que se cuentan los plazos. Sirve de control, de distribución y de información."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué ley lo regula?"
+    },
+    {
+     "p": "A",
+     "t": "La Ley 39 de 2015, artículo 16. Cada Administración tiene un Registro Electrónico General donde se asienta todo documento que se presente o se reciba en cualquier órgano. Y también puede anotar la salida de documentos oficiales."
+    },
+    {
+     "p": "B",
+     "t": "¿Dónde se publica que se crea un registro?"
+    },
+    {
+     "p": "A",
+     "t": "En el diario oficial correspondiente. Ojo: lo preguntó el Ayuntamiento de Salamanca. Y otro detalle de la Junta: en la sede figura la relación de trámites que pueden iniciarse en el registro, no finalizarse."
+    },
+    {
+     "p": "B",
+     "t": "¿Y dónde puedo presentar un escrito?"
+    },
+    {
+     "p": "A",
+     "t": "En el registro electrónico de la Administración a la que va dirigido y en el de cualquier otra. En Correos. En los consulados de España en el extranjero. En las oficinas de asistencia en materia de registros. Y donde digan otras normas."
+    },
+    {
+     "p": "B",
+     "t": "Entonces si una vecina de Béjar quiere mandar algo al Ministerio, lo puede presentar en el Ayuntamiento."
+    },
+    {
+     "p": "A",
+     "t": "Si el Ayuntamiento tiene oficina de asistencia conectada, sí. El papel se escanea y viaja por el Sistema de Interconexión de Registros, el SIR."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el papel original? Se queda en el expediente."
+    },
+    {
+     "p": "A",
+     "t": "No. Ese es el error más común. Se digitaliza y se devuelve el original a la persona, artículo 16.5. El reglamento de 2021 dice que se devuelve inmediatamente. Si no se puede en el momento, se guarda a su disposición seis meses."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si presento por internet un domingo a las once de la noche?"
+    },
+    {
+     "p": "A",
+     "t": "El registro electrónico funciona todos los días del año, veinticuatro horas. Pero lo presentado en día inhábil cuenta como presentado a la primera hora del primer día hábil siguiente. Artículo 31."
+    },
+    {
+     "p": "B",
+     "t": "Ahora los conceptos: presentación, recepción, entrada, salida."
+    },
+    {
+     "p": "A",
+     "t": "Presentación es lo que hace el ciudadano: entregar. Recepción es lo que hace la Administración: recibirlo. Asiento de entrada es la anotación de lo que llega. Asiento de salida, la de lo que la Administración envía. Y el recibo es el justificante con fecha, hora y número."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué datos lleva el asiento?"
+    },
+    {
+     "p": "A",
+     "t": "Número, epígrafe, fecha y hora, identificación del interesado, órgano remitente si lo hay, destinatario y referencia al contenido. Los asientos siguen el orden temporal."
+    },
+    {
+     "p": "B",
+     "t": "En el Ayuntamiento, ¿es igual?"
+    },
+    {
+     "p": "A",
+     "t": "Aplica la Ley 39 y, en lo que no choque, el Reglamento de Organización de las Entidades Locales, el ROF. Hay un Registro General. Sus libros no salen de la Casa Consistorial. Si un escrito viene incompleto, diez días para subsanar. Las certificaciones de los asientos las autoriza el Secretario."
+    },
+    {
+     "p": "B",
+     "t": "Y las comunicaciones a otras autoridades las firma el Secretario también."
+    },
+    {
+     "p": "A",
+     "t": "No. Las que se dirigen a autoridades las firma el Presidente de la Corporación, el Alcalde. Las que trasladan acuerdos o resoluciones, el responsable de la Secretaría. Pregunta literal de Salamanca en 2021."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con la Junta. Las oficinas de asistencia."
+    },
+    {
+     "p": "A",
+     "t": "Decreto 13 de 2021, de 20 de mayo. Sustituyó al Decreto 2 de 2003, que ya no existe. Hay cuatro tipos: oficinas generales, una en cada delegación territorial, nueve en total. Oficinas departamentales, en la sede de las consejerías. Puntos, en localidades que no son capital, como Ponferrada o Miranda de Ebro. Y otras unidades autorizadas."
+    },
+    {
+     "p": "B",
+     "t": "Y las oficinas provinciales."
+    },
+    {
+     "p": "A",
+     "t": "No existen. Es justo la respuesta de la pregunta de Sacyl: cuál no es una oficina de asistencia. Y su naturaleza es de órgano administrativo."
+    },
+    {
+     "p": "B",
+     "t": "¿Horarios?"
+    },
+    {
+     "p": "A",
+     "t": "Generales: de lunes a viernes de ocho y media a dos y media, y de lunes a jueves también de cuatro y media a seis y media. En julio y agosto, solo mañana. Departamentales: de nueve a dos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué hacen?"
+    },
+    {
+     "p": "A",
+     "t": "Catorce funciones. Las grandes: información general y particular, registro de quien no está obligado a ir por medios electrónicos, copias auténticas y devolución de originales, recibo, envío inmediato de los asientos, apoderamientos apud acta, asistencia para firmar electrónicamente y notificación en papel si la persona comparece. Y exponer anuncios en el tablón."
+    },
+    {
+     "p": "B",
+     "t": "Y decir cómo va mi expediente."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado. La oficina informa del estado del envío de tu asiento, no del estado del expediente. Lo segundo lo dice el órgano que tramita. Esa trampa salió en la Junta en 2024."
+    },
+    {
+     "p": "B",
+     "t": "¿Información general y particular en qué se diferencian?"
+    },
+    {
+     "p": "A",
+     "t": "La general se da a cualquiera, sin pedir identificación: qué órgano lleva qué, requisitos, horarios. La particular trata del estado o contenido de un procedimiento y de quién lo tramita, y solo se da a los interesados."
+    },
+    {
+     "p": "B",
+     "t": "¿Hay cosas que no se registran?"
+    },
+    {
+     "p": "A",
+     "t": "Sí: publicidad, felicitaciones, invitaciones, correos electrónicos o fax sueltos, comunicaciones internas y lo que carezca de los requisitos mínimos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién puede firmar por mí si no tengo certificado digital?"
+    },
+    {
+     "p": "A",
+     "t": "Un funcionario habilitado de la oficina, con tu consentimiento expreso y después de identificarte con el DNI. Todo el personal funcionario de las oficinas de la Junta está habilitado para eso y para hacer copias auténticas."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse."
+    },
+    {
+     "p": "B",
+     "t": "Dímelas."
+    },
+    {
+     "p": "A",
+     "t": "Una: se puede presentar en el registro de cualquier Administración, en Correos, en consulados y en oficinas de asistencia; el papel se digitaliza y el original se devuelve. Dos: registro electrónico, veinticuatro horas; lo de un inhábil cuenta desde la primera hora del siguiente hábil. Tres: en la Junta hay oficinas generales, departamentales y puntos; no hay oficinas provinciales, y la oficina informa del envío, no del expediente."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "El archivo y el acceso a los documentos",
+   "temas": {
+    "sacyl-aux": [
+     15,
+     20
+    ],
+    "jcyl-aux": [
+     24
+    ],
+    "ayto-aux": [
+     26
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, el expediente ya está resuelto. ¿Qué hacemos con él?"
+    },
+    {
+     "p": "B",
+     "t": "Lo metemos en una caja y al sótano."
+    },
+    {
+     "p": "A",
+     "t": "Casi. Lo pasamos al archivo. La Ley 6 de 1991, de Archivos de Castilla y León, define archivo de dos formas. Como conjunto orgánico de documentos conservados como garantía de derechos y fuente de información. Y como institución que reúne, organiza, conserva, comunica y difunde esos documentos."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué garantía de derechos?"
+    },
+    {
+     "p": "A",
+     "t": "Porque dentro hay pruebas. El expediente de tu jubilación o de una licencia demuestra tus derechos años después. Por eso nunca se puede tirar un documento mientras tenga valor probatorio."
+    },
+    {
+     "p": "B",
+     "t": "¿Y hay un solo archivo?"
+    },
+    {
+     "p": "A",
+     "t": "No. Los documentos tienen un ciclo de vida. Mientras se tramitan y se consultan a menudo son documentación activa y están en el archivo de oficina. Cuando acaba el trámite y se consultan de vez en cuando son semiactivos y pasan al archivo central. Cuando solo interesan a la historia son inactivos y van al histórico."
+    },
+    {
+     "p": "B",
+     "t": "Activa, semiactiva e inactiva. Eso preguntó la Junta."
+    },
+    {
+     "p": "A",
+     "t": "Así es. Y en Castilla y León un documento público se considera histórico con más de cuarenta años."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué archivos tiene la Junta?"
+    },
+    {
+     "p": "A",
+     "t": "El Archivo General de Castilla y León, los archivos centrales de cada consejería, los territoriales, uno por provincia, y los históricos provinciales. Los ayuntamientos tienen el suyo. Y la consulta es gratuita."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo electrónico?"
+    },
+    {
+     "p": "A",
+     "t": "Cada Administración tiene un archivo electrónico único con los documentos de procedimientos finalizados. Artículo 17 de la Ley 39. Y la Ley 40, artículo 46, dice que todos los documentos se almacenan por medios electrónicos, salvo cuando no sea posible."
+    },
+    {
+     "p": "B",
+     "t": "O sea, todos, sin excepción."
+    },
+    {
+     "p": "A",
+     "t": "No. Salvo cuando no sea posible. Esa coletilla es la que pregunta el tribunal."
+    },
+    {
+     "p": "B",
+     "t": "Ahora las técnicas. Clasificar y ordenar, ¿no es lo mismo?"
+    },
+    {
+     "p": "A",
+     "t": "No. Clasificar es agrupar en series según la función: nóminas, ayudas, licencias. Ordenar es colocar dentro de la serie con un criterio: alfabético, numérico, cronológico. Además están describir, que es hacer inventarios y catálogos, indizar, que es poner palabras clave, e instalar, que es colocar físicamente."
+    },
+    {
+     "p": "B",
+     "t": "Sacyl preguntó cuáles eran tareas archivísticas."
+    },
+    {
+     "p": "A",
+     "t": "Y la buena era ordenación, indización y descripción. No segregación ni transcripción."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se escribe un nombre en orden alfabético?"
+    },
+    {
+     "p": "A",
+     "t": "Primero apellidos, en mayúsculas, coma y nombre. La Fuente López, coma, Claudia. Y en hospitales se usa mucho el dígito terminal: las historias se archivan por las últimas cifras del número para repartirlas en las estanterías."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuándo se tira algo?"
+    },
+    {
+     "p": "A",
+     "t": "En Castilla y León, solo conforme a los calendarios de conservación. Es la palabra clave. Nadie elimina por su cuenta."
+    },
+    {
+     "p": "B",
+     "t": "Última parte: ¿quién puede ver un documento?"
+    },
+    {
+     "p": "A",
+     "t": "Tres caminos. Si eres interesado en un procedimiento en curso, accedes y pides copias por la Ley 39, artículo 53. Si eres cualquier persona, pides información pública por la Ley 19 de 2013, sin tener que dar motivos. Y si el documento está en un archivo, consultas según la ley de archivos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los documentos con datos personales, como un informe clínico antiguo?"
+    },
+    {
+     "p": "A",
+     "t": "No se pueden consultar públicamente hasta que pasen veinticinco años desde la muerte de la persona o, si no se sabe, cincuenta desde la fecha del documento. En Castilla y León está en el artículo 21 de la Ley 6 de 1991, en la redacción de la Ley 5 de 2016. Esa referencia exacta salió en 2026. La ley estatal, además, permite la consulta antes si los afectados consienten expresamente."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo se pasa un expediente de la oficina al archivo central?"
+    },
+    {
+     "p": "A",
+     "t": "Con una transferencia. Es un traslado ordenado, con una relación de entrega que dice qué cajas y qué expedientes van. Antes hay un trabajo que se llama valoración: estudiar qué valor tiene cada serie, administrativo, legal, fiscal o histórico."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién decide cuánto tiempo se guarda cada cosa?"
+    },
+    {
+     "p": "A",
+     "t": "Eso queda fijado en el calendario de conservación. Es el instrumento que marca los plazos de transferencia y si una serie se conserva para siempre o se elimina. Destruir documentación histórica es una infracción muy grave."
+    },
+    {
+     "p": "B",
+     "t": "¿El ordenador también tiene que cumplir algo?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. Los documentos electrónicos se conservan con sus metadatos y su firma, en formatos que aguanten el paso del tiempo. Si hay un juicio pendiente, se guardan hasta que termine. Y la eliminación electrónica también debe estar autorizada y dejar rastro."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la ley estatal de patrimonio qué dice sobre consultar?"
+    },
+    {
+     "p": "A",
+     "t": "La Ley 16 de 1985, artículo 57: los documentos con la tramitación terminada y depositados en los archivos centrales son de libre consulta. Salvo las materias clasificadas, la seguridad y defensa del Estado o la averiguación de delitos. Con los datos personales, la misma regla de los veinticinco o cincuenta años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo se da el acceso en la práctica?"
+    },
+    {
+     "p": "A",
+     "t": "Con consulta directa en la sala, con copias simples o auténticas, con certificaciones, o en la sede electrónica. En transparencia, preferentemente por vía electrónica, salvo que no se pueda o la persona pida otro medio."
+    },
+    {
+     "p": "B",
+     "t": "En el Ayuntamiento, ¿cualquiera puede pedir copia de un acuerdo?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. El artículo 70.3 de la Ley de Bases de Régimen Local reconoce a todos los ciudadanos el derecho a obtener copias y certificaciones de los acuerdos y a consultar archivos y registros. Si se deniega por seguridad, delitos o intimidad, tiene que ser con resolución motivada."
+    },
+    {
+     "p": "B",
+     "t": "Yo habría dicho que estaba en la ley de transparencia."
+    },
+    {
+     "p": "A",
+     "t": "Pues no. Ahí fallaron muchos. Y la consulta en archivos es libre y gratuita; si se deniega, por escrito y motivado."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse."
+    },
+    {
+     "p": "B",
+     "t": "Adelante."
+    },
+    {
+     "p": "A",
+     "t": "Una: activa, semiactiva e inactiva; oficina, central e histórico. Dos: tareas archivísticas son clasificar, ordenar, describir e indizar, y solo se elimina según los calendarios de conservación. Tres: datos personales en archivos, veinticinco años desde la muerte o cincuenta desde la fecha del documento, Ley 6 de 1991 según la Ley 5 de 2016."
+    }
+   ]
+  }
+ ]
+}

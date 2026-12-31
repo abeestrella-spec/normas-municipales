@@ -1,0 +1,3774 @@
+[
+ {
+  "id": "ADME-N001",
+  "enunciado": "¿Cuál de las siguientes personas está obligada a relacionarse por medios electrónicos con las Administraciones Públicas para cualquier trámite, según el art. 14.2 de la Ley 39/2015?",
+  "opciones": {
+   "a": "Una persona física desempleada que solicita una ayuda.",
+   "b": "Una comunidad de propietarios.",
+   "c": "Un pensionista que pide un certificado de empadronamiento.",
+   "d": "Un estudiante que solicita una beca."
+  },
+  "correcta": "b",
+  "cita": "art. 14.2.b LPAC",
+  "explicacion": "Las entidades sin personalidad jurídica (como la comunidad de propietarios) están obligadas. Las demás son personas físicas, que pueden elegir (art. 14.1).",
+  "temas": {
+   "jcyl-aux": 20,
+   "ayto-aux": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N002",
+  "enunciado": "Según el art. 14.2.e de la Ley 39/2015, los empleados de las Administraciones Públicas están obligados a relacionarse electrónicamente:",
+  "opciones": {
+   "a": "Para cualquier trámite, sea o no por razón de su empleo.",
+   "b": "Solo cuando lo establezca su convenio colectivo.",
+   "c": "Para los trámites y actuaciones que realicen con ellas por razón de su condición de empleado público.",
+   "d": "Nunca, porque son personas físicas."
+  },
+  "correcta": "c",
+  "cita": "art. 14.2.e LPAC",
+  "explicacion": "Solo en los trámites como empleado. a) generaliza; b) inventa una fuente; d) olvida la excepción del 14.2.e.",
+  "temas": {
+   "jcyl-aux": 20,
+   "ayto-aux": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N003",
+  "enunciado": "Si un interesado obligado a relacionarse electrónicamente presenta su solicitud presencialmente, conforme al art. 68.4 de la Ley 39/2015:",
+  "opciones": {
+   "a": "La solicitud se inadmite sin más trámite.",
+   "b": "Se le requiere para que la subsane mediante presentación electrónica, y se considera fecha de presentación la de la subsanación.",
+   "c": "Se tramita normalmente con la fecha de la presentación en papel.",
+   "d": "Se le impone una sanción leve."
+  },
+  "correcta": "b",
+  "cita": "art. 68.4 LPAC",
+  "explicacion": "Literal del art. 68.4. No se inadmite (a), no vale la fecha del papel (c) y no hay sanción (d).",
+  "temas": {
+   "jcyl-aux": 20,
+   "ayto-aux": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N004",
+  "enunciado": "El art. 14.1 del RD 203/2021 concede al obligado que presentó presencialmente un plazo para subsanar de:",
+  "opciones": {
+   "a": "Cinco días.",
+   "b": "Diez días.",
+   "c": "Quince días.",
+   "d": "Un mes."
+  },
+  "correcta": "b",
+  "cita": "art. 14.1 RD 203/2021",
+  "explicacion": "Diez días, con advertencia de que se le tendrá por desistido. Las demás cifras no aparecen en el precepto.",
+  "temas": {
+   "jcyl-aux": 20,
+   "ayto-aux": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N005",
+  "enunciado": "¿Cuál de los siguientes es un principio de las actuaciones y relaciones electrónicas del sector público según el art. 2 del RD 203/2021?",
+  "opciones": {
+   "a": "Transparencia.",
+   "b": "Operabilidad.",
+   "c": "Accesibilidad.",
+   "d": "Eficacia."
+  },
+  "correcta": "c",
+  "cita": "art. 2 RD 203/2021",
+  "explicacion": "Accesibilidad figura en el art. 2.b. Transparencia y eficacia son principios del art. 3 LRJSP; 'operabilidad' no existe.",
+  "temas": {
+   "jcyl-aux": 20,
+   "ayto-aux": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N006",
+  "enunciado": "Entre los derechos del art. 13 de la Ley 39/2015 en materia electrónica NO figura:",
+  "opciones": {
+   "a": "Comunicarse a través de un Punto de Acceso General electrónico.",
+   "b": "Ser asistido en el uso de medios electrónicos.",
+   "c": "Obtener y utilizar los medios de identificación y firma electrónica.",
+   "d": "Obtener gratuitamente un certificado electrónico cualificado expedido por la propia Administración."
+  },
+  "correcta": "d",
+  "cita": "art. 13 LPAC",
+  "explicacion": "La ley reconoce el derecho a obtener y utilizar medios de identificación y firma, no a que la Administración los expida gratis. Las otras tres son letras a), b) y g) del art. 13.",
+  "temas": {
+   "jcyl-aux": 20
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N007",
+  "enunciado": "Según el art. 12.2 de la Ley 39/2015, las Administraciones asistirán en el uso de medios electrónicos:",
+  "opciones": {
+   "a": "A todos los interesados, estén o no obligados.",
+   "b": "A los interesados no incluidos en los apartados 2 y 3 del art. 14 que así lo soliciten.",
+   "c": "Solo a las personas mayores de 65 años.",
+   "d": "Solo a las personas con discapacidad reconocida."
+  },
+  "correcta": "b",
+  "cita": "art. 12.2 LPAC",
+  "explicacion": "La asistencia es para los no obligados que la piden. Las demás opciones amplían o restringen sin base legal.",
+  "temas": {
+   "jcyl-aux": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N008",
+  "enunciado": "Para que un funcionario público habilitado realice la identificación o firma electrónica en nombre de un interesado es necesario:",
+  "opciones": {
+   "a": "Que el interesado tenga más de 65 años.",
+   "b": "Que el interesado se identifique ante el funcionario y preste su consentimiento expreso.",
+   "c": "Que el interesado presente un poder notarial.",
+   "d": "Que lo autorice el jefe del servicio."
+  },
+  "correcta": "b",
+  "cita": "art. 12.2 LPAC",
+  "explicacion": "Requisitos literales: identificación y consentimiento expreso, con constancia. Las demás no aparecen en la ley.",
+  "temas": {
+   "jcyl-aux": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N009",
+  "enunciado": "En el registro de funcionarios habilitados de cada Administración deben constar, al menos:",
+  "opciones": {
+   "a": "Todos los funcionarios de carrera.",
+   "b": "Los funcionarios que presten servicios en las oficinas de asistencia en materia de registros.",
+   "c": "Los habilitados nacionales de las entidades locales.",
+   "d": "Los funcionarios de los cuerpos de gestión."
+  },
+  "correcta": "b",
+  "cita": "art. 12.3 LPAC",
+  "explicacion": "Literal del art. 12.3. No incluye a todos ni se refiere a cuerpos concretos.",
+  "temas": {
+   "jcyl-aux": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N010",
+  "enunciado": "¿Cuál de los siguientes NO es un canal de asistencia del art. 4 del RD 203/2021?",
+  "opciones": {
+   "a": "Presencial.",
+   "b": "Redes sociales.",
+   "c": "Telefónico.",
+   "d": "Fax certificado."
+  },
+  "correcta": "d",
+  "cita": "art. 4 RD 203/2021",
+  "explicacion": "El art. 4 enumera presencial, portales y sedes, redes sociales, telefónico, correo electrónico y cualquier otro conforme al art. 12 LPAC; el fax no aparece.",
+  "temas": {
+   "jcyl-aux": 20,
+   "ayto-aux": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N011",
+  "enunciado": "Según el art. 44.2 de la Ley 2/2010 de Castilla y León, la Administración autonómica facilitará asistencia en el uso de medios electrónicos, especialmente a quienes no estén obligados, a través de:",
+  "opciones": {
+   "a": "Los ayuntamientos de más de 20.000 habitantes.",
+   "b": "Las oficinas de asistencia en materia de registro y el servicio telefónico de información y atención al ciudadano.",
+   "c": "Los colegios profesionales.",
+   "d": "El Procurador del Común."
+  },
+  "correcta": "b",
+  "cita": "art. 44.2 Ley 2/2010",
+  "explicacion": "Los dos canales que cita la ley autonómica son las oficinas de asistencia y el teléfono (012).",
+  "temas": {
+   "jcyl-aux": 20
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N012",
+  "enunciado": "Según el Decreto 13/2021 de Castilla y León, la persona no obligada que comparece espontáneamente en una oficina de asistencia para conocer una notificación electrónica:",
+  "opciones": {
+   "a": "No puede recibirla; debe acceder a la sede.",
+   "b": "Recibe copia auténtica en papel de la notificación electrónica.",
+   "c": "Recibe el original firmado a mano.",
+   "d": "Debe solicitar cita previa en el 012."
+  },
+  "correcta": "b",
+  "cita": "art. 25 Decreto 13/2021",
+  "explicacion": "Se le entrega copia auténtica en papel, con código de verificación. Coincide con el art. 41.1 LPAC (comparecencia espontánea).",
+  "temas": {
+   "jcyl-aux": 20
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N013",
+  "enunciado": "El Servicio 012 de Castilla y León, según el Decreto 12/2024, presta en materia de administración electrónica:",
+  "opciones": {
+   "a": "Solo información general sobre horarios.",
+   "b": "Asistencia en incidencias, uso de la sede, certificado electrónico, DNIe y firma, y apoyo en la ventanilla electrónica del ciudadano.",
+   "c": "La expedición de certificados cualificados de firma.",
+   "d": "La resolución de los recursos contra notificaciones electrónicas."
+  },
+  "correcta": "b",
+  "cita": "art. 9.c Decreto 12/2024",
+  "explicacion": "El art. 9.c describe esa asistencia. El 012 no expide certificados (c) ni resuelve recursos (d).",
+  "temas": {
+   "jcyl-aux": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N014",
+  "enunciado": "Según el art. 39 de la Ley 40/2015, el punto de acceso electrónico cuya titularidad corresponda a una Administración Pública que permite el acceso a través de internet a la información publicada y, en su caso, a la sede electrónica, se denomina:",
+  "opciones": {
+   "a": "Sede electrónica.",
+   "b": "Carpeta Ciudadana.",
+   "c": "Portal de internet.",
+   "d": "Punto de Acceso General."
+  },
+  "correcta": "c",
+  "cita": "art. 39 LRJSP",
+  "explicacion": "Definición literal de portal de internet (JCyL 2024 y Ayto. Salamanca 2021). La sede es una dirección para trámites; la Carpeta, un área personal; el PAGe, la puerta a las sedes.",
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N015",
+  "enunciado": "Según el art. 38.2 de la Ley 40/2015, el establecimiento de una sede electrónica conlleva la responsabilidad del titular respecto de:",
+  "opciones": {
+   "a": "La integridad, veracidad y actualización de la información y los servicios a los que pueda accederse a través de ella.",
+   "b": "La gratuidad de todos los servicios.",
+   "c": "La disponibilidad del servicio en todos los idiomas oficiales de la Unión Europea.",
+   "d": "La entrega de certificados electrónicos a los ciudadanos."
+  },
+  "correcta": "a",
+  "cita": "art. 38.2 LRJSP",
+  "explicacion": "Literal del art. 38.2. Las demás no son obligaciones de ese precepto.",
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N016",
+  "enunciado": "La sede electrónica se identifica, según el art. 38.6 de la Ley 40/2015, mediante:",
+  "opciones": {
+   "a": "El código seguro de verificación.",
+   "b": "Certificados cualificados de autenticación de sitio web o medio equivalente.",
+   "c": "El sello de órgano.",
+   "d": "La firma del titular del órgano."
+  },
+  "correcta": "b",
+  "cita": "art. 38.6 LRJSP",
+  "explicacion": "Certificado cualificado de autenticación de sitio web. El CSV sirve para firmar actuaciones automatizadas y verificar documentos.",
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N017",
+  "enunciado": "¿Cuál de los siguientes NO es un servicio mínimo de la sede electrónica del art. 11.2 del RD 203/2021?",
+  "opciones": {
+   "a": "Enlace para la formulación de sugerencias y quejas.",
+   "b": "Comprobación de la autenticidad de documentos mediante código seguro de verificación.",
+   "c": "Directorio geográfico de oficinas de asistencia en materia de registros.",
+   "d": "Pago con tarjeta de las multas de tráfico de todos los municipios."
+  },
+  "correcta": "d",
+  "cita": "art. 11.2 RD 203/2021",
+  "explicacion": "a), b) y c) figuran en el art. 11.2; el pago de multas municipales no es un servicio mínimo.",
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N018",
+  "enunciado": "La Carpeta Ciudadana, según el art. 8 del RD 203/2021, es:",
+  "opciones": {
+   "a": "El buzón físico de cada oficina de registro.",
+   "b": "El área personalizada de las personas interesadas en su relación con el sector público estatal.",
+   "c": "El registro de funcionarios habilitados.",
+   "d": "La sede electrónica de cada comunidad autónoma."
+  },
+  "correcta": "b",
+  "cita": "art. 8 RD 203/2021",
+  "explicacion": "Definición del art. 8. Permite seguir expedientes y notificaciones del sector público estatal.",
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N019",
+  "enunciado": "En la sede electrónica deben figurar, según el art. 11.1 del RD 203/2021:",
+  "opciones": {
+   "a": "La fecha y hora oficial y el calendario de días inhábiles.",
+   "b": "Las nóminas de los empleados públicos.",
+   "c": "Los datos personales de los interesados.",
+   "d": "El horario de apertura de los centros de salud."
+  },
+  "correcta": "a",
+  "cita": "art. 11.1 RD 203/2021",
+  "explicacion": "La fecha y hora oficial y el calendario de días inhábiles forman parte del contenido mínimo; lo demás no.",
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N020",
+  "enunciado": "Según el art. 48.1 de la Ley 2/2010 de Castilla y León, los ciudadanos podrán utilizar el registro electrónico de la Administración autonómica:",
+  "opciones": {
+   "a": "En horario de oficina de lunes a viernes.",
+   "b": "Todos los días del año, durante las veinticuatro horas.",
+   "c": "Todos los días hábiles, de 9 a 14 horas.",
+   "d": "Solo los días laborables, las 24 horas."
+  },
+  "correcta": "b",
+  "cita": "art. 48.1 Ley 2/2010",
+  "explicacion": "Literal (pregunta Sacyl 2023). Las demás reducen el horario.",
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N021",
+  "enunciado": "¿Qué dirección corresponde a la sede electrónica de la Administración de la Comunidad de Castilla y León?",
+  "opciones": {
+   "a": "www.jcyl.es",
+   "b": "www.tramitacastillayleon.jcyl.es",
+   "c": "www.saludcastillayleon.es",
+   "d": "www.administracion.gob.es"
+  },
+  "correcta": "b",
+  "cita": "art. 9.k Decreto 12/2024",
+  "explicacion": "jcyl.es es el portal (web corporativa); saludcastillayleon.es es el portal sanitario; administracion.gob.es es estatal.",
+  "temas": {
+   "jcyl-aux": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N022",
+  "enunciado": "Según el Decreto 12/2024 de Castilla y León, la gestión de la sede electrónica de la Administración de la Comunidad (información, publicación y actualización de procedimientos) la realiza:",
+  "opciones": {
+   "a": "Cada consejería por separado.",
+   "b": "El Servicio 012.",
+   "c": "La Gerencia Regional de Salud.",
+   "d": "La Dirección General de la Función Pública."
+  },
+  "correcta": "b",
+  "cita": "art. 9.k Decreto 12/2024",
+  "explicacion": "El art. 9.k atribuye esa función al 012; la dirección y coordinación corresponde a la consejería competente en información y atención al ciudadano (art. 4).",
+  "temas": {
+   "jcyl-aux": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N023",
+  "enunciado": "Según el art. 7.5 del Decreto 7/2013, la información, los servicios y los procedimientos de la sede electrónica de la Junta deben respetar los principios de:",
+  "opciones": {
+   "a": "Confidencialidad, integridad y disponibilidad.",
+   "b": "Accesibilidad, igualdad y usabilidad.",
+   "c": "Celeridad, transparencia y eficacia.",
+   "d": "Jerarquía, descentralización y coordinación."
+  },
+  "correcta": "b",
+  "cita": "art. 7.5 Decreto 7/2013 (no verificado en BOCYL; fuente INAP)",
+  "explicacion": "Pregunta de JCyL Administrativo. a) son garantías de seguridad; c) y d) son principios generales de otras normas.",
+  "temas": {
+   "jcyl-aux": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N024",
+  "enunciado": "Según el art. 43 de la Ley 2/2010, el informe anual sobre la implantación de la administración electrónica de la Junta:",
+  "opciones": {
+   "a": "Se remite a las Cortes de Castilla y León e incluye un análisis de las quejas y sugerencias de los usuarios.",
+   "b": "Lo elabora el Procurador del Común.",
+   "c": "Se publica solo en la intranet.",
+   "d": "Lo aprueba el Consejo Económico y Social."
+  },
+  "correcta": "a",
+  "cita": "art. 43 Ley 2/2010",
+  "explicacion": "Lo elabora la Junta y se remite a las Cortes, con análisis de quejas y sugerencias.",
+  "temas": {
+   "jcyl-aux": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N025",
+  "enunciado": "Conforme al art. 11.2 de la Ley 39/2015, las Administraciones solo requerirán a los interesados el uso obligatorio de firma para:",
+  "opciones": {
+   "a": "Consultar el estado de tramitación de un expediente.",
+   "b": "Formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos.",
+   "c": "Cualquier actuación ante la Administración.",
+   "d": "Aportar documentos a un expediente ya iniciado."
+  },
+  "correcta": "b",
+  "cita": "art. 11.2 LPAC",
+  "explicacion": "Lista cerrada del art. 11.2. Para lo demás basta la identificación (art. 11.1).",
+  "temas": {
+   "ayto-aux": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N026",
+  "enunciado": "Según el art. 9.2.c de la Ley 39/2015, los sistemas de identificación distintos de los certificados cualificados requieren comunicación previa a la Secretaría General de Administración Digital y serán eficaces:",
+  "opciones": {
+   "a": "Desde su comunicación.",
+   "b": "Transcurridos dos meses desde dicha comunicación.",
+   "c": "Transcurridos seis meses.",
+   "d": "Desde su publicación en el BOE."
+  },
+  "correcta": "b",
+  "cita": "art. 9.2.c LPAC",
+  "explicacion": "Dos meses. Las demás cifras o momentos no figuran en la ley.",
+  "temas": {
+   "ayto-aux": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N027",
+  "enunciado": "Según el art. 41.1 de la Ley 40/2015, se entiende por actuación administrativa automatizada:",
+  "opciones": {
+   "a": "La realizada por un empleado público con ayuda de un ordenador.",
+   "b": "Cualquier acto o actuación realizada íntegramente a través de medios electrónicos en el marco de un procedimiento y en la que no haya intervenido de forma directa un empleado público.",
+   "c": "La notificación enviada por correo postal certificado.",
+   "d": "La firma de un decreto por el alcalde con certificado electrónico."
+  },
+  "correcta": "b",
+  "cita": "art. 41.1 LRJSP",
+  "explicacion": "Definición literal. a) y d) tienen intervención humana; c) no es electrónica.",
+  "temas": {
+   "ayto-aux": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N028",
+  "enunciado": "Para la firma de actuaciones administrativas automatizadas, el art. 42 de la Ley 40/2015 prevé:",
+  "opciones": {
+   "a": "La firma manuscrita digitalizada del secretario.",
+   "b": "Sello electrónico o código seguro de verificación.",
+   "c": "El DNI electrónico del alcalde.",
+   "d": "El certificado del ciudadano destinatario."
+  },
+  "correcta": "b",
+  "cita": "art. 42 LRJSP",
+  "explicacion": "Sello electrónico de Administración u órgano, o CSV vinculado. Las demás no son sistemas de firma de actuaciones automatizadas.",
+  "temas": {
+   "ayto-aux": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N029",
+  "enunciado": "Según el art. 43.2 de la Ley 39/2015, cuando la notificación por medios electrónicos sea obligatoria o haya sido elegida, se entenderá rechazada cuando hayan transcurrido sin acceder a su contenido:",
+  "opciones": {
+   "a": "Diez días hábiles.",
+   "b": "Diez días naturales.",
+   "c": "Quince días hábiles.",
+   "d": "Un mes."
+  },
+  "correcta": "b",
+  "cita": "art. 43.2 LPAC",
+  "explicacion": "Diez días naturales desde la puesta a disposición. La trampa es 'hábiles'.",
+  "temas": {
+   "ayto-aux": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N030",
+  "enunciado": "Según el art. 41.2 de la Ley 39/2015, NO se practicarán por medios electrónicos las notificaciones:",
+  "opciones": {
+   "a": "Dirigidas a personas jurídicas.",
+   "b": "En las que el acto a notificar vaya acompañado de elementos no susceptibles de conversión en formato electrónico o contenga medios de pago.",
+   "c": "De resoluciones sancionadoras.",
+   "d": "Que se realicen en agosto."
+  },
+  "correcta": "b",
+  "cita": "art. 41.2 LPAC",
+  "explicacion": "Supuestos literales del 41.2.a y b. Las personas jurídicas están obligadas a recibirlas electrónicamente.",
+  "temas": {
+   "ayto-aux": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N031",
+  "enunciado": "Respecto al aviso de puesta a disposición de una notificación electrónica, el art. 41.6 de la Ley 39/2015 dispone que:",
+  "opciones": {
+   "a": "Su falta determina la nulidad de la notificación.",
+   "b": "Su falta no impide que la notificación sea considerada plenamente válida.",
+   "c": "Sustituye a la notificación.",
+   "d": "Solo se envía si el interesado paga una tasa."
+  },
+  "correcta": "b",
+  "cita": "art. 41.6 LPAC",
+  "explicacion": "El aviso es meramente informativo; su ausencia no invalida la notificación.",
+  "temas": {
+   "ayto-aux": 8
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N032",
+  "enunciado": "Las notificaciones por medios electrónicos se practicarán, según el art. 43.1 de la Ley 39/2015:",
+  "opciones": {
+   "a": "Solo por correo electrónico.",
+   "b": "Mediante comparecencia en la sede electrónica, a través de la dirección electrónica habilitada única o mediante ambos sistemas.",
+   "c": "Mediante SMS al móvil.",
+   "d": "Por publicación en el tablón de anuncios."
+  },
+  "correcta": "b",
+  "cita": "art. 43.1 LPAC",
+  "explicacion": "Sede, DEHú o ambos. El correo y el SMS solo sirven para avisos.",
+  "temas": {
+   "ayto-aux": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N033",
+  "enunciado": "Si una incidencia técnica imposibilita el funcionamiento ordinario del sistema, la Administración, según el art. 32.4 de la Ley 39/2015:",
+  "opciones": {
+   "a": "Debe anular todos los procedimientos en curso.",
+   "b": "Podrá determinar una ampliación de los plazos no vencidos, publicando en la sede la incidencia y la ampliación.",
+   "c": "Debe ampliar todos los plazos, incluso los vencidos.",
+   "d": "Debe notificar personalmente a cada interesado en papel."
+  },
+  "correcta": "b",
+  "cita": "art. 32.4 LPAC",
+  "explicacion": "Solo plazos no vencidos y con publicación en sede. La ampliación es potestativa ('podrá').",
+  "temas": {
+   "ayto-aux": 8,
+   "jcyl-aux": 22
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N034",
+  "enunciado": "En la instrucción del procedimiento, el art. 80.2 de la Ley 39/2015 establece que los informes serán emitidos a través de medios electrónicos en el plazo de:",
+  "opciones": {
+   "a": "Cinco días.",
+   "b": "Diez días, salvo que una disposición o el cumplimiento del resto de plazos permita o exija otro plazo.",
+   "c": "Quince días.",
+   "d": "Un mes."
+  },
+  "correcta": "b",
+  "cita": "art. 80.2 LPAC",
+  "explicacion": "Diez días es la regla general del art. 80.2.",
+  "temas": {
+   "ayto-aux": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N035",
+  "enunciado": "Según el art. 41.7 de la Ley 39/2015, cuando el interesado haya sido notificado por distintos cauces, se tomará como fecha de notificación:",
+  "opciones": {
+   "a": "La última que se haya producido.",
+   "b": "La de aquella que se hubiera producido en primer lugar.",
+   "c": "La de la notificación en papel.",
+   "d": "La que elija el interesado."
+  },
+  "correcta": "b",
+  "cita": "art. 41.7 LPAC; art. 42.1 RD 203/2021",
+  "explicacion": "Cuenta la primera.",
+  "temas": {
+   "ayto-aux": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N036",
+  "enunciado": "¿Para cuál de las siguientes actuaciones basta con que el interesado acredite previamente su identidad, sin necesidad de firma electrónica?",
+  "opciones": {
+   "a": "Interponer un recurso de alzada.",
+   "b": "Desistir de una solicitud.",
+   "c": "Consultar el estado de tramitación de su expediente.",
+   "d": "Presentar una declaración responsable."
+  },
+  "correcta": "c",
+  "cita": "art. 11 LPAC",
+  "explicacion": "a), b) y d) exigen firma según el art. 11.2; la consulta solo requiere identificación.",
+  "temas": {
+   "ayto-aux": 8
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N037",
+  "enunciado": "Según el art. 46 bis de la Ley 40/2015, deben ubicarse y prestarse dentro del territorio de la Unión Europea los sistemas de información y comunicaciones para la recogida, almacenamiento, procesamiento y gestión de:",
+  "opciones": {
+   "a": "Todos los datos de las Administraciones.",
+   "b": "El censo electoral, los padrones municipales, los datos fiscales y los datos de usuarios del Sistema Nacional de Salud.",
+   "c": "Solo los datos de la Seguridad Social.",
+   "d": "Las páginas web de los ayuntamientos."
+  },
+  "correcta": "b",
+  "cita": "art. 46 bis LRJSP",
+  "explicacion": "Enumeración literal del art. 46 bis.",
+  "temas": {
+   "ayto-aux": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N038",
+  "enunciado": "Los documentos presentados en papel que no puedan devolverse en el momento se conservan a disposición del interesado, una vez digitalizados, durante:",
+  "opciones": {
+   "a": "Un mes.",
+   "b": "Tres meses.",
+   "c": "Seis meses, salvo que reglamentariamente se fije un plazo mayor.",
+   "d": "Un año."
+  },
+  "correcta": "c",
+  "cita": "art. 53.1 RD 203/2021",
+  "explicacion": "Seis meses para que pueda recogerlos.",
+  "temas": {
+   "ayto-aux": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N039",
+  "enunciado": "Según el art. 46.1 de la Ley 40/2015, todos los documentos utilizados en las actuaciones administrativas se almacenarán por medios electrónicos:",
+  "opciones": {
+   "a": "En todo caso.",
+   "b": "Salvo cuando no sea posible.",
+   "c": "Solo si lo pide el interesado.",
+   "d": "Solo en la Administración General del Estado."
+  },
+  "correcta": "b",
+  "cita": "art. 46.1 LRJSP",
+  "explicacion": "Literal: 'salvo cuando no sea posible'.",
+  "temas": {
+   "ayto-aux": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N040",
+  "enunciado": "La Ley 11/2007, de acceso electrónico de los ciudadanos a los servicios públicos:",
+  "opciones": {
+   "a": "Sigue en vigor y regula las sedes electrónicas.",
+   "b": "Está derogada; sus contenidos se integraron en las Leyes 39/2015 y 40/2015.",
+   "c": "Se aplica solo a las entidades locales.",
+   "d": "Fue sustituida por el RD 4/2010."
+  },
+  "correcta": "b",
+  "cita": "disp. derogatoria única LPAC",
+  "explicacion": "La LPAC derogó la Ley 11/2007; el RD 4/2010 es un reglamento anterior que la desarrollaba.",
+  "temas": {
+   "ayto-aux": 27
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N041",
+  "enunciado": "El Esquema Nacional de Seguridad vigente está regulado en:",
+  "opciones": {
+   "a": "El Real Decreto 3/2010.",
+   "b": "El Real Decreto 311/2022.",
+   "c": "El Real Decreto 4/2010.",
+   "d": "La Ley 11/2007."
+  },
+  "correcta": "b",
+  "cita": "RD 311/2022",
+  "explicacion": "El RD 311/2022 sustituyó al RD 3/2010. El RD 4/2010 es el ENI.",
+  "temas": {
+   "ayto-aux": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N042",
+  "enunciado": "Según el art. 3.2 de la Ley 40/2015, las Administraciones Públicas se relacionarán entre sí y con sus órganos, organismos públicos y entidades vinculados o dependientes:",
+  "opciones": {
+   "a": "Preferentemente en papel.",
+   "b": "A través de medios electrónicos que aseguren la interoperabilidad y seguridad de los sistemas.",
+   "c": "Mediante valija interna.",
+   "d": "Solo mediante convenios."
+  },
+  "correcta": "b",
+  "cita": "art. 3.2 LRJSP",
+  "explicacion": "Medios electrónicos con interoperabilidad y seguridad. No es opcional.",
+  "temas": {
+   "ayto-aux": 28
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N043",
+  "enunciado": "Las interconexiones entre las oficinas de registro de las distintas Administraciones se realizan, según el art. 60 del RD 203/2021, a través de:",
+  "opciones": {
+   "a": "ORVE.",
+   "b": "El Sistema de Interconexión de Registros (SIR).",
+   "c": "La Carpeta Ciudadana.",
+   "d": "El correo postal certificado."
+  },
+  "correcta": "b",
+  "cita": "art. 60 RD 203/2021",
+  "explicacion": "El SIR interconecta registros. ORVE es una aplicación de oficina que utiliza el SIR (no verificado en BOE como norma).",
+  "temas": {
+   "ayto-aux": 28
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N044",
+  "enunciado": "Respecto de ORVE y SIR, señale la afirmación correcta:",
+  "opciones": {
+   "a": "Son dos nombres del mismo sistema.",
+   "b": "ORVE es una aplicación que permite digitalizar, registrar y enviar documentación a través del SIR.",
+   "c": "El SIR lo gestiona cada comunidad autónoma.",
+   "d": "ORVE solo funciona dentro de la Administración General del Estado."
+  },
+  "correcta": "b",
+  "cita": "art. 60 RD 203/2021; descripción técnica de ORVE (no verificada en BOE)",
+  "explicacion": "ORVE es la aplicación; el SIR la infraestructura de interconexión gestionada por la AGE. ORVE se ofrece a otras Administraciones, especialmente a entidades locales.",
+  "temas": {
+   "ayto-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N045",
+  "enunciado": "Según el art. 61.1 del RD 203/2021, las transmisiones de datos realizadas a través de plataformas de intermediación:",
+  "opciones": {
+   "a": "Carecen de valor jurídico.",
+   "b": "Tienen la consideración de certificados administrativos.",
+   "c": "Requieren siempre copia en papel.",
+   "d": "Solo valen ante los tribunales."
+  },
+  "correcta": "b",
+  "cita": "art. 61.1 RD 203/2021",
+  "explicacion": "Tienen consideración de certificados administrativos; por eso el ciudadano no aporta lo que ya tiene la Administración.",
+  "temas": {
+   "ayto-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N046",
+  "enunciado": "Según la Ley 40/2015, la obligación de garantizar la coherencia en las actuaciones de las diferentes Administraciones Públicas afectadas por una misma materia es el principio de:",
+  "opciones": {
+   "a": "Cooperación.",
+   "b": "Colaboración.",
+   "c": "Coordinación.",
+   "d": "Lealtad institucional."
+  },
+  "correcta": "c",
+  "cita": "art. 140.1.e LRJSP",
+  "explicacion": "Literal del art. 140.1.e (Ayto. Salamanca 2021). La cooperación es voluntaria; la colaboración es el deber de actuar con las demás para fines comunes.",
+  "temas": {
+   "ayto-aux": 28
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N047",
+  "enunciado": "Según el art. 140.1 de la Ley 40/2015, es un principio de las relaciones interadministrativas:",
+  "opciones": {
+   "a": "La solidaridad interterritorial.",
+   "b": "La jerarquía.",
+   "c": "La desconcentración.",
+   "d": "La autonomía financiera."
+  },
+  "correcta": "a",
+  "cita": "art. 140.1.i LRJSP",
+  "explicacion": "Solidaridad interterritorial (Ayto. Salamanca 2021). Jerarquía y desconcentración son principios de organización interna (art. 3 LRJSP).",
+  "temas": {
+   "ayto-aux": 28
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N048",
+  "enunciado": "El principio por el que dos o más Administraciones, de manera voluntaria y en ejercicio de sus competencias, asumen compromisos específicos en aras de una acción común es el de:",
+  "opciones": {
+   "a": "Coordinación.",
+   "b": "Cooperación.",
+   "c": "Lealtad institucional.",
+   "d": "Eficiencia."
+  },
+  "correcta": "b",
+  "cita": "art. 140.1.d LRJSP",
+  "explicacion": "Es la cooperación. La nota de voluntariedad la distingue de la coordinación.",
+  "temas": {
+   "ayto-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N049",
+  "enunciado": "Según el art. 49.h de la Ley 40/2015, los convenios tendrán una duración determinada, que no podrá ser superior a:",
+  "opciones": {
+   "a": "Dos años.",
+   "b": "Cuatro años, salvo que normativamente se prevea un plazo superior.",
+   "c": "Seis años.",
+   "d": "Diez años."
+  },
+  "correcta": "b",
+  "cita": "art. 49.h LRJSP",
+  "explicacion": "Cuatro años, prorrogables por acuerdo unánime hasta cuatro años adicionales.",
+  "temas": {
+   "ayto-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N050",
+  "enunciado": "Según el art. 47.1 de la Ley 40/2015, NO tienen la consideración de convenios:",
+  "opciones": {
+   "a": "Los acuerdos entre dos Administraciones para un fin común.",
+   "b": "Los Protocolos Generales de Actuación que comporten meras declaraciones de intención de contenido general.",
+   "c": "Los acuerdos entre una Administración y una universidad pública.",
+   "d": "Los acuerdos entre una Administración y un sujeto de Derecho privado para un fin común."
+  },
+  "correcta": "b",
+  "cita": "art. 47.1 LRJSP",
+  "explicacion": "Los protocolos sin compromisos jurídicos concretos y exigibles no son convenios.",
+  "temas": {
+   "ayto-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N051",
+  "enunciado": "Si una Administración que recibe datos de otra quiere tratarlos para una finalidad que considera compatible con la inicial, según el art. 155.3 de la Ley 40/2015 debe:",
+  "opciones": {
+   "a": "Hacerlo sin más trámite.",
+   "b": "Comunicarlo previamente a la Administración que los cedió.",
+   "c": "Pedir autorización judicial.",
+   "d": "Pedir consentimiento escrito al Defensor del Pueblo."
+  },
+  "correcta": "b",
+  "cita": "art. 155.3 LRJSP",
+  "explicacion": "Comunicación previa a la cedente. Las demás exigencias no existen en el precepto.",
+  "temas": {
+   "ayto-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N052",
+  "enunciado": "Antes de adquirir o desarrollar una aplicación, las Administraciones deben consultar, según el art. 157.3 de la Ley 40/2015:",
+  "opciones": {
+   "a": "El Boletín Oficial del Estado.",
+   "b": "El directorio general de aplicaciones de la Administración General del Estado.",
+   "c": "A la Agencia Española de Protección de Datos.",
+   "d": "Al Tribunal de Cuentas."
+  },
+  "correcta": "b",
+  "cita": "art. 157.3 LRJSP",
+  "explicacion": "Deben consultar el directorio general de aplicaciones (Centro de Transferencia de Tecnología) y reutilizar si existe solución.",
+  "temas": {
+   "ayto-aux": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N053",
+  "enunciado": "Según el art. 156.1 de la Ley 40/2015, el Esquema Nacional de Interoperabilidad comprende:",
+  "opciones": {
+   "a": "Los principios básicos y requisitos mínimos para una protección adecuada de la información.",
+   "b": "El conjunto de criterios y recomendaciones en materia de seguridad, conservación y normalización de la información, de los formatos y de las aplicaciones.",
+   "c": "La red de comunicaciones de las Administraciones.",
+   "d": "El catálogo de procedimientos de la AGE."
+  },
+  "correcta": "b",
+  "cita": "art. 156.1 LRJSP",
+  "explicacion": "a) es la definición del ENS (art. 156.2); c) es la Red SARA; d) el SIA.",
+  "temas": {
+   "ayto-aux": 29
+  },
+  "probable": true
+ },
+ {
+  "id": "ADME-N054",
+  "enunciado": "¿Cuál de los siguientes NO es un principio específico de la interoperabilidad según el art. 4 del RD 4/2010?",
+  "opciones": {
+   "a": "La interoperabilidad como cualidad integral.",
+   "b": "Carácter multidimensional de la interoperabilidad.",
+   "c": "Enfoque de soluciones multilaterales.",
+   "d": "Jerarquía tecnológica."
+  },
+  "correcta": "d",
+  "cita": "art. 4 RD 4/2010",
+  "explicacion": "Los tres principios específicos son a), b) y c). 'Jerarquía tecnológica' no existe.",
+  "temas": {
+   "ayto-aux": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N055",
+  "enunciado": "La interoperabilidad que asegura que la información intercambiada pueda ser interpretable de forma automática y reutilizable por aplicaciones que no intervinieron en su creación es la:",
+  "opciones": {
+   "a": "Organizativa.",
+   "b": "Técnica.",
+   "c": "Semántica.",
+   "d": "Temporal."
+  },
+  "correcta": "c",
+  "cita": "anexo (glosario) RD 4/2010",
+  "explicacion": "Definición de interoperabilidad semántica. La técnica se refiere a interfaces e interconexión; la organizativa, a la colaboración entre entidades; la temporal, a la conservación.",
+  "temas": {
+   "ayto-aux": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N056",
+  "enunciado": "Según el art. 13 del RD 4/2010, las Administraciones utilizarán preferentemente para comunicarse entre sí:",
+  "opciones": {
+   "a": "Internet abierta.",
+   "b": "La Red de comunicaciones de las Administraciones públicas españolas (Red SARA).",
+   "c": "Redes privadas de cada ministerio.",
+   "d": "El correo postal."
+  },
+  "correcta": "b",
+  "cita": "art. 13 RD 4/2010",
+  "explicacion": "Red SARA.",
+  "temas": {
+   "ayto-aux": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N057",
+  "enunciado": "Según el art. 15 del RD 4/2010, la hora oficial de las aplicaciones se sincroniza con:",
+  "opciones": {
+   "a": "La Red SARA.",
+   "b": "El Real Instituto y Observatorio de la Armada.",
+   "c": "El Instituto Nacional de Estadística.",
+   "d": "La Fábrica Nacional de Moneda y Timbre."
+  },
+  "correcta": "b",
+  "cita": "art. 15 RD 4/2010",
+  "explicacion": "Real Instituto y Observatorio de la Armada.",
+  "temas": {
+   "ayto-aux": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N058",
+  "enunciado": "Según el art. 11 del RD 4/2010, las Administraciones Públicas usarán:",
+  "opciones": {
+   "a": "Solo estándares propietarios.",
+   "b": "Estándares abiertos, así como, en su caso y de forma complementaria, estándares que sean de uso generalizado por los ciudadanos.",
+   "c": "Los estándares que elija cada funcionario.",
+   "d": "Exclusivamente software libre."
+  },
+  "correcta": "b",
+  "cita": "art. 11 RD 4/2010",
+  "explicacion": "Literal del art. 11.1.",
+  "temas": {
+   "ayto-aux": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N059",
+  "enunciado": "El inventario de información administrativa de procedimientos y servicios de cada Administración se conecta, según el art. 9 del RD 4/2010, con:",
+  "opciones": {
+   "a": "El Sistema de Información Administrativa (SIA).",
+   "b": "La Red SARA.",
+   "c": "El Centro de Interoperabilidad Semántica.",
+   "d": "El Registro Electrónico de Apoderamientos."
+  },
+  "correcta": "a",
+  "cita": "art. 9 RD 4/2010",
+  "explicacion": "Procedimientos y servicios → SIA; órganos y oficinas → Directorio Común de Unidades Orgánicas y Oficinas.",
+  "temas": {
+   "ayto-aux": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N060",
+  "enunciado": "Según el art. 1.2 del RD 4/2010, los criterios y recomendaciones del ENI deben ser tenidos en cuenta por las Administraciones para:",
+  "opciones": {
+   "a": "Asegurar un adecuado nivel de interoperabilidad organizativa, semántica y técnica de los datos, informaciones y servicios, y evitar la discriminación a los ciudadanos por razón de su elección tecnológica.",
+   "b": "Sancionar a las Administraciones que no usen certificados.",
+   "c": "Regular la contratación de servicios informáticos.",
+   "d": "Crear un registro único de ciudadanos."
+  },
+  "correcta": "a",
+  "cita": "art. 1.2 RD 4/2010",
+  "explicacion": "Finalidad literal del art. 1.2.",
+  "temas": {
+   "ayto-aux": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N061",
+  "enunciado": "Las Normas Técnicas de Interoperabilidad previstas en la disposición adicional primera del RD 4/2010 son:",
+  "opciones": {
+   "a": "Recomendaciones voluntarias.",
+   "b": "De obligado cumplimiento por las Administraciones públicas.",
+   "c": "Aplicables solo a la Administración General del Estado.",
+   "d": "Aprobadas por las Cortes Generales."
+  },
+  "correcta": "b",
+  "cita": "disp. adic. 1.ª RD 4/2010",
+  "explicacion": "Son de obligado cumplimiento.",
+  "temas": {
+   "ayto-aux": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N062",
+  "enunciado": "¿Cuál de las siguientes es una Norma Técnica de Interoperabilidad?",
+  "opciones": {
+   "a": "La de modelo de datos para el intercambio de asientos entre las entidades registrales.",
+   "b": "La de contratación de personal informático.",
+   "c": "La de prevención de riesgos en el teletrabajo.",
+   "d": "La de horarios de atención al público."
+  },
+  "correcta": "a",
+  "cita": "disp. adic. 1.ª.1.k RD 4/2010",
+  "explicacion": "Es la norma técnica en la que se apoya el SIR.",
+  "temas": {
+   "ayto-aux": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N063",
+  "enunciado": "El directorio de aplicaciones para su libre reutilización de la Administración General del Estado se denomina, según el RD 4/2010:",
+  "opciones": {
+   "a": "Centro de Interoperabilidad Semántica.",
+   "b": "Centro de Transferencia de Tecnología.",
+   "c": "Sistema de Información Administrativa.",
+   "d": "Red SARA."
+  },
+  "correcta": "b",
+  "cita": "art. 17 RD 4/2010",
+  "explicacion": "Centro de Transferencia de Tecnología. El Centro de Interoperabilidad Semántica publica modelos de datos.",
+  "temas": {
+   "ayto-aux": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-N064",
+  "enunciado": "Según el art. 29 del RD 4/2010, el Esquema Nacional de Interoperabilidad se mantendrá actualizado:",
+  "opciones": {
+   "a": "Cada cinco años.",
+   "b": "De manera permanente.",
+   "c": "Cuando lo pida una comunidad autónoma.",
+   "d": "Cada legislatura."
+  },
+  "correcta": "b",
+  "cita": "art. 29 RD 4/2010",
+  "explicacion": "De manera permanente, conforme al progreso de los servicios y la tecnología.",
+  "temas": {
+   "ayto-aux": 29
+  },
+  "probable": false
+ },
+ {
+  "id": "ADME-B001",
+  "enunciado": "El Reglamento de actuación y funcionamiento del sector público por medios electrónicos entró en vigor el:",
+  "opciones": {
+   "a": "1 de enero de 2022.",
+   "b": "2 de abril de 2021.",
+   "c": "30 de marzo de 2021.",
+   "d": "2 de octubre de 2016."
+  },
+  "correcta": "b",
+  "cita": "disp. final quinta RD 203/2021",
+  "explicacion": "Es de 30 de marzo de 2021, pero entró en vigor el 2 de abril; el 2-10-2016 es la entrada en vigor de las Leyes 39 y 40/2015.",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#df-5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B002",
+  "enunciado": "El Reglamento de actuación y funcionamiento del sector público por medios electrónicos se aprobó por:",
+  "opciones": {
+   "a": "El Real Decreto 3/2010, de 8 de enero.",
+   "b": "El Real Decreto 4/2010, de 8 de enero.",
+   "c": "El Real Decreto 203/2021, de 30 de marzo.",
+   "d": "El Real Decreto 311/2022, de 3 de mayo."
+  },
+  "correcta": "c",
+  "cita": "RD 203/2021, de 30 de marzo",
+  "explicacion": "El RD 4/2010 es el ENI y los RD 3/2010 y 311/2022 son el ENS antiguo y el vigente.",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B003",
+  "enunciado": "Antes del Real Decreto 311/2022, el Esquema Nacional de Seguridad estaba regulado en:",
+  "opciones": {
+   "a": "El Real Decreto 203/2021.",
+   "b": "La Ley 11/2007.",
+   "c": "El Real Decreto 3/2010.",
+   "d": "El Real Decreto 4/2010."
+  },
+  "correcta": "c",
+  "cita": "RD 311/2022 (sustituye al RD 3/2010)",
+  "explicacion": "El RD 311/2022 sustituyó al RD 3/2010. El RD 4/2010 es el ENI, que sigue vigente.",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B004",
+  "enunciado": "El Esquema Nacional de Interoperabilidad se regula en:",
+  "opciones": {
+   "a": "El Real Decreto 3/2010, de 8 de enero.",
+   "b": "El Real Decreto 311/2022, de 3 de mayo.",
+   "c": "El Real Decreto 4/2010, de 8 de enero.",
+   "d": "El Real Decreto 203/2021, de 30 de marzo."
+  },
+  "correcta": "c",
+  "cita": "RD 4/2010, de 8 de enero",
+  "explicacion": "Los RD 3/2010 y 311/2022 regulan el ENS; el RD 203/2021 es el Reglamento de funcionamiento electrónico.",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B005",
+  "enunciado": "En la Ley 39/2015, los derechos de las personas en su relación electrónica con la Administración y la obligación de relacionarse electrónicamente se regulan en los artículos:",
+  "opciones": {
+   "a": "16 y 17.",
+   "b": "13 y 14.",
+   "c": "41 a 43.",
+   "d": "9 a 12."
+  },
+  "correcta": "b",
+  "cita": "arts. 13 y 14 Ley 39/2015",
+  "explicacion": "Los arts. 9 a 12 tratan de identificación, firma y asistencia; el 16 y 17, de registros y archivo; los 41 a 43, de notificaciones.",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B006",
+  "enunciado": "El funcionamiento electrónico del sector público se regula en la Ley 40/2015 en los artículos:",
+  "opciones": {
+   "a": "155 a 158.",
+   "b": "3 y 4.",
+   "c": "140 a 154.",
+   "d": "38 a 46 bis."
+  },
+  "correcta": "d",
+  "cita": "arts. 38 a 46 bis Ley 40/2015",
+  "explicacion": "Los arts. 155 a 158 tratan de las relaciones electrónicas entre Administraciones y los 140 a 154 de las relaciones interadministrativas en general.",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a38",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B007",
+  "enunciado": "Los artículos 155 a 158 de la Ley 40/2015 regulan:",
+  "opciones": {
+   "a": "Los órganos colegiados.",
+   "b": "La sede electrónica y el portal de internet.",
+   "c": "Las relaciones electrónicas entre las Administraciones.",
+   "d": "La responsabilidad patrimonial."
+  },
+  "correcta": "c",
+  "cita": "arts. 155 a 158 Ley 40/2015",
+  "explicacion": "Sede y portal están en los arts. 38 y 39; la responsabilidad, en los 32 a 37; los órganos colegiados, en los 15 a 22.",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a155",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B008",
+  "enunciado": "La Ley 2/2010, de Derechos de los Ciudadanos de Castilla y León, regula la administración electrónica autonómica en sus artículos:",
+  "opciones": {
+   "a": "1 a 10.",
+   "b": "20 a 25.",
+   "c": "43 a 55.",
+   "d": "60 a 70."
+  },
+  "correcta": "c",
+  "cita": "arts. 43 a 55 Ley 2/2010 CyL",
+  "explicacion": "El capítulo III del título II (arts. 43 a 55) se dedica a la administración electrónica.",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-6562#a4-5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B009",
+  "enunciado": "La norma de Castilla y León sobre utilización de medios electrónicos en la Administración de la Comunidad es:",
+  "opciones": {
+   "a": "El Decreto 13/2021, de 20 de mayo.",
+   "b": "El Decreto 22/2021, de 30 de septiembre.",
+   "c": "El Decreto 7/2013, de 14 de febrero.",
+   "d": "El Decreto 12/2024, de 27 de junio."
+  },
+  "correcta": "c",
+  "cita": "Decreto 7/2013, de 14 de febrero (BOCYL 15-2-2013)",
+  "explicacion": "El Decreto 13/2021 regula las oficinas de asistencia en materia de registros, el 12/2024 el Servicio 012 y el 22/2021 la política de seguridad de la información.",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B010",
+  "enunciado": "El Decreto 13/2021, de 20 de mayo, de Castilla y León, regula:",
+  "opciones": {
+   "a": "La política de seguridad de la información.",
+   "b": "Las oficinas de asistencia en materia de registros.",
+   "c": "La sede electrónica y el tablón de anuncios.",
+   "d": "El Servicio 012."
+  },
+  "correcta": "b",
+  "cita": "Decreto 13/2021 CyL",
+  "explicacion": "El 012 lo regula el Decreto 12/2024; la seguridad, el Decreto 22/2021; la sede y el tablón, el Decreto 7/2013.",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B011",
+  "enunciado": "En Castilla y León, el Servicio 012, que presta asistencia telefónica en administración electrónica, se regula en:",
+  "opciones": {
+   "a": "El Decreto 13/2021, de 20 de mayo.",
+   "b": "El Decreto 12/2024, de 27 de junio.",
+   "c": "La Orden PAT/1452/2004, de 3 de septiembre.",
+   "d": "El Decreto 7/2013, de 14 de febrero."
+  },
+  "correcta": "b",
+  "cita": "Decreto 12/2024 CyL",
+  "explicacion": "La Orden PAT/1452/2004 regula el Libro de Sugerencias y Quejas, no el 012.",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B012",
+  "enunciado": "El Real Decreto 4/2010 cita todavía la Ley 11/2007 en su artículo 1. Hoy el Esquema Nacional de Interoperabilidad se aplica en el marco de:",
+  "opciones": {
+   "a": "El artículo 156 de la Ley 40/2015.",
+   "b": "El artículo 70 de la Ley 39/2015.",
+   "c": "El artículo 3 de la Ley 40/2015.",
+   "d": "El artículo 14 de la Ley 39/2015."
+  },
+  "correcta": "a",
+  "cita": "art. 1 RD 4/2010; art. 156 Ley 40/2015",
+  "explicacion": "La Ley 11/2007 está derogada; el art. 156 LRJSP define hoy el ENI y el ENS.",
+  "seccion": "1. Idea general: qué es la administración electrónica y qué normas la regulan",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a156",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B013",
+  "enunciado": "Según el artículo 2 del RD 203/2021, el principio por el que la Administración ofrece servicios precumplimentados y se anticipa a las necesidades de las personas es el de:",
+  "opciones": {
+   "a": "Facilidad de uso.",
+   "b": "Neutralidad tecnológica.",
+   "c": "Proporcionalidad.",
+   "d": "Personalización y proactividad."
+  },
+  "correcta": "d",
+  "cita": "art. 2 RD 203/2021",
+  "explicacion": "La proporcionalidad se refiere a las garantías de seguridad; la facilidad de uso, al diseño centrado en el usuario; la neutralidad, a la libre elección de tecnología.",
+  "seccion": "2. Principios y derechos en la relación electrónica con la Administración",
+  "probable": true,
+  "temas": {
+   "jcyl-aux": 20,
+   "ayto-aux": 8
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a2",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B014",
+  "enunciado": "Según el artículo 2 del RD 203/2021, el principio que obliga a exigir solo las garantías de seguridad adecuadas a la naturaleza de cada trámite es el de:",
+  "opciones": {
+   "a": "Proporcionalidad.",
+   "b": "Interoperabilidad.",
+   "c": "Accesibilidad.",
+   "d": "Personalización y proactividad."
+  },
+  "correcta": "a",
+  "cita": "art. 2 RD 203/2021",
+  "explicacion": "La interoperabilidad es compartir datos entre sistemas y la accesibilidad, garantizar la igualdad de personas con discapacidad y mayores.",
+  "seccion": "2. Principios y derechos en la relación electrónica con la Administración",
+  "probable": true,
+  "temas": {
+   "jcyl-aux": 20,
+   "ayto-aux": 8
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a2",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B015",
+  "enunciado": "Una persona física no obligada que elige relacionarse electrónicamente en un procedimiento, según el artículo 3.2 del RD 203/2021:",
+  "opciones": {
+   "a": "Ya no puede volver al papel hasta que termine el procedimiento.",
+   "b": "Necesita autorización del órgano para cambiar de medio.",
+   "c": "Queda obligada a la vía electrónica en todos sus procedimientos futuros.",
+   "d": "Lo comunica al órgano al inicio y puede cambiar después de opción, comunicándolo también."
+  },
+  "correcta": "d",
+  "cita": "art. 3.2 RD 203/2021; art. 14.1 Ley 39/2015",
+  "explicacion": "Las personas físicas pueden elegir y cambiar en todo momento; basta comunicarlo.",
+  "seccion": "2. Principios y derechos en la relación electrónica con la Administración",
+  "probable": true,
+  "temas": {
+   "jcyl-aux": 20,
+   "ayto-aux": 8
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B016",
+  "enunciado": "Según la disposición adicional primera del RD 203/2021, en los procesos selectivos de la Administración General del Estado las solicitudes:",
+  "opciones": {
+   "a": "Deben presentarse electrónicamente solo por los aspirantes del Subgrupo A1.",
+   "b": "Solo pueden presentarse en papel.",
+   "c": "Deben presentarse electrónicamente.",
+   "d": "Pueden presentarse por cualquier medio a elección del aspirante."
+  },
+  "correcta": "c",
+  "cita": "art. 14.3 Ley 39/2015; DA 1.ª RD 203/2021",
+  "explicacion": "Es un ejemplo de obligación impuesta por reglamento a un colectivo de personas físicas.",
+  "seccion": "2. Principios y derechos en la relación electrónica con la Administración",
+  "probable": true,
+  "temas": {
+   "jcyl-aux": 20,
+   "ayto-aux": 8
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#da",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B017",
+  "enunciado": "Según el artículo 12.2 de la Ley 39/2015, la asistencia en el uso de medios electrónicos se prestará especialmente en materia de:",
+  "opciones": {
+   "a": "Instalación de programas en el ordenador del interesado.",
+   "b": "Pago de tasas, recursos judiciales y obtención de certificados de antecedentes.",
+   "c": "Identificación y firma electrónica, presentación en el registro electrónico general y obtención de copias auténticas.",
+   "d": "Redacción de alegaciones, recursos y reclamaciones."
+  },
+  "correcta": "c",
+  "cita": "art. 12.2 Ley 39/2015",
+  "explicacion": "El artículo enumera esas tres materias; no incluye redactar escritos ni asesoramiento jurídico.",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": [
+    20,
+    22
+   ]
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a12",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B018",
+  "enunciado": "Según el artículo 30.1 del RD 203/2021, el funcionario habilitado que identifica o firma por un interesado le entregará:",
+  "opciones": {
+   "a": "Un certificado electrónico cualificado a su nombre.",
+   "b": "La documentación acreditativa del trámite y una copia del documento de consentimiento firmado.",
+   "c": "Una clave de acceso permanente a la sede.",
+   "d": "Una copia de su propio DNI."
+  },
+  "correcta": "b",
+  "cita": "art. 30.1 RD 203/2021",
+  "explicacion": "El consentimiento expreso debe quedar documentado y el interesado recibe copia.",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": [
+    20,
+    22
+   ]
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a3-2",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B019",
+  "enunciado": "En la Administración General del Estado, los funcionarios que pueden identificar o firmar por los interesados constan en:",
+  "opciones": {
+   "a": "El Registro Electrónico de Apoderamientos.",
+   "b": "El Registro de Funcionarios Habilitados de la Administración General del Estado.",
+   "c": "El Directorio Común de Unidades Orgánicas y Oficinas.",
+   "d": "El Registro Central de Personal exclusivamente."
+  },
+  "correcta": "b",
+  "cita": "art. 31 RD 203/2021; art. 12.3 Ley 39/2015",
+  "explicacion": "El de apoderamientos recoge los poderes de representación; el Directorio Común codifica órganos y oficinas.",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": [
+    20,
+    22
+   ]
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a3-3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B020",
+  "enunciado": "Entre los canales de asistencia que recoge el artículo 4 del RD 203/2021 figuran:",
+  "opciones": {
+   "a": "El télex.",
+   "b": "Las redes sociales.",
+   "c": "El correo postal certificado.",
+   "d": "La valija interna."
+  },
+  "correcta": "b",
+  "cita": "art. 4 RD 203/2021",
+  "explicacion": "Los canales son: presencial, portales y sedes, redes sociales, teléfono, correo electrónico y cualquier otro conforme al art. 12 LPAC.",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": [
+    20,
+    22
+   ]
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a4",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B021",
+  "enunciado": "Según el artículo 24 del Decreto 13/2021 de Castilla y León, para que la funcionaria habilitada presente un escrito en la sede en nombre de una persona no obligada, esta debe:",
+  "opciones": {
+   "a": "Enviar un correo electrónico con su autorización.",
+   "b": "Tener un certificado electrónico caducado.",
+   "c": "Comparecer personalmente, identificarse y prestar su consentimiento expreso.",
+   "d": "Firmar un poder notarial."
+  },
+  "correcta": "c",
+  "cita": "art. 24 Decreto 13/2021 CyL",
+  "explicacion": "La comparecencia personal con documento identificativo y el consentimiento expreso son requisitos.",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": [
+    20,
+    22
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B022",
+  "enunciado": "En la asistencia para presentar escritos en la sede electrónica (art. 24 del Decreto 13/2021), los documentos en papel que aporte la persona:",
+  "opciones": {
+   "a": "Se remiten en papel por correo al órgano destinatario.",
+   "b": "Se archivan en la oficina sin digitalizar.",
+   "c": "Se digitalizan como copias auténticas.",
+   "d": "Se devuelven sin incorporarse al trámite."
+  },
+  "correcta": "c",
+  "cita": "art. 24 Decreto 13/2021 CyL",
+  "explicacion": "Se digitalizan y se incorporan como copias electrónicas auténticas.",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": [
+    20,
+    22
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B023",
+  "enunciado": "Respecto del contenido de la documentación que presenta en nombre de una persona no obligada, la funcionaria habilitada de una oficina de asistencia de la Junta:",
+  "opciones": {
+   "a": "Responde solo si el escrito es un recurso.",
+   "b": "No responde de dicho contenido.",
+   "c": "Debe revisarlo jurídicamente antes de enviarlo.",
+   "d": "Responde solidariamente con el interesado."
+  },
+  "correcta": "b",
+  "cita": "art. 24 Decreto 13/2021 CyL",
+  "explicacion": "Su papel es identificar o firmar por la persona, no validar lo que presenta.",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": [
+    20,
+    22
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B024",
+  "enunciado": "Según el artículo 24 del Decreto 13/2021, es causa de inadmisión de la asistencia para presentar un escrito en la sede:",
+  "opciones": {
+   "a": "Que la persona sea extranjera y se identifique con NIE.",
+   "b": "Que la persona no tenga certificado electrónico.",
+   "c": "Que el trámite no esté disponible en la sede electrónica.",
+   "d": "Que la persona aporte documentos en papel."
+  },
+  "correcta": "c",
+  "cita": "art. 24 Decreto 13/2021 CyL",
+  "explicacion": "También se inadmite si falta el consentimiento, se desconoce el destinatario, la oficina no está habilitada o hay incidencia técnica.",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": [
+    20,
+    22
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B025",
+  "enunciado": "El gerente de una sociedad limitada acude a una oficina de asistencia y pide que un funcionario firme por la empresa una solicitud porque no tiene certificado. Lo correcto es:",
+  "opciones": {
+   "a": "Firmar por la empresa con el certificado del funcionario.",
+   "b": "Firmar por la empresa si el gerente presta consentimiento tácito.",
+   "c": "Registrar la solicitud en papel sin más trámite.",
+   "d": "No prestar esa asistencia, porque la sociedad está obligada a relacionarse electrónicamente."
+  },
+  "correcta": "d",
+  "cita": "arts. 12.2 y 14.2.a Ley 39/2015",
+  "explicacion": "La asistencia del art. 12.2 es para no obligados, y las personas jurídicas están obligadas.",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "probable": true,
+  "temas": {
+   "jcyl-aux": [
+    20,
+    22
+   ]
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B026",
+  "enunciado": "Según la disposición adicional primera del Decreto 13/2021, en las oficinas de asistencia en materia de registros de la Junta están habilitados para identificar y firmar por los interesados y expedir copias electrónicas auténticas:",
+  "opciones": {
+   "a": "Solo el jefe de la oficina.",
+   "b": "Solo los funcionarios del Subgrupo A1.",
+   "c": "Solo el personal laboral fijo.",
+   "d": "Todo el personal funcionario de las oficinas."
+  },
+  "correcta": "d",
+  "cita": "DA 1.ª Decreto 13/2021 CyL",
+  "explicacion": "La habilitación alcanza a todo el personal funcionario de las oficinas.",
+  "seccion": "3. La asistencia en el uso de medios electrónicos y los canales de atención",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": [
+    20,
+    22
+   ]
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B027",
+  "enunciado": "Según el artículo 40.2 de la Ley 40/2015, respecto de la información que publique como propia en su portal de internet, la Administración:",
+  "opciones": {
+   "a": "Deberá publicarla también en el BOE.",
+   "b": "Deberá firmar cada página con certificado cualificado.",
+   "c": "No responde de su contenido.",
+   "d": "Se entenderá identificada."
+  },
+  "correcta": "d",
+  "cita": "art. 40.2 Ley 40/2015",
+  "explicacion": "La publicación como propia en su portal basta para identificar a la Administración.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": true,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a40",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B028",
+  "enunciado": "Según el artículo 38.1 de la Ley 40/2015, la sede electrónica es:",
+  "opciones": {
+   "a": "Aquella dirección electrónica disponible para los ciudadanos a través de redes de telecomunicaciones cuya titularidad corresponde a una Administración Pública u organismo público.",
+   "b": "El punto de acceso que permite acceder a la información publicada.",
+   "c": "La aplicación que digitaliza el papel y lo envía por el SIR.",
+   "d": "El área personalizada del interesado en su relación con el sector público estatal."
+  },
+  "correcta": "a",
+  "cita": "art. 38.1 Ley 40/2015",
+  "explicacion": "La segunda opción describe el portal (art. 39); la tercera, ORVE; la cuarta, la Carpeta Ciudadana.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a38",
+  "revision": "BOE 2026-12-28: corregida"
+ },
+ {
+  "id": "ADME-B029",
+  "enunciado": "Según el artículo 9.1 del RD 203/2021, a través de la sede electrónica se realizarán:",
+  "opciones": {
+   "a": "Todas las actuaciones y trámites que requieran la identificación de la Administración y, en su caso, la identificación o firma del interesado.",
+   "b": "Solo los pagos de tasas.",
+   "c": "Las comunicaciones internas entre los empleados públicos.",
+   "d": "Solo la publicación de noticias institucionales."
+  },
+  "correcta": "a",
+  "cita": "art. 9.1 RD 203/2021",
+  "explicacion": "La sede es el lugar de los trámites con identificación; la información general va en el portal.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a9",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B030",
+  "enunciado": "Según el artículo 38.3 de la Ley 40/2015, NO es uno de los principios con sujeción a los cuales se crea la sede electrónica:",
+  "opciones": {
+   "a": "Interoperabilidad.",
+   "b": "Transparencia.",
+   "c": "Neutralidad.",
+   "d": "Jerarquía."
+  },
+  "correcta": "d",
+  "cita": "art. 38.3 Ley 40/2015",
+  "explicacion": "Los principios son transparencia, publicidad, responsabilidad, calidad, seguridad, disponibilidad, accesibilidad, neutralidad e interoperabilidad.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a38",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B031",
+  "enunciado": "Según el artículo 38.3 de la Ley 40/2015, en toda sede electrónica se identificará siempre al órgano titular y:",
+  "opciones": {
+   "a": "Los medios disponibles para formular sugerencias y quejas.",
+   "b": "El nombre de todos los empleados del órgano.",
+   "c": "Las nóminas de los altos cargos.",
+   "d": "El presupuesto anual del órgano."
+  },
+  "correcta": "a",
+  "cita": "art. 38.3 Ley 40/2015",
+  "explicacion": "La ley exige identificar al titular y los medios para sugerencias y quejas.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a38",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B032",
+  "enunciado": "Además de la sede electrónica, el artículo 10 del RD 203/2021 permite crear:",
+  "opciones": {
+   "a": "Subsedes provinciales sin titular.",
+   "b": "Sedes provisionales de un año.",
+   "c": "Portales de trámite sin identificación.",
+   "d": "Sedes electrónicas asociadas."
+  },
+  "correcta": "d",
+  "cita": "art. 10 RD 203/2021",
+  "explicacion": "Las sedes asociadas dependen de una sede principal.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a1-2",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B033",
+  "enunciado": "Según el artículo 11.1 del RD 203/2021, entre los contenidos mínimos de la sede electrónica figura:",
+  "opciones": {
+   "a": "Las actas del Consejo de Ministros.",
+   "b": "El inventario de bienes muebles del órgano.",
+   "c": "El currículo de los empleados del órgano.",
+   "d": "La relación actualizada de actuaciones administrativas automatizadas."
+  },
+  "correcta": "d",
+  "cita": "art. 11.1 RD 203/2021",
+  "explicacion": "También deben figurar el acto de creación, los sistemas de identificación y firma, el calendario de días inhábiles y las incidencias técnicas, entre otros.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a1-3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B034",
+  "enunciado": "Según el artículo 11.2 del RD 203/2021, la sede electrónica debe ofrecer como servicio mínimo:",
+  "opciones": {
+   "a": "La tramitación de procedimientos judiciales.",
+   "b": "La comprobación de la autenticidad de documentos con código seguro de verificación (CSV).",
+   "c": "La emisión de certificados cualificados de firma.",
+   "d": "El pago de nóminas a los empleados."
+  },
+  "correcta": "b",
+  "cita": "art. 11.2 RD 203/2021",
+  "explicacion": "El cotejo por CSV permite comprobar una copia en papel en la sede.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a1-3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B035",
+  "enunciado": "Según el artículo 11.2 del RD 203/2021, también es servicio mínimo de la sede electrónica:",
+  "opciones": {
+   "a": "El registro de entrada de facturas en papel.",
+   "b": "El callejero fiscal del municipio.",
+   "c": "El tablón de anuncios de los juzgados.",
+   "d": "El directorio geográfico de oficinas de asistencia en materia de registros."
+  },
+  "correcta": "d",
+  "cita": "art. 11.2 RD 203/2021",
+  "explicacion": "El directorio permite al ciudadano localizar la oficina de asistencia más cercana.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a1-3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B036",
+  "enunciado": "Según el artículo 11.3 del RD 203/2021, la sede electrónica mantendrá publicado:",
+  "opciones": {
+   "a": "El registro de funcionarios habilitados completo, con sus datos personales.",
+   "b": "El listado de los códigos de identificación de los órganos y unidades.",
+   "c": "Las claves de acceso de los usuarios.",
+   "d": "El listado de interesados de cada procedimiento."
+  },
+  "correcta": "b",
+  "cita": "art. 11.3 RD 203/2021",
+  "explicacion": "Los códigos permiten dirigir los escritos al destinatario correcto.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a1-3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B037",
+  "enunciado": "Según el artículo 7 del RD 203/2021, el Punto de Acceso General electrónico de una Administración dispone de:",
+  "opciones": {
+   "a": "Un tablón de edictos judiciales.",
+   "b": "Un registro propio de apoderamientos.",
+   "c": "Una sede electrónica desde la que se puede acceder a todas las sedes de esa Administración.",
+   "d": "Un servicio de firma por funcionario habilitado."
+  },
+  "correcta": "c",
+  "cita": "art. 7 RD 203/2021",
+  "explicacion": "El PAGe es la puerta única a los servicios y sedes de cada Administración y puede incluir un área personalizada.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a7",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B038",
+  "enunciado": "Según el artículo 8 del RD 203/2021, pueden acceder a la Carpeta Ciudadana de una persona:",
+  "opciones": {
+   "a": "Solo el interesado, en ningún caso un representante.",
+   "b": "El interesado, sus representantes legales y quien tenga un poder general inscrito en el Registro Electrónico de Apoderamientos.",
+   "c": "Cualquier empleado público.",
+   "d": "Cualquier familiar hasta el segundo grado."
+  },
+  "correcta": "b",
+  "cita": "art. 8 RD 203/2021",
+  "explicacion": "El acceso se limita al interesado y a sus representantes legales o apoderados con poder general inscrito.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a8",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B039",
+  "enunciado": "Según el artículo 53.1.a de la Ley 39/2015, el interesado que se relaciona electrónicamente consulta el estado de tramitación y obtiene copias en:",
+  "opciones": {
+   "a": "El Boletín Oficial del Estado.",
+   "b": "El Punto de Acceso General electrónico, que funcionará como un portal de acceso.",
+   "c": "El tablón de anuncios del ayuntamiento.",
+   "d": "El Registro Electrónico de Apoderamientos."
+  },
+  "correcta": "b",
+  "cita": "art. 53.1.a Ley 39/2015",
+  "explicacion": "También puede hacerlo en la sede del órgano; el PAGe funciona como portal de acceso.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a53",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B040",
+  "enunciado": "Un vecino quiere consultar en un único espacio personal sus notificaciones y el estado de sus expedientes ante la Administración General del Estado. Debe usar:",
+  "opciones": {
+   "a": "La Red SARA.",
+   "b": "El Directorio Común de Unidades Orgánicas.",
+   "c": "El portal de internet del ministerio.",
+   "d": "La Carpeta Ciudadana."
+  },
+  "correcta": "d",
+  "cita": "art. 8 RD 203/2021",
+  "explicacion": "La Carpeta Ciudadana es el área personalizada para seguir expedientes y notificaciones.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a8",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B041",
+  "enunciado": "La web corporativa www.jcyl.es, que da acceso a la información publicada por la Junta, es un ejemplo de:",
+  "opciones": {
+   "a": "Sede electrónica.",
+   "b": "Portal de internet.",
+   "c": "Dirección Electrónica Habilitada única.",
+   "d": "Carpeta Ciudadana."
+  },
+  "correcta": "b",
+  "cita": "art. 39 Ley 40/2015",
+  "explicacion": "La sede de la Junta para trámites es www.tramitacastillayleon.jcyl.es.",
+  "seccion": "4. Los puntos de acceso: portal, sede electrónica, Punto de Acceso General y Carpeta Ciudadana",
+  "probable": true,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a39",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B042",
+  "enunciado": "Según el artículo 10.5 de la Ley 39/2015, cuando el interesado utiliza un sistema de firma electrónica:",
+  "opciones": {
+   "a": "Su identidad solo queda acreditada si firma también en papel.",
+   "b": "Debe además identificarse con otro sistema distinto.",
+   "c": "Su identidad se entiende ya acreditada mediante el propio acto de la firma.",
+   "d": "Debe acudir después a una oficina para identificarse."
+  },
+  "correcta": "c",
+  "cita": "art. 10.5 Ley 39/2015",
+  "explicacion": "Quien firma ya queda identificado por el propio acto de firmar.",
+  "seccion": "5. Identificación y firma electrónica",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 8
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a10",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B043",
+  "enunciado": "Según el artículo 9.4 de la Ley 39/2015, la aceptación de un sistema de identificación por la Administración General del Estado:",
+  "opciones": {
+   "a": "Solo vale durante dos meses.",
+   "b": "Solo vale ante los ministerios.",
+   "c": "Servirá para acreditar la identificación frente a todas las Administraciones, salvo prueba en contrario.",
+   "d": "Debe ser ratificada por cada Comunidad Autónoma."
+  },
+  "correcta": "c",
+  "cita": "art. 9.4 Ley 39/2015",
+  "explicacion": "Los dos meses son el plazo de eficacia de los sistemas de la letra c) desde su comunicación.",
+  "seccion": "5. Identificación y firma electrónica",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 8
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a9",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B044",
+  "enunciado": "Según el artículo 43 de la Ley 40/2015, por razones de seguridad pública los sistemas de firma del personal pueden referirse solo a:",
+  "opciones": {
+   "a": "El número de identificación profesional del empleado público.",
+   "b": "El código postal del centro de trabajo.",
+   "c": "La categoría profesional sin más datos.",
+   "d": "El nombre de pila del empleado."
+  },
+  "correcta": "a",
+  "cita": "art. 43 Ley 40/2015",
+  "explicacion": "Es lo que permite, por ejemplo, que un policía firme con su número profesional.",
+  "seccion": "5. Identificación y firma electrónica",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 8
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a43",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B045",
+  "enunciado": "Según el artículo 44 de la Ley 40/2015, cuando los participantes en un entorno cerrado de comunicación pertenecen a distintas Administraciones, las condiciones y garantías se fijan mediante:",
+  "opciones": {
+   "a": "Orden ministerial.",
+   "b": "Convenio.",
+   "c": "Real Decreto.",
+   "d": "Instrucción del órgano receptor."
+  },
+  "correcta": "b",
+  "cita": "art. 44 Ley 40/2015",
+  "explicacion": "Si pertenecen a la misma Administración, las fija ella misma; si son de distintas, un convenio.",
+  "seccion": "5. Identificación y firma electrónica",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 8
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a44",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B046",
+  "enunciado": "Según el artículo 41 del RD 203/2021, en relación con el art. 21.4 de la Ley 39/2015, al interesado que se relaciona electrónicamente se le comunicará, al menos:",
+  "opciones": {
+   "a": "El informe jurídico previo a la resolución.",
+   "b": "La fecha de inicio del cómputo de plazos, la de recepción en el órgano competente, el plazo máximo para resolver y los efectos del silencio.",
+   "c": "El nombre de todos los interesados en el procedimiento.",
+   "d": "La propuesta de resolución antes de la audiencia, en todo caso."
+  },
+  "correcta": "b",
+  "cita": "art. 41 RD 203/2021; art. 21.4 Ley 39/2015",
+  "explicacion": "También las suspensiones del plazo por informes o pronunciamientos.",
+  "seccion": "6. El procedimiento administrativo electrónico: garantías y fases",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 8
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a4-3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B047",
+  "enunciado": "Según el artículo 43.3 de la Ley 39/2015, la obligación de notificar dentro del plazo máximo se entiende cumplida con:",
+  "opciones": {
+   "a": "El acceso efectivo del interesado a la notificación.",
+   "b": "La publicación en el BOE.",
+   "c": "El envío del aviso al correo electrónico del interesado.",
+   "d": "La puesta a disposición de la notificación en la sede electrónica o en la dirección electrónica habilitada única."
+  },
+  "correcta": "d",
+  "cita": "art. 43.3 Ley 39/2015",
+  "explicacion": "Basta la puesta a disposición; el aviso no es la notificación.",
+  "seccion": "6. El procedimiento administrativo electrónico: garantías y fases",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 8
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B048",
+  "enunciado": "Según el artículo 41.1 de la Ley 39/2015, una notificación puede practicarse en papel aunque el interesado se relacione electrónicamente cuando:",
+  "opciones": {
+   "a": "Comparezca espontáneamente en una oficina de asistencia y solicite la comunicación personal en ese momento.",
+   "b": "El acto sea de trámite.",
+   "c": "Hayan pasado cinco días sin acceder.",
+   "d": "Lo prefiera el funcionario que tramita."
+  },
+  "correcta": "a",
+  "cita": "art. 41.1 Ley 39/2015",
+  "explicacion": "También cabe en papel cuando sea necesaria la entrega directa por un empleado público.",
+  "seccion": "6. El procedimiento administrativo electrónico: garantías y fases",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 8
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a41",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B049",
+  "enunciado": "Según el artículo 26.2 de la Ley 39/2015, para ser válido un documento administrativo electrónico debe, entre otros requisitos:",
+  "opciones": {
+   "a": "Estar redactado en todas las lenguas cooficiales.",
+   "b": "Llevar sello de caucho escaneado.",
+   "c": "Incorporar una referencia temporal del momento en que ha sido emitido.",
+   "d": "Haberse impreso en papel previamente."
+  },
+  "correcta": "c",
+  "cita": "art. 26.2 Ley 39/2015; art. 46 RD 203/2021",
+  "explicacion": "Además, formato identificable, datos de identificación, metadatos mínimos y firma.",
+  "seccion": "7. Documentos, copias, expediente y archivo electrónico",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a26",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B050",
+  "enunciado": "Según el artículo 39.3 del RD 203/2021, la digitalización en una oficina de asistencia de un documento en papel aportado por el interesado produce:",
+  "opciones": {
+   "a": "Una copia electrónica auténtica.",
+   "b": "Una simple fotocopia sin valor.",
+   "c": "Un duplicado provisional pendiente de cotejo.",
+   "d": "Un documento original electrónico."
+  },
+  "correcta": "a",
+  "cita": "art. 39.3 RD 203/2021; art. 27 Ley 39/2015",
+  "explicacion": "La copia auténtica tiene la misma validez que el original.",
+  "seccion": "7. Documentos, copias, expediente y archivo electrónico",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a3-11",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B051",
+  "enunciado": "Según el artículo 27.2 de la Ley 39/2015, las copias auténticas realizadas por la Administración tienen:",
+  "opciones": {
+   "a": "Un valor meramente informativo.",
+   "b": "Validez durante seis meses.",
+   "c": "Validez solo dentro del órgano que las expidió.",
+   "d": "La misma validez y eficacia que los documentos originales."
+  },
+  "correcta": "d",
+  "cita": "art. 27.2 Ley 39/2015",
+  "explicacion": "Por eso el interesado puede recuperar su original en papel.",
+  "seccion": "7. Documentos, copias, expediente y archivo electrónico",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a27",
+  "revision": "BOE 2026-12-28: corregida"
+ },
+ {
+  "id": "ADME-B052",
+  "enunciado": "Según el artículo 70.3 de la Ley 39/2015, cuando se remite un expediente electrónico se hará:",
+  "opciones": {
+   "a": "Sin índice, que solo se exige en los expedientes en papel.",
+   "b": "En papel, para garantizar su integridad.",
+   "c": "Completo, foliado, autentificado y acompañado de un índice, asimismo autentificado.",
+   "d": "Solo con los documentos más relevantes."
+  },
+  "correcta": "c",
+  "cita": "art. 70.3 Ley 39/2015; art. 51 RD 203/2021",
+  "explicacion": "El índice electrónico autenticado garantiza la integridad del expediente.",
+  "seccion": "7. Documentos, copias, expediente y archivo electrónico",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a70",
+  "revision": "BOE 2026-12-28: corregida"
+ },
+ {
+  "id": "ADME-B053",
+  "enunciado": "Según el artículo 17.1 de la Ley 39/2015, el archivo electrónico único de cada Administración recoge los documentos electrónicos que correspondan a:",
+  "opciones": {
+   "a": "Procedimientos iniciados en los últimos cinco años.",
+   "b": "Procedimientos en tramitación.",
+   "c": "Solo los procedimientos sancionadores.",
+   "d": "Procedimientos finalizados."
+  },
+  "correcta": "d",
+  "cita": "art. 17.1 Ley 39/2015; art. 55 RD 203/2021",
+  "explicacion": "Los expedientes en curso están en las aplicaciones de gestión; el archivo único recibe los terminados.",
+  "seccion": "7. Documentos, copias, expediente y archivo electrónico",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a17",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B054",
+  "enunciado": "Según el artículo 46.1 de la Ley 40/2015, si un documento electrónico es imposible de almacenar electrónicamente:",
+  "opciones": {
+   "a": "No se almacena por medios electrónicos, porque la ley exceptúa los casos en que no sea posible.",
+   "b": "Se destruye.",
+   "c": "Se conserva solo seis meses.",
+   "d": "Se remite al Archivo Histórico Nacional."
+  },
+  "correcta": "a",
+  "cita": "art. 46.1 Ley 40/2015",
+  "explicacion": "La regla es el almacenamiento electrónico «salvo cuando no sea posible».",
+  "seccion": "7. Documentos, copias, expediente y archivo electrónico",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a46",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B055",
+  "enunciado": "Según el artículo 60 del RD 203/2021, el Sistema de Interconexión de Registros (SIR) lo gestiona:",
+  "opciones": {
+   "a": "El Ministerio competente en transformación digital, en colaboración con el de política territorial.",
+   "b": "El Consejo General del Poder Judicial.",
+   "c": "La Federación Española de Municipios y Provincias.",
+   "d": "Cada Comunidad Autónoma en su territorio."
+  },
+  "correcta": "a",
+  "cita": "art. 60 RD 203/2021",
+  "explicacion": "El SIR es una infraestructura de la Administración General del Estado.",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 28
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a6-2",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B056",
+  "enunciado": "Según el artículo 39.4 del RD 203/2021, si el tamaño de un documento impide enviarlo a través del SIR:",
+  "opciones": {
+   "a": "Se envía en papel por correo certificado.",
+   "b": "Se divide y se envía por correo electrónico.",
+   "c": "Se rechaza la presentación.",
+   "d": "Se puede poner a disposición en un repositorio de intercambio de ficheros."
+  },
+  "correcta": "d",
+  "cita": "art. 39.4 RD 203/2021",
+  "explicacion": "El destinatario accede al documento en el repositorio.",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 28
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a3-11",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B057",
+  "enunciado": "Según el artículo 12.f del Decreto 13/2021, las oficinas de asistencia de la Junta remiten los asientos registrales a su destino:",
+  "opciones": {
+   "a": "De forma inmediata por medios electrónicos, salvo que el destinatario no esté integrado en el SIR.",
+   "b": "En papel, por valija semanal.",
+   "c": "Solo si el interesado lo pide expresamente.",
+   "d": "Una vez al mes, en bloque."
+  },
+  "correcta": "a",
+  "cita": "art. 12.f Decreto 13/2021 CyL",
+  "explicacion": "La remisión electrónica inmediata es la regla.",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 28
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B058",
+  "enunciado": "Un vecino de Ciudad Rodrigo presenta en el Ayuntamiento un escrito dirigido a la Seguridad Social y el Ayuntamiento usa ORVE. La auxiliar debe:",
+  "opciones": {
+   "a": "Digitalizarlo como copia auténtica, darle recibo, devolverle el original y enviarlo por el SIR.",
+   "b": "Quedarse el original y enviarlo por correo a la Seguridad Social.",
+   "c": "Indicarle que lo presente directamente en la Seguridad Social.",
+   "d": "Registrarlo y archivarlo en el Ayuntamiento sin remitirlo."
+  },
+  "correcta": "a",
+  "cita": "arts. 16.4 y 16.5 Ley 39/2015; art. 60 RD 203/2021",
+  "explicacion": "ORVE digitaliza, registra y envía por el SIR a cualquier Administración.",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 28
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16",
+  "revision": "BOE 2026-12-28: corregida"
+ },
+ {
+  "id": "ADME-B059",
+  "enunciado": "Según el artículo 61.3 del RD 203/2021, toda transmisión de datos entre Administraciones se hará a solicitud del órgano tramitador, que identificará:",
+  "opciones": {
+   "a": "Solo el nombre del interesado.",
+   "b": "El número de expedientes tramitados en el año.",
+   "c": "Los datos requeridos, sus titulares y la finalidad para la que se requieren.",
+   "d": "El presupuesto del procedimiento."
+  },
+  "correcta": "c",
+  "cita": "art. 61.3 RD 203/2021",
+  "explicacion": "También se identifica al empleado público que la pide, si interviene uno.",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 28
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a6-3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B060",
+  "enunciado": "Según el artículo 63 del RD 203/2021, la remisión de un expediente electrónico entre Administraciones puede hacerse:",
+  "opciones": {
+   "a": "Solo en un soporte físico (memoria USB).",
+   "b": "Enviando, a través de un nodo de interoperabilidad, el enlace que da acceso al expediente puesto a disposición.",
+   "c": "Por fax certificado.",
+   "d": "Solo imprimiendo el expediente."
+  },
+  "correcta": "b",
+  "cita": "art. 63 RD 203/2021",
+  "explicacion": "Basta poner el expediente a disposición y enviar el enlace.",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 28
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-5032#a6-5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B061",
+  "enunciado": "El derecho a no aportar documentos ya elaborados por cualquier Administración (art. 28.2 de la Ley 39/2015) se hace efectivo sobre todo mediante:",
+  "opciones": {
+   "a": "El envío de los originales por correo.",
+   "b": "Declaraciones juradas ante notario.",
+   "c": "La presentación de fotocopias compulsadas.",
+   "d": "La consulta a través de plataformas de intermediación de datos."
+  },
+  "correcta": "d",
+  "cita": "art. 28.2 Ley 39/2015; art. 61 RD 203/2021",
+  "explicacion": "Las transmisiones por plataformas de intermediación valen como certificados administrativos.",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 28
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a28",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B062",
+  "enunciado": "Según el artículo 140.1 de la Ley 40/2015, el principio de colaboración consiste en:",
+  "opciones": {
+   "a": "El deber de actuar con el resto de Administraciones para el logro de fines comunes.",
+   "b": "La obligación de una Administración de garantizar la coherencia de las demás.",
+   "c": "La adecuación al orden de distribución de competencias.",
+   "d": "La asunción voluntaria de compromisos específicos para una acción común."
+  },
+  "correcta": "a",
+  "cita": "art. 140.1.c Ley 40/2015",
+  "explicacion": "La segunda opción es la coordinación y la tercera, la cooperación.",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "probable": true,
+  "temas": {
+   "ayto-aux": 28
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a140",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B063",
+  "enunciado": "Según el artículo 48.8 de la Ley 40/2015, los convenios se perfeccionan:",
+  "opciones": {
+   "a": "Por su inscripción en un registro notarial.",
+   "b": "Por la aprobación del Consejo de Ministros.",
+   "c": "Por la prestación del consentimiento de las partes.",
+   "d": "Por su publicación en el BOE en todo caso."
+  },
+  "correcta": "c",
+  "cita": "art. 48.8 Ley 40/2015",
+  "explicacion": "Se perfeccionan con el consentimiento, sin perjuicio de su inscripción y publicación posteriores.",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 28
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a48",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B064",
+  "enunciado": "Según el artículo 49.h de la Ley 40/2015, antes de que finalice el plazo de un convenio, los firmantes podrán acordar su prórroga:",
+  "opciones": {
+   "a": "Por mayoría, por un periodo de hasta dos años adicionales.",
+   "b": "Por unanimidad, por un periodo de hasta cuatro años adicionales.",
+   "c": "Por unanimidad, de forma indefinida.",
+   "d": "Solo con autorización de las Cortes Generales."
+  },
+  "correcta": "b",
+  "cita": "art. 49.h Ley 40/2015",
+  "explicacion": "Duración máxima de cuatro años, prorrogables por acuerdo unánime hasta cuatro más.",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 28
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a49",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B065",
+  "enunciado": "Según el artículo 48.1 de la Ley 40/2015, la suscripción de convenios:",
+  "opciones": {
+   "a": "No supone la cesión de la titularidad de la competencia.",
+   "b": "Equivale a una encomienda de gestión.",
+   "c": "Exige ceder la competencia por ley.",
+   "d": "Transfiere la competencia a la Administración que financia."
+  },
+  "correcta": "a",
+  "cita": "art. 48.1 Ley 40/2015",
+  "explicacion": "Las Administraciones colaboran sin perder la titularidad de sus competencias.",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 28
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a48",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B066",
+  "enunciado": "Según el artículo 157.3 de la Ley 40/2015, si en el directorio general de aplicaciones existe una solución disponible para su reutilización que satisface la necesidad:",
+  "opciones": {
+   "a": "La Administración puede ignorarla libremente.",
+   "b": "La Administración está obligada a usarla, salvo que justifique no hacerlo por razones de eficiencia.",
+   "c": "Debe pedir autorización al Consejo de Ministros para usarla.",
+   "d": "Debe comprar otra para fomentar la competencia."
+  },
+  "correcta": "b",
+  "cita": "art. 157.3 Ley 40/2015",
+  "explicacion": "La reutilización es obligatoria salvo justificación en términos de eficiencia.",
+  "seccion": "8. Las relaciones electrónicas entre Administraciones: SIR, ORVE y transmisión de datos",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 28
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a157",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B067",
+  "enunciado": "Según el artículo 3.2 del RD 4/2010, el Esquema Nacional de Interoperabilidad y sus normas de desarrollo:",
+  "opciones": {
+   "a": "Son meras recomendaciones sin carácter vinculante.",
+   "b": "Solo se aplican a la Administración General del Estado.",
+   "c": "Ceden ante los criterios propios de cada Comunidad Autónoma.",
+   "d": "Prevalecerán sobre cualquier otro criterio en materia de política de interoperabilidad."
+  },
+  "correcta": "d",
+  "cita": "art. 3.2 RD 4/2010",
+  "explicacion": "El ENI prevalece en la política de interoperabilidad en el uso de medios electrónicos.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a3",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B068",
+  "enunciado": "Según el artículo 156.2 de la Ley 40/2015, el Esquema Nacional de Seguridad está constituido por:",
+  "opciones": {
+   "a": "Los principios básicos y requisitos mínimos que garanticen adecuadamente la seguridad de la información tratada.",
+   "b": "Las normas técnicas de interoperabilidad.",
+   "c": "Los criterios y recomendaciones de seguridad, conservación y normalización de la información.",
+   "d": "Los modelos de datos comunes del Centro de Interoperabilidad Semántica."
+  },
+  "correcta": "a",
+  "cita": "art. 156.2 Ley 40/2015",
+  "explicacion": "«Criterios y recomendaciones» es la definición del ENI (art. 156.1), no del ENS.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a156",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B069",
+  "enunciado": "Según el anexo del RD 4/2010, la interoperabilidad es:",
+  "opciones": {
+   "a": "El conjunto de principios básicos y requisitos mínimos de seguridad.",
+   "b": "La conservación indefinida de los documentos electrónicos.",
+   "c": "La obligación de las Administraciones de utilizar el mismo programa informático.",
+   "d": "La capacidad de los sistemas de información, y de los procedimientos a los que dan soporte, de compartir datos y posibilitar el intercambio de información y conocimiento entre ellos."
+  },
+  "correcta": "d",
+  "cita": "anexo RD 4/2010; art. 2.d RD 203/2021",
+  "explicacion": "Interoperar no es usar el mismo programa, sino poder intercambiar información.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#an",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B070",
+  "enunciado": "Según el artículo 5 del RD 4/2010, la interoperabilidad como cualidad integral significa que:",
+  "opciones": {
+   "a": "Solo se valora cuando el sistema ya está en explotación.",
+   "b": "Se tendrá presente desde la concepción de los servicios y sistemas y a lo largo de todo su ciclo de vida.",
+   "c": "Se limita a la dimensión técnica.",
+   "d": "Se garantiza únicamente en la fase de adquisición."
+  },
+  "correcta": "b",
+  "cita": "art. 5 RD 4/2010",
+  "explicacion": "El artículo la exige desde el diseño hasta la conservación y el acceso.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B071",
+  "enunciado": "Entre las fases del ciclo de vida de los servicios y sistemas que menciona el artículo 5 del RD 4/2010 figura:",
+  "opciones": {
+   "a": "La conservación.",
+   "b": "La patente.",
+   "c": "La liquidación presupuestaria.",
+   "d": "La privatización."
+  },
+  "correcta": "a",
+  "cita": "art. 5 RD 4/2010",
+  "explicacion": "Fases: planificación, diseño, adquisición, construcción, despliegue, explotación, publicación, conservación y acceso o interconexión.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a5",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B072",
+  "enunciado": "Según el artículo 6 del RD 4/2010, la interoperabilidad se entenderá contemplando sus dimensiones:",
+  "opciones": {
+   "a": "Organizativa, jurídica y presupuestaria.",
+   "b": "Técnica, comercial y semántica.",
+   "c": "Organizativa, semántica y técnica.",
+   "d": "Jurídica, económica y política."
+  },
+  "correcta": "c",
+  "cita": "art. 6 RD 4/2010",
+  "explicacion": "Son las tres dimensiones, a las que se suma la temporal.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a6",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B073",
+  "enunciado": "Según el artículo 6 del RD 4/2010, además de las dimensiones organizativa, semántica y técnica, no debe olvidarse la dimensión:",
+  "opciones": {
+   "a": "Territorial, que garantiza el acceso desde cualquier provincia.",
+   "b": "Lingüística, que garantiza la traducción de los documentos.",
+   "c": "Económica, que garantiza el menor coste.",
+   "d": "Temporal, que ha de garantizar el acceso a la información a lo largo del tiempo."
+  },
+  "correcta": "d",
+  "cita": "art. 6 RD 4/2010",
+  "explicacion": "La dimensión temporal se manifiesta en la conservación de la información electrónica.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a6",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B074",
+  "enunciado": "Según el artículo 6 del RD 4/2010, la cadena de interoperabilidad se manifiesta en la práctica, entre otros elementos, en:",
+  "opciones": {
+   "a": "Los acuerdos interadministrativos.",
+   "b": "Las ofertas de empleo público.",
+   "c": "Las elecciones a órganos de representación del personal.",
+   "d": "La aprobación de los presupuestos."
+  },
+  "correcta": "a",
+  "cita": "art. 6 RD 4/2010",
+  "explicacion": "También en el despliegue de sistemas, el uso de estándares, las infraestructuras comunes y la reutilización de aplicaciones.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a6",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B075",
+  "enunciado": "Según el artículo 7 del RD 4/2010, el enfoque de soluciones multilaterales permite obtener las ventajas derivadas de:",
+  "opciones": {
+   "a": "El desarrollo aislado de cada Administración.",
+   "b": "La contratación exclusiva con un único proveedor.",
+   "c": "El uso de estándares cerrados.",
+   "d": "El escalado, las arquitecturas modulares y multiplataforma, y de compartir, reutilizar y colaborar."
+  },
+  "correcta": "d",
+  "cita": "art. 7 RD 4/2010",
+  "explicacion": "La aproximación multilateral busca compartir y reutilizar.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a7",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B076",
+  "enunciado": "Según el anexo del RD 4/2010, la interoperabilidad organizativa es:",
+  "opciones": {
+   "a": "La capacidad de las entidades y de sus procesos de colaborar para alcanzar logros acordados.",
+   "b": "La interacción entre elementos de distintas oleadas tecnológicas.",
+   "c": "Que la información sea interpretable de forma automática por otras aplicaciones.",
+   "d": "La relación entre sistemas mediante interfaces e interconexión."
+  },
+  "correcta": "a",
+  "cita": "anexo RD 4/2010",
+  "explicacion": "La segunda opción es la semántica; la tercera, la técnica; la cuarta, la temporal.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#an",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B077",
+  "enunciado": "La dimensión de la interoperabilidad que se refiere a las interfaces, la interconexión, la integración de datos y servicios, la presentación, la accesibilidad y la seguridad es la:",
+  "opciones": {
+   "a": "Técnica.",
+   "b": "Semántica.",
+   "c": "Temporal.",
+   "d": "Organizativa."
+  },
+  "correcta": "a",
+  "cita": "anexo RD 4/2010",
+  "explicacion": "La técnica es la relación entre sistemas; la semántica, el significado de los datos.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#an",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B078",
+  "enunciado": "La interoperabilidad en el tiempo, según el anexo del RD 4/2010:",
+  "opciones": {
+   "a": "Exige que todos los sistemas usen la misma hora oficial europea.",
+   "b": "Obliga a renovar los sistemas cada cuatro años.",
+   "c": "Se limita a los plazos de los procedimientos.",
+   "d": "Se refiere a la interacción entre elementos de distintas oleadas tecnológicas y se manifiesta en la conservación de la información."
+  },
+  "correcta": "d",
+  "cita": "anexo RD 4/2010; art. 6 RD 4/2010",
+  "explicacion": "Garantiza poder leer mañana lo que se guarda hoy.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#an",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B079",
+  "enunciado": "Según la definición del anexo del RD 4/2010, los nodos de interoperabilidad son:",
+  "opciones": {
+   "a": "Organismos que prestan servicios de interconexión técnica, organizativa y jurídica entre sistemas de información.",
+   "b": "Órganos colegiados de coordinación política.",
+   "c": "Oficinas presenciales de registro.",
+   "d": "Aplicaciones de firma del ciudadano."
+  },
+  "correcta": "a",
+  "cita": "anexo RD 4/2010 (nodo de interoperabilidad); art. 8.3 RD 4/2010",
+  "explicacion": "Facilitan que los servicios entre Administraciones funcionen con condiciones publicadas.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#an",
+  "revision": "BOE 2026-12-28: corregida"
+ },
+ {
+  "id": "ADME-B080",
+  "enunciado": "Según el artículo 9 del RD 4/2010, el inventario de órganos administrativos y oficinas de registro y atención al ciudadano de cada Administración se conecta con:",
+  "opciones": {
+   "a": "El Sistema de Información Administrativa (SIA).",
+   "b": "El Directorio Común de Unidades Orgánicas y Oficinas.",
+   "c": "El Registro Electrónico de Apoderamientos.",
+   "d": "El Centro de Transferencia de Tecnología."
+  },
+  "correcta": "b",
+  "cita": "art. 9 RD 4/2010",
+  "explicacion": "El SIA recoge procedimientos y servicios; el Directorio Común, órganos y oficinas.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a9",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B081",
+  "enunciado": "Según el artículo 9 del RD 4/2010, el Directorio Común de Unidades Orgánicas y Oficinas proporciona:",
+  "opciones": {
+   "a": "La firma electrónica de los órganos.",
+   "b": "La hora oficial de las aplicaciones.",
+   "c": "El catálogo de estándares abiertos.",
+   "d": "Una codificación unívoca de órganos y oficinas."
+  },
+  "correcta": "d",
+  "cita": "art. 9 RD 4/2010",
+  "explicacion": "Gracias a esa codificación cada escrito llega a su destino correcto.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a9",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B082",
+  "enunciado": "Según el artículo 10.3 del RD 4/2010, los modelos de datos de intercambio, con sus definiciones y codificaciones, se publican a través de:",
+  "opciones": {
+   "a": "El Centro de Transferencia de Tecnología.",
+   "b": "El Sistema de Interconexión de Registros.",
+   "c": "El Boletín Oficial del Estado exclusivamente.",
+   "d": "El Centro de Interoperabilidad Semántica de la Administración."
+  },
+  "correcta": "d",
+  "cita": "art. 10.3 RD 4/2010",
+  "explicacion": "El CTT publica aplicaciones reutilizables, no modelos de datos.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a10",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B083",
+  "enunciado": "Según el artículo 10.1 del RD 4/2010, los modelos de datos de intercambio que tengan el carácter de comunes serán de:",
+  "opciones": {
+   "a": "Preferente aplicación para los intercambios de información en las Administraciones.",
+   "b": "Aplicación prohibida en las Entidades Locales.",
+   "c": "Aplicación voluntaria solo para la AGE.",
+   "d": "Aplicación exclusiva en las relaciones con la Unión Europea."
+  },
+  "correcta": "a",
+  "cita": "art. 10.1 RD 4/2010",
+  "explicacion": "Los comunes son de aplicación preferente; los del art. 10.2, obligatoria.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a10",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B084",
+  "enunciado": "Según el artículo 10.2 del RD 4/2010, los modelos de datos que establezcan y publiquen los órganos titulares de competencias en materias sujetas a intercambio de información serán de:",
+  "opciones": {
+   "a": "Obligatoria aplicación para los intercambios de información en las Administraciones.",
+   "b": "Aplicación solo en el ámbito estadístico.",
+   "c": "Aplicación voluntaria.",
+   "d": "Preferente aplicación, sin carácter obligatorio."
+  },
+  "correcta": "a",
+  "cita": "art. 10.2 RD 4/2010",
+  "explicacion": "No confundir con los modelos comunes del 10.1, de aplicación preferente.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a10",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B085",
+  "enunciado": "Según el artículo 10.4 del RD 4/2010, las definiciones y codificaciones de los modelos de datos tendrán en cuenta lo dispuesto en:",
+  "opciones": {
+   "a": "La Ley 12/1989, de la Función Estadística Pública.",
+   "b": "La Ley 7/1985, de Bases del Régimen Local.",
+   "c": "La Ley 9/2017, de Contratos del Sector Público.",
+   "d": "La Ley 19/2013, de transparencia."
+  },
+  "correcta": "a",
+  "cita": "art. 10.4 RD 4/2010",
+  "explicacion": "Las codificaciones deben ser coherentes con la normativa estadística.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a10",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B086",
+  "enunciado": "Según el artículo 11.1.a del RD 4/2010, los documentos y servicios de administración electrónica que se pongan a disposición de los ciudadanos o de otras Administraciones estarán, como mínimo, disponibles mediante:",
+  "opciones": {
+   "a": "Estándares de uso generalizado exclusivamente.",
+   "b": "Papel y fax.",
+   "c": "Estándares abiertos.",
+   "d": "El formato propietario que elija cada órgano."
+  },
+  "correcta": "c",
+  "cita": "art. 11.1.a RD 4/2010",
+  "explicacion": "Los estándares de uso generalizado son complementarios; el mínimo es el estándar abierto.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a11",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B087",
+  "enunciado": "Según el artículo 11.2 del RD 4/2010, el uso en exclusiva de un estándar no abierto sin ofrecer una alternativa abierta:",
+  "opciones": {
+   "a": "Está permitido siempre que el estándar sea de uso generalizado.",
+   "b": "Se limitará a cuando no exista un estándar abierto que satisfaga esa funcionalidad, y solo mientras no exista.",
+   "c": "Requiere autorización del Consejo de Ministros.",
+   "d": "Está prohibido en todo caso."
+  },
+  "correcta": "b",
+  "cita": "art. 11.2 RD 4/2010",
+  "explicacion": "Es una excepción temporal y justificada.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a11",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B088",
+  "enunciado": "Según el artículo 11.1 del RD 4/2010, el uso de estándares abiertos tiene por objeto garantizar:",
+  "opciones": {
+   "a": "El menor coste de las licencias en todo caso.",
+   "b": "Que todos los ciudadanos usen el mismo sistema operativo.",
+   "c": "La independencia en la elección de alternativas tecnológicas y la adaptabilidad al progreso de la tecnología.",
+   "d": "La exclusividad de un proveedor tecnológico."
+  },
+  "correcta": "c",
+  "cita": "art. 11.1 RD 4/2010",
+  "explicacion": "Busca neutralidad tecnológica y que nadie quede discriminado por su elección.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a11",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B089",
+  "enunciado": "Según el artículo 12 del RD 4/2010, las Administraciones públicas enlazarán sus infraestructuras y servicios con:",
+  "opciones": {
+   "a": "Las de la Comunidad Autónoma más próxima.",
+   "b": "Las de la Comisión Europea exclusivamente.",
+   "c": "Las infraestructuras y servicios comunes que proporcione la Administración General del Estado.",
+   "d": "Las de un proveedor privado elegido por cada Ayuntamiento."
+  },
+  "correcta": "c",
+  "cita": "art. 12 RD 4/2010",
+  "explicacion": "Facilita la relación multilateral entre todas las Administraciones.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a12",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B090",
+  "enunciado": "Según el artículo 14 del RD 4/2010, para interconectarse a través de las redes de comunicaciones las Administraciones aplicarán:",
+  "opciones": {
+   "a": "El Plan anual normativo.",
+   "b": "El Plan de direccionamiento e interconexión de redes en la Administración.",
+   "c": "El Plan de Seguridad Ciudadana.",
+   "d": "El Plan Estratégico de Igualdad."
+  },
+  "correcta": "b",
+  "cita": "art. 14 RD 4/2010",
+  "explicacion": "Se desarrolla en la norma técnica de interoperabilidad correspondiente.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a14",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B091",
+  "enunciado": "Según el artículo 15.1 del RD 4/2010, los sistemas que prestan un servicio público electrónico se sincronizarán con la hora oficial con una precisión que garantice:",
+  "opciones": {
+   "a": "La certidumbre de los plazos establecidos en el trámite administrativo.",
+   "b": "La puntualidad de los empleados públicos.",
+   "c": "La validez de la firma del ciudadano.",
+   "d": "El cálculo de las retribuciones."
+  },
+  "correcta": "a",
+  "cita": "art. 15.1 RD 4/2010",
+  "explicacion": "La hora exacta asegura que los plazos se computen sin dudas.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a15",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B092",
+  "enunciado": "Según el artículo 15.2 del RD 4/2010, además de con el Real Instituto y Observatorio de la Armada, la fecha y hora se sincronizarán, cuando sea posible, con:",
+  "opciones": {
+   "a": "La hora de la sede de cada Comunidad Autónoma.",
+   "b": "La hora del Consejo General del Poder Judicial.",
+   "c": "La hora del servidor de cada proveedor.",
+   "d": "La hora oficial a nivel europeo."
+  },
+  "correcta": "d",
+  "cita": "art. 15.2 RD 4/2010",
+  "explicacion": "El ROA es el laboratorio depositario del patrón nacional de tiempo.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a15",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B093",
+  "enunciado": "Según el artículo 16.1.f del RD 4/2010, el licenciamiento de las aplicaciones de una Administración a otras se realizará por defecto:",
+  "opciones": {
+   "a": "Sin contraprestación y sin necesidad de establecer convenio alguno.",
+   "b": "Previa firma de un convenio en todo caso.",
+   "c": "Previa subasta pública.",
+   "d": "Mediante pago del coste total de desarrollo."
+  },
+  "correcta": "a",
+  "cita": "art. 16.1.f RD 4/2010",
+  "explicacion": "Solo cabe repercutir parte del coste en casos tasados (nuevas funcionalidades, adaptaciones o soporte).",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a16",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B094",
+  "enunciado": "Según el artículo 16.2 del RD 4/2010, NO es un requisito de las licencias de las aplicaciones declaradas de fuentes abiertas:",
+  "opciones": {
+   "a": "Que puedan modificarse o mejorarse.",
+   "b": "Que permitan conocer su código fuente.",
+   "c": "Que solo pueda usarlas la Administración cedente.",
+   "d": "Que puedan ejecutarse para cualquier propósito."
+  },
+  "correcta": "c",
+  "cita": "art. 16.2 RD 4/2010",
+  "explicacion": "Las cuatro garantías: ejecutar, conocer el código, modificar y redistribuir.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a16",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B095",
+  "enunciado": "Según el artículo 16.3 del RD 4/2010, para declarar aplicaciones de fuentes abiertas se procurará aplicar:",
+  "opciones": {
+   "a": "La Licencia Pública de la Unión Europea.",
+   "b": "La licencia del Real Instituto y Observatorio de la Armada.",
+   "c": "La licencia de uso exclusivo del Estado.",
+   "d": "La licencia de un fabricante privado."
+  },
+  "correcta": "a",
+  "cita": "art. 16.3 RD 4/2010",
+  "explicacion": "Sin perjuicio de otras licencias que garanticen los mismos derechos.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a16",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B096",
+  "enunciado": "Según el artículo 16.4.a del RD 4/2010, en los pliegos de los contratos para desarrollar nuevas aplicaciones se incluirá que la Administración contratante:",
+  "opciones": {
+   "a": "Ceda la titularidad al contratista.",
+   "b": "Pague licencias anuales al contratista.",
+   "c": "Adquiera los derechos completos de propiedad intelectual de lo que se desarrolle.",
+   "d": "Renuncie a reutilizar la aplicación."
+  },
+  "correcta": "c",
+  "cita": "art. 16.4.a RD 4/2010",
+  "explicacion": "Así puede después ofrecer la aplicación a otras Administraciones.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a16",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B097",
+  "enunciado": "Según el artículo 16.1 del RD 4/2010, en la cesión de una aplicación a otra Administración, el cedente:",
+  "opciones": {
+   "a": "Debe garantizar el mantenimiento durante cinco años.",
+   "b": "Debe formar gratuitamente al personal del cesionario.",
+   "c": "No está obligado a prestar asistencia técnica ni mantenimiento.",
+   "d": "Responde de cualquier error de funcionamiento."
+  },
+  "correcta": "c",
+  "cita": "art. 16.1.d y e RD 4/2010",
+  "explicacion": "Además, queda exento de responsabilidad por el mal uso y por errores de la aplicación.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a16",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B098",
+  "enunciado": "Según el artículo 17.1 del RD 4/2010, la Administración que tenga un directorio propio de aplicaciones reutilizables debe:",
+  "opciones": {
+   "a": "Garantizar que sus aplicaciones se puedan consultar también a través del Centro de Transferencia de Tecnología.",
+   "b": "Mantenerlo oculto a otras Administraciones.",
+   "c": "Cerrarlo y usar solo el de la AGE.",
+   "d": "Cobrar por su consulta."
+  },
+  "correcta": "a",
+  "cita": "art. 17.1 RD 4/2010",
+  "explicacion": "El CTT es el directorio general de la AGE, que pueden usar las demás.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a17",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B099",
+  "enunciado": "Según el artículo 17.2 del RD 4/2010, los directorios de aplicaciones para su libre reutilización se conectarán:",
+  "opciones": {
+   "a": "Entre sí y con instrumentos equivalentes del ámbito de la Unión Europea.",
+   "b": "Solo con los de empresas privadas.",
+   "c": "Solo con los de la misma Comunidad Autónoma.",
+   "d": "Únicamente con el Centro de Interoperabilidad Semántica."
+  },
+  "correcta": "a",
+  "cita": "art. 17.2 RD 4/2010",
+  "explicacion": "La conexión facilita la reutilización en toda Europa.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a17",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B100",
+  "enunciado": "Según el artículo 17.3 del RD 4/2010, NO es contenido mínimo de la publicación de una aplicación reutilizable:",
+  "opciones": {
+   "a": "Las condiciones de licenciamiento o el nivel de servicio.",
+   "b": "El nombre y los datos personales de sus programadores.",
+   "c": "La documentación asociada.",
+   "d": "Los costes asociados a su reutilización, si existen."
+  },
+  "correcta": "b",
+  "cita": "art. 17.3 RD 4/2010",
+  "explicacion": "También el código fuente si es reutilizable en modo producto y de fuentes abiertas.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a17",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B101",
+  "enunciado": "Según el artículo 21.1.b del RD 4/2010, para garantizar la integridad del expediente electrónico y permitir su recuperación se incluirá en él:",
+  "opciones": {
+   "a": "Un sello de caucho digitalizado.",
+   "b": "Una copia en papel de cada documento.",
+   "c": "El certificado del ciudadano.",
+   "d": "Un índice electrónico firmado por el órgano o entidad actuante."
+  },
+  "correcta": "d",
+  "cita": "art. 21.1.b RD 4/2010",
+  "explicacion": "El índice firmado es la garantía de integridad del expediente.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a21",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B102",
+  "enunciado": "Según el artículo 21.1.f del RD 4/2010, el período de conservación de los documentos electrónicos lo establecen:",
+  "opciones": {
+   "a": "Los jefes de cada negociado libremente.",
+   "b": "Las comisiones calificadoras que correspondan.",
+   "c": "Los proveedores de servicios en la nube.",
+   "d": "Los propios interesados."
+  },
+  "correcta": "b",
+  "cita": "art. 21.1.f RD 4/2010",
+  "explicacion": "De acuerdo con la legislación en vigor y las normas administrativas aplicables.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a21",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B103",
+  "enunciado": "Según el artículo 21.1.e del RD 4/2010, los documentos electrónicos se clasificarán de acuerdo con:",
+  "opciones": {
+   "a": "El tamaño del archivo.",
+   "b": "Un plan de clasificación adaptado a las funciones de cada Administración.",
+   "c": "El orden alfabético del apellido del interesado.",
+   "d": "La fecha de alta del empleado que los tramita."
+  },
+  "correcta": "b",
+  "cita": "art. 21.1.e RD 4/2010",
+  "explicacion": "El plan de clasificación se adapta a las funciones generales y específicas de cada entidad.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a21",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B104",
+  "enunciado": "Según el artículo 21.1.g del RD 4/2010, durante todo el período de conservación el sistema permitirá consultar, al menos:",
+  "opciones": {
+   "a": "La firma electrónica, incluido en su caso el sello de tiempo, y los metadatos asociados al documento.",
+   "b": "Solo la fecha de entrada en el registro.",
+   "c": "El nombre del funcionario que lo archivó.",
+   "d": "Solo el título del documento."
+  },
+  "correcta": "a",
+  "cita": "art. 21.1.g RD 4/2010",
+  "explicacion": "Así se conserva el valor probatorio del documento.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a21",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B105",
+  "enunciado": "Según el artículo 23 del RD 4/2010, ante el riesgo de obsolescencia del formato de un documento electrónico conservado:",
+  "opciones": {
+   "a": "Se hará un copiado auténtico con cambio de formato.",
+   "b": "Se eliminará el documento.",
+   "c": "Se mantendrá el formato aunque no pueda leerse.",
+   "d": "Se imprimirá y se destruirá el electrónico."
+  },
+  "correcta": "a",
+  "cita": "art. 23 RD 4/2010",
+  "explicacion": "El documento se conserva en el formato en que se elaboró, preferentemente estándar abierto, hasta que haya riesgo de obsolescencia.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a23",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B106",
+  "enunciado": "Según el artículo 24 del RD 4/2010, la digitalización de documentos en papel se hará conforme a su norma técnica, que fija, entre otros aspectos:",
+  "opciones": {
+   "a": "El formato, el nivel de resolución, la imagen fiel e íntegra y los metadatos.",
+   "b": "El color del papel original.",
+   "c": "El horario de las oficinas de registro.",
+   "d": "El precio de las fotocopias."
+  },
+  "correcta": "a",
+  "cita": "art. 24 RD 4/2010",
+  "explicacion": "Lo concreta la NTI de Digitalización de documentos.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a24",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B107",
+  "enunciado": "Según los artículos 27 y 28 del RD 4/2010, las declaraciones de conformidad con el Esquema Nacional de Interoperabilidad se publican en:",
+  "opciones": {
+   "a": "El BOE en todo caso.",
+   "b": "La sede electrónica.",
+   "c": "El tablón de anuncios físico del órgano.",
+   "d": "El Registro Mercantil."
+  },
+  "correcta": "b",
+  "cita": "arts. 27 y 28 RD 4/2010",
+  "explicacion": "Cada órgano establece sus mecanismos de control y publica su conformidad en la sede.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#a28",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B108",
+  "enunciado": "NO es uno de los cuatro instrumentos para la interoperabilidad que crea la disposición adicional primera.4 del RD 4/2010:",
+  "opciones": {
+   "a": "El Centro de Transferencia de Tecnología.",
+   "b": "El Sistema de Información Administrativa.",
+   "c": "El Centro de Interoperabilidad Semántica.",
+   "d": "El Registro Electrónico de Apoderamientos."
+  },
+  "correcta": "d",
+  "cita": "DA 1.ª.4 RD 4/2010",
+  "explicacion": "El cuarto es el Directorio Común de Unidades Orgánicas y Oficinas.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#daprimera",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B109",
+  "enunciado": "Según la disposición adicional primera.2 del RD 4/2010 (redacción del RD 1125/2024), las Normas Técnicas de Interoperabilidad las aprueba:",
+  "opciones": {
+   "a": "Las Cortes Generales mediante ley.",
+   "b": "El Consejo de Ministros, mediante real decreto.",
+   "c": "El Ministerio competente en transformación digital, a propuesta de la Comisión Sectorial de Administración Electrónica.",
+   "d": "Cada Comunidad Autónoma para su territorio."
+  },
+  "correcta": "c",
+  "cita": "DA 1.ª.2 RD 4/2010",
+  "explicacion": "Son normas de obligado cumplimiento aprobadas a nivel ministerial.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#daprimera",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B110",
+  "enunciado": "La Norma Técnica de Interoperabilidad que regula los metadatos mínimos obligatorios y los formatos del documento electrónico es la de:",
+  "opciones": {
+   "a": "Requisitos de conexión a la Red de comunicaciones.",
+   "b": "Documento electrónico.",
+   "c": "Catálogo de estándares.",
+   "d": "Reutilización de recursos de información."
+  },
+  "correcta": "b",
+  "cita": "DA 1.ª RD 4/2010",
+  "explicacion": "El catálogo de estándares fija los formatos admitidos en general; la de documento electrónico, su estructura y metadatos.",
+  "seccion": "9. El Esquema Nacional de Interoperabilidad (Real Decreto 4/2010)",
+  "probable": false,
+  "temas": {
+   "ayto-aux": 29
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331#daprimera",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B111",
+  "enunciado": "Según el artículo 46 de la Ley 2/2010 de Castilla y León, en la administración electrónica autonómica rigen:",
+  "opciones": {
+   "a": "La obligación de todos los ciudadanos de usar la vía electrónica.",
+   "b": "La libre elección de canales, los estándares abiertos y la neutralidad tecnológica.",
+   "c": "El uso exclusivo de programas de un único fabricante.",
+   "d": "La preferencia del papel sobre lo electrónico."
+  },
+  "correcta": "b",
+  "cita": "art. 46 Ley 2/2010 CyL",
+  "explicacion": "El ciudadano elige el canal y la Administración no impone una tecnología concreta.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-6562#a4-8",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B112",
+  "enunciado": "Según el artículo 47 de la Ley 2/2010 de Castilla y León, la sede electrónica de la Administración autonómica estará ubicada en:",
+  "opciones": {
+   "a": "La web de cada Delegación Territorial.",
+   "b": "La web de cada Ayuntamiento.",
+   "c": "La dirección de la web corporativa de la Junta.",
+   "d": "La web del Procurador del Común."
+  },
+  "correcta": "c",
+  "cita": "art. 47 Ley 2/2010 CyL",
+  "explicacion": "La sede se integra en la web corporativa (hoy www.tramitacastillayleon.jcyl.es).",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-6562#a4-9",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B113",
+  "enunciado": "Según el artículo 48 de la Ley 2/2010 de Castilla y León, el registro electrónico de la Administración autonómica:",
+  "opciones": {
+   "a": "Solo admite escritos dirigidos a la Consejería de la Presidencia.",
+   "b": "Solo admite solicitudes de personas jurídicas.",
+   "c": "Solo funciona en días hábiles.",
+   "d": "Puede recibir escritos dirigidos a otras Administraciones."
+  },
+  "correcta": "d",
+  "cita": "art. 48 Ley 2/2010 CyL",
+  "explicacion": "Funciona todos los días del año, 24 horas, y puede recibir escritos para otras Administraciones.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": true,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-6562#a4-10",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B114",
+  "enunciado": "Según el artículo 48 de la Ley 2/2010, el registro electrónico de la Administración de Castilla y León se rige, a efectos del cómputo de plazos, por:",
+  "opciones": {
+   "a": "La hora de entrada en la oficina presencial más próxima.",
+   "b": "La fecha y hora oficial de la sede electrónica.",
+   "c": "La hora del ordenador del ciudadano.",
+   "d": "La fecha del matasellos."
+  },
+  "correcta": "b",
+  "cita": "art. 48 Ley 2/2010 CyL",
+  "explicacion": "La hora oficial de la sede es la que cuenta.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": true,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-6562#a4-10",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B115",
+  "enunciado": "Según el artículo 49 de la Ley 2/2010 de Castilla y León, los ciudadanos pueden identificarse ante la Administración autonómica por los medios de la legislación básica y, en todo caso, mediante:",
+  "opciones": {
+   "a": "Un correo electrónico con su nombre.",
+   "b": "El carné de conducir escaneado.",
+   "c": "El número de la tarjeta sanitaria.",
+   "d": "La firma del DNI electrónico."
+  },
+  "correcta": "d",
+  "cita": "art. 49 Ley 2/2010 CyL",
+  "explicacion": "El DNIe se admite siempre.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-6562#a4-11",
+  "revision": "BOE 2026-12-28: correcta"
+ },
+ {
+  "id": "ADME-B116",
+  "enunciado": "Según el artículo 5 del Decreto 7/2013 de Castilla y León, la administración y coordinación de la sede electrónica corresponde a:",
+  "opciones": {
+   "a": "El Procurador del Común.",
+   "b": "Las Diputaciones Provinciales.",
+   "c": "Cada Delegación Territorial.",
+   "d": "La consejería competente en materia de administración electrónica."
+  },
+  "correcta": "d",
+  "cita": "art. 5 Decreto 7/2013 CyL (no verificado en el BOCYL)",
+  "explicacion": "La sede es única y la coordina una consejería.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B117",
+  "enunciado": "Según el artículo 8 del Decreto 7/2013 de Castilla y León, de la exactitud y actualización de la información que cada consejería u organismo publica en la sede responde:",
+  "opciones": {
+   "a": "El proveedor informático.",
+   "b": "Cada consejería u organismo respecto de lo que publica.",
+   "c": "Exclusivamente el Servicio 012.",
+   "d": "El ciudadano que la consulta."
+  },
+  "correcta": "b",
+  "cita": "art. 8 Decreto 7/2013 CyL (no verificado en el BOCYL)",
+  "explicacion": "Cada órgano responde de sus propios contenidos.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B118",
+  "enunciado": "Según el artículo 10 del Decreto 7/2013, la publicación en el tablón de anuncios electrónico de la Administración de Castilla y León:",
+  "opciones": {
+   "a": "Sustituye siempre a la publicación en el BOCYL.",
+   "b": "No tiene ningún efecto jurídico.",
+   "c": "Puede sustituir o complementar a la de los tablones de anuncios tradicionales.",
+   "d": "Solo puede complementar, nunca sustituir."
+  },
+  "correcta": "c",
+  "cita": "art. 10 Decreto 7/2013 CyL (no verificado en el BOCYL)",
+  "explicacion": "Debe garantizar disponibilidad, autenticidad, integridad y conservación.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B119",
+  "enunciado": "Según el Decreto 7/2013, el registro electrónico de la Administración de la Comunidad de Castilla y León está integrado en:",
+  "opciones": {
+   "a": "El Registro de la Propiedad.",
+   "b": "El Registro Central de Personal.",
+   "c": "El Registro Mercantil.",
+   "d": "El Sistema de Registro Único."
+  },
+  "correcta": "d",
+  "cita": "arts. 20 y 21 Decreto 7/2013 CyL (no verificado en el BOCYL)",
+  "explicacion": "Es accesible 24 horas todos los días.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B120",
+  "enunciado": "Según el artículo 7 del Decreto 7/2013, la confidencialidad, la disponibilidad y la integridad son:",
+  "opciones": {
+   "a": "Los requisitos para ser usuario de la sede.",
+   "b": "Las fases del procedimiento electrónico.",
+   "c": "Garantías que deben asegurar los sistemas de la sede conforme al ENS y al ENI.",
+   "d": "Los principios que deben respetar la información y los servicios de la sede."
+  },
+  "correcta": "c",
+  "cita": "art. 7 Decreto 7/2013 CyL (no verificado en el BOCYL)",
+  "explicacion": "Los principios del art. 7.5 son accesibilidad, igualdad y usabilidad.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": true,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B121",
+  "enunciado": "Según el artículo 14 del Decreto 12/2024 de Castilla y León, en la sede electrónica de la Administración de la Comunidad se publican:",
+  "opciones": {
+   "a": "Las nóminas del personal.",
+   "b": "Las incidencias técnicas y las ampliaciones de plazo.",
+   "c": "Los anuncios de empresas privadas.",
+   "d": "Las sentencias de los tribunales."
+  },
+  "correcta": "b",
+  "cita": "art. 14 Decreto 12/2024 CyL; art. 32.4 Ley 39/2015",
+  "explicacion": "Así lo exige también el art. 11.1 del RD 203/2021 para cualquier sede.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B122",
+  "enunciado": "Según el artículo 13 del Decreto 12/2024, la sede electrónica de la Junta ofrece un acceso directo para comunicarse con las unidades responsables de cada contenido denominado:",
+  "opciones": {
+   "a": "«Contacta».",
+   "b": "«Ventanilla Única Empresarial».",
+   "c": "«Cl@ve».",
+   "d": "«Mi Carpeta»."
+  },
+  "correcta": "a",
+  "cita": "art. 13 Decreto 12/2024 CyL",
+  "explicacion": "«Contacta» permite dirigirse a la unidad responsable de cada contenido.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B123",
+  "enunciado": "Según el Decreto 12/2024, la dirección, coordinación y gestión de la sede electrónica de la Administración de la Comunidad corresponde a:",
+  "opciones": {
+   "a": "La Consejería de Sanidad.",
+   "b": "La Gerencia de Servicios Sociales.",
+   "c": "La consejería competente en materia de información y atención al ciudadano.",
+   "d": "Cada Ayuntamiento de más de 20.000 habitantes."
+  },
+  "correcta": "c",
+  "cita": "arts. 4 y 9.k Decreto 12/2024 CyL",
+  "explicacion": "La gestión diaria la realiza el Servicio 012.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B124",
+  "enunciado": "La política de seguridad de la información y protección de datos de la Administración de la Comunidad de Castilla y León se aprobó por:",
+  "opciones": {
+   "a": "El Decreto 12/2024, de 27 de junio.",
+   "b": "El Decreto 7/2013, de 14 de febrero.",
+   "c": "El Real Decreto 311/2022, de 3 de mayo.",
+   "d": "El Decreto 22/2021, de 30 de septiembre."
+  },
+  "correcta": "d",
+  "cita": "Decreto 22/2021 CyL",
+  "explicacion": "El RD 311/2022 es el ENS estatal; los otros decretos regulan los medios electrónicos y el 012.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": false,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ },
+ {
+  "id": "ADME-B125",
+  "enunciado": "Según el Decreto 7/2013, el titular de la sede electrónica de la Administración de la Comunidad de Castilla y León es:",
+  "opciones": {
+   "a": "El Presidente de las Cortes de Castilla y León.",
+   "b": "El Servicio 012.",
+   "c": "La Junta de Castilla y León.",
+   "d": "Cada Delegado Territorial."
+  },
+  "correcta": "c",
+  "cita": "art. 7 Decreto 7/2013 CyL (no verificado en el BOCYL)",
+  "explicacion": "El 012 gestiona la sede, pero su titular es la Junta.",
+  "seccion": "10. La administración electrónica en Castilla y León",
+  "probable": true,
+  "temas": {
+   "jcyl-aux": 22,
+   "ayto-aux": 27
+  },
+  "origen": "nueva",
+  "revision": "sin fuente BOE: norma autonómica de Castilla y León (BOCYL) no incluida en el BOE consolidado; no verificada en fuente oficial"
+ }
+]

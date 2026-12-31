@@ -1,0 +1,1253 @@
+Promoción Interna al Cuerpo Auxiliar de la
+Administración de Castilla y León
+
+TEMA 9
+Promoción Interna al Cuerpo Auxiliar                                                                                                                         2
+                                                                                                        TEMA 09
+de la Administración de Castilla y León
+
+
+
+
+           ÍNDICE
+
+
+    1.     HERMES. .............................................................................................................................. 3
+           1.1. ACCESO A LA APLICACIÓN ....................................................................................................... 3
+           1.2. GESTIÓN DE ACCESOS Y TIPOS DE USUARIOS ......................................................................... 4
+           1.2.1    Rol administrador ............................................................................................................ 4
+           1.2.2    Rol usuario ....................................................................................................................... 6
+           1.3. ELEMENTOS QUE NOS ENCONTRAMOS EN LA INTERFAZ DEL PROGRAMA............................ 7
+           1.4. CREACIÓN DE UNA NUEVA COMUNICACIÓN ........................................................................ 11
+           1.5. ACCIONES QUE PODEMOS REALIZAR SOBRE UNA COMUNICACIÓN RECIBIDA: ................... 14
+           1.6. CONSULTA DE COMUNICACIONES ........................................................................................ 15
+
+    2.     PORTAFIRMAS ELECTRÓNICO ............................................................................................... 16
+           2.1. ACCESO A LA APLICACIÓN ..................................................................................................... 16
+           2.2. INTERFAZ DEL PROGRAMA .................................................................................................... 16
+           2.3. ROLES DISPONIBLE DENTRO DE LA APLICACIÓN: .................................................................. 17
+           2.4. ACCIONES: ............................................................................................................................. 18
+           2.5. BANDEJA DE PETICIONES: ..................................................................................................... 19
+           2.6. CREAR UNA PETICIÓN............................................................................................................ 19
+
+    3.     NOTI     ............................................................................................................................ 23
+           3.1. ¿CÓMO SE ACCEDE A LA APLICACIÓN? ................................................................................. 23
+           3.2. ¿A QUÉ USUARIOS ESTÁ DIRIGIDO NOTI? ............................................................................. 24
+           3.3. MENÚ DE GESTIÓN ................................................................................................................ 24
+           3.4. MENÚ DE ENVÍOS Y SEGUIMIENTO ....................................................................................... 25
+           3.5. LOS CIUDADANOS: ................................................................................................................ 26
+Promoción Interna al Cuerpo Auxiliar                                                                                   3
+                                                                                 TEMA 09
+de la Administración de Castilla y León
+
+
+
+
+                                          HERRAMIENTAS CORPORATIVAS DE LA
+                                          ADMINISTRACIÓN DE LA COMUNIDAD DE
+                                          CASTILLA Y LEÓN PARA LA IMPLANTACIÓN DE
+                                          LA      E-ADMINISTRACIÓN:       HERMES,
+                                          PORTAFIRMAS Y NOTI.
+
+
+
+                                                     1.      HERMES.
+
+                    Hermes es una de las aplicaciones de reciente implantación en la Junta de Castilla y León.
+
+                   Se va a utilizar Hermes para el envío y recepción de documentos entre las distintas unidades
+           administrativas de la Junta de Castilla y León.
+
+                   Hay que entender que la herramienta Hermes no es personal, sino que todas las personas que
+           estén dadas de alta en una unidad administrativa van a poder ver, realizar cambios y enviar peticiones de
+           Hermes desde esa unidad.
+
+                    La mejor definición de Hermes es que es un “Ordenanza virtual”. Utilizaremos Hermes para
+           enviar todas esas comunicaciones que antes mandábamos por nota interior ayudados por un ordenanza
+           que las hacía llegar a su destino y para las comunicaciones que antes registrábamos en Sircyl cuando su
+           destino fuese otra unidad administrativa de la Junta de Castilla y León con la que no compartiésemos
+           oficina de registro.
+
+
+
+                                           1.1. ACCESO A LA APLICACIÓN
+
+
+           Cuando accedemos a la aplicación nos encontramos con la siguiente pantalla que nos permitirá 3 acciones
+           distintas:
+                1. Identificarse para acceder al sistema. Lo haremos mediante el Directorio Activo, para ello en la
+                     caja “Usuario” introduciremos nuestro 332 y en la caja “Contraseña” introduciremos la
+                     contraseña de entrada al ordenador.
+
+               2.   Realizar la consulta de una comunicación interior a partir de la aportación del identificador
+                    asociado a la misma. Para ello introduciremos el identificador de la comunicación en la caja
+                    denominada “identificador”.
+
+               3.   Acceder al Portal de Ayuda de Hermes: lo haremos pulsando en el botón que nos encontramos
+                    en la parte inferior derecha. En el Portal de Ayuda de Hermes tendremos disponibles tanto los
+                    manuales de la aplicación, presentaciones, un módulo de preguntas frecuentes y un foro donde
+                    plantear dudas y sugerencias respecto a la aplicación.
+Promoción Interna al Cuerpo Auxiliar                                                                                                 4
+                                                                                    TEMA 09
+de la Administración de Castilla y León
+
+
+
+
+                            Contraseña
+                           de entrada al
+                            ordenador
+                                                                                          En caso de disponer de un número de
+Introducir                                                                              identificador de una comunicación interior
+   332                                                                                 se podrá consultar introduciéndolo aquí sin
+                                                                                           necesidad de entrar en la aplicación
+
+
+
+
+                                                                Portal Ayuda de Hermes
+
+
+                                 1.2. GESTIÓN DE ACCESOS Y TIPOS DE USUARIOS
+
+             En caso de que el usuario identificado estuviese adscrito a más de una unidad administrativa o, si dicho
+             usuario dispone de roles diferentes para acceder al sistema, se ofrecerá una relación de las unidades
+             administrativas a las que esté adscrito, así como los roles asociados a la misma, de forma que pueda elegir
+             la unidad y rol con los que desea acceder a la aplicación. En esta pantalla también están disponibles las
+             unidades administrativas derogadas a las que estuviese adscrito el usuario para poder consultarlas. Estas
+             unidades derogadas se diferencian porque su nombre aparece en rojo y tiene una letra (D) entre
+             paréntesis al final.
+
+
+
+
+             Existen 2 tipos de roles disponibles, y en función del que elijamos podremos llevar a cabo diferentes
+             tareas. El cambio de rol exige cerrar e iniciar una nueva sesión en la aplicación. Podremos cambiar entre
+             unidades administrativas sin tener que cerrar, siempre que estemos utilizando el mismo rol. Una misma
+             persona puede ostentar ambos roles y hacerlo en diferentes unidades administrativas.
+
+
+             1.2.1 Rol administrador
+                    Este rol nos permitirá, desde la ventana Administrar Unidades, realizar todas las acciones de
+                    administración sobre la estructura orgánica (estructura de unidades administrativas), así como las
+                    relacionadas con las adscripciones de usuarios a unidades. Por lo tanto, podremos realizar
+                    cualquier creación, modificación o eliminación relativa a las unidades de las que seamos
+             administradores. (Modificar los atributos de nuestra unidad, dar de alta/baja a usuarios, etc.) Todo lo
+             haremos desde la siguiente ventana:
+Promoción Interna al Cuerpo Auxiliar                                                                                       5
+                                                                                   TEMA 09
+de la Administración de Castilla y León
+
+           ATRIBUTOS DE LAS UNIDADES ADMINISTRATIVAS:
+
+           Sobre el árbol de unidades podemos encontrar los siguientes atributos:
+
+           Dependencia: La dependencia de las unidades la vemos establecida por la ubicación de esa unidad en el
+           árbol. Si una unidad tiene a su vez unidades dependientes de ella lo apreciaremos por la flecha que tendrá
+           a la izquierda de la denominación de la unidad. Si la flecha apunta a la izquierda, esa unidad está contraída
+           y no estamos viendo sus unidades dependientes. Si por el contrario esa flecha apunta hacia abajo veremos
+           las unidades que dependen de ella.
+
+
+
+
+           Denominación:         Nombre asignado a la unidad.
+
+           Visibilidad:          Externa
+
+                                 Interna
+
+           Estado:               Creada        C
+
+                                 Vigente       V
+
+                                 Derogada      D
+
+           Administradores:      Número de administradores asignados
+
+           Usuarios:             Número de usuarios asignados
+
+           ACCIONES SOBRE LAS UNIDADES ADMINISTRATIVAS:
+
+           Una vez que tengamos seleccionada una unidad administrativa en el árbol, en la parte derecha del
+           programa nos mostrará su información y una serie de botones que nos van a permitir realizar acciones
+           sobre dicha unidad. Estas acciones serían las siguientes:
+
+           CREAR UNIDAD: Permite crear una unidad administrativa dependiente de la que tengo seleccionada. (No
+           se permiten crear unidades administrativas dependientes de unidades derogadas)
+
+           MODIFICAR UNIDAD: Permite modificar los atributos de la unidad administrativa seleccionada. Solo
+           podremos modificar unidades en estado “Creada” y “Vigente”. Es importante tener en cuenta que, si
+           queremos modificar el nombre o denominación de una unidad que esté en estado “Vigente”, solo
+           podremos hacerlo en el caso de que no haya existido ningún tipo de actividad sobre sus bandejas (que no
+           se hayan creado, enviado o recibido comunicaciones, ni tampoco solicitudes de validación).
+
+           BORRAR UNIDAD: Permite eliminar la unidad administrativa que hayamos seleccionado. Esta acción solo
+           podremos realizarla sobre unidades en estado “Creada”, y su eliminación implica también la eliminación
+           de las unidades dependientes de la misma, así como las adscripciones de los usuarios y administradores
+           a las mismas.
+
+           REORDENAR UNIDADES ADMINISTRATIVAS: Permite modificar el orden de presentación de las unidades
+           administrativas dentro del árbol. La ordenación se realiza seleccionando una unidad administrativa y
+Promoción Interna al Cuerpo Auxiliar                                                                                    6
+                                                                                 TEMA 09
+de la Administración de Castilla y León
+
+           pulsando los iconos con flechas que indican el movimiento que queremos hacer (subir o bajar en el orden
+           del árbol).
+
+
+           MODIFICAR EL ESTADO DE UNA UNIDAD ADMINISTRATIVA: Las unidades administrativas se pueden
+           encontrar en 3 estados diferentes:
+               • Creada: solo será visible para los administradores, se pueden realizar sobre ella todas las
+                   modificaciones que se deseen y no está operativa para el envío y recepción de comunicaciones
+                   interiores.
+               • Vigente: Implica que, al pasar a este estado, la unidad se hará visible en el árbol de unidades
+                   administrativas y pasa a ser operativa para el envío y recepción de comunicaciones. Para poder
+                   pasar del estado “Creada” a “Vigente” es necesario que su unidad superior esté en estado
+                   “Vigente”, y que la unidad tenga un número mínimo de usuarios adscritos.
+               • Derogada: Una unidad administrativa en estado “Derogada” pasa a un estado de “histórico”.
+                   Deja de estar operativa y únicamente estará disponible para consultar comunicaciones interiores
+                   que hayamos enviado y recibido en dicha unidad mientras estaba en estado “Vigente”.
+
+           ALTAS Y BAJAS DE USUARIOS: Permiten incluir y excluir a los usuarios que van a poder operar en las
+           unidades administrativa en todo lo relativo al envío y recepción de comunicaciones interiores dentro de
+           dicha unidad.
+
+           Para incluir un nuevo usuario tendremos que realizar la búsqueda a través del correo electrónico
+           corporativo y, una vez lo hayamos localizado, pulsaremos el botón de “Aceptar” para incluirlo.
+
+           Para dar de baja un usuario tendremos que seleccionarlo y pulsar el botón “borrar usuario”. Si la unidad
+           está en estado “Creada” nos permitirá la eliminación en todo caso. Si la unidad está en estado “Vigente”
+           o “Derogada” solo nos permitirá la eliminación siempre que se siga manteniendo el número mínimo de
+           usuarios exigidos adscritos a la unidad (nunca puede haber menos de dos). Por lo que, si no se cumple
+           con ese mínimo, previamente tendremos que dar de alta a algún nuevo usuario y a continuación ya
+           podremos realizar la baja deseada.
+
+           ALTAS Y BAJAS DE ADMINISTRADORES: Permiten incluir y excluir a los administradores. El procedimiento
+           es el mismo que con los usuarios, con la única diferencia de que en el caso de los administradores no hay
+           un número mínimo de administradores exigidos.
+
+
+
+           1.2.2 Rol usuario
+                    Utilizaremos este rol cuando queramos realizar cualquier tipo de operación relativa a gestión de
+                    las comunicaciones interiores (envío, recepción, validación, etc.). Es importante tener en cuenta
+           de que no existe diferencia alguna en cuanto a las operaciones o acciones que pueden realizar los
+           usuarios. Todos los usuarios adscritos a una unidad administrativa tienen las mismas capacidades de
+           operación y van a poder consultar todas las comunicaciones interiores relativas a dicha unidad, tanto las
+           que se hayan recibido como las que se hayan enviado (independientemente del usuario que haya
+           realizado dicho envío).
+
+           Una vez hayamos entrado en Hermes con el Rol de Usuario (los que son solo usuarios entrarán así
+           directamente) nos encontraremos con la siguiente ventana:
+Promoción Interna al Cuerpo Auxiliar                                                                                            7                                Búsqueda
+                                                                                     TEMA 09
+de la Administración de Castilla y León                                                                                                                          sencilla de         Búsqueda avanzada
+                                                                                                                                                               comunicacion          de comunicaciones
+                                                                                                                                                                  es (por la        (abrirá la ventana de
+                                                                                                                                                                palabra que         buscador avanzado)
+           1.3. ELEMENTOS QUE NOS ENCONTRAMOS EN LA INTERFAZ DEL PROGRAMA                                                                Consulta de           pongamos en
+                                                                                                                                       comunicaciones           el cuadro de
+                     Botón                                                                                                             por identificador         búsqueda)                              Botón
+                     Favoritos            Botón para realizar                                                                                                                                           Sin Leer
+                                              una nueva
+                                            comunicación
+                                                                                                                                                                                                        Botón
+                                               interior
+                                                                                                                                                                                                        Borrador
+
+
+
+
+                                                                                                                                                Nos      ordena
+                                                                                                                                                                     Nos      ordena
+                                                                                                                                                por la fecha en                             Nos      ordena
+           Bandejas disponibles                                 En Recibidas tenemos el campo DE:                                                                    por la fecha de
+                                                                                                                                                la que se ha                                por la fecha de
+           en nuestra unidad                                    muestra el origen de la comunicación             Texto del asunto de                                 fin de plazo
+                                                                                                                                                realizado     el                            distribución
+                                                                En Enviadas tenemos el campo PARA:               la     comunicación                                 (en el caso de
+                                                                                                                                                envío                                       (en caso de
+                                                                muestra el destino de la comunicación            interior                                            que la persona
+                                                                                                                                                                                            que            la
+                                                                                                                                                                     que        haya
+                                                                                                                                                                                            comunicación
+                                                                                                                                                                     realizado     la
+                                                                                                                                                                                            haya        sido
+                                                                                                                                                                     comunicación
+                                                                                                                                                                                            distribuida)
+                                                                                                                                                                     haya rellenado
+                                                                                                                                                                     este campo)
+                                             Indicación de si la
+                                             comunicación lleva
+                                             adjuntos o no
+
+                                                                                          Paginación: desde aquí podremos
+                                                                                         navegar por las páginas y decirle el
+                                                                                        número de comunicaciones queremos
+                                                                                           que nos muestre en cada página
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                                 TEMA 9
+                                                                                                                          8
+de la Administración de Castilla y León
+
+
+               1.3.1. Bandejas
+
+           En la parte izquierda nos entramos con una serie de bandejas. Por defecto tendremos las siguientes:
+
+                                  • Recibidas: bandeja a la que nos llegarán todas las comunicaciones.
+                                  • Enviadas: bandeja en la que tendremos todas las comunicaciones que hayamos enviado.
+                                  • Pendientes: Bandeja en la que tendremos las comunicaciones que hayamos creado y
+                                  que estén pendientes de envío.
+                                  • Carpetas de Unidad: Esta carpeta en principio está vacía. Su objetivo es el de facilitar a
+                                  la unidad administrativa la creación y gestión de una estructura propia de almacenamiento
+                                  y clasificación de todas las comunicaciones enviadas o recibidas por dicha unidad. En ella
+                                  podremos crear nuestras propias carpetas para poder hacer una mejor gestión interna de
+                                  nuestro Hermes. Estas carpetas que creemos no serán visibles para el resto de servicios, ya
+                                  que es parte de nuestra organización interna. Utilizaremos las carpetas que creemos para
+                                  mantener ordenadas nuestras comunicaciones interiores. Para crear una nueva carpeta
+           simplemente tendremos que colocarnos encima de “Carpetas de la Unidad” y pulsar con el botón derecho del
+           ratón y nos dará la posibilidad de crearla.
+           En carpetas ya creadas, si pulsamos con el botón derecho del ratón sobre ellas podremos realizar las siguientes
+           acciones:
+
+                         o   Crear carpeta (se creará una nueva carpeta dependiente de la anterior)
+                         o   Cambiar de nombre
+                         o   Borrar carpeta.
+
+           Existirá una Bandeja denominada Validaciones Pendientes Esta bandeja sólo será visible para una unidad
+           administrativa cuando tenga contenido, es decir, cuando desde otra unidad administrativa se le haya requerido
+           realizar una validación o visto bueno previo al envío de una comunicación.
+
+           Desde ella, los usuarios de la unidad requerida como validadora tienen acceso a consultar las comunicaciones para
+           las que deben aportar el sentido de su validación
+
+
+               1.3.2. Botón mover:
+
+           La aplicación nos permite mover varias comunicaciones a la vez,
+           para ello tendremos que seleccionarlas en la casilla de
+           verificación que tenemos a la izquierda de la comunicación,
+           veremos que se sombrean las comunicaciones que hayamos
+           marcado en amarillo y se habilita en la parte superior (al lado del
+
+           botón “Nueva Comunicación”) el botón “Mover”                   .
+
+           Si lo pulsamos nos aparece una ventana en pantalla donde
+           podemos ver todo nuestro árbol de carpetas de la unidad, y será
+           en dicho árbol donde seleccionaremos la carpeta de destino a la
+           que queremos mover las comunicaciones seleccionadas.
+
+           Si quisiéramos seleccionar todas las comunicaciones de una vez, para ello tenemos la casilla de verificación de la
+           parte superior (donde tenemos el nombre de las columnas), si pulsamos sobre ella se seleccionan todas de una
+           vez
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                                 TEMA 9
+                                                                                                                          9
+de la Administración de Castilla y León
+
+
+
+
+                                          Es importante saber que con esta opción se seleccionan las comunicaciones que
+Pulsando                                  estamos viendo en pantalla, es decir, que si tenemos puesto que la visualización sea
+aquí
+                                          de 20 comunicaciones y nuestra carpeta en realidad tiene 46, las que se
+                                          seleccionarían y se moverían serían las 20 que tenemos en pantalla, no las otras 26
+                                          que están en otras hojas posteriores.
+
+
+
+
+               1.3.3. Comunicaciones no leídas/ leídas y pendientes de enviar.
+
+           Podemos diferenciar si una comunicación ha sido leída o no por un usuario de la unidad administrativa porque en
+           las comunicaciones no leídas aparece el texto en negrita. En el caso de las comunicaciones pendientes de enviar
+           el texto está en cursiva.
+
+
+               1.3.4. Botón sin leer
+
+                           En la parte superior derecha encontramos el botón “Sin leer”. A través de este botón podremos
+                           hacer un filtro de todas las comunicaciones que tengamos sin leer, independientemente de la
+                           carpeta en la que se encuentren. Lo normal es que estén en recibidas, ya que todavía no las
+           hemos leído ni tramitado, pero si, por ejemplo, las hubiésemos colocado ya en la carpeta de la unidad
+           correspondiente, aunque no se haya leído, al hacer el filtro con ese botón nos la localizaría y la mostraría.
+
+
+               1.3.5. Botón borrador
+
+                           Al lado del anterior nos encontramos con el botón Borrador que nos permite hacer un filtro en
+                           el que nos mostraría todas las comunicaciones que tenemos pendientes de enviar, es decir,
+           como en el correo electrónico, son comunicaciones que hemos comenzado a elaborar y que aún no hemos
+           enviado.
+
+
+               1.3.6. Botones de ordenación de las comunicaciones en la barra de superior
+
+           En la parte de la derecha nos encontramos con los siguientes botones en los que, si pinchamos sobre ellos, nos
+           facilitan una ordenación diferente en cada uno para las comunicaciones de la carpeta en la que nos encontremos:
+
+
+                              Nos ordena por la fecha en la que se ha realizado el envío.
+
+
+                            Nos ordena por la fecha de fin de plazo (en el caso de que la persona que haya realizado la
+           comunicación haya rellenado este campo)
+
+
+                               Nos ordena por la fecha de distribución (en caso de que la comunicación haya sido distribuida).
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                                 TEMA 9
+                                                                                                                          10
+de la Administración de Castilla y León
+
+
+
+
+               1.3.7. Indicación del estado de las comunicaciones enviadas incompletas
+
+                                                                    Para las comunicaciones enviadas por nosotros que
+                                                                    mandemos como incompletas por que haya sido
+                                                                    necesario enviar documentación física relativa a dicha
+                                                                    comunicación, aparecerá la palabra “Incompleta” por
+                                                                    debajo en color rojo, avisándonos así, que la unidad de
+                                                                    destino está pendiente de recibir la documentación en
+                                                                    papel. Cuando la unidad de destino la reciba y así lo
+                                                                    indique en la comunicación, completando en el
+                                                                    calendario la fecha de recepción, a nosotros nos
+                                                                    aparecerá en la comunicación la palabra “Incompleta” en
+                                                                    color verde dándonos así seguridad de que la han recibido
+           sin tener que estar entrando periódicamente a ver si la han recibido y facilitando enormemente la comprobación.
+
+           Si quisiéramos ver la fecha de recepción de la documentación tendríamos que entrar en la comunicación en
+           cuestión, y en la parte de la derecha pincharíamos en el botón “Datos Recepción”
+
+
+               1.3.8. Botón favoritos
+
+                                               A través de este botón podemos incluir una serie de Unidades Administrativas
+                                               “Favoritas” que serán las que más utilicemos. Esta opción es propia de cada
+                                               usuario y se pueden añadir hasta 15 favoritos, pudiendo modificarlos cuando
+                                               necesitemos. La manera de añadir un nuevo favorito sería la siguiente:
+
+                                               En la página principal, en la parte superior izquierda tenemos un botón con una
+           estrella y nuestro nombre al lado
+
+           Si pulsamos sobre él se nos abre la siguiente ventana:
+
+
+
+
+           En la que simplemente desplegando el árbol de unidades administrativas, al llegar a la unidad que queramos, en
+
+           la parte de la derecha pulsamos sobre el botón de No              que tiene asignado, automáticamente ese No se
+
+           cambia por un Si          y se añade la unidad en la parte de abajo sin tener que hacer nada más. Una vez hayamos
+           indicado nuestros favoritos cerramos esta ventana, y cuando vayamos a hacer una nueva comunicación, al pulsar
+           el botón de “Para:” se nos abre una ventana en la que en la parte superior tenemos nuestras Unidades
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                                 TEMA 9
+                                                                                                                           11
+de la Administración de Castilla y León
+
+
+           Administrativas Favoritas y en la parte inferior todo el árbol de unidades administrativas de la Junta de Castilla y
+           León
+
+
+
+
+               1.3.9. Botón etiquetar
+
+                                                            Cuando seleccionamos una comunicación vemos que en la parte
+                                                            superior izquierda se nos habilita el botón llamado “Etiquetar”
+
+                                                            Si pulsamos sobre él se nos abre una nueva ventana con las
+                                                            siguientes opciones: “Sin tramitar”, “En proceso”, “Finalizada” y
+                                                            “Eliminar Etiqueta”.
+
+                                   De esta manera podremos clasificar nuestra comunicación indicando en qué estado está.
+                                   Esta es herramienta muy práctica para el trabajo diario, dado que nos permite tener un
+                                   mayor conocimiento de en qué estado se encuentran nuestras comunicaciones, pudiendo
+                                   modificar las etiquetas según vamos trabajando sobre esa comunicación.
+
+
+
+
+           Si queremos poner la misma etiqueta a varias comunicaciones a la vez simplemente tendremos que, primero
+           seleccionar todas las comunicaciones que queramos y a continuación aplicarles la etiqueta correspondiente.
+
+
+
+                                    1.4. CREACIÓN DE UNA NUEVA COMUNICACIÓN
+
+           Pulsaremos el botón nueva comunicación                                 para poder crear una comunicación interior.
+           Nos llevará a la siguiente ventana:
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                               TEMA 9
+                                                                                                                        12
+de la Administración de Castilla y León
+
+
+
+
+           Si creamos una comunicación y no la mandamos (para ello pulsaríamos el botón “Guardar”) se almacenan en la
+           bandeja de “Pendientes”.
+
+           Campos que tenemos disponibles:
+
+           DE: este campo viene cumplimentado por defecto con el nombre de nuestra unidad administrativa (y toda la raíz
+           en la que se encuentra).
+
+           PARA: pinchando en el botón “Para” podremos indicar la(s) unidad(es) destinataria(s) de la comunicación. Para
+           ello se nos desplegará un árbol con todas las unidades administrativas disponibles. Si no encontramos una unidad
+                                                      en concreto será porque aún no ha sido dada de alta en Hermes, por lo
+                                                      tanto deberíamos mandarlo a la unidad superior que nos encontremos
+                                                      para que se lo hagan llegar. Una vez hayamos encontrado la unidad que
+                                                      queramos pulsaremos el botón “Añadir Unidades” y se nos irán
+                                                      quedando en la parte inferior de la ventana en “Unidades
+                                                      Administrativas Seleccionadas”, de esta manera podremos añadir más
+                                                      de una unidad a la vez. Una vez hayamos terminado pulsaremos el
+                                                      botón “Aceptar”.
+
+                                                     Las unidades se podrán localizar tanto buscándolas por el árbol de
+                                                     unidades que acabamos de comentar desplegando los distintos niveles
+                                                     jerárquicos, como buscando en el cuadro Insertar Unidad así como
+                                                     añadiéndolas directamente desde nuestras unidades “favoritas”. Si
+                                                     optamos por buscarlas en el cuadro, cuando comencemos a escribir en
+                                                     ese cuadro se desata una búsqueda activa que nos irá devolviendo los
+           resultados acordes al texto que estamos escribiendo.
+
+           ASUNTO: Indicaremos brevemente el tema que trata la comunicación para que sea sencilla su localización. Este
+           campo se debe rellenar obligatoriamente.
+
+           Además del campo Asunto, en la parte inferior disponemos de un espacio para poder aportar el texto que
+           deseemos de manera más extensa. A este texto se le podrá dar formato con las herramientas que aparecen.
+
+           ADJUNTAR: Al pinchar sobre ese botón se nos abre una ventana para poder adjuntar los archivos: En el botón
+           seleccionar fichero iremos seleccionando todos los documentos que queramos incluir, una vez que estén todos
+           pulsaremos al botón “SUBIR” para proceder a adjuntar dichos ficheros a la comunicación. Si alguno de los ficheros
+           que hemos seleccionado no lo quisiéramos podríamos eliminarlo pulsando el botón con la x que lo acompaña. Si
+           quisiéramos eliminar la relación completa de ficheros seleccionados podríamos pulsar el botón cancelar.
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                                  TEMA 9
+                                                                                                                             13
+de la Administración de Castilla y León
+
+
+
+
+           Una vez los ficheros ya han sido adjuntados podríamos anular alguno de ellos pulsando el icono de la papelera que
+           lo acompaña antes de enviar la comunicación.
+
+           VALIDADO POR: rellenaremos este campo en el caso de que sea necesario requerir, previo al envío de la
+           comunicación interior, el visto bueno por parte de otra unidad administrativa diferente a la emisora. Se
+           seleccionará la unidad validadora (solo podrá ser una) de la misma forma que seleccionábamos la unidad
+           destinataria.
+
+           Una vez completados los datos y adjuntos de una comunicación interior que requiere validación previa al envío,
+
+           así como seleccionada la unidad validadora, requeriremos la validación pulsando el botón
+           que nos encontramos en la parte superior de la ventana en la que estamos creando la comunicación. Entonces
+           ocurrirá lo siguiente:
+                1. Todos los usuarios adscritos a la unidad seleccionada como validadora, reciben en su correo electrónico
+                     una alerta sobre dicho requerimiento.
+
+               2.   La comunicación interior pasa a estar disponible en la bandeja ‘Validaciones Pendientes’ de la unidad
+                    validadora (esta bandeja solo está disponible cuando haya comunicaciones pendientes de validar)
+
+               3.   La comunicación es guardada en la bandeja ‘Pendiente’ de la unidad emisora (peticionaria de la
+                    validación).
+
+           Tras consultar la comunicación, la unidad validadora debe proceder a aportar el sentido de la misma: positivo o
+           negativo, pudiendo completar la validación con los comentarios que considere oportunos. Llegará una alerta a la
+           unidad emisora de que ya se ha producido la validación, para poder continuar con el envío de la comunicación.
+
+           Tras recibir la alerta sobre el evento de validación, los usuarios de la unidad emisora (solicitante de la validación)
+           pueden consultar los datos y el sentido de la misma, abriendo la comunicación en su bandeja ‘Pendiente’ y
+           pulsando el botón “Datos Validación”.
+
+           Las acciones a realizar serán diferentes en función del sentido de la valoración:
+
+           • Sentido POSITIVO: La unidad emisora no puede modificar el contenido de la comunicación, una vez que ésta ha
+           sido validada positivamente por la unidad administrativa competente, y debe proceder a su envío a la(s) unidad(es)
+           administrativa(s) destinataria(s).
+
+           • Sentido NEGATIVO: La comunicación interior no puede ser enviada. O bien es anulada o, tras realizar las
+           modificaciones indicadas por la unidad validadora, deberá iniciarse un nuevo ciclo de requerimiento de validación,
+           hasta obtener un sentido positivo.
+
+           FECHA FIN DE PLAZO: es un dato opcional, que deberá aportarse en caso de que la(s) unidad(es) destinataria(s)
+           deban responder en un plazo de tiempo determinado. En este campo se consignará la fecha en la que vence dicho
+           plazo. Puede aportarse tecleando la fecha en formato dd/mm/aaaa, o seleccionándola sobre el calendario ofrecido
+           por el sistema.
+
+           Una vez completados todos estos datos vamos a proceder al envío y lo vamos a poder hacer de dos formas:
+               • ENVÍO ORDINARIO: pulsando sobre el botón de “Enviar”.
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                                   TEMA 9
+                                                                                                                              14
+de la Administración de Castilla y León
+
+
+               •    ENVÍO INCOMPLETO: pulsando sobre el botón “Enviar Incompleto”.
+                    Utilizaremos esta opción en los casos en los que la documentación
+                    adjunta no puede ser completada en el sistema, bien por exceso de
+                    tamaño de los ficheros, o traslado de expediente en soporte papel,
+                    o cualquier otra causa justificada.
+
+                    En estos casos se deberá informar a los destinatarios del canal de
+                    comunicación utilizado para poner a su disposición la
+                    documentación que completará el envío.
+
+                    En los casos de envíos de comunicaciones interiores incompletas,
+                    cada una de las unidades administrativas destinatarias deberá
+                    confirmar la recepción completa de la misma en el momento en que
+                    esté a su disposición toda la documentación que completa el envío.
+
+                    La aportación de este dato se realiza indicando sobre la comunicación recibida la fecha correspondiente
+                    a la recepción completa:
+
+           Cuando se realiza un envío, todos los usuarios adscritos a la(s) unidad(es) destinataria(s) recibirán en su correo
+           electrónico una alerta informando sobre la recepción de una comunicación interior.
+
+
+
+             1.5. ACCIONES QUE PODEMOS REALIZAR SOBRE UNA COMUNICACIÓN RECIBIDA:
+           RESPONDER: implica la creación de una nueva comunicación basada en la anterior y parte de los datos van a venir
+           prefijados por defecto (aunque se podrán modificar). El sistema establece automáticamente una vinculación entre
+           la comunicación y su respuesta. En la alerta que llegue al correo electrónico del destinatario aparecerá “Respuesta
+           recibida”
+
+           REENVIAR: implica la creación de una nueva comunicación, basada en la anterior, con parte de los datos y
+           contenido prefijados por defecto, aunque con opción de poder realizar todo tipo de modificaciones: añadir texto
+           al contenido, modificar plazo, añadir o eliminar ficheros adjuntos, etc. Para toda comunicación interior creada
+           como reenvío de una anterior, el sistema establece automáticamente una vinculación entre ellas.
+
+           DISTRIBUIR: La acción de distribuir una comunicación interior recibida supone el envío de esa misma comunicación
+           a otra(s) unidad(es) administrativa(s), pero sin la opción de poder realizar ninguna modificación sobre ella, es decir,
+           pasará de forma inalterada de una unidad a otra(s).
+
+           Por tanto, el único dato a aportar para realizar una distribución es el de la(s) unidad(es) destinataria(s):
+
+           Esta acción no crea nuevas comunicaciones en el sistema. Una distribución equivale a incluir nuevos destinatarios
+           sobre una comunicación recibida, es decir, un receptor añade más receptores.
+
+           Cada distribución realizada identifica la unidad administrativa que distribuyó, así como la fecha en la que se realiza
+           la distribución. Estos datos permiten diferenciar los destinatarios originales de los destinatarios ‘por distribución’.
+
+           Cuando se realiza una distribución, todos los usuarios adscritos a la(s) unidad(es) destinataria(s) recibirán en su
+           correo electrónico una alerta informando sobre la recepción de una comunicación interior: ‘Comunicación interior
+           recibida por distribución’.
+
+           Utilizaremos esta acción cuando lleguen a nuestro servicio documentación que no nos pertenezca y queramos
+           distribuirla a la unidad correcta.
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                                         TEMA 9
+                                                                                                                                15
+de la Administración de Castilla y León
+
+
+                                            1.6. CONSULTA DE COMUNICACIONES
+           La consulta de una comunicación interior permite no sólo acceder a sus datos básicos y ficheros adjuntos, sino que
+           también puede consultarse información relacionada con cada uno de los destinatarios, o información sobre las
+           vinculaciones automáticas realizadas por el sistema para dicha comunicación. Lo haremos a través de los siguientes
+           botones:
+
+           DATOS DE RECEPCIÓN: muestra, para cada uno de los destinatarios de esta, las fechas de lectura, fechas de
+           recepción completa (para el caso de comunicaciones incompletas), si ha sido o no recibida por distribución y, en
+           su caso, qué unidad administrativa la distribuyó y en qué fecha.
+
+           VINCULACIONES: permite ver los datos de otras comunicaciones que hayan sido vinculadas automáticamente por
+           el sistema con la comunicación interior que consultamos, es decir, si ha sido origen o destino de un reenvío o una
+           respuesta.
+
+           RESGUARDO/COPIA: La documentación que se envía y recibe durante las actividades propias del sistema Hermes
+           dispone de garantías, tanto para su recuperación como para la identificación de las relaciones que existen entre
+           los documentos y los agentes que los generan.
+
+           En base a esto, el sistema:
+               • Genera un identificador único para cada comunicación y sus adjuntos. Este identificador está formado
+                   por una serie de caracteres alfanuméricos (20) seleccionados de forma aleatoria.
+
+               •    Permite emitir un resguardo de la comunicación interior, en formato pdf, para ser impreso o archivado.
+
+               •    Ofrece la opción de obtener copias de la documentación adjunta.
+
+           DESCARGAR ADJUNTOS: cuando vamos a descargar los ficheros adjuntos de una comunicación podemos hacerlo
+           o bien uno a uno, pinchando sobre el adjunto, o bien pulsando sobre el botón “Descargar adjuntos”
+
+                                       de la parte superior, si lo hacemos de esta manera se nos abriría una ventana como la
+           siguiente:
+
+                                                                    En la que si solo pulsamos aceptar se nos descargan los archivos
+                                                                    directamente por separado y si pulsamos en la casilla de
+                                                                    verificación que viene al lado de “Descargar zip con todos los
+                                                                    adjuntos” se nos descargaría un archivo zip con todos los
+                                                                    archivos que posteriormente tendríamos que descomprimir.
+
+                                                                    ACTUANTES: Tanto en las comunicaciones recibidas como
+
+           enviadas, cuando entramos en ella nos encontramos con el botón “Actuantes”                             en la parte de la
+           derecha. Si pinchamos sobre él nos despliega una ventana como la siguiente
+
+
+
+
+                                                                            Irene Quintana Cerezo
+
+
+                                            Irene Quintana Cerezo
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                               TEMA 9
+                                                                                                                        16
+de la Administración de Castilla y León
+
+
+           En esta ventana únicamente veremos información relativa a las actuaciones realizadas por las personas integrantes
+           dentro de nuestra Unidad Administrativa, es decir, no es una información a la que vayan a tener acceso terceras
+           personas fuera de nuestra unidad, es algo para nuestro control interno.
+
+
+
+
+                                           2.      PORTAFIRMAS ELECTRÓNICO
+
+           El portafirmas electrónico es la herramienta que nos va a permitir firmar electrónicamente documentos, utilizando
+           el certificado digital del firmante. Además, nos va a permitir descargar el documento firmado y descargar copias
+           auténticas de los documentos que hayamos decidido custodiar, incluyendo en los mismos una marca de agua.
+
+           El portafirmas electrónico no es una herramienta de remisión de documentos entre unidades. Los documentos
+           que se firmen con portafirmas electrónico deberán ser remitidos por otros programas como pueden ser correo
+           electrónico, Hermes, Sircyl o NOTI, en función de nuestras necesidades.
+           Desde el portafirmas electrónico no se pueden hacer modificaciones en los documentos o anexos que se suban a
+           la firma. Todo documento que queramos firmar deben ser ya la versión definitiva del mismo, y si en el proceso de
+           firma se detecta algún error en el documento antes de firmarlo habrá que repetir todo el proceso y volver a crear
+           una nueva petición y firmar el documento con el error previamente corregido.
+
+           Es importante no introducir la fecha de firma en el texto del documento, ni la identidad del firmante como es
+           tradicional en papel, puesto que la fecha definitiva de firma y el firmante, se incrustan automáticamente en el
+           documento en el momento de realizarla de forma electrónica.
+
+           Gracias a la firma electrónica el documento firmado tiene la misma validez y garantía de autenticidad que con la
+           firma manuscrita. Ya no es necesaria la impresión del documento. Su archivo es electrónico y se facilita su
+           conservación y custodia.
+
+
+
+
+                                                2.1. ACCESO A LA APLICACIÓN
+
+           Existen 2 formas de acceder a la aplicación:
+
+               •    Si no disponemos de certificado digital podemos acceder a través del directorio activo, mediante
+                    usuario y clave.
+
+               •    Si disponemos de un certificado digital podemos acceder a la bandeja del portafirmas pulsando sobre el
+                    botón “Entrar con cl@ve”. Automáticamente nos solicitará un Certificado Electrónico que se validará con
+                    cl@ve.
+
+
+
+                                                2.2. INTERFAZ DEL PROGRAMA
+
+           Una vez entremos al programa nos encontramos con la siguiente ventana:
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                               TEMA 9
+                                                                                                                             17
+de la Administración de Castilla y León
+
+
+                                                                             ACCIONES: Botones con las acciones que
+                                                                             podemos hacer sobre el listado de peticiones.
+                                                                             Los botones que aquí visualicemos van a
+                                                                             depender de la bandeja en la que nos
+                                                                             encontremos
+
+
+
+
+                                                                                                                   A través de
+                                                                                                                        los
+                                                                                                                  desplegables
+                                                                                                                   podremos
+                                                                                                                    filtrar las
+                                                                                                                   peticiones
+                                                                                                                        que
+                                                                                                                   tengamos.
+
+
+                                                                                      En este espacio nos encontraremos las
+                                                                                     peticiones que tengamos disponibles en
+                                                                                       función de la bandeja en la que nos
+                                                                                                  encontremos.
+
+
+       BANDEJAS DE PETICIONES:
+       Nos encontramos con varias bandejas:
+       RECIBIDAS: Aquí encontraremos todos los
+       documentos que me hayan llegado siendo
+       yo el sujeto Firmante.
+       ENVIADAS: Aquí nos encontraremos todos
+       los documentos que yo haya puesto a la
+       firma (tanto para firmar yo como para que
+       firmen terceros)
+
+
+                                  2.3. ROLES DISPONIBLE DENTRO DE LA APLICACIÓN:
+
+           REDACTOR: Elaboran las peticiones, pero no las firman ni le dan el Visto Bueno. Se encarga de determinar los
+           documentos a firmar, formato y propósitos. Se encarga de determinar los firmantes necesarios y su orden. Recopila
+           la documentación firmada y continúa con el trámite.
+
+           FIRMANTE: Realizan la Firma y/o Visto Bueno. Revisa los documentos a firmar. Consulta la documentación
+           complementaria que tiene en el apartado Anexos. Firma los documentos propuestos. Rechaza la petición en caso
+           de que advierta algún tipo de error.
+
+           Para trabajar con el rol firmante es necesario tener:
+               • Certificado digital
+
+               •    Estar autorizado en la aplicación
+
+               •    Tener instalada en el dispositivo la aplicación Autofirm@ (se puede descargar desde el siguiente enlace
+                    http://firmaelectronica.gob.es/Home/Descargas.html
+
+           Una misma persona puede ostentar ambos roles: Firmante/Redactor
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                               TEMA 9
+                                                                                                                        18
+de la Administración de Castilla y León
+
+
+
+
+                                                         2.4. ACCIONES:
+
+                           Botón Redactar: Desde este botón podemos crear una petición de firma nueva, o bien desde una
+                           petición en blanco o bien desde una plantilla que hayamos creado previamente con tal fin.
+
+                           Botón Plantilla: Desde este botón podemos crear nuevas plantillas para agilizar nuestro trabajo y
+                           administrar las que ya tengamos creadas.
+
+                            Botón Etiquetas: Desde el botón Etiqueta podremos crear etiquetas a las que le asignaremos un
+                            nombre y un color, o modificar las que ya hayamos creado previamente. Podremos asociar alguna
+           de las etiquetas que tengamos creadas a nuestras peticiones, de tal forma que posteriormente nos facilite el
+           filtrado a través de ellas.
+
+                              Botón Firmar/Visto Bueno: Este botón estará disponible cuando tengamos alguna petición
+                              pendiente de Firma o Visto Bueno, Si seleccionamos la petición o peticiones que queramos
+           firmar podremos hacerlo directamente pulsando ese botón. Este botón es útil cuando una vez revisadas las
+           peticiones que tengamos para firmar, vayamos a proceder a firmar varias peticiones simultáneamente. Para ello
+           las seleccionaremos todas en el listado que aparece en la parte de abajo y utilizaremos este botón para firmarlas
+           sin tener que entrar una a una para firmarlas. Una vez pinchemos en él se nos abrirá una ventana donde nos pedirá
+           iniciar la firma:
+
+
+
+
+           Acto seguido nos saltará la ventana de Autofirm@ y automáticamente la ventana para proceder a seleccionar el
+           certificado con el que queremos firmar (si tenemos más de uno podremos elegir con cuál queremos firmar).
+
+           Y cuando haya terminado nos aparecerá otra ventana confirmándonos que el proceso de firma ha finalizado
+
+
+
+
+                       Botón FIRe: Botón de Firma en la nube: La denominación de firma en la nube se emplea para designar
+           a las firmas hechas con un certificado alojado y custodiado en un equipo distinto al que está utilizando un
+           ciudadano desde su casa, oficina o equipo móvil. A este tipo de firma también se le denomina firma centralizada,
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                                  TEMA 9
+                                                                                                                            19
+de la Administración de Castilla y León
+
+
+           ya que los certificados generados por este sistema se custodian de forma centralizada en los servidores de la
+           Dirección General de la Policía.
+
+                          Botón Rechazar: En caso de que por ejemplo hayamos detectado un error en el documento que
+                          tengamos para firmar podremos rechazarlo desde este botón. Se nos abrirá una ventana en la que
+           además podremos incluir un texto con el motivo del rechazo, para que la persona que haya creado la petición de
+           firma pueda rectificarlo. Hay que recordar que si esto ocurre tendremos que hacer un nuevo documento y volver
+           a subirlo al portafirmas, ya que desde este programa no se puede hacer ninguna modificación en los documentos.
+
+
+
+
+                                                 2.5. BANDEJA DE PETICIONES:
+
+                                       Recibidas: Aquí encontraremos todas las peticiones que nos hayan llegado a nosotros
+                                       como firmantes, porque o bien nos las haya puesto un tercero o bien nos la hayamos
+                                       puesto nosotros mismos para firmarla. Encontramos las siguientes opciones:
+                                        • Pendientes: Peticiones que tengamos pendientes de firmar.
+                                        • En espera: Peticiones que no podremos firmar o rechazar hasta que el/los
+                                             firmante/s anteriores en el orden de firma las firmen (porque se trate de una firma
+                                             en cascada)
+                                        • Terminadas: Peticiones que ya han sido firmadas o rechazadas
+                                        • Caducadas: Peticiones que tenían un plazo para su firma y que al no firmarse en
+                                             dicho plazo se han caducado.
+
+                                      Enviadas: Aquí encontraremos todas las peticiones que hayamos redactado y puesto
+           nosotros a la firma, o bien a terceros o bien a nosotros mismos.
+               • Pendientes: es donde se encuentran las peticiones que han sido enviadas a la firma y que aún no están
+                   firmadas.
+               • Terminadas: es donde se guardan las peticiones que han sido firmadas o retiradas (porque nos las hayan
+                   rechazado o las hayamos retirado nosotros antes de la firma)
+
+
+
+                                                    2.6. CREAR UNA PETICIÓN
+
+           Cuando vayamos a crear una nueva petición se nos abrirá la siguiente ventana
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                              TEMA 9
+                                                                                                                       20
+de la Administración de Castilla y León
+
+
+
+
+           Debemos ir rellenando los siguientes datos:
+           PARA: elegiremos la persona o personas que queremos que nos firmen. En el desplegable que pone firma podemos
+           elegir si esa persona debe firmar o dar el Visto bueno. Para seleccionar una persona lo haremos o bien en el
+           siguiente icono  o bien escribiremos su nombre en el recuadro en blanco que aparece al lado de botón Firma.
+           En ambos casos debemos buscar a la persona por su nombre o apellido (aquí no se puede utilizar el 332 de la
+           persona).
+           Podemos poner a la Firma o Visto bueno el documento a tantas personas como sea necesario para ese documento
+           en concreto. Pero es muy importante tener en cuenta que una petición de Firma nunca puede terminar con un
+           Visto Bueno.
+           ASUNTO: rellenaremos el asunto del que se trate. Deberá ser claro, conciso y relacionado con el documento a
+           firmar.
+           REFERENCIA: En este campo es conveniente que si tenemos un número de expediente o código que nos pueda
+           identificar el documento a firmar lo pongamos aquí, podremos completarlo además con el asunto.
+           MENSAJE: en este apartado podemos escribir una breve descripción de lo que se va a firmar, para que si el que
+           nos firma es un tercero tenga un breve conocimiento del asunto que le hemos puesto a la firma.
+           DOCUMENTOS: desde el botón elegir archivos elegiremos todos los documentos que tengan que ser firmados. Es
+           preferible que esos documentos estén en pdf.
+           ANEXOS: aquí podremos subir los anexos que necesitemos para que sean consultados por la/s persona/s que vayan
+           a dar el Visto bueno o Firmar. Hay que tener en cuenta que los anexos no se firmarán.
+           VALIDACIONES: si tenemos activado el botón Tamaño de fichero el programa se va a encargar de cerciorarse que
+           los documentos que hemos subido a la firma son apropiados en cuanto a su tamaño. (Cada documento no puede
+           superar los 10 MB).
+           TIPO DE FIRMA: podemos elegir entre:
+               • Cascada: Si los documentos deben de ir firmándose en el orden que hemos establecido en el campo Para
+               • Paralelo: Si los documentos pueden ser firmados en un orden indistinto por todos los firmantes.
+
+           CONFIGURACIÓN DE FIRMA:
+              • PAdES: Utilizaremos esta opción cuando queramos firmar documentos pdf de los que solo queramos el
+                  documento original para consultarlo electrónicamente. Esto es así porque en el Documento Original
+                  firmado la firma es invisible en el propio documento (no aparece la marca de agua) y habría que consultar
+                  dicha firma en el panel de firmas que tenemos disponible en el programa con el que abrimos el pdf.
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                               TEMA 9
+                                                                                                                        21
+de la Administración de Castilla y León
+
+
+               •    PAdES+Custodia: Utilizaremos esta opción de cuando queramos firmar documentos pdf de los que
+                    vayamos a obtener copias auténticas del documento que hemos firmado, por ejemplo, porque vayamos
+                    a enviarlo por la vía postal, ya que será en este documento de copia auténtica en el que aparecerá la
+                    marca de agua con la firma electrónica, un código QR y el localizador para su consulta en el DOE (así
+                    como un enlace para acceder al mismo). Al elegir Custodia el documento se alojará automáticamente en
+                    el DOE (repositorio de Documentos Oficiales Electrónicos de la Junta de CYL) para su posterior consulta.
+                    Para ello, cuando elijamos este tipo de configuración de firma será necesario rellenar una serie de
+                    metadatos que nos aparecerán en una ventana posterior, antes de poder mandar a la firma el documento.
+
+           PRIORIDAD: Podremos indicarle si la prioridad es normal, alta, muy alta o urgente en función de las necesidades
+           para que el firmante sea consciente de ello.
+           FECHA INICIO y FECHA CADUCIDAD: Podemos indicarle una fecha de inicio de la petición e indicarle una fecha de
+           caducidad a partir de la cual ya no estará disponible para la firma.
+           OPCIONES AVANZADAS: Si desplegamos el botón nos encontramos con las
+           opciones de notificación, podemos elegir que se notifiquen a “todos” que lo que
+           hará es notificar a todos las personas que están en la línea de firma o “solo
+           remitente” que solo notificará a la persona que ha realizado la petición. También
+           podemos decidir qué avisos nos llegarán (leída, firmado, visto bueno o devuelto).
+           Estas notificaciones se harán a través del correo electrónico, y para que esto
+           ocurra, la persona que va a ser notificada debe tener registrado su correo
+           electrónico en la aplicación de portafirmas.
+           Una vez tenemos todos estos campos rellenados podemos darle al botón enviar.
+           Si hubiésemos elegido la opción PAdES, el documento llegaría directamente a la
+           bandeja de Recibidas del firmante (o del primer firmante en caso de que haya más de uno en cascada) y estaría
+           disponible para su firma.
+           Si hubiésemos elegido la opción PAdES + Custodia, al pulsar enviar se nos abre la siguiente ventana para poder
+           rellenar los metadatos que permitan custodiar el documento en el DOE:
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                                TEMA 9
+                                                                                                                       22
+de la Administración de Castilla y León
+
+
+
+
+           En esta ventana tendremos que ir rellenando los siguientes campos:
+           TIPO DE DOCUMENTO: En el desplegable nos encontraremos un listado con todos los tipos de documentos
+           administrativos para que podamos elegir el que mejor se adapta a nuestras necesidades.
+
+
+           Ahora nos encontraremos 2 vías distintas e incompatibles: Procedimiento y Servicio:
+              • Procedimiento: elegiremos este campo si el documento está relacionado con un procedimiento reglado.
+                       o Código de procedimiento: Está relacionado con el código IAPA de los procedimientos.
+                       o Descripción del procedimiento: Si elegimos uno de los que vienen ya grabados,
+                           automáticamente nos da el código del procedimiento.
+              • Servicio: Elegiremos este campo si el documento no está relacionado con ningún procedimiento reglado.
+                       o Motivo o servicio asociado a la firma: indicaremos el motivo relacionado con el documento que
+                           vamos a firmar.
+
+           ÓRGANO GESTOR: Podremos localizar el órgano gestor o bien por el DIR3 o buscando directamente el órgano.
+           DESTINATARIO: A continuación, también nos encontramos 2 opciones distintas:
+               • Si el/los interesado/s son personas físicas o jurídicas: Rellenaremos las casillas de: Tipo de documento,
+                  documento, Nombre o razón social, primer apellido y segundo apellido. Si pulsamos el botón con el más
+                  que nos encontramos a la derecha de estos datos podemos incluir más interesados.
+               • Si el interesado es un órgano de la Junta de Castilla y León: Si elegimos esta opción dejamos lo que viene
+                  por defecto.
+
+           Una vez que tenemos todos los metadatos introducidos pulsaríamos el botón Enviar y el documento llegaría a la
+           bandeja de Recibidas del firmante (o del primer firmante en caso de que haya más de uno en cascada) y estaría
+           disponible para su firma.
+           Una vez se haya firmado el documento custodiado el programa nos va a indicar que tanto la firma como la custodia
+           se han realizado correctamente.
+           Cuando todo este proceso esté completo el firmante tendrá la petición de firma terminada en su bandeja de
+           Recibidas> terminadas y la persona que realizó la petición de firma la tendrá en su bandeja de
+           Enviadas>terminadas. En ambos casos se van a poder descargar los documentos firmados.
+
+           Si el documento firmado es de tipo PAdEs+Custodia los documentos que podremos descargar serán los siguientes:
+
+
+
+
+           Documento: Es el original sin firmar
+
+           Firma: es el documento original firmado. Cuando lo abrimos la firma es invisible (como con PAdES) y sólo podemos
+           verla a través del panel de firmas del programa que usemos como lector de pdf.
+
+           Copia auténtica: nos descarga la copia auténtica del documento en la que vemos la marca de agua, con el
+           localizador para consultarlo en el DOE y una URL que nos lleva directamente al documento en el DOE.
+
+           Copia auténtica ENI: nos crea un documento .xml (documento de código para internet)
+
+           Si el documento que hemos firmado es únicamente de tipo PAdES solo tendremos disponibles para su descarga el
+           original sin firmar (Documento) y el original firmado (Firma)
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                                  TEMA 9
+                                                                                                                                23
+de la Administración de Castilla y León
+
+
+
+
+                                                 Aquí
+                                                                       Aquí descargaríamos el
+                                          descargaríamos el
+                                                                        documento original
+                                             documento
+                                                                              firmado
+                                          original sin firmar
+
+
+                                                                                                       Aquí se ve la línea de firmantes.
+                                                                                                       En este caso un único firmante
+
+
+
+
+                                                                3.   NOTI
+
+           NOTI es nueva aplicación de la Junta de CyL que sustituye a la notificación electrónica a través del BEC (Buzón
+           Electrónico del Ciudadano) y Comparecencia Electrónica y que ya está adaptada a los requisitos de la Ley 39/2015
+           y del Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento
+           del sector público por medios electrónicos, permitiéndonos practicar las siguientes notificaciones mediante
+           comparecencia en Sede Electrónica:
+
+               •    Notificación obligatoria para sujetos obligados o suscritos al procedimiento.
+               •    Notificación de acceso voluntario por comparecencia en sede para sujetos no obligados
+               •    Notificación de comunicaciones sin trascendencia jurídica.
+
+           Permite el envío de notificaciones a personas físicas y jurídicas incluyendo 1 documento principal y hasta 5 anexos.
+
+           Para solicitar el alta en como gestores NOTI lo tendremos que hacer por Asista y para su uso podemos utilizar
+           cualquier explorador menos Internet Explorer.
+
+           Al solicitar el alta debemos indicar el centro directivo que queremos gestionar, por tanto, una vez que accedamos
+           a la aplicación veremos los procedimientos y notificaciones asociados a este centro directivo.
+
+
+
+
+                                           3.1. ¿CÓMO SE ACCEDE A LA APLICACIÓN?
+
+           Los empleados públicos se pueden conectar de las siguientes maneras:
+
+               •    Podemos acceder a través del directorio activo, mediante usuario y clave de acceso al ordenador.
+
+               •    Con certificado digital reconocido (también certificado de empleado público de la Junta de Castilla y León)
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                                TEMA 9
+                                                                                                                         24
+de la Administración de Castilla y León
+
+
+                                       3.2. ¿A QUÉ USUARIOS ESTÁ DIRIGIDO NOTI?
+
+           Tendremos que utilizar NOTI en cualquier caso, ya que los administrados que no estén obligados a relacionarse
+           electrónicamente con la administración también tienen que tener la posibilidad de acceder a ella de manera
+           voluntaria por comparecencia en Sede Electrónica.
+
+           Según el art.42 ley 39/2015: PRÁCTICA DE LAS NOTIFICACIONES EN PAPEL.
+
+               1.   Todas las notificaciones que se practiquen en papel DEBERÁN ser puestas a disposición del interesado en
+                    la sede electrónica de la administración u organismo actuante para que pueda acceder al contenido de
+                    las mismas de forma voluntaria.
+
+               En este caso los estados en los que nos podremos encontrar la notificación serán los siguientes (para sujetos
+               no obligados que no han optado por este canal):
+
+                    •    Creada: la notificación está dada de alta en el sistema pero con fecha de envío futuro al día actual
+                    •    Puesta a disposición: cuando el destinatario ha recibido la notificación en su correo electrónico de
+                         que tiene a su disposición en Sede Electrónica de una comunicación y estará disponible para su
+                         aceptación y lectura, o rechazo, durante 4 días naturales.
+                    •    Leída: si el destinatario ha accedido a la notificación se entenderá practicada, a todos los efectos
+                         legales, en el momento en que se produzca el acceso a su contenido.
+                    •    Rechazada: cuando el usuario rechaza expresamente la notificación.
+                    •    Para su envío postal: Este estado le indica al gestor que la notificación no ha sido leída
+                         voluntariamente en los 4 días naturales y tiene que proceder a su envío vía correo postal
+
+           En el caso de sujetos obligados o que hayan elegido medios electrónicos para su notificación tendremos los
+           siguientes:
+
+                    •    Creada: la notificación está dada de alta en el sistema pero con fecha de envío futuro al día actual
+                    •    Puesta a disposición: cuando el destinatario ha recibido la notificación en su correo electrónico de
+                         que tiene a su disposición en Sede Electrónica de una comunicación y estará disponible para su
+                         aceptación y lectura, o rechazo, durante 10 días naturales.
+                    •    Leída: si el destinatario ha accedido a la notificación se entenderá practicada, a todos los efectos
+                         legales, en el momento en que se produzca el acceso a su contenido.
+                    •    Rechazada: bien porque el usuario ha decidido no leer esa notificación de forma expresa, o bien
+                         porque ha dejado transcurrir el plazo de diez días naturales sin proceder a su lectura.
+
+           En la aplicación tenemos 2 menús
+
+               •    Menú de Gestión: para consultar y publicar procedimientos y ver las suscripciones de los ciudadanos a
+                    nuestros procedimientos
+               •    Menú de envío y seguimiento de notificaciones y comunicaciones electrónicas.
+
+                                                    3.3. MENÚ DE GESTIÓN
+
+           Es requisito para poder hacer notificaciones electrónicas que el procedimiento al que esté asociado esté publicado
+           previamente en el sistema NOTI. Desde el menú de gestión podremos publicar los procedimientos. Para ello:
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                                TEMA 9
+                                                                                                                         25
+de la Administración de Castilla y León
+
+
+               •    Se selecciona el centro directivo al que pertenece el procedimiento
+               •    Una vez seleccionado el centro directivo nos dará un listado de todos los procedimientos disponibles en
+                    el IAPA asociados al mismo y que todavía no se han publicado.
+               •    Indicamos los datos del responsable del procedimiento (por defecto aparece el usuario que está haciendo
+                    la publicación)
+
+           Podemos ver que un procedimiento puedes estar “Activado SI” o “Activado NO”.
+              • Activado SI: podemos realizar el envío y seguimiento de notificaciones y los ciudadanos podrán suscribirse
+                  a este procedimiento.
+              • Activado NO: ese procedimiento ha sido dado de baja, los ciudadanos no podrán verlo ni suscribirse y no
+                  se podrán realizar en el envío y seguimiento de nuevas notificaciones pero sí que permite consultar
+                  notificaciones realizadas antes del cambio a “Activado NO”.
+
+           Podremos consultar la suscripción de los ciudadanos a nuestros procedimientos seleccionando el centro directivo
+           y el procedimiento del que queremos ver los ciudadanos suscritos. En la parte de debajo de este apartado aparece
+           un buscador para poder filtrar la búsqueda de ciudadanos por NIF, nombre, apellido, email…
+
+           También podemos crear suscripciones de oficio: Cuando un ciudadano indica que quiere utilizar el canal
+           electrónico nosotros podemos asociar a este ciudadano a un procedimiento en concreto (irá asociado a un NIF,
+           CIF, etc).
+
+           Se podrán consultar las bajas que hayan realizado los ciudadanos al procedimiento en cuestión.
+
+           Desde consultar suscripciones podemos dar de baja de oficio suscripciones a nuestro procedimiento.
+
+           Para poder realizar las notificaciones en los procedimientos en los que esté autorizado.
+
+
+
+
+                                          3.4. MENÚ DE ENVÍOS Y SEGUIMIENTO
+
+           Para hacer una notificación:
+
+               •    Se pulsa en envío
+               •    Se elige el centro directivo y el procedimiento.
+               •    Ponemos un asunto (recomendable poner el tipo de trámite) y el expediente (este campo está pensado
+                    para el momento en el que esté habilitado el expediente electrónico en la Junta de CyL, de momento
+                    pondremos algo que nos haga referencia al documento que vayamos a enviar).
+               •    Indicamos qué tipo de notificación es (obligatoria, de acceso voluntario o comunicación).
+               •    Se añaden a los destinatarios (poniendo el Documento (DNI, NIE, CIF) la aplicación buscará si está dado
+                    de alta y volcará sus datos, el campo de correo electrónico se podrá modificar. Si no está dado de alta y
+                    no existe en el repositorio se podrá dar de alta en ese momento a ese usuario).
+               •    Se adjunta el documento principal que se quiere enviar. Es un requisito indispensable que todo
+                    documento que se vaya a notificar esté en el Depósito de Originales Electrónicos de (DOE) y disponga de
+                    un localizador universal (LOUN). Si el documento ya está custodiado en el DOE simplemente poniendo el
+                    localizador podríamos añadirlo. Si no está custodiado aún en el DOE podemos custodiarlo en el momento
+                    que hagamos la notificación, para ello seleccionamos el archivo que queremos notificar (pdf) y en el
+                    momento del envío de la notificación la aplicación se encargará de realizar la custodia de ese documento
+         Tema 01tema
+Promoción Interna al Cuerpo Auxiliar
+                                                                                 TEMA 9
+                                                                                                                          26
+de la Administración de Castilla y León
+
+
+                    y generar un localizador. Se pueden añadir hasta 5 anexos y también tienen el mismo requisito del DOE
+                    ya que también se firmarán y custodiarán.
+               •    Se selecciona la fecha del envío de la notificación
+                        o Envío inmediato
+                        o Fecha futura.
+
+               •    El sistema se encarga de hacer el registro del apunte electrónico de salida de esta notificación.
+
+               •    De cada notificación se puede hacer un seguimiento del estado en el que se encuentra y descargar el
+                    resguardo. En el seguimiento nos podremos encontrar con varios estados: creada, puesta a disposición,
+                    leída, rechazada, envío postal (solo para los sujetos no obligados) y meternos en cada notificación para
+                    tener más información de la misma (fecha de puesta a disposición, fecha de recepción, si está aceptada o
+                    rechazada, etc.)
+
+               •    El resguardo será muy importante porque es el documento que para nosotros tendrá validez jurídica
+                    relativa a la notificación al interesado y lo podremos adjuntar a nuestro expediente. Dicho resguardo
+                    también se custodia automáticamente en el DOE.
+
+
+
+
+                                                    3.5. LOS CIUDADANOS:
+
+               •    Pueden ver las notificaciones que tienen a título personal o como representante.
+               •    Ver tanto las notificaciones pendientes de acceso como las ya realizadas, así como los diferentes estados
+                    en los que se puede encontrar una notificación.
+               •    En caso de que lo deseen podrán tramitar su suscripción en el servicio NOTI o darse de baja a través de la
+                    sede electrónica
+               •    Tanto la suscripción como la baja puede realizarse también con una comunicación al organismo que con
+                    el que ha iniciado el procedimiento.
+               •    En los procedimientos iniciados a instancia de parte, podrán marcar la opción sobre el medio por el que
+                    quieren ser notificados en los formularios de solicitud.
+               •    NOTI envía un aviso informativo al interesado cuando existen notificaciones.
+www.eclap.jcyl.es
+

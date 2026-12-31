@@ -1,0 +1,1056 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "TREBEP: ámbito, clases de personal, acceso y pérdida de la condición",
+   "temas": {
+    "sacyl-aux": [
+     9
+    ],
+    "sacyl-adm": [
+     8
+    ],
+    "jcyl-aux": [
+     15
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy empezamos con el Estatuto Básico del Empleado Público, el TREBEP. Sale en Sacyl, en la Junta y en el Ayuntamiento."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Lo primero: ¿qué es exactamente? ¿Una ley orgánica?"
+    },
+    {
+     "p": "A",
+     "t": "No. Es un Real Decreto Legislativo, el 5 de 2015, de 30 de octubre. Un texto refundido que aprueba el Gobierno por delegación de las Cortes. Esa pregunta cae tal cual."
+    },
+    {
+     "p": "B",
+     "t": "Real Decreto Legislativo 5 de 2015. Apuntado. ¿Y para qué sirve?"
+    },
+    {
+     "p": "A",
+     "t": "Fija las bases comunes de todos los empleados públicos de España. Cada comunidad lo desarrolla con su ley; en Castilla y León, la Ley 7 de 2005, de la Función Pública."
+    },
+    {
+     "p": "B",
+     "t": "¿Se aplica a todo el mundo que trabaja en la Administración?"
+    },
+    {
+     "p": "A",
+     "t": "Al personal funcionario y, en lo que proceda, al laboral, del Estado, las comunidades, las entidades locales, sus organismos y las universidades públicas. Pero hay matices en el artículo 2 que se preguntan mucho."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuáles?"
+    },
+    {
+     "p": "A",
+     "t": "Primero: para el personal investigador se pueden dictar normas singulares. Segundo: y esto te interesa, cuando el TREBEP habla de funcionarios de carrera, incluye al personal estatutario de los Servicios de Salud."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que una administrativa estatutaria de Sacyl es funcionaria de carrera para el TREBEP."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Y tercero: el personal de Correos no está en el artículo 4, con jueces y militares, sino en el 5, solo para él."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Ahora las clases de personal."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 8. Cuatro clases: funcionarios de carrera, funcionarios interinos, personal laboral, que puede ser fijo, por tiempo indefinido o temporal, y personal eventual."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el personal directivo? Es la quinta."
+    },
+    {
+     "p": "A",
+     "t": "No. Ese es el error típico. El directivo es una figura del artículo 13, pero no una clase del artículo 8. Son cuatro."
+    },
+    {
+     "p": "B",
+     "t": "Cuatro, entendido. ¿Qué tiene de especial el funcionario de carrera?"
+    },
+    {
+     "p": "A",
+     "t": "Que está unido por una relación estatutaria, de Derecho Administrativo, con servicios permanentes. Y que solo él puede ejercer funciones con potestades públicas o de salvaguardia de los intereses generales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los interinos? Ahí siempre me lío con los plazos."
+    },
+    {
+     "p": "A",
+     "t": "Cuatro supuestos. Plaza vacante: máximo tres años. Sustitución del titular: el tiempo necesario. Programas temporales: tres años, ampliables doce meses por ley. Y exceso o acumulación de tareas: nueve meses dentro de un periodo de dieciocho."
+    },
+    {
+     "p": "B",
+     "t": "Tres, el tiempo necesario, tres más uno, y nueve en dieciocho."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Y el nombramiento de interino nunca da la condición de funcionario de carrera."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el eventual?"
+    },
+    {
+     "p": "A",
+     "t": "Hace solo funciones de confianza o asesoramiento especial. Lo nombran y lo cesan libremente y cesa automáticamente cuando cesa la autoridad a la que asesora. Y haber sido eventual no es mérito para entrar en la función pública."
+    },
+    {
+     "p": "B",
+     "t": "Pasemos al acceso."
+    },
+    {
+     "p": "A",
+     "t": "Requisitos del artículo 56: nacionalidad, con excepciones; capacidad funcional; tener dieciséis años y no superar la edad de jubilación forzosa; no haber sido separado ni estar inhabilitado; y la titulación."
+    },
+    {
+     "p": "B",
+     "t": "Dieciocho años."
+    },
+    {
+     "p": "A",
+     "t": "En el TREBEP, dieciséis. La Ley 7 de 2005 de Castilla y León dice dieciocho. Si la pregunta dice \"según el TREBEP\", dieciséis."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la reserva para discapacidad?"
+    },
+    {
+     "p": "A",
+     "t": "No menos del siete por ciento de las vacantes, y dentro de ese siete, al menos un dos por ciento para discapacidad intelectual."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién no puede estar en un tribunal?"
+    },
+    {
+     "p": "A",
+     "t": "El personal de elección o designación política, los interinos y el eventual. Y se forma parte a título individual, nunca en representación de nadie."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los sistemas selectivos?"
+    },
+    {
+     "p": "A",
+     "t": "Para funcionarios de carrera, oposición y concurso-oposición. El concurso solo es excepcional y si lo dice una ley."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuándo se es funcionario de verdad?"
+    },
+    {
+     "p": "A",
+     "t": "Cuando se cumplen cuatro pasos: superar el proceso, nombramiento publicado en el diario oficial, acatamiento de la Constitución y toma de posesión en plazo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo se pierde?"
+    },
+    {
+     "p": "A",
+     "t": "Por renuncia, pérdida de la nacionalidad, jubilación total, separación del servicio firme o inhabilitación firme. La renuncia no se acepta si hay expediente disciplinario abierto o auto de procesamiento."
+    },
+    {
+     "p": "B",
+     "t": "¿Y se puede volver?"
+    },
+    {
+     "p": "A",
+     "t": "Por rehabilitación. Si perdiste la condición por la nacionalidad o por incapacidad permanente, y la causa desaparece, se te concede. Si fue por inhabilitación, la Administración puede concederla de forma excepcional, y si no resuelve, se entiende desestimada."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la jubilación? ¿También es pérdida de la condición?"
+    },
+    {
+     "p": "A",
+     "t": "La jubilación total, sí. Puede ser voluntaria, forzosa o por incapacidad permanente. La forzosa es a los sesenta y cinco años, con posible prolongación hasta los setenta. Pero para los funcionarios del Régimen General de la Seguridad Social, la edad es la de la pensión contributiva sin coeficiente reductor."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la inhabilitación?"
+    },
+    {
+     "p": "A",
+     "t": "Si es absoluta, se pierden todos los empleos públicos. Si es especial, solo los que diga la sentencia. Y otra cosa sobre los extranjeros: los ciudadanos de la Unión Europea pueden ser funcionarios salvo en puestos con poder público, y los extranjeros con residencia legal pueden ser personal laboral. Solo una ley puede eximir del requisito de nacionalidad para ser funcionario."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los funcionarios locales y los policías locales?"
+    },
+    {
+     "p": "A",
+     "t": "Se rigen por la legislación estatal, incluido el TREBEP, y la autonómica, respetando la autonomía local. Los policías locales, además, por la Ley Orgánica de Fuerzas y Cuerpos de Seguridad en lo que les toque."
+    },
+    {
+     "p": "B",
+     "t": "Y el laboral, ¿se rige por el TREBEP?"
+    },
+    {
+     "p": "A",
+     "t": "Por la legislación laboral, los convenios y los artículos del TREBEP que lo digan. Desde 2025, en permisos de nacimiento, lactancia y parental, el laboral de las Administraciones se rige por el TREBEP."
+    },
+    {
+     "p": "B",
+     "t": "Una pregunta de examen."
+    },
+    {
+     "p": "A",
+     "t": "¿Quién no puede formar parte de un órgano de selección: un funcionario de otro cuerpo, un interino, un laboral fijo o un jubilado?"
+    },
+    {
+     "p": "B",
+     "t": "El interino."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Y otra: ¿cuánto puede durar un interino por acumulación de tareas?"
+    },
+    {
+     "p": "B",
+     "t": "Nueve meses en un periodo de dieciocho."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Las tres ideas para llevarse."
+    },
+    {
+     "p": "B",
+     "t": "Adelante."
+    },
+    {
+     "p": "A",
+     "t": "Primera: el TREBEP es el Real Decreto Legislativo 5 de 2015 e incluye al personal estatutario cuando habla de funcionarios de carrera. Segunda: cuatro clases de personal, carrera, interino, laboral y eventual; interino en vacante, tres años; por tareas, nueve en dieciocho. Tercera: acceso con dieciséis años, siete por ciento de reserva, tribunales sin interinos ni eventuales, y cuatro pasos para ser funcionario."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Derechos, deberes, Código de Conducta, ordenación y situaciones administrativas",
+   "temas": {
+    "sacyl-aux": [
+     9
+    ],
+    "jcyl-aux": [
+     15
+    ],
+    "ayto-aux": [
+     16
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy, derechos, deberes, ordenación de la actividad y situaciones administrativas del TREBEP."
+    },
+    {
+     "p": "B",
+     "t": "Empecemos por los derechos."
+    },
+    {
+     "p": "A",
+     "t": "El artículo 14 recoge los individuales: inamovilidad, carrera, retribuciones, formación, intimidad, desconexión digital, conciliación, vacaciones y permisos, entre otros. Y el 15, los individuales que se ejercen de forma colectiva: libertad sindical, negociación colectiva, huelga, conflictos colectivos y reunión."
+    },
+    {
+     "p": "B",
+     "t": "La huelga es individual."
+    },
+    {
+     "p": "A",
+     "t": "Es individual, pero se ejerce colectivamente: por eso está en el 15. Es una pregunta clásica."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la carrera profesional?"
+    },
+    {
+     "p": "A",
+     "t": "Carrera horizontal: subir de grado o categoría sin cambiar de puesto. Carrera vertical: cambiar a un puesto superior por concurso o libre designación. Promoción interna vertical: pasar de un cuerpo a otro de un subgrupo superior, como de Auxiliar a Administrativo. Y horizontal: a otro cuerpo del mismo subgrupo. Para promocionar hacen falta dos años de servicio activo."
+    },
+    {
+     "p": "B",
+     "t": "¿Retribuciones?"
+    },
+    {
+     "p": "A",
+     "t": "Básicas: sueldo y trienios. Complementarias: las del puesto, la carrera y el rendimiento. Ojo: en la Ley de Castilla y León, las pagas extraordinarias son retribuciones básicas."
+    },
+    {
+     "p": "B",
+     "t": "Vacaciones y permisos, que me interesa."
+    },
+    {
+     "p": "A",
+     "t": "Vacaciones, veintidós días hábiles. Asuntos particulares, seis días. Matrimonio, quince días. Fallecimiento de un familiar de primer grado, diez días hábiles. Y el permiso por nacimiento, desde el 26 de noviembre de 2026, veinte semanas por progenitor: seis obligatorias tras el parto, once hasta los doce meses y tres hasta los ocho años."
+    },
+    {
+     "p": "B",
+     "t": "Yo había estudiado diecinueve semanas."
+    },
+    {
+     "p": "A",
+     "t": "Era la redacción anterior, del Real Decreto-ley 9 de 2025. Comprueba siempre la fecha de la convocatoria. Hoy son veinte. Un aviso: el Congreso todavía tiene que convalidar el decreto que añadió la semana número veinte, así que confirma el resultado de la votación."
+    },
+    {
+     "p": "B",
+     "t": "Ahora los deberes."
+    },
+    {
+     "p": "A",
+     "t": "El Código de Conducta, artículos 52 a 54. El 52 enumera los principios: objetividad, integridad, neutralidad, responsabilidad, imparcialidad, confidencialidad, dedicación al servicio público, transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez, promoción del entorno cultural y medioambiental e igualdad."
+    },
+    {
+     "p": "B",
+     "t": "Son muchísimos."
+    },
+    {
+     "p": "A",
+     "t": "El truco: en el examen ponen como falso algo que suena a interés de grupo, como \"ajuste a las necesidades corporativas\" o \"parcialidad\". Eso nunca está."
+    },
+    {
+     "p": "B",
+     "t": "¿Y hay que obedecer siempre al jefe?"
+    },
+    {
+     "p": "A",
+     "t": "Siempre, salvo que la orden sea una infracción manifiesta del ordenamiento. Y los regalos, solo los de cortesía. Los bombones de un paciente, sí. Un sobre con dinero, no."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es la ordenación de la actividad profesional?"
+    },
+    {
+     "p": "A",
+     "t": "Planificación, oferta de empleo, cuerpos, grupos y provisión de puestos. La oferta de empleo público se aprueba cada año, puede incluir hasta un diez por ciento adicional y se ejecuta en tres años improrrogables."
+    },
+    {
+     "p": "B",
+     "t": "Tres años. ¿Y los cuerpos?"
+    },
+    {
+     "p": "A",
+     "t": "Se crean, modifican y suprimen por ley. Y los grupos: el Auxiliar Administrativo es C2, con la ESO; el Administrativo, C1, con Bachiller o Técnico."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la provisión de puestos?"
+    },
+    {
+     "p": "A",
+     "t": "Concurso, que es el normal, y libre designación, para puestos de especial responsabilidad. Y una pregunta de la Junta de 2026: el traslado de la funcionaria víctima de violencia de género es un traslado forzoso."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con las situaciones."
+    },
+    {
+     "p": "A",
+     "t": "El TREBEP fija cinco: servicio activo, servicios especiales, servicio en otras Administraciones, excedencia y suspensión de funciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la expectativa de destino?"
+    },
+    {
+     "p": "A",
+     "t": "Esa la crea la Ley de Castilla y León, no el TREBEP. Buena trampa. En servicios especiales, por ejemplo cuando un funcionario es nombrado alto cargo, cobra las retribuciones del cargo más los trienios."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las excedencias?"
+    },
+    {
+     "p": "A",
+     "t": "Por interés particular: hacen falta cinco años de servicios. Por agrupación familiar: sin mínimo. Por cuidado de hijo o familiar: hasta tres años, con reserva del puesto durante dos. Y por violencia de género: sin requisitos, con reserva del puesto seis meses, prorrogable hasta dieciocho, y dos meses de retribuciones íntegras."
+    },
+    {
+     "p": "B",
+     "t": "Seis meses cobrando."
+    },
+    {
+     "p": "A",
+     "t": "No: dos meses cobrando y seis de reserva. El tribunal cruza esas dos cifras. Y la suspensión firme por sanción no puede pasar de seis años."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué se negocia con los sindicatos y qué no?"
+    },
+    {
+     "p": "A",
+     "t": "Se negocia la aplicación de las subidas salariales, las complementarias, los criterios de carrera y provisión, la evaluación del desempeño, la formación, la acción social, la prevención, la jornada y los permisos. Lo que no es obligatorio negociar: las potestades de organización, los derechos de los ciudadanos, las condiciones de los directivos y la regulación concreta de los procedimientos de acceso."
+    },
+    {
+     "p": "B",
+     "t": "Así que las bases de una oposición no se negocian."
+    },
+    {
+     "p": "A",
+     "t": "La regulación concreta de los sistemas de acceso, no. Los criterios generales de la oferta sí. Otra cosa: la evaluación del desempeño mide la conducta profesional y el rendimiento, y afecta a la carrera horizontal, la formación, la provisión de puestos y las complementarias."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el permiso de lactancia?"
+    },
+    {
+     "p": "A",
+     "t": "Para un hijo menor de doce meses: una hora diaria, que se puede dividir en dos, o reducir la jornada, o acumularla en jornadas completas. Y el permiso parental, hasta ocho semanas no retribuidas, hasta que el menor cumpla ocho años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las relaciones de puestos de trabajo?"
+    },
+    {
+     "p": "A",
+     "t": "Indican como mínimo la denominación, el grupo, los cuerpos, el sistema de provisión y las retribuciones complementarias. Y son públicas."
+    },
+    {
+     "p": "B",
+     "t": "Una pregunta de examen, por favor."
+    },
+    {
+     "p": "A",
+     "t": "¿Cuál no es principio del artículo 52: ejemplaridad, austeridad, ajuste a las necesidades corporativas o accesibilidad?"
+    },
+    {
+     "p": "B",
+     "t": "Necesidades corporativas."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien."
+    },
+    {
+     "p": "B",
+     "t": "Las tres ideas."
+    },
+    {
+     "p": "A",
+     "t": "Primera: la huelga y la libertad sindical son derechos individuales ejercidos colectivamente; básicas, sueldo y trienios; vacaciones, veintidós días hábiles. Segunda: el Código de Conducta nunca incluye nada corporativo ni parcial, y se obedece salvo infracción manifiesta. Tercera: cinco situaciones en el TREBEP; excedencia por violencia de género, dos meses pagados y seis de reserva; por interés particular, cinco años de servicios previos."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "La Ley 7/2005 de la Función Pública de Castilla y León",
+   "temas": {
+    "jcyl-aux": [
+     16
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy, la Ley 7 de 2005, de 24 de mayo, de la Función Pública de Castilla y León. Es el tema 16 de la Junta."
+    },
+    {
+     "p": "B",
+     "t": "¿A quién se aplica?"
+    },
+    {
+     "p": "A",
+     "t": "Al personal de la Administración General de la Comunidad y de sus organismos autónomos. Al personal docente y al estatutario de Sacyl, solo en lo que digan sus normas o la propia ley."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuáles son los órganos superiores?"
+    },
+    {
+     "p": "A",
+     "t": "Cinco. La Junta. El Consejero competente en Función Pública. El Consejero competente en presupuestos y gasto. El Consejo de la Función Pública. Y la Comisión Regional de la Función Pública."
+    },
+    {
+     "p": "B",
+     "t": "Y el Director General de la Función Pública."
+    },
+    {
+     "p": "A",
+     "t": "No. Esa fue la trampa de la Junta en 2020: el Director General no es órgano superior."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué hace cada uno?"
+    },
+    {
+     "p": "A",
+     "t": "La Junta dirige la política de personal, aprueba los decretos y aprueba los servicios mínimos cuando la huelga afecta a toda la Administración autonómica. El Consejero de Función Pública elabora los proyectos de normas, coordina, inspecciona y fija los servicios mínimos en las demás huelgas. El Consejo de la Función Pública es de consulta y participación, con doce representantes sindicales. Y la Comisión Regional coordina con las entidades locales."
+    },
+    {
+     "p": "B",
+     "t": "¿Clases de personal?"
+    },
+    {
+     "p": "A",
+     "t": "Funcionario, interino, eventual y laboral. Dos detalles: el eventual lo nombran y cesan solo los miembros de la Junta. Y la ley dice que el interino es por plazo no superior a dos años, aunque el TREBEP básico permite tres en vacante."
+    },
+    {
+     "p": "B",
+     "t": "Ahora lo que dicen que sale tanto: la plantilla."
+    },
+    {
+     "p": "A",
+     "t": "Ha salido tres veces. Artículo 22: la plantilla es el instrumento de coordinación entre la estructura de la función pública y las decisiones presupuestarias. Contiene las plazas dotadas presupuestariamente."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la relación de puestos de trabajo?"
+    },
+    {
+     "p": "A",
+     "t": "Es el instrumento técnico que ordena los puestos. La elaboran las Consejerías y la aprueba la Junta. Y el Registro General de Personal: está en la Dirección General de la Función Pública, pero los datos los facilita y actualiza cada Consejería. Sin inscripción, no hay nómina."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuerpos?"
+    },
+    {
+     "p": "A",
+     "t": "Administración General: Superior, de Gestión, Administrativo y Auxiliar. Los cuerpos y escalas se crean por ley de las Cortes de Castilla y León; las especialidades, por decreto de la Junta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la selección?"
+    },
+    {
+     "p": "A",
+     "t": "Lo normal es la oposición. Concurso-oposición cuando hay que valorar méritos. El concurso, excepcional. Requisito de edad: dieciocho años en esta ley. Y las convocatorias, antes del uno de octubre del año de la oferta."
+    },
+    {
+     "p": "B",
+     "t": "¿Provisión de puestos?"
+    },
+    {
+     "p": "A",
+     "t": "Concurso, el normal, que valora siempre grado y antigüedad, y libre designación para Jefe de Servicio o superiores. En ambos, el plazo de solicitudes no es inferior a quince días hábiles. En libre designación hace falta informe del titular del órgano superior inmediato."
+    },
+    {
+     "p": "B",
+     "t": "Vacaciones y licencias."
+    },
+    {
+     "p": "A",
+     "t": "Veintidós días hábiles más un día por antigüedad a los quince años, y otro a los veinte, veinticinco y treinta. Asuntos particulares: seis días, más dos al cumplir el sexto trienio. Licencias: asuntos propios, tres meses cada dos años sin sueldo; estudios, hasta doce meses con básicas; cooperación humanitaria, hasta tres meses con retribuciones íntegras."
+    },
+    {
+     "p": "B",
+     "t": "¿Carrera?"
+    },
+    {
+     "p": "A",
+     "t": "Grado personal con treinta niveles. Y carrera horizontal con cuatro categorías y cinco años de permanencia en cada una. El interino no consolida grado."
+    },
+    {
+     "p": "B",
+     "t": "¿Régimen disciplinario propio?"
+    },
+    {
+     "p": "A",
+     "t": "Añade faltas muy graves, como incumplir las incompatibilidades o ser sancionado por tres faltas graves en un año. Una falta leve típica: no ir un día al trabajo sin justificarlo. Y la ley dice que las muy graves prescriben a los seis años, mientras que el TREBEP dice tres."
+    },
+    {
+     "p": "B",
+     "t": "¿Situaciones propias?"
+    },
+    {
+     "p": "A",
+     "t": "Además de las del TREBEP, la expectativa de destino, la excedencia voluntaria incentivada y la excedencia forzosa. En expectativa de destino se cobran las básicas, el complemento de destino del grado y el cincuenta por ciento del específico, como máximo un año."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la negociación?"
+    },
+    {
+     "p": "A",
+     "t": "En Mesas, con los sindicatos más representativos y los que tengan el diez por ciento de representantes. Cada parte, como máximo doce miembros."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el cese en libre designación?"
+    },
+    {
+     "p": "A",
+     "t": "El funcionario queda a disposición del Secretario General de la Consejería, que le asigna provisionalmente un puesto en el plazo de un mes. Y en la reasignación de efectivos hay dos fases: la primera, de seis meses como máximo, la hace el Secretario General; la segunda, de tres meses, el Consejero de Función Pública. Si no hay puesto, expectativa de destino."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la atribución temporal de funciones?"
+    },
+    {
+     "p": "A",
+     "t": "Un año prorrogable por otro, y decae a los dos años. Y la comisión de servicios, voluntaria, para casos de urgente necesidad."
+    },
+    {
+     "p": "B",
+     "t": "¿Retribuciones complementarias en la Junta?"
+    },
+    {
+     "p": "A",
+     "t": "Complemento de destino, por el nivel del puesto. Complemento específico, por dificultad, dedicación, responsabilidad, incompatibilidad, peligrosidad o penosidad; solo uno por puesto. Productividad, por especial rendimiento, que no da derecho a mantenerla y es pública entre compañeros. Gratificaciones por servicios extraordinarios, nunca fijas ni periódicas. Y el complemento de carrera horizontal."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la excedencia voluntaria incentivada?"
+    },
+    {
+     "p": "A",
+     "t": "Cinco años, con una mensualidad por año de servicio y un máximo de doce mensualidades."
+    },
+    {
+     "p": "B",
+     "t": "Una pregunta de examen."
+    },
+    {
+     "p": "A",
+     "t": "¿Quién facilita los datos iniciales al Registro General de Personal?"
+    },
+    {
+     "p": "B",
+     "t": "La Dirección General de la Función Pública."
+    },
+    {
+     "p": "A",
+     "t": "No: cada Consejería. El Registro está en la Dirección General, pero los datos los aportan las Consejerías."
+    },
+    {
+     "p": "B",
+     "t": "Muy bien. Las tres ideas."
+    },
+    {
+     "p": "A",
+     "t": "Primera: cinco órganos superiores, y el Director General no lo es. Segunda: la plantilla coordina función pública y presupuesto; la RPT es técnica; los datos del Registro los dan las Consejerías. Tercera: esta ley exige dieciocho años, tiene licencia de asuntos propios de tres meses cada dos años y crea la expectativa de destino."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "titulo": "Sindicación, huelga, incompatibilidades y régimen disciplinario",
+   "temas": {
+    "jcyl-aux": [
+     15,
+     17
+    ],
+    "ayto-aux": [
+     16
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy juntamos tres cosas: sindicación, huelga e incompatibilidades. Y repasamos el régimen disciplinario."
+    },
+    {
+     "p": "B",
+     "t": "Empecemos por los sindicatos."
+    },
+    {
+     "p": "A",
+     "t": "La Constitución, en el artículo 28, reconoce a todos el derecho a sindicarse libremente. La ley que lo desarrolla es la Ley Orgánica 11 de 1985, de Libertad Sindical."
+    },
+    {
+     "p": "B",
+     "t": "¿Pueden sindicarse todos los funcionarios?"
+    },
+    {
+     "p": "A",
+     "t": "Casi todos. Quedan excluidos los miembros de las Fuerzas Armadas y de los institutos armados de carácter militar, como la Guardia Civil. Y los jueces, magistrados y fiscales en activo no pueden pertenecer a sindicatos."
+    },
+    {
+     "p": "B",
+     "t": "¿Hace falta permiso para crear un sindicato?"
+    },
+    {
+     "p": "A",
+     "t": "No, se funda sin autorización previa. Adquiere personalidad jurídica al depositar los estatutos en la oficina pública. Y nadie puede ser obligado a afiliarse."
+    },
+    {
+     "p": "B",
+     "t": "¿Y un sindicato puede ser obligatorio?"
+    },
+    {
+     "p": "A",
+     "t": "Nunca. La libertad sindical incluye fundar sindicatos, afiliarse o no afiliarse, elegir representantes y hacer actividad sindical. Nadie puede ser obligado a afiliarse. En el TREBEP, la libertad sindical está entre los derechos individuales ejercidos colectivamente, artículo 15."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es un sindicato más representativo?"
+    },
+    {
+     "p": "A",
+     "t": "A nivel estatal, el que tiene el diez por ciento o más de delegados. A nivel autonómico, el quince por ciento, con al menos mil quinientos representantes y sin estar federado con uno estatal."
+    },
+    {
+     "p": "B",
+     "t": "Ahora la huelga."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 28.2 de la Constitución, y la norma sigue siendo el Real Decreto-ley 17 de 1977, interpretado por el Tribunal Constitucional en 1981. El preaviso general es de cinco días naturales. En servicios públicos, diez días naturales."
+    },
+    {
+     "p": "B",
+     "t": "Hábiles."
+    },
+    {
+     "p": "A",
+     "t": "Naturales. Esa es la trampa. Y el comité de huelga, como máximo doce personas."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué pasa con el sueldo?"
+    },
+    {
+     "p": "A",
+     "t": "El contrato se suspende, no se cobra salario y el trabajador queda en alta especial en la Seguridad Social sin cotización. No cobra desempleo ni incapacidad temporal."
+    },
+    {
+     "p": "B",
+     "t": "¿Hay huelgas ilegales?"
+    },
+    {
+     "p": "A",
+     "t": "Las que tienen motivos políticos o ajenos al interés profesional, y las que buscan alterar un convenio vigente. Son abusivas las rotatorias, las de celo y las que ocupan el centro."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién fija los servicios mínimos en la Junta?"
+    },
+    {
+     "p": "A",
+     "t": "La Junta, si la huelga afecta a toda la Administración autonómica; el Consejero de Función Pública, en las demás. Y no atender los servicios esenciales es falta muy grave."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con las incompatibilidades."
+    },
+    {
+     "p": "A",
+     "t": "Ley 53 de 1984. La idea central: quien trabaja en el sector público no puede tener un segundo puesto público ni cobrar dos sueldos públicos, salvo excepciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué excepciones?"
+    },
+    {
+     "p": "A",
+     "t": "Sobre todo, funciones docentes y sanitarias, siempre con autorización previa. Y con un límite: la suma no puede superar la retribución principal más un porcentaje. Treinta por ciento para el grupo A, treinta y cinco el B, cuarenta el C, cuarenta y cinco el D y cincuenta el E."
+    },
+    {
+     "p": "B",
+     "t": "Un administrativo, que es C, cuarenta."
+    },
+    {
+     "p": "A",
+     "t": "Exacto, eso preguntó la Junta. Y si tomas posesión de un puesto incompatible y no eliges, se entiende que eliges el nuevo y pasas a excedencia voluntaria en el anterior."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las actividades privadas?"
+    },
+    {
+     "p": "A",
+     "t": "Necesitan reconocimiento previo de compatibilidad, que se resuelve en dos meses. Y no se reconoce a quien tenga un complemento específico que supere el treinta por ciento de su retribución básica, sin contar la antigüedad."
+    },
+    {
+     "p": "B",
+     "t": "¿Hay cosas que se pueden hacer sin pedir nada?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, las exceptuadas: administrar tu patrimonio, dar cursos no habituales de hasta setenta y cinco horas al año, formar parte de tribunales de oposiciones, escribir libros, colaborar de vez en cuando en medios."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si no pido la compatibilidad?"
+    },
+    {
+     "p": "A",
+     "t": "Si llegas a estar en situación de incompatibilidad, falta muy grave. Si solo incumples los trámites sin llegar a eso, falta grave."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuántos consejos de administración puede tener un funcionario?"
+    },
+    {
+     "p": "A",
+     "t": "No más de dos en representación del sector público. Y el segundo puesto compatible no cuenta para trienios ni para derechos pasivos; las pagas extras y las prestaciones familiares, solo por uno."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la pensión de jubilación es compatible con un puesto público?"
+    },
+    {
+     "p": "A",
+     "t": "No. Mientras se ocupa el puesto, la pensión se suspende."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué actividades privadas están prohibidas siempre?"
+    },
+    {
+     "p": "A",
+     "t": "Las relacionadas directamente con los asuntos del propio departamento; actuar en asuntos en los que se haya intervenido en los dos últimos años; los cargos en empresas contratistas o concesionarias; y tener más del diez por ciento del capital de esas empresas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en Castilla y León hay normas propias?"
+    },
+    {
+     "p": "A",
+     "t": "El personal de la Junta se somete a la ley estatal y al Reglamento de incompatibilidades autonómico, el Decreto 227 de 1997. Las solicitudes de compatibilidad se resuelven en dos meses."
+    },
+    {
+     "p": "B",
+     "t": "Repasemos el régimen disciplinario."
+    },
+    {
+     "p": "A",
+     "t": "Faltas muy graves, graves y leves. Prescripción en el TREBEP: faltas, tres años, dos años y seis meses; sanciones, tres, dos y un año. Sanciones posibles: separación, despido del laboral, suspensión firme hasta seis años, traslado forzoso, demérito y apercibimiento. La suspensión provisional, máximo seis meses."
+    },
+    {
+     "p": "A",
+     "t": "Y el procedimiento: en faltas graves y muy graves, siempre con expediente y con separación entre quien instruye y quien resuelve. Los principios: legalidad, irretroactividad de lo desfavorable, proporcionalidad, culpabilidad y presunción de inocencia. Si aparecen indicios de delito, se suspende el expediente y se avisa al fiscal."
+    },
+    {
+     "p": "B",
+     "t": "Una pregunta de examen."
+    },
+    {
+     "p": "A",
+     "t": "Un funcionario del Cuerpo Administrativo, grupo C, compatibiliza un segundo puesto sanitario. ¿Cuánto puede superar como máximo su retribución principal?"
+    },
+    {
+     "p": "B",
+     "t": "Un cuarenta por ciento."
+    },
+    {
+     "p": "A",
+     "t": "Correcto."
+    },
+    {
+     "p": "B",
+     "t": "Las tres ideas."
+    },
+    {
+     "p": "A",
+     "t": "Primera: no se sindican militares ni Guardia Civil, ni jueces y fiscales en activo; más representativo, diez por ciento estatal y quince autonómico. Segunda: preaviso de huelga cinco días naturales, diez en servicios públicos, sin salario ni cotización. Tercera: segundo puesto solo docente o sanitario y con autorización; grupo C, cuarenta por ciento; compatibilidad privada en dos meses y con específico hasta el treinta por ciento."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía."
+    }
+   ]
+  },
+  {
+   "id": "ep5",
+   "titulo": "La función pública local",
+   "temas": {
+    "ayto-aux": [
+     15,
+     16
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy, un episodio especial para el Ayuntamiento de Salamanca: la función pública local."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué normas se aplican a un funcionario de ayuntamiento?"
+    },
+    {
+     "p": "A",
+     "t": "La Ley 7 de 1985, de Bases del Régimen Local, el texto refundido de régimen local de 1986, el TREBEP y la legislación autonómica. Y supletoriamente, las normas del Estado."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué clases de personal hay?"
+    },
+    {
+     "p": "A",
+     "t": "Funcionarios de carrera, personal laboral y personal eventual, según el artículo 89 de la Ley de Bases. Con carácter general, los puestos son de funcionarios, y las funciones con autoridad o potestades públicas están reservadas a funcionarios de carrera."
+    },
+    {
+     "p": "B",
+     "t": "He oído hablar de habilitados nacionales."
+    },
+    {
+     "p": "A",
+     "t": "Son funcionarios con habilitación de carácter nacional que tienen reservadas las funciones de Secretaría, es decir, fe pública y asesoramiento legal, y de Intervención-Tesorería: control interno, contabilidad, tesorería y recaudación."
+    },
+    {
+     "p": "B",
+     "t": "O sea, el Secretario y el Interventor del Ayuntamiento."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Y el resto del personal se organiza en escalas propias de cada corporación. La Escala de Administración General tiene cinco subescalas: Técnica, de Gestión, Administrativa, Auxiliar y Subalterna. La de Administración Especial, dos: Técnica y de Servicios Especiales."
+    },
+    {
+     "p": "B",
+     "t": "Los auxiliares del Ayuntamiento de Salamanca estarán en Administración General."
+    },
+    {
+     "p": "A",
+     "t": "Sí: Escala de Administración General, Subescala Auxiliar. Y sus tareas son mecanografía, despacho de correspondencia, cálculo sencillo, manejo de máquinas, archivo y similares."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién aprueba la plantilla?"
+    },
+    {
+     "p": "A",
+     "t": "Se aprueba cada año con el Presupuesto, e incluye todos los puestos de funcionarios, laborales y eventuales. Además hay relación de puestos de trabajo y registro de personal."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién convoca y nombra?"
+    },
+    {
+     "p": "A",
+     "t": "El Alcalde, como Presidente de la Corporación: aprueba las bases, convoca, nombra a los aprobados y resuelve los concursos. Las bases se publican en el Boletín Oficial de la Provincia y los anuncios de convocatoria en el BOE."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el personal eventual del Ayuntamiento?"
+    },
+    {
+     "p": "A",
+     "t": "Número, características y retribuciones los fija el Pleno al comienzo del mandato. Los nombra y cesa libremente el Alcalde, y cesan cuando cesa la autoridad a la que asesoran. Hay límites por población."
+    },
+    {
+     "p": "B",
+     "t": "¿Las retribuciones son distintas que en la Junta?"
+    },
+    {
+     "p": "A",
+     "t": "Las básicas tienen la misma estructura y cuantía en toda la función pública. La cuantía global de las complementarias la fija el Pleno. Y la jornada, en cómputo anual, es la de los funcionarios del Estado."
+    },
+    {
+     "p": "B",
+     "t": "El tema 16 del Ayuntamiento habla de derechos, situaciones, incompatibilidades y disciplina."
+    },
+    {
+     "p": "A",
+     "t": "Ahí se aplica todo lo que hemos visto del TREBEP: vacaciones de veintidós días hábiles, seis días de asuntos particulares, las cinco situaciones administrativas, las excedencias, y la Ley 53 de 1984 de incompatibilidades. Y en disciplina, faltas que prescriben a los tres años, dos años y seis meses."
+    },
+    {
+     "p": "B",
+     "t": "Una pregunta que salió en el Ayuntamiento, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. Ejercer una actividad privada sin pedir la compatibilidad, cuando el puesto no está declarado incompatible. Se calificó como falta grave, porque se incumplen los trámites pero no se llega a una situación de incompatibilidad. Si se llega a ella, es muy grave."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es la Comisión Regional de la Función Pública de Castilla y León?"
+    },
+    {
+     "p": "A",
+     "t": "Es el órgano de la Ley 7 de 2005 que coordina la función pública autonómica con la de las entidades locales. Además, esa ley dedica un título a los funcionarios de la Administración Local, los artículos 109 a 113."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se seleccionan los funcionarios locales?"
+    },
+    {
+     "p": "A",
+     "t": "La oferta de empleo es pública y la selección se hace por concurso, oposición o concurso-oposición libre, siempre con igualdad, mérito, capacidad y publicidad. Para el Auxiliar del Ayuntamiento lo habitual es la oposición o el concurso-oposición."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la relación de puestos de trabajo existe también en el Ayuntamiento?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. La Ley de Bases obliga a tener plantilla, relación de puestos de trabajo y registro de personal. La plantilla dice cuántas plazas hay y su dotación; la relación de puestos describe cada puesto con sus requisitos y retribuciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuántos eventuales puede tener un ayuntamiento?"
+    },
+    {
+     "p": "A",
+     "t": "Depende de la población. Por ejemplo, entre veinte mil y cincuenta mil habitantes, como máximo siete. Para ciudades mayores, como Salamanca, la ley fija otros límites."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los funcionarios locales tienen los mismos permisos que los de la Junta?"
+    },
+    {
+     "p": "A",
+     "t": "Los del TREBEP, que es básico, los tienen todos. Lo que varía son los acuerdos propios de cada ayuntamiento, siempre dentro de la ley. Y en materia de jornada, la de los funcionarios del Estado en cómputo anual."
+    },
+    {
+     "p": "B",
+     "t": "Entendido. ¿Alguna trampa más del tema local?"
+    },
+    {
+     "p": "A",
+     "t": "Que confundas las subescalas de la Junta con las del Ayuntamiento. En la Junta hay cuerpos: Superior, de Gestión, Administrativo y Auxiliar. En el Ayuntamiento hay subescalas: Técnica, de Gestión, Administrativa, Auxiliar y Subalterna."
+    },
+    {
+     "p": "B",
+     "t": "Y en el Ayuntamiento existe la Subalterna, que en la Junta no."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien visto. Otra trampa: pensar que la plantilla municipal se aprueba cada cuatro años, con el mandato. No: es anual, con el Presupuesto. Lo que se fija al comienzo del mandato es el personal eventual."
+    },
+    {
+     "p": "B",
+     "t": "Una pregunta de examen."
+    },
+    {
+     "p": "A",
+     "t": "Las funciones de control interno, contabilidad y tesorería en un ayuntamiento están reservadas a: funcionarios de la Subescala Técnica, habilitados nacionales, personal eventual o funcionarios autonómicos."
+    },
+    {
+     "p": "B",
+     "t": "Habilitados nacionales, subescala de Intervención-Tesorería."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Las tres ideas."
+    },
+    {
+     "p": "A",
+     "t": "Primera: Secretaría e Intervención-Tesorería están reservadas a habilitados nacionales. Segunda: la Escala de Administración General tiene cinco subescalas, y los auxiliares están en la Subescala Auxiliar. Tercera: la plantilla se aprueba cada año con el Presupuesto, el Alcalde convoca y nombra, y el Pleno fija los eventuales al comienzo del mandato."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Nos vemos en el próximo bloque."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,721 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Calidad, modelos y misión, visión y valores",
+   "temas": {
+    "ayto-aux": [
+     30
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy empezamos un bloque distinto: calidad. Es el tema 30 del Ayuntamiento de Salamanca."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Te confieso que este tema me da pereza. Parece todo de empresa privada."
+    },
+    {
+     "p": "A",
+     "t": "Lo parece, pero no lo es. Te doy un dato que sí está en el BOE. La Ley 40/2015, en su artículo 3.1, obliga a todas las Administraciones a actuar con planificación y dirección por objetivos, con eficacia y con eficiencia."
+    },
+    {
+     "p": "B",
+     "t": "¿También al Ayuntamiento?"
+    },
+    {
+     "p": "A",
+     "t": "También. La ley vale para todas. Así que la calidad no es una moda: es un principio legal."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Pero, ¿qué es exactamente la calidad?"
+    },
+    {
+     "p": "A",
+     "t": "Dicho fácil: el grado en que un servicio satisface las necesidades y las expectativas de quien lo recibe. No basta con cumplir la norma. Hay que cumplir lo que el vecino espera."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que si tardo una semana en dar un certificado, pero lo doy bien, ¿no hay calidad?"
+    },
+    {
+     "p": "A",
+     "t": "Hay una parte. El certificado está bien. Pero el vecino esperaba recibirlo en el acto. Ahí entran varias calidades: la esperada, la que prometemos, la que damos de verdad y la que percibe el ciudadano."
+    },
+    {
+     "p": "B",
+     "t": "Y eficacia y eficiencia, ¿no son lo mismo?"
+    },
+    {
+     "p": "A",
+     "t": "Esa es una trampa clásica. Eficacia es conseguir el objetivo. Eficiencia es conseguirlo gastando lo menos posible. Puedes ser eficaz y muy poco eficiente."
+    },
+    {
+     "p": "B",
+     "t": "Entendido. ¿Y los modelos? El epígrafe dice modelos."
+    },
+    {
+     "p": "A",
+     "t": "Vamos con ellos. Hay dos familias. Por un lado, las normas que se certifican, como la ISO 9001. Por otro, los modelos de excelencia que sirven para autoevaluarse, como el EFQM o el CAF."
+    },
+    {
+     "p": "B",
+     "t": "El EFQM salió en el examen, ¿verdad?"
+    },
+    {
+     "p": "A",
+     "t": "Salió en 2021. Preguntaban los criterios agentes. ¿Te los sabes?"
+    },
+    {
+     "p": "B",
+     "t": "Creo que sí. Liderazgo, política y estrategia, alianzas y recursos, personas y sistemas."
+    },
+    {
+     "p": "A",
+     "t": "Casi. Ese es justo el error que buscaba el tribunal. No es sistemas. Es procesos. Liderazgo, política y estrategia, personas, alianzas y recursos, y procesos."
+    },
+    {
+     "p": "B",
+     "t": "Vaya. Me la habrían colado."
+    },
+    {
+     "p": "A",
+     "t": "Por eso lo repasamos. El modelo clásico tiene nueve criterios. Cinco agentes, que son los medios. Y cuatro de resultados: en los clientes, en las personas, en la sociedad y resultados clave."
+    },
+    {
+     "p": "B",
+     "t": "Agentes son lo que hago y resultados lo que consigo."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Una advertencia. Todo esto del EFQM no está en el BOE. Es un modelo privado. En el material lo marcamos como no verificado. Además, desde 2020 hay un modelo nuevo, revisado en 2025, con siete criterios en tres bloques: dirección, ejecución y resultados."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuál estudio?"
+    },
+    {
+     "p": "A",
+     "t": "Los dos. Si el enunciado habla de criterios agentes, es el modelo clásico."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el CAF?"
+    },
+    {
+     "p": "A",
+     "t": "El Marco Común de Evaluación. Es un modelo europeo pensado para el sector público. Está inspirado en el EFQM y también tiene nueve criterios. Lo usan muchos ayuntamientos para empezar porque es sencillo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y de la Administración hay alguna norma?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. El Real Decreto 951/2005 fija el marco de calidad de la Administración General del Estado. Ojo: no se aplica directamente al Ayuntamiento, pero es el modelo que copian todos. Tiene seis programas."
+    },
+    {
+     "p": "B",
+     "t": "Seis. ¿Cuáles?"
+    },
+    {
+     "p": "A",
+     "t": "Análisis de la demanda y satisfacción de usuarios. Cartas de servicios. Quejas y sugerencias. Evaluación de las organizaciones. Reconocimiento. Y el Observatorio de la Calidad."
+    },
+    {
+     "p": "B",
+     "t": "Las cartas de servicios me suenan."
+    },
+    {
+     "p": "A",
+     "t": "Son documentos que informan de los servicios, de los derechos de los ciudadanos y de los compromisos de calidad. Se actualizan al menos cada tres años. Y si no se cumplen, no hay responsabilidad patrimonial."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las quejas? Supongo que contra la respuesta a una queja cabe recurso de alzada."
+    },
+    {
+     "p": "A",
+     "t": "No. La queja no es un recurso administrativo. Lo dice el artículo 19. Y la unidad debe informar al interesado en veinte días hábiles."
+    },
+    {
+     "p": "B",
+     "t": "Apuntado. Veinte días hábiles y no es recurso."
+    },
+    {
+     "p": "B",
+     "t": "Una duda. ¿Y la evolución de la calidad? En algún manual vi etapas."
+    },
+    {
+     "p": "A",
+     "t": "Sí, cuatro etapas. Primero la inspección: se revisa al final y se aparta lo defectuoso. Luego el control de calidad con estadística. Después el aseguramiento, con procedimientos escritos, que es donde nacen las normas ISO. Y por último la calidad total o excelencia, que implica a toda la organización."
+    },
+    {
+     "p": "B",
+     "t": "Y el EFQM estaría en la última."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. El EFQM y el CAF son modelos de calidad total. La ISO 9001 viene del aseguramiento."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la autoevaluación que mencionaba el Real Decreto?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 20 del Real Decreto 951/2005 dice que la evaluación tiene dos niveles: autoevaluación y evaluación externa. En la autoevaluación, la propia organización analiza sus procesos y resultados para encontrar puntos fuertes y áreas de mejora, y luego hace un plan de mejora."
+    },
+    {
+     "p": "B",
+     "t": "Puntos fuertes y áreas de mejora. Como un DAFO interno."
+    },
+    {
+     "p": "A",
+     "t": "Algo parecido, sí. Por eso todo encaja."
+    },
+    {
+     "p": "A",
+     "t": "Última parte: planificación estratégica. Misión, visión y valores."
+    },
+    {
+     "p": "B",
+     "t": "Esto siempre lo mezclo."
+    },
+    {
+     "p": "A",
+     "t": "Un truco. Misión empieza por eme, de motivo: por qué existimos hoy. Visión empieza por uve, de ver el futuro: qué queremos llegar a ser. Y los valores son cómo nos comportamos."
+    },
+    {
+     "p": "B",
+     "t": "Pon un ejemplo."
+    },
+    {
+     "p": "A",
+     "t": "Misión de un servicio de atención ciudadana: atender, registrar e informar a los vecinos de forma ágil y cercana. Visión: ser en 2030 un servicio sin esperas y totalmente digital. Valores: transparencia, igualdad de trato, compromiso."
+    },
+    {
+     "p": "B",
+     "t": "Muy claro. ¿Y el DAFO?"
+    },
+    {
+     "p": "A",
+     "t": "Fortalezas y debilidades son internas, dependen de nosotros. Oportunidades y amenazas son externas, vienen del entorno."
+    },
+    {
+     "p": "B",
+     "t": "Entonces una subvención europea para digitalizar es una fortaleza."
+    },
+    {
+     "p": "A",
+     "t": "No. Es una oportunidad, porque viene de fuera. Fortaleza sería tener un equipo experto."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Externa, oportunidad."
+    },
+    {
+     "p": "A",
+     "t": "Pues cerramos. Tres ideas para llevarse."
+    },
+    {
+     "p": "A",
+     "t": "Primera: la planificación y dirección por objetivos es un principio legal, artículo 3.1 de la Ley 40/2015."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: criterios agentes del EFQM clásico: liderazgo, política y estrategia, personas, alianzas y recursos, y procesos. No sistemas."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: misión es por qué existimos, visión es qué queremos ser y valores es cómo actuamos."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Ya no me da tanta pereza."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Procesos, mapa de procesos e ISO 9001:2015",
+   "temas": {
+    "ayto-aux": [
+     31
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Tema 31: procesos y la norma ISO 9001 de 2015."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Procesos ya sé lo que es. Es el procedimiento administrativo, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Ahí está el primer error. En gestión de calidad no son lo mismo. Un proceso es un conjunto de actividades relacionadas que transforman unas entradas en unas salidas que aportan valor a alguien."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el procedimiento?"
+    },
+    {
+     "p": "A",
+     "t": "El procedimiento es la forma concreta de hacer una actividad, el cómo, a menudo por escrito. Y en Derecho administrativo, procedimiento es la secuencia formal de la Ley 39. El proceso es más amplio y se mira desde el ciudadano."
+    },
+    {
+     "p": "B",
+     "t": "Pon un ejemplo."
+    },
+    {
+     "p": "A",
+     "t": "La licencia de obra menor. Entrada: la solicitud del vecino. Actividades: registro, revisión técnica, informe, resolución y notificación. Salida: la licencia notificada. Cliente: el vecino."
+    },
+    {
+     "p": "B",
+     "t": "Y eso cruza varias unidades."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Por eso cada proceso tiene un propietario: la persona responsable de que funcione y mejore, aunque pase por varios departamentos."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué más elementos tiene?"
+    },
+    {
+     "p": "A",
+     "t": "Proveedores, entradas, actividades, recursos, salidas, clientes, propietario, indicadores y límites, es decir, dónde empieza y dónde acaba."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y cómo se clasifican?"
+    },
+    {
+     "p": "A",
+     "t": "En tres grupos. Estratégicos, que marcan el rumbo: planificación, presupuesto, gestión de la calidad. Operativos o clave, que prestan el servicio al ciudadano: padrón, licencias, servicios sociales. Y de soporte, que dan recursos a los demás: personal, informática, contratación."
+    },
+    {
+     "p": "B",
+     "t": "Entonces las nóminas son un proceso clave, porque sin nóminas no funciona nada."
+    },
+    {
+     "p": "A",
+     "t": "Buen intento, pero no. Las nóminas son de soporte. Son imprescindibles, pero el ciudadano no las recibe. Clave es lo que recibe directamente el vecino."
+    },
+    {
+     "p": "B",
+     "t": "Ya. Lo importante no es lo imprescindible, es lo que va al ciudadano."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. Ahora, la gestión por procesos. Es organizar el trabajo mirando las cadenas de actividades que crean valor, no solo los departamentos. Pasamos de una visión vertical a una horizontal."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué gana el Ayuntamiento?"
+    },
+    {
+     "p": "A",
+     "t": "Menos plazos, menos tareas inútiles, menos tierra de nadie entre unidades y más facilidad para medir y mejorar."
+    },
+    {
+     "p": "B",
+     "t": "El epígrafe habla de mapa de procesos y fichas."
+    },
+    {
+     "p": "A",
+     "t": "El mapa de procesos es la representación gráfica de todos los procesos y sus relaciones. Arriba, los estratégicos. En el centro, los operativos. Abajo, los de soporte. A la izquierda, las necesidades del ciudadano. A la derecha, su satisfacción."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la ficha?"
+    },
+    {
+     "p": "A",
+     "t": "La ficha describe un proceso concreto. Nombre, tipo, misión del proceso, propietario, alcance, proveedores y entradas, clientes y salidas, recursos, indicadores y registros."
+    },
+    {
+     "p": "B",
+     "t": "Indicadores, ¿como el plazo medio?"
+    },
+    {
+     "p": "A",
+     "t": "Por ejemplo. Plazo medio de resolución, porcentaje resuelto en plazo, quejas por cada mil trámites. Sin indicadores no se puede mejorar."
+    },
+    {
+     "p": "B",
+     "t": "Y para mejorar está el ciclo ese de Deming."
+    },
+    {
+     "p": "A",
+     "t": "El PDCA. En español, PHVA: Planificar, Hacer, Verificar y Actuar. Y se vuelve a empezar. Es la mejora continua."
+    },
+    {
+     "p": "B",
+     "t": "Planificar, hacer, verificar, actuar. Me lo aprendo."
+    },
+    {
+     "p": "B",
+     "t": "Una cosa más. ¿Cómo se dibuja un proceso por dentro?"
+    },
+    {
+     "p": "A",
+     "t": "Con un diagrama de flujo. El óvalo marca el inicio y el fin. El rectángulo, cada actividad. El rombo, una decisión, por ejemplo si la documentación está completa o no. Y las flechas indican el sentido."
+    },
+    {
+     "p": "B",
+     "t": "El rombo es la decisión. Lo tengo."
+    },
+    {
+     "p": "A",
+     "t": "Y antes de dibujar, hay que seguir unos pasos: compromiso de la dirección, inventario de procesos, clasificación, mapa, fichas, nombrar propietarios, medir con indicadores y mejorar."
+    },
+    {
+     "p": "B",
+     "t": "¿Hace falta certificarse en ISO para trabajar por procesos?"
+    },
+    {
+     "p": "A",
+     "t": "No. Se puede gestionar por procesos sin certificado. La ISO es una forma de demostrar a terceros que tu sistema cumple unos requisitos."
+    },
+    {
+     "p": "B",
+     "t": "Entendido: primero se ordena la casa por procesos y, si se quiere, luego se certifica."
+    },
+    {
+     "p": "A",
+     "t": "Vamos con la ISO 9001 de 2015. Aviso: es una norma técnica de pago, no está en el BOE. Lo que te cuento lo marcamos como no verificado."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué regula?"
+    },
+    {
+     "p": "A",
+     "t": "Los requisitos de un sistema de gestión de la calidad. Y se certifica: una entidad externa audita y, si cumples, te da el certificado."
+    },
+    {
+     "p": "B",
+     "t": "Como el EFQM."
+    },
+    {
+     "p": "A",
+     "t": "No. Esa es otra trampa. El EFQM sirve para autoevaluarse y obtener un reconocimiento. La ISO se certifica: cumples o no cumples."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y cómo está organizada?"
+    },
+    {
+     "p": "A",
+     "t": "En diez cláusulas. Las tres primeras son de introducción: objeto, referencias y términos. Los requisitos están de la cuatro a la diez. Cuatro, contexto de la organización. Cinco, liderazgo. Seis, planificación. Siete, apoyo. Ocho, operación. Nueve, evaluación del desempeño. Diez, mejora."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo de los procesos dónde está?"
+    },
+    {
+     "p": "A",
+     "t": "En la cláusula 4.4. Pide determinar los procesos, sus entradas y salidas, su secuencia, sus indicadores, recursos, responsables, riesgos y su mejora. Fíjate: es casi la ficha de proceso."
+    },
+    {
+     "p": "B",
+     "t": "Por eso el tema junta procesos e ISO."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Tres novedades de 2015: enfoque a procesos, pensamiento basado en riesgos, que sustituye a las acciones preventivas, y la información documentada."
+    },
+    {
+     "p": "B",
+     "t": "Y exige un manual de calidad, claro."
+    },
+    {
+     "p": "A",
+     "t": "No. La versión 2015 ya no exige un manual. Habla de información documentada que mantener o conservar."
+    },
+    {
+     "p": "B",
+     "t": "Otra que me habría tragado."
+    },
+    {
+     "p": "A",
+     "t": "Una última distinción. La corrección arregla el efecto. La acción correctiva elimina la causa para que no se repita."
+    },
+    {
+     "p": "B",
+     "t": "Corrección, efecto. Acción correctiva, causa."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Tres ideas para llevarse."
+    },
+    {
+     "p": "A",
+     "t": "Primera: proceso es un conjunto de actividades que transforman entradas en salidas con valor. Se clasifican en estratégicos, operativos o clave, y de soporte."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: el mapa de procesos es la foto de todos los procesos; la ficha describe uno, con su propietario, entradas, salidas e indicadores."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: la ISO 9001:2015 se certifica, tiene diez cláusulas, los procesos están en la 4.4 y se apoya en el ciclo PHVA."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Ahora sí sé que proceso no es procedimiento."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "Dirección por objetivos y evaluación del desempeño",
+   "temas": {
+    "ayto-aux": [
+     32
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Último tema del bloque: el 32. Dirección por objetivos y evaluación del desempeño."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Esto me interesa, porque nos van a evaluar a nosotros."
+    },
+    {
+     "p": "A",
+     "t": "Así es. Empecemos por la dirección por objetivos. Es un sistema en el que el jefe y el colaborador acuerdan juntos unos objetivos, y luego se usan para orientar el trabajo y para evaluarlo."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién la inventó?"
+    },
+    {
+     "p": "A",
+     "t": "Se atribuye a Peter Drucker, en 1954. Pero lo importante para el examen: en España es un principio legal. Artículo 3.1, letra g, de la Ley 40/2015: planificación y dirección por objetivos y control de la gestión."
+    },
+    {
+     "p": "B",
+     "t": "Entonces el jefe me pone los objetivos y yo los cumplo."
+    },
+    {
+     "p": "A",
+     "t": "No exactamente. La clave de la dirección por objetivos es la participación. Los objetivos se acuerdan, no se imponen. Si se imponen, pierde su sentido."
+    },
+    {
+     "p": "B",
+     "t": "Vale, se negocian. ¿Qué más características tiene?"
+    },
+    {
+     "p": "A",
+     "t": "Se orienta a resultados, no a tareas. Los objetivos van en cascada, de la organización a las unidades y de las unidades a las personas. Hay autonomía para decidir cómo lograrlos. Hay seguimiento periódico y evaluación al final."
+    },
+    {
+     "p": "B",
+     "t": "En el examen preguntaron por objetivos clave y específicos, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "En 2021. ¿Cuál crees que es la relación?"
+    },
+    {
+     "p": "B",
+     "t": "Que los específicos se fijan primero y luego se suman para hacer los clave."
+    },
+    {
+     "p": "A",
+     "t": "No. Es al revés. Primero se fijan los clave o estratégicos, que son los grandes resultados. Y los específicos ayudan a concretarlos. Esa era la respuesta correcta."
+    },
+    {
+     "p": "B",
+     "t": "Primero lo grande, luego lo concreto."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. ¿Y cómo debe ser un buen objetivo? Recuerda la palabra SMART."
+    },
+    {
+     "p": "B",
+     "t": "Inteligente en inglés."
+    },
+    {
+     "p": "A",
+     "t": "Y además un acrónimo. Específico, medible, alcanzable, relevante y con plazo. Por ejemplo: reducir a un día el plazo medio de los certificados de padrón antes del 31 de diciembre."
+    },
+    {
+     "p": "B",
+     "t": "Ese tiene todo: qué, cuánto y cuándo."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. El proceso tiene estos pasos: fijar los objetivos generales, desplegarlos por unidades, acordar los individuales, hacer planes de acción, seguir, evaluar y dar retroalimentación."
+    },
+    {
+     "p": "B",
+     "t": "¿Y tiene pegas?"
+    },
+    {
+     "p": "A",
+     "t": "Exige tiempo y formación. Hay riesgo de pactar objetivos demasiado fáciles. Y lo que no se mide se puede descuidar."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con la evaluación del desempeño."
+    },
+    {
+     "p": "A",
+     "t": "Aquí sí tenemos norma: el artículo 20 del Estatuto Básico del Empleado Público. Obliga a todas las Administraciones a tener sistemas de evaluación. Y da la definición."
+    },
+    {
+     "p": "B",
+     "t": "Dímela."
+    },
+    {
+     "p": "A",
+     "t": "La evaluación del desempeño es el procedimiento mediante el cual se mide y valora la conducta profesional y el rendimiento o el logro de resultados."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que evalúan la conducta o los resultados."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado, esa es la trampa del examen de 2021. No es o. Es conducta y resultados. Las dos cosas. Las opciones decían únicamente resultados, únicamente conducta, conducta o resultados, y conducta y resultados. La buena era la última."
+    },
+    {
+     "p": "B",
+     "t": "Conducta y resultados. Apuntado."
+    },
+    {
+     "p": "A",
+     "t": "Ahora la diferencia con el rendimiento. El rendimiento es solo qué resultados obtengo: cantidad, calidad, objetivos cumplidos. El desempeño es más amplio: cómo trabajo y qué consigo. El rendimiento es una parte del desempeño."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué criterios deben cumplir esos sistemas?"
+    },
+    {
+     "p": "A",
+     "t": "Cuatro, del artículo 20.2: transparencia, objetividad, imparcialidad y no discriminación. Y sin menoscabo de los derechos del empleado."
+    },
+    {
+     "p": "B",
+     "t": "Transparencia, objetividad, imparcialidad, no discriminación. Suena a mérito y capacidad."
+    },
+    {
+     "p": "A",
+     "t": "Pero no lo confundas. Mérito y capacidad son principios de acceso. Aquí son esos cuatro."
+    },
+    {
+     "p": "B",
+     "t": "¿Y para qué sirve la evaluación?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 20.3 dice que cada Administración fija sus efectos en cuatro cosas: la carrera horizontal, la formación, la provisión de puestos y las retribuciones complementarias. Y el 20.4 añade que la continuidad en un puesto obtenido por concurso queda vinculada a la evaluación, con audiencia y resolución motivada."
+    },
+    {
+     "p": "B",
+     "t": "Eso impresiona. Te pueden quitar el puesto."
+    },
+    {
+     "p": "A",
+     "t": "Con garantías, sí. Y para aplicar todo esto hace falta aprobar antes sistemas objetivos de evaluación."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en el Ayuntamiento de Salamanca ya se evalúa así?"
+    },
+    {
+     "p": "A",
+     "t": "No hemos podido comprobar en ningún boletín oficial que el Ayuntamiento tenga aprobado un sistema propio de evaluación del desempeño. Lo marcamos como no verificado. Pero la obligación del artículo 20 vale para todas las Administraciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo del complemento de productividad tiene que ver?"
+    },
+    {
+     "p": "A",
+     "t": "Mucho. El artículo 24, letra c, del Estatuto dice que las retribuciones complementarias pueden atender al grado de interés, iniciativa o esfuerzo y al rendimiento o resultados obtenidos. Ahí se mide el rendimiento."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que la evaluación puede tocar el bolsillo."
+    },
+    {
+     "p": "A",
+     "t": "Puede, siempre con sistemas objetivos aprobados antes."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se evalúa en la práctica?"
+    },
+    {
+     "p": "A",
+     "t": "Hay varios métodos. Escalas de puntuación. Incidentes críticos, que es anotar conductas muy buenas o muy malas. Evaluación por objetivos, que enlaza con la primera parte. Y la evaluación de 360 grados, donde opinan el jefe, los compañeros, los colaboradores, los usuarios y uno mismo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los errores del evaluador?"
+    },
+    {
+     "p": "A",
+     "t": "El más preguntado es el efecto halo. ¿Qué es?"
+    },
+    {
+     "p": "B",
+     "t": "Poner a todo el mundo un cinco para no complicarse."
+    },
+    {
+     "p": "A",
+     "t": "No. Eso es tendencia central. El efecto halo es dejarse llevar por un rasgo muy destacado, bueno o malo, que contamina toda la valoración. Por ejemplo, como es muy simpático, le pongo bien en todo."
+    },
+    {
+     "p": "B",
+     "t": "Halo, un rasgo lo tiñe todo. Tendencia central, todos en la media."
+    },
+    {
+     "p": "A",
+     "t": "Y hay otros: benevolencia, severidad, o el efecto de recencia, que es fijarse solo en las últimas semanas."
+    },
+    {
+     "p": "B",
+     "t": "Muy útil."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse."
+    },
+    {
+     "p": "A",
+     "t": "Primera: la dirección por objetivos se basa en objetivos acordados, en cascada y SMART; los objetivos específicos concretan los clave."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: según el artículo 20 del TREBEP, la evaluación del desempeño mide la conducta profesional y el rendimiento o logro de resultados, con transparencia, objetividad, imparcialidad y no discriminación."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: sus efectos son la carrera horizontal, la formación, la provisión de puestos y las retribuciones complementarias, y condiciona seguir en un puesto obtenido por concurso."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Ahora entiendo por qué me evaluarán."
+    }
+   ]
+  }
+ ]
+}

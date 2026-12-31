@@ -1,0 +1,888 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Tráfico desde cero: qué normas mandan y qué hace el Ayuntamiento",
+   "temas": {
+    "pl-ayto": [
+     41
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy empezamos el bloque de tráfico. Es de los que más puntos dan en Policía Local, porque sale en el test y sale en el práctico."
+    },
+    {
+     "p": "B",
+     "t": "Hola, Lucía. Te confieso que me asusta. Hay muchísimas normas."
+    },
+    {
+     "p": "A",
+     "t": "Pues vamos a ordenarlas. Son cuatro piezas. La primera, la ley: el Real Decreto Legislativo 6 de 2015, la Ley de Tráfico. La llamaremos LTSV."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las otras tres?"
+    },
+    {
+     "p": "A",
+     "t": "Tres reglamentos. El de Circulación, que es el Real Decreto 1428 de 2003. El de Conductores, Real Decreto 818 de 2009. Y el de Vehículos, Real Decreto 2822 de 1998."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Ley arriba, tres reglamentos debajo."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Truco: circulación es cómo se conduce; conductores es quién puede conducir; vehículos es con qué se conduce."
+    },
+    {
+     "p": "B",
+     "t": "Eso me gusta. Cómo, quién y con qué."
+    },
+    {
+     "p": "A",
+     "t": "Y un aviso importante. El Reglamento de Circulación ha cambiado mucho este año. Desde el uno de octubre de 2026 tiene un título sexto nuevo sobre circulación urbana. Si estudias por un manual viejo, te vas a equivocar."
+    },
+    {
+     "p": "B",
+     "t": "Apuntado. Manuales anteriores a 2026, con cuidado."
+    },
+    {
+     "p": "A",
+     "t": "Ahora, a qué se aplica la ley. Se aplica en las vías y terrenos públicos aptos para circular, sean urbanos o interurbanos. Y también en vías privadas que usa una colectividad indeterminada de usuarios."
+    },
+    {
+     "p": "B",
+     "t": "O sea, un aparcamiento de un centro comercial, por ejemplo."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien visto. Ese aparcamiento lo usa cualquiera, así que entra. Un camino privado de una finca, cerrado, no."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las definiciones? Me han dicho que preguntan muchas."
+    },
+    {
+     "p": "A",
+     "t": "Están en el anexo uno de la ley. Te digo las que más salen. Parada: inmovilización de un vehículo durante un tiempo inferior a dos minutos, sin que el conductor pueda abandonarlo."
+    },
+    {
+     "p": "B",
+     "t": "Entonces si me paro tres minutos y me quedo dentro, es parada, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "No. Ese es el error típico. Si pasa de dos minutos, ya es estacionamiento, aunque sigas dentro. Y si te bajas, también, aunque sea un minuto."
+    },
+    {
+     "p": "B",
+     "t": "Vaya. Dos minutos y dentro: parada. Lo demás, estacionamiento."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. Otra definición: travesía. Es el tramo de carretera que discurre por poblado. Ojo, porque tiene reglas propias, por ejemplo, la velocidad de cincuenta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y usuarios vulnerables? Lo vi en el temario."
+    },
+    {
+     "p": "A",
+     "t": "Es nuevo y le gusta al tribunal. Son los peatones, los ciclistas, los conductores de vehículos de movilidad personal, que son los patinetes eléctricos, y los conductores y pasajeros de motos y ciclomotores."
+    },
+    {
+     "p": "B",
+     "t": "Bien. Ahora la parte que más me interesa: ¿qué hace el Ayuntamiento?"
+    },
+    {
+     "p": "A",
+     "t": "Esto es oro para el examen. Está en el artículo siete de la ley. En el examen de 2025 del Ayuntamiento de Salamanca ya salió una pregunta sobre este artículo."
+    },
+    {
+     "p": "B",
+     "t": "Dime las competencias, que las apunto."
+    },
+    {
+     "p": "A",
+     "t": "Primera: ordenar y controlar el tráfico en las vías urbanas de su titularidad, vigilarlo con agentes propios, denunciar las infracciones y sancionarlas, si no están atribuidas a otra Administración."
+    },
+    {
+     "p": "B",
+     "t": "O sea, la Policía Local vigila y denuncia, y el Ayuntamiento sanciona."
+    },
+    {
+     "p": "A",
+     "t": "Bien. Segunda: regular por ordenanza los usos de las vías urbanas. Aquí entra el estacionamiento limitado, la zona azul, y las plazas para personas con discapacidad."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la grúa?"
+    },
+    {
+     "p": "A",
+     "t": "Tercera: la inmovilización y la retirada de vehículos de las vías urbanas y su depósito, en los casos que dice la ley. Cuarta: autorizar las pruebas deportivas que discurren enteras por el casco urbano."
+    },
+    {
+     "p": "B",
+     "t": "Entonces una carrera popular que pasa por una travesía la autoriza el Ayuntamiento."
+    },
+    {
+     "p": "A",
+     "t": "No, y esa es la trampa. La ley dice: exceptuadas las travesías. Si la prueba pisa una travesía, ya no la autoriza el municipio."
+    },
+    {
+     "p": "B",
+     "t": "Uf, menos mal que me lo dices."
+    },
+    {
+     "p": "A",
+     "t": "Sigo. Quinta: hacer las pruebas de alcohol y drogas a los conductores que circulen por vías urbanas. Sexta: el cierre de vías urbanas cuando sea necesario. Y séptima: restringir la circulación a determinados vehículos por motivos medioambientales, que son las zonas de bajas emisiones."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la matriculación de un ciclomotor? Siempre lo he hecho en el Ayuntamiento."
+    },
+    {
+     "p": "A",
+     "t": "Error frecuente. Hace años sí, pero hoy matricular es competencia del Estado. Igual que expedir permisos de conducir, la inspección técnica o vigilar las vías interurbanas, que hace la Guardia Civil."
+    },
+    {
+     "p": "B",
+     "t": "Entonces el Estado se queda con lo que es igual para toda España."
+    },
+    {
+     "p": "A",
+     "t": "Esa es la idea. El Ministerio del Interior, a través de la Dirección General de Tráfico, lleva los permisos, los registros de vehículos y conductores y la vigilancia fuera de poblado."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la Junta de Castilla y León?"
+    },
+    {
+     "p": "A",
+     "t": "Buena pregunta. Hay comunidades con competencias de tráfico traspasadas, como Cataluña o el País Vasco. Castilla y León no ha recibido ese traspaso, según lo que hemos podido comprobar. Así que aquí el reparto es Estado y Ayuntamiento."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el Alcalde qué pinta?"
+    },
+    {
+     "p": "A",
+     "t": "El Alcalde sanciona las infracciones de circulación en vías urbanas. Lo veremos en el tema de sanciones. Pero recuerda desde hoy una excepción: no sanciona lo que va del título cuarto de la ley, como la ITV o el seguro."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Algo más de la Policía Local en concreto?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. La Ley de Fuerzas y Cuerpos de Seguridad, en su artículo cincuenta y tres, dice que a la Policía Local le corresponde ordenar, señalizar y dirigir el tráfico en el casco urbano. También salió en el examen."
+    },
+    {
+     "p": "B",
+     "t": "Casco urbano. No en toda la provincia."
+    },
+    {
+     "p": "A",
+     "t": "Correcto. Un municipio vigila sus vías urbanas, no las carreteras de fuera."
+    },
+    {
+     "p": "B",
+     "t": "Me empiezo a ubicar."
+    },
+    {
+     "p": "A",
+     "t": "Vamos con las tres ideas para llevarse."
+    },
+    {
+     "p": "A",
+     "t": "Primera: cuatro normas. La ley de 2015 y tres reglamentos. Circulación es cómo, conductores es quién y vehículos es con qué. Y el Reglamento de Circulación tiene novedades desde el uno de octubre de 2026."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: la parada dura menos de dos minutos y sin abandonar el vehículo. Si no, es estacionamiento."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: el artículo siete. El municipio ordena, vigila, denuncia y sanciona en vías urbanas, retira e inmoviliza vehículos, hace pruebas de alcohol y cierra calles. Pero las pruebas deportivas por travesías y la matriculación no son suyas."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. El próximo día, normas de circulación."
+    },
+    {
+     "p": "A",
+     "t": "Allí te espero. Trae la lista de velocidades."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Normas de circulación: alcohol, velocidad, prioridad, adelantamientos y aparcar",
+   "temas": {
+    "pl-ayto": [
+     42
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy toca el tema más largo del bloque: las normas de circulación. ¿Traes las velocidades?"
+    },
+    {
+     "p": "B",
+     "t": "Las traigo. Pero empecemos por el alcohol, que en los prácticos sale siempre."
+    },
+    {
+     "p": "A",
+     "t": "Tienes razón. En los dos últimos segundos ejercicios de Policía Local en Salamanca hubo alcohol o pruebas de detección. Vamos con las tasas."
+    },
+    {
+     "p": "B",
+     "t": "La general es cero coma cinco, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Depende de cómo se mida. En sangre, cero coma cinco gramos por litro. En aire espirado, que es lo que mide el etilómetro en la calle, cero coma veinticinco miligramos por litro."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Cero coma veinticinco en aire."
+    },
+    {
+     "p": "A",
+     "t": "Para los conductores profesionales, como camiones de más de tres mil quinientos kilos, autobuses, taxis o transporte escolar, y para los noveles en sus dos primeros años de permiso, la tasa baja a cero coma quince en aire."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los menores? Por ejemplo, un chaval de dieciséis años en ciclomotor."
+    },
+    {
+     "p": "A",
+     "t": "Cero. Cualquier tasa de alcohol en un menor que conduce es infracción. Y ojo, los ciclistas tienen la tasa general: cero coma veinticinco."
+    },
+    {
+     "p": "B",
+     "t": "Entonces si en la calle le doy al etilómetro y marca cero coma treinta, ya está, denuncia."
+    },
+    {
+     "p": "A",
+     "t": "Espera, ese es el error. Si da positivo, hay que hacer una segunda prueba, con un intervalo mínimo de diez minutos, e informar al conductor. Y él puede pedir una prueba de contraste, preferentemente un análisis de sangre."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién paga ese análisis?"
+    },
+    {
+     "p": "A",
+     "t": "Si sale positivo, lo paga el interesado. Si sale negativo, no. ¿Y cuándo es delito?"
+    },
+    {
+     "p": "B",
+     "t": "Cuando pasa de cero coma sesenta en aire."
+    },
+    {
+     "p": "A",
+     "t": "Bien. Cero coma sesenta miligramos en aire, o uno coma dos gramos en sangre. Con esa tasa es delito en todo caso, artículo trescientos setenta y nueve del Código Penal. Por debajo, también puede ser delito si se conduce bajo la influencia y hay síntomas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las drogas?"
+    },
+    {
+     "p": "A",
+     "t": "En lo administrativo basta la presencia de drogas en el organismo. No hace falta que afecten a la conducción. Para el delito, en cambio, hace falta conducir bajo su influencia. Es una diferencia que el tribunal adora."
+    },
+    {
+     "p": "B",
+     "t": "Presencia, infracción. Influencia, delito."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Y negarse a las pruebas es infracción muy grave, mil euros y seis puntos. Y si lo pide un agente a un conductor, además es delito del artículo trescientos ochenta y tres."
+    },
+    {
+     "p": "B",
+     "t": "Ahora sí, velocidades. En ciudad, cincuenta."
+    },
+    {
+     "p": "A",
+     "t": "Ese es el error más repetido entre opositores. Desde 2021 el límite urbano depende de la vía. Plataforma única de calzada y acera, veinte. Un solo carril por sentido, treinta. Dos o más carriles por sentido, cincuenta."
+    },
+    {
+     "p": "B",
+     "t": "Ah, claro. La pregunta del examen de 2025 sobre la plataforma única."
+    },
+    {
+     "p": "A",
+     "t": "Esa. Decía una vía de diez metros de ancho con plataforma única. La anchura no importa. Veinte kilómetros por hora. Y el carril bus o el carril bici no cuentan para contar carriles."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la travesía?"
+    },
+    {
+     "p": "A",
+     "t": "Cincuenta. Y las autopistas o autovías que pasan por dentro de poblado, ochenta."
+    },
+    {
+     "p": "B",
+     "t": "Fuera de poblado me lo sé: ciento veinte en autopista y noventa en carretera."
+    },
+    {
+     "p": "A",
+     "t": "Para turismos y motos, sí. Camiones y furgonetas, noventa en autopista y ochenta en convencional. Autobuses, cien y noventa. Y novedad del uno de octubre de 2026: un autobús con pasajeros de pie, ochenta en cualquier vía fuera de poblado."
+    },
+    {
+     "p": "B",
+     "t": "¿Hay velocidad mínima?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. En autopistas y autovías, sesenta. En las demás, la mitad de la velocidad genérica de la vía."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con la prioridad. Sin señales, el de la derecha."
+    },
+    {
+     "p": "A",
+     "t": "Correcto, con excepciones. Tiene prioridad quien va por vía pavimentada frente a la que no lo está, los vehículos sobre raíles, los que están dentro de una glorieta y los que van por autopista o autovía frente a los que quieren entrar."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si un agente me hace una señal y el semáforo está en verde?"
+    },
+    {
+     "p": "A",
+     "t": "Mandan los agentes. El orden es: agentes, señalización circunstancial, semáforos, señales verticales y marcas viales."
+    },
+    {
+     "p": "B",
+     "t": "Los peatones siempre tienen prioridad, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "No siempre. La regla es que el conductor tiene prioridad sobre el peatón, salvo en los pasos de peatones señalizados, en las aceras y zonas peatonales, cuando giras y hay peatones cruzando, aunque no haya paso, y en algunos casos más, como peatones que suben o bajan del autobús en la parada."
+    },
+    {
+     "p": "B",
+     "t": "Marcha atrás. Esto me lo preguntaron en la autoescuela."
+    },
+    {
+     "p": "A",
+     "t": "Está prohibida salvo que no puedas ir hacia delante ni cambiar de dirección o sentido. Como maniobra para aparcar o incorporarte, como máximo quince metros, y sin invadir un cruce."
+    },
+    {
+     "p": "B",
+     "t": "Adelantamientos. Siempre por la izquierda."
+    },
+    {
+     "p": "A",
+     "t": "Por regla general. Se puede por la derecha cuando el de delante va a girar a la izquierda, a los tranvías que van por el centro, y en poblado con dos carriles por sentido delimitados. Y al adelantar a una bicicleta, un ciclomotor, un patinete o un peatón, al menos un metro y medio de separación."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la novedad de los veinte kilómetros?"
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Desde octubre de 2026, fuera de poblado, al adelantar a esos usuarios hay que reducir la velocidad al menos veinte kilómetros por hora respecto del límite. Y adelantar a un ciclista poniéndolo en peligro o sin el metro y medio cuesta seis puntos."
+    },
+    {
+     "p": "B",
+     "t": "¿Dónde no se puede adelantar?"
+    },
+    {
+     "p": "A",
+     "t": "En curvas y cambios de rasante sin visibilidad, en pasos de peatones y en pasos a nivel, en intersecciones, salvo excepciones como las glorietas o adelantar a un vehículo de dos ruedas, y en túneles con un solo carril para tu sentido."
+    },
+    {
+     "p": "B",
+     "t": "Paradas y estacionamientos. La doble fila..."
+    },
+    {
+     "p": "A",
+     "t": "Prohibido estacionar en doble fila. Prohibido parar en curvas sin visibilidad, pasos de peatones, carril bus o carril bici, paradas de autobús o plazas de personas con discapacidad, entre otros. Y prohibido estacionar, además, en carga y descarga, aceras, vados o zona azul sin título."
+    },
+    {
+     "p": "B",
+     "t": "Me falta alumbrado."
+    },
+    {
+     "p": "A",
+     "t": "Entre la puesta y la salida del sol, y a cualquier hora en túneles. Las motos, de día también, con luz de corto alcance. Y una pregunta trampa: el claxon."
+    },
+    {
+     "p": "B",
+     "t": "El claxon se puede usar para saludar."
+    },
+    {
+     "p": "A",
+     "t": "No. Solo para evitar un accidente, para avisar fuera de poblado de que vas a adelantar, y en el servicio de urgencia de un vehículo no prioritario. Para avisar en ciudad puedes usar ráfagas de luz."
+    },
+    {
+     "p": "B",
+     "t": "Me va a explotar la cabeza."
+    },
+    {
+     "p": "A",
+     "t": "Por eso, tres ideas para llevarse."
+    },
+    {
+     "p": "A",
+     "t": "Primera: alcohol. Cero coma veinticinco en aire; cero coma quince para profesionales y noveles; cero para menores. Segunda prueba a los diez minutos. Cero coma sesenta es delito."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: velocidad urbana. Veinte, treinta o cincuenta según la vía. Travesía, cincuenta. Los carriles reservados no cuentan."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: un metro y medio al adelantar a ciclistas, y fuera de poblado, veinte kilómetros por hora menos. Cuesta seis puntos si no lo haces."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Me lo repaso esta noche."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "Permisos, puntos, ITV y seguro: los papeles que pide el agente",
+   "temas": {
+    "pl-ayto": [
+     43
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, imagina que paras un coche en un control. ¿Qué papeles le pides al conductor?"
+    },
+    {
+     "p": "B",
+     "t": "El carné y los papeles del coche."
+    },
+    {
+     "p": "A",
+     "t": "Vale, pero en el examen hay que decirlo con nombre. El permiso de conducción, el permiso de circulación del vehículo y la tarjeta de inspección técnica. Es el artículo cincuenta y nueve de la Ley de Tráfico."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el seguro?"
+    },
+    {
+     "p": "A",
+     "t": "El seguro se comprueba en el fichero de vehículos asegurados. No es una autorización administrativa: es una obligación del propietario, de otra ley, el Real Decreto Legislativo 8 de 2004. Ahora volvemos a él."
+    },
+    {
+     "p": "B",
+     "t": "Una duda. ¿Vale enseñarlo en el móvil?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. Desde la reforma de 2021 la tenencia del permiso puede acreditarse de forma física o digital."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Imagina que un conductor no lleva el carné. Ya está: muy grave y delito."
+    },
+    {
+     "p": "A",
+     "t": "Ese es el error que el tribunal busca. Hay que distinguir. Si tiene el permiso en vigor pero no lo lleva encima, es una infracción leve por no llevarlo. Si nunca lo ha obtenido, es muy grave, quinientos euros, y además delito del artículo trescientos ochenta y cuatro del Código Penal."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si lo tenía pero lo perdió por los puntos?"
+    },
+    {
+     "p": "A",
+     "t": "Eso también es delito del trescientos ochenta y cuatro: conducir tras perder la vigencia del permiso por pérdida total de los puntos. Salió en el práctico de 2025."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con las clases de permiso. Esto siempre me lía."
+    },
+    {
+     "p": "A",
+     "t": "Te doy las edades, que es lo que más preguntan. AM, ciclomotores, quince años. A1, motos de hasta ciento veinticinco centímetros cúbicos, dieciséis. A2, dieciocho. A, veinte, y además hay que tener el A2 con dos años de antigüedad."
+    },
+    {
+     "p": "B",
+     "t": "El B, dieciocho."
+    },
+    {
+     "p": "A",
+     "t": "Sí. El B sirve para automóviles de hasta tres mil quinientos kilos y hasta ocho pasajeros además del conductor. El C, camiones, veintiuno. El D, autobuses, veinticuatro."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el D1?"
+    },
+    {
+     "p": "A",
+     "t": "Hasta dieciséis pasajeros además del conductor. Por eso en el examen de 2025 preguntaron por un tren turístico con capacidad para diecisiete personas sin contar el conductor."
+    },
+    {
+     "p": "B",
+     "t": "Entonces D1, porque es un vehículo pequeño y va despacio."
+    },
+    {
+     "p": "A",
+     "t": "No. Diecisiete pasajeros pasan de dieciséis. Hace falta el permiso D. La velocidad y la masa eran datos para despistar."
+    },
+    {
+     "p": "B",
+     "t": "Qué malos."
+    },
+    {
+     "p": "A",
+     "t": "Así es el examen. Otra regla: con el permiso B y más de tres años de antigüedad se pueden llevar motos del A1 en España. Y los permisos B, C y D no autorizan a conducir motocicletas."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuánto dura el permiso?"
+    },
+    {
+     "p": "A",
+     "t": "Los de moto y el B, diez años, y cinco desde los sesenta y cinco. Los profesionales, C y D, cinco años, y tres desde los sesenta y cinco. Y un permiso caducado no autoriza a conducir: el agente lo interviene y lo manda a la Jefatura."
+    },
+    {
+     "p": "B",
+     "t": "Ahora los puntos. Todo el mundo empieza con doce."
+    },
+    {
+     "p": "A",
+     "t": "Error típico. El conductor novel, con tres años o menos de permiso, tiene ocho. Y también quien lo recupera tras perderlos todos. El resto, doce."
+    },
+    {
+     "p": "B",
+     "t": "¿Y se pueden tener más?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, hasta quince, con bonificaciones por no tener sanciones: dos puntos a los tres primeros años y uno más en los tres siguientes. También dan dos puntos los cursos de conducción segura y eficiente."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuándo se pierden?"
+    },
+    {
+     "p": "A",
+     "t": "Solo cuando la sanción es firme en vía administrativa, y se descuentan al anotarla en el Registro. Una denuncia sin resolver no quita puntos. Y como máximo se pierden ocho puntos al día, salvo algunas infracciones muy graves."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si los pierdes todos?"
+    },
+    {
+     "p": "A",
+     "t": "La Jefatura declara la pérdida de vigencia. No puedes sacar otro permiso hasta pasados seis meses, tres si eres profesional. Si vuelve a pasar en tres años, doce meses. Y hay que hacer un curso de hasta treinta horas y examinarse."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con los vehículos. La matrícula es para siempre."
+    },
+    {
+     "p": "A",
+     "t": "Sí, la matrícula ordinaria es única. Se matriculan los vehículos de motor, los ciclomotores y los remolques de más de setecientos cincuenta kilos. Y cuando se vende un coche, el vendedor tiene diez días para comunicarlo y el comprador treinta para pedir el nuevo permiso de circulación."
+    },
+    {
+     "p": "B",
+     "t": "Si el vendedor no lo comunica, ¿qué pasa?"
+    },
+    {
+     "p": "A",
+     "t": "Que sigue siendo el titular a efectos de tráfico hasta que el comprador lo inscriba. Por eso le llegan las multas."
+    },
+    {
+     "p": "B",
+     "t": "La ITV. Mi coche tiene seis años y la paso cada año."
+    },
+    {
+     "p": "A",
+     "t": "Pues la pasas de más. Los turismos están exentos los cuatro primeros años, luego cada dos años hasta los diez, y después cada año."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué significa desfavorable?"
+    },
+    {
+     "p": "A",
+     "t": "Que tiene defectos graves. El coche solo puede ir al taller y volver a la ITV, en un plazo de dos meses. Si es negativa, por defectos muy graves, no puede circular: se lleva en grúa."
+    },
+    {
+     "p": "B",
+     "t": "Ah, como el caso de la Gran Vía en el práctico de 2023."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Un coche con ITV desfavorable circulando de noche por la Gran Vía, lejos del taller. Es infracción grave por incumplir las condiciones de la inspección. Lo denuncia la Policía Local, pero no lo sanciona el Alcalde, sino la Jefatura Provincial de Tráfico, porque es materia del título cuarto."
+    },
+    {
+     "p": "B",
+     "t": "Y el seguro, que me lo dejaste a medias."
+    },
+    {
+     "p": "A",
+     "t": "Todo vehículo a motor con estacionamiento habitual en España debe tener seguro obligatorio. Si circula sin él, el vehículo se deposita o precinta: un mes, tres meses si reincide y un año si se quebranta el precinto. Y la multa va de seiscientos uno a tres mil cinco euros, según la ley del seguro."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los patinetes eléctricos?"
+    },
+    {
+     "p": "A",
+     "t": "No necesitan permiso de circulación, pero sí certificado de circulación e inscripción en el nuevo Registro de Vehículos Personales Ligeros de la DGT. Esto es de 2026: los patinetes no certificados, vendidos antes del veintidós de enero de 2024, solo pueden circular hasta el veintidós de enero de 2027."
+    },
+    {
+     "p": "B",
+     "t": "Uf. Resúmemelo."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse."
+    },
+    {
+     "p": "A",
+     "t": "Primera: no llevar el permiso es leve; no haberlo tenido nunca o haberlo perdido por puntos es muy grave y, además, delito del trescientos ochenta y cuatro."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: edades. AM quince, A1 dieciséis, A2 y B dieciocho, A veinte, C veintiuno y D veinticuatro. D1, hasta dieciséis pasajeros; con diecisiete, permiso D."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: puntos. Doce, ocho para noveles, máximo quince. Se pierden con sanción firme. Perderlos todos: seis meses sin permiso."
+    },
+    {
+     "p": "B",
+     "t": "Lo tengo. El próximo día, multas."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "titulo": "Infracciones, multas, grúa y procedimiento sancionador",
+   "temas": {
+    "pl-ayto": [
+     44
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Último episodio del bloque, Marcos. Hoy, infracciones, sanciones y procedimiento. Es el tema que convierte lo que ves en la calle en una denuncia bien hecha."
+    },
+    {
+     "p": "B",
+     "t": "Empecemos por lo fácil: las multas."
+    },
+    {
+     "p": "A",
+     "t": "Hay tres clases de infracciones: leves, graves y muy graves. Leves, multa de hasta cien euros. Graves, doscientos. Muy graves, quinientos."
+    },
+    {
+     "p": "B",
+     "t": "Hasta doscientos y hasta quinientos."
+    },
+    {
+     "p": "A",
+     "t": "Ese es el primer error. Solo las leves llevan la palabra hasta. Las graves son doscientos y las muy graves quinientos, cantidad fija. En el examen de 2025 preguntaron precisamente por la multa de conducir sin permiso: quinientos euros."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Hay multas más altas?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, en el artículo ochenta. Mil euros para la conducción con drogas y para la negativa a las pruebas de detección. Para el alcohol, mil euros solo si el conductor ya fue sancionado por alcohol en el año anterior o si supera el doble de la tasa permitida. Si no, quinientos."
+    },
+    {
+     "p": "B",
+     "t": "Entonces una persona con cero coma treinta en aire, sin antecedentes..."
+    },
+    {
+     "p": "A",
+     "t": "Quinientos euros y cuatro puntos. Y con más de cero coma cincuenta, que es el doble, mil euros y seis puntos. Hasta llegar a cero coma sesenta, que ya es delito."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo de no identificar al conductor?"
+    },
+    {
+     "p": "A",
+     "t": "Cuando al titular le piden que diga quién conducía y no lo dice, la multa es el doble de la infracción original si era leve, y el triple si era grave o muy grave. Además, la cuantía puede subir hasta un treinta por ciento por gravedad, reincidencia o peligro."
+    },
+    {
+     "p": "B",
+     "t": "Puntos. Esto sí lo sé: el móvil son tres."
+    },
+    {
+     "p": "A",
+     "t": "Desde 2022 no. Usar el móvil sujetándolo con la mano son seis puntos. No llevar el cinturón, el casco o la silla del niño, cuatro. Alcohol por encima del doble, drogas, negativa a las pruebas, temeraria o sentido contrario, seis."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la velocidad?"
+    },
+    {
+     "p": "A",
+     "t": "Va por tramos, en el anexo cuarto de la ley. Por ejemplo, en una calle de treinta, ir entre sesenta y uno y setenta son cuatrocientos euros y cuatro puntos. Y ojo, si superas en más de sesenta el límite urbano, o en más de ochenta el interurbano, ya no es infracción: es delito del trescientos setenta y nueve."
+    },
+    {
+     "p": "B",
+     "t": "Me toca a mí. ¿Quién sanciona una multa de la Policía Local?"
+    },
+    {
+     "p": "A",
+     "t": "Las infracciones de circulación en vías urbanas las sanciona el Alcalde, que puede delegar. Es el artículo ochenta y cuatro. Pero, ¿qué excepción vimos?"
+    },
+    {
+     "p": "B",
+     "t": "El título cuarto: la ITV y el seguro. Esos los sanciona la Jefatura de Tráfico."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Y la Policía Local los denuncia igualmente. Ahora, la grúa y la inmovilización."
+    },
+    {
+     "p": "B",
+     "t": "El agente inmoviliza cuando quiere."
+    },
+    {
+     "p": "A",
+     "t": "No, inmoviliza en los casos que dice el artículo ciento cuatro. Por ejemplo: vehículo sin autorización para circular, deficiencias que suponen un riesgo especialmente grave, no llevar el casco o la silla infantil, positivo o negativa en las pruebas de alcohol o drogas, vehículo sin seguro, o conducir un camión o un autobús sin el permiso C o D."
+    },
+    {
+     "p": "B",
+     "t": "¿El ciclista sin casco también?"
+    },
+    {
+     "p": "A",
+     "t": "No. Esa medida no se aplica a los ciclistas, lo dice expresamente la ley. ¿Y la retirada con grúa?"
+    },
+    {
+     "p": "B",
+     "t": "Cuando el coche molesta."
+    },
+    {
+     "p": "A",
+     "t": "Cuando constituye peligro o perturba gravemente la circulación, cuando, inmovilizado, no cesa la causa de la inmovilización, en carril bus, carga y descarga o plaza de discapacidad sin distintivo, o en zona azul sin ticket o pasando el triple del tiempo pagado. La Administración avisa al titular en veinticuatro horas. Y si un coche lleva más de un mes en el mismo sitio, con desperfectos o sin placas, se puede mandar al desguace, previo requerimiento."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con el procedimiento."
+    },
+    {
+     "p": "A",
+     "t": "La denuncia del agente tiene valor probatorio, salvo prueba en contrario. Es el artículo ochenta y ocho. Y se notifica en el acto, entregando copia al denunciado. Esto salió en el examen de 2025."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si el coche está aparcado y no hay nadie?"
+    },
+    {
+     "p": "A",
+     "t": "Entonces se notifica después. También cuando detener el vehículo supone riesgo, cuando la infracción se capta con cámaras, o cuando el agente está regulando el tráfico y no puede seguir al vehículo."
+    },
+    {
+     "p": "B",
+     "t": "Una vez notificado, tienes quince días para alegar."
+    },
+    {
+     "p": "A",
+     "t": "Ese es el error más clásico. Son veinte días naturales. En ese plazo puedes pagar con un cincuenta por ciento de descuento o alegar."
+    },
+    {
+     "p": "B",
+     "t": "Si pago con descuento, ¿puedo recurrir después en reposición?"
+    },
+    {
+     "p": "A",
+     "t": "No. Pagar significa renunciar a alegar y terminar el procedimiento. Se agota la vía administrativa y solo cabe ir al contencioso. Es el procedimiento abreviado."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si no pago ni alego?"
+    },
+    {
+     "p": "A",
+     "t": "En muchos casos, la denuncia vale como resolución. Ocurre con las leves, con las graves sin puntos no notificadas en el acto, y con todas las graves y muy graves notificadas en el acto. A los treinta días naturales ya se puede cobrar."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si alego?"
+    },
+    {
+     "p": "A",
+     "t": "Procedimiento ordinario. Si las alegaciones aportan datos nuevos, el agente informa en quince días naturales. Y contra la resolución sancionadora cabe recurso de reposición potestativo, en un mes."
+    },
+    {
+     "p": "B",
+     "t": "Plazos finales. Prescripción."
+    },
+    {
+     "p": "A",
+     "t": "Las infracciones leves prescriben a los tres meses. Las graves y muy graves, a los seis. El procedimiento caduca al año. Y la multa, una vez firme, prescribe a los cuatro años."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el menor que comete una infracción?"
+    },
+    {
+     "p": "A",
+     "t": "Responden solidariamente con él sus padres, tutores, acogedores y guardadores, por ese orden."
+    },
+    {
+     "p": "B",
+     "t": "Por último, ¿cuándo pasa a ser delito?"
+    },
+    {
+     "p": "A",
+     "t": "Velocidad: más de sesenta por encima en urbana o más de ochenta en interurbana. Alcohol: más de cero coma sesenta o bajo la influencia. Drogas: bajo la influencia. Negativa a las pruebas pedidas por un agente. Conducir sin haber tenido nunca permiso o tras perderlo por puntos. Y la conducción temeraria con peligro concreto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y entonces qué pasa con la multa?"
+    },
+    {
+     "p": "A",
+     "t": "Si los hechos pueden ser delito, la autoridad lo comunica al Ministerio Fiscal y suspende el expediente. Si hay sentencia condenatoria, el expediente se archiva. No se castiga dos veces lo mismo."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Resumen, por favor."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse."
+    },
+    {
+     "p": "A",
+     "t": "Primera: leves hasta cien, graves doscientos, muy graves quinientos. Mil para drogas, negativa y alcohol reincidente o por encima del doble."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: en vía urbana sanciona el Alcalde, salvo el título cuarto: ITV, seguro y autorizaciones, que sanciona Tráfico."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: veinte días naturales para pagar con el cincuenta por ciento o alegar. Prescripción: tres meses las leves, seis las graves y muy graves."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Ahora a por los prácticos."
+    }
+   ]
+  }
+ ]
+}

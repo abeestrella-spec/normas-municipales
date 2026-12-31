@@ -1,0 +1,876 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Protección de datos: las normas, los conceptos y los principios",
+   "temas": {
+    "sacyl-aux": [
+     5,
+     10
+    ],
+    "sacyl-adm": [
+     12
+    ],
+    "jcyl-aux": [
+     23
+    ],
+    "ayto-aux": [
+     25
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy empezamos protección de datos. Sale en las cuatro convocatorias. Y te adelanto que hay pocas preguntas distintas, pero se repiten mucho."
+    },
+    {
+     "p": "B",
+     "t": "Mejor. ¿Qué leyes tengo que saber?"
+    },
+    {
+     "p": "A",
+     "t": "Dos. La primera es europea: el Reglamento General de Protección de Datos, el RGPD. Es el Reglamento de la Unión Europea 2016/679, de 27 de abril de 2016. Se aplica desde el 25 de mayo de 2018 y es directamente aplicable, no hace falta trasponerlo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la española?"
+    },
+    {
+     "p": "A",
+     "t": "La Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales. Adapta el ordenamiento español al RGPD, lo completa, y además garantiza los derechos digitales."
+    },
+    {
+     "p": "B",
+     "t": "Entonces la LO 3/2018 adapta una directiva europea."
+    },
+    {
+     "p": "A",
+     "t": "Cuidado, que esa fue la trampa en Sacyl Administrativo en 2026. Adapta un reglamento, el 2016/679. Hay una directiva del mismo año, la 2016/680, pero es la de datos que tratan la policía y la justicia penal. En España la desarrolla otra ley orgánica, la 7/2021."
+    },
+    {
+     "p": "B",
+     "t": "Reglamento 679, no directiva 680. ¿Y la antigua ley de protección de datos?"
+    },
+    {
+     "p": "A",
+     "t": "La Ley Orgánica 15/1999 ya no está en vigor. Hablaba de ficheros y de derechos ARCO, con la cancelación. Hoy hablamos de tratamientos y de supresión."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Conceptos. ¿Qué es exactamente un dato personal?"
+    },
+    {
+     "p": "A",
+     "t": "Toda información sobre una persona física identificada o identificable. Tu nombre, tu DNI, tu número de historia clínica, una matrícula, una foto, una dirección IP."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los datos de una empresa?"
+    },
+    {
+     "p": "A",
+     "t": "Los datos de la empresa como persona jurídica no son datos personales. Los de sus trabajadores, sí."
+    },
+    {
+     "p": "B",
+     "t": "¿Responsable y encargado son lo mismo?"
+    },
+    {
+     "p": "A",
+     "t": "No. El responsable decide para qué y cómo se tratan los datos. Por ejemplo, la Gerencia Regional de Salud respecto de las historias clínicas. El encargado trata los datos por cuenta del responsable, siguiendo sus instrucciones. Por ejemplo, la empresa que custodia el archivo pasivo del hospital."
+    },
+    {
+     "p": "B",
+     "t": "¿Y un dato con el nombre cambiado por un código ya no es personal?"
+    },
+    {
+     "p": "A",
+     "t": "Eso es un dato seudonimizado, y sigue siendo personal, porque con la tabla de claves se puede volver atrás. Solo deja de serlo el anonimizado de verdad, sin vuelta atrás."
+    },
+    {
+     "p": "B",
+     "t": "Ahora los principios, que siempre caen."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 5 del RGPD. Te los digo despacio. Licitud, lealtad y transparencia. Limitación de la finalidad. Minimización de datos. Exactitud. Limitación del plazo de conservación. Integridad y confidencialidad. Y responsabilidad proactiva."
+    },
+    {
+     "p": "B",
+     "t": "Y el principio de acceso del interesado."
+    },
+    {
+     "p": "A",
+     "t": "Ese no existe. Y fue justo la pregunta de la Junta en 2024: cuál no es un principio. La respuesta era el principio de derecho de acceso. El acceso es un derecho, el del artículo 15, no un principio."
+    },
+    {
+     "p": "B",
+     "t": "Lo tengo. Dame ejemplos de oficina, que así se me quedan."
+    },
+    {
+     "p": "A",
+     "t": "Minimización: no pedir el estado civil en una solicitud si no hace falta. Limitación de la finalidad: los datos de una ayuda no se usan para mandar publicidad. Integridad y confidencialidad: no dejar expedientes a la vista en el mostrador. Responsabilidad proactiva: cumplir y poder demostrarlo, por ejemplo con el registro de actividades."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la Administración necesita mi consentimiento para tratar mis datos?"
+    },
+    {
+     "p": "A",
+     "t": "Casi nunca. El artículo 6 del RGPD da seis bases de licitud: consentimiento, contrato, obligación legal, intereses vitales, interés público o poderes públicos, e interés legítimo. La Administración suele usar la obligación legal o el interés público, y la LO 3/2018 exige que estén en una norma con rango de ley."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el interés legítimo?"
+    },
+    {
+     "p": "A",
+     "t": "Las autoridades públicas no pueden basarse en él cuando ejercen sus funciones. Lo dice el propio artículo 6."
+    },
+    {
+     "p": "B",
+     "t": "Me falta algo que he visto en Sacyl: el deber de confidencialidad."
+    },
+    {
+     "p": "A",
+     "t": "Artículo 5 de la LO 3/2018. Tres apartados. Uno: están obligados los responsables, los encargados y todas las personas que intervengan en cualquier fase del tratamiento. O sea, tú, como auxiliar. Dos: es complementario del secreto profesional. Tres: se mantiene aunque termine la relación."
+    },
+    {
+     "p": "B",
+     "t": "O sea, si me cambio de destino sigo obligado."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. En Sacyl Auxiliar 2023 la respuesta buena fue confidencialidad y secreto profesional. Las falsas hablaban de fidelidad, custodia o discreción."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo de los menores?"
+    },
+    {
+     "p": "A",
+     "t": "Un número: catorce. Un menor puede consentir el tratamiento de sus datos si es mayor de catorce años, artículo 7. Y los padres pueden ejercer en cualquier caso los derechos de los menores de catorce, artículo 12.6. Salió en el Ayuntamiento de Salamanca en 2021 y en Sacyl en 2026."
+    },
+    {
+     "p": "B",
+     "t": "Catorce y no dieciséis."
+    },
+    {
+     "p": "A",
+     "t": "Catorce. El RGPD permitía entre trece y dieciséis, y España eligió catorce."
+    },
+    {
+     "p": "B",
+     "t": "¿A qué tratamientos se aplica la ley? ¿Solo a los ordenadores?"
+    },
+    {
+     "p": "A",
+     "t": "No. A cualquier tratamiento total o parcialmente automatizado, y también al tratamiento en papel de datos que formen parte de un fichero o vayan a formarlo. Un archivador ordenado por apellidos también cuenta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuándo no se aplica?"
+    },
+    {
+     "p": "A",
+     "t": "A lo que hace una persona en su vida exclusivamente personal o doméstica, como la agenda del móvil. A los datos de fallecidos, salvo lo que diga el artículo 3. Y a las materias clasificadas."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es la información por capas que veo en los formularios?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 11 permite dar una información básica en el propio formulario: quién es el responsable, para qué se usan los datos y cómo ejercer los derechos. Y un enlace o una dirección para leer el resto. Es lo que ves al pie de los impresos de la Junta."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el consentimiento, cuándo es válido?"
+    },
+    {
+     "p": "A",
+     "t": "Tiene que ser libre, específico, informado e inequívoco, con una declaración o una clara acción afirmativa. Marcar una casilla en blanco vale. Una casilla ya marcada, no. Y se puede retirar en cualquier momento, tan fácil como se dio."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: la LO 3/2018 adapta el Reglamento europeo 2016/679, aplicable desde el 25 de mayo de 2018. Dos: siete principios del artículo 5 del RGPD, y el acceso no es uno de ellos. Tres: el deber de confidencialidad obliga a todos los que tocan datos y sigue después de dejar el puesto; y los menores consienten con más de catorce años."
+    },
+    {
+     "p": "B",
+     "t": "Reglamento 679, siete principios, catorce años. Hecho."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Los derechos de las personas: acceso, rectificación, supresión y compañía",
+   "temas": {
+    "sacyl-aux": [
+     5,
+     10
+    ],
+    "sacyl-adm": [
+     11,
+     12
+    ],
+    "jcyl-aux": [
+     23
+    ],
+    "ayto-aux": [
+     25
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hoy, los derechos. Es lo que más pregunta el tribunal en protección de datos."
+    },
+    {
+     "p": "B",
+     "t": "Los derechos ARCO, ¿no? Acceso, rectificación, cancelación, oposición."
+    },
+    {
+     "p": "A",
+     "t": "Eso es de la ley antigua. Hoy son más. Acceso, rectificación, supresión, limitación del tratamiento, portabilidad, oposición y el derecho a no ser objeto de decisiones automatizadas. En el RGPD van del artículo 15 al 22. En la LO 3/2018, del 12 al 18."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo los pregunta el tribunal?"
+    },
+    {
+     "p": "A",
+     "t": "Con listas. En la Junta 2026 la buena era: limitación del tratamiento, portabilidad, oposición, acceso, rectificación y supresión. En la Junta 2025 preguntaron cuál no es un derecho, y la respuesta era el derecho de suspensión. Otras falsas que se ven: ratificación, ilimitación."
+    },
+    {
+     "p": "B",
+     "t": "Suspensión, ratificación e ilimitación no existen. ¿Y el número de artículo?"
+    },
+    {
+     "p": "A",
+     "t": "Uno que ya ha caído: la portabilidad está en el artículo 17 de la LO 3/2018. En el RGPD es el 20. Sacyl Auxiliar 2026."
+    },
+    {
+     "p": "B",
+     "t": "Diecisiete en la ley española. Vale. Explícame cada uno en una frase."
+    },
+    {
+     "p": "A",
+     "t": "Acceso: saber si tratan mis datos y obtener copia. Rectificación: corregir lo inexacto. Supresión, el llamado derecho al olvido: que borren lo que ya no es necesario o se trata sin base. Limitación: que congelen los datos mientras se resuelve una reclamación. Portabilidad: recibir mis datos en un formato que lea un ordenador y llevarlos a otro responsable. Oposición: que dejen de tratarlos por mi situación particular, o siempre si es publicidad directa."
+    },
+    {
+     "p": "B",
+     "t": "¿Y puedo pedir la portabilidad de mi expediente a la Junta?"
+    },
+    {
+     "p": "A",
+     "t": "Normalmente no. La portabilidad solo se aplica si el tratamiento se basa en consentimiento o contrato y es automatizado. No se aplica a tratamientos de interés público o poderes públicos. Por eso apenas se usa con la Administración."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la supresión? Si pido que borren mi historia clínica, ¿la borran?"
+    },
+    {
+     "p": "A",
+     "t": "No. La supresión no procede cuando el tratamiento es necesario para cumplir una obligación legal, una misión de interés público, por salud pública o para archivo. La historia clínica se conserva por ley."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo se ejercen? ¿Hay que ir en persona?"
+    },
+    {
+     "p": "A",
+     "t": "Directamente o por medio de representante, legal o voluntario. El responsable tiene que informar de los medios, que deben ser fácilmente accesibles, y no puede negarse porque uses otro medio. Y algo que salió en la Junta en 2026: la prueba de que se ha respondido recae sobre el responsable. Artículo 12.4."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en cuánto tiempo me tienen que contestar? ¿Tres meses, como en un procedimiento?"
+    },
+    {
+     "p": "A",
+     "t": "No. Un mes desde la recepción. Se puede prorrogar otros dos meses si hay complejidad o muchas solicitudes, avisando dentro del primer mes. Si no se atiende, en un mes te deben decir por qué y que puedes reclamar."
+    },
+    {
+     "p": "B",
+     "t": "Un mes más dos. ¿Y cuesta dinero?"
+    },
+    {
+     "p": "A",
+     "t": "Es gratuito. Solo si las solicitudes son manifiestamente infundadas o excesivas, por ejemplo repetitivas, se puede cobrar un canon razonable o negarse, y el responsable tiene que demostrarlo."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuántas veces puedo pedir el acceso?"
+    },
+    {
+     "p": "A",
+     "t": "Ejercerlo más de una vez en seis meses puede considerarse repetitivo, salvo causa legítima. Artículo 13.3 de la LO 3/2018. Y no lo confundas con los doce meses de la historia clínica en Castilla y León, que veremos otro día."
+    },
+    {
+     "p": "B",
+     "t": "Seis meses en general, doce en historia clínica. ¿Los días son hábiles o naturales?"
+    },
+    {
+     "p": "A",
+     "t": "La disposición adicional tercera de la LO 3/2018 dice que los días son hábiles, sin sábados, domingos ni festivos. Y los meses, de fecha a fecha."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es eso del bloqueo?"
+    },
+    {
+     "p": "A",
+     "t": "Cuando se rectifican o suprimen datos, el responsable los bloquea: los aparta para que nadie los trate ni los vea, salvo jueces, Fiscal o autoridades que puedan exigir responsabilidades, y solo mientras estas prescriben. Luego se destruyen. Artículo 32."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si un menor quiere ejercer sus derechos?"
+    },
+    {
+     "p": "A",
+     "t": "Los padres o tutores pueden ejercerlos en cualquier caso en nombre de los menores de catorce años. Artículo 12.6."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los datos de alguien que ha fallecido?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 3. Los familiares o personas vinculadas de hecho y los herederos pueden pedir acceso, rectificación o supresión. Salvo que el fallecido lo prohibiera expresamente o lo diga una ley. Ojo: una ley, no un reglamento. Y aunque lo prohibiera, los herederos pueden acceder a los datos patrimoniales."
+    },
+    {
+     "p": "B",
+     "t": "Si no me hacen caso, ¿dónde reclamo?"
+    },
+    {
+     "p": "A",
+     "t": "Puedes ir primero, voluntariamente, al delegado de protección de datos, que contesta en dos meses. O directamente a la Agencia Española de Protección de Datos. Si la reclamación es solo por no atender un derecho, la Agencia tiene seis meses para resolver, y si no, puedes entenderla estimada. Y siempre puedes ir a los tribunales y pedir indemnización."
+    },
+    {
+     "p": "B",
+     "t": "Pongamos un caso: un vecino viene al registro del Ayuntamiento y pide ver qué datos suyos tenemos."
+    },
+    {
+     "p": "A",
+     "t": "Le facilitas el medio para pedirlo, normalmente un formulario o la sede electrónica. Lo registras. Se responde en un mes, gratis. Y si es la tercera vez en cuatro meses sin motivo, se podría considerar repetitivo, pero hay que justificarlo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la limitación del tratamiento cómo se ve en la práctica?"
+    },
+    {
+     "p": "A",
+     "t": "Los datos se marcan para que no se usen mientras se resuelve, por ejemplo, si son exactos o no. Y el artículo 16 de la LO 3/2018 exige que esa limitación conste claramente en los sistemas del responsable."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: los derechos son acceso, rectificación, supresión, limitación, portabilidad, oposición y no a decisiones automatizadas; la portabilidad está en el artículo 17 de la LO 3/2018. Dos: se responde en un mes, prorrogable dos más, gratis, y la prueba de haber respondido es del responsable. Tres: acceso repetitivo, más de una vez en seis meses; y los padres ejercen los derechos de los menores de catorce."
+    },
+    {
+     "p": "B",
+     "t": "Diecisiete, un mes más dos, seis meses, catorce años. Me lo apunto."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "Obligaciones, brechas, delegado de protección de datos y sanciones",
+   "temas": {
+    "sacyl-aux": [
+     5
+    ],
+    "sacyl-adm": [
+     12
+    ],
+    "jcyl-aux": [
+     23
+    ],
+    "ayto-aux": [
+     25
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hoy vemos qué tiene que hacer quien trata datos y qué pasa si no lo hace."
+    },
+    {
+     "p": "B",
+     "t": "Empecemos por las obligaciones."
+    },
+    {
+     "p": "A",
+     "t": "La base es la responsabilidad proactiva: aplicar medidas técnicas y organizativas adecuadas al riesgo y poder demostrarlo. Y pensar la privacidad desde el diseño y por defecto."
+    },
+    {
+     "p": "B",
+     "t": "¿Hay que llevar algún registro?"
+    },
+    {
+     "p": "A",
+     "t": "El registro de actividades de tratamiento, por escrito, que puede ser electrónico. Y las Administraciones, además, tienen que publicar un inventario de sus actividades de tratamiento, accesible por medios electrónicos, con su base legal. Artículo 31 de la LO 3/2018. La Junta lo publica en el Portal de Gobierno Abierto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si la Administración contrata a una empresa que maneja datos?"
+    },
+    {
+     "p": "A",
+     "t": "Esa empresa es encargada del tratamiento. Hace falta un contrato por escrito: trata los datos solo siguiendo instrucciones, garantiza la confidencialidad de su personal, no subcontrata sin autorización, y al terminar devuelve o destruye los datos. Que el encargado acceda a los datos no se considera comunicación de datos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si la empresa usa los datos para lo suyo?"
+    },
+    {
+     "p": "A",
+     "t": "Entonces pasa a ser responsable, con todas las consecuencias."
+    },
+    {
+     "p": "B",
+     "t": "Ahora las brechas. ¿Qué es una brecha?"
+    },
+    {
+     "p": "A",
+     "t": "Una violación de seguridad: pérdida, destrucción, alteración o acceso no autorizado. Un ejemplo típico: mandar por correo un listado de pacientes a quien no debía. El responsable notifica a la autoridad de control sin dilación y, si es posible, antes de setenta y dos horas desde que lo sabe. Y a los afectados, si hay alto riesgo."
+    },
+    {
+     "p": "B",
+     "t": "Setenta y dos horas. Por eso hay que avisar enseguida."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Si tú cometes un error, avisa al momento a tu responsable: el reloj ya corre. Y se documentan todas las brechas, aunque no se notifiquen."
+    },
+    {
+     "p": "B",
+     "t": "Vamos al delegado de protección de datos. ¿Lo tiene que tener todo el mundo?"
+    },
+    {
+     "p": "A",
+     "t": "Toda autoridad u organismo público, sí. Es decir, toda Administración. La LO 3/2018 añade más entidades: colegios profesionales, centros docentes, universidades, entidades financieras, y los centros sanitarios obligados a llevar historias clínicas, salvo los profesionales que trabajan a título individual."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién le manda al delegado?"
+    },
+    {
+     "p": "A",
+     "t": "Nadie en sus funciones. No recibe instrucciones. No puede ser removido ni sancionado por hacer su trabajo, salvo dolo o negligencia grave. Tiene acceso a los datos. Y es el interlocutor con la Agencia."
+    },
+    {
+     "p": "B",
+     "t": "Y si se equivoca le sancionan como a todos."
+    },
+    {
+     "p": "A",
+     "t": "No. Y esta pregunta cayó en Sacyl Administrativo 2026. El artículo 70.2 dice que el régimen sancionador no se aplica al delegado de protección de datos. Sí se aplica a responsables, encargados, representantes de los no establecidos en la Unión, entidades de certificación y entidades de supervisión de códigos de conducta."
+    },
+    {
+     "p": "B",
+     "t": "El delegado queda fuera. ¿Y la Agencia?"
+    },
+    {
+     "p": "A",
+     "t": "La Agencia Española de Protección de Datos es una autoridad administrativa independiente, con personalidad jurídica propia. Se relaciona con el Gobierno a través del Ministerio de Justicia. Su Presidencia tiene un mandato de cinco años, renovable una vez. Y sus actos se recurren ante la Sala de lo Contencioso de la Audiencia Nacional."
+    },
+    {
+     "p": "B",
+     "t": "¿Castilla y León tiene agencia propia?"
+    },
+    {
+     "p": "A",
+     "t": "Ni las preguntas ni el tema oficial de la ECLAP citan ninguna, y no hemos localizado norma que la cree; la competente que aparece es la Agencia Española."
+    },
+    {
+     "p": "B",
+     "t": "Infracciones. ¿Cómo se clasifican?"
+    },
+    {
+     "p": "A",
+     "t": "Muy graves, que prescriben a los tres años: por ejemplo, vulnerar los principios, tratar sin base legal o vulnerar el deber de confidencialidad. Graves, a los dos años: por ejemplo, no tener medidas de seguridad o no designar delegado cuando es obligatorio. Leves, al año: las formales."
+    },
+    {
+     "p": "B",
+     "t": "Y las sanciones igual: tres, dos y uno según sean muy graves, graves o leves."
+    },
+    {
+     "p": "A",
+     "t": "Ahí está la trampa. La sanción prescribe según su importe, no según la infracción. Artículo 78. Hasta cuarenta mil euros, un año. De cuarenta mil uno a trescientos mil, dos años. Más de trescientos mil, tres años. En Sacyl 2026 preguntaron por una sanción de sesenta mil euros: dos años."
+    },
+    {
+     "p": "B",
+     "t": "Infracción por gravedad, sanción por importe. ¿Y las multas máximas del RGPD?"
+    },
+    {
+     "p": "A",
+     "t": "Hasta diez millones o el dos por ciento del volumen de negocio mundial, o hasta veinte millones o el cuatro por ciento, según la infracción. Se aplica la cuantía mayor."
+    },
+    {
+     "p": "B",
+     "t": "Entonces un Ayuntamiento puede recibir una multa de veinte millones."
+    },
+    {
+     "p": "A",
+     "t": "No. Artículo 77. A las Administraciones no se les multa. La autoridad declara la infracción, ordena corregirla, y puede proponer actuaciones disciplinarias contra el personal responsable. Si hay autoridades o directivos que desoyeron informes técnicos, se publica una amonestación con el nombre del cargo. Y se comunica al Defensor del Pueblo o, aquí, al Procurador del Común."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que quien acaba respondiendo es el empleado."
+    },
+    {
+     "p": "A",
+     "t": "Por la vía disciplinaria, sí. Por eso nos lo tomamos en serio."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es la evaluación de impacto?"
+    },
+    {
+     "p": "A",
+     "t": "Un análisis previo obligatorio cuando un tratamiento puede suponer un alto riesgo. Por ejemplo, tratar a gran escala datos de salud, como la historia clínica electrónica. Se hace antes de empezar y con el consejo del delegado de protección de datos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué medidas de seguridad aplica la Administración?"
+    },
+    {
+     "p": "A",
+     "t": "Las del Esquema Nacional de Seguridad, según la disposición adicional primera de la LO 3/2018. En el día a día: contraseñas que no se comparten, bloquear la pantalla al levantarte, no dejar papeles en la impresora y cifrar lo que sale fuera."
+    },
+    {
+     "p": "B",
+     "t": "¿El nombramiento del delegado se comunica a alguien?"
+    },
+    {
+     "p": "A",
+     "t": "A la Agencia o a la autoridad autonómica, en diez días, igual que su cese. Y sus datos de contacto se publican."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: brecha de seguridad, a la autoridad en setenta y dos horas, y a los afectados si hay alto riesgo. Dos: toda Administración necesita delegado de protección de datos, que no puede ser sancionado por sus funciones y al que no se aplica el régimen sancionador. Tres: las sanciones prescriben por importe, cuarenta mil y trescientos mil son las fronteras, y a las Administraciones no se les multa, se declara la infracción."
+    },
+    {
+     "p": "B",
+     "t": "Setenta y dos horas, delegado fuera, sesenta mil son dos años. Gracias."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "titulo": "Datos en la oficina: videovigilancia, publicaciones, derechos digitales y el Decreto 22/2021",
+   "temas": {
+    "sacyl-adm": [
+     12
+    ],
+    "jcyl-aux": [
+     23
+    ],
+    "ayto-aux": [
+     25
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hoy vamos a lo práctico: cámaras, listas de admitidos, el ordenador del trabajo y las obligaciones del personal de la Junta."
+    },
+    {
+     "p": "B",
+     "t": "Empecemos por las cámaras. En mi centro hay cámaras en la entrada."
+    },
+    {
+     "p": "A",
+     "t": "Se permiten para preservar la seguridad de personas, bienes e instalaciones. Artículo 22 de la LO 3/2018. De la vía pública solo se graba lo imprescindible. Y nunca el interior de un domicilio."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuánto tiempo se guardan las imágenes? Creo que dos meses."
+    },
+    {
+     "p": "A",
+     "t": "Lo que dice el texto vigente del artículo 22.3 es un mes como máximo desde la captación. Te lo digo porque una plantilla de Sacyl de 2023 dio por buena una opción con dos meses, pero el artículo no ha cambiado desde 2018 y dice un mes. Si hay imágenes de un delito, se entregan a la autoridad en setenta y dos horas."
+    },
+    {
+     "p": "B",
+     "t": "Un mes. ¿Y hay que avisar de que se graba?"
+    },
+    {
+     "p": "A",
+     "t": "Con un cartel o dispositivo informativo visible: que existe el tratamiento, quién es el responsable y cómo ejercer los derechos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las cámaras para controlar a los trabajadores?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 89. Se pueden usar para el control laboral, informando antes a los trabajadores y a sus representantes. Nunca en vestuarios, aseos, comedores o zonas de descanso. Y la grabación de sonido, solo si hay riesgos relevantes y con proporcionalidad."
+    },
+    {
+     "p": "B",
+     "t": "Vamos a las publicaciones. Cuando sale una lista de admitidos, ¿cómo aparezco?"
+    },
+    {
+     "p": "A",
+     "t": "Disposición adicional séptima. Con nombre y apellidos y cuatro cifras numéricas aleatorias del DNI, NIE o pasaporte. Si son muchas personas, las cifras se alternan."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en una notificación por anuncio en el BOE, porque no me han encontrado en casa?"
+    },
+    {
+     "p": "A",
+     "t": "Ahí al revés: solo el número completo del documento, sin nombre. Lo que nunca se hace es poner nombre y apellidos junto con el DNI completo. Esto salió en el Ayuntamiento de Salamanca en 2021."
+    },
+    {
+     "p": "B",
+     "t": "Publicación, nombre más cuatro cifras. Anuncio, DNI completo sin nombre."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. Y el Gobierno debe impulsar un protocolo para que estas publicaciones no pongan en riesgo a las víctimas de violencia de género."
+    },
+    {
+     "p": "B",
+     "t": "Ahora los derechos digitales. ¿Me pueden mirar el correo del trabajo?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 87. Los trabajadores y los empleados públicos tienen derecho a la intimidad en el uso de los dispositivos que les da el empleador. Pero el empleador puede acceder a su contenido solo para controlar que se cumplen las obligaciones laborales o estatutarias y para garantizar la integridad de los dispositivos. Y debe fijar criterios de uso e informar."
+    },
+    {
+     "p": "B",
+     "t": "¿Y lo de no contestar correos por la noche?"
+    },
+    {
+     "p": "A",
+     "t": "Es la desconexión digital, artículo 88. Derecho a no conectarse fuera del horario, para respetar el descanso, los permisos y las vacaciones. El empleador hace una política interna, oyendo a los representantes, con formación sobre la fatiga informática. Especialmente importante en el teletrabajo."
+    },
+    {
+     "p": "B",
+     "t": "Ahora la Junta. ¿Qué es el Decreto 22/2021?"
+    },
+    {
+     "p": "A",
+     "t": "El Decreto 22/2021, de 30 de septiembre, que aprueba la política de seguridad de la información y protección de datos de la Administración de la Comunidad de Castilla y León. Sus artículos 22 y 27 han caído en la Junta varias veces. Se publicó en el BOCYL el 4 de octubre de 2021. Ojo en Sacyl: la Gerencia Regional de Salud debe tener su propia política, y mientras tanto se aplica este decreto."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué dice el 22?"
+    },
+    {
+     "p": "A",
+     "t": "Que los medios digitales que se ponen a disposición del personal se destinan exclusivamente al cumplimiento de sus obligaciones laborales o estatutarias. Y que la Administración puede acceder a los contenidos de los medios digitales de titularidad pública, con medidas idóneas, necesarias y proporcionales."
+    },
+    {
+     "p": "B",
+     "t": "Idóneas, necesarias y confidenciales."
+    },
+    {
+     "p": "A",
+     "t": "No. Proporcionales. Confidenciales es la opción trampa. Otras falsas: que puede acceder a medios de titularidad pública y privada, o que hay que pactarlo en la negociación colectiva. Idóneas, necesarias y proporcionales, y solo medios públicos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el 27?"
+    },
+    {
+     "p": "A",
+     "t": "Obligaciones del personal. Acceder a los datos solo cuando tengas autorización por tus funciones y guardar el deber de confidencialidad sobre lo que conozcas. El artículo 27.2 añade: usar los datos solo para su finalidad, no compartir contraseñas, custodiar los papeles, pedir autorización antes de llevarte datos en un dispositivo portátil o fuera de la oficina, y no usar los medios para otros fines."
+    },
+    {
+     "p": "B",
+     "t": "Dame un ejemplo de los que te pillan."
+    },
+    {
+     "p": "A",
+     "t": "Una compañera te dice: mira en la aplicación si el vecino de mi madre ha pedido la ayuda. Tú tienes acceso técnico, pero no autorización para ese fin. Te niegas. Eso es cumplir el artículo 27 y el principio de limitación de la finalidad."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién es responsable del tratamiento en la Junta?"
+    },
+    {
+     "p": "A",
+     "t": "Los titulares de los centros directivos. Y hay un delegado de protección de datos en cada consejería, organismo autónomo y ente público, aunque puede haber uno único para una consejería y sus entidades."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la Ley 39/2015 dice algo de esto?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 13.h reconoce a las personas el derecho a la protección de sus datos, y en particular a su seguridad y confidencialidad en los sistemas de las Administraciones."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: videovigilancia, supresión en un mes y entrega a la autoridad en setenta y dos horas, con cartel informativo. Dos: publicar un acto, nombre y cuatro cifras aleatorias; notificar por anuncio, solo el DNI completo. Tres: Decreto 22/2021, medios digitales solo para el trabajo, acceso con medidas idóneas, necesarias y proporcionales, y el personal accede solo con autorización y con deber de confidencialidad."
+    },
+    {
+     "p": "B",
+     "t": "Un mes, cuatro cifras, y proporcionales, no confidenciales. Perfecto."
+    }
+   ]
+  },
+  {
+   "id": "ep5",
+   "titulo": "Datos de salud y el Decreto 101/2005 de historia clínica",
+   "temas": {
+    "sacyl-aux": [
+     5,
+     10
+    ],
+    "sacyl-adm": [
+     11,
+     12
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Este episodio es para Sacyl. Datos de salud y el Decreto 101/2005 de historia clínica de Castilla y León."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué los datos de salud son tan especiales?"
+    },
+    {
+     "p": "A",
+     "t": "Porque son una categoría especial del artículo 9 del RGPD, como los genéticos, los biométricos, la religión o la orientación sexual. En principio está prohibido tratarlos, salvo excepciones. Una de ellas: diagnóstico, asistencia sanitaria y gestión de los servicios sanitarios, por profesionales sujetos a secreto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en qué ley se apoya Sacyl para tratarlos sin mi consentimiento?"
+    },
+    {
+     "p": "A",
+     "t": "La LO 3/2018 exige una norma con rango de ley, y su disposición adicional decimoséptima cita varias: la Ley General de Sanidad, la Ley de Prevención de Riesgos Laborales y la Ley 41/2002 de autonomía del paciente, entre otras. Y como los centros obligados a llevar historias clínicas tratan estos datos, deben tener delegado de protección de datos."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué dice la Ley 41/2002 sobre intimidad?"
+    },
+    {
+     "p": "A",
+     "t": "Que toda persona tiene derecho a la confidencialidad de sus datos de salud y a que nadie acceda sin autorización amparada por la ley. Artículo 7. Y el artículo 16: acceden los profesionales que la atienden; el personal de administración y gestión, solo a los datos relacionados con sus funciones; y todo el que accede queda sujeto al deber de secreto."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que yo, como auxiliar administrativo, no puedo ver la historia entera."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Y el Decreto 101/2005 lo concreta en su artículo 13: el personal sanitario implicado tiene acceso pleno, y el personal no sanitario, solo a los datos imprescindibles para sus funciones. Habrá niveles de acceso."
+    },
+    {
+     "p": "B",
+     "t": "¿Está vigente ese decreto? Es de 2005."
+    },
+    {
+     "p": "A",
+     "t": "Sí. Se publicó en el BOCYL de 28 de diciembre de 2005 y la recopilación normativa de la Consejería de Sanidad lo recoge sin modificaciones ni derogación. Su preámbulo cita la ley de datos de 1999; hoy esas referencias se entienden hechas al RGPD y a la LO 3/2018."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué pone en la carpeta de la historia?"
+    },
+    {
+     "p": "A",
+     "t": "Solo tres cosas: el centro, el nombre y apellidos del paciente y el número de historia. Artículo 8.2. Así, si la carpeta se queda en un carro, nadie ve el diagnóstico."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los centros controlan quién entra en una historia?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. Deben dejar constancia de todo acceso a cada historia, de modo que se sepa quién, cuándo y para qué. Salió en Sacyl Administrativo en 2023."
+    },
+    {
+     "p": "B",
+     "t": "Pasemos al paciente. ¿Cómo pide su historia?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 14. Por escrito. Si pide copia, la solicitud o la recogida tienen que ser presenciales, con identificación. No se le dan datos de terceros ni las anotaciones subjetivas de los profesionales. Y puede hacerlo por representante debidamente acreditado."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cada cuánto puede pedirla? Seis meses, como en la ley de datos."
+    },
+    {
+     "p": "A",
+     "t": "Aquí no. El Decreto 101/2005 dice que, salvo causa justificada, no puede volver a acceder a los mismos datos hasta pasados doce meses desde el acceso anterior. Artículo 14.4. Salió en Sacyl Auxiliar en noviembre de 2026."
+    },
+    {
+     "p": "B",
+     "t": "Doce en la historia clínica, seis en el acceso general. Siempre me lío."
+    },
+    {
+     "p": "A",
+     "t": "Truco: la historia clínica es más larga, doce. ¿Y los menores? Con dieciséis años cumplidos, la historia no se da a sus padres sin su autorización, salvo que tengan que completar su capacidad. Y los menores de dieciséis con madurez suficiente pueden prohibir el acceso de su representante. Artículo 15."
+    },
+    {
+     "p": "B",
+     "t": "Catorce en la LO 3/2018 y dieciséis en la historia clínica."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. Ahora la conservación. La documentación clínica se conserva como mínimo cinco años desde el alta de cada proceso o desde el fallecimiento. Artículo 21 del Decreto y artículo 17 de la Ley 41/2002. Salió en Sacyl Administrativo 2026."
+    },
+    {
+     "p": "B",
+     "t": "Y pasados cinco años se destruye todo."
+    },
+    {
+     "p": "A",
+     "t": "No todo. Algunos documentos se conservan indefinidamente: el consentimiento informado, el informe de alta, los informes de quirófano o del parto, de anestesia, de exploraciones complementarias, de anatomía patológica y la necropsia. En el examen de 2026 la respuesta fue el informe clínico de alta. Y cuando se destruye algo, hay que garantizar la completa eliminación."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es la documentación pasiva?"
+    },
+    {
+     "p": "A",
+     "t": "La de pacientes fallecidos o sin actividad asistencial en cinco años. En atención especializada, tres años. Artículo 19."
+    },
+    {
+     "p": "B",
+     "t": "Y la custodia, ¿de quién es?"
+    },
+    {
+     "p": "A",
+     "t": "De la dirección del centro, y la gestiona el servicio de admisión y documentación clínica. Artículo 18."
+    },
+    {
+     "p": "B",
+     "t": "Pon un caso de ventanilla."
+    },
+    {
+     "p": "A",
+     "t": "Un paciente llama por teléfono y pide que le leas su último análisis. No das datos clínicos por teléfono sin comprobar la identidad, y además no son imprescindibles para tu función. Le indicas cómo pedir el acceso o la copia por escrito, con identificación presencial si quiere copia, o le derivas a su profesional. Y si un familiar pregunta por el diagnóstico de otra persona, la respuesta es la misma: la información es del paciente."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si soy yo quien mira, por curiosidad, la historia de un vecino?"
+    },
+    {
+     "p": "A",
+     "t": "Vulneras el deber de confidencialidad y la limitación de la finalidad. El acceso queda registrado. Y es una falta disciplinaria."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Una: los datos de salud son categoría especial, y el personal no sanitario accede solo a los datos imprescindibles, con constancia de cada acceso. Dos: el paciente pide su historia por escrito, sin datos de terceros ni anotaciones subjetivas, y no puede repetir el acceso a los mismos datos hasta pasados doce meses. Tres: conservación mínima de cinco años; el informe de alta y el consentimiento informado, indefinidamente; pasiva a los cinco años, tres en especializada."
+    },
+    {
+     "p": "B",
+     "t": "Imprescindibles, doce meses, cinco años e informe de alta para siempre. Gracias, Lucía."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1180 @@
+Promoción Interna al Cuerpo Auxiliar de la
+Administración de Castilla y León
+
+TEMA 6
+
+
+
+
+                    1
+Promoción Interna al Cuerpo Auxiliar
+                                                                     Tema 06
+de la Administración de Castilla y León                             2 de 30                                                                         2 de 30
+
+
+
+
+   TABLA DE CONTENIDO
+
+   1.         INTRODUCCIÓN.............................................................................................................................. 3
+
+   2.        HARDWARE Y SOFTWARE .......................................................................................................... 4
+        2.1.     HARDWARE: ELEMENTOS DE UN ORDENADOR .............................................................. 5
+        2.1.1. Hardware: periféricos ................................................................................................................... 6
+        2.2.     SOFTWARE ................................................................................................................................ 6
+        2.2.1. Software: el sistema operativo...................................................................................................... 7
+        2.2.1.1.   Tipos de sistemas operativos ................................................................................................... 7
+        2.2.2. Inteligencia Artificial. .................................................................................................................. 8
+
+   3.        WINDOWS 11: INTERFACE ........................................................................................................ 10
+        3.1.    WINDOWS: EXPLORADOR DE ARCHIVOS ........................................................................ 14
+        3.1.1. Crear una nueva carpeta ............................................................................................................. 16
+        3.1.2. Renombrar una carpeta o un archivo. ......................................................................................... 17
+        3.1.3. Duplicar o mover archivos y carpetas ........................................................................................ 17
+        3.1.4. Accesos rápidos de teclado de Windows. ................................................................................... 19
+
+   4.      SEGURIDAD INFORMÁTICA: BUENAS PRÁCTICAS CON USUARIOS Y
+   CONTRASEÑAS ......................................................................................................................................... 23
+      4.1.    SEGURIDAD INFORMÁTICA: MANTENIENDO SEGURA NUESTRA CONTRASEÑA
+      EN EL PUESTO DE TRABAJO .............................................................................................................. 24
+      4.1.1. Confidencialidad de la contraseña .............................................................................................. 24
+      4.1.2. Seguridad de la contraseña ......................................................................................................... 24
+      4.1.3. Compartir la contraseña.............................................................................................................. 24
+      4.1.4. Bloqueo de nuestro equipo ......................................................................................................... 25
+      4.1.5. Apagado de nuestro equipo ........................................................................................................ 25
+      4.2.    SEGURIDAD INFORMÁTICA: CORREOS ELECTRÓNICOS ENGAÑOSOS .................... 26
+      4.3.    SEGURIDAD INFORMÁTICA: MANTENER LA DIRECCIÓN DE CORREO
+      ELECTRÓNICO DE TRABAJO PRIVADA ........................................................................................... 26
+      4.4.    SEGURIDAD INFORMÁTICA: ARCHIVOS Y CADENAS DE MENSAJES ....................... 26
+      4.5.    SEGURIDAD INFORMÁTICA: ARCHIVOS PELIGROSOS Y DESCARGAS NO
+      AUTORIZADAS ...................................................................................................................................... 27
+      4.6.    SEGURIDAD INFORMÁTICA: OTROS CONCEPTOS FUNDAMENTALES ..................... 27
+      4.7.    VIRUS INFORMÁTICOS. ........................................................................................................ 27
+      4.8.    SEGURIDAD INFORMÁTICA: SEGURIDAD DE LA INFORMACIÓN (COPIAS DE
+      SEGURIDAD) .......................................................................................................................................... 28
+
+
+
+
+                                                                               2
+Promoción Interna al Cuerpo Auxiliar
+                                               Tema 06
+de la Administración de Castilla y León                                   3 de 30        3 de 30
+
+
+
+                                     INFORMÁTICA     BÁSICA.   PRINCIPALES
+                                     COMPONENTES DE UN ORDENADOR.
+                                     SISTEMAS      OPERATIVOS:    ESPECIAL
+                                     REFERENCIA    A   WINDOWS    10.   EL
+                                     EXPLORADOR DE WINDOWS 10. GESTIÓN DE
+                                     CARPETAS Y ARCHIVOS. NOCIONES BÁSICAS
+                                     DE SEGURIDAD INFORMÁTICA.
+
+
+                                          1.   INTRODUCCIÓN
+
+         A lo largo de este tema se detallan los fundamentos principales de la informática hoy en
+   día: componentes de un ordenador, periféricos y sistemas operativos. Además, se aprenderá a
+   utilizar de forma básica y eficiente el sistema de archivos de un Sistema Operativo moderno:
+   Windows 11. Por último, se darán unas nociones y conceptos básicos de seguridad informática
+   y buenas prácticas.
+
+
+                             Los ordenadores surgieron respondiendo a la necesidad del
+                            hombre de hacer su trabajo de forma más fácil, rápida y cómoda.
+                            Los primeros ordenadores eran grandes máquinas que ocupaban
+                            mucho espacio, y únicamente disponían de ellas instituciones y
+                            empresas. Fue en 1981 cuando IBM comercializó un ordenador de
+                            tamaño reducido, pensado para que cualquier persona pudiese
+                            disponer de él en sus hogares. Se llamó Personal Computer, o PC,
+   que es el nombre con el que se denominan los ordenadores actualmente de forma muy
+   habitual.
+        La informática se podría definir como “La ciencia encargada del tratamiento automático
+   de la información”. En el tratamiento de dicha información utilizaremos “Sistemas de
+   información”.
+         En los sistemas de información distinguimos los siguientes elementos:
+        • Datos. La entrada que el sistema toma para producir información.
+        • Hardware. Son los ordenadores y el conjunto de periféricos utilizados, lo físico que
+            podemos tocar.
+Promoción Interna al Cuerpo Auxiliar
+                                             Tema 06
+de la Administración de Castilla y León                                    4 de 30       4 de 30
+
+
+
+        •   Software. Conjunto de instrucciones que le indican a los ordenadores como procesar
+            los datos de entrada, estos son los sistemas operativos y los programas que funcionan
+            sobre él.
+        •   Telecomunicaciones. Elementos hardware/software que permiten la interoperación
+            entre los sistemas de información.
+        •   Recursos Humanos. Usuarios y profesionales de los sistemas de información que
+            diseñan operan y mantienen los sistemas de información.
+        •   Procedimientos. Protocolos, métodos y normas para conseguir los fines con una
+            máxima eficiencia y seguridad.
+
+       El recurso más utilizado a nivel de trabajo hoy en día es el ordenador personal ya sea de
+   sobremesa, portátil, etc.
+       En la actualidad, existen diferentes tipos de ordenadores y dispositivos informáticos
+   pensados para el uso personal:
+      • Ordenador de escritorio o sobremesa: ordenadores diseñados para permanecer en
+          una ubicación fija, cómo un despacho u oficina.
+      • Ordenador portátil: en ocasiones llamados laptop, son ordenadores de tamaño mucho
+          más reducido, que integran todo lo necesario para su uso de forma compacta y poder
+          ser transportados fácilmente. Disponen de batería para permitir un uso
+          completamente inalámbrico.
+      • Ultraportátiles: también llamados notebook, son un tipo de ordenadores portátiles de
+          tamaño reducido y altas prestaciones.
+      • Smartphones y tablets: son pequeños dispositivos móviles más limitados que un
+          ordenador portátil, pero que ofrecen muchas de las características de un ordenador
+          convencional, hoy en día los smartphones utilizan mayoritariamente dos sistemas
+          operativos IOS para los dispositivos Apple y Android en todos los demás, las tablets las
+          encontramos con estos mismos dos sistemas operativos al que añadimos el sistema
+          operativo Windows.
+
+
+
+                                   2.     HARDWARE Y SOFTWARE
+
+       Un ordenador se compone de un conjunto de circuitos integrados, cables y otros
+   componentes. Los periféricos también están formados por circuitos integrados, cables y otros
+   componentes. A esto se le llama hardware. Dicho de otra forma, el hardware es todo aquello
+   que es físico y podemos tocar: monitor, teclado, ratón, impresora, cables, etc.
+           El software son el sistema operativo (Conjunto de órdenes y programas que controlan
+   los procesos básicos de una computadora y permiten el funcionamiento de otros programas) y
+Promoción Interna al Cuerpo Auxiliar
+                                            Tema 06
+de la Administración de Castilla y León                                   5 de 30        5 de 30
+
+
+
+   los programas que funcionan sobre sistema operativo, haciendo para ello uso del hardware.
+   Algunos ejemplos de software son los sistemas operativos (Windows 11, Linux, IOS, Android,
+   etc.), un videojuego, un programa de tratamiento de textos, etc.
+           Por lo tanto, podemos claramente diferenciar las dos partes que se integran en el
+   ordenador: el hardware, compuesto principalmente por periféricos, circuitos y chips (circuitos
+   integrados), y el software, formado por programas y aplicaciones, que son un conjunto de
+   instrucciones que establecen qué debe hacer el ordenador al ejecutarse dicho programa.
+
+
+                        2.1. HARDWARE: ELEMENTOS DE UN ORDENADOR
+
+         Los ordenadores están formados por los siguientes componentes:
+         Componentes integrados habitualmente en la placa base que los comunica entre sí.
+        • Procesador o Microprocesador. Es el cerebro del ordenador. Se trata de un chip
+           encargado de procesar todas las órdenes, efectuar las tareas necesarias y “enviar” los
+           resultados de las tareas al periférico correspondiente, por ejemplo, la pantalla.
+        • Buses. Son los canales de comunicación entre los diferentes componentes. (ejemplo;
+           entre el la memoria y el procesador)
+        • Unidades de entrada y salida. Son los canales de comunicación con dispositivos
+           externos. Componentes que no están integrados pero si conectados a la placa base,
+           teclados, pantallas, impresoras, etc.
+        • Memoria principal (memoria RAM). Se trata de una memoria temporal que permite al
+           ordenador almacenar información necesaria para la ejecución de un programa. La
+           información almacenada en la RAM es de carácter temporal, pudiendo ser borrada por
+           un programa cuando este necesite más espacio en memoria para otras funciones o
+           puede moverse a una unidad de almacenamiento (disco duro) si es necesaria más
+           memoria. Toda la información almacenada en la memoria RAM es borrada al apagarse
+           el ordenador. (en algunos casos la memoria RAM si está integrada en la placa base).
+
+
+
+
+        •   Dispositivos de almacenamiento. Los dispositivos que almacenan la información de
+            forma permanente normalmente son los discos duros, actualmente estos discos
+Promoción Interna al Cuerpo Auxiliar
+                                             Tema 06
+de la Administración de Castilla y León                                   6 de 30        6 de 30
+
+
+
+            mayoritariamente son discos SSD, siendo más rápidos y consumiendo menos energía
+            que los anteriores que eran HDD. Aquí es donde son almacenadas las imágenes,
+            documentos, vídeos, etc. (en algunos casos están integrados en la placa base)
+        •   Fuente de alimentación: provee de electricidad a la placa base y a los demás
+            componentes internos así como a varios periféricos, teclados, ratones, etc.
+
+        2.1.1. Hardware: periféricos
+
+         Además de la unidad central, un ordenador necesita una serie de dispositivos periféricos
+   que sirven para interactuar con el medio físico, tanto para entrada de información como para
+   salida de la misma. Por tanto, podemos diferenciar tres tipos principales de periféricos:
+        • Periféricos de entrada: permiten enviar información al ordenador, estos son, por
+           ejemplo: teclado, ratón, cámara web, escáner.
+        • Periféricos de salida: permiten mostrar o extraer información desde el ordenador, por
+           ejemplo: pantalla, impresora, altavoces.
+        • Periféricos de entrada y de salida: permiten tanto la entrada
+           cómo la salida de datos en un único periférico. Algunos
+           ejemplos son los dispositivos de almacenamiento USB
+           (pendrives), las pantallas táctiles de un Smartphone y las
+           tarjetas de conexión a la red.
+
+
+
+                                          2.2.   SOFTWARE
+
+        Para hacer funcionar todos los elementos anteriores, es necesario el software. Como ya se
+   ha explicado, es la parte del ordenador que no es física (programas), y que por tanto no se
+   puede tocar. El software está formado por el Sistema Operativo (es el más básico para el
+   ordenador sin el cual no puede funcionar) y los programas o aplicaciones instaladas, aquí
+   también podemos añadir las IAs (Inteligencia Artificial) aunque por su complejidad y
+   funcionamiento es mucho más que un programa.
+        Los programas y los datos (documentos, imágenes, etc.) Pueden estar almacenados en
+   cualquier medio de almacenamiento: DVD, CD, pendrive, disco duro.
+        Un programa consiste en una serie de instrucciones que al ser ejecutadas le transmiten al
+   ordenador qué debe hacer, por ejemplo, puedes escribir un texto en un procesador de textos y
+   éste puede ser guardado, impreso, enviado por e-mail, etc. Todo ello es posible gracias a los
+   diferentes programas que mandan al ordenador las órdenes para realizar estas tareas, a partir
+   de los datos que nosotros hemos introducido en nuestro procesador de textos.
+Promoción Interna al Cuerpo Auxiliar
+                                              Tema 06
+de la Administración de Castilla y León                                  7 de 30        7 de 30
+
+
+
+       Los datos son la información que puede ser manipulada por un programa al ejecutarse,
+   pueden ser datos numéricos (número de votos, precios, etc.), documentos de texto, imágenes,
+   videos, etc.
+
+        2.2.1. Software: el sistema operativo
+
+        Para que el ordenador realice una tarea al ejecutarse un programa, debe existir un
+   intermediario que se encargue de transmitir las órdenes “el sistema operativo”.
+       Una definición de sistema operativo seria “el conjunto de órdenes y programas que
+   controlan los procesos básicos de una computadora y permiten el funcionamiento de otros
+   programas”.
+        Al encender un ordenador, se ejecuta el programa BIOS que reside en un chip instalado en
+   la placa base del ordenador (BIOS es la abreviatura de Binary Input Output System) y que
+   realiza su tarea apenas presionamos el botón de encendido del equipo. El propósito
+   fundamental del BIOS es iniciar y probar el hardware del sistema y cargar un gestor de
+   arranque o un sistema operativo desde un dispositivo de almacenamiento de datos que pone
+   en funcionamiento todas las partes del ordenador, para luego poder ser utilizadas por los
+   programas que funcionen sobre este programa principal.
+        El sistema operativo controla todo lo que puede hacer el ordenador y sus periféricos.
+   Siempre está en ejecución esperando órdenes nuestras directamente o a través de otro
+   programa. Cuando ejecutamos un programa el sistema operativo actúa de intermediario entre
+   el programa y el hardware. Es la parte clave de cualquier trabajo que realicemos en un
+   ordenador.
+
+
+        2.2.1.1.      Tipos de sistemas operativos
+
+        Existen varios sistemas operativos que se utilizan en dispositivos personales
+   (ordenadores, Tablets, etc.). Actualmente, los más instalados son Windows, Mac OS X, Unix,
+   Linux, Android y IOS:
+Promoción Interna al Cuerpo Auxiliar
+                                              Tema 06
+de la Administración de Castilla y León                                     8 de 30        8 de 30
+
+
+
+        •    Windows: es el sistema operativo más utilizado y conocido en ordenadores para uso
+             cotidiano y empresas. Está desarrollado por la compañía Microsoft. Por ello es el
+             sistema operativo que se tratará con más profundidad en este tema en su versión
+             Windows 11.
+        •    Unix: es un sistema operativo portable, multitarea y multiusuario.
+        •    Mac OS: es el sistema operativo utilizado por los ordenadores Mac fabricados por
+             Apple. Está basado en el sistema operativo UNIX. Funcionalmente es un sistema
+             operativo similar a Windows, basado en interfaz gráfica con ventanas, botones y
+             menús, actualmente están en la versión MacOS Ventura (13.1) .
+        •    Linux: es un sistema operativo gratuito y de código abierto también basado en el
+             sistema operativo UNIX, accesible y modificable de forma libre por cualquier persona.
+             El sistema operativo ha evolucionado gracias a la participación de voluntarios que han
+             ido ampliando y mejorando Linux. Han surgido diferentes distribuciones basadas en
+             Linux que siguieron distintas ramas de desarrollo y fueron enfocadas a tareas
+             diferentes, algunas de estas distribuciones no son gratuitas.
+             Algunas de las más conocidas son:
+              o Debian: una distribución enfocada a servidores (ordenadores muy potentes que
+                   proveen de servicios a otros ordenadores).
+              o Ubuntu: es una de las distribuciones de Linux más utilizada en ordenadores de
+                   sobremesa y portátiles.
+        •    Android: sistema operativo para móviles y Tablets desarrollado por Google.
+        •    iOS: es un sistema operativo móvil de la multinacional Apple desarrollado para sus
+             móviles (iPhone) y sus Tablets (iPad). No permite la instalación de iOS en hardware de
+             terceros.
+
+        2.2.2. Inteligencia Artificial.
+
+        Tenemos varias definiciones de IA, aquí tenemos una de ellas, esta definición es la que
+   nos da una de ellas de ella misma.
+         “Claro, una inteligencia artificial (IA) como yo es un sistema de software diseñado para
+         realizar tareas que normalmente requieren inteligencia humana. Estas tareas pueden
+         incluir el procesamiento del lenguaje natural, el reconocimiento de patrones, la toma de
+         decisiones y la resolución de problemas.
+         En mi caso, soy un modelo de lenguaje avanzado desarrollado por OpenAI, basado en la
+         arquitectura GPT-4. Puedo entender y generar texto en varios idiomas, responder
+         preguntas, proporcionar información, ayudar con tareas de productividad y mucho más.
+         Mi objetivo es interactuar de manera útil y amigable con los usuarios.”
+Promoción Interna al Cuerpo Auxiliar
+                                              Tema 06
+de la Administración de Castilla y León                                      9 de 30        9 de 30
+
+
+
+        Las inteligencias artificiales (IA) están basadas en varios principios y tecnologías clave.
+   Aquí te explico algunos de los más importantes:
+      • Algoritmos de Aprendizaje Automático (Machine Learning): Estos algoritmos permiten
+           a las IA aprender de los datos. Existen diferentes tipos de aprendizaje, como el
+           aprendizaje supervisado, no supervisado y por refuerzo.
+      • Redes Neuronales Artificiales: Inspiradas en el cerebro humano, estas redes consisten
+           en capas de nodos (neuronas) que procesan la información. Las redes neuronales
+           profundas (Deep Learning) son una subcategoría que utiliza muchas capas para
+           aprender representaciones complejas de los datos.
+      • Procesamiento del Lenguaje Natural (NLP): Esta tecnología permite a las IA entender y
+           generar lenguaje humano. Incluye tareas como el análisis de sentimientos, la
+           traducción automática y la generación de texto.
+      • Visión por Computadora: Permite a las IA interpretar y comprender imágenes y videos.
+           Se utiliza en aplicaciones como el reconocimiento facial, la conducción autónoma y el
+           análisis de imágenes médicas.
+      • Algoritmos de Optimización: Estos algoritmos ayudan a mejorar el rendimiento de los
+           modelos de IA ajustando sus parámetros para minimizar errores y maximizar la
+           precisión.
+
+        Estas tecnologías y principios trabajan juntos para crear sistemas de IA capaces de realizar
+   tareas complejas y mejorar con el tiempo.
+         Existen diferentes IAs podemos clasificarlas por sus fines:
+        • Inteligencia artificial generativa. pueden generar texto, imágenes y otros tipos de
+            contenido a partir de datos de entrada. Utilizan modelos avanzados de aprendizaje
+            automático para crear respuestas coherentes y contextualmente relevantes basadas
+            en la información que se le proporciona (ChatGPT-4, Copilot, etc.)
+        • Inteligencia artificial general (AGI, por sus siglas en inglés) es un concepto más amplio
+            y ambicioso. Se refiere a una IA que tiene la capacidad de entender, aprender y aplicar
+            conocimientos de manera similar a un ser humano en una amplia variedad de tareas.
+            La AGI aún es un objetivo a largo plazo en el campo de la inteligencia artificial y no se
+            ha logrado completamente.
+        • Inteligencias artificiales específicas, están diseñada para abordar problemas y tareas
+            específicas dentro de su campo, utilizando técnicas y algoritmos adaptados a sus
+            necesidades particulares como pueden ser:
+             o Medicina: IA para diagnóstico médico, análisis de imágenes médicas, desarrollo de
+                 fármacos y asistencia en cirugías.
+             o Automoción: IA para vehículos autónomos, sistemas de asistencia al conductor y
+                 optimización de rutas.
+Promoción Interna al Cuerpo Auxiliar
+                                                  Tema 06
+de la Administración de Castilla y León                                    10 de 30       10 de 30
+
+
+
+                                   3.      WINDOWS 11: INTERFACE
+
+        La interface de Windows está basada en elementos como ventanas, iconos y botones. Por
+   lo tanto, cualquier programa que se ejecute en Windows hará uso de estos elementos para su
+   interfaz de usuario.
+       La interface de Windows 11 como la mayoría de sus vistas se puede configurar
+   adecuándolas a nuestro uso, en este tema mostramos la configuración por defecto.
+         Todas las acciones
+   que realicemos en
+   Windows se llevarán a
+   cabo principalmente a
+   través de clics (o doble
+   clic) del ratón sobre los
+   iconos. Por ejemplo,
+   para abrir una carpeta y
+   ver su contenido, o
+   ejecutar un programa.
+        El         interface
+   principal de Windows
+   11 es “el escritorio”, el escritorio es la pantalla que se nos abre cuando iniciamos sesión en
+   Windows, consta de un parte principal donde se encuentran los iconos, estos pueden ser de
+   accesos a programas, accesos directos, carpetas, archivos, etc. y otra parte inferior donde
+   encontramos la barra de tareas que podremos ocultar para disponer de más espacio en la
+   pantalla.
+         La barra de tareas contiene los siguientes componentes:
+        • Panel de widgets.
+        • Botón de inicio: despliega programas anclados al inicio, todas las aplicaciones, botones
+            de apagar, configuración, etc.
+        • Cuadro de búsqueda: búsqueda de archivos, carpetas, etc. Se puede ocultar o cambiar
+            por un icono de búsqueda.
+        • Vista de tareas: muestra las aplicaciones abiertas por el usuario y permite cambiar con
+            facilidad entre las diversas aplicaciones abiertas.
+        • Iconos: muestra los iconos anclados a la barra de tareas y los iconos de aplicaciones
+            abiertas.
+
+
+             Aplicación abierta           , aplicación anclada
+Promoción Interna al Cuerpo Auxiliar
+                                              Tema 06
+de la Administración de Castilla y León                                     11 de 30       11 de 30
+
+
+
+        •    Área de notificaciones o Centro de notificaciones: muestra información sobre el estado
+             de los programas, incluyendo los que se ejecutan detrás del escritorio (programas que
+             no necesitan interactuar con el usuario).
+        •    Barra de mostrar escritorio, a la derecha del todo se muestra una pequeña línea que
+             nos muestra el escritorio si la cliqueamos.
+
+        Vamos a ampliar la información sobre el Menú de inicio de Windows ya que tiene varias
+   funciones importantes. El menú Inicio, que contiene todas las aplicaciones, la configuración y
+   los archivos, le puedes abrir pinchando en el botón de inicio      o desde el teclado
+   pulsando la tecla    . Cuando seleccionamos el botón de inicio, se nos despliega una ventana
+   que costa de cuatro partes:
+       • En la primera encontramos el cuadro de búsqueda.
+       • En la segunda se muestran todas las aplicaciones ancladas al Menú de inicio y el botón
+          “Todos” que al seleccionarle nos muestra todas las aplicaciones.
+       • La tercera nos muestra lo que llama “Recomendaciones” que puede mostrar tanto
+          archivos como aplicaciones. Esta sección incluye los últimos elementos que has
+          abierto, aplicaciones añadidas recientemente y otros accesos directos que el sistema
+          considera relevantes para ti.
+       • La cuarta nos muestra el icono de la cuenta de usuario que te ofrece cerrar la sesión o
+          administrar la cuenta, y el icono de apagar desde donde puedes, bloquear la sesión, o
+          suspender reiniciar y apagar el equipo.
+
+
+
+
+       Si entramos en la configuración veremos una ventana con accesos a la configuración del
+   equipo en diferentes áreas, con una gran posibilidad de configuraciones: Sistema, dispositivos
+   conectados, personalización de la pantalla, configuración de red, cuentas del equipo, etc.
+Promoción Interna al Cuerpo Auxiliar
+                                               Tema 06
+de la Administración de Castilla y León                                         12 de 30       12 de 30
+
+
+
+
+   Sistema: nos muestra la configuración del equipo de pantalla, sonido, Notificaciones, etc.
+   Bluetooth y Dispositivos: los que tiene conectados tanto por USB como por Bluetooth.
+   Red e Internet: para vincular un teléfono al equipo.
+   Red e Internet. La configuración de las redes tanto cableadas como por WIFI.
+   Personalización: la configuración del fondo de pantalla, Temas, botón de inicio, etc.
+   Aplicaciones: muestra las instaladas.
+   Cuentas: información de las cuentas, inicio de sesión, etc.
+   Hora e idioma: configura el formato de hora, calendario, el idioma, la región, etc.
+   Juegos: la configuración de la Game Bar, Modo de juego, etc.
+   Accesibilidad: configura las ayudas para conseguir un equipo más accesible, cambiar el tamaño
+   del texto y el cursor, añade una lupa, filtros de color, activa y configura el narrador (lee el texto
+   de la pantalla), etc.
+   Privacidad y seguridad: configura la seguridad de Windows, permisos, etc.
+   Windows Update: configura las actualizaciones de Windows.
+   Otro modo de configurar Windows 10 es tecleando en la búsqueda de Windows “Panel de
+   control” nos ofrecerá esa aplicación la abrimos, y veremos la siguiente imagen, en dicha
+   imagen podemos pinchar en los iconos y configuraremos lo que estos nos indican.
+Promoción Interna al Cuerpo Auxiliar
+                                            Tema 06
+de la Administración de Castilla y León                                  13 de 30      13 de 30
+
+
+
+
+   La barra de herramientas pinchando con el botón derecho del ratón nos ofrece un menú
+   emergente con las opciones “Administrador de tareas” y “Configuración de la barra de tareas”
+   que nos lleva a una parte de la configuración antes vista
+   El administrador de tareas en la pestaña “Procesos” nos muestra las aplicaciones y procesos
+   abiertos, permitiéndonos cerrar las aplicaciones, esto es útil cuando una aplicación no
+   responde         o      tiene     un
+   funcionamiento incorrecto, en la
+   parte superior vemos el uso de la
+   CPU, memoria Disco duro y
+   tarjeta de red del ordenador en el
+   momento actual. Disponemos de
+   otras seis pestañas, en la pestaña
+   “Rendimiento” nos muestra el
+   rendimiento del equipo con más
+   detalle, la pestaña “Aplicaciones
+   de arranque” nos muestra las
+   aplicaciones que se arrancan al
+   iniciar, las siguientes pestañas nos
+   ofrecen información más técnica.
+   El sistema operativo Windows 11 incluye gran variedad de aplicaciones como:
+   Herramienta de recortes: captura una imagen de la parte de la pantalla que seleccionemos.
+   Wordpad: un pequeño procesador de textos con muchas menos funciones que Word.
+   Calculadora.
+   Microsoft Edge: navegador de internet, visor de pdf, etc.
+Promoción Interna al Cuerpo Auxiliar
+                                           Tema 06
+de la Administración de Castilla y León                                  14 de 30      14 de 30
+
+
+
+   Reproductor de audios y videos.
+        Como ejemplo del funcionamiento de las ventanas ejecutaremos un procesador de textos
+   incluido en Windows “WordPad”, y veremos que sus elementos son comunes al resto de
+   aplicaciones del sistema operativo y de otras aplicaciones que utilizan este estándar.
+        En la parte superior izquierda de la ventana lo primero que encontramos es la barra de
+   herramientas de acceso rápido con las herramientas predeterminadas, en esta imagen vemos
+   guardar, deshacer y rehacer, esta barra podemos configurarla añadiendo las herramientas que
+   consideremos más prácticas. A
+   continuación, encontramos la barra
+   de título, la cual podemos arrastrar
+   para posicionar la ventana en
+   cualquier lugar de la pantalla.
+   Además, disponemos de tres
+   botones en su derecha comunes en
+   cualquier        programa          que
+   ejecutemos en Windows:
+       • Minimizar:          oculta      el
+            programa de la vista
+            principal, situándolo en la
+            barra de tareas, donde
+            debemos hacer clic para mostrarlo de nuevo.
+       • Maximizar, restaurar: redimensiona la ventana del programa para que utilice toda la
+            pantalla, si está a pantalla completa restaura la ventana al tamaño anterior.
+       • Cerrar: cierra el programa por completo.
+
+   Debajo de estas barras nos encontramos la cinta de opciones la cual podemos minimizar con el
+   fin de tener más pantalla disponible para el documento de trabajo.
+   En la parte inferior vemos una barrita de desplazamiento con la que podemos hacer zum sobre
+   el documento.
+
+
+
+                            3.1. WINDOWS: EXPLORADOR DE ARCHIVOS
+
+       Cuando utilizamos un editor de textos, una hoja de cálculo, un gestor de bases de datos,
+   guardamos imágenes o realizamos cualquier otra tarea, estaremos generando datos, que son
+   almacenados en archivos en nuestro ordenador. Éstos archivos se organizan en carpetas a las
+   que se puede acceder para ver su contenido utilizando el llamado “explorador de archivos” de
+   Windows. Nuestro escritorio es una carpeta del perfil de usuario formando parte del sistema
+Promoción Interna al Cuerpo Auxiliar
+                                             Tema 06
+de la Administración de Castilla y León                                     15 de 30     15 de 30
+
+
+
+   de archivos, pudiendo a su vez contener carpetas y archivos. Para acceder al sistema de
+   archivos por completo abriremos el “Explorador de archivos” desde el menú de inicio, la barra
+   de tareas, la Papelera, un icono del escritorio, etc.
+       A continuación, vemos la vista principal de una ventana del explorador de Archivos de
+   Windows comprobando las principales secciones del mismo:
+
+
+
+
+   A continuación, explicamos las distintas áreas que componen esta ventana:
+   1. Botones de navegación, permite navegar atrás, adelante, al nivel superior, etc.
+   2. Barra de direcciones, nos muestra donde nos encontramos y podemos ir a otra carpeta
+   tecleando su dirección.
+   3. Cuadro o caja de búsqueda, nos busca dentro de la carpeta actual, buscara tanto en el
+   nombre como en el interior de la carpetas o archivos (en los tipos de archivo que lo permitan).
+Promoción Interna al Cuerpo Auxiliar
+                                            Tema 06
+de la Administración de Castilla y León                                    16 de 30       16 de 30
+
+
+
+   4. Cinta de opciones, contiene comandos que podemos utilizar directamente sobre los
+   elementos seleccionados como puede ser copiar, renombrar, eliminar, etc.
+
+
+
+
+   5. Panel de contenido, Panel de vista o Ventana de archivos, muestra un listado de todas las
+   carpetas y archivos que contiene la carpeta actual. Podemos acceder a una carpeta haciendo
+   doble clic sobre su icono, y abrir un archivo de la misma manera.
+   6. Vista de detalles del elemento seleccionado, se puede cambiar por el panel de “Vista previa”
+   7. Iconos de Acceso rápido, podemos eliminar o crear los que nos sean necesarios
+   8. Panel de navegación, Panel de navegación, nos permite movernos por todas las carpetas y
+   unidades de nuestro equipo.
+   9. Barra de estado, en su parte izquierda nos muestra el número de elementos de la carpeta
+   donde estemos situados, los seleccionados y su tamaño, en su parte derecha podemos
+   cambiar el tipo de vista.
+
+        3.1.1. Crear una nueva carpeta
+
+        Para crear una nueva carpeta en cualquier parte del sistema de archivos desde el
+   navegador de archivos, iremos haciendo doble-clic en las diferentes carpetas hasta llegar a la
+   carpeta donde queremos crear nuestra nueva carpeta, tenemos varias opciones, las dos más
+   comunes son:
+       • Con el botón derecho del ratón.
+           o En cualquier parte “en blanco” (no sobre un icono), haremos clic con el botón
+               derecho del ratón.
+           o En el menú contextual que se muestra, elegiremos la opción “Nuevo…”, y
+               haremos clic en “Carpeta” desde el
+               menú desplegable.
+           o Se creará una nueva carpeta con el
+               nombre       “Nueva       carpeta”,
+               podremos escribir un nuevo
+               nombre y pulsar la tecla “Enter” de
+               nuestro teclado, o hacer clic en
+               cualquier otra parte, para guardar
+               el nombre de la carpeta.
+
+        •    Desde la cinta de opciones en la pestaña seleccionamos nuevo a continuación Carpeta
+             y le ponemos nombre como en el caso anterior.
+Promoción Interna al Cuerpo Auxiliar
+                                              Tema 06
+de la Administración de Castilla y León                                       17 de 30       17 de 30
+
+
+
+        3.1.2. Renombrar una carpeta o un archivo.
+
+        En caso de que queramos cambiar el nombre de un elemento (carpeta, archivo, acceso
+   directo, etc.) de nuestro sistema de archivos, podremos hacerlo de varias formas distintas:
+         Método uno:
+        • Seleccionaremos del elemento que queremos renombrar, haciendo un único clic sobre
+           él.
+        • Una vez seleccionado el elemento, pulsaremos una vez la tecla “F2” de nuestro
+           teclado.
+        • Se seleccionará automáticamente el nombre, bastará con que escribamos el nuevo
+           nombre y pulsemos la tecla Enter o hagamos clic fuera para guardar los cambios.
+
+         Método dos:
+        • Haremos un clic con el botón derecho del ratón sobre el
+           elemento que queremos renombrar.
+        • En el menú contextual, elegiremos la opción “Mostrar
+           Más Opciones” y a continuación “Cambiar nombre”.
+        • Como en el método anterior, escribiremos el nuevo
+           nombre y pulsaremos Enter, o haremos clic fuera del
+           elemento.
+
+         Método tres:
+        • Seleccionaremos el elemento que queremos renombrar, haciendo un único clic sobre
+           él.
+
+        •    En la cinta de opciones elegimos cambiar nombre.
+        •    Escribiremos el nuevo nombre y pulsaremos Enter, o haremos clic fuera del elemento.
+
+
+        3.1.3. Duplicar o mover archivos y carpetas
+
+         Para duplicar (copiar) uno o varios archivos (o carpetas), seguiremos los siguientes pasos:
+         Método uno.
+        • Seleccionaremos los elementos que queramos copiar, para ello existen diferentes
+           métodos:
+            o En caso de ser un único elemento, bastará con hacer clic sobre él
+            o Si son varios elementos seguidos, podemos hacer clic en un lugar vacío del
+               explorador y arrastrar sobre todos los elementos que queremos seleccionar
+               soltando el botón de ratón un vez que los tengamos todos seleccionados o
+               podemos hacer clic sobre el primero y apretando la tecla de mayúsculas hacemos
+               clic en el último.
+Promoción Interna al Cuerpo Auxiliar
+                                              Tema 06
+de la Administración de Castilla y León                                      18 de 30       18 de 30
+
+
+
+             o   Si los elementos que queremos seleccionar no son contiguos, podemos
+                 seleccionarlos uno a uno haciendo clic sobre ellos mientras mantenemos la tecla
+                 “Ctrl”.
+             o Si queremos seleccionar todos los elementos a la vez, seleccionaremos primero
+                 cualquiera de ellos, y después pulsaremos las teclas “Ctrl + a”
+        •    Una vez seleccionados, los copiaremos de una de las siguientes maneras:
+             o Pulsando las teclas “Ctrl + C”
+
+             o     Seleccionando el icono copiar en la cinta de opciones.
+             o     Mediante el menú contextual (haciendo clic con el botón derecho) y
+                   seleccionando el icono “Copiar”
+        •    Utilizando el explorador de archivos, navegaremos hasta la ubicación donde queremos
+             duplicar los elementos.
+        •    Pegaremos los elementos en la nueva ubicación utilizando uno de los siguientes
+             métodos:
+             o Pulsando las teclas “Ctrl + V”
+
+             o    Mediante el icono pegar de la cinta de opciones
+             o    Mediante el menú contextual, haciendo clic en el icono pegar
+
+         Método dos.
+        •    Seleccionaremos los elementos a copiar como en el caso anterior.
+        •    En la barra del navegador buscaremos la carpeta destino.
+        •    Si es en distinta unidad arrastraremos los elementos pinchando con el botón izquierdo
+             del ratón en el grupo de elementos y moviéndoles a la carpeta destino (disco duro,
+             unidad de red, etc.), si es en la misma unidad pincharemos con el botón derecho en el
+             grupo de elementos y les arrastraremos a la unidad seleccionando “copiar aquí”.
+
+   Para mover archivos o carpetas y cambiar su ubicación dentro del sistema de archivos,
+   realizaremos los siguientes pasos:
+         Método uno.
+        •    Al igual que para duplicar los archivos, seleccionaremos los elementos que queremos
+             mover utilizando alguno de los métodos explicados en el apartado anterior.
+        •    Esta vez, en lugar de seleccionar la opción “Copiar”, seleccionaremos “Cortar”. En caso
+             de querer utilizar una combinación de teclas en lugar del menú contextual, pulsaremos
+             “Ctrl + X”.
+        •    Navegaremos a la nueva ubicación de los archivos o carpetas que estamos moviendo y
+             pegaremos los elementos mediante uno de los dos métodos que ya conocemos.
+
+         Método dos.
+Promoción Interna al Cuerpo Auxiliar
+                                               Tema 06
+de la Administración de Castilla y León                                        19 de 30       19 de 30
+
+
+
+        •    Seleccionaremos los elementos a copiar como en el caso anterior.
+        •    En la barra del navegador buscaremos la carpeta destino.
+        •    Arrastraremos con el botón derecho del ratón los elementos a la unidad seleccionando
+             “mover aquí”.
+
+        3.1.4. Accesos rápidos de teclado de Windows.
+
+        Los accesos rápidos de teclado son combinaciones de teclas que proporcionan un modo
+   alternativo para hacer algo que se suele realizar con un ratón permitiendo mayor rapidez en el
+   trabajo.
+         Algunas de las combinaciones de teclas más utilizadas son:
+          Combinación de teclas                                   Función
+
+    Ctrl + C                                Copiar
+    Ctrl + X                                Cortar
+    Ctrl + V                                Pegar
+    F11 o Windows del logotipo +
+                                            Maximizar ventana
+   flecha arriba
+    Windows del logotipo + Tab              Abrir la vista de tareas
+    Windows del logotipo + D                Mostrar y ocultar el escritorio
+    Alt + Tab                               Cambiar entre aplicaciones abiertas
+    Windows del logotipo + X                Abrir el menú Vínculo rápido
+    Tecla del logotipo de Windows + L       Bloquear el PC
+                                            Establecer el foco en el primer icono del menú
+      Alt + A
+                                          Acciones sugeridas.
+                                            Desplazarse por las ventanas en el orden en que se
+      Alt + Esc
+                                          abrieron.
+                                            Realiza una captura de pantalla de la ventana activa y
+      Alt + Impr Pant
+                                          cópiala en el Portapapeles.
+      Alt + Barra espaciadora               Abrir el menú contextual de la ventana activa.
+                                             Cambiar entre ventanas abiertas. Para desplazarse por
+      Alt + Tabulador                     varias ventanas, sigue manteniendo presionada la tecla
+                                          Alt y presiona tabulador varias veces.
+      Ctrl + A                              Seleccionar todos los elementos de una ventana.
+                                             Cambia a la pantalla de seguridad donde puedes
+                                          bloquear el escritorio, cambiar de usuario, cerrar sesión,
+      Ctrl + Alt + Supr
+                                          cambiar una contraseña o abrir el Administrador de
+                                          tareas.
+                                             Ver una miniatura de todas las aplicaciones abiertas.
+      Ctrl + Alt + Tabulador              Usa las teclas de dirección para cambiar entre
+                                          aplicaciones abiertas.
+Promoción Interna al Cuerpo Auxiliar
+                                               Tema 06
+de la Administración de Castilla y León                                       20 de 30           20 de 30
+
+
+
+            Combinación de teclas                                   Función
+
+      Ctrl + Esc                            Abrir el menú Inicio.
+                                            En las aplicaciones que están abiertas a pantalla
+                                          completa y que te permiten tener abiertos varios
+      Ctrl + F4
+                                          documentos al mismo tiempo, cierra el documento
+                                          activo, pero no toda la aplicación.
+
+      Ctrl + F5                             Actualizar la ventana actual.
+
+      Ctrl + Mayús + Esc                    Abra el administrador de tareas
+                                            Rehacer una acción que se deshacía anteriormente
+      Ctrl + Y
+                                          con Ctrl + Z.
+      Ctrl + Z                              Deshacer la acción anterior.
+                                            Detener o salir de la tarea actual o descartar un
+      Esc o Escape
+                                          cuadro de diálogo.
+      F5                                    Actualizar la ventana activa.
+                                            Desplazarse por los elementos de una ventana o del
+      F6
+                                          escritorio.
+      F10                                   Activar la barra de menús en la ventana activa.
+                                            Selecciona una región de la pantalla para realizar una
+      Impr Pant
+                                          captura de pantalla en el Portapapeles.
+      Alt + D                               Seleccionar la barra de direcciones.
+      Alt + Entrar                          Ver las propiedades del elemento seleccionado.
+
+      Alt + Flecha izquierda                Ve a la carpeta anterior.
+
+      Alt + P                               Mostrar u ocultar el panel de vista previa.
+      Alt + Flecha derecha                  Ver la carpeta siguiente.
+      Alt + Mayús + P                       Mostrar u ocultar el panel de detalles.
+      Alt + Flecha arriba                   Subir un nivel en la ruta de acceso de la carpeta.
+
+                                            Eliminar el elemento seleccionado y moverlo a la
+      Ctrl + D
+                                          papelera de reciclaje.
+
+
+      Ctrl + F                              Seleccionar el cuadro de búsqueda.
+Promoción Interna al Cuerpo Auxiliar
+                                               Tema 06
+de la Administración de Castilla y León                                           21 de 30    21 de 30
+
+
+
+            Combinación de teclas                                       Función
+
+      CTRL + N                              Abrir una nueva ventana.
+                                            Expande todas las carpetas del árbol en el panel de
+      Ctrl + Mayús + E
+                                          navegación.
+      Ctrl + Mayús + N                      Cree una carpeta nueva.
+
+      Ctrl + Mayús + Tabulador              Ir a la pestaña anterior.
+
+                                            Cierra la pestaña activa. Cierra la ventana si solo hay
+      Ctrl + W
+                                          una pestaña abierta.
+
+      Ctrl + Tabulador                      Ir a la pestaña siguiente.
+
+      Fin                                   Desplácese hasta la parte inferior de la ventana activa.
+
+      F2                                    Cambiar el nombre del elemento seleccionado.
+
+      F3                                    Busque un archivo o carpeta.
+
+                                            Seleccione la barra de direcciones para cambiar la ruta
+      F4
+                                          de acceso actual.
+
+      F5                                    Actualizar la ventana.
+
+      F6                                    Desplazarse por los elementos de la ventana.
+
+      F11                                   Maximizar o minimizar la ventana activa.
+
+                                            Mostrar la selección actual si está contraída o
+      Flecha derecha
+                                          seleccionar la primera subcarpeta.
+
+                                             Eliminar permanentemente el elemento seleccionado
+      Mayús + Suprimir
+                                          sin moverlo a la Papelera de reciclaje.
+     Mayús + mouse para arrastrar
+                                            Cuando suelte el archivo, muévalo a esa ubicación.
+   un archivo
+     Mayús + clic con el botón              Mostrar el menú contextual Mostrar más
+   derecho del mouse                      opciones para el elemento seleccionado.
+
+      Tecla Windows + E                     Abre el Explorador de archivos.
+
+      Tecla Windows                         Abrir o cerrar el menú Inicio.
+
+      Tecla Windows + A                     Abre el centro de actividades Windows 11.
+Promoción Interna al Cuerpo Auxiliar
+                                               Tema 06
+de la Administración de Castilla y León                                           22 de 30       22 de 30
+
+
+
+          Combinación de teclas                                         Función
+
+     Tecla Windows + Alt + Flecha           Acoplar la ventana activa a la mitad inferior de la
+   abajo                                  pantalla.
+                                            Desactivar o reactivar el micrófono en las aplicaciones
+      Tecla Windows + Alt + K
+                                          compatibles.
+     Tecla Windows + Alt + Flecha           Acoplar la ventana activa a la mitad superior de la
+   arriba                                 pantalla.
+      Tecla Windows + Ctrl + Entrar         Abre el Narrador.
+
+                                             Abre la página de salida de sonido de configuración
+      Tecla Windows + Ctrl + V            rápida, que incluye la configuración del dispositivo de
+                                          salida, el sonido espacial y el mezclador de volumen.
+
+      Tecla Windows + D                     Mostrar y ocultar el escritorio.
+
+      Tecla Windows + Flecha abajo          Minimizar la ventana activa
+
+      Tecla Windows + E                     Abre el Explorador de archivos.
+
+      Tecla Windows + H                     Abrir el dictado por voz.
+
+      Tecla Windows + I                     Abrir configuración.
+
+      Tecla Windows + L                     Bloquea el equipo.
+      Tecla Windows + Flecha
+                                            Acoplar la ventana al lado izquierdo de la pantalla.
+   izquierda
+      Tecla Windows + N                     Abrir el centro de notificaciones y el calendario.
+                                             Realiza una captura de pantalla completa y guárdala
+      Tecla Windows + Impr Pant           en un archivo en la subcarpeta Capturas de pantalla de
+                                          la carpeta Imágenes.
+      Tecla Windows + R                     Abrir el cuadro de diálogo Ejecutar.
+     Tecla Windows + Flecha
+                                            Acoplar la ventana al lado derecho de la pantalla.
+   derecha
+      Tecla Windows + S                     Abrir la búsqueda.
+
+      Tecla Windows + Tabulador             Abrir la Vista de tareas.
+
+      Tecla Windows + Flecha arriba         Maximizar la ventana activa.
+
+      Tecla Windows + V                     Abra el historial del Portapapeles.
+Promoción Interna al Cuerpo Auxiliar
+                                              Tema 06
+de la Administración de Castilla y León                                     23 de 30      23 de 30
+
+
+
+     4.       SEGURIDAD INFORMÁTICA: BUENAS PRÁCTICAS CON USUARIOS Y
+                               CONTRASEÑAS
+
+       Actualmente las tecnologías de la información y la comunicación son un servicio
+   fundamental para las empresas. Una gran parte de esa información es en muchos casos
+   almacenada en medios informáticos, lo que quiere decir que cualquier problema o fallo de
+   seguridad puede afectar el funcionamiento de la empresa.
+        La seguridad informática no sólo es importante para el almacenamiento de archivos en el
+   ordenador o servidores que se estén utilizando, sino también para la información disponible a
+   través de servicios Web.
+       Para restringir el acceso a la información, generalmente se provee a los usuarios
+   autorizados de un usuario y una contraseña para los distintos servicios. Estos datos son los que
+   identifican al usuario y le acreditan los permisos necesarios en cada sistema. Por su
+   importancia, es necesario que los usuarios sean conscientes de la responsabilidad de mantener
+   en secreto dichos detalles, en un lugar seguro, además de no utilizar contraseñas demasiado
+   sencillas.
+           Una contraseña segura cumple los siguientes requerimientos:
+          • Tiene al menos doce caracteres de longitud, como mínimo.
+          • No debe contener parte o todo el nombre de usuario.
+          • Debe contener letras mayúsculas, minúsculas, dígitos y caracteres no alfanuméricos.
+
+        Además, es importante no apuntar la contraseña en ningún medio físico, especialmente si
+   éste se encuentra al lado de nuestro ordenador o es fácilmente visible (Post-It, por ejemplo).
+         Otro aspecto importante a tener en cuenta es
+   utilizar equipos y redes públicas, debiendo poner
+   especial cuidado al utilizar nuestros usuarios y
+   contraseñas en dichas condiciones, ya que podrían ser
+   obtenidos por otra persona que utilice el equipo
+   después, o que esté conectado a la misma red. En estos
+   casos, lo más recomendable es evitar hacer uso de
+   cuentas o accesos críticos. Y, en caso de ser inevitable,
+   cerrar siempre nuestra sesión al terminar, borrando el
+   historial de navegación antes de abandonar el equipo.
+        Hoy en día para el acceso a muchas aplicaciones se exige un segundo factor de
+   autentificación como puede ser un código enviado por SMS, por correo electrónico o generado
+   por otra aplicación como Google Authenticator o Microsoft Authenticator.
+Promoción Interna al Cuerpo Auxiliar
+                                            Tema 06
+de la Administración de Castilla y León                                   24 de 30       24 de 30
+
+
+
+             4.1. SEGURIDAD INFORMÁTICA: MANTENIENDO SEGURA NUESTRA
+                           CONTRASEÑA EN EL PUESTO DE TRABAJO
+
+       Ya sabemos que debemos mantener nuestra contraseña segura, y la importancia de este
+   cometido. Además de no utilizar una contraseña demasiado sencilla o corta, debemos seguir
+   algunos consejos más de seguridad, se recomienda contraseñas de 12 o mas caracteres con
+   alguna letra mayúscula, alguna minúscula, algún número y carácter especial como @, $,etc.
+
+        4.1.1. Confidencialidad de la contraseña
+
+        Por seguridad, las contraseñas en algunos accesos tienen una fecha de caducidad, a partir
+   de la cual deberemos cambiar nuestra contraseña por una nueva que no hayamos utilizado
+   previamente. Al realizar el cambio, es muy importante evitar la tentación de escribir en una
+   nota la nueva contraseña.
+
+
+        4.1.2. Seguridad de la contraseña
+
+       Si alguien quiere acceder a nuestra información, no solo puede ver nuestra contraseña en
+   un post-it. También puede ser un atacante remoto, en cuyo caso previamente habrá
+   investigado un poco sobre nosotros, y es posible que haya descubierto el nombre de nuestro
+   gato en una foto que subimos a una red social. Por lo tanto, también es de vital importancia
+   utilizar contraseñas que no sean fáciles de adivinar, en lugar del nombre de nuestra mascota,
+   nuestra fecha de nacimiento, etc.
+       Un buen truco para hacer una contraseña más segura aun cuando utilizamos algo que
+   podría ser fácil de adivinar como parte de la contraseña, es reemplazar alguno de sus
+   caracteres, y mezclar letras mayúsculas y minúsculas.
+        Pongamos por ejemplo que nuestra película favorita es “Indiana Jones”. Si utilizamos
+   “Indiana Jones” tal cual, como contraseña, alguien que nos conozca o investigue sobre
+   nosotros podría llegar a averiguar nuestra contraseña. En su lugar, podemos reemplazar
+   algunos caracteres por números o símbolos, lo cual complicará mucho más la contraseña, pero
+   seguirá siendo fácil de recordar para nosotros: “1ndianaJONE$”.
+
+        4.1.3. Compartir la contraseña
+
+        Cuando explicamos que la contraseña debe ser segura, y no la debe conocer nadie, ni
+   debemos dejarla apuntada, no existen excepciones, un ataque informático o un robo de
+   información puede ser producido en cualquier momento. Por lo tanto, no debemos dejarla
+   apuntada para nuestros compañeros cuando nos vamos de viaje, ni comunicársela a nadie en
+   una llamada telefónica mientras estamos ausentes de la oficina. En su lugar, podemos buscar
+Promoción Interna al Cuerpo Auxiliar
+                                           Tema 06
+de la Administración de Castilla y León                                  25 de 30       25 de 30
+
+
+
+   otras alternativas en caso de que puedan necesitar alguna información nuestra en nuestra
+   ausencia: hacer uso de carpetas compartidas en la red privada, transferir los archivos que
+   puedan llegar a necesitar al equipo de un compañero, etc.
+
+
+        4.1.4. Bloqueo de nuestro equipo
+
+        Cuando nos ausentamos de nuestro puesto de trabajo de forma temporal debemos
+   siempre bloquear nuestro equipo, ya que de no hacerlo sería como no tener una contraseña
+   de acceso. Además, así ocultaremos posible información confidencial de nuestra pantalla
+   mientras permanecemos ausentes. Para bloquear el equipo en Windows 10, podemos hacerlo
+   de una de las siguientes maneras:
+       • Desde el menú de inicio:
+               o Pulsamos sobre el menú “Inicio” en la parte izquierda de la barra de tareas de
+                    Windows. En el menú buscaremos pinchando en el icono de cuenta de usuario
+                    y luego seleccionamos “bloquear “.
+       • Desde las tareas rápidas:
+               o Pulsaremos Ctrl + Alt + Supr y en el menú seleccionaremos la opción
+                    “bloquear”
+       • Mediante la combinación de teclas Win + L.
+
+
+
+        4.1.5. Apagado de nuestro equipo
+
+       Cuando finaliza nuestra jornada laboral, debemos apagar nuestro equipo informático del
+   mismo modo que lo bloqueamos por seguridad al ausentarnos de forma temporal. Ya que el
+   equipo permanecerá sin uso durante horas, es conveniente apagarlo en lugar de bloquearlo
+   para evitar bajar el rendimiento del equipo por sobrecalentamiento, y además ahorrar energía.
+       Podemos apagar nuestro equipo desde el menú inicio de
+   Windows seleccionamos el icono de apagar y a continuación
+   “Apagar”.
+Promoción Interna al Cuerpo Auxiliar
+                                            Tema 06
+de la Administración de Castilla y León                                   26 de 30      26 de 30
+
+
+
+          4.2. SEGURIDAD INFORMÁTICA: CORREOS ELECTRÓNICOS ENGAÑOSOS
+
+        Como ya sabemos, nunca deberemos proporcionar nuestras contraseñas o información
+   confidencial a nadie, por ningún medio, ya que es algo que únicamente nosotros debemos
+   conocer. Uno de los medios más comunes y sencillos para robar una contraseña, es mediante
+   lo que se conoce como “Phising”, o engaños.
+         Qué es el Phishing
+         El Phishing es un método que los ciberdelincuentes utilizan para engañarle y conseguir
+   que revele información personal, como contraseñas, datos de tarjetas de crédito y números de
+   cuentas bancarias. Lo hacen mediante el envío de correos electrónicos, sms, etc. fraudulentos
+   dirigiéndole a un sitio web falso, o solicitando que les envíe sus datos por correo.
+         Imaginemos que recibimos un correo electrónico parecido al siguiente:
+   Buenos días:
+   Desde el servicio de mantenimiento informático estamos llevando a cabo tareas de
+   mantenimiento de emergencia, por lo que es necesario que nos envíen sus contraseñas a esta
+   dirección a la mayor brevedad posible.
+   Gracias
+       De inmediato debemos desconfiar de ese correo electrónico. Debemos tener en cuenta
+   que dicho correo electrónico podría ser enviado por cualquiera. Nunca debemos contestar a
+   estos correos ya que incluso pueden suplantar la dirección del correo electrónico y mostrar
+   una que no es la real.
+
+
+
+          4.3. SEGURIDAD INFORMÁTICA: MANTENER LA DIRECCIÓN DE CORREO
+                            ELECTRÓNICO DE TRABAJO PRIVADA
+
+        No debemos utilizar nuestra cuenta de correo electrónico de trabajo para nada personal.
+   Es importante separar en este aspecto la vida personal, y utilizar nuestra dirección personal
+   para nuestras redes sociales o demás servicios no estrictamente profesionales.
+
+
+           4.4. SEGURIDAD INFORMÁTICA: ARCHIVOS Y CADENAS DE MENSAJES
+
+        Es necesario evitar las cadenas de emails, y nunca guardar archivos no profesionales en
+   nuestro equipo de trabajo o en unidades de red, ya que el espacio de almacenamiento es
+   limitado.
+Promoción Interna al Cuerpo Auxiliar
+                                            Tema 06
+de la Administración de Castilla y León                                    27 de 30      27 de 30
+
+
+
+
+        4.5. SEGURIDAD INFORMÁTICA: ARCHIVOS PELIGROSOS Y DESCARGAS NO
+                                    AUTORIZADAS
+
+       Por definición, no podemos confiar de ningún archivo que descarguemos en internet.
+   Especialmente cuando se trata de programas, aplicaciones o ejecutables, ya que podrían
+   contener virus y tratarse de programas malignos.
+        Es necesario obtener siempre autorización del responsable de los equipos antes de
+   instalar un programa que provenga de cualquier fuente, no únicamente de Internet.
+
+
+          4.6. SEGURIDAD INFORMÁTICA: OTROS CONCEPTOS FUNDAMENTALES
+
+        Además de todo lo que hemos detallado, existen otros conceptos que es importante
+   tener en cuenta:
+       • Mantener las actualizaciones al día: es importante actualizar y aplicar siempre los
+           últimos parches de seguridad de las aplicaciones que lo soliciten, para mantenerse
+           protegido.
+       • Desconfiar de los emails que pidan información privada: siempre hay que desconfiar
+           de los correos electrónicos que nos pidan información privada como contraseñas,
+           nombres de usuario, etc.
+       • Comprobar el remitente de los correos electrónicos: por ejemplo, si recibimos un
+           correo electrónico de juanjoseperez@jcyl.es no podemos darle la misma fiabilidad que
+           a juanjoseperez@otraweb.com .
+       • No abrir enlaces de correos electrónicos: no debemos abrir enlaces, abrir los archivos
+           ni descargar programas que provengan de correos electrónicos dudosos.
+       • No dejar un equipo portátil sin vigilancia: por ejemplo, en el autobús, una cafetería,
+           etc. No dejar nunca nuestro equipo sin ser vigilado, así mismo es conveniente cifrar el
+           disco con el fin de proteger los datos en caso de robo del mismo.
+       • Realizar copias de seguridad de nuestra información de forma segura: se detalla más
+           adelante.
+       • Mantener siempre las contraseñas seguras: asegurándonos de que otras personas no
+           nos vean escribirlas, especialmente en lugares públicos.
+
+       4.7. VIRUS INFORMÁTICOS.
+
+       En informática, un virus de computadora es un programa malicioso desarrollado por
+   programadores que infecta un sistema para realizar alguna acción determinada. Puede dañar
+Promoción Interna al Cuerpo Auxiliar
+                                             Tema 06
+de la Administración de Castilla y León                                     28 de 30      28 de 30
+
+
+
+   el sistema de archivos, robar o secuestrar información o hacer copias de sí mismo e intentar
+   esparcirse a otras computadoras utilizando diversos medios.
+         Tipos de virus:
+        • Adware: Un adware es un software que muestra anuncios. “Los adware se instalan
+            generalmente sin que nosotros lo deseemos. “Los adware suelen rastrear nuestro uso
+            del ordenador para mostrar publicidad que tiene que ver con nuestras búsquedas en
+            diferentes buscadores o relacionados con los sitios que visitamos”.
+        • Malware: Se trata de programas diseñados con el fin de alterar el normal
+            funcionamiento del ordenador y descargar otros Virus sin el permiso o el conocimiento
+            del usuario.
+        • Spyware: El spyware se trata de un software espía que recopila información de un
+            ordenador. Este tipo de virus tiene el objeto de espiar a los usuarios, guardar sus
+            contraseñas, datos de tarjetas de crédito y otros datos personales enviándolo todo al
+            artífice que lo programó.
+        • Ransomware: esta variedad de Malware secuestra archivos (y, a veces, el disco duro
+            entero), los cifra y exige dinero a la víctima a cambio de una clave de descifrado (que
+            puede funcionar o no, siendo lo más probable que no).
+        • Gusanos: Tiene la capacidad para copiarse en tu sistema, por lo en tu ordenador
+            podría replicarse enviar cientos o miles de copias de sí mismo propagándose por la red
+            en la que esté conectado.
+        • Troyano: Se trata de un tipo de programa que, al ejecutarlo, le brinda a un atacante
+            acceso remoto al equipo infectado o abre la puerta a otros tipos de Malware que
+            infectan el PC.
+        • Keylogger: Está orientado a registrar, capturar y recopilar todos los movimientos de
+            teclado realizados por el usuario enviándolos al creador del dicho programa, pueden
+            venir acompañados por troyanos. Su objetivo es robar información y chantaje.
+
+
+       4.8. SEGURIDAD INFORMÁTICA: SEGURIDAD DE LA INFORMACIÓN (COPIAS
+                                   DE SEGURIDAD)
+
+        Otro de los aspectos importantes para mantener las buenas prácticas y minimizar
+   pérdidas de trabajo es mantener una buena estrategia de copias de seguridad. Es importante
+   tener, al menos, dos copias de nuestros documentos, al menos en dos dispositivos diferentes.
+   Por ejemplo: en nuestro ordenador y en una memoria USB (pendrive), disco duro externo.
+   Para ello, simplemente copia los archivos importantes a una carpeta dentro de la memoria
+   USB o disco duro, tal como hemos aprendido antes. Repite esto cada vez que realices cambios
+   importantes en los archivos, o al finalizar la jornada de trabajo, también se puede programar la
+   realización de copias de seguridad.
+Promoción Interna al Cuerpo Auxiliar
+                                            Tema 06
+de la Administración de Castilla y León                                    29 de 30      29 de 30
+
+
+
+        A nivel profesional no se almacenará documentación de trabajo en la nube salvo que
+   existan protocolos establecidos. Normalmente en tu centro de trabajo habrá establecidos
+   protocolos para las copias de seguridad y mantener la integridad de los datos, es importante
+   seguir las indicaciones de los responsables al respecto, lo habitual es que la documentación de
+   trabajo se guarde en servidores (unidades de red) y el personal de informática se encargue de
+   realizar las copias de seguridad.
+           A nivel personal una forma segura será la regla 3-2-1:
+         • Tener al menos tres copias de seguridad de los datos (la copia original y dos de
+           seguridad).
+         • Almacenar las copias en al menos dos medios
+           diferentes (memoria USB y DVD o Nube).
+         • Tener, al menos, una copia de seguridad en un
+           medio externo (OneDrive, Google Drive, etc.).
+Promoción Interna al Cuerpo Auxiliar
+                                          Tema 06
+de la Administración de Castilla y León             30 de 30   30 de 30
+
+
+
+
+                          • www.ecap.jcyl.es
+

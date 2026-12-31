@@ -1,0 +1,1282 @@
+[
+ {
+  "id": "DD40-001",
+  "pregunta": "¿Qué estudia la geometría descriptiva?",
+  "respuesta": "Cómo representar en el plano las formas del espacio de modo reversible y resolver gráficamente sus problemas métricos y de posición.",
+  "cita": "Tema 40, apdo. 1.2",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD40-002",
+  "pregunta": "Las dos caras del objeto de la descriptiva",
+  "respuesta": "Representar (del espacio al plano) y restituir y operar (del plano al espacio).",
+  "cita": "Tema 40, apdo. 1.2",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD40-003",
+  "pregunta": "¿Qué tres tipos de dibujo distingue Vitruvio?",
+  "respuesta": "Ichnographia (planta), orthographia (alzado) y scaenographia (perspectiva). De architectura, s. I a. C.",
+  "cita": "Tema 40, apdo. 1.3",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD40-004",
+  "pregunta": "¿Qué obra de Durero publica los primeros desarrollos de poliedros?",
+  "respuesta": "Underweysung der Messung, 1525.",
+  "cita": "Tema 40, apdo. 1.3",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD40-005",
+  "pregunta": "Obra y año de la sistematización de Monge",
+  "respuesta": "Géométrie descriptive, 1799 (lecciones de 1795 en la Escuela Normal).",
+  "cita": "Tema 40, apdo. 1.3",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD40-006",
+  "pregunta": "¿Quién publica en 1822 el Traité des propriétés projectives des figures?",
+  "respuesta": "Jean-Victor Poncelet.",
+  "cita": "Tema 40, apdo. 1.3",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD40-007",
+  "pregunta": "Tratado manuscrito español de cantería atribuido a Alonso de Vandelvira",
+  "respuesta": "Libro de trazas de cortes de piedras (finales del s. XVI).",
+  "cita": "Tema 40, apdo. 1.3",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD40-008",
+  "pregunta": "Elementos de toda proyección",
+  "respuesta": "Centro de proyección, plano de proyección, rayo proyectante y proyección del punto.",
+  "cita": "Tema 40, apdo. 1.4",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD40-009",
+  "pregunta": "Diferencia entre proyección central y cilíndrica",
+  "respuesta": "Central: centro propio, rayos concurrentes. Cilíndrica: centro impropio, rayos paralelos.",
+  "cita": "Tema 40, apdo. 1.4",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD40-010",
+  "pregunta": "¿Qué sistemas usan la proyección cilíndrica ortogonal?",
+  "respuesta": "Diédrico, planos acotados y axonometrías ortogonales.",
+  "cita": "Tema 40, apdo. 1.4",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD40-011",
+  "pregunta": "¿Qué sistemas usan la cilíndrica oblicua?",
+  "respuesta": "Perspectiva caballera y axonometrías oblicuas (militar).",
+  "cita": "Tema 40, apdo. 1.4",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD40-012",
+  "pregunta": "¿Se conserva el paralelismo en la proyección central?",
+  "respuesta": "No: las paralelas concurren en un punto de fuga. Sí se conserva en la cilíndrica.",
+  "cita": "Tema 40, apdo. 1.5",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD40-013",
+  "pregunta": "¿Conserva la proyección los ángulos?",
+  "respuesta": "No en general; solo en figuras paralelas al plano y el ángulo recto con un lado paralelo al plano.",
+  "cita": "Tema 40, apdo. 1.5",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD40-014",
+  "pregunta": "Relación entre una figura plana y su proyección cilíndrica / central",
+  "respuesta": "Afinidad (cilíndrica); homología (central).",
+  "cita": "Tema 40, apdo. 1.5",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD40-015",
+  "pregunta": "¿Cuándo es reversible un sistema?",
+  "respuesta": "Cuando de la representación se deduce un único elemento del espacio (y viceversa).",
+  "cita": "Tema 40, apdo. 1.6",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD40-016",
+  "pregunta": "¿Cómo logra la reversibilidad el sistema de planos acotados?",
+  "respuesta": "Con una proyección ortogonal y la cota (número) de cada punto.",
+  "cita": "Tema 40, apdo. 1.6",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD40-017",
+  "pregunta": "Sistemas de medida frente a sistemas perspectivos",
+  "respuesta": "Medida: diédrico y acotados. Perspectivos: axonometrías, caballera y cónica.",
+  "cita": "Tema 40, apdo. 1.6",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD40-018",
+  "pregunta": "Norma UNE-EN ISO sobre métodos de proyección",
+  "respuesta": "UNE-EN ISO 5456 (partes 1 a 4).",
+  "cita": "Tema 40, apdo. 1.8",
+  "seccion": "1. Tema 40. Fundamentos y finalidades de la geometría descriptiva",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD41-001",
+  "pregunta": "¿Qué es la línea de tierra?",
+  "respuesta": "La intersección del plano horizontal y el plano vertical de proyección.",
+  "cita": "Tema 41, apdo. 2.2",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD41-002",
+  "pregunta": "¿Qué es la cota y qué el alejamiento?",
+  "respuesta": "Cota: distancia al PH. Alejamiento: distancia al PV.",
+  "cita": "Tema 41, apdo. 2.2",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD41-003",
+  "pregunta": "¿Qué significa A(−40, 55, 45)?",
+  "respuesta": "Abscisa −40, alejamiento 55 y cota 45 (mm).",
+  "cita": "Tema 41, apdo. 2.2",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD41-004",
+  "pregunta": "Punto del primer diedro: posición de sus proyecciones",
+  "respuesta": "A'' encima de la LT y A' debajo.",
+  "cita": "Tema 41, apdo. 2.3",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD41-005",
+  "pregunta": "Punto del segundo bisector",
+  "respuesta": "Sus dos proyecciones coinciden.",
+  "cita": "Tema 41, apdo. 2.3",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD41-006",
+  "pregunta": "Punto del primer bisector",
+  "respuesta": "Proyecciones simétricas respecto a la LT (cota = alejamiento).",
+  "cita": "Tema 41, apdo. 2.3",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD41-007",
+  "pregunta": "¿Cómo se halla la traza horizontal de una recta?",
+  "respuesta": "Prolongar r'' hasta la LT (H'') y subir/bajar por la línea de referencia hasta r' (H').",
+  "cita": "Tema 41, apdo. 2.4",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD41-008",
+  "pregunta": "Recta frontal: proyecciones",
+  "respuesta": "r' paralela a la LT; r'' oblicua en VM. Solo tiene traza horizontal.",
+  "cita": "Tema 41, apdo. 2.4",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD41-009",
+  "pregunta": "Recta de punta",
+  "respuesta": "Perpendicular al PV: r'' es un punto y r' perpendicular a la LT.",
+  "cita": "Tema 41, apdo. 2.4",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD41-010",
+  "pregunta": "Excepción a la regla de pertenencia punto-recta",
+  "respuesta": "La recta de perfil: hay que comprobarla en tercera proyección.",
+  "cita": "Tema 41, apdo. 2.4",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD41-011",
+  "pregunta": "¿Cómo se sabe en diédrico si dos rectas se cortan?",
+  "respuesta": "Los cortes de r'-s' y r''-s'' están en la misma línea de referencia.",
+  "cita": "Tema 41, apdo. 2.4",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD41-012",
+  "pregunta": "Plano de canto: trazas",
+  "respuesta": "α₂ oblicua y α₁ perpendicular a la LT.",
+  "cita": "Tema 41, apdo. 2.5",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD41-013",
+  "pregunta": "Horizontal de un plano",
+  "respuesta": "r'' paralela a la LT y r' paralela a α₁.",
+  "cita": "Tema 41, apdo. 2.5",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD41-014",
+  "pregunta": "Recta de máxima pendiente de un plano",
+  "respuesta": "Su proyección horizontal es perpendicular a α₁; mide el ángulo del plano con el PH.",
+  "cita": "Tema 41, apdo. 2.5",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD41-015",
+  "pregunta": "Condición para que una recta esté en un plano",
+  "respuesta": "Sus trazas están sobre las trazas homónimas del plano.",
+  "cita": "Tema 41, apdo. 2.5",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD41-016",
+  "pregunta": "Intersección de dos planos: método general",
+  "respuesta": "Unir los puntos de corte de las trazas homónimas (α₁∩β₁ y α₂∩β₂).",
+  "cita": "Tema 41, apdo. 2.6",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD41-017",
+  "pregunta": "Tres pasos de la intersección recta-plano",
+  "respuesta": "Plano auxiliar (proyectante) que contiene la recta; recta intersección con el plano dado; punto donde corta a la recta.",
+  "cita": "Tema 41, apdo. 2.6",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD41-018",
+  "pregunta": "¿Vale cortar r'' con α₂ para hallar la intersección recta-plano?",
+  "respuesta": "No: eso da la traza vertical de la recta, no el punto de corte. Siempre plano auxiliar.",
+  "cita": "Tema 41, apdo. 2.6",
+  "seccion": "2. Tema 41. Sistema diédrico ortogonal. Punto, recta y plano. Intersecciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD42-001",
+  "pregunta": "Condición de paralelismo de dos rectas en diédrico",
+  "respuesta": "Proyecciones homónimas paralelas (salvo rectas de perfil).",
+  "cita": "Tema 42, apdo. 3.2",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD42-002",
+  "pregunta": "¿Cuándo es una recta paralela a un plano?",
+  "respuesta": "Cuando es paralela a alguna recta contenida en él.",
+  "cita": "Tema 42, apdo. 3.2",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD42-003",
+  "pregunta": "Planos paralelos: trazas",
+  "respuesta": "Trazas homónimas paralelas (salvo planos paralelos a la LT).",
+  "cita": "Tema 42, apdo. 3.2",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD42-004",
+  "pregunta": "Teorema de la proyección del ángulo recto",
+  "respuesta": "Se proyecta recto si uno de sus lados es paralelo al plano de proyección (y el otro no es perpendicular).",
+  "cita": "Tema 42, apdo. 3.3",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD42-005",
+  "pregunta": "Recta perpendicular a un plano en diédrico",
+  "respuesta": "Sus proyecciones son perpendiculares a las trazas homónimas del plano.",
+  "cita": "Tema 42, apdo. 3.3",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD42-006",
+  "pregunta": "¿Dos rectas perpendiculares tienen proyecciones perpendiculares?",
+  "respuesta": "En general no; solo si una de ellas es horizontal o frontal.",
+  "cita": "Tema 42, apdo. 3.3",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD42-007",
+  "pregunta": "¿Cuándo son perpendiculares dos planos?",
+  "respuesta": "Cuando uno contiene una recta perpendicular al otro.",
+  "cita": "Tema 42, apdo. 3.3",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD42-008",
+  "pregunta": "Método del triángulo para la VM de un segmento",
+  "respuesta": "Catetos: proyección horizontal y diferencia de cotas; la hipotenusa es la VM.",
+  "cita": "Tema 42, apdo. 3.4",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD42-009",
+  "pregunta": "¿Qué ángulo da el triángulo construido con la proyección horizontal?",
+  "respuesta": "El ángulo de la recta con el PH.",
+  "cita": "Tema 42, apdo. 3.4",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD42-010",
+  "pregunta": "Esquema de toda distancia",
+  "respuesta": "Trazar la perpendicular, hallar su pie (intersección) y medir su VM.",
+  "cita": "Tema 42, apdo. 3.5",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD42-011",
+  "pregunta": "Distancia de punto a plano: pasos",
+  "respuesta": "Perpendicular por el punto; intersección con el plano; VM del segmento.",
+  "cita": "Tema 42, apdo. 3.5",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD42-012",
+  "pregunta": "Mínima distancia entre rectas que se cruzan por cambios de plano",
+  "respuesta": "Poner una de las rectas de punta: la distancia se ve en VM como perpendicular a la otra.",
+  "cita": "Tema 42, apdo. 3.5",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD42-013",
+  "pregunta": "Suma de los ángulos de una recta con PH y PV",
+  "respuesta": "α + β ≤ 90° (igual a 90° si es de perfil).",
+  "cita": "Tema 42, apdo. 3.6",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD42-014",
+  "pregunta": "Suma de los ángulos de un plano con PH y PV",
+  "respuesta": "Entre 90° y 180°.",
+  "cita": "Tema 42, apdo. 3.6",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD42-015",
+  "pregunta": "Ángulo de recta y plano mediante la perpendicular",
+  "respuesta": "Se mide el ángulo φ entre la recta y la perpendicular al plano; el buscado es 90° − φ.",
+  "cita": "Tema 42, apdo. 3.6",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD42-016",
+  "pregunta": "Ángulo de un plano con el PH",
+  "respuesta": "El de su recta de máxima pendiente con el PH.",
+  "cita": "Tema 42, apdo. 3.6",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD42-017",
+  "pregunta": "Plano mediador de un segmento",
+  "respuesta": "Lugar de los puntos que equidistan de sus extremos: plano perpendicular por el punto medio.",
+  "cita": "Tema 42, apdo. 3.7",
+  "seccion": "3. Tema 42. Sistema diédrico. Paralelismo y perpendicularidad. Ángulos y distancias",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD43-001",
+  "pregunta": "¿Qué buscan todos los métodos de la descriptiva?",
+  "respuesta": "Poner la figura paralela (VM) o perpendicular (de punta o de canto) a un plano de proyección.",
+  "cita": "Tema 43, apdo. 4.2",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD43-002",
+  "pregunta": "¿Cuántas transformaciones lleva un plano oblicuo a paralelo?",
+  "respuesta": "En general dos (a proyectante y después a paralelo); el abatimiento lo hace de una vez.",
+  "cita": "Tema 43, apdo. 4.2",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD43-003",
+  "pregunta": "Elementos que definen un giro",
+  "respuesta": "Eje, sentido y ángulo.",
+  "cita": "Tema 43, apdo. 4.3",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD43-004",
+  "pregunta": "Giro con eje vertical: ¿qué se conserva?",
+  "respuesta": "La cota: en alzado el punto se mueve paralelo a la LT; en planta describe una circunferencia.",
+  "cita": "Tema 43, apdo. 4.3",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD43-005",
+  "pregunta": "Al girar un plano, ¿basta trasladar la traza vertical paralela?",
+  "respuesta": "No: hay que girar un punto del plano y redibujar la traza.",
+  "cita": "Tema 43, apdo. 4.3",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD43-006",
+  "pregunta": "¿Qué es abatir un plano?",
+  "respuesta": "Girarlo alrededor de una recta suya (charnela) hasta un plano de proyección.",
+  "cita": "Tema 43, apdo. 4.4",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD43-007",
+  "pregunta": "Relación entre proyección y abatimiento",
+  "respuesta": "Afinidad ortogonal de eje la charnela y dirección perpendicular a ella.",
+  "cita": "Tema 43, apdo. 4.4",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD43-008",
+  "pregunta": "Radio de giro de un punto en el abatimiento",
+  "respuesta": "Hipotenusa del triángulo de catetos distancia de A' a la charnela y cota de A.",
+  "cita": "Tema 43, apdo. 4.4",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD43-009",
+  "pregunta": "Cambio de plano vertical: ¿qué se conserva?",
+  "respuesta": "La proyección horizontal y la cota.",
+  "cita": "Tema 43, apdo. 4.5",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD43-010",
+  "pregunta": "Cambio de plano horizontal: ¿qué se conserva?",
+  "respuesta": "La proyección vertical y el alejamiento.",
+  "cita": "Tema 43, apdo. 4.5",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD43-011",
+  "pregunta": "Recta oblicua a frontal por cambio de plano",
+  "respuesta": "Nueva LT paralela a r'.",
+  "cita": "Tema 43, apdo. 4.5",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD43-012",
+  "pregunta": "Plano oblicuo a de canto por cambio de plano",
+  "respuesta": "Nueva LT perpendicular a α₁.",
+  "cita": "Tema 43, apdo. 4.5",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD43-013",
+  "pregunta": "¿Para qué sirve poner una recta de punta?",
+  "respuesta": "Mínima distancia entre rectas que se cruzan y ángulo diedro (arista de punta).",
+  "cita": "Tema 43, apdo. 4.5",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD43-014",
+  "pregunta": "Método preferente para VM de una figura plana en plano oblicuo",
+  "respuesta": "El abatimiento.",
+  "cita": "Tema 43, apdo. 4.6",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD43-015",
+  "pregunta": "Criterio 3.2 de Dibujo Técnico II",
+  "respuesta": "Resolver problemas mediante abatimientos, giros y cambios de plano, reflexionando sobre los métodos.",
+  "cita": "Tema 43, apdo. 4.1",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD43-016",
+  "pregunta": "Aplicación histórica de los abatimientos",
+  "respuesta": "Las plantillas de cantería (Vandelvira, Martínez de Aranda): VM de las caras de las dovelas.",
+  "cita": "Tema 43, apdo. 4.7",
+  "seccion": "4. Tema 43. Sistema diédrico. Métodos: giros, abatimientos y cambios de plano. Verdaderas magnitudes",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD44-001",
+  "pregunta": "¿Qué es una superficie radiada?",
+  "respuesta": "Superficie reglada engendrada por una recta que pasa por un punto fijo (vértice) y se apoya en una directriz.",
+  "cita": "Tema 44, apdo. 5.2",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD44-002",
+  "pregunta": "Vértice propio frente a impropio",
+  "respuesta": "Propio: cónica o piramidal. Impropio: cilíndrica o prismática.",
+  "cita": "Tema 44, apdo. 5.2",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD44-003",
+  "pregunta": "¿Son desarrollables todas las superficies radiadas?",
+  "respuesta": "Sí: dos generatrices próximas pasan por el vértice y son coplanarias.",
+  "cita": "Tema 44, apdo. 5.2",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD44-004",
+  "pregunta": "¿Es desarrollable el hiperboloide de una hoja?",
+  "respuesta": "No: es reglado pero alabeado (generatrices que se cruzan).",
+  "cita": "Tema 44, apdo. 5.2",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD44-005",
+  "pregunta": "¿Un cilindro recto inclinado pasa a ser oblicuo?",
+  "respuesta": "No: recto u oblicuo depende de la superficie, no de su posición.",
+  "cita": "Tema 44, apdo. 5.2",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD44-006",
+  "pregunta": "Secciones de cilindros: transformación",
+  "respuesta": "Afinidad: eje la traza del plano en el plano de la base; dirección la de las generatrices.",
+  "cita": "Tema 44, apdo. 5.4",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD44-007",
+  "pregunta": "Secciones de conos: transformación",
+  "respuesta": "Homología: centro la proyección del vértice; eje la traza del plano secante.",
+  "cita": "Tema 44, apdo. 5.4",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD44-008",
+  "pregunta": "Cono de revolución: plano paralelo a una generatriz",
+  "respuesta": "Parábola.",
+  "cita": "Tema 44, apdo. 5.4",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD44-009",
+  "pregunta": "Cono: plano que corta a todas las generatrices (β > α)",
+  "respuesta": "Elipse.",
+  "cita": "Tema 44, apdo. 5.4",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD44-010",
+  "pregunta": "Cono: plano paralelo a dos generatrices",
+  "respuesta": "Hipérbola.",
+  "cita": "Tema 44, apdo. 5.4",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD44-011",
+  "pregunta": "¿Quién demostró los focos con esferas inscritas y en qué año?",
+  "respuesta": "Germinal Pierre Dandelin, 1822.",
+  "cita": "Tema 44, apdo. 5.4",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD44-012",
+  "pregunta": "Cilindro de radio r cortado con ángulo φ respecto a las generatrices",
+  "respuesta": "Elipse de semiejes r y r / sen φ.",
+  "cita": "Tema 44, apdo. 5.4",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD44-013",
+  "pregunta": "Ángulo del sector del desarrollo del cono recto",
+  "respuesta": "θ = 360° · r / g.",
+  "cita": "Tema 44, apdo. 5.6",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD44-014",
+  "pregunta": "Desarrollo lateral del cilindro recto",
+  "respuesta": "Rectángulo de base 2πr y altura h.",
+  "cita": "Tema 44, apdo. 5.6",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD44-015",
+  "pregunta": "Método para desarrollar un cono oblicuo",
+  "respuesta": "Triangulación con las VM de las generatrices (giros).",
+  "cita": "Tema 44, apdo. 5.6",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD44-016",
+  "pregunta": "Método para desarrollar un cilindro oblicuo",
+  "respuesta": "Sección recta rectificada como segmento y generatrices perpendiculares.",
+  "cita": "Tema 44, apdo. 5.6",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD44-017",
+  "pregunta": "¿Qué es la transformada?",
+  "respuesta": "La línea en que se convierte una curva de la superficie al desarrollarla.",
+  "cita": "Tema 44, apdo. 5.7",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD44-018",
+  "pregunta": "Transformada de la sección oblicua de un cilindro recto",
+  "respuesta": "Una sinusoide; inflexiones en las generatrices del eje menor.",
+  "cita": "Tema 44, apdo. 5.7",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD44-019",
+  "pregunta": "¿Cómo se desarrolla la hélice cilíndrica?",
+  "respuesta": "Como una recta: diagonal del rectángulo 2πr × paso.",
+  "cita": "Tema 44, apdo. 5.7",
+  "seccion": "5. Tema 44. Superficies radiadas. Secciones por planos, desarrollos y transformada",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD45-001",
+  "pregunta": "Teorema de Euler para poliedros",
+  "respuesta": "C + V = A + 2 (Euler, 1750-1758).",
+  "cita": "Tema 45, apdo. 6.2",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD45-002",
+  "pregunta": "¿Por qué solo hay cinco poliedros regulares?",
+  "respuesta": "En cada vértice la suma de ángulos de las caras debe ser < 360° con al menos tres caras.",
+  "cita": "Tema 45, apdo. 6.3",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD45-003",
+  "pregunta": "¿Quién demostró que solo hay cinco regulares?",
+  "respuesta": "Euclides, libro XIII de los Elementos (h. 300 a. C.).",
+  "cita": "Tema 45, apdo. 6.3",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD45-004",
+  "pregunta": "C, V, A del dodecaedro",
+  "respuesta": "12 caras, 20 vértices, 30 aristas.",
+  "cita": "Tema 45, apdo. 6.3",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD45-005",
+  "pregunta": "Duales de los poliedros regulares",
+  "respuesta": "Cubo-octaedro; dodecaedro-icosaedro; tetraedro autodual.",
+  "cita": "Tema 45, apdo. 6.3",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD45-006",
+  "pregunta": "Diedro del tetraedro regular",
+  "respuesta": "70,53°.",
+  "cita": "Tema 45, apdo. 6.3",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD45-007",
+  "pregunta": "Altura del tetraedro regular de arista a",
+  "respuesta": "a·√6/3 ≈ 0,816 a.",
+  "cita": "Tema 45, apdo. 6.3",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD45-008",
+  "pregunta": "Distancia mínima entre aristas opuestas del tetraedro",
+  "respuesta": "a·√2/2 ≈ 0,707 a.",
+  "cita": "Tema 45, apdo. 6.3",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD45-009",
+  "pregunta": "Altura del tetraedro y apotema de cara: ¿son iguales?",
+  "respuesta": "No: altura 0,816 a; apotema de cara a√3/2 ≈ 0,866 a.",
+  "cita": "Tema 45, apdo. 6.3",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD45-010",
+  "pregunta": "Diagonal del cubo",
+  "respuesta": "a·√3.",
+  "cita": "Tema 45, apdo. 6.3",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD45-011",
+  "pregunta": "Diagonal del octaedro",
+  "respuesta": "a·√2.",
+  "cita": "Tema 45, apdo. 6.3",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD45-012",
+  "pregunta": "Cubo con la diagonal vertical: planta",
+  "respuesta": "Hexágono regular de lado a·√6/3.",
+  "cita": "Tema 45, apdo. 6.5",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD45-013",
+  "pregunta": "Octaedro con una cara en el PH: planta",
+  "respuesta": "Hexágono regular (dos triángulos opuestos).",
+  "cita": "Tema 45, apdo. 6.5",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD45-014",
+  "pregunta": "Arista del cubo circunscrito a una esfera de radio R",
+  "respuesta": "a = 2R (examen de 2024: R = 30 → a = 60; no verificado contra el PDF).",
+  "cita": "Tema 45, apdo. 6.5",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD45-015",
+  "pregunta": "¿Cuántos poliedros arquimedianos hay?",
+  "respuesta": "13 (sin contar prismas y antiprismas).",
+  "cita": "Tema 45, apdo. 6.4",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD45-016",
+  "pregunta": "Poliedros de Kepler-Poinsot",
+  "respuesta": "4 estrellados regulares: Kepler 1619 (dos) y Poinsot 1809 (dos).",
+  "cita": "Tema 45, apdo. 6.4",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD45-017",
+  "pregunta": "Libro de Pacioli ilustrado por Leonardo",
+  "respuesta": "De divina proportione, 1509.",
+  "cita": "Tema 45, apdo. 6.8",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD45-018",
+  "pregunta": "Edificio con forma de cubo apoyado en un vértice",
+  "respuesta": "Atomium de Bruselas, 1958.",
+  "cita": "Tema 45, apdo. 6.8",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD45-019",
+  "pregunta": "Regla de visibilidad en alzado",
+  "respuesta": "Se ve el vértice de mayor alejamiento y las aristas que concurren en él; el contorno siempre.",
+  "cita": "Tema 45, apdo. 6.5",
+  "seccion": "6. Tema 45. Los poliedros en los sistemas de representación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD46-001",
+  "pregunta": "Vértices y lados de una sección plana",
+  "respuesta": "Vértices: intersecciones con las aristas. Lados: intersecciones con las caras.",
+  "cita": "Tema 46, apdo. 7.2",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD46-002",
+  "pregunta": "Máximo número de lados de la sección de un cubo",
+  "respuesta": "Seis (tiene 6 caras).",
+  "cita": "Tema 46, apdo. 7.2",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD46-003",
+  "pregunta": "Sección de un prisma: relación con la base",
+  "respuesta": "Afín (eje: traza del plano secante en el plano de la base; dirección: aristas).",
+  "cita": "Tema 46, apdo. 7.3",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD46-004",
+  "pregunta": "Sección de una pirámide: relación con la base",
+  "respuesta": "Homológica (centro: vértice; eje: traza del plano secante).",
+  "cita": "Tema 46, apdo. 7.3",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD46-005",
+  "pregunta": "¿Qué hacer si el plano secante es oblicuo?",
+  "respuesta": "Un cambio de plano que lo ponga de canto.",
+  "cita": "Tema 46, apdo. 7.3",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD46-006",
+  "pregunta": "Prisma recto de aristas verticales cortado por un plano",
+  "respuesta": "La planta de la sección coincide con la de la base.",
+  "cita": "Tema 46, apdo. 7.4",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD46-007",
+  "pregunta": "Sección del cubo perpendicular a la diagonal por el centro",
+  "respuesta": "Hexágono regular de lado a√2/2.",
+  "cita": "Tema 46, apdo. 7.5",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD46-008",
+  "pregunta": "¿Puede ser un pentágono regular la sección de un cubo?",
+  "respuesta": "No: tendría dos pares de lados paralelos.",
+  "cita": "Tema 46, apdo. 7.5",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD46-009",
+  "pregunta": "Sección del tetraedro paralela a dos aristas opuestas a media distancia",
+  "respuesta": "Cuadrado de lado a/2.",
+  "cita": "Tema 46, apdo. 7.5",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD46-010",
+  "pregunta": "Sección del octaedro paralela a dos caras por el centro",
+  "respuesta": "Hexágono regular de lado a/2.",
+  "cita": "Tema 46, apdo. 7.5",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD46-011",
+  "pregunta": "Métodos para la VM de la sección",
+  "respuesta": "Abatimiento, cambio de plano o giro.",
+  "cita": "Tema 46, apdo. 7.6",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD46-012",
+  "pregunta": "Desarrollos distintos del cubo",
+  "respuesta": "11 (también el octaedro).",
+  "cita": "Tema 46, apdo. 7.7",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD46-013",
+  "pregunta": "Desarrollos distintos del tetraedro",
+  "respuesta": "2.",
+  "cita": "Tema 46, apdo. 7.7",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD46-014",
+  "pregunta": "Transformada de la sección de un prisma",
+  "respuesta": "Una poligonal (cada lado está en una cara plana).",
+  "cita": "Tema 46, apdo. 7.7",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD46-015",
+  "pregunta": "VM de la arista lateral de una pirámide recta",
+  "respuesta": "Girarla alrededor del eje vertical por V hasta hacerla frontal.",
+  "cita": "Tema 46, apdo. 7.7",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD46-016",
+  "pregunta": "Pirámide oblicua: método de desarrollo",
+  "respuesta": "Triangulación con las VM de las aristas laterales.",
+  "cita": "Tema 46, apdo. 7.7",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD46-017",
+  "pregunta": "Escultor de los Incomplete Open Cubes (1974)",
+  "respuesta": "Sol LeWitt.",
+  "cita": "Tema 46, apdo. 7.8",
+  "seccion": "7. Tema 46. Secciones planas de poliedros. Verdaderas magnitudes de las secciones. Desarrollos",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD47-001",
+  "pregunta": "¿Qué es una superficie de revolución?",
+  "respuesta": "La engendrada por una línea que gira alrededor de un eje.",
+  "cita": "Tema 47, apdo. 8.2",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD47-002",
+  "pregunta": "Paralelos y meridianos",
+  "respuesta": "Paralelos: circunferencias perpendiculares al eje. Meridianos: secciones por planos que contienen el eje.",
+  "cita": "Tema 47, apdo. 8.2",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD47-003",
+  "pregunta": "Ecuador y gola",
+  "respuesta": "Paralelo de radio máximo y de radio mínimo.",
+  "cita": "Tema 47, apdo. 8.2",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD47-004",
+  "pregunta": "¿Es reglado el hiperboloide de una hoja?",
+  "respuesta": "Sí, doblemente reglado (Shújov, Niemeyer).",
+  "cita": "Tema 47, apdo. 8.2",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD47-005",
+  "pregunta": "¿Qué superficie engendra una circunferencia que gira alrededor de un eje coplanario que no la corta?",
+  "respuesta": "Un toro.",
+  "cita": "Tema 47, apdo. 8.2",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD47-006",
+  "pregunta": "Contorno del alzado con eje vertical",
+  "respuesta": "El meridiano principal.",
+  "cita": "Tema 47, apdo. 8.3",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD47-007",
+  "pregunta": "Punto sobre una superficie de revolución",
+  "respuesta": "Está en un paralelo: se traza el paralelo por la proyección conocida.",
+  "cita": "Tema 47, apdo. 8.3",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD47-008",
+  "pregunta": "Método general de secciones con eje vertical",
+  "respuesta": "Planos auxiliares horizontales: paralelo de la superficie y horizontal del plano.",
+  "cita": "Tema 47, apdo. 8.4",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD47-009",
+  "pregunta": "Puntos de máxima y mínima cota de la sección",
+  "respuesta": "En el plano meridiano perpendicular a α₁.",
+  "cita": "Tema 47, apdo. 8.4",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD47-010",
+  "pregunta": "Sección plana de una esfera",
+  "respuesta": "Siempre una circunferencia; en planta, elipse si el plano es oblicuo.",
+  "cita": "Tema 47, apdo. 8.4",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD47-011",
+  "pregunta": "Radio de la sección de una esfera a distancia d del centro",
+  "respuesta": "ρ = √(R² − d²).",
+  "cita": "Tema 47, apdo. 8.4",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD47-012",
+  "pregunta": "Círculos de Villarceau",
+  "respuesta": "Dos circunferencias, sección del toro por un plano bitangente (Villarceau, 1848).",
+  "cita": "Tema 47, apdo. 8.4",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD47-013",
+  "pregunta": "Intersección recta-cono: plano auxiliar",
+  "respuesta": "Plano que contiene la recta y el vértice.",
+  "cita": "Tema 47, apdo. 8.6",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD47-014",
+  "pregunta": "Intersección recta-cilindro: plano auxiliar",
+  "respuesta": "Plano que contiene la recta y es paralelo a las generatrices.",
+  "cita": "Tema 47, apdo. 8.6",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD47-015",
+  "pregunta": "¿Cuándo se usa el método de las esferas auxiliares?",
+  "respuesta": "Dos superficies de revolución con ejes que se cortan.",
+  "cita": "Tema 47, apdo. 8.7",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD47-016",
+  "pregunta": "Penetración y mordedura",
+  "respuesta": "Penetración: dos curvas cerradas. Mordedura: una sola.",
+  "cita": "Tema 47, apdo. 8.7",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD47-017",
+  "pregunta": "Dos cilindros de igual radio con ejes que se cortan",
+  "respuesta": "Se cortan en dos elipses, vistas como rectas (teorema de Monge).",
+  "cita": "Tema 47, apdo. 8.7",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD47-018",
+  "pregunta": "¿Es desarrollable la esfera?",
+  "respuesta": "No: desarrollo aproximado por husos o por zonas.",
+  "cita": "Tema 47, apdo. 8.8",
+  "seccion": "8. Tema 47. Superficies de revolución. Secciones planas. Intersecciones",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD54-001",
+  "pregunta": "Elementos del sistema de planos acotados",
+  "respuesta": "Plano de comparación, proyección ortogonal, cota y escala.",
+  "cita": "Tema 54, apdo. 9.2",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD54-002",
+  "pregunta": "¿Por qué es imprescindible la escala?",
+  "respuesta": "Porque solo hay una proyección.",
+  "cita": "Tema 54, apdo. 9.2",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD54-003",
+  "pregunta": "¿Qué es graduar una recta?",
+  "respuesta": "Marcar en su proyección los puntos de cota entera (por Tales).",
+  "cita": "Tema 54, apdo. 9.4",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD54-004",
+  "pregunta": "Intervalo de una recta",
+  "respuesta": "Distancia en proyección entre dos puntos cuya diferencia de cota es una unidad.",
+  "cita": "Tema 54, apdo. 9.4",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD54-005",
+  "pregunta": "Relación pendiente-intervalo",
+  "respuesta": "p = tan α = 1 / i.",
+  "cita": "Tema 54, apdo. 9.4",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD54-006",
+  "pregunta": "Pendiente del 10 %: intervalo",
+  "respuesta": "i = 10 unidades.",
+  "cita": "Tema 54, apdo. 9.4",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD54-007",
+  "pregunta": "VM de un segmento en acotados",
+  "respuesta": "Hipotenusa del triángulo de catetos la proyección y la diferencia de cotas.",
+  "cita": "Tema 54, apdo. 9.4",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD54-008",
+  "pregunta": "Recta de máxima pendiente de un plano",
+  "respuesta": "Perpendicular a sus horizontales; su pendiente es la del plano.",
+  "cita": "Tema 54, apdo. 9.5",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD54-009",
+  "pregunta": "¿Cómo se representa un plano?",
+  "respuesta": "Por su escala de pendiente: lmp graduada con doble trazo.",
+  "cita": "Tema 54, apdo. 9.5",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD54-010",
+  "pregunta": "Intersección de dos planos en acotados",
+  "respuesta": "Unir los cortes de dos pares de horizontales de igual cota.",
+  "cita": "Tema 54, apdo. 9.6",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD54-011",
+  "pregunta": "Rectas paralelas en acotados",
+  "respuesta": "Proyecciones paralelas, mismo intervalo y mismo sentido.",
+  "cita": "Tema 54, apdo. 9.7",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD54-012",
+  "pregunta": "Recta perpendicular a un plano en acotados",
+  "respuesta": "Paralela a la lmp, intervalo inverso y sentido contrario.",
+  "cita": "Tema 54, apdo. 9.7",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD54-013",
+  "pregunta": "Charnela habitual del abatimiento en acotados",
+  "respuesta": "Una horizontal del plano.",
+  "cita": "Tema 54, apdo. 9.7",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD54-014",
+  "pregunta": "Limatesa y limahoya",
+  "respuesta": "Limatesa: arista convexa que reparte el agua. Limahoya: cóncava que la recoge.",
+  "cita": "Tema 54, apdo. 9.9",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD54-015",
+  "pregunta": "Intersección de faldones de igual pendiente con aleros a igual cota",
+  "respuesta": "Se proyecta según la bisectriz del ángulo de los aleros.",
+  "cita": "Tema 54, apdo. 9.9",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "clave"
+ },
+ {
+  "id": "DD54-016",
+  "pregunta": "Número de faldones de una cubierta",
+  "respuesta": "Igual al número de aleros.",
+  "cita": "Tema 54, apdo. 9.9",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "basico"
+ },
+ {
+  "id": "DD54-017",
+  "pregunta": "Escala vertical de un perfil",
+  "respuesta": "Puede realzarse (p. ej., ×5); hay que indicarlo.",
+  "cita": "Tema 54, apdo. 9.9",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "DD54-018",
+  "pregunta": "¿Qué es la línea de paso en una explanación?",
+  "respuesta": "La que separa desmonte y terraplén (la plataforma corta al terreno).",
+  "cita": "Tema 54, apdo. 9.9",
+  "seccion": "9. Tema 54. Sistema de planos acotados. Proyección de elementos geométricos y sólidos elementales",
+  "nivel": "basico"
+ }
+]

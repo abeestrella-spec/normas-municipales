@@ -1,0 +1,962 @@
+[
+ {
+  "id": "EACYL-001",
+  "pregunta": "¿Qué ley aprobó el Estatuto de Castilla y León?",
+  "respuesta": "La LO 4/1983, de 25 de febrero.",
+  "cita": "LO 4/1983",
+  "seccion": "1. La Comunidad de Castilla y León y su Estatuto: origen, estructura y reformas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-002",
+  "pregunta": "¿Qué ley contiene el texto vigente del Estatuto?",
+  "respuesta": "La LO 14/2007, de 30 de noviembre (reforma).",
+  "cita": "LO 14/2007",
+  "seccion": "1. La Comunidad de Castilla y León y su Estatuto: origen, estructura y reformas",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-003",
+  "pregunta": "Estructura del Estatuto vigente.",
+  "respuesta": "91 artículos, 3 DA, 3 DT, 1 derogatoria y 1 final.",
+  "cita": "LO 14/2007",
+  "seccion": "1. La Comunidad de Castilla y León y su Estatuto: origen, estructura y reformas",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-004",
+  "pregunta": "¿Qué artículo del Estatuto anuló la STC 32/2011?",
+  "respuesta": "El art. 75.1 (cuenca del Duero).",
+  "cita": "STC 32/2011",
+  "seccion": "1. La Comunidad de Castilla y León y su Estatuto: origen, estructura y reformas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-005",
+  "pregunta": "¿Por qué vía constitucional accedió CyL a la autonomía?",
+  "respuesta": "Por la del art. 143 CE.",
+  "cita": "art. 143 CE",
+  "seccion": "1. La Comunidad de Castilla y León y su Estatuto: origen, estructura y reformas",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-006",
+  "pregunta": "¿Qué provincias forman Castilla y León?",
+  "respuesta": "Ávila, Burgos, León, Palencia, Salamanca, Segovia, Soria, Valladolid y Zamora.",
+  "cita": "art. 2 EA",
+  "seccion": "2. Título Preliminar: identidad, territorio, sede, lengua y símbolos",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-007",
+  "pregunta": "¿Qué mayoría exige la ley de sede de las instituciones?",
+  "respuesta": "Dos tercios de las Cortes.",
+  "cita": "art. 3.1 EA",
+  "seccion": "2. Título Preliminar: identidad, territorio, sede, lengua y símbolos",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-008",
+  "pregunta": "¿Dónde tienen su sede Cortes, Presidente y Junta?",
+  "respuesta": "En Valladolid (Ley 13/1987).",
+  "cita": "Ley 13/1987",
+  "seccion": "2. Título Preliminar: identidad, territorio, sede, lengua y símbolos",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-009",
+  "pregunta": "Valores esenciales de la Comunidad (art. 4).",
+  "respuesta": "La lengua castellana y el patrimonio histórico, artístico y natural.",
+  "cita": "art. 4 EA",
+  "seccion": "2. Título Preliminar: identidad, territorio, sede, lengua y símbolos",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-010",
+  "pregunta": "¿Es cooficial el leonés?",
+  "respuesta": "No. Será objeto de protección específica; solo el castellano es oficial.",
+  "cita": "art. 5.2 EA",
+  "seccion": "2. Título Preliminar: identidad, territorio, sede, lengua y símbolos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-011",
+  "pregunta": "Símbolos de la Comunidad.",
+  "respuesta": "Blasón, bandera, pendón e himno.",
+  "cita": "art. 6.1 EA",
+  "seccion": "2. Título Preliminar: identidad, territorio, sede, lengua y símbolos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-012",
+  "pregunta": "¿Cuál es la fiesta oficial?",
+  "respuesta": "El 23 de abril (no es uno de los símbolos).",
+  "cita": "art. 6.2 EA",
+  "seccion": "2. Título Preliminar: identidad, territorio, sede, lengua y símbolos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-013",
+  "pregunta": "¿Quién es ciudadano de Castilla y León?",
+  "respuesta": "Los españoles con vecindad administrativa en un municipio de la Comunidad.",
+  "cita": "art. 7.1 EA",
+  "seccion": "3. Título I: derechos, deberes y principios rectores",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-014",
+  "pregunta": "¿De quién es el derecho de petición del art. 11?",
+  "respuesta": "De todas las personas.",
+  "cita": "art. 11.6 EA",
+  "seccion": "3. Título I: derechos, deberes y principios rectores",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-015",
+  "pregunta": "Cita tres derechos del art. 12 (buena Administración).",
+  "respuesta": "Información, plazo razonable, acceso a archivos, protección de datos, empleo público por mérito y capacidad, quejas.",
+  "cita": "art. 12 EA",
+  "seccion": "3. Título I: derechos, deberes y principios rectores",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-016",
+  "pregunta": "Tres derechos de salud del art. 13.2.",
+  "respuesta": "Plazos de tratamiento, segunda opinión, instrucciones previas, cuidados paliativos, elección de médico.",
+  "cita": "art. 13.2 EA",
+  "seccion": "3. Título I: derechos, deberes y principios rectores",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-017",
+  "pregunta": "¿Cuál es la garantía institucional de los derechos estatutarios?",
+  "respuesta": "El Procurador del Común.",
+  "cita": "art. 18 EA",
+  "seccion": "3. Título I: derechos, deberes y principios rectores",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-018",
+  "pregunta": "Instituciones básicas de la Comunidad.",
+  "respuesta": "Cortes, Presidente de la Junta y Junta.",
+  "cita": "art. 19.1 EA",
+  "seccion": "4. Las instituciones de autogobierno y las Cortes de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-019",
+  "pregunta": "Instituciones propias de la Comunidad.",
+  "respuesta": "CES, Procurador del Común, Consejo Consultivo y Consejo de Cuentas.",
+  "cita": "art. 19.2 EA",
+  "seccion": "4. Las instituciones de autogobierno y las Cortes de Castilla y León",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-020",
+  "pregunta": "¿Cómo se reparten los Procuradores por provincia?",
+  "respuesta": "Mínimo 3 por provincia y uno más por cada 45.000 habitantes o fracción superior a 22.500.",
+  "cita": "art. 21.2 EA",
+  "seccion": "4. Las instituciones de autogobierno y las Cortes de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-021",
+  "pregunta": "Mandato de las Cortes.",
+  "respuesta": "Cuatro años.",
+  "cita": "art. 21.5 EA",
+  "seccion": "4. Las instituciones de autogobierno y las Cortes de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-022",
+  "pregunta": "¿Quién decide sobre la inculpación de un Procurador por delitos en la Comunidad?",
+  "respuesta": "El TSJ de Castilla y León.",
+  "cita": "art. 22.2 EA",
+  "seccion": "4. Las instituciones de autogobierno y las Cortes de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-023",
+  "pregunta": "Periodos ordinarios de sesiones de las Cortes de CyL.",
+  "respuesta": "Septiembre-diciembre y febrero-junio.",
+  "cita": "art. 23.5 EA",
+  "seccion": "4. Las instituciones de autogobierno y las Cortes de Castilla y León",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-024",
+  "pregunta": "¿Cómo funcionan las Cortes?",
+  "respuesta": "En Pleno y Comisiones.",
+  "cita": "art. 23.2 EA",
+  "seccion": "4. Las instituciones de autogobierno y las Cortes de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-025",
+  "pregunta": "Mayoría para aprobar el Reglamento de las Cortes.",
+  "respuesta": "Mayoría absoluta en votación final sobre la totalidad.",
+  "cita": "art. 23.4 EA",
+  "seccion": "4. Las instituciones de autogobierno y las Cortes de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-026",
+  "pregunta": "Plazo de convalidación de los decretos-leyes de la Junta.",
+  "respuesta": "30 días improrrogables desde su promulgación.",
+  "cita": "art. 25.4 EA",
+  "seccion": "4. Las instituciones de autogobierno y las Cortes de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-027",
+  "pregunta": "¿Quién promulga las leyes de Castilla y León?",
+  "respuesta": "El Presidente de la Junta, en nombre del Rey.",
+  "cita": "art. 25.5 EA",
+  "seccion": "4. Las instituciones de autogobierno y las Cortes de Castilla y León",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-028",
+  "pregunta": "¿Qué boletín cuenta para la entrada en vigor de las leyes?",
+  "respuesta": "El BOCYL.",
+  "cita": "art. 25.5 EA",
+  "seccion": "4. Las instituciones de autogobierno y las Cortes de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-029",
+  "pregunta": "Barrera electoral en las autonómicas de CyL.",
+  "respuesta": "3 % de los votos válidos de la circunscripción.",
+  "cita": "art. 20 Ley 3/1987",
+  "seccion": "4. Las instituciones de autogobierno y las Cortes de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-030",
+  "pregunta": "Mayorías de investidura del Presidente de la Junta.",
+  "respuesta": "Absoluta en primera votación; simple en la segunda.",
+  "cita": "art. 26.3 EA",
+  "seccion": "5. El Presidente y la Junta en el Estatuto; relaciones con las Cortes",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-031",
+  "pregunta": "¿Qué pasa si en 2 meses no hay Presidente?",
+  "respuesta": "Las Cortes quedan disueltas automáticamente y se convocan elecciones.",
+  "cita": "art. 26.3 EA",
+  "seccion": "5. El Presidente y la Junta en el Estatuto; relaciones con las Cortes",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-032",
+  "pregunta": "¿Quién solicita dictamen del Consejo Consultivo?",
+  "respuesta": "El Presidente de la Junta.",
+  "cita": "art. 27.3 EA",
+  "seccion": "5. El Presidente y la Junta en el Estatuto; relaciones con las Cortes",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-033",
+  "pregunta": "¿Qué institución ejerce la función ejecutiva y la potestad reglamentaria?",
+  "respuesta": "La Junta.",
+  "cita": "art. 28.1 EA",
+  "seccion": "5. El Presidente y la Junta en el Estatuto; relaciones con las Cortes",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-034",
+  "pregunta": "Atribución de la Junta según el art. 30 (preguntada).",
+  "respuesta": "Interponer recursos de inconstitucionalidad y suscitar conflictos de competencia.",
+  "cita": "art. 30 EA",
+  "seccion": "5. El Presidente y la Junta en el Estatuto; relaciones con las Cortes",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-035",
+  "pregunta": "¿Hasta cuándo sigue la Junta cesante en funciones?",
+  "respuesta": "Hasta la toma de posesión de la nueva Junta.",
+  "cita": "art. 31.2 EA",
+  "seccion": "5. El Presidente y la Junta en el Estatuto; relaciones con las Cortes",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-036",
+  "pregunta": "Moción de censura en CyL: proposición y mayoría.",
+  "respuesta": "15 % de los Procuradores con candidato; mayoría absoluta.",
+  "cita": "art. 36 EA",
+  "seccion": "5. El Presidente y la Junta en el Estatuto; relaciones con las Cortes",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-037",
+  "pregunta": "Si fracasa una moción de censura, ¿cuánto esperan los firmantes?",
+  "respuesta": "Un año desde su presentación, en la misma legislatura.",
+  "cita": "art. 36.3 EA",
+  "seccion": "5. El Presidente y la Junta en el Estatuto; relaciones con las Cortes",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-038",
+  "pregunta": "¿Cuándo no puede disolverse anticipadamente las Cortes?",
+  "respuesta": "Con moción de censura en trámite, en el primer periodo de sesiones o antes de un año de la anterior.",
+  "cita": "art. 37 EA",
+  "seccion": "5. El Presidente y la Junta en el Estatuto; relaciones con las Cortes",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-039",
+  "pregunta": "Órgano jurisdiccional superior en la Comunidad.",
+  "respuesta": "El Tribunal Superior de Justicia de Castilla y León.",
+  "cita": "art. 40 EA",
+  "seccion": "6. El Poder Judicial en Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-040",
+  "pregunta": "¿Quién nombra al Presidente del TSJ de CyL?",
+  "respuesta": "El Rey, a propuesta del CGPJ.",
+  "cita": "art. 41 EA",
+  "seccion": "6. El Poder Judicial en Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-041",
+  "pregunta": "¿Qué promoverán la Comunidad y entes locales según el art. 43.3?",
+  "respuesta": "La cohesión y el equilibrio de todos sus territorios.",
+  "cita": "art. 43.3 EA",
+  "seccion": "7. La organización territorial de la Comunidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-042",
+  "pregunta": "¿Qué es la comarca en el Estatuto?",
+  "respuesta": "Agrupación voluntaria de municipios limítrofes, creada por ley de Cortes con acuerdo de los Ayuntamientos.",
+  "cita": "art. 46 EA",
+  "seccion": "7. La organización territorial de la Comunidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-043",
+  "pregunta": "¿Cómo se transfieren competencias a los Ayuntamientos?",
+  "respuesta": "Por ley de las Cortes aprobada por mayoría absoluta.",
+  "cita": "art. 50.1 EA",
+  "seccion": "7. La organización territorial de la Comunidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-044",
+  "pregunta": "Mínimo de residentes para segregar y crear un municipio.",
+  "respuesta": "1.000 residentes.",
+  "cita": "art. 10 Ley 1/1998",
+  "seccion": "7. La organización territorial de la Comunidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-045",
+  "pregunta": "¿Qué competencia nunca puede delegarse en una entidad local menor?",
+  "respuesta": "El urbanismo.",
+  "cita": "Ley 1/1998",
+  "seccion": "7. La organización territorial de la Comunidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-046",
+  "pregunta": "¿Qué es una UBOST rural?",
+  "respuesta": "Unidad de municipios de 20.000 habitantes o menos, contiguos, de 5.000 a 30.000 habitantes.",
+  "cita": "art. 4 Ley 7/2013",
+  "seccion": "7. La organización territorial de la Comunidad",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-047",
+  "pregunta": "¿Puede CyL celebrar tratados internacionales?",
+  "respuesta": "No: puede solicitar al Gobierno de la Nación que los celebre.",
+  "cita": "art. 68.1 EA",
+  "seccion": "8. Relaciones institucionales y acción exterior",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-048",
+  "pregunta": "¿Qué es la Comisión de Cooperación Comunidad-Estado?",
+  "respuesta": "Órgano paritario de cooperación y resolución extraprocesal de conflictos.",
+  "cita": "art. 59 EA",
+  "seccion": "8. Relaciones institucionales y acción exterior",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-049",
+  "pregunta": "¿Qué prevé el art. 64 EA ante la UE?",
+  "respuesta": "Una Delegación Permanente de la Comunidad ante la Unión Europea.",
+  "cita": "art. 64 EA",
+  "seccion": "8. Relaciones institucionales y acción exterior",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-050",
+  "pregunta": "¿Qué potestades tiene la Comunidad en competencias exclusivas?",
+  "respuesta": "Legislativa, reglamentaria y función ejecutiva, incluida la inspección.",
+  "cita": "art. 70.2 EA",
+  "seccion": "9. Las competencias de la Comunidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-051",
+  "pregunta": "La atención a la discapacidad, dependencia y exclusión social, ¿qué competencia es?",
+  "respuesta": "Exclusiva de la Comunidad.",
+  "cita": "art. 70.1.10.º EA",
+  "seccion": "9. Las competencias de la Comunidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-052",
+  "pregunta": "La promoción de la igualdad entre mujeres y hombres, ¿qué competencia es?",
+  "respuesta": "Exclusiva.",
+  "cita": "art. 70.1.11.º EA",
+  "seccion": "9. Las competencias de la Comunidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-053",
+  "pregunta": "Aeropuertos deportivos y sin actividad comercial, ¿qué competencia es?",
+  "respuesta": "Exclusiva de la Comunidad.",
+  "cita": "art. 70.1.9.º EA",
+  "seccion": "9. Las competencias de la Comunidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-054",
+  "pregunta": "Empleo y relaciones laborales, ¿qué competencia es?",
+  "respuesta": "De ejecución.",
+  "cita": "art. 76 EA",
+  "seccion": "9. Las competencias de la Comunidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-055",
+  "pregunta": "Sanidad en el Estatuto: ¿qué se reserva el Estado?",
+  "respuesta": "La alta inspección.",
+  "cita": "art. 74 EA",
+  "seccion": "9. Las competencias de la Comunidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-056",
+  "pregunta": "¿Cómo se crean empresas públicas, organismos autónomos y entes de derecho privado?",
+  "respuesta": "Mediante ley de las Cortes.",
+  "cita": "art. 79.2 EA",
+  "seccion": "10. Economía y Hacienda de la Comunidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-057",
+  "pregunta": "Definición estatutaria de los Presupuestos.",
+  "respuesta": "Expresión cifrada de las obligaciones que como máximo pueden reconocerse y los derechos que se prevean liquidar.",
+  "cita": "art. 89.1 EA",
+  "seccion": "10. Economía y Hacienda de la Comunidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-058",
+  "pregunta": "¿Antes de qué fecha presenta la Junta el proyecto de Presupuestos?",
+  "respuesta": "Antes del 15 de octubre.",
+  "cita": "art. 89.2 EA",
+  "seccion": "10. Economía y Hacienda de la Comunidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-059",
+  "pregunta": "¿Qué pasa si los Presupuestos no se aprueban antes del 1 de enero?",
+  "respuesta": "Se prorrogan automáticamente los del año anterior.",
+  "cita": "art. 89.2 EA",
+  "seccion": "10. Economía y Hacienda de la Comunidad",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-060",
+  "pregunta": "¿Es reforma del Estatuto cambiar la DA 1.ª (tributos cedidos)?",
+  "respuesta": "No.",
+  "cita": "DA 1.ª.2 EA",
+  "seccion": "10. Economía y Hacienda de la Comunidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-061",
+  "pregunta": "Iniciativa de reforma del Estatuto.",
+  "respuesta": "Un tercio de los Procuradores o la Junta.",
+  "cita": "art. 91.1 EA",
+  "seccion": "11. La reforma del Estatuto (art. 91)",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-062",
+  "pregunta": "Mayoría autonómica para aprobar la reforma del Estatuto.",
+  "respuesta": "Dos tercios de las Cortes de CyL.",
+  "cita": "art. 91.2 EA",
+  "seccion": "11. La reforma del Estatuto (art. 91)",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-063",
+  "pregunta": "Si las Cortes rechazan la propuesta de reforma, ¿cuándo puede volver a debatirse?",
+  "respuesta": "Pasado al menos un año.",
+  "cita": "art. 91.5 EA",
+  "seccion": "11. La reforma del Estatuto (art. 91)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-064",
+  "pregunta": "Naturaleza del Procurador del Común.",
+  "respuesta": "Alto Comisionado de las Cortes de CyL.",
+  "cita": "art. 18 EA; art. 1 Ley 2/1994",
+  "seccion": "12. El Procurador del Común",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-065",
+  "pregunta": "Mayoría para elegir al Procurador del Común.",
+  "respuesta": "Tres quintos de las Cortes.",
+  "cita": "art. 6 Ley 2/1994",
+  "seccion": "12. El Procurador del Común",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-066",
+  "pregunta": "Mandato del Procurador del Común.",
+  "respuesta": "Cuatro años; una sola reelección.",
+  "cita": "art. 2.1 Ley 2/1994",
+  "seccion": "12. El Procurador del Común",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-067",
+  "pregunta": "Plazo para presentar una queja al Procurador.",
+  "respuesta": "Un año desde que se conocieron los hechos.",
+  "cita": "Ley 2/1994",
+  "seccion": "12. El Procurador del Común",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-068",
+  "pregunta": "¿Qué hace el Procurador con una queja contra la Administración del Estado?",
+  "respuesta": "La traslada al Defensor del Pueblo.",
+  "cita": "art. 4 Ley 2/1994",
+  "seccion": "12. El Procurador del Común",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-069",
+  "pregunta": "¿Qué regula las competencias del Procurador del Común?",
+  "respuesta": "Una ley de las Cortes de Castilla y León.",
+  "cita": "art. 18.2 EA",
+  "seccion": "12. El Procurador del Común",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-070",
+  "pregunta": "Plazo general de dictamen del Consejo Consultivo.",
+  "respuesta": "20 días; por urgencia nunca menos de 10.",
+  "cita": "art. 17 Ley 1/2002",
+  "seccion": "13. El Consejo Consultivo de Castilla y León",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-071",
+  "pregunta": "¿Qué anteproyectos de ley no van al Consejo Consultivo?",
+  "respuesta": "Los de presupuestos anuales.",
+  "cita": "art. 4 Ley 1/2002",
+  "seccion": "13. El Consejo Consultivo de Castilla y León",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-072",
+  "pregunta": "Composición del Consejo Consultivo.",
+  "respuesta": "Tres consejeros electivos y los ex Presidentes de la Junta como natos.",
+  "cita": "arts. 7-8 Ley 1/2002",
+  "seccion": "13. El Consejo Consultivo de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-073",
+  "pregunta": "¿Son vinculantes los dictámenes del Consejo Consultivo?",
+  "respuesta": "No, salvo que la ley diga lo contrario.",
+  "cita": "Ley 1/2002",
+  "seccion": "13. El Consejo Consultivo de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-074",
+  "pregunta": "Responsabilidad patrimonial: cuantía para dictamen preceptivo (Adm. autonómica).",
+  "respuesta": "6.000 € o más.",
+  "cita": "art. 4 Ley 1/2002",
+  "seccion": "13. El Consejo Consultivo de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-075",
+  "pregunta": "¿De quién depende el Consejo de Cuentas?",
+  "respuesta": "De las Cortes de Castilla y León.",
+  "cita": "art. 1 Ley 2/2002",
+  "seccion": "14. El Consejo de Cuentas de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-076",
+  "pregunta": "Plazo para enviar a las Cortes el informe de la Cuenta General.",
+  "respuesta": "Un año desde su recepción.",
+  "cita": "art. 7 Ley 2/2002",
+  "seccion": "14. El Consejo de Cuentas de Castilla y León",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-077",
+  "pregunta": "¿Cuántos consejeros tiene el Consejo de Cuentas y por cuánto tiempo?",
+  "respuesta": "Tres, por cuatro años.",
+  "cita": "Ley 2/2002",
+  "seccion": "14. El Consejo de Cuentas de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-078",
+  "pregunta": "¿Quién aprueba el Plan anual de fiscalizaciones?",
+  "respuesta": "Las Cortes.",
+  "cita": "art. 3 Ley 2/2002",
+  "seccion": "14. El Consejo de Cuentas de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-079",
+  "pregunta": "¿Cuántos miembros tiene el CES de CyL?",
+  "respuesta": "36: 12 sindicatos, 12 empresarios y 12 de otros grupos.",
+  "cita": "art. 4 Ley 13/1990",
+  "seccion": "15. El Consejo Económico y Social de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-080",
+  "pregunta": "¿Quién designa a los 6 expertos del CES?",
+  "respuesta": "4 la Junta y 2 las Cortes.",
+  "cita": "art. 4 Ley 13/1990",
+  "seccion": "15. El Consejo Económico y Social de Castilla y León",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-081",
+  "pregunta": "Plazo del CES para informar anteproyectos.",
+  "respuesta": "20 días; 10 si hay urgencia.",
+  "cita": "art. 3 Ley 13/1990",
+  "seccion": "15. El Consejo Económico y Social de Castilla y León",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-082",
+  "pregunta": "¿Cuándo emite el CES el informe sobre la situación económica y social?",
+  "respuesta": "Dentro del primer semestre de cada año.",
+  "cita": "art. 3 Ley 13/1990",
+  "seccion": "15. El Consejo Económico y Social de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-083",
+  "pregunta": "¿Dónde tiene su sede el CES?",
+  "respuesta": "En Valladolid.",
+  "cita": "art. 1 Ley 13/1990",
+  "seccion": "15. El Consejo Económico y Social de Castilla y León",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-084",
+  "pregunta": "¿Qué es la Junta según la Ley 3/2001?",
+  "respuesta": "Órgano de gobierno y supremo órgano de administración de la Comunidad.",
+  "cita": "art. 2 Ley 3/2001",
+  "seccion": "16. La Ley 3/2001 del Gobierno y la Administración: el Presidente de la Junta",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-085",
+  "pregunta": "¿Quién crea, modifica o suprime Consejerías?",
+  "respuesta": "El Presidente de la Junta (decreto).",
+  "cita": "art. 7.12 Ley 3/2001",
+  "seccion": "16. La Ley 3/2001 del Gobierno y la Administración: el Presidente de la Junta",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-086",
+  "pregunta": "¿Quién nombra al personal eventual del Gabinete del Presidente?",
+  "respuesta": "El Presidente de la Junta.",
+  "cita": "art. 7.5 Ley 3/2001",
+  "seccion": "16. La Ley 3/2001 del Gobierno y la Administración: el Presidente de la Junta",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-087",
+  "pregunta": "Única función pública compatible con el cargo de Presidente.",
+  "respuesta": "La de Senador (además de Procurador).",
+  "cita": "art. 11 Ley 3/2001",
+  "seccion": "16. La Ley 3/2001 del Gobierno y la Administración: el Presidente de la Junta",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-088",
+  "pregunta": "Sustituto del Presidente en caso de fallecimiento.",
+  "respuesta": "Un Vicepresidente por su orden o el Consejero más antiguo (y, a igualdad, el de más edad).",
+  "cita": "art. 12 Ley 3/2001",
+  "seccion": "16. La Ley 3/2001 del Gobierno y la Administración: el Presidente de la Junta",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-089",
+  "pregunta": "Número máximo de Consejeros.",
+  "respuesta": "Diez.",
+  "cita": "art. 15 Ley 3/2001",
+  "seccion": "17. La Junta de Castilla y León: composición, atribuciones y funcionamiento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-090",
+  "pregunta": "¿Quién nombra y cesa a los Directores Generales?",
+  "respuesta": "La Junta, a propuesta del Consejero.",
+  "cita": "art. 16.l Ley 3/2001",
+  "seccion": "17. La Junta de Castilla y León: composición, atribuciones y funcionamiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-091",
+  "pregunta": "Quórum del Consejo de Gobierno.",
+  "respuesta": "El Presidente (o sustituto) y al menos la mitad de los Consejeros.",
+  "cita": "art. 18.2 Ley 3/2001",
+  "seccion": "17. La Junta de Castilla y León: composición, atribuciones y funcionamiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-092",
+  "pregunta": "¿La convocatoria del Consejo de Gobierno debe llevar orden del día?",
+  "respuesta": "Sí, deberá ir acompañada del orden del día.",
+  "cita": "art. 18.1 Ley 3/2001",
+  "seccion": "17. La Junta de Castilla y León: composición, atribuciones y funcionamiento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-093",
+  "pregunta": "¿Quién levanta el acta del Consejo de Gobierno?",
+  "respuesta": "El Consejero Secretario; en su ausencia, el Consejero más joven.",
+  "cita": "art. 18.4 Ley 3/2001",
+  "seccion": "17. La Junta de Castilla y León: composición, atribuciones y funcionamiento",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-094",
+  "pregunta": "¿Qué no puede hacer la Junta en funciones?",
+  "respuesta": "Aprobar el proyecto de Presupuestos ni presentar proyectos de ley.",
+  "cita": "art. 22.2 Ley 3/2001",
+  "seccion": "17. La Junta de Castilla y León: composición, atribuciones y funcionamiento",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-095",
+  "pregunta": "¿Ante quién toman posesión los Consejeros?",
+  "respuesta": "Ante el Presidente de la Junta.",
+  "cita": "art. 25 Ley 3/2001",
+  "seccion": "18. Vicepresidentes y Consejeros",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-096",
+  "pregunta": "¿Cómo se dictan las disposiciones de los Consejeros?",
+  "respuesta": "En forma de Orden.",
+  "cita": "art. 71 Ley 3/2001",
+  "seccion": "18. Vicepresidentes y Consejeros",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-097",
+  "pregunta": "Principios de la Administración de CyL (art. 31.1).",
+  "respuesta": "Jerarquía, descentralización, desconcentración y coordinación.",
+  "cita": "art. 31.1 Ley 3/2001",
+  "seccion": "19. La Administración General de la Comunidad: principios y órganos centrales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-098",
+  "pregunta": "Órganos superiores de la Administración de CyL.",
+  "respuesta": "Junta, Presidencia, Vicepresidencias en su caso y Consejerías.",
+  "cita": "art. 34.2 Ley 3/2001",
+  "seccion": "19. La Administración General de la Comunidad: principios y órganos centrales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-099",
+  "pregunta": "Órganos directivos centrales.",
+  "respuesta": "Viceconsejerías (en su caso), Secretaría General y Direcciones Generales.",
+  "cita": "art. 37 Ley 3/2001",
+  "seccion": "19. La Administración General de la Comunidad: principios y órganos centrales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-100",
+  "pregunta": "¿Quién elabora el anteproyecto de presupuesto de la Consejería?",
+  "respuesta": "El Secretario General.",
+  "cita": "art. 39 Ley 3/2001",
+  "seccion": "19. La Administración General de la Comunidad: principios y órganos centrales",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-101",
+  "pregunta": "¿Quién tiene la jefatura superior del personal de la Consejería?",
+  "respuesta": "El Secretario General.",
+  "cita": "art. 39 Ley 3/2001",
+  "seccion": "19. La Administración General de la Comunidad: principios y órganos centrales",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-102",
+  "pregunta": "¿Qué órgano coordina y gestiona las competencias de la Administración en cada provincia?",
+  "respuesta": "La Delegación Territorial.",
+  "cita": "art. 41 Ley 3/2001",
+  "seccion": "20. Los órganos periféricos: Delegaciones y Delegados Territoriales",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-103",
+  "pregunta": "¿A quién representa el Delegado Territorial?",
+  "respuesta": "A la Junta y a cada una de las Consejerías en la provincia.",
+  "cita": "art. 43 Ley 3/2001",
+  "seccion": "20. Los órganos periféricos: Delegaciones y Delegados Territoriales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-104",
+  "pregunta": "Estructura de la Delegación Territorial.",
+  "respuesta": "Secretaría Territorial y Servicios Territoriales (excepcionalmente, Departamentos Territoriales).",
+  "cita": "art. 42 Ley 3/2001",
+  "seccion": "20. Los órganos periféricos: Delegaciones y Delegados Territoriales",
+  "nivel": "basico"
+ },
+ {
+  "id": "EACYL-105",
+  "pregunta": "¿Con qué norma se crean Secretarías Generales y Direcciones Generales?",
+  "respuesta": "Decreto de la Junta.",
+  "cita": "art. 45 Ley 3/2001",
+  "seccion": "21. Organización y funcionamiento de la Administración General",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-106",
+  "pregunta": "Desconcentración: ¿qué se traslada?",
+  "respuesta": "La titularidad y el ejercicio, a órganos jerárquicamente dependientes.",
+  "cita": "art. 47 Ley 3/2001",
+  "seccion": "21. Organización y funcionamiento de la Administración General",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-107",
+  "pregunta": "Delegación: ¿qué se traslada?",
+  "respuesta": "Solo el ejercicio, aunque el delegado no dependa jerárquicamente.",
+  "cita": "art. 48 Ley 3/2001",
+  "seccion": "21. Organización y funcionamiento de la Administración General",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-108",
+  "pregunta": "¿Quién autoriza las actas de un órgano colegiado?",
+  "respuesta": "El Secretario (el Presidente las visa).",
+  "cita": "art. 57 Ley 3/2001",
+  "seccion": "21. Organización y funcionamiento de la Administración General",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-109",
+  "pregunta": "¿Quién sustituye al Secretario de un órgano colegiado?",
+  "respuesta": "El miembro de menor jerarquía, antigüedad y edad.",
+  "cita": "art. 57 Ley 3/2001",
+  "seccion": "21. Organización y funcionamiento de la Administración General",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-110",
+  "pregunta": "¿Qué rango tienen las Órdenes respecto de los Decretos?",
+  "respuesta": "Inferior.",
+  "cita": "art. 69 Ley 3/2001",
+  "seccion": "22. La actuación de la Administración General",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-111",
+  "pregunta": "¿Qué forma adoptan las disposiciones generales de la Junta y su Presidente?",
+  "respuesta": "Decreto.",
+  "cita": "art. 70.1 Ley 3/2001",
+  "seccion": "22. La actuación de la Administración General",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-112",
+  "pregunta": "Entrada en vigor de las disposiciones generales publicadas en el BOCYL.",
+  "respuesta": "A los veinte días, salvo que dispongan otra cosa.",
+  "cita": "art. 74 Ley 3/2001",
+  "seccion": "22. La actuación de la Administración General",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-113",
+  "pregunta": "Composición de la mesa de contratación.",
+  "respuesta": "Presidente, mínimo tres Vocales (con letrado e interventor) y Secretario.",
+  "cita": "art. 79.2 Ley 3/2001",
+  "seccion": "22. La actuación de la Administración General",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-114",
+  "pregunta": "¿Ponen fin a la vía administrativa las resoluciones de los Consejeros?",
+  "respuesta": "Sí, salvo que una ley prevea alzada ante la Junta.",
+  "cita": "art. 61 Ley 3/2001",
+  "seccion": "22. La actuación de la Administración General",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-115",
+  "pregunta": "Derecho aplicable a los organismos autónomos.",
+  "respuesta": "Derecho administrativo.",
+  "cita": "art. 86 Ley 3/2001",
+  "seccion": "23. La Administración Institucional, las empresas públicas y el sector público de la Comunidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-116",
+  "pregunta": "¿Qué potestad no tienen organismos autónomos ni entes públicos de derecho privado?",
+  "respuesta": "La expropiatoria.",
+  "cita": "arts. 86-91 Ley 3/2001",
+  "seccion": "23. La Administración Institucional, las empresas públicas y el sector público de la Comunidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-117",
+  "pregunta": "¿Qué es el ECYL?",
+  "respuesta": "Un organismo autónomo (no un ente público de derecho privado).",
+  "cita": "Ley 10/2003",
+  "seccion": "23. La Administración Institucional, las empresas públicas y el sector público de la Comunidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-118",
+  "pregunta": "Participación mínima para que una sociedad sea empresa pública.",
+  "respuesta": "Superior al 50 %.",
+  "cita": "art. 92 Ley 3/2001",
+  "seccion": "23. La Administración Institucional, las empresas públicas y el sector público de la Comunidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EACYL-119",
+  "pregunta": "¿Pueden las empresas públicas ejercer potestades públicas?",
+  "respuesta": "Nunca.",
+  "cita": "art. 92 Ley 3/2001",
+  "seccion": "23. La Administración Institucional, las empresas públicas y el sector público de la Comunidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "EACYL-120",
+  "pregunta": "¿Quién preside la Gerencia Regional de Salud?",
+  "respuesta": "El titular de la consejería competente en materia de sanidad (hoy, Sanidad y Bienestar Social).",
+  "cita": "art. 31 Ley 8/2010",
+  "seccion": "23. La Administración Institucional, las empresas públicas y el sector público de la Comunidad",
+  "nivel": "clave"
+ }
+]

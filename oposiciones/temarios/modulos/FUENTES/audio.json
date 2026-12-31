@@ -1,0 +1,380 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Quién manda más: Administración, fuentes, Constitución y ley",
+   "temas": {
+    "sacyl-adm": [
+     14
+    ],
+    "jcyl-aux": [
+     11
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy vamos con un tema que parece muy teórico, pero que da puntos fáciles: las fuentes del Derecho administrativo."
+    },
+    {
+     "p": "B",
+     "t": "Suena a facultad de Derecho. ¿Por dónde empiezo?"
+    },
+    {
+     "p": "A",
+     "t": "Por una pregunta sencilla: ¿qué es la Administración Pública? Piensa en tu centro de salud, en tu Ayuntamiento, en la Junta."
+    },
+    {
+     "p": "B",
+     "t": "Pues los organismos que nos atienden."
+    },
+    {
+     "p": "A",
+     "t": "Esa es la visión subjetiva: un conjunto de organizaciones. También hay una visión objetiva: una actividad, la de servir los intereses generales ejecutando las leyes. La Constitución lo resume en el artículo 103.1: la Administración sirve con objetividad los intereses generales, con sometimiento pleno a la ley y al Derecho."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién es Administración Pública a efectos legales?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 2.3 de la Ley 40 de 2015: la Administración del Estado, las Comunidades Autónomas, las Entidades Locales y los organismos públicos y entidades de derecho público que dependen de ellas."
+    },
+    {
+     "p": "B",
+     "t": "Y las empresas públicas también."
+    },
+    {
+     "p": "A",
+     "t": "No. Las sociedades mercantiles públicas son sector público, pero no Administración Pública. Y una entidad pública empresarial pertenece a la Administración institucional, no a la territorial. Ya ha salido en el Ayuntamiento de Salamanca."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y el Derecho administrativo?"
+    },
+    {
+     "p": "A",
+     "t": "Es el Derecho público que regula la organización de la Administración, su actividad y sus relaciones con los ciudadanos. Le da poderes, como ejecutar sus decisiones, y le pone garantías, como el procedimiento y los recursos. Y su idea clave es la legalidad: la Administración solo puede hacer lo que la ley le permite."
+    },
+    {
+     "p": "B",
+     "t": "Mientras que yo puedo hacer todo lo que no está prohibido."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Ahora, las fuentes. El artículo 1 del Código Civil dice que las fuentes son la ley, la costumbre y los principios generales del derecho."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la jurisprudencia no?"
+    },
+    {
+     "p": "A",
+     "t": "No es fuente directa. El Código dice que complementa el ordenamiento con la doctrina reiterada del Tribunal Supremo. Por eso, en Derecho administrativo, la jurisprudencia y la doctrina se llaman fuentes indirectas. Eso cayó en el Sacyl."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuándo vale la costumbre?"
+    },
+    {
+     "p": "A",
+     "t": "Solo en defecto de ley aplicable, si no es contraria a la moral ni al orden público, y si se prueba. Nunca contra la ley. Y los principios generales, en defecto de ley y de costumbre, aunque informan todo el ordenamiento."
+    },
+    {
+     "p": "B",
+     "t": "Pasemos a la jerarquía. Creo que es lo que más preguntan."
+    },
+    {
+     "p": "A",
+     "t": "El artículo 1.2 del Código Civil lo dice en una línea: carecen de validez las disposiciones que contradigan otra de rango superior. Y la Constitución, en el 9.3, garantiza la jerarquía normativa, junto a la legalidad, la publicidad de las normas, la irretroactividad de lo sancionador desfavorable, la seguridad jurídica y la interdicción de la arbitrariedad."
+    },
+    {
+     "p": "B",
+     "t": "Entonces: Constitución, ley, reglamento."
+    },
+    {
+     "p": "A",
+     "t": "Esa es la pirámide básica. Con los tratados y el Derecho europeo por encima de las leyes. Y dentro de los reglamentos, en el Estado, primero el Real Decreto y luego la Orden Ministerial."
+    },
+    {
+     "p": "B",
+     "t": "Y una ley orgánica está por encima de una ordinaria."
+    },
+    {
+     "p": "A",
+     "t": "Error típico. Entre ellas no hay jerarquía: hay competencia. La Constitución reserva ciertas materias a ley orgánica, y una ley ordinaria no puede invadirlas. Igual entre ley estatal y autonómica: decide el reparto de competencias."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuándo entra en vigor una ley?"
+    },
+    {
+     "p": "A",
+     "t": "A los veinte días de su completa publicación en el BOE, si en ella no se dispone otra cosa. Muchas dicen al día siguiente. Además, las leyes solo se derogan por otras posteriores, y si derogas una ley derogatoria, la antigua no revive."
+    },
+    {
+     "p": "B",
+     "t": "Hablemos de la Constitución."
+    },
+    {
+     "p": "A",
+     "t": "Es la norma suprema. Entró en vigor el mismo día de su publicación en el BOE. Obliga directamente, es rígida, porque su reforma exige mayorías reforzadas, de tres quintos o dos tercios, y tiene un guardián: el Tribunal Constitucional, que controla las leyes."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los reglamentos inconstitucionales también los controla el Constitucional?"
+    },
+    {
+     "p": "A",
+     "t": "No. Los reglamentos los controlan los jueces de lo contencioso-administrativo. Artículo 106.1 de la Constitución."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con la ley."
+    },
+    {
+     "p": "A",
+     "t": "Es la norma que aprueba el Parlamento. Hay leyes orgánicas y ordinarias. Las orgánicas son las de derechos fundamentales y libertades públicas, Estatutos de Autonomía, régimen electoral general y las demás que prevea la Constitución. Se aprueban por mayoría absoluta del Congreso en una votación final sobre el conjunto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién puede proponer una ley?"
+    },
+    {
+     "p": "A",
+     "t": "El Gobierno, el Congreso y el Senado. Las asambleas autonómicas pueden pedírselo al Gobierno o mandar una proposición al Congreso. Y la iniciativa popular, con quinientas mil firmas, pero nunca en materias de ley orgánica, tributarias, internacionales ni sobre la prerrogativa de gracia."
+    },
+    {
+     "p": "B",
+     "t": "Y después el Senado puede vetarla."
+    },
+    {
+     "p": "A",
+     "t": "En dos meses, o veinte días naturales si es urgente. Y el Rey sanciona en quince días. En Castilla y León, las leyes las promulga el Presidente de la Junta en nombre del Rey, y entran en vigor según la fecha del BOCYL."
+    },
+    {
+     "p": "B",
+     "t": "Lucía, ¿qué principios garantiza la Constitución sobre las normas?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 9.3: legalidad, jerarquía normativa, publicidad de las normas, irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad de los poderes públicos."
+    },
+    {
+     "p": "B",
+     "t": "¿Y una ley nueva borra la anterior entera?"
+    },
+    {
+     "p": "A",
+     "t": "Las leyes solo se derogan por otras posteriores, dice el artículo 2.2 del Código Civil. La derogación alcanza lo que diga expresamente la nueva y todo lo que sea incompatible con ella. Y ojo: si derogan una ley, no revive la que esta había derogado."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los tratados internacionales cuándo cuentan?"
+    },
+    {
+     "p": "A",
+     "t": "Cuando se publican oficialmente en España pasan a formar parte del ordenamiento interno, artículo 96.1 de la Constitución. El Código Civil añade que no se aplican directamente hasta su publicación íntegra en el BOE."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Primera: fuentes del Código Civil, ley, costumbre y principios generales; jurisprudencia y doctrina, indirectas."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: jerarquía entre Constitución, ley y reglamento; competencia entre ley orgánica y ordinaria."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: la ley orgánica se aprueba por mayoría absoluta del Congreso, y la iniciativa legislativa es del Gobierno, el Congreso y el Senado."
+    },
+    {
+     "p": "B",
+     "t": "Perfecto, Lucía. Hasta el siguiente."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "Cuando el Gobierno hace normas: decretos legislativos, decretos-leyes y reglamentos",
+   "temas": {
+    "sacyl-adm": [
+     14
+    ],
+    "jcyl-aux": [
+     11
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy vemos las normas que hace el Gobierno: unas con rango de ley y otras por debajo, los reglamentos."
+    },
+    {
+     "p": "B",
+     "t": "¿El Gobierno puede hacer leyes?"
+    },
+    {
+     "p": "A",
+     "t": "Puede dictar normas con el mismo valor que una ley en dos casos. El primero, el decreto legislativo: las Cortes le delegan esa tarea."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo se delega?"
+    },
+    {
+     "p": "A",
+     "t": "Con una ley. Si se quiere un texto articulado nuevo, con una ley de bases, que fija los principios. Si solo se quiere refundir varias leyes en un texto único, con una ley ordinaria. El Estatuto Básico del Empleado Público vigente es un texto refundido."
+    },
+    {
+     "p": "B",
+     "t": "¿Hay condiciones?"
+    },
+    {
+     "p": "A",
+     "t": "La delegación debe ser expresa, para materia concreta y con plazo. Se agota cuando el Gobierno publica la norma. No puede ser implícita ni indefinida, y no se puede subdelegar en un ministro. Y no cabe en materias de ley orgánica."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el decreto-ley?"
+    },
+    {
+     "p": "A",
+     "t": "Es el segundo caso. Para situaciones de extraordinaria y urgente necesidad. Son disposiciones provisionales. Y tienen límites: no pueden afectar a las instituciones básicas del Estado, a los derechos, deberes y libertades del título I, al régimen de las Comunidades Autónomas ni al Derecho electoral general."
+    },
+    {
+     "p": "B",
+     "t": "Y luego lo vota el Senado."
+    },
+    {
+     "p": "A",
+     "t": "No, esa es justo la trampa que ha caído en el Sacyl. Lo vota el Congreso, en debate y votación de totalidad, dentro de los treinta días siguientes a su promulgación, para convalidarlo o derogarlo. En ese plazo se puede tramitar además como proyecto de ley por urgencia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en Castilla y León existe algo parecido?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. El artículo 25 del Estatuto permite a las Cortes de Castilla y León delegar en la Junta para hacer decretos legislativos, y permite a la Junta dictar decretos-leyes. Esos decretos-leyes los convalidan o derogan las Cortes de Castilla y León en treinta días improrrogables. Y no pueden tocar la reforma del Estatuto, el régimen electoral, el presupuestario, el tributario ni los derechos estatutarios."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con los reglamentos. ¿Qué son exactamente?"
+    },
+    {
+     "p": "A",
+     "t": "Normas escritas de rango inferior a la ley, dictadas por la Administración. Por ejemplo, el decreto que regula unas ayudas. Ojo, no confundir con el acto: la resolución que concede la ayuda a una familia concreta es un acto, no un reglamento."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién puede dictarlos?"
+    },
+    {
+     "p": "A",
+     "t": "El Gobierno de la Nación, los gobiernos autonómicos y los órganos de gobierno locales, según el artículo 128 de la ley 39. En Castilla y León, la Junta y, en su materia, los Consejeros."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué no puede hacer un reglamento?"
+    },
+    {
+     "p": "A",
+     "t": "No puede contradecir la Constitución ni las leyes, no puede regular lo reservado a la ley y no puede tipificar infracciones, poner sanciones ni crear tributos. Si lo hace, es nulo de pleno derecho. En los reglamentos no hay anulabilidad."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la jerarquía entre reglamentos de la Junta?"
+    },
+    {
+     "p": "A",
+     "t": "Artículo 69 de la Ley 3 de 2001: primero los Decretos de la Junta y de su Presidente, después las Órdenes de Consejería y después las disposiciones de órganos inferiores. Las disposiciones generales de la Junta son Decretos; sus resoluciones, Acuerdos; lo de los Consejeros, Órdenes; y lo de órganos inferiores, Resoluciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuándo entra en vigor un reglamento de la Junta?"
+    },
+    {
+     "p": "A",
+     "t": "Se publica en el BOCYL y entra en vigor a los veinte días, salvo que diga otra cosa. Ha caído en la Junta: a los veinte días de su completa publicación, si no ha señalado una fecha concreta."
+    },
+    {
+     "p": "B",
+     "t": "He oído hablar de la inderogabilidad singular. ¿Qué es?"
+    },
+    {
+     "p": "A",
+     "t": "Que una resolución concreta no puede saltarse un reglamento, aunque la dicte el mismo órgano que lo aprobó o uno superior. El consejero no puede decir: estas bases no se aplican a este señor. Si lo hace, la resolución es nula."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cómo se elabora un reglamento?"
+    },
+    {
+     "p": "A",
+     "t": "Siguiendo los principios de buena regulación: necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia. Con una consulta pública previa y, cuando afecte a derechos, audiencia e información pública. En Castilla y León, a través del Portal de Gobierno Abierto, con un mínimo de diez días naturales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si un reglamento es ilegal, ante quién lo recurro? ¿Recurso de alzada?"
+    },
+    {
+     "p": "A",
+     "t": "No. Contra los reglamentos no cabe recurso administrativo. Se impugnan directamente ante los juzgados y tribunales de lo contencioso-administrativo, o indirectamente, recurriendo un acto que lo aplica. Y la propia Administración puede declarar su nulidad en cualquier momento, con dictamen favorable del órgano consultivo."
+    },
+    {
+     "p": "B",
+     "t": "Una cosa más. ¿Las ordenanzas municipales también entran en vigor a los veinte días?"
+    },
+    {
+     "p": "A",
+     "t": "No. Se publican en el Boletín Oficial de la Provincia y entran en vigor cuando se ha publicado el texto completo y han pasado quince días hábiles, por la remisión del artículo 70.2 de la Ley de Bases de Régimen Local. Eso lo verás en el módulo local."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los principios generales del derecho, cuándo se usan?"
+    },
+    {
+     "p": "A",
+     "t": "En defecto de ley o costumbre, sin perjuicio de su carácter informador del ordenamiento, artículo 1.4 del Código Civil. Es decir, se aplican cuando no hay otra norma, pero además inspiran a todas."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la jurisprudencia, al final, sirve o no?"
+    },
+    {
+     "p": "A",
+     "t": "Complementa el ordenamiento con la doctrina que, de modo reiterado, establezca el Tribunal Supremo al interpretar y aplicar la ley, la costumbre y los principios generales. No crea normas, pero el tribunal lo pregunta mucho: complementa, no es fuente directa."
+    },
+    {
+     "p": "B",
+     "t": "Y una ley tiene efecto retroactivo."
+    },
+    {
+     "p": "A",
+     "t": "No, si ella misma no dispone lo contrario, artículo 2.3 del Código Civil. Y las disposiciones sancionadoras desfavorables nunca pueden serlo, por el artículo 9.3 de la Constitución."
+    },
+    {
+     "p": "A",
+     "t": "Tres ideas para llevarse. Primera: decreto legislativo, delegación expresa, materia concreta y plazo; ley de bases para textos articulados y ley ordinaria para refundidos."
+    },
+    {
+     "p": "A",
+     "t": "Segunda: decreto-ley, extraordinaria y urgente necesidad, convalidación del Congreso en treinta días; en Castilla y León, de la Junta, convalidado por las Cortes regionales."
+    },
+    {
+     "p": "A",
+     "t": "Tercera: el reglamento no puede crear sanciones ni tributos ni invadir la reserva de ley; en la Junta, Decreto, luego Orden, luego Resolución, y entra en vigor a los veinte días."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Ahora sí sé quién manda más."
+    }
+   ]
+  }
+ ]
+}

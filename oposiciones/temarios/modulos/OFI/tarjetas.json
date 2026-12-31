@@ -1,0 +1,1722 @@
+[
+ {
+  "id": "OFI-001",
+  "pregunta": "¿Qué es el hardware?",
+  "respuesta": "El conjunto de componentes físicos/electrónicos del sistema informático.",
+  "cita": "Plantilla oficial (Q1063)",
+  "seccion": "1. Informática básica: hardware y software",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-002",
+  "pregunta": "¿Qué es el software?",
+  "respuesta": "El conjunto de instrucciones (programas) que el ordenador usa para manipular datos.",
+  "cita": "Plantilla oficial (Q0861)",
+  "seccion": "1. Informática básica: hardware y software",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-003",
+  "pregunta": "¿La BIOS es hardware?",
+  "respuesta": "No. Es software (firmware) que al encender comprueba el hardware y carga el sistema operativo.",
+  "cita": "Plantilla oficial (Q0055)",
+  "seccion": "1. Informática básica: hardware y software",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-004",
+  "pregunta": "¿Un driver o controlador es hardware?",
+  "respuesta": "No. Es un programa que permite al sistema operativo manejar un dispositivo.",
+  "cita": "Texto OFI 1.2",
+  "seccion": "1. Informática básica: hardware y software",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-005",
+  "pregunta": "Pantalla táctil: ¿qué tipo de periférico es?",
+  "respuesta": "De entrada y salida (muestra imagen y recibe toques).",
+  "cita": "Plantilla oficial (Q0268)",
+  "seccion": "1. Informática básica: hardware y software",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-006",
+  "pregunta": "¿Cuántos bits tiene un byte?",
+  "respuesta": "8 bits.",
+  "cita": "Plantilla oficial (Q0782)",
+  "seccion": "1. Informática básica: hardware y software",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-007",
+  "pregunta": "¿Cuántos valores distintos se representan con 3 bits?",
+  "respuesta": "8 (2 elevado a 3).",
+  "cita": "Texto OFI 1.4",
+  "seccion": "1. Informática básica: hardware y software",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-008",
+  "pregunta": "¿A cuántos GB equivale 1 petabyte?",
+  "respuesta": "1.048.576 GB (1.024 × 1.024).",
+  "cita": "Plantilla oficial (Q0273)",
+  "seccion": "1. Informática básica: hardware y software",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-009",
+  "pregunta": "Orden de las unidades de menor a mayor",
+  "respuesta": "KB, MB, GB, TB, PB, EB, ZB, YB.",
+  "cita": "Texto OFI 1.4",
+  "seccion": "1. Informática básica: hardware y software",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-010",
+  "pregunta": "¿En qué se mide la velocidad de la CPU?",
+  "respuesta": "En hercios (hoy gigahercios, GHz). No en segundos ni minutos.",
+  "cita": "Texto OFI 1.4",
+  "seccion": "1. Informática básica: hardware y software",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-011",
+  "pregunta": "Tipos de software según su función",
+  "respuesta": "De sistema, de aplicación y de programación.",
+  "cita": "Plantilla oficial (Q0760)",
+  "seccion": "1. Informática básica: hardware y software",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-012",
+  "pregunta": "¿El freeware es una amenaza informática?",
+  "respuesta": "No: es software gratuito. Troyano, ransomware y spyware sí son amenazas.",
+  "cita": "Texto OFI 1.5",
+  "seccion": "1. Informática básica: hardware y software",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-013",
+  "pregunta": "¿Qué memoria se borra al apagar el equipo?",
+  "respuesta": "La RAM (es volátil).",
+  "cita": "Texto OFI 1.2",
+  "seccion": "1. Informática básica: hardware y software",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-014",
+  "pregunta": "¿Con qué nube viene integrado el Explorador de Windows?",
+  "respuesta": "Con OneDrive.",
+  "cita": "Plantilla oficial (Q0689)",
+  "seccion": "2. Sistemas de almacenamiento de datos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-015",
+  "pregunta": "Copia incremental frente a diferencial",
+  "respuesta": "Incremental: lo cambiado desde la última copia de cualquier tipo. Diferencial: desde la última copia completa.",
+  "cita": "Texto OFI 2.4",
+  "seccion": "2. Sistemas de almacenamiento de datos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-016",
+  "pregunta": "¿Cuál de estos NO es un objeto de Access: tabla, consulta, informe, libro?",
+  "respuesta": "El libro (es de Excel).",
+  "cita": "Plantilla oficial (Q0868)",
+  "seccion": "2. Sistemas de almacenamiento de datos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-017",
+  "pregunta": "Access: ¿pueden dos campos de la misma tabla tener el mismo nombre?",
+  "respuesta": "No. En tablas distintas, sí.",
+  "cita": "Plantilla oficial (Q0277)",
+  "seccion": "2. Sistemas de almacenamiento de datos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-018",
+  "pregunta": "Sistemas operativos basados en Unix",
+  "respuesta": "Mac OS X, Ubuntu y Debian (Windows no).",
+  "cita": "Plantilla oficial (Q0270)",
+  "seccion": "3. Sistemas operativos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-019",
+  "pregunta": "¿Son sistemas operativos MS-DOS, BeOS, Windows y Android?",
+  "respuesta": "Sí, los cuatro.",
+  "cita": "Plantilla oficial (Q0753)",
+  "seccion": "3. Sistemas operativos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-020",
+  "pregunta": "Malware que cifra tus archivos y pide un rescate",
+  "respuesta": "Ransomware.",
+  "cita": "Plantilla oficial (Q0475)",
+  "seccion": "4. Nociones básicas de seguridad informática",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-021",
+  "pregunta": "¿El phishing es un virus?",
+  "respuesta": "No: es un fraude (correo o web falsa para robar datos).",
+  "cita": "Texto OFI 4.1",
+  "seccion": "4. Nociones básicas de seguridad informática",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-022",
+  "pregunta": "¿Para qué sirve el certificado digital en el navegador?",
+  "respuesta": "Para acreditar tu identidad en una sede electrónica.",
+  "cita": "Plantilla oficial (Q0722)",
+  "seccion": "4. Nociones básicas de seguridad informática",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-023",
+  "pregunta": "¿Qué atajo bloquea el equipo en Windows?",
+  "respuesta": "Windows + L.",
+  "cita": "Plantilla oficial (Q0720, Q0862, Q0152)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-024",
+  "pregunta": "¿Qué hace Alt + F4?",
+  "respuesta": "Cierra la ventana o programa activo.",
+  "cita": "Plantilla oficial (Q0711)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-025",
+  "pregunta": "Cambiar de ventana abierta",
+  "respuesta": "Alt + Tab (atrás: Alt + Mayús + Tab).",
+  "cita": "Plantilla oficial (Q0875)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-026",
+  "pregunta": "Acoplar una ventana a un lado de la pantalla",
+  "respuesta": "Windows + flecha de ese lado.",
+  "cita": "Plantilla oficial (Q0738)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-027",
+  "pregunta": "¿Para qué sirve Snap en Windows 11?",
+  "respuesta": "Para organizar y ajustar ventanas en distintas configuraciones de pantalla.",
+  "cita": "Plantilla oficial (Q0472)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-028",
+  "pregunta": "Crear un escritorio virtual",
+  "respuesta": "Windows + Ctrl + D.",
+  "cita": "Ayuda de Microsoft (texto OFI 5.6)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-029",
+  "pregunta": "Abrir Configuración de Windows",
+  "respuesta": "Windows + I.",
+  "cita": "Ayuda de Microsoft (texto OFI 5.7)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-030",
+  "pregunta": "Ruta para gestionar las notificaciones en Windows 11",
+  "respuesta": "Configuración > Sistema > Notificaciones.",
+  "cita": "Plantilla oficial (Q0474)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-031",
+  "pregunta": "Cambiar el aspecto del menú Inicio",
+  "respuesta": "Inicio > Configuración > Personalización.",
+  "cita": "Plantilla oficial (Q0774)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-032",
+  "pregunta": "¿La BIOS forma parte de Windows?",
+  "respuesta": "No.",
+  "cita": "Plantilla oficial (Q0863)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-033",
+  "pregunta": "Historial del portapapeles",
+  "respuesta": "Windows + V.",
+  "cita": "Ayuda de Microsoft (texto OFI 5.7)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-034",
+  "pregunta": "Captura de una zona de la pantalla",
+  "respuesta": "Windows + Mayús + S (Recortes).",
+  "cita": "Ayuda de Microsoft (texto OFI 5.7)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-035",
+  "pregunta": "Abrir el Administrador de tareas",
+  "respuesta": "Ctrl + Mayús + Esc.",
+  "cita": "Ayuda de Microsoft (texto OFI 5.7)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-036",
+  "pregunta": "Liberar espacio en disco rápidamente",
+  "respuesta": "Escribir «Liberador de espacio en disco» en la búsqueda.",
+  "cita": "Plantilla oficial (Q0150)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-037",
+  "pregunta": "Disposición de ventanas en Windows 10 (clic derecho en barra de tareas)",
+  "respuesta": "En cascada, apiladas o en paralelo.",
+  "cita": "Plantilla oficial (Q0764, Q0729)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-038",
+  "pregunta": "¿Windows es un navegador?",
+  "respuesta": "No, es un sistema operativo. Edge, Chrome, Firefox y Opera sí son navegadores.",
+  "cita": "Plantilla oficial (Q0780)",
+  "seccion": "5. Windows 11: fundamentos y entorno gráfico",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-039",
+  "pregunta": "Abrir el Explorador de archivos",
+  "respuesta": "Windows + E.",
+  "cita": "Plantilla oficial (Q0733)",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-040",
+  "pregunta": "Panel de vista previa del Explorador",
+  "respuesta": "Alt + P.",
+  "cita": "Plantilla oficial (Q0473)",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-041",
+  "pregunta": "Cambiar el nombre de un archivo",
+  "respuesta": "Seleccionarlo y pulsar F2.",
+  "cita": "Plantilla oficial (Q0699)",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-042",
+  "pregunta": "Borrar sin pasar por la Papelera",
+  "respuesta": "Mayús + Supr (y confirmar).",
+  "cita": "Plantilla oficial (Q0275, Q0705)",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-043",
+  "pregunta": "Seleccionar archivos no consecutivos",
+  "respuesta": "Mantener Ctrl y hacer clic en cada uno.",
+  "cita": "Plantilla oficial (Q0703)",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-044",
+  "pregunta": "Seleccionar archivos consecutivos",
+  "respuesta": "Clic en el primero y Mayús + clic en el último.",
+  "cita": "Texto OFI 6.4",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-045",
+  "pregunta": "Vista que muestra fecha, tamaño y permite añadir columnas",
+  "respuesta": "Detalles.",
+  "cita": "Plantilla oficial (Q0151)",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-046",
+  "pregunta": "Copiar archivos con el teclado",
+  "respuesta": "Ctrl + C, ir al destino y Ctrl + V.",
+  "cita": "Plantilla oficial (Q0272)",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-047",
+  "pregunta": "Fichas de la cinta del Explorador de Windows 10",
+  "respuesta": "Archivo, Inicio, Compartir y Vista.",
+  "cita": "Plantilla oficial (Q0750)",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-048",
+  "pregunta": "Mostrar u ocultar la cinta en el Explorador de Windows 10",
+  "respuesta": "Ctrl + F1.",
+  "cita": "Plantilla oficial (Q0743)",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-049",
+  "pregunta": "Crear una carpeta nueva con el teclado",
+  "respuesta": "Ctrl + Mayús + N.",
+  "cita": "Ayuda de Microsoft (texto OFI 6.4)",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-050",
+  "pregunta": "Comodín que sustituye un solo carácter en una búsqueda",
+  "respuesta": "? (el * sustituye cualquier grupo).",
+  "cita": "Texto OFI 6.5",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-051",
+  "pregunta": "Conectar una carpeta compartida como letra de unidad",
+  "respuesta": "Este equipo > ... > Conectar a unidad de red (ruta \\\\servidor\\carpeta).",
+  "cita": "Texto OFI 6.6",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-052",
+  "pregunta": "Arrastrar un archivo a otra unidad: ¿copia o mueve?",
+  "respuesta": "Copia (en la misma unidad, mueve).",
+  "cita": "Texto OFI 6.4",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-053",
+  "pregunta": "Herramienta para cerrar un programa que no responde",
+  "respuesta": "Administrador de tareas.",
+  "cita": "Texto OFI 6.8",
+  "seccion": "6. El Explorador de archivos y la gestión de carpetas y archivos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-054",
+  "pregunta": "¿En qué dispositivos NO puede ejecutarse Word?",
+  "respuesta": "En «dispositivos de entrada/salida» (sí en PC, Mac, móvil y web).",
+  "cita": "Plantilla oficial (Q1064)",
+  "seccion": "7. Word para Microsoft 365: el entorno de trabajo",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-055",
+  "pregunta": "¿Qué aparece al pulsar el botón derecho en Word?",
+  "respuesta": "El menú contextual.",
+  "cita": "Plantilla oficial (Q0276)",
+  "seccion": "7. Word para Microsoft 365: el entorno de trabajo",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-056",
+  "pregunta": "Barra de acceso rápido de Word 2013 por defecto",
+  "respuesta": "Guardar, Deshacer y Rehacer.",
+  "cita": "Plantilla oficial (Q0747)",
+  "seccion": "7. Word para Microsoft 365: el entorno de trabajo",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-057",
+  "pregunta": "¿En qué ficha está Marca de agua?",
+  "respuesta": "Diseño (grupo Fondo de página).",
+  "cita": "Plantilla oficial (Q0700, Q0864)",
+  "seccion": "7. Word para Microsoft 365: el entorno de trabajo",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-058",
+  "pregunta": "¿En qué ficha están Columnas y Saltos?",
+  "respuesta": "Disposición (Diseño de página en Word 2013).",
+  "cita": "Plantilla oficial (Q0163)",
+  "seccion": "7. Word para Microsoft 365: el entorno de trabajo",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-059",
+  "pregunta": "¿En qué ficha se inserta una tabla?",
+  "respuesta": "Insertar.",
+  "cita": "Plantilla oficial (Q0701)",
+  "seccion": "7. Word para Microsoft 365: el entorno de trabajo",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-060",
+  "pregunta": "Mostrar u ocultar la cinta de opciones en Word",
+  "respuesta": "Ctrl + F1.",
+  "cita": "Ayuda de Microsoft (texto OFI 7.2)",
+  "seccion": "7. Word para Microsoft 365: el entorno de trabajo",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-061",
+  "pregunta": "Activar encabezado y pie de página con el ratón",
+  "respuesta": "Doble clic en el margen superior (o inferior) de la página.",
+  "cita": "Plantilla oficial (Q0707)",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-062",
+  "pregunta": "Insertar número de página",
+  "respuesta": "Insertar > Encabezado y pie de página > Número de página.",
+  "cita": "Plantilla oficial (Q0721)",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-063",
+  "pregunta": "Insertar un salto de página manual",
+  "respuesta": "Insertar > Salto de página (o Ctrl + Intro).",
+  "cita": "Plantilla oficial (Q0777)",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-064",
+  "pregunta": "Subrayado ondulado rojo en Word",
+  "respuesta": "Posible error ortográfico.",
+  "cita": "Plantilla oficial (Q0713)",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-065",
+  "pregunta": "Contar las palabras de una parte del texto",
+  "respuesta": "Seleccionarla > Revisar > Contar palabras.",
+  "cita": "Plantilla oficial (Q0477)",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-066",
+  "pregunta": "Atajos de deshacer y rehacer",
+  "respuesta": "Ctrl + Z deshace; Ctrl + Y rehace.",
+  "cita": "Plantilla oficial (Q0712, Q0170)",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-067",
+  "pregunta": "Cambiar mayúsculas/minúsculas de lo seleccionado",
+  "respuesta": "Mayús + F3.",
+  "cita": "Plantilla oficial (Q0717)",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-068",
+  "pregunta": "Abrir el panel de navegación para buscar",
+  "respuesta": "Ctrl + B.",
+  "cita": "Plantilla oficial (Q0709)",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-069",
+  "pregunta": "¿Por qué la primera letra de cada oración sale en mayúscula?",
+  "respuesta": "Por la Autocorrección.",
+  "cita": "Plantilla oficial (Q0726)",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-070",
+  "pregunta": "«Marcar como final»: ¿pide contraseña?",
+  "respuesta": "No. Informa de que es definitivo y lo pone de solo lectura.",
+  "cita": "Plantilla oficial (Q0725)",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-071",
+  "pregunta": "Proteger un documento con contraseña",
+  "respuesta": "Archivo > Información > Proteger documento > Cifrar con contraseña.",
+  "cita": "Plantilla oficial (Q0758)",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-072",
+  "pregunta": "Guardar como",
+  "respuesta": "F12.",
+  "cita": "Ayuda de Microsoft (texto OFI 8.6)",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-073",
+  "pregunta": "Extensión de un documento de Word con macros",
+  "respuesta": ".docm.",
+  "cita": "Texto OFI 8.6",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-074",
+  "pregunta": "«La escritura reemplaza el texto seleccionado» desactivada",
+  "respuesta": "Word inserta lo escrito delante de lo seleccionado, sin borrarlo.",
+  "cita": "Plantilla oficial (Q0719)",
+  "seccion": "8. Word: crear y estructurar el documento, herramientas de escritura, impresión y gestión del archivo",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-075",
+  "pregunta": "Insertar letra capital",
+  "respuesta": "Insertar > Texto > Letra capital.",
+  "cita": "Plantilla oficial (Q0162)",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-076",
+  "pregunta": "Insertar una nota al pie",
+  "respuesta": "Referencias > Notas al pie > Insertar nota al pie.",
+  "cita": "Plantilla oficial (Q0164)",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-077",
+  "pregunta": "Crear un diagrama de ciclo",
+  "respuesta": "Insertar > SmartArt > Ciclo.",
+  "cita": "Plantilla oficial (Q0165)",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-078",
+  "pregunta": "Sumar una columna de una tabla en Word",
+  "respuesta": "Disposición (Presentación en 2013) > Datos > Fórmula, p. ej. =SUM(ABOVE).",
+  "cita": "Plantilla oficial (Q0166)",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-079",
+  "pregunta": "¿Se puede ordenar una tabla de Word por filas?",
+  "respuesta": "No: Word solo ordena por columnas.",
+  "cita": "Plantilla oficial (Q0172)",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-080",
+  "pregunta": "Rótulo vertical a la izquierda + 7 elementos numerados",
+  "respuesta": "Tabla de 7 filas × 2 columnas, combinar la 1.ª columna, dirección del texto y numeración en la 2.ª.",
+  "cita": "Plantilla oficial (Q0168)",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-081",
+  "pregunta": "Texto «COPIA FALSA» atravesando la página",
+  "respuesta": "Cuadro de texto formateado.",
+  "cita": "Plantilla oficial (Q0169)",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-082",
+  "pregunta": "Comprobar que los campos combinados se rellenan bien",
+  "respuesta": "Correspondencia > Vista previa de resultados.",
+  "cita": "Plantilla oficial (Q0176)",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-083",
+  "pregunta": "¿Qué hace falta para combinar correspondencia?",
+  "respuesta": "Una base de datos (lista de destinatarios) y una carta modelo.",
+  "cita": "Plantilla oficial (Q1153)",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-084",
+  "pregunta": "Diferencia entre incrustar y vincular un Excel en Word",
+  "respuesta": "Incrustado no cambia si cambia el original; vinculado se actualiza.",
+  "cita": "Texto OFI 9.8",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-085",
+  "pregunta": "¿De dónde sale la tabla de contenido?",
+  "respuesta": "De los estilos de título (Título 1, 2...). Referencias > Tabla de contenido.",
+  "cita": "Texto OFI 9.4",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-086",
+  "pregunta": "Ajuste de imagen por defecto en Word",
+  "respuesta": "En línea con el texto.",
+  "cita": "Texto OFI 9.7",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-087",
+  "pregunta": "Reducir tamaño de fuente según plantilla Sacyl 2022",
+  "respuesta": "Ctrl + Alt + < (la ayuda de Microsoft da Ctrl + Mayús + <).",
+  "cita": "Plantilla oficial (Q0746)",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-088",
+  "pregunta": "Alinear a la izquierda en Word (versión española)",
+  "respuesta": "Ctrl + Q.",
+  "cita": "Plantilla oficial (Q0291)",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-089",
+  "pregunta": "Cambiar el nombre que aparece en el Control de cambios",
+  "respuesta": "Archivo > Opciones > General > Personalizar la copia de Microsoft Office.",
+  "cita": "Plantilla oficial (Q0070)",
+  "seccion": "10. Word: personalización del entorno y opciones de configuración",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-090",
+  "pregunta": "Habilitar o deshabilitar macros en Word",
+  "respuesta": "Archivo > Opciones > Centro de confianza > Configuración del Centro de confianza.",
+  "cita": "Plantilla oficial (Q0478, Q0171)",
+  "seccion": "10. Word: personalización del entorno y opciones de configuración",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-091",
+  "pregunta": "Cambiar la ubicación predeterminada de guardado",
+  "respuesta": "Archivo > Opciones > Guardar.",
+  "cita": "Plantilla oficial (Q0187, Excel; Word igual)",
+  "seccion": "10. Word: personalización del entorno y opciones de configuración",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-092",
+  "pregunta": "Mostrar la ficha Programador",
+  "respuesta": "Archivo > Opciones > Personalizar cinta de opciones.",
+  "cita": "Texto OFI 10",
+  "seccion": "10. Word: personalización del entorno y opciones de configuración",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-093",
+  "pregunta": "Añadir un comando a la barra de acceso rápido",
+  "respuesta": "Clic derecho en la barra > Personalizar barra de herramientas de acceso rápido > Más comandos.",
+  "cita": "Plantilla oficial (Q0479)",
+  "seccion": "10. Word: personalización del entorno y opciones de configuración",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-094",
+  "pregunta": "Dónde se configura la Autocorrección",
+  "respuesta": "Archivo > Opciones > Revisión > Opciones de Autocorrección.",
+  "cita": "Texto OFI 10",
+  "seccion": "10. Word: personalización del entorno y opciones de configuración",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-095",
+  "pregunta": "¿Qué es una celda?",
+  "respuesta": "La intersección de una columna y una fila.",
+  "cita": "Plantilla oficial (Q0867)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-096",
+  "pregunta": "Extensión de un libro de Excel",
+  "respuesta": "XLSX.",
+  "cita": "Plantilla oficial (Q0866)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-097",
+  "pregunta": "Extensión para un libro con macros",
+  "respuesta": "XLSM.",
+  "cita": "Plantilla oficial (Q0908)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-098",
+  "pregunta": "¿Qué es un rango?",
+  "respuesta": "Un bloque de celdas que Excel trata como una unidad.",
+  "cita": "Plantilla oficial (Q0281)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-099",
+  "pregunta": "Escribir dos líneas en la misma celda",
+  "respuesta": "Alt + Intro.",
+  "cita": "Plantilla oficial (Q0074, Q0179)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-100",
+  "pregunta": "Tabulador dentro de un comentario o nota",
+  "respuesta": "Ctrl + Tab.",
+  "cita": "Plantilla oficial (Q0057)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-101",
+  "pregunta": "¿Dónde aparece una hoja nueva insertada?",
+  "respuesta": "A la izquierda de la hoja activa.",
+  "cita": "Plantilla oficial (Q0715)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-102",
+  "pregunta": "Doble clic en el controlador de relleno",
+  "respuesta": "Copia la fórmula hacia abajo ajustando las referencias.",
+  "cita": "Plantilla oficial (Q0191)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-103",
+  "pregunta": "Pasar filas a columnas al pegar",
+  "respuesta": "Pegado especial / Opciones de pegado > Transponer.",
+  "cita": "Plantilla oficial (Q0793)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-104",
+  "pregunta": "Separar un texto en varias columnas",
+  "respuesta": "Datos > Texto en columnas > Delimitados.",
+  "cita": "Plantilla oficial (Q0177)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-105",
+  "pregunta": "¿El relleno rápido funciona en filas y en columnas?",
+  "respuesta": "Sí, en ambas.",
+  "cita": "Plantilla oficial (Q1152)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-106",
+  "pregunta": "Formato para ver «2022/05/10 12:00 AM»",
+  "respuesta": "aaaa/dd/mm h:mm AM/PM.",
+  "cita": "Plantilla oficial (Q0706)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-107",
+  "pregunta": "Sombrear las celdas con valor mayor que 60",
+  "respuesta": "Formato condicional > Resaltar reglas de celdas > Es mayor que > 60.",
+  "cita": "Plantilla oficial (Q0789)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-108",
+  "pregunta": "Formato condicional para números pares",
+  "respuesta": "Nueva regla con fórmula =RESIDUO(B9;2)=0.",
+  "cita": "Plantilla oficial (Q0083)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-109",
+  "pregunta": "Negativos en rojo y positivos en negro",
+  "respuesta": "Formato condicional (o formato de número).",
+  "cita": "Plantilla oficial (Q0752)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-110",
+  "pregunta": "Copiar el formato de una tabla a otra hoja",
+  "respuesta": "Seleccionar origen > Inicio > Copiar formato > seleccionar destino.",
+  "cita": "Plantilla oficial (Q0797)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-111",
+  "pregunta": "Repetir la fila 1 en todas las páginas impresas",
+  "respuesta": "Diseño de página > Imprimir títulos > Hoja > Repetir filas en extremo superior: $1:$1.",
+  "cita": "Plantilla oficial (Q0790)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-112",
+  "pregunta": "Imprimir tabla y gráfico en páginas distintas",
+  "respuesta": "Diseño de página > Saltos > Insertar salto de página.",
+  "cita": "Plantilla oficial (Q0791)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-113",
+  "pregunta": "Imprimir las letras de columna y números de fila",
+  "respuesta": "Imprimir títulos > Hoja > Encabezados de filas y columnas.",
+  "cita": "Plantilla oficial (Q0796)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-114",
+  "pregunta": "Ver las páginas con líneas azules arrastrables",
+  "respuesta": "Vista > Ver saltos de página.",
+  "cita": "Plantilla oficial (Q0086)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-115",
+  "pregunta": "Abrir Formato de celdas",
+  "respuesta": "Ctrl + 1.",
+  "cita": "Ayuda de Microsoft (texto OFI 11.5)",
+  "seccion": "11. Excel para Microsoft 365: entorno, libros, hojas y celdas",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-116",
+  "pregunta": "Separador de argumentos en Excel en español",
+  "respuesta": "Punto y coma (;). La coma es el separador decimal.",
+  "cita": "Plantilla oficial (Q0795)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-117",
+  "pregunta": "Referencia absoluta a F21",
+  "respuesta": "$F$21 (F4 alterna los tipos).",
+  "cita": "Plantilla oficial (Q0075)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-118",
+  "pregunta": "Tipo de referencia de $D$3 en =C5*$D$3",
+  "respuesta": "Absoluta.",
+  "cita": "Pregunta oficial (Q0578)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-119",
+  "pregunta": "Referenciar una celda de otra hoja",
+  "respuesta": "Nombre de la hoja seguido de «!»: =Hoja2!B5.",
+  "cita": "Plantilla oficial (Q0186)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-120",
+  "pregunta": "Función de la media aritmética",
+  "respuesta": "PROMEDIO (no existe «MEDIA»).",
+  "cita": "Plantilla oficial (Q0704)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-121",
+  "pregunta": "Función que cuenta celdas con números",
+  "respuesta": "CONTAR.",
+  "cita": "Plantilla oficial (Q0280)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-122",
+  "pregunta": "Contar pacientes «PREFERENTE» en la columna M",
+  "respuesta": "=CONTAR.SI(M:M;\"PREFERENTE\").",
+  "cita": "Plantilla oficial (Q0795)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-123",
+  "pregunta": "Contar con varias condiciones",
+  "respuesta": "CONTAR.SI.CONJUNTO(rango1;criterio1;rango2;criterio2).",
+  "cita": "Plantilla oficial (Q0807)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-124",
+  "pregunta": "SUMAR.SI.CONJUNTO: ¿qué va primero?",
+  "respuesta": "El rango a sumar.",
+  "cita": "Plantilla oficial (Q0183)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-125",
+  "pregunta": "Criterio «menor que el promedio»",
+  "respuesta": "\"<\"&PROMEDIO(rango) (operador entre comillas unido con &).",
+  "cita": "Plantilla oficial (Q0183)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-126",
+  "pregunta": "=BUSCARV(\"OÑA\";C2:F9;4)",
+  "respuesta": "Busca OÑA en la columna C y devuelve el valor de la 4.ª columna (F).",
+  "cita": "Plantilla oficial (Q0724)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-127",
+  "pregunta": "Último argumento de BUSCARV para coincidencia exacta",
+  "respuesta": "FALSO (o 0).",
+  "cita": "Texto OFI 12.6",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-128",
+  "pregunta": "Dato del cruce de una fila y una columna buscadas",
+  "respuesta": "=INDICE(rango;COINCIDIR(fila);COINCIDIR(columna)).",
+  "cita": "Plantilla oficial (Q0184)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-129",
+  "pregunta": "COINCIDIR con tipo -1",
+  "respuesta": "Busca el menor valor mayor o igual; lista en orden descendente.",
+  "cita": "Plantilla oficial (Q0093)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-130",
+  "pregunta": "Funciones de búsqueda y referencia",
+  "respuesta": "BUSCAR, BUSCARV, COLUMNA, FILA, INDICE y DESREF.",
+  "cita": "Plantilla oficial (Q0056)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-131",
+  "pregunta": "Posición de un valor en una lista (ranking)",
+  "respuesta": "JERARQUIA.EQV(número;$rango$).",
+  "cita": "Plantilla oficial (Q0076)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-132",
+  "pregunta": "Fecha actual en Excel",
+  "respuesta": "HOY().",
+  "cita": "Plantilla oficial (Q0765)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-133",
+  "pregunta": "¿Qué devuelve DIAS360?",
+  "respuesta": "Los días entre dos fechas con año de 360 días.",
+  "cita": "Plantilla oficial (Q0095)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-134",
+  "pregunta": "Comparar dos textos exactamente",
+  "respuesta": "IGUAL(texto1;texto2).",
+  "cita": "Plantilla oficial (Q0771)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-135",
+  "pregunta": "Unir nombre y apellido con un espacio",
+  "respuesta": "=CONCATENAR(D2;\" \";E2) o =D2&\" \"&E2.",
+  "cita": "Plantilla oficial (Q0787)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-136",
+  "pregunta": "¿Por qué es incorrecta =EXTRAE(MAYUSC(B23;1;2))?",
+  "respuesta": "Porque MAYUSC solo admite un argumento.",
+  "cita": "Plantilla oficial (Q0180)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-137",
+  "pregunta": "Error de =K2+G2 si K2 contiene texto",
+  "respuesta": "#¡VALOR! (tipos de argumento no válidos).",
+  "cita": "Plantilla oficial (Q0716, Q0077)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-138",
+  "pregunta": "Error #¡DIV/0!",
+  "respuesta": "División entre cero o celda vacía.",
+  "cita": "Ayuda de Microsoft (texto OFI 12.9)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-139",
+  "pregunta": "Error #N/A",
+  "respuesta": "La búsqueda no encuentra el valor.",
+  "cita": "Ayuda de Microsoft (texto OFI 12.9)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-140",
+  "pregunta": "Flechas que muestran qué celdas afectan a la seleccionada",
+  "respuesta": "Fórmulas > Auditoría > Rastrear precedentes.",
+  "cita": "Plantilla oficial (Q0078)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-141",
+  "pregunta": "Devolver un valor propio si una fórmula da error",
+  "respuesta": "SI.ERROR(valor;valor_si_error).",
+  "cita": "Plantilla oficial (Q0079)",
+  "seccion": "12. Excel: fórmulas, referencias, funciones y errores",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-142",
+  "pregunta": "Subtotales por especialidad: ruta",
+  "respuesta": "Ordenar por servicio > Datos > Esquema > Subtotal > Para cada cambio en Servicio > función > Agregar subtotal a.",
+  "cita": "Plantilla oficial (Q0801)",
+  "seccion": "13. Excel: gestión de datos, vistas, protección y personalización",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-143",
+  "pregunta": "Subtotal de espera mínima / máxima",
+  "respuesta": "Función MIN / función MAX.",
+  "cita": "Plantilla oficial (Q0805, Q0811)",
+  "seccion": "13. Excel: gestión de datos, vistas, protección y personalización",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-144",
+  "pregunta": "Crear una lista desplegable",
+  "respuesta": "Datos > Validación de datos > Configuración > Permitir: Lista > Origen.",
+  "cita": "Plantilla oficial (Q0178)",
+  "seccion": "13. Excel: gestión de datos, vistas, protección y personalización",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-145",
+  "pregunta": "Fijar la fila de títulos en pantalla",
+  "respuesta": "Vista > Inmovilizar > Inmovilizar fila superior.",
+  "cita": "Plantilla oficial (Q0802)",
+  "seccion": "13. Excel: gestión de datos, vistas, protección y personalización",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-146",
+  "pregunta": "Fijar las dos primeras filas",
+  "respuesta": "Seleccionar la fila 3 > Vista > Inmovilizar paneles.",
+  "cita": "Plantilla oficial (Q0194)",
+  "seccion": "13. Excel: gestión de datos, vistas, protección y personalización",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-147",
+  "pregunta": "¿Para qué sirve Inmovilizar paneles?",
+  "respuesta": "Mantener visible un área mientras te desplazas por otra.",
+  "cita": "Plantilla oficial (Q0710)",
+  "seccion": "13. Excel: gestión de datos, vistas, protección y personalización",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-148",
+  "pregunta": "Ver dos libros a la vez en pantalla",
+  "respuesta": "Vista > Ventana > Organizar todo > Vertical.",
+  "cita": "Plantilla oficial (Q0803)",
+  "seccion": "13. Excel: gestión de datos, vistas, protección y personalización",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-149",
+  "pregunta": "Proteger el libro con contraseña",
+  "respuesta": "Revisar > Proteger libro.",
+  "cita": "Plantilla oficial (Q0085)",
+  "seccion": "13. Excel: gestión de datos, vistas, protección y personalización",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-150",
+  "pregunta": "Proteger un rango contra cambios",
+  "respuesta": "Revisar > Proteger hoja > contraseña.",
+  "cita": "Plantilla oficial (Q0189)",
+  "seccion": "13. Excel: gestión de datos, vistas, protección y personalización",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-151",
+  "pregunta": "Editar el código de una macro",
+  "respuesta": "Vista > Macros > Ver macros > Modificar.",
+  "cita": "Plantilla oficial (Q0084)",
+  "seccion": "13. Excel: gestión de datos, vistas, protección y personalización",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-152",
+  "pregunta": "¿Qué es una macro?",
+  "respuesta": "Una serie de instrucciones agrupadas para automatizar tareas repetitivas.",
+  "cita": "Plantilla oficial (Q0909)",
+  "seccion": "13. Excel: gestión de datos, vistas, protección y personalización",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-153",
+  "pregunta": "Cambiar la ruta de autorrecuperación en Excel",
+  "respuesta": "Archivo > Opciones > Guardar.",
+  "cita": "Plantilla oficial (Q0187)",
+  "seccion": "13. Excel: gestión de datos, vistas, protección y personalización",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-154",
+  "pregunta": "¿Qué celdas están bloqueadas por defecto?",
+  "respuesta": "Todas; el bloqueo solo actúa al proteger la hoja.",
+  "cita": "Texto OFI 13.7",
+  "seccion": "13. Excel: gestión de datos, vistas, protección y personalización",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-155",
+  "pregunta": "Crear una tabla dinámica",
+  "respuesta": "Insertar > Tabla dinámica > comprobar rango > Aceptar.",
+  "cita": "Plantilla oficial (Q0804)",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-156",
+  "pregunta": "Cuatro áreas de una tabla dinámica",
+  "respuesta": "Filtros, Columnas, Filas y Valores.",
+  "cita": "Plantilla oficial (Q0818)",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-157",
+  "pregunta": "Insertar un campo calculado",
+  "respuesta": "Analizar > Cálculos > Campos, elementos y conjuntos > Campo calculado.",
+  "cita": "Plantilla oficial (Q0181)",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-158",
+  "pregunta": "Mostrar un texto en lugar de errores en la tabla dinámica",
+  "respuesta": "Opciones de tabla dinámica > Diseño y formato > Para valores erróneos, mostrar.",
+  "cita": "Plantilla oficial (Q0820)",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-159",
+  "pregunta": "Que no cambie el ancho de columnas al actualizar",
+  "respuesta": "Opciones de tabla dinámica > desactivar Autoajustar anchos de columnas al actualizar.",
+  "cita": "Plantilla oficial (Q0806)",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-160",
+  "pregunta": "Quitar los totales generales de una tabla dinámica",
+  "respuesta": "Clic derecho > Quitar total general, o desactivar Mostrar totales generales (ambas valen).",
+  "cita": "Plantilla oficial (Q0810)",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-161",
+  "pregunta": "Subtotales en la parte inferior de cada grupo",
+  "respuesta": "Configuración de campo > Diseño e impresión > desmarcar subtotales en la parte superior.",
+  "cita": "Plantilla oficial (Q0819)",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-162",
+  "pregunta": "Ver los valores dentro de las columnas del gráfico",
+  "respuesta": "Añadir el elemento Etiquetas de datos.",
+  "cita": "Plantilla oficial (Q0190)",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-163",
+  "pregunta": "Añadir una tabla de resultados al gráfico",
+  "respuesta": "Diseño > Diseño rápido > elegir diseño con tabla.",
+  "cita": "Plantilla oficial (Q0794)",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-164",
+  "pregunta": "¿Se puede cambiar la escala del eje de un gráfico?",
+  "respuesta": "Sí, a cualquier valor, con independencia del rango de datos.",
+  "cita": "Plantilla oficial (Q0798)",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-165",
+  "pregunta": "Valores con un rango muy grande en un gráfico",
+  "respuesta": "Usar escala logarítmica.",
+  "cita": "Plantilla oficial (Q0800)",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-166",
+  "pregunta": "Cambiar el color del borde exterior del gráfico",
+  "respuesta": "Doble clic > formato de líneas/borde > color.",
+  "cita": "Plantilla oficial (Q0799)",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-167",
+  "pregunta": "Insertar un minigráfico",
+  "respuesta": "Seleccionar la celda destino > Insertar > Minigráficos > tipo > rango de esa fila.",
+  "cita": "Plantilla oficial (Q0081)",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-168",
+  "pregunta": "Gráfico para la evolución en el tiempo",
+  "respuesta": "De líneas.",
+  "cita": "Texto OFI 14.2",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-169",
+  "pregunta": "¿Cuántas series admite un gráfico circular?",
+  "respuesta": "Una sola.",
+  "cita": "Texto OFI 14.2",
+  "seccion": "14. Excel: gráficos, minigráficos y tablas dinámicas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-170",
+  "pregunta": "¿Qué es un sistema ofimático colaborativo?",
+  "respuesta": "Herramientas en la nube para que varias personas trabajen a la vez en los mismos documentos.",
+  "cita": "Texto OFI 15.1",
+  "seccion": "15. Sistemas ofimáticos colaborativos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-171",
+  "pregunta": "¿Qué hace falta para la coautoría en Word/Excel?",
+  "respuesta": "Que el archivo esté guardado en OneDrive o SharePoint.",
+  "cita": "Texto OFI 15.3",
+  "seccion": "15. Sistemas ofimáticos colaborativos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-172",
+  "pregunta": "OneDrive frente a SharePoint",
+  "respuesta": "OneDrive: almacenamiento personal. SharePoint: bibliotecas de un equipo u organización.",
+  "cita": "Texto OFI 15.2",
+  "seccion": "15. Sistemas ofimáticos colaborativos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-173",
+  "pregunta": "¿Para qué sirve Microsoft Teams?",
+  "respuesta": "Chat, equipos y canales, reuniones y archivos compartidos.",
+  "cita": "Texto OFI 15.2",
+  "seccion": "15. Sistemas ofimáticos colaborativos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-174",
+  "pregunta": "Avisar a un compañero en un comentario",
+  "respuesta": "Mencionarlo con @.",
+  "cita": "Texto OFI 15.3",
+  "seccion": "15. Sistemas ofimáticos colaborativos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-175",
+  "pregunta": "Compartir datos de pacientes con «cualquier persona con el vínculo»",
+  "respuesta": "Error: se comparte con personas concretas.",
+  "cita": "Texto OFI 15.4",
+  "seccion": "15. Sistemas ofimáticos colaborativos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-176",
+  "pregunta": "Dirección numérica que identifica a cada equipo en Internet",
+  "respuesta": "Dirección IP.",
+  "cita": "Plantilla oficial (Q0690, Q0869)",
+  "seccion": "16. Internet: conceptos elementales, protocolos y servicios",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-177",
+  "pregunta": "¿Quién asigna las IP dinámicas?",
+  "respuesta": "El servidor DHCP (no el SMTP).",
+  "cita": "Plantilla oficial (Q0271)",
+  "seccion": "16. Internet: conceptos elementales, protocolos y servicios",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-178",
+  "pregunta": "Formato de una IPv4",
+  "respuesta": "Cuatro números del 0 al 255 separados por puntos.",
+  "cita": "Plantilla oficial (Q0271)",
+  "seccion": "16. Internet: conceptos elementales, protocolos y servicios",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-179",
+  "pregunta": "Protocolo que traduce nombres de dominio en IP",
+  "respuesta": "DNS.",
+  "cita": "Pregunta oficial (Q0579)",
+  "seccion": "16. Internet: conceptos elementales, protocolos y servicios",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-180",
+  "pregunta": "Protocolo que asigna IP automáticamente",
+  "respuesta": "DHCP.",
+  "cita": "Pregunta oficial (Q0581)",
+  "seccion": "16. Internet: conceptos elementales, protocolos y servicios",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-181",
+  "pregunta": "Diferencia entre HTTP y HTTPS",
+  "respuesta": "HTTPS añade cifrado de los datos.",
+  "cita": "Plantilla oficial (Q0691)",
+  "seccion": "16. Internet: conceptos elementales, protocolos y servicios",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-182",
+  "pregunta": "Función del protocolo FTP",
+  "respuesta": "Transferir archivos entre cliente y servidor.",
+  "cita": "Plantilla oficial (Q0480)",
+  "seccion": "16. Internet: conceptos elementales, protocolos y servicios",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-183",
+  "pregunta": "Protocolo del correo electrónico (envío)",
+  "respuesta": "SMTP.",
+  "cita": "Plantilla oficial (Q0282)",
+  "seccion": "16. Internet: conceptos elementales, protocolos y servicios",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-184",
+  "pregunta": "¿Qué es un gateway según el tribunal?",
+  "respuesta": "Equipo que permite el acceso de una máquina a la red (puerta de enlace).",
+  "cita": "Plantilla oficial (Q0737)",
+  "seccion": "16. Internet: conceptos elementales, protocolos y servicios",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-185",
+  "pregunta": "Buscar solo archivos de Excel en un buscador",
+  "respuesta": "Operador filetype: (filetype:xlsx).",
+  "cita": "Plantilla oficial (Q1156)",
+  "seccion": "16. Internet: conceptos elementales, protocolos y servicios",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-186",
+  "pregunta": "Intranet",
+  "respuesta": "Red privada de una organización con tecnología de Internet.",
+  "cita": "Texto OFI 16.1",
+  "seccion": "16. Internet: conceptos elementales, protocolos y servicios",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-187",
+  "pregunta": "Partes de una URL",
+  "respuesta": "Protocolo + dominio + ruta + archivo.",
+  "cita": "Texto OFI 16.2",
+  "seccion": "16. Internet: conceptos elementales, protocolos y servicios",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-188",
+  "pregunta": "¿Outlook es un navegador?",
+  "respuesta": "No, es un programa de correo.",
+  "cita": "Plantilla oficial (Q0279)",
+  "seccion": "17. Navegadores: Microsoft Edge, Google Chrome y Mozilla Firefox",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-189",
+  "pregunta": "Navegador que viene con Windows 11",
+  "respuesta": "Microsoft Edge.",
+  "cita": "Texto OFI 17.1",
+  "seccion": "17. Navegadores: Microsoft Edge, Google Chrome y Mozilla Firefox",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-190",
+  "pregunta": "Guardar la página en favoritos/marcadores",
+  "respuesta": "Ctrl + D.",
+  "cita": "Texto OFI 17.3",
+  "seccion": "17. Navegadores: Microsoft Edge, Google Chrome y Mozilla Firefox",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-191",
+  "pregunta": "Abrir el historial del navegador",
+  "respuesta": "Ctrl + H.",
+  "cita": "Texto OFI 17.3",
+  "seccion": "17. Navegadores: Microsoft Edge, Google Chrome y Mozilla Firefox",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-192",
+  "pregunta": "Reabrir la última pestaña cerrada",
+  "respuesta": "Ctrl + Mayús + T.",
+  "cita": "Texto OFI 17.3",
+  "seccion": "17. Navegadores: Microsoft Edge, Google Chrome y Mozilla Firefox",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-193",
+  "pregunta": "Ventana privada en Edge / Chrome / Firefox",
+  "respuesta": "InPrivate / incógnito (Ctrl + Mayús + N) / ventana privada (Ctrl + Mayús + P).",
+  "cita": "Texto OFI 17.3",
+  "seccion": "17. Navegadores: Microsoft Edge, Google Chrome y Mozilla Firefox",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-194",
+  "pregunta": "¿La navegación privada te hace anónimo?",
+  "respuesta": "No: solo evita guardar historial y cookies en el equipo.",
+  "cita": "Texto OFI 17.2",
+  "seccion": "17. Navegadores: Microsoft Edge, Google Chrome y Mozilla Firefox",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-195",
+  "pregunta": "Abrir las descargas",
+  "respuesta": "Ctrl + J.",
+  "cita": "Texto OFI 17.3",
+  "seccion": "17. Navegadores: Microsoft Edge, Google Chrome y Mozilla Firefox",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-196",
+  "pregunta": "Favoritos o marcadores",
+  "respuesta": "Edge: favoritos. Chrome y Firefox: marcadores.",
+  "cita": "Texto OFI 17.4",
+  "seccion": "17. Navegadores: Microsoft Edge, Google Chrome y Mozilla Firefox",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-197",
+  "pregunta": "Enviar copia sin que los demás lo sepan",
+  "respuesta": "Campo CCO.",
+  "cita": "Plantilla oficial (Q0714)",
+  "seccion": "18. Correo electrónico: conceptos y funcionamiento. Outlook",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-198",
+  "pregunta": "¿Qué hace el campo CC?",
+  "respuesta": "Envía copia y todos los destinatarios lo ven.",
+  "cita": "Plantilla oficial (Q0870)",
+  "seccion": "18. Correo electrónico: conceptos y funcionamiento. Outlook",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-199",
+  "pregunta": "Enviar a dos personas sin que se vean entre sí",
+  "respuesta": "Ambas en CCO separadas por «;», Para y CC vacíos.",
+  "cita": "Plantilla oficial (Q0274)",
+  "seccion": "18. Correo electrónico: conceptos y funcionamiento. Outlook",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-200",
+  "pregunta": "Mover a una carpeta los correos de un remitente",
+  "respuesta": "Inicio > Reglas.",
+  "cita": "Plantilla oficial (Q0153)",
+  "seccion": "18. Correo electrónico: conceptos y funcionamiento. Outlook",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-201",
+  "pregunta": "¿Las reglas pueden filtrar por palabras del asunto?",
+  "respuesta": "Sí, no solo por remitente.",
+  "cita": "Plantilla oficial (Q0723)",
+  "seccion": "18. Correo electrónico: conceptos y funcionamiento. Outlook",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-202",
+  "pregunta": "Programar el envío de un correo en Outlook",
+  "respuesta": "Opciones > Retrasar entrega > No entregar antes de.",
+  "cita": "Plantilla oficial (Q0154)",
+  "seccion": "18. Correo electrónico: conceptos y funcionamiento. Outlook",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-203",
+  "pregunta": "Herramienta de Outlook para fijar reuniones",
+  "respuesta": "Calendario.",
+  "cita": "Plantilla oficial (Q0708)",
+  "seccion": "18. Correo electrónico: conceptos y funcionamiento. Outlook",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-204",
+  "pregunta": "¿Qué permite Outlook con los contactos?",
+  "respuesta": "Ver, crear y editar contactos y listas de contactos.",
+  "cita": "Plantilla oficial (Q0058)",
+  "seccion": "18. Correo electrónico: conceptos y funcionamiento. Outlook",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-205",
+  "pregunta": "Respuestas automáticas de ausencia en Outlook clásico",
+  "respuesta": "Archivo > Respuestas automáticas (no verificado).",
+  "cita": "Texto OFI 18.5",
+  "seccion": "18. Correo electrónico: conceptos y funcionamiento. Outlook",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-206",
+  "pregunta": "Límite de adjuntos en Gmail personal",
+  "respuesta": "25 MB (no verificado).",
+  "cita": "Texto OFI 18.4",
+  "seccion": "18. Correo electrónico: conceptos y funcionamiento. Outlook",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-207",
+  "pregunta": "POP3 frente a IMAP",
+  "respuesta": "POP3 descarga (y suele borrar del servidor); IMAP deja el correo en el servidor y sincroniza.",
+  "cita": "Texto OFI 16.3",
+  "seccion": "18. Correo electrónico: conceptos y funcionamiento. Outlook",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-208",
+  "pregunta": "«Cuanto más extenso el mensaje, mejor»: ¿regla de netiqueta?",
+  "respuesta": "No. Asunto descriptivo, mensaje breve y organizado.",
+  "cita": "Plantilla oficial (Q0784)",
+  "seccion": "18. Correo electrónico: conceptos y funcionamiento. Outlook",
+  "nivel": "trampa"
+ },
+ {
+  "id": "OFI-209",
+  "pregunta": "Responder frente a reenviar",
+  "respuesta": "Responder no incluye adjuntos; reenviar sí.",
+  "cita": "Texto OFI 18.2",
+  "seccion": "18. Correo electrónico: conceptos y funcionamiento. Outlook",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-210",
+  "pregunta": "Crear secciones con formato de página propio",
+  "respuesta": "Disposición > Saltos > Saltos de sección (Página siguiente, Continuo, Par, Impar).",
+  "cita": "Ayuda de Microsoft (texto OFI 8.3)",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-211",
+  "pregunta": "Texto que rodea la imagen en rectángulo",
+  "respuesta": "Ajuste Cuadrado.",
+  "cita": "Texto OFI 9.7",
+  "seccion": "9. Word: composición del documento, integración de elementos, esquemas y gráficos",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-212",
+  "pregunta": "Cuadro donde se configuran las opciones de Word",
+  "respuesta": "Archivo > Opciones (Opciones de Word).",
+  "cita": "Texto OFI 10",
+  "seccion": "10. Word: personalización del entorno y opciones de configuración",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-213",
+  "pregunta": "Opción de Word donde está «La escritura reemplaza el texto seleccionado»",
+  "respuesta": "Archivo > Opciones > Avanzadas > Opciones de edición.",
+  "cita": "Plantilla oficial (Q0719)",
+  "seccion": "10. Word: personalización del entorno y opciones de configuración",
+  "nivel": "clave"
+ },
+ {
+  "id": "OFI-214",
+  "pregunta": "Grabar o ver macros en Word",
+  "respuesta": "Vista > Macros (o ficha Programador).",
+  "cita": "Texto OFI 10",
+  "seccion": "10. Word: personalización del entorno y opciones de configuración",
+  "nivel": "basico"
+ },
+ {
+  "id": "OFI-215",
+  "pregunta": "¿Se cambia el nombre de usuario al activar el Control de cambios?",
+  "respuesta": "No; se cambia en Archivo > Opciones > General.",
+  "cita": "Plantilla oficial (Q0070)",
+  "seccion": "10. Word: personalización del entorno y opciones de configuración",
+  "nivel": "trampa"
+ }
+]

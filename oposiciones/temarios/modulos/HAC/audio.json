@@ -1,0 +1,837 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Ley de Hacienda de Castilla y León: ámbito, competencias, derechos y obligaciones",
+   "temas": {
+    "sacyl-adm": [
+     22
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy empezamos un bloque que asusta a mucha gente: la Ley de Hacienda de Castilla y León. La Ley 2 de 2006, de 3 de mayo."
+    },
+    {
+     "p": "B",
+     "t": "Uf, Lucía. Hacienda me suena a números, a contabilidad... Yo vengo de la fisioterapia, no de la economía."
+    },
+    {
+     "p": "A",
+     "t": "Tranquilo. Para el examen no hace falta saber de economía. Hace falta saber quién hace qué, unos pocos plazos y unas definiciones. Vamos por partes."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Qué regula exactamente esta ley?"
+    },
+    {
+     "p": "A",
+     "t": "El régimen presupuestario, económico-financiero y de contabilidad del sector público de Castilla y León. Y el control que hace la Intervención General. Es el artículo 1."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué es el sector público autonómico?"
+    },
+    {
+     "p": "A",
+     "t": "El artículo 2 lo divide en dos partes. Por un lado, la Administración General de la Comunidad, es decir, las Consejerías. Por otro, el Sector Público Institucional."
+    },
+    {
+     "p": "B",
+     "t": "¿Y dentro de ese institucional qué hay?"
+    },
+    {
+     "p": "A",
+     "t": "Los organismos autónomos, como la Gerencia Regional de Salud. Los entes públicos de derecho privado. Las empresas públicas, las universidades públicas, las fundaciones públicas, los consorcios adscritos y otros entes."
+    },
+    {
+     "p": "B",
+     "t": "Entes privados de derecho público, ¿no?"
+    },
+    {
+     "p": "A",
+     "t": "Ahí está la primera trampa. Es al revés: entes públicos de derecho privado. Precisamente eso preguntaron en Sacyl Administrativo, y la opción con el orden cambiado era la falsa."
+    },
+    {
+     "p": "B",
+     "t": "Apuntado. Primero público, luego privado."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Ahora, una definición clave: qué es la Hacienda de la Comunidad. Artículo 3."
+    },
+    {
+     "p": "B",
+     "t": "Supongo que todo el dinero de la Junta."
+    },
+    {
+     "p": "A",
+     "t": "Casi. Es el conjunto de los derechos y de las obligaciones de contenido económico de la Administración General y de sus organismos autónomos. Fíjate en tres cosas: derechos, obligaciones, y solo Administración General más organismos autónomos."
+    },
+    {
+     "p": "B",
+     "t": "O sea, que las empresas públicas o las universidades no son Hacienda."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Forman parte del sector público, pero no de la Hacienda. Otro detalle: la ley no se aplica a las Cortes de Castilla y León, que tienen autonomía presupuestaria."
+    },
+    {
+     "p": "B",
+     "t": "Pasemos a las competencias, que me han dicho que caen mucho."
+    },
+    {
+     "p": "A",
+     "t": "Muchísimo. Tres actores. La Junta, el Consejero de Hacienda, y el Presidente con los Consejeros. La Junta aprueba el proyecto de ley de presupuestos, aprueba los reglamentos de la ley, fija las directrices de la política económica y autoriza los gastos que le reserva la ley."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el Consejero de Hacienda?"
+    },
+    {
+     "p": "A",
+     "t": "Elabora el anteproyecto de presupuestos y lo somete a la Junta. Dirige la gestión y recaudación de los derechos. Y vela por la ejecución de los presupuestos."
+    },
+    {
+     "p": "B",
+     "t": "Entonces el Consejero de Hacienda aprueba el presupuesto."
+    },
+    {
+     "p": "A",
+     "t": "No, cuidado. Ese es el error típico. El Consejero elabora el anteproyecto. La Junta aprueba el proyecto. Y las Cortes aprueban la ley. Tres verbos y tres órganos distintos."
+    },
+    {
+     "p": "B",
+     "t": "Elabora, aprueba proyecto, aprueba ley. Vale. ¿Y el Presidente y los Consejeros?"
+    },
+    {
+     "p": "A",
+     "t": "Administran los créditos para gastos, autorizan los gastos que no son de la Junta y contraen obligaciones en nombre de la Comunidad. Es el artículo 15."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las empresas públicas?"
+    },
+    {
+     "p": "A",
+     "t": "Elaboran su programa de actuación plurianual y sus presupuestos de explotación y de capital. En un examen pusieron \"programa anual\" y era falso. Plurianual."
+    },
+    {
+     "p": "B",
+     "t": "Ahora los derechos de la Hacienda."
+    },
+    {
+     "p": "A",
+     "t": "Pueden ser de naturaleza pública o privada. Públicos son los tributos y lo que deriva de potestades públicas: una tasa, una sanción, el reintegro de una subvención. Privados, los rendimientos del patrimonio, las herencias, legados y donaciones."
+    },
+    {
+     "p": "B",
+     "t": "Si la Junta alquila un local, eso es privado."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Y ahora los datos que más se preguntan. Los derechos prescriben a los cuatro años. Los intereses de demora se devengan desde el día siguiente al vencimiento."
+    },
+    {
+     "p": "B",
+     "t": "Yo pensaba que eran cinco años, como en la Seguridad Social."
+    },
+    {
+     "p": "A",
+     "t": "Ahí está el lío. Cinco años es el plazo para pedir el reconocimiento de una prestación de la Seguridad Social. En la Hacienda de Castilla y León son cuatro, tanto para cobrar como para pagar."
+    },
+    {
+     "p": "B",
+     "t": "¿Para pagar también?"
+    },
+    {
+     "p": "A",
+     "t": "Sí. Las obligaciones de la Hacienda también prescriben a los cuatro años, artículo 71. Y sobre las obligaciones, recuerda de dónde nacen: de la ley, de los negocios jurídicos y de los actos o hechos que, según Derecho, las generen."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué es la providencia de apremio?"
+    },
+    {
+     "p": "A",
+     "t": "El documento que abre el cobro forzoso. Expedida y notificada al deudor, tiene la misma fuerza ejecutiva que una sentencia judicial. Artículo 40."
+    },
+    {
+     "p": "B",
+     "t": "¿Hay algo más que tenga que saber de este primer bloque?"
+    },
+    {
+     "p": "A",
+     "t": "Dos cosas rápidas. Para transigir sobre un derecho de la Hacienda o llevarlo a arbitraje hace falta autorización de la Junta y dictamen del Consejo Consultivo. Y si la Administración no paga en tres meses una deuda reconocida, debe intereses desde que el acreedor reclame por escrito."
+    },
+    {
+     "p": "B",
+     "t": "Y los recursos en materia tributaria propia, ¿cuáles son?"
+    },
+    {
+     "p": "A",
+     "t": "Reposición, potestativo, en un mes. Reclamación económico-administrativa, en un mes improrrogable, ante la Comisión de Reclamaciones Económico-Administrativas. Y el recurso extraordinario de revisión, en tres meses."
+    },
+    {
+     "p": "B",
+     "t": "Antes de terminar, ¿me haces una pregunta de examen?"
+    },
+    {
+     "p": "A",
+     "t": "Claro. Según el artículo 13, ¿a quién corresponde aprobar los reglamentos para la aplicación de la ley? Opciones: a la Junta, al Consejero de Hacienda, al Presidente o a las Cortes."
+    },
+    {
+     "p": "B",
+     "t": "Al Consejero de Hacienda, que es el que sabe de esto."
+    },
+    {
+     "p": "A",
+     "t": "Error típico. Es la Junta. El Consejero propone las disposiciones de desarrollo, pero quien aprueba los reglamentos es la Junta. Salió así en el examen de Auxiliar de la Junta de 2024."
+    },
+    {
+     "p": "B",
+     "t": "Vale, el Consejero propone y la Junta aprueba. Otra."
+    },
+    {
+     "p": "A",
+     "t": "Si concurren en el cobro de una deuda un organismo autónomo y la Administración General, ¿quién cobra primero?"
+    },
+    {
+     "p": "B",
+     "t": "El que llegue antes."
+    },
+    {
+     "p": "A",
+     "t": "No. Tiene preferencia la Administración General, artículo 30. Y otra más: ¿cuánto duran las medidas cautelares para asegurar el cobro, como un embargo preventivo?"
+    },
+    {
+     "p": "B",
+     "t": "Ni idea."
+    },
+    {
+     "p": "A",
+     "t": "Seis meses, ampliables por acuerdo motivado otros seis como máximo. Con estos datos ya tienes casi todo lo que se pregunta del tema 22."
+    },
+    {
+     "p": "B",
+     "t": "Muy bien. ¿Las tres ideas?"
+    },
+    {
+     "p": "A",
+     "t": "Primera: la Hacienda son derechos y obligaciones de la Administración General y sus organismos autónomos. Segunda: el Consejero de Hacienda elabora el anteproyecto, la Junta aprueba el proyecto y los reglamentos, y el Presidente y los Consejeros administran créditos y contraen obligaciones. Tercera: derechos y obligaciones prescriben a los cuatro años, y los intereses corren desde el día siguiente al vencimiento."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Hasta el próximo."
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "titulo": "El presupuesto de Castilla y León: concepto, estructura, elaboración y ciclo",
+   "temas": {
+    "sacyl-aux": [
+     18
+    ],
+    "sacyl-adm": [
+     23
+    ],
+    "jcyl-aux": [
+     18
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola de nuevo, Marcos. Hoy toca el presupuesto: qué es, cómo se estructura y su ciclo. Es el tema que comparten Sacyl Auxiliar, Sacyl Administrativo y la Junta."
+    },
+    {
+     "p": "B",
+     "t": "Empecemos por la definición, que siempre me lío."
+    },
+    {
+     "p": "A",
+     "t": "Piensa en el presupuesto de tu casa, pero obligatorio por ley. El artículo 89 de la Ley de Hacienda dice que los presupuestos generales contienen, de manera cifrada, conjunta y sistemática, las obligaciones que como máximo pueden reconocer la Administración y sus organismos, y los derechos que se prevé reconocer."
+    },
+    {
+     "p": "B",
+     "t": "Como máximo. O sea, que es un tope."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. Además incluyen los gastos e ingresos de empresas y fundaciones públicas y la estimación de los beneficios fiscales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuánto dura un presupuesto?"
+    },
+    {
+     "p": "A",
+     "t": "Un año. El ejercicio coincide con el año natural. Pero hay un detalle muy preguntado: se imputan al ejercicio las obligaciones reconocidas hasta el 20 de enero del año siguiente, si corresponden a gastos hechos en el año."
+    },
+    {
+     "p": "B",
+     "t": "O sea, si la factura de diciembre se reconoce el 15 de enero, va al año anterior."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Y los derechos van al año en que se liquidan, cualquiera que sea el periodo del que deriven."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuáles son las fases del ciclo presupuestario?"
+    },
+    {
+     "p": "A",
+     "t": "Cuatro. Elaboración, aprobación, ejecución y control. Vamos con la elaboración. La Junta, a propuesta de la Consejería de Hacienda, fija cada año las directrices. El Consejero de Hacienda dicta una orden con el procedimiento. Las Consejerías mandan sus propuestas. Hacienda elabora los estados de gastos, de ingresos y el articulado."
+    },
+    {
+     "p": "B",
+     "t": "Y la Junta lo aprueba como proyecto."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. Y lo remite a las Cortes antes del 15 de octubre, como dice el Estatuto de Autonomía, con un montón de documentos: presupuesto consolidado, memorias de los programas, informe económico y financiero, anexos de inversiones, de transferencias y de personal, y la memoria de beneficios fiscales."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si las Cortes no lo aprueban a tiempo?"
+    },
+    {
+     "p": "A",
+     "t": "Si el 1 de enero no hay ley, se prorrogan automáticamente los presupuestos iniciales del año anterior."
+    },
+    {
+     "p": "B",
+     "t": "Con todas las modificaciones que se hicieron durante el año, supongo."
+    },
+    {
+     "p": "A",
+     "t": "No. Esa es la trampa. Se prorrogan los iniciales, no los modificados. Y la prórroga no afecta a actuaciones ya terminadas ni a créditos financiados con fondos finalistas que no se puedan prorrogar."
+    },
+    {
+     "p": "B",
+     "t": "Vale. Ahora la estructura, que es lo que más miedo me da."
+    },
+    {
+     "p": "A",
+     "t": "Es lo que más sale. Artículo 93: el estado de gastos se estructura con cuatro clasificaciones. Orgánica, funcional, económica y territorial."
+    },
+    {
+     "p": "B",
+     "t": "Orgánica, funcional, económica y territorial. ¿Hay truco para recordarlas?"
+    },
+    {
+     "p": "A",
+     "t": "Cuatro preguntas. ¿Quién gasta? Orgánica, por secciones y servicios. ¿Para qué? Funcional, por programas. ¿En qué? Económica, por capítulos. ¿Dónde? Territorial, por provincias."
+    },
+    {
+     "p": "B",
+     "t": "Quién, para qué, en qué y dónde. Me gusta. ¿Y los ingresos?"
+    },
+    {
+     "p": "A",
+     "t": "Solo dos clasificaciones: orgánica y económica. En el examen intentan que digas cuatro también para los ingresos."
+    },
+    {
+     "p": "B",
+     "t": "Lo de los capítulos me lo explicas despacio."
+    },
+    {
+     "p": "A",
+     "t": "La clasificación económica separa operaciones corrientes, de capital y financieras. En los gastos, son corrientes los capítulos 1 a 4: personal, bienes corrientes y servicios, gastos financieros y transferencias corrientes. De capital, el 6, inversiones reales, y el 7, transferencias de capital. Financieras, el 8 y el 9, activos y pasivos financieros."
+    },
+    {
+     "p": "B",
+     "t": "Entonces los gastos financieros son operaciones financieras."
+    },
+    {
+     "p": "A",
+     "t": "No, y es la trampa más repetida. Los gastos financieros, que son los intereses, son operaciones corrientes. Las operaciones financieras son los activos y pasivos financieros. Y comprar un ecógrafo es inversión real, operación de capital."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en los ingresos?"
+    },
+    {
+     "p": "A",
+     "t": "Capítulo 1, impuestos directos. 2, indirectos. 3, tasas, precios públicos y otros ingresos. 4, transferencias corrientes. 5, ingresos patrimoniales. 6, enajenación de inversiones reales. 7, transferencias de capital. Y 8 y 9, activos y pasivos."
+    },
+    {
+     "p": "B",
+     "t": "Los impuestos son ingresos corrientes."
+    },
+    {
+     "p": "A",
+     "t": "Correcto. Eso preguntó la Junta en 2026. Y Sacyl Auxiliar preguntó que el capítulo 1 son impuestos directos."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién decide esa estructura?"
+    },
+    {
+     "p": "A",
+     "t": "La Consejería de Hacienda, artículo 92. Y una frase que tienes que saber de memoria: los créditos del estado de gastos no atribuyen competencias ni reconocen obligaciones. Artículo 91."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es un programa de gasto?"
+    },
+    {
+     "p": "A",
+     "t": "El conjunto de créditos que se ponen a disposición de los gestores para lograr los objetivos anuales. Los programas se pueden dividir en subprogramas y agrupar en políticas de gasto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los escenarios plurianuales?"
+    },
+    {
+     "p": "A",
+     "t": "Son el marco del presupuesto anual. Los confecciona la Consejería de Hacienda, que da cuenta a la Junta, y fijan límites para los tres ejercicios siguientes. Tienen un escenario de ingresos, uno de gastos y los programas de actuación plurianual de empresas y fundaciones."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué principios presupuestarios tengo que conocer?"
+    },
+    {
+     "p": "A",
+     "t": "La ley no los enumera en una lista, pero aparecen por todas partes. Anualidad: el año natural. Especialidad cualitativa: cada crédito solo para su finalidad, artículo 78. Especialidad cuantitativa: no se puede gastar más del crédito, artículo 108. Temporalidad: solo gastos del propio año, artículo 115. No afectación: los ingresos financian todos los gastos, salvo que una ley diga lo contrario. Y presupuesto bruto: derechos y obligaciones por su importe íntegro, sin compensar."
+    },
+    {
+     "p": "B",
+     "t": "Muchos nombres. ¿Cuál cae más?"
+    },
+    {
+     "p": "A",
+     "t": "En los exámenes de Castilla y León se pregunta sobre todo la letra de los artículos, no el nombre del principio. Por ejemplo: qué fase del ciclo se inicia con la autorización del gasto."
+    },
+    {
+     "p": "B",
+     "t": "La elaboración."
+    },
+    {
+     "p": "A",
+     "t": "No: la ejecución. La autorización del gasto inicia la ejecución presupuestaria, artículo 150. Pregunta de la Junta de 2024."
+    },
+    {
+     "p": "B",
+     "t": "Las tres ideas, por favor."
+    },
+    {
+     "p": "A",
+     "t": "Primera: el presupuesto fija obligaciones máximas y derechos previstos, para un año natural, con obligaciones reconocibles hasta el 20 de enero. Segunda: gastos con cuatro clasificaciones, orgánica, funcional, económica y territorial; ingresos solo con orgánica y económica. Tercera: el proyecto lo aprueba la Junta y se presenta antes del 15 de octubre; si el 1 de enero no hay ley, se prorrogan los presupuestos iniciales."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía."
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "titulo": "Los créditos y sus modificaciones",
+   "temas": {
+    "sacyl-adm": [
+     24
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy, los créditos y sus modificaciones. Es el tema 24 de Sacyl Administrativo, y la Junta lo pregunta mucho en el Cuerpo Administrativo."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es exactamente un crédito presupuestario?"
+    },
+    {
+     "p": "A",
+     "t": "Cada asignación individualizada de gasto del presupuesto. Por ejemplo, el dinero para material de oficina de un hospital. Y lo primero que tienes que saber es que los créditos son limitativos."
+    },
+    {
+     "p": "B",
+     "t": "Que no se puede gastar más."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. No se pueden autorizar gastos, adquirir compromisos ni reconocer obligaciones por encima del crédito. Y si se hace, el acto es nulo de pleno derecho. Artículo 108."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué es la vinculación?"
+    },
+    {
+     "p": "A",
+     "t": "El nivel hasta el que puedes mover el gasto sin modificar el presupuesto. La regla general es el concepto económico. Pero hay excepciones: en gastos de personal, artículo y programa. En gastos corrientes en bienes y servicios, capítulo y programa. En inversiones, artículo y programa, o subprograma si existe."
+    },
+    {
+     "p": "B",
+     "t": "Personal, capítulo y programa."
+    },
+    {
+     "p": "A",
+     "t": "No, al revés. Personal, artículo y programa. Bienes corrientes, capítulo y programa. Lo preguntó la Junta con un supuesto de una nómina."
+    },
+    {
+     "p": "B",
+     "t": "Vale, personal es artículo. ¿Y los gastos que duran varios años?"
+    },
+    {
+     "p": "A",
+     "t": "Los plurianuales. Máximo cuatro ejercicios futuros. Y con porcentajes sobre el crédito inicial: setenta por ciento el primer año, sesenta el segundo y cincuenta el tercero y el cuarto."
+    },
+    {
+     "p": "B",
+     "t": "Setenta, sesenta, cincuenta, cincuenta."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. La Junta, a propuesta del Consejero de Hacienda, puede superar esos límites en casos especialmente justificados, y da cuenta a las Cortes. Las nóminas y la Seguridad Social no tienen esos límites, pero solo se autoriza el año en curso."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si a final de año sobra dinero?"
+    },
+    {
+     "p": "A",
+     "t": "Los créditos no vinculados a obligaciones reconocidas se anulan automáticamente. Lo que no se gasta, se pierde, salvo que se incorpore al año siguiente."
+    },
+    {
+     "p": "B",
+     "t": "Ahora las modificaciones."
+    },
+    {
+     "p": "A",
+     "t": "Son seis tipos. Transferencias, generaciones, minoraciones, ampliaciones, créditos extraordinarios y suplementos de crédito, e incorporaciones."
+    },
+    {
+     "p": "B",
+     "t": "Vamos una a una."
+    },
+    {
+     "p": "A",
+     "t": "La transferencia es un traspaso de dinero entre créditos. Quitas de una partida y pones en otra. Tiene límites: nunca puede afectar a créditos ampliables ni minorar créditos extraordinarios o suplementos."
+    },
+    {
+     "p": "B",
+     "t": "Ni anticipos de tesorería."
+    },
+    {
+     "p": "A",
+     "t": "Eso no lo dice la ley. Fue la opción falsa en el examen de la Junta de 2025. Además, en general no se puede transferir entre secciones distintas, ni aumentar lo que ya se minoró, ni minorar lo que ya se aumentó."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién autoriza las transferencias?"
+    },
+    {
+     "p": "A",
+     "t": "La Junta, las que minoran créditos de capital y financieros de un programa, y las permitidas entre secciones. El Consejero del ramo, las que no tocan capital de un subprograma ni gastos de personal. El Consejero de Hacienda, el resto. Siempre con informe previo de la Intervención."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la generación?"
+    },
+    {
+     "p": "A",
+     "t": "Es un aumento de crédito porque entran ingresos no previstos o mayores de lo estimado. Por ejemplo, una aportación del Estado o de fondos europeos para un programa. O los reintegros de pagos indebidos de años anteriores."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los del mismo año?"
+    },
+    {
+     "p": "A",
+     "t": "Esos dan lugar a reposición del crédito, artículo 120. Ojo con eso. Y los recursos finalistas que llegan por encima de lo previsto generan crédito; si llegan por debajo, hay minoración."
+    },
+    {
+     "p": "B",
+     "t": "¿La ampliación?"
+    },
+    {
+     "p": "A",
+     "t": "Es aumentar créditos que la ley declara ampliables: las cuotas de Seguridad Social del personal, las subidas salariales, los intereses de la deuda, las sentencias firmes, los justiprecios de expropiación... Generaciones, minoraciones y ampliaciones las autoriza el Consejero de Hacienda."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el crédito extraordinario y el suplemento?"
+    },
+    {
+     "p": "A",
+     "t": "Para un gasto que no puede esperar al año siguiente. Si no hay crédito, crédito extraordinario. Si lo hay pero es insuficiente y no ampliable, suplemento. En la Administración General se aprueban por ley de las Cortes."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en los organismos autónomos?"
+    },
+    {
+     "p": "A",
+     "t": "Hasta el cinco por ciento de sus créditos iniciales, el Consejero de Hacienda. Del cinco al quince, la Junta. Por encima, las Cortes."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la incorporación?"
+    },
+    {
+     "p": "A",
+     "t": "Es pasar al año siguiente créditos que sobraron. Exige remanente de tesorería positivo y resolución del Consejero de Hacienda. Se pueden incorporar los créditos extraordinarios y suplementos concedidos en el último trimestre, los compromisos que no llegaron a obligación, los de operaciones de capital y los vinculados a ingresos finalistas."
+    },
+    {
+     "p": "B",
+     "t": "Finalistas, no \"no finalistas\"."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien, esa fue la falsa en Sacyl Administrativo. Y una última figura: el anticipo de tesorería. Lo concede la Junta para pagos inaplazables mientras se tramita un crédito extraordinario o suplemento, con un límite del dos por ciento."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué es la no disponibilidad?"
+    },
+    {
+     "p": "A",
+     "t": "La Junta, a propuesta de Hacienda, puede bloquear un crédito para que no se gaste. Queda así hasta la liquidación, salvo que la Junta lo libere. Se usa cuando hay que contener el gasto."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la tramitación anticipada?"
+    },
+    {
+     "p": "A",
+     "t": "Permite empezar un expediente de gasto el año anterior. Llega hasta justo antes del compromiso, pero en contratos, encargos y convenios puede llegar a la adjudicación y la formalización. Así el uno de enero la empresa ya puede empezar."
+    },
+    {
+     "p": "B",
+     "t": "Una pregunta de examen."
+    },
+    {
+     "p": "A",
+     "t": "¿Quién autoriza las ampliaciones de crédito? ¿La Junta, el Presidente, el Consejero de Hacienda o las Cortes?"
+    },
+    {
+     "p": "B",
+     "t": "Las Cortes, porque es más dinero."
+    },
+    {
+     "p": "A",
+     "t": "No. El titular de la Consejería de Hacienda, artículo 130. Las Cortes solo intervienen en extraordinarios y suplementos de la Administración General, y en los de organismos que superen el quince por ciento."
+    },
+    {
+     "p": "B",
+     "t": "Las tres ideas."
+    },
+    {
+     "p": "A",
+     "t": "Primera: los créditos son limitativos; superarlos es nulidad de pleno derecho; personal vincula a artículo y programa, bienes corrientes a capítulo y programa. Segunda: plurianuales, cuatro años como máximo, setenta, sesenta, cincuenta y cincuenta. Tercera: casi todas las modificaciones las autoriza el Consejero de Hacienda; la Junta, las transferencias que minoran capital de un programa; y las Cortes, los extraordinarios y suplementos de la Administración General."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía."
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "titulo": "Ejecución del gasto, liquidación, control y contabilidad",
+   "temas": {
+    "sacyl-aux": [
+     18
+    ],
+    "sacyl-adm": [
+     25
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Último episodio de Hacienda: cómo se gasta el dinero, cómo se liquida el presupuesto y unas ideas de contabilidad."
+    },
+    {
+     "p": "B",
+     "t": "Empecemos por las fases del gasto, que sé que caen."
+    },
+    {
+     "p": "A",
+     "t": "Han salido al menos cuatro veces. El artículo 149 dice que el gasto pasa por seis actuaciones sucesivas: autorización del gasto, compromiso, reconocimiento de la obligación, propuesta de pago, ordenación del pago y pago material."
+    },
+    {
+     "p": "B",
+     "t": "Pónmelo con un ejemplo."
+    },
+    {
+     "p": "A",
+     "t": "El hospital necesita veinte sillas. Primero se autoriza el gasto: se aprueba el expediente por unos cuatro mil euros y se reserva el crédito. Eso inicia la ejecución presupuestaria, pero no da derechos a nadie."
+    },
+    {
+     "p": "B",
+     "t": "¿Y luego?"
+    },
+    {
+     "p": "A",
+     "t": "Se adjudica el contrato a una empresa por tres mil seiscientos euros. Ese es el compromiso. Y aquí la Administración ya queda vinculada frente a la empresa."
+    },
+    {
+     "p": "B",
+     "t": "Y cuando llegan las sillas, se paga."
+    },
+    {
+     "p": "A",
+     "t": "Antes, se reconoce la obligación: se comprueba que las sillas han llegado bien y se da conformidad a la factura. Luego el gestor propone el pago, el ordenador de pagos expide la orden y, por último, se hace la transferencia."
+    },
+    {
+     "p": "B",
+     "t": "Entonces hay una fase de autorización del pago."
+    },
+    {
+     "p": "A",
+     "t": "No. Esa es la trampa del examen de la Junta de 2025. Autorización hay una sola, la del gasto. Lo que hay en la parte del pago es propuesta, ordenación y pago material."
+    },
+    {
+     "p": "B",
+     "t": "Entendido. ¿Quién hace cada cosa?"
+    },
+    {
+     "p": "A",
+     "t": "Autorizar y comprometer gastos, reconocer obligaciones y proponer pagos corresponde al Presidente de la Junta, a los Vicepresidentes y a los Consejeros, salvo lo reservado a la Junta. La ordenación de pagos la hace el ordenador general de pagos, bajo la dependencia de la Consejería de Hacienda."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los documentos contables?"
+    },
+    {
+     "p": "A",
+     "t": "Cada fase deja un documento. RC, retención de crédito, para certificar que hay dinero. A, autorización. D, compromiso. O, reconocimiento de la obligación. Y documentos mixtos como AD o ADO cuando se juntan fases. Por ejemplo, las nóminas fijas se tramitan con un AD."
+    },
+    {
+     "p": "B",
+     "t": "¿Qué es eso de la caja fija?"
+    },
+    {
+     "p": "A",
+     "t": "El anticipo de caja fija es una provisión de fondos extrapresupuestaria y permanente que se da a una habilitación para pagar gastos periódicos o repetitivos, como pequeño material. Luego se aplica al presupuesto. Límite: el siete por ciento del capítulo dos, gastos corrientes en bienes y servicios."
+    },
+    {
+     "p": "B",
+     "t": "Siete por ciento del capítulo de personal."
+    },
+    {
+     "p": "A",
+     "t": "No, del capítulo dos. Bienes corrientes y servicios. Ha salido tres veces."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los pagos a justificar?"
+    },
+    {
+     "p": "A",
+     "t": "Son excepcionales. Cuando no se pueden aportar los justificantes en el momento de reconocer la obligación, en emergencias o en pagos en el extranjero. Hay que rendir cuenta en tres meses, o seis si es en el extranjero."
+    },
+    {
+     "p": "B",
+     "t": "¿Cómo termina el año?"
+    },
+    {
+     "p": "A",
+     "t": "Con la liquidación, el 31 de diciembre. Muestra el estado de ejecución, los derechos pendientes de cobro y las obligaciones pendientes de pago, y el resultado presupuestario. Y el resultado del año, sumado a los de años anteriores, da el remanente de tesorería."
+    },
+    {
+     "p": "B",
+     "t": "El remanente es lo que sirve para incorporar créditos."
+    },
+    {
+     "p": "A",
+     "t": "Exacto, si es positivo. Ahora, el control. La Intervención General fiscaliza antes de que se dicten los actos. Si no está de acuerdo, formula un reparo. Y si se omite la fiscalización obligatoria, no se puede reconocer la obligación ni pagar hasta subsanarlo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y qué pasa si la Intervención pone un reparo y el gestor no está de acuerdo?"
+    },
+    {
+     "p": "A",
+     "t": "Se resuelve la discrepancia. Si el reparo lo puso una Intervención Delegada, decide la Intervención General. Si lo puso o lo confirmó la Intervención General, decide la Junta. El procedimiento es contradictorio."
+    },
+    {
+     "p": "B",
+     "t": "¿Y los contratos menores pasan por fiscalización previa?"
+    },
+    {
+     "p": "A",
+     "t": "No. Están exentos, igual que las subvenciones nominativas y los gastos de emergencia."
+    },
+    {
+     "p": "B",
+     "t": "Bien, sigamos."
+    },
+    {
+     "p": "A",
+     "t": "Antes, una cosa de contabilidad."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la contabilidad?"
+    },
+    {
+     "p": "A",
+     "t": "Hay dos miradas. La presupuestaria cuenta cuánto se ha ejecutado del presupuesto: autorizaciones, compromisos, obligaciones y pagos. La financiera mira el patrimonio: qué se tiene y qué se debe. Comprar las sillas aumenta el activo, mobiliario, y crea una deuda con el proveedor."
+    },
+    {
+     "p": "B",
+     "t": "Eso es la partida doble."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. Debe mobiliario, haber proveedores. Y se registra cuando se recibe el bien, por el principio de devengo, no cuando se paga."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién aprueba el Plan General de Contabilidad Pública?"
+    },
+    {
+     "p": "A",
+     "t": "Lo propone la Intervención General y lo aprueba el Consejero de Hacienda. La Cuenta General la forma la Intervención antes del 31 de octubre del año siguiente, y la aprueban las Cortes. Y la Intervención publica cada mes en la web un resumen de la ejecución."
+    },
+    {
+     "p": "B",
+     "t": "¿Y a favor de quién se expiden las órdenes de pago?"
+    },
+    {
+     "p": "A",
+     "t": "Del acreedor que figure en la propuesta. Pero se pueden expedir a favor de una habilitación o caja pagadora en cuatro casos: las retribuciones del personal, la reposición de la caja fija, los pagos a justificar y cuando lo autorice el centro directivo de pagos."
+    },
+    {
+     "p": "B",
+     "t": "Por eso la nómina llega a través de la habilitación."
+    },
+    {
+     "p": "A",
+     "t": "Exacto. Y los principios de la gestión. Eficaz es la que alcanza los objetivos. Económica, la que usa los recursos con el mínimo coste. Eficiente, la que emplea la cantidad óptima de recursos para conseguirlos."
+    },
+    {
+     "p": "B",
+     "t": "Eficiente es gastar poco."
+    },
+    {
+     "p": "A",
+     "t": "No, eso es económica. Eficiente es la mejor relación entre lo que pones y lo que logras: la cantidad óptima. Pregunta de Sacyl Auxiliar 2022."
+    },
+    {
+     "p": "B",
+     "t": "Las tres ideas."
+    },
+    {
+     "p": "A",
+     "t": "Primera: seis fases del gasto, autorización, compromiso, obligación, propuesta, ordenación y pago; no existe la autorización del pago. Segunda: caja fija, siete por ciento del capítulo dos; pagos a justificar, tres meses. Tercera: la liquidación es el 31 de diciembre y el resultado acumulado da el remanente de tesorería; el Plan de Contabilidad lo propone la Intervención y lo aprueba el Consejero de Hacienda."
+    },
+    {
+     "p": "B",
+     "t": "Gracias, Lucía. Ya no me da tanto miedo Hacienda."
+    }
+   ]
+  }
+ ]
+}

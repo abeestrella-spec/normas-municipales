@@ -1,0 +1,876 @@
+[
+ {
+  "id": "RBQ1-F001",
+  "enunciado": "El estado de la materia con volumen fijo y forma variable es:",
+  "opciones": {
+   "a": "Plasma.",
+   "b": "Sólido.",
+   "c": "Líquido.",
+   "d": "Gas."
+  },
+  "correcta": "c",
+  "cita": "Riesgo químico, ap. 1",
+  "explicacion": "Toma la forma del recipiente.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F002",
+  "enunciado": "Un gas se caracteriza por:",
+  "opciones": {
+   "a": "No poder comprimirse.",
+   "b": "Ocupar todo el espacio disponible.",
+   "c": "Tener forma fija.",
+   "d": "Tener volumen fijo."
+  },
+  "correcta": "b",
+  "cita": "Riesgo químico, ap. 1",
+  "explicacion": "Ni forma ni volumen propios.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F003",
+  "enunciado": "La ley de Boyle relaciona a temperatura constante:",
+  "opciones": {
+   "a": "Moles y volumen.",
+   "b": "Presión y volumen.",
+   "c": "Presión y temperatura.",
+   "d": "Volumen y temperatura."
+  },
+  "correcta": "b",
+  "cita": "Riesgo químico, leyes de los gases",
+  "explicacion": "Son inversamente proporcionales.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F004",
+  "enunciado": "La ley de Gay-Lussac se aplica cuando permanece constante:",
+  "opciones": {
+   "a": "La densidad.",
+   "b": "El volumen.",
+   "c": "La temperatura.",
+   "d": "La presión."
+  },
+  "correcta": "b",
+  "cita": "Riesgo químico, leyes de los gases",
+  "explicacion": "Una botella cerrada al sol.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F005",
+  "enunciado": "Una botella de gas cerrada se calienta. Según Gay-Lussac:",
+  "opciones": {
+   "a": "Disminuye su presión.",
+   "b": "Aumenta su volumen.",
+   "c": "No cambia nada.",
+   "d": "Aumenta su presión."
+  },
+  "correcta": "d",
+  "cita": "Riesgo químico, leyes de los gases",
+  "explicacion": "El volumen lo fija el recipiente.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F006",
+  "enunciado": "Un mol de cualquier gas en condiciones normales ocupa:",
+  "opciones": {
+   "a": "1 litro.",
+   "b": "10 litros.",
+   "c": "22,4 litros.",
+   "d": "44,8 litros."
+  },
+  "correcta": "c",
+  "cita": "Riesgo químico, leyes de los gases",
+  "explicacion": "Es el volumen molar de Avogadro.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F007",
+  "enunciado": "Si se duplica la presión de un gas a temperatura constante, su volumen:",
+  "opciones": {
+   "a": "Se reduce a la mitad.",
+   "b": "No cambia.",
+   "c": "Se duplica.",
+   "d": "Se cuadruplica."
+  },
+  "correcta": "a",
+  "cita": "Riesgo químico, leyes de los gases",
+  "explicacion": "Ley de Boyle.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F008",
+  "enunciado": "La ecuación de los gases ideales es:",
+  "opciones": {
+   "a": "P = V·T.",
+   "b": "P·V = n·R·T.",
+   "c": "P·T = n·R·V.",
+   "d": "V·T = n·R·P."
+  },
+  "correcta": "b",
+  "cita": "Riesgo químico, leyes de los gases",
+  "explicacion": "Reúne las leyes anteriores.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F009",
+  "enunciado": "Al aumentar la temperatura, la presión de vapor de un líquido:",
+  "opciones": {
+   "a": "Se anula.",
+   "b": "Disminuye.",
+   "c": "Aumenta.",
+   "d": "No varía."
+  },
+  "correcta": "c",
+  "cita": "Riesgo químico, propiedades",
+  "explicacion": "Se evapora con más facilidad.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F010",
+  "enunciado": "La densidad relativa de un gas se compara con la del:",
+  "opciones": {
+   "a": "Hidrógeno.",
+   "b": "Agua.",
+   "c": "Oxígeno.",
+   "d": "Aire."
+  },
+  "correcta": "d",
+  "cita": "Riesgo químico, propiedades",
+  "explicacion": "La de los líquidos, con el agua.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F011",
+  "enunciado": "Un líquido insoluble con densidad relativa de 0,8:",
+  "opciones": {
+   "a": "Flota sobre el agua.",
+   "b": "Se evapora al instante.",
+   "c": "Se hunde en el agua.",
+   "d": "Se mezcla con el agua."
+  },
+  "correcta": "a",
+  "cita": "Riesgo químico, propiedades",
+  "explicacion": "Es menos denso que el agua.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F012",
+  "enunciado": "Un gas con densidad relativa de 2,5 tiende a acumularse en:",
+  "opciones": {
+   "a": "Las capas altas.",
+   "b": "Las zonas bajas.",
+   "c": "El techo.",
+   "d": "El exterior."
+  },
+  "correcta": "b",
+  "cita": "Riesgo químico, propiedades",
+  "explicacion": "Pesa más que el aire.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F013",
+  "enunciado": "Una nube de un gas muy soluble en agua se controla mediante:",
+  "opciones": {
+   "a": "Taponamiento.",
+   "b": "Dispersión con ventilador.",
+   "c": "Combustión controlada.",
+   "d": "Abatimiento con agua."
+  },
+  "correcta": "d",
+  "cita": "Riesgo químico, propiedades",
+  "explicacion": "La insoluble se dispersa.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F014",
+  "enunciado": "El amoniaco, por su solubilidad en agua, es:",
+  "opciones": {
+   "a": "Parcialmente soluble.",
+   "b": "Poco soluble.",
+   "c": "Insoluble.",
+   "d": "Muy soluble."
+  },
+  "correcta": "d",
+  "cita": "Riesgo químico, propiedades",
+  "explicacion": "El cloro es poco soluble.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F015",
+  "enunciado": "La solubilidad de un gas en un líquido aumenta si:",
+  "opciones": {
+   "a": "Disminuye la presión.",
+   "b": "Aumenta la temperatura.",
+   "c": "Aumenta la presión.",
+   "d": "Se agita al aire."
+  },
+  "correcta": "c",
+  "cita": "Riesgo químico, propiedades",
+  "explicacion": "Con el calor disminuye.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F016",
+  "enunciado": "Un ácido se define como la sustancia que:",
+  "opciones": {
+   "a": "Cede un protón.",
+   "b": "Toma un protón.",
+   "c": "Cede oxígeno.",
+   "d": "Tiene pH mayor de 7."
+  },
+  "correcta": "a",
+  "cita": "Riesgo químico, ácidos y bases",
+  "explicacion": "La base lo toma.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F017",
+  "enunciado": "Un pH de 7 corresponde a una sustancia:",
+  "opciones": {
+   "a": "Básica.",
+   "b": "Ácida.",
+   "c": "Neutra.",
+   "d": "Corrosiva."
+  },
+  "correcta": "c",
+  "cita": "Riesgo químico, ácidos y bases",
+  "explicacion": "Como el agua pura.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F018",
+  "enunciado": "Un residuo se considera corrosivo si su pH es:",
+  "opciones": {
+   "a": "De 4 a 10.",
+   "b": "5 o menos, o 9 o más.",
+   "c": "Exactamente 7.",
+   "d": "2 o menos, o 12,5 o más."
+  },
+  "correcta": "d",
+  "cita": "Riesgo químico, ácidos y bases",
+  "explicacion": "O corroe el acero más de 6,35 mm al año.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F019",
+  "enunciado": "¿Cuál de estas sustancias tiene el pH más alto?",
+  "opciones": {
+   "a": "La lejía.",
+   "b": "El bicarbonato.",
+   "c": "El limón.",
+   "d": "El café."
+  },
+  "correcta": "a",
+  "cita": "Riesgo químico, ácidos y bases",
+  "explicacion": "Alrededor de 13.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F020",
+  "enunciado": "Muchas bases fuertes, en contacto con el agua:",
+  "opciones": {
+   "a": "Desprenden calor.",
+   "b": "No reaccionan.",
+   "c": "Se vuelven ácidas.",
+   "d": "Se congelan."
+  },
+  "correcta": "a",
+  "cita": "Riesgo químico, ácidos y bases",
+  "explicacion": "La reacción es exotérmica.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F021",
+  "enunciado": "La dosis letal media se representa con las siglas:",
+  "opciones": {
+   "a": "TLV.",
+   "b": "CL50.",
+   "c": "DL50.",
+   "d": "IPVS."
+  },
+  "correcta": "c",
+  "cita": "Riesgo químico, toxicología",
+  "explicacion": "Para piel e ingestión.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F022",
+  "enunciado": "El valor TLV-TWA es la concentración media para una jornada de:",
+  "opciones": {
+   "a": "4 horas.",
+   "b": "8 horas.",
+   "c": "12 horas.",
+   "d": "24 horas."
+  },
+  "correcta": "b",
+  "cita": "Riesgo químico, toxicología",
+  "explicacion": "O 40 horas a la semana.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F023",
+  "enunciado": "La concentración que no debe superarse en ningún momento es el:",
+  "opciones": {
+   "a": "TLV-C.",
+   "b": "TLV-STEL.",
+   "c": "TLV-TWA.",
+   "d": "DL50."
+  },
+  "correcta": "a",
+  "cita": "Riesgo químico, toxicología",
+  "explicacion": "C de «ceiling», techo.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F024",
+  "enunciado": "El valor IPVS permite escapar sin daños graves en un plazo de:",
+  "opciones": {
+   "a": "8 horas.",
+   "b": "15 minutos.",
+   "c": "30 minutos.",
+   "d": "60 minutos."
+  },
+  "correcta": "c",
+  "cita": "Riesgo químico, toxicología",
+  "explicacion": "15 minutos es el STEL.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F025",
+  "enunciado": "El umbral olfativo es la concentración que perciben por el olfato:",
+  "opciones": {
+   "a": "El 50 % de las personas.",
+   "b": "Todas las personas.",
+   "c": "El 10 % de las personas.",
+   "d": "El 90 % de las personas."
+  },
+  "correcta": "a",
+  "cita": "Riesgo químico, toxicología",
+  "explicacion": "Varía mucho entre sustancias.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F026",
+  "enunciado": "La exposición a un valor TLV-STEL puede repetirse al día un máximo de:",
+  "opciones": {
+   "a": "1 vez.",
+   "b": "2 veces.",
+   "c": "4 veces.",
+   "d": "8 veces."
+  },
+  "correcta": "c",
+  "cita": "Riesgo químico, toxicología",
+  "explicacion": "De 15 minutos cada una.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F027",
+  "enunciado": "El IPVS del amoniaco, según la tabla del temario, es de:",
+  "opciones": {
+   "a": "30 ppm.",
+   "b": "50 ppm.",
+   "c": "500 ppm.",
+   "d": "5.000 ppm."
+  },
+  "correcta": "c",
+  "cita": "Riesgo químico, toxicología",
+  "explicacion": "Se huele a 5,2 ppm.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F028",
+  "enunciado": "Los antibióticos son eficaces contra:",
+  "opciones": {
+   "a": "Los virus.",
+   "b": "Las bacterias.",
+   "c": "Los priones.",
+   "d": "Las toxinas químicas."
+  },
+  "correcta": "b",
+  "cita": "Riesgo biológico, ap. 6",
+  "explicacion": "Frente a los virus se usan antivirales.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F029",
+  "enunciado": "Los virus se diferencian de las bacterias en que:",
+  "opciones": {
+   "a": "Se tratan con antibióticos.",
+   "b": "Necesitan una célula para vivir.",
+   "c": "Son más grandes.",
+   "d": "Viven solos."
+  },
+  "correcta": "b",
+  "cita": "Riesgo biológico, ap. 6",
+  "explicacion": "Y son mucho más pequeños.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F030",
+  "enunciado": "Un objeto contaminado capaz de transmitir una infección es un:",
+  "opciones": {
+   "a": "Antígeno.",
+   "b": "Reservorio.",
+   "c": "Vector vivo.",
+   "d": "Fómite."
+  },
+  "correcta": "d",
+  "cita": "Riesgo biológico, ap. 6",
+  "explicacion": "El reservorio aloja el microbio.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F031",
+  "enunciado": "Una enfermedad que se extiende por muchos países es una:",
+  "opciones": {
+   "a": "Endemia local.",
+   "b": "Epidemia.",
+   "c": "Zoonosis.",
+   "d": "Pandemia."
+  },
+  "correcta": "d",
+  "cita": "Riesgo biológico, ap. 6",
+  "explicacion": "La epidemia afecta a una región.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F032",
+  "enunciado": "El virus del Ébola se clasifica en el grupo:",
+  "opciones": {
+   "a": "1.",
+   "b": "2.",
+   "c": "3.",
+   "d": "4."
+  },
+  "correcta": "d",
+  "cita": "RD 664/1997, agentes biológicos",
+  "explicacion": "Sin tratamiento eficaz conocido.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F033",
+  "enunciado": "Los virus de la hepatitis B y C pertenecen al grupo:",
+  "opciones": {
+   "a": "1.",
+   "b": "2.",
+   "c": "3.",
+   "d": "4."
+  },
+  "correcta": "c",
+  "cita": "RD 664/1997, agentes biológicos",
+  "explicacion": "La A es del grupo 2.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F034",
+  "enunciado": "El agente que difícilmente causa enfermedad es del grupo:",
+  "opciones": {
+   "a": "1.",
+   "b": "2.",
+   "c": "3.",
+   "d": "4."
+  },
+  "correcta": "a",
+  "cita": "RD 664/1997, agentes biológicos",
+  "explicacion": "No necesita tratamiento.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F035",
+  "enunciado": "La vía de entrada más peligrosa de un agente biológico es la:",
+  "opciones": {
+   "a": "Directa por piel sana.",
+   "b": "Indirecta por objetos.",
+   "c": "Aérea.",
+   "d": "Digestiva."
+  },
+  "correcta": "c",
+  "cita": "Riesgo biológico, ap. 7",
+  "explicacion": "Es la más difícil de controlar.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F036",
+  "enunciado": "La tuberculosis se clasifica en el grupo:",
+  "opciones": {
+   "a": "1.",
+   "b": "2.",
+   "c": "3.",
+   "d": "4."
+  },
+  "correcta": "c",
+  "cita": "RD 664/1997, agentes biológicos",
+  "explicacion": "Grave y con riesgo de propagación, pero con tratamiento.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F037",
+  "enunciado": "La radiación más adecuada para detenerse con agua, parafina u hormigón es la de:",
+  "opciones": {
+   "a": "Partículas beta.",
+   "b": "Partículas alfa.",
+   "c": "Luz ultravioleta.",
+   "d": "Neutrones."
+  },
+  "correcta": "d",
+  "cita": "Riesgo radiológico, ap. 8",
+  "explicacion": "Son los más penetrantes.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F038",
+  "enunciado": "Para detener la radiación gamma se necesita:",
+  "opciones": {
+   "a": "Metacrilato fino.",
+   "b": "Una hoja de papel.",
+   "c": "Ropa de trabajo.",
+   "d": "Hormigón grueso o plomo."
+  },
+  "correcta": "d",
+  "cita": "Riesgo radiológico, ap. 8",
+  "explicacion": "La beta se detiene con metal o metacrilato.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F039",
+  "enunciado": "La dosis absorbida se mide en:",
+  "opciones": {
+   "a": "Becquerelio.",
+   "b": "Sievert.",
+   "c": "Gray.",
+   "d": "Culombio."
+  },
+  "correcta": "c",
+  "cita": "Riesgo radiológico, ap. 8",
+  "explicacion": "La equivalente y la efectiva, en sievert.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F040",
+  "enunciado": "Los efectos de la radiación que tienen umbral se llaman:",
+  "opciones": {
+   "a": "Estocásticos.",
+   "b": "Aleatorios.",
+   "c": "Deterministas.",
+   "d": "Genéticos."
+  },
+  "correcta": "c",
+  "cita": "Riesgo radiológico, ap. 8",
+  "explicacion": "El cáncer es un efecto estocástico.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F041",
+  "enunciado": "El tiempo en que una sustancia radiactiva se reduce a la mitad es la:",
+  "opciones": {
+   "a": "Actividad.",
+   "b": "Semivida.",
+   "c": "Vida media letal.",
+   "d": "Dosis efectiva."
+  },
+  "correcta": "b",
+  "cita": "Riesgo radiológico, ap. 8",
+  "explicacion": "Es propia de cada isótopo.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F042",
+  "enunciado": "El principio ALARA corresponde a la:",
+  "opciones": {
+   "a": "Compensación.",
+   "b": "Justificación.",
+   "c": "Optimización.",
+   "d": "Limitación."
+  },
+  "correcta": "c",
+  "cita": "Riesgo radiológico, ap. 8",
+  "explicacion": "Dosis tan baja como sea razonable.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F043",
+  "enunciado": "La partícula alfa es especialmente peligrosa cuando:",
+  "opciones": {
+   "a": "Entra en el organismo.",
+   "b": "Atraviesa un muro.",
+   "c": "Incide en la ropa.",
+   "d": "Está a varios metros."
+  },
+  "correcta": "a",
+  "cita": "Riesgo radiológico, ap. 8",
+  "explicacion": "Por fuera la detiene la piel.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F044",
+  "enunciado": "El límite de dosis efectiva anual para el público es de:",
+  "opciones": {
+   "a": "1 mSv.",
+   "b": "20 mSv.",
+   "c": "50 mSv.",
+   "d": "100 mSv."
+  },
+  "correcta": "a",
+  "cita": "Riesgo radiológico, límites de dosis",
+  "explicacion": "Igual en el temario y en el RD 1029/2022.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F045",
+  "enunciado": "Para salvar vidas en una emergencia radiológica se admiten hasta:",
+  "opciones": {
+   "a": "50 mSv.",
+   "b": "100 mSv.",
+   "c": "500 mSv.",
+   "d": "5.000 mSv."
+  },
+  "correcta": "c",
+  "cita": "Riesgo radiológico, límites de dosis",
+  "explicacion": "En el resto de casos, por debajo de 100.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ1-F046",
+  "enunciado": "Según el RD 1029/2022, la dosis efectiva anual de un trabajador expuesto se limita a:",
+  "opciones": {
+   "a": "1 mSv.",
+   "b": "20 mSv.",
+   "c": "50 mSv.",
+   "d": "100 mSv."
+  },
+  "correcta": "b",
+  "cita": "RD 1029/2022",
+  "explicacion": "La tabla del temario recoge el dato antiguo de 50.",
+  "temas": {
+   "cam-bombero": 21,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "id": "VOCAB-001",
+  "pregunta": "¿Qué es la UNE-EN ISO 13943?",
+  "respuesta": "El vocabulario de seguridad contra incendios",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "1. Qué norma es",
+  "nivel": "basico"
+ },
+ {
+  "id": "VOCAB-002",
+  "pregunta": "¿Qué es la combustión?",
+  "respuesta": "Reacción exotérmica de una sustancia con un agente oxidante (cayó en 2023)",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "2. Arder y combustión",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VOCAB-003",
+  "pregunta": "¿Qué quiere decir exotérmica?",
+  "respuesta": "Que suelta calor",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "2. Arder y combustión",
+  "nivel": "basico"
+ },
+ {
+  "id": "VOCAB-004",
+  "pregunta": "¿Qué es la combustión completa?",
+  "respuesta": "La que oxida totalmente todos los productos",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "2. Arder y combustión",
+  "nivel": "clave"
+ },
+ {
+  "id": "VOCAB-005",
+  "pregunta": "¿Qué es la pirólisis?",
+  "respuesta": "Descomposición del material por el calor",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "2. Arder y combustión",
+  "nivel": "clave"
+ },
+ {
+  "id": "VOCAB-006",
+  "pregunta": "¿Qué es la autoignición?",
+  "respuesta": "La que empieza por calor, sin llama que la encienda",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "3. Cómo empieza",
+  "nivel": "clave"
+ },
+ {
+  "id": "VOCAB-007",
+  "pregunta": "¿Qué es un material piróforo?",
+  "respuesta": "El que se inflama solo al contacto con el aire (cayó en 2025)",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "3. Cómo empieza",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VOCAB-008",
+  "pregunta": "¿Qué es el punto de inflamación?",
+  "respuesta": "Temperatura a la que los vapores se encienden un momento con una llama",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "3. Cómo empieza",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VOCAB-009",
+  "pregunta": "¿Qué es el punto de combustión?",
+  "respuesta": "Temperatura a la que se enciende y sigue ardiendo",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "3. Cómo empieza",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VOCAB-010",
+  "pregunta": "¿Qué dispara una contracorriente?",
+  "respuesta": "La entrada repentina de aire (cayó en 2025)",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "4. Cómo crece de golpe",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VOCAB-011",
+  "pregunta": "¿Cómo se llama en inglés la contracorriente?",
+  "respuesta": "Backdraft",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "4. Cómo crece de golpe",
+  "nivel": "basico"
+ },
+ {
+  "id": "VOCAB-012",
+  "pregunta": "¿Qué es el flashover?",
+  "respuesta": "Todas las superficies combustibles del recinto arden casi a la vez",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "4. Cómo crece de golpe",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VOCAB-013",
+  "pregunta": "¿Qué es la combustión latente?",
+  "respuesta": "La que arde despacio, sin llama ni luz visible",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "5. Con llama y sin llama",
+  "nivel": "clave"
+ },
+ {
+  "id": "VOCAB-014",
+  "pregunta": "¿Qué es la incandescencia?",
+  "respuesta": "Brillar sin llama",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "5. Con llama y sin llama",
+  "nivel": "basico"
+ },
+ {
+  "id": "VOCAB-015",
+  "pregunta": "¿Qué es la carga de fuego?",
+  "respuesta": "Calor que daría la combustión completa de todo lo que hay en un volumen (cayó en 2025)",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "6. Cuánto calor",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VOCAB-016",
+  "pregunta": "¿Qué es la densidad de carga de fuego?",
+  "respuesta": "La carga de fuego por metro cuadrado",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "6. Cuánto calor",
+  "nivel": "clave"
+ },
+ {
+  "id": "VOCAB-017",
+  "pregunta": "¿Qué es el poder calorífico?",
+  "respuesta": "El calor que da cada kilo al arder",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "6. Cuánto calor",
+  "nivel": "clave"
+ },
+ {
+  "id": "VOCAB-018",
+  "pregunta": "¿Qué es la carga de fuego crítica?",
+  "respuesta": "La que hace fallar la estructura o las barreras",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "6. Cuánto calor",
+  "nivel": "clave"
+ },
+ {
+  "id": "VOCAB-019",
+  "pregunta": "¿Qué es la demanda estequiométrica de oxígeno?",
+  "respuesta": "El oxígeno necesario para la combustión completa (cayó en 2025)",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "7. El oxígeno",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VOCAB-020",
+  "pregunta": "¿Qué es el efluente del fuego?",
+  "respuesta": "Todos los gases, partículas y aerosoles que salen",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "8. Humo y restos",
+  "nivel": "clave"
+ },
+ {
+  "id": "VOCAB-021",
+  "pregunta": "¿Qué es el humo?",
+  "respuesta": "La parte visible del efluente",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "8. Humo y restos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VOCAB-022",
+  "pregunta": "¿Qué es la ceniza?",
+  "respuesta": "El resto mineral de una combustión completa",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "8. Humo y restos",
+  "nivel": "clave"
+ },
+ {
+  "id": "VOCAB-023",
+  "pregunta": "¿Qué es el residuo carbonoso?",
+  "respuesta": "Resto de la pirólisis o de la combustión incompleta",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "8. Humo y restos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VOCAB-024",
+  "pregunta": "¿Qué es el efecto chimenea?",
+  "respuesta": "Los gases calientes suben por un hueco vertical",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "8. Humo y restos",
+  "nivel": "basico"
+ },
+ {
+  "id": "VOCAB-025",
+  "pregunta": "¿Cuál es más rápida, la deflagración o la detonación?",
+  "respuesta": "La detonación, que supera la velocidad del sonido",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "9. Explosiones",
+  "nivel": "trampa"
+ },
+ {
+  "id": "VOCAB-026",
+  "pregunta": "¿Qué significa la R de REI?",
+  "respuesta": "Capacidad portante",
+  "cita": "Clasificación europea",
+  "seccion": "10. Resistir y evacuar",
+  "nivel": "basico"
+ },
+ {
+  "id": "VOCAB-027",
+  "pregunta": "¿Qué significa la E de REI?",
+  "respuesta": "Integridad",
+  "cita": "Clasificación europea",
+  "seccion": "10. Resistir y evacuar",
+  "nivel": "clave"
+ },
+ {
+  "id": "VOCAB-028",
+  "pregunta": "¿Qué significa la I de REI?",
+  "respuesta": "Aislamiento térmico",
+  "cita": "Clasificación europea",
+  "seccion": "10. Resistir y evacuar",
+  "nivel": "clave"
+ },
+ {
+  "id": "VOCAB-029",
+  "pregunta": "¿Qué es el ASET?",
+  "respuesta": "El tiempo disponible para escapar",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "10. Resistir y evacuar",
+  "nivel": "clave"
+ },
+ {
+  "id": "VOCAB-030",
+  "pregunta": "¿Qué debe ser mayor, el tiempo disponible o el necesario?",
+  "respuesta": "El disponible",
+  "cita": "UNE-EN ISO 13943",
+  "seccion": "10. Resistir y evacuar",
+  "nivel": "clave"
+ }
+]

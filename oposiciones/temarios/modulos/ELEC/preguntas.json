@@ -1,0 +1,242 @@
+[
+ {
+  "id": "ELEC-N001",
+  "oficial": false,
+  "enunciado": "Si aumenta la resistencia de un conductor y la tensión no cambia, la intensidad:",
+  "opciones": {
+   "a": "Aumenta.",
+   "b": "Disminuye.",
+   "c": "No varía.",
+   "d": "Se duplica siempre."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 28, ap. 2.4",
+  "explicacion": "Son inversamente proporcionales.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ELEC-N002",
+  "oficial": false,
+  "enunciado": "En un circuito en paralelo, si se suprime uno de los elementos:",
+  "opciones": {
+   "a": "Se corta todo el circuito.",
+   "b": "La tensión se reparte.",
+   "c": "Salta siempre el diferencial.",
+   "d": "El circuito no se corta."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 28, ap. 3.2",
+  "explicacion": "Cada elemento tiene su propio camino.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ELEC-N003",
+  "oficial": false,
+  "enunciado": "Las líneas de transporte de primera categoría trabajan en tensiones comprendidas entre:",
+  "opciones": {
+   "a": "132 y 400 kV.",
+   "b": "45 y 66 kV.",
+   "c": "10 y 30 kV.",
+   "d": "10 y 20 kV."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.4",
+  "explicacion": "45 y 66 son de segunda; 10 a 30, de tercera.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ELEC-N004",
+  "oficial": false,
+  "enunciado": "El neutro de la red eléctrica se origina en:",
+  "opciones": {
+   "a": "La central generadora.",
+   "b": "La subestación transformadora.",
+   "c": "El centro de transformación.",
+   "d": "La caja general de protección."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.5",
+  "explicacion": "Antes de ese punto solo hay tres fases.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ELEC-N005",
+  "oficial": false,
+  "enunciado": "Si un centro de transformación tiene alimentación mallada, el corte de una de sus líneas:",
+  "opciones": {
+   "a": "Deja sin tensión el centro.",
+   "b": "Hace saltar el SF₆.",
+   "c": "Deja sin neutro la red.",
+   "d": "No garantiza el corte total."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.5",
+  "explicacion": "Puede recibir corriente por otra línea.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ELEC-N006",
+  "oficial": false,
+  "enunciado": "El manómetro de una celda encapsulada en SF₆ marca fuera de la zona verde. En ese caso:",
+  "opciones": {
+   "a": "No se realizará ningún corte.",
+   "b": "Se cortará con pértiga.",
+   "c": "Se maniobrará primero la celda de línea.",
+   "d": "Se vaciará el gas antes de cortar."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.5.1",
+  "explicacion": "Sin gas suficiente no se absorbe el arco.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ELEC-N007",
+  "oficial": false,
+  "enunciado": "En una línea aérea aislada en haz trenzado, el conductor que soporta en gran medida el peso es:",
+  "opciones": {
+   "a": "La fase R.",
+   "b": "La toma de tierra.",
+   "c": "El neutro.",
+   "d": "El conductor de menor grosor."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 28, ap. 6.1",
+  "explicacion": "Si se secciona, el tendido puede caer.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ELEC-N008",
+  "oficial": false,
+  "enunciado": "La caja general de protección está integrada por:",
+  "opciones": {
+   "a": "Cuatro fusibles, uno por conductor.",
+   "b": "Tres fusibles y un neutro sin fusible.",
+   "c": "Un diferencial y tres automáticos.",
+   "d": "Un interruptor general y un contador."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 28, ap. 6.3",
+  "explicacion": "El neutro nunca lleva fusible.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ELEC-N009",
+  "oficial": false,
+  "enunciado": "El elemento que protege la instalación de una vivienda frente a la caída de un rayo es el:",
+  "opciones": {
+   "a": "PIA.",
+   "b": "DPS.",
+   "c": "ICP.",
+   "d": "IDF."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 28, ap. 7.5",
+  "explicacion": "DPS: protección contra sobretensiones.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ELEC-N010",
+  "oficial": false,
+  "enunciado": "El circuito de la placa de cocina y el horno se protege con un PIA de:",
+  "opciones": {
+   "a": "25 A.",
+   "b": "10 A.",
+   "c": "16 A.",
+   "d": "20 A."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 28, ap. 7.5",
+  "explicacion": "20 es para lavadora y lavavajillas.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ELEC-N011",
+  "oficial": false,
+  "enunciado": "¿Cuál de los siguientes NO puede compartir el cuarto de contadores?",
+  "opciones": {
+   "a": "El embarrado.",
+   "b": "El interruptor de corte en carga.",
+   "c": "La caldera.",
+   "d": "Los fusibles de protección."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 28, ap. 7.3",
+  "explicacion": "Ni gas, ni agua, ni calderas.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": true
+ },
+ {
+  "id": "ELEC-N012",
+  "oficial": false,
+  "enunciado": "En un transformador aéreo con interruptor y seccionador, la maniobra correcta de corte es:",
+  "opciones": {
+   "a": "Seccionador y después interruptor.",
+   "b": "Los dos a la vez, con pértiga.",
+   "c": "Solo el seccionador, en carga.",
+   "d": "Interruptor y después seccionador."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.6",
+  "explicacion": "El seccionador no se abre en carga.",
+  "temas": {
+   "cam-bombero": 28,
+   "ayto-salamanca-bombero": 31,
+   "asturias-bombero": 27
+  },
+  "probable": true
+ }
+]

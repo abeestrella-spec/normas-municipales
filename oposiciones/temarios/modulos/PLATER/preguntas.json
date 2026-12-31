@@ -1,0 +1,218 @@
+[
+ {
+  "id": "PLATER-N001",
+  "oficial": false,
+  "enunciado": "Según el PLATERCAM, el Director de Operaciones es:",
+  "opciones": {
+   "a": "El Consejero competente en protección civil",
+   "b": "El Jefe de Guardia del SUMMA 112",
+   "c": "El Jefe del Cuerpo de Bomberos de la Comunidad",
+   "d": "El mando de mayor graduación de la Policía Local"
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, tema 6, ap. 4.2.3",
+  "explicacion": "O la persona en quien delegue.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": true
+ },
+ {
+  "id": "PLATER-N002",
+  "oficial": false,
+  "enunciado": "La zona donde se organiza la asistencia sanitaria de urgencia es la:",
+  "opciones": {
+   "a": "Zona de Socorro",
+   "b": "Zona de Intervención",
+   "c": "Zona Base, donde se concentran los medios de apoyo",
+   "d": "Zona de Alerta"
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, tema 6, ap. 1.4",
+  "explicacion": "Está justo detrás de la de intervención.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": true
+ },
+ {
+  "id": "PLATER-N003",
+  "oficial": false,
+  "enunciado": "¿Quién designa en cada ocasión al Jefe del Puesto de Mando Avanzado?",
+  "opciones": {
+   "a": "El Comité Asesor",
+   "b": "El Director del Plan",
+   "c": "El Director de Operaciones, a propuesta de los grupos",
+   "d": "El Delegado del Gobierno"
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, tema 6, ap. 4.2.6",
+  "explicacion": "Depende de la naturaleza de la emergencia.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": true
+ },
+ {
+  "id": "PLATER-N004",
+  "oficial": false,
+  "enunciado": "Una emergencia con daños extensos en la que se prevén medios no asignados al PLATERCAM es de situación:",
+  "opciones": {
+   "a": "0",
+   "b": "1",
+   "c": "3",
+   "d": "2"
+  },
+  "correcta": "d",
+  "cita": "PLATERCAM, tema 6, ap. 5.1.2",
+  "explicacion": "En la 1 los daños son moderados y bastan los medios del plan.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": true
+ },
+ {
+  "id": "PLATER-N005",
+  "oficial": false,
+  "enunciado": "La función de coordinar la actuación de las aeronaves pilotadas por control remoto en el lugar corresponde al:",
+  "opciones": {
+   "a": "Director del Plan",
+   "b": "Grupo de Seguridad",
+   "c": "Jefe del PMA",
+   "d": "Gabinete de Información"
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, tema 6, ap. 4.2.6",
+  "explicacion": "El Director del Plan las autoriza u ordena.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": true
+ },
+ {
+  "id": "PLATER-N006",
+  "oficial": false,
+  "enunciado": "El mando del Grupo de Seguridad lo ejerce:",
+  "opciones": {
+   "a": "El responsable de Protección Civil del ayuntamiento afectado",
+   "b": "El responsable de mayor graduación de las Fuerzas y Cuerpos de Seguridad del Estado",
+   "c": "El Jefe de la Policía Local en todo caso",
+   "d": "El Jefe del PMA"
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, tema 6, ap. 4.2.7.2",
+  "explicacion": "La Policía Local lo asume si no hay Fuerzas del Estado.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": true
+ },
+ {
+  "id": "PLATER-N007",
+  "oficial": false,
+  "enunciado": "¿Qué Grupo de Acción gestiona los Centros de Albergue?",
+  "opciones": {
+   "a": "Apoyo Logístico",
+   "b": "Sanitario",
+   "c": "Seguridad",
+   "d": "Intervención"
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, tema 6, ap. 5.3.6",
+  "explicacion": "Seguridad orienta a los evacuados, pero no gestiona los centros.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": true
+ },
+ {
+  "id": "PLATER-N008",
+  "oficial": false,
+  "enunciado": "En una emergencia de interés nacional, el Comité de Dirección lo forman:",
+  "opciones": {
+   "a": "El Ministro del Interior y el Consejero",
+   "b": "El Alcalde y el Delegado del Gobierno en Madrid",
+   "c": "El Director de Operaciones y el Jefe del PMA",
+   "d": "El Consejero y el Delegado del Gobierno"
+  },
+  "correcta": "d",
+  "cita": "PLATERCAM, tema 6, ap. 4.2.2",
+  "explicacion": "El Ministro declara el interés nacional, pero no está en el Comité.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": true
+ },
+ {
+  "id": "PLATER-N009",
+  "oficial": false,
+  "enunciado": "Las Fuerzas Armadas que intervengan en una emergencia estarán dirigidas por:",
+  "opciones": {
+   "a": "Sus mandos naturales",
+   "b": "El Director de Operaciones",
+   "c": "El mando del Grupo de Intervención en que se integren",
+   "d": "El Jefe del PMA"
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, tema 6, ap. 4.3",
+  "explicacion": "Se integran en los grupos, pero conservan su mando.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": true
+ },
+ {
+  "id": "PLATER-N010",
+  "oficial": false,
+  "enunciado": "La medida por la que la población se traslada con sus propios medios a un lugar seguro es:",
+  "opciones": {
+   "a": "La evacuación",
+   "b": "El confinamiento",
+   "c": "El albergue",
+   "d": "El alejamiento"
+  },
+  "correcta": "d",
+  "cita": "PLATERCAM, tema 6, ap. 5.3.4",
+  "explicacion": "La evacuación es planificada y requiere alojamiento.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": true
+ },
+ {
+  "id": "PLATER-N011",
+  "oficial": false,
+  "enunciado": "¿Quién decide la evacuación de la población?",
+  "opciones": {
+   "a": "El Jefe del PMA",
+   "b": "El Alcalde del municipio, siempre",
+   "c": "El Director del Plan",
+   "d": "El Grupo de Seguridad"
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, tema 6, ap. 5.3.5",
+  "explicacion": "Antes consulta con los grupos y con las autoridades locales.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": true
+ },
+ {
+  "id": "PLATER-N012",
+  "oficial": false,
+  "enunciado": "El órgano de trabajo del Director del Plan situado en el lugar de la emergencia es el:",
+  "opciones": {
+   "a": "CECOP",
+   "b": "PMA",
+   "c": "CECOPI",
+   "d": "Comité Asesor"
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, tema 6, ap. 4.2.6",
+  "explicacion": "Está en el lugar, pero fuera de los efectos de la emergencia.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": true
+ }
+]

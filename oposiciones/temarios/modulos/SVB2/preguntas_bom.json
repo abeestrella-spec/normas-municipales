@@ -1,0 +1,862 @@
+[
+ {
+  "id": "SVB2-F001",
+  "enunciado": "La parada cardiorrespiratoria se define como un cese de la respiración y la circulación:",
+  "opciones": {
+   "a": "De más de 10 minutos.",
+   "b": "Voluntario.",
+   "c": "Siempre irreversible.",
+   "d": "Potencialmente reversible."
+  },
+  "correcta": "d",
+  "cita": "SVB, parada",
+  "explicacion": "Es una patología tiempo dependiente.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F002",
+  "enunciado": "El primer eslabón de la cadena de supervivencia es:",
+  "opciones": {
+   "a": "La desfibrilación precoz.",
+   "b": "Los cuidados posresucitación.",
+   "c": "El reconocimiento precoz y pedir ayuda.",
+   "d": "La RCP precoz."
+  },
+  "correcta": "c",
+  "cita": "SVB, cadena de supervivencia",
+  "explicacion": "Le siguen RCP, desfibrilación y cuidados.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F003",
+  "enunciado": "El último eslabón de la cadena de supervivencia es:",
+  "opciones": {
+   "a": "La desfibrilación precoz.",
+   "b": "El traslado al hospital.",
+   "c": "La RCP precoz.",
+   "d": "Los cuidados posresucitación."
+  },
+  "correcta": "d",
+  "cita": "SVB, cadena de supervivencia",
+  "explicacion": "Buscan restaurar la calidad de vida.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F004",
+  "enunciado": "Cada minuto sin RCP efectiva, la supervivencia se reduce en un:",
+  "opciones": {
+   "a": "3 a 5 %.",
+   "b": "10 a 12 %.",
+   "c": "1 a 2 %.",
+   "d": "25 a 30 %."
+  },
+  "correcta": "b",
+  "cita": "SVB, datos de supervivencia",
+  "explicacion": "De ahí la importancia de empezar pronto.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F005",
+  "enunciado": "La desfibrilación entre los 3 y los 5 minutos puede lograr una supervivencia de hasta el:",
+  "opciones": {
+   "a": "5 a 10 %.",
+   "b": "90 a 95 %.",
+   "c": "20 a 25 %.",
+   "d": "50 a 60 %."
+  },
+  "correcta": "d",
+  "cita": "SVB, datos de supervivencia",
+  "explicacion": "Según el dato del temario.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F006",
+  "enunciado": "La respiración agónica o gasping es:",
+  "opciones": {
+   "a": "Una tos eficaz.",
+   "b": "Un ronquido por sueño profundo.",
+   "c": "Una respiración eficaz lenta.",
+   "d": "Un signo de parada."
+  },
+  "correcta": "d",
+  "cita": "SVB, reconocimiento",
+  "explicacion": "No es respirar.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F007",
+  "enunciado": "Adulto que no responde y no respira con normalidad. Tras llamar al 112, lo primero es:",
+  "opciones": {
+   "a": "2 ventilaciones.",
+   "b": "Colocarlo de lado.",
+   "c": "5 ventilaciones.",
+   "d": "30 compresiones."
+  },
+  "correcta": "d",
+  "cita": "SVB, algoritmo",
+  "explicacion": "Las 5 ventilaciones iniciales son para niños.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F008",
+  "enunciado": "¿Cuándo se enciende el DEA?",
+  "opciones": {
+   "a": "En cuanto llega.",
+   "b": "Cuando llega el médico.",
+   "c": "A los 10 minutos.",
+   "d": "Tras cinco ciclos completos."
+  },
+  "correcta": "a",
+  "cita": "SVB, algoritmo",
+  "explicacion": "Y se siguen sus instrucciones.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F009",
+  "enunciado": "El ritmo de las compresiones torácicas en el adulto es de:",
+  "opciones": {
+   "a": "60 a 80 por minuto.",
+   "b": "120 a 140 por minuto.",
+   "c": "80 a 100 por minuto.",
+   "d": "100 a 120 por minuto."
+  },
+  "correcta": "d",
+  "cita": "SVB, compresiones",
+  "explicacion": "Vale también para niños.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F010",
+  "enunciado": "Las compresiones en el adulto se aplican en:",
+  "opciones": {
+   "a": "El centro del pecho, sobre el esternón.",
+   "b": "El costado izquierdo.",
+   "c": "El epigastrio.",
+   "d": "Debajo de la clavícula derecha."
+  },
+  "correcta": "a",
+  "cita": "SVB, compresiones",
+  "explicacion": "Bajo la clavícula derecha va un parche del DEA.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F011",
+  "enunciado": "Entre una compresión y la siguiente hay que:",
+  "opciones": {
+   "a": "Esperar dos segundos.",
+   "b": "Mantener la presión.",
+   "c": "Comprobar el pulso.",
+   "d": "Dejar que el pecho suba del todo."
+  },
+  "correcta": "d",
+  "cita": "SVB, compresiones",
+  "explicacion": "Permite que el corazón se llene.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F012",
+  "enunciado": "Según el temario oficial, la profundidad de las compresiones en el adulto es de:",
+  "opciones": {
+   "a": "2 a 3 cm.",
+   "b": "7 a 8 cm.",
+   "c": "4 a 5 cm.",
+   "d": "6 a 7 cm."
+  },
+  "correcta": "c",
+  "cita": "SVB, compresiones",
+  "explicacion": "Las guías de 2021 indican 5 a 6 cm: mira qué fuente cita la pregunta.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F013",
+  "enunciado": "La hipotermia, entre las causas reversibles de la parada, es una de las:",
+  "opciones": {
+   "a": "Fases del SVB.",
+   "b": "4H.",
+   "c": "4T.",
+   "d": "Causas irreversibles."
+  },
+  "correcta": "b",
+  "cita": "SVB, causas reversibles",
+  "explicacion": "Con hipoxia, hipovolemia e hipo o hiperpotasemia.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F014",
+  "enunciado": "El taponamiento cardiaco es una de las:",
+  "opciones": {
+   "a": "4T.",
+   "b": "Causas traumáticas irreversibles.",
+   "c": "Contraindicaciones de la RCP.",
+   "d": "4H."
+  },
+  "correcta": "a",
+  "cita": "SVB, causas reversibles",
+  "explicacion": "Con trombosis, tóxicos y neumotórax a tensión.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F015",
+  "enunciado": "¿Sobre cuál de estas causas reversibles puede actuar el CBCM?",
+  "opciones": {
+   "a": "La hiperpotasemia.",
+   "b": "Los tóxicos.",
+   "c": "El neumotórax a tensión.",
+   "d": "La trombosis."
+  },
+  "correcta": "c",
+  "cita": "SVB, causas reversibles",
+  "explicacion": "También hipoxia, hipovolemia e hipotermia.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F016",
+  "enunciado": "Los dos ritmos que se desfibrilan son:",
+  "opciones": {
+   "a": "La actividad eléctrica sin pulso y la asistolia.",
+   "b": "La fibrilación auricular y la bradicardia.",
+   "c": "La fibrilación ventricular y la taquicardia ventricular sin pulso.",
+   "d": "La asistolia y la bradicardia."
+  },
+  "correcta": "c",
+  "cita": "SVB, desfibrilación",
+  "explicacion": "En la actividad eléctrica sin pulso no hay contracción.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F017",
+  "enunciado": "¿Quién decide si se da una descarga con el DEA?",
+  "opciones": {
+   "a": "La Sala 112.",
+   "b": "El bombero número 3.",
+   "c": "El mando.",
+   "d": "El propio aparato."
+  },
+  "correcta": "d",
+  "cita": "SVB, desfibrilación",
+  "explicacion": "El interviniente solo pulsa el botón.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F018",
+  "enunciado": "Uno de los parches del DEA se coloca en el ápex y el otro:",
+  "opciones": {
+   "a": "En el abdomen.",
+   "b": "Bajo la clavícula izquierda.",
+   "c": "Sobre el esternón.",
+   "d": "Bajo la clavícula derecha."
+  },
+  "correcta": "d",
+  "cita": "SVB, desfibrilación",
+  "explicacion": "El ápex queda en el costado izquierdo.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F019",
+  "enunciado": "Durante el análisis del ritmo por el DEA:",
+  "opciones": {
+   "a": "Se siguen las compresiones.",
+   "b": "Se ventila a la víctima.",
+   "c": "Nadie toca a la víctima.",
+   "d": "Se retiran los parches."
+  },
+  "correcta": "c",
+  "cita": "SVB, desfibrilación",
+  "explicacion": "Dura de 6 a 9 segundos.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F020",
+  "enunciado": "Si el DEA carga y no se pulsa el botón de descarga, se desactiva a los:",
+  "opciones": {
+   "a": "5 segundos.",
+   "b": "15 segundos.",
+   "c": "30 segundos.",
+   "d": "60 segundos."
+  },
+  "correcta": "b",
+  "cita": "SVB, desfibrilación",
+  "explicacion": "Es el dato del temario.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F021",
+  "enunciado": "Tras una descarga del DEA se debe:",
+  "opciones": {
+   "a": "Hacer 2 minutos de RCP hasta el nuevo análisis.",
+   "b": "Dar otra descarga de inmediato.",
+   "c": "Retirar el aparato.",
+   "d": "Comprobar el pulso durante un minuto."
+  },
+  "correcta": "a",
+  "cita": "SVB, desfibrilación",
+  "explicacion": "Igual que si no se aconseja descarga.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F022",
+  "enunciado": "Al colocar el DEA, el oxígeno debe:",
+  "opciones": {
+   "a": "Cerrarse solo si hay humo.",
+   "b": "Mantenerse a caudal máximo sobre el pecho.",
+   "c": "Alejarse antes de la descarga.",
+   "d": "Conectarse al desfibrilador."
+  },
+  "correcta": "c",
+  "cita": "SVB, desfibrilación",
+  "explicacion": "Hay riesgo de ignición.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F023",
+  "enunciado": "En el algoritmo XABCDE, la X corresponde a:",
+  "opciones": {
+   "a": "La hemorragia exanguinante.",
+   "b": "La exploración neurológica.",
+   "c": "La exposición.",
+   "d": "La vía aérea."
+  },
+  "correcta": "a",
+  "cita": "SVB, XABCDE",
+  "explicacion": "Va antes que la vía aérea.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F024",
+  "enunciado": "En el XABCDE, el control cervical se realiza en la letra:",
+  "opciones": {
+   "a": "B.",
+   "b": "C.",
+   "c": "D.",
+   "d": "A."
+  },
+  "correcta": "d",
+  "cita": "SVB, XABCDE",
+  "explicacion": "Junto con la vía aérea.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F025",
+  "enunciado": "En el XABCDE, el control de la hipotermia va en la letra:",
+  "opciones": {
+   "a": "D.",
+   "b": "C.",
+   "c": "X.",
+   "d": "E."
+  },
+  "correcta": "d",
+  "cita": "SVB, XABCDE",
+  "explicacion": "Exposición e hipotermia.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F026",
+  "enunciado": "La impresión general de la víctima se hace:",
+  "opciones": {
+   "a": "Palpando el pulso.",
+   "b": "Preguntando a los testigos.",
+   "c": "Solo de forma visual, sin manos.",
+   "d": "Con el DEA conectado."
+  },
+  "correcta": "c",
+  "cita": "SVB, SVB instrumental",
+  "explicacion": "Aspecto, trabajo respiratorio y circulación.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F027",
+  "enunciado": "El balón resucitador se conecta a oxígeno con un caudal de:",
+  "opciones": {
+   "a": "2 litros por minuto.",
+   "b": "6 litros por minuto.",
+   "c": "15 litros por minuto.",
+   "d": "30 litros por minuto."
+  },
+  "correcta": "c",
+  "cita": "SVB, SVB instrumental",
+  "explicacion": "Dato del temario.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F028",
+  "enunciado": "En el Pit Crew del CBCM, ¿quién comunica con la Sala 112?",
+  "opciones": {
+   "a": "El bombero número 3.",
+   "b": "El mando.",
+   "c": "El bombero de apoyo.",
+   "d": "El conductor."
+  },
+  "correcta": "b",
+  "cita": "SVB, Pit Crew",
+  "explicacion": "Cayó en Operador 2025.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F029",
+  "enunciado": "En el Pit Crew, el balón y el DEA los lleva:",
+  "opciones": {
+   "a": "El SUMMA.",
+   "b": "El bombero número 3.",
+   "c": "Un bombero de apoyo.",
+   "d": "El mando."
+  },
+  "correcta": "b",
+  "cita": "SVB, Pit Crew",
+  "explicacion": "Es el sanitario de la dotación.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F030",
+  "enunciado": "En el Pit Crew, las compresiones las realizan:",
+  "opciones": {
+   "a": "El mando.",
+   "b": "Los bomberos de apoyo.",
+   "c": "Los testigos.",
+   "d": "El bombero número 3 en exclusiva."
+  },
+  "correcta": "b",
+  "cita": "SVB, Pit Crew",
+  "explicacion": "Con relevo cada dos minutos.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F031",
+  "enunciado": "La relación compresiones-ventilaciones en un niño de 5 años es, según el temario:",
+  "opciones": {
+   "a": "30:5.",
+   "b": "30:2.",
+   "c": "5:1.",
+   "d": "15:2."
+  },
+  "correcta": "d",
+  "cita": "SVB, pediatría",
+  "explicacion": "Tras 5 ventilaciones de rescate.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F032",
+  "enunciado": "La causa más habitual de la parada en un niño es de origen:",
+  "opciones": {
+   "a": "Neurológico.",
+   "b": "Cardiaco.",
+   "c": "Respiratorio.",
+   "d": "Metabólico."
+  },
+  "correcta": "c",
+  "cita": "SVB, pediatría",
+  "explicacion": "Por eso se empieza ventilando.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F033",
+  "enunciado": "Al abrir la vía aérea de un lactante, la cabeza se coloca en posición:",
+  "opciones": {
+   "a": "Neutra.",
+   "b": "De flexión.",
+   "c": "Lateral.",
+   "d": "De hiperextensión."
+  },
+  "correcta": "a",
+  "cita": "SVB, pediatría",
+  "explicacion": "En niños y adultos, extensión.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F034",
+  "enunciado": "Se considera lactante, según el temario, al menor de hasta:",
+  "opciones": {
+   "a": "1 año.",
+   "b": "1 mes.",
+   "c": "2 años.",
+   "d": "3 años."
+  },
+  "correcta": "a",
+  "cita": "SVB, pediatría",
+  "explicacion": "Niño es de 1 a 8 años.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F035",
+  "enunciado": "En un recién nacido se considera parada una frecuencia cardiaca de:",
+  "opciones": {
+   "a": "60 por minuto.",
+   "b": "80 por minuto.",
+   "c": "100 por minuto.",
+   "d": "120 por minuto."
+  },
+  "correcta": "a",
+  "cita": "SVB, pediatría",
+  "explicacion": "Lo normal es de 120 a 140.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F036",
+  "enunciado": "En un lactante, la profundidad de las compresiones es de:",
+  "opciones": {
+   "a": "1 cm.",
+   "b": "5 a 6 cm.",
+   "c": "Un tercio del tórax.",
+   "d": "La mitad del tórax."
+  },
+  "correcta": "c",
+  "cita": "SVB, pediatría",
+  "explicacion": "Con dos dedos o dos pulgares.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F037",
+  "enunciado": "Un adulto se atraganta y tose con fuerza. Se debe:",
+  "opciones": {
+   "a": "Hacer compresiones abdominales.",
+   "b": "Animarle a seguir tosiendo.",
+   "c": "Darle cinco golpes en la espalda.",
+   "d": "Darle agua."
+  },
+  "correcta": "b",
+  "cita": "SVB, OVACE",
+  "explicacion": "Si la tos es eficaz, nada más.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F038",
+  "enunciado": "Ante una obstrucción con tos ineficaz en un adulto consciente, se empieza con:",
+  "opciones": {
+   "a": "Hasta 5 compresiones abdominales.",
+   "b": "30 compresiones torácicas.",
+   "c": "2 ventilaciones.",
+   "d": "Hasta 5 golpes entre los omóplatos."
+  },
+  "correcta": "d",
+  "cita": "SVB, OVACE",
+  "explicacion": "Después, hasta 5 compresiones abdominales.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F039",
+  "enunciado": "Si una persona atragantada queda inconsciente:",
+  "opciones": {
+   "a": "Se la coloca de lado.",
+   "b": "Se inicia el soporte vital básico.",
+   "c": "Se sigue con golpes en la espalda.",
+   "d": "Se espera a los sanitarios."
+  },
+  "correcta": "b",
+  "cita": "SVB, OVACE",
+  "explicacion": "Con compresiones y ventilaciones.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F040",
+  "enunciado": "Las compresiones abdominales están contraindicadas en:",
+  "opciones": {
+   "a": "Los niños de 6 años.",
+   "b": "Los adultos.",
+   "c": "Los lactantes.",
+   "d": "Los adolescentes."
+  },
+  "correcta": "c",
+  "cita": "SVB, OVACE",
+  "explicacion": "En ellos se hacen compresiones torácicas.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F041",
+  "enunciado": "Si la posición lateral de seguridad se prolonga, se cambia de lado a los:",
+  "opciones": {
+   "a": "5 minutos.",
+   "b": "10 minutos.",
+   "c": "30 minutos.",
+   "d": "60 minutos."
+  },
+  "correcta": "c",
+  "cita": "SVB, posición lateral",
+  "explicacion": "Evita la compresión del mismo lado.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F042",
+  "enunciado": "La posición lateral de seguridad sirve para evitar:",
+  "opciones": {
+   "a": "El ahogamiento por la lengua o el vómito.",
+   "b": "La hemorragia interna.",
+   "c": "La parada por hipotermia.",
+   "d": "La hipoglucemia."
+  },
+  "correcta": "a",
+  "cita": "SVB, posición lateral",
+  "explicacion": "Para inconscientes que respiran.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "SVB2-F043",
+  "enunciado": "En el CBCM la posición lateral de seguridad no suele ser la primera opción porque:",
+  "opciones": {
+   "a": "Muchas víctimas son traumáticas.",
+   "b": "Impide usar oxígeno.",
+   "c": "Solo pueden hacerla médicos.",
+   "d": "Está prohibida por ley."
+  },
+  "correcta": "a",
+  "cita": "SVB, posición lateral",
+  "explicacion": "Y hay material para controlar la vía aérea.",
+  "temas": {
+   "cam-operador": 20,
+   "cam-bombero": 13,
+   "ayto-salamanca-bombero": 33,
+   "asturias-bombero": 34
+  },
+  "probable": false
+ }
+]

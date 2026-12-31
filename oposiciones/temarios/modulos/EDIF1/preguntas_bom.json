@@ -1,0 +1,762 @@
+[
+ {
+  "id": "EDIF1-F001",
+  "enunciado": "La potencia de un incendio se mide en:",
+  "opciones": {
+   "a": "MJ.",
+   "b": "MW.",
+   "c": "MJ/kg.",
+   "d": "MJ/m²."
+  },
+  "correcta": "b",
+  "cita": "Incendios en edificios, ap. 1",
+  "explicacion": "Un megavatio es un megajulio por segundo.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F002",
+  "enunciado": "La carga de fuego se expresa en:",
+  "opciones": {
+   "a": "l/min.",
+   "b": "kW/m².",
+   "c": "MJ.",
+   "d": "MW."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 1",
+  "explicacion": "Es la energía total que podría liberarse.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F003",
+  "enunciado": "La densidad de carga de fuego se expresa en:",
+  "opciones": {
+   "a": "MJ/m².",
+   "b": "MJ/kg.",
+   "c": "MW.",
+   "d": "MJ."
+  },
+  "correcta": "a",
+  "cita": "Incendios en edificios, ap. 1",
+  "explicacion": "Es la carga repartida por la superficie.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F004",
+  "enunciado": "El poder calorífico es la energía liberada por unidad de:",
+  "opciones": {
+   "a": "Superficie.",
+   "b": "Volumen de humo.",
+   "c": "Masa.",
+   "d": "Tiempo."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 1",
+  "explicacion": "Se mide en MJ/kg.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F005",
+  "enunciado": "El caudal de agua necesario depende sobre todo de:",
+  "opciones": {
+   "a": "La potencia del incendio.",
+   "b": "La duración prevista.",
+   "c": "La altura del edificio.",
+   "d": "La carga de fuego."
+  },
+  "correcta": "a",
+  "cita": "Incendios en edificios, ap. 1",
+  "explicacion": "La carga condiciona la duración.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F006",
+  "enunciado": "Los combustibles que aportan la mayor parte de la energía forman:",
+  "opciones": {
+   "a": "El motor del incendio.",
+   "b": "El colchón de humo.",
+   "c": "El plano neutro.",
+   "d": "La ruta fría."
+  },
+  "correcta": "a",
+  "cita": "Incendios en edificios, ap. 1",
+  "explicacion": "Sobre ellos se dirige la extinción.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F007",
+  "enunciado": "El poder calorífico medio de los materiales naturales es de:",
+  "opciones": {
+   "a": "7 MJ/kg.",
+   "b": "17 MJ/kg.",
+   "c": "30 MJ/kg.",
+   "d": "45 MJ/kg."
+  },
+  "correcta": "b",
+  "cita": "Incendios en edificios, ap. 1",
+  "explicacion": "Los sintéticos llegan a 30.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F008",
+  "enunciado": "La línea que separa el humo caliente del aire frío se llama:",
+  "opciones": {
+   "a": "Ruta fría.",
+   "b": "Penacho.",
+   "c": "Plano neutro.",
+   "d": "Rollover."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 2",
+  "explicacion": "Arriba el humo y abajo el aire.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F009",
+  "enunciado": "En el plano neutro, la diferencia de presión con el exterior es:",
+  "opciones": {
+   "a": "Máxima.",
+   "b": "Cero.",
+   "c": "Positiva.",
+   "d": "Negativa."
+  },
+  "correcta": "b",
+  "cita": "Incendios en edificios, ap. 2",
+  "explicacion": "Positiva por encima y negativa por debajo.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F010",
+  "enunciado": "Por encima del plano neutro, los gases:",
+  "opciones": {
+   "a": "Salen, porque la presión es positiva.",
+   "b": "Se condensan.",
+   "c": "Entran, porque la presión es negativa.",
+   "d": "No se mueven."
+  },
+  "correcta": "a",
+  "cita": "Incendios en edificios, ap. 2",
+  "explicacion": "Por debajo entra el aire.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F011",
+  "enunciado": "En un local grande, el plano neutro tiende a:",
+  "opciones": {
+   "a": "Bajar, porque el humo se enfría.",
+   "b": "Desaparecer.",
+   "c": "Mantenerse fijo.",
+   "d": "Subir, porque el humo se calienta."
+  },
+  "correcta": "a",
+  "cita": "Incendios en edificios, ap. 2",
+  "explicacion": "Cerca de los huecos, en cambio, sube.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F012",
+  "enunciado": "Cerca de los huecos de ventilación, el plano neutro:",
+  "opciones": {
+   "a": "Baja.",
+   "b": "Sube.",
+   "c": "No varía.",
+   "d": "Se duplica."
+  },
+  "correcta": "b",
+  "cita": "Incendios en edificios, ap. 2",
+  "explicacion": "Por el aire que entra.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F013",
+  "enunciado": "Un patrón de ventilación unidireccional necesita como mínimo:",
+  "opciones": {
+   "a": "Tres huecos.",
+   "b": "Un hueco.",
+   "c": "Ningún hueco.",
+   "d": "Dos huecos."
+  },
+  "correcta": "d",
+  "cita": "Incendios en edificios, ap. 3",
+  "explicacion": "Uno de entrada y otro de salida.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F014",
+  "enunciado": "El camino entre la entrada de aire y el fuego se llama:",
+  "opciones": {
+   "a": "Ruta fría.",
+   "b": "Zona neutra.",
+   "c": "Ruta de escape.",
+   "d": "Ruta caliente."
+  },
+  "correcta": "a",
+  "cita": "Incendios en edificios, ap. 3",
+  "explicacion": "Tiene mejor visibilidad y menos calor.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F015",
+  "enunciado": "La ruta caliente es el recorrido:",
+  "opciones": {
+   "a": "Del fuego a la salida de gases.",
+   "b": "De la escalera al punto base.",
+   "c": "Del hidrante a la bomba.",
+   "d": "De la calle al fuego."
+  },
+  "correcta": "a",
+  "cita": "Incendios en edificios, ap. 3",
+  "explicacion": "No permite sobrevivir en incendios avanzados.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F016",
+  "enunciado": "El patrón unidireccional se produce por:",
+  "opciones": {
+   "a": "La falta de combustible.",
+   "b": "La humedad del aire.",
+   "c": "La diferencia de altura entre huecos o el viento.",
+   "d": "El tamaño de los muebles."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 3",
+  "explicacion": "El aire entra por un hueco y sale por otro.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F017",
+  "enunciado": "Si solo hay una puerta abierta y por ella entra aire y sale humo, el patrón es:",
+  "opciones": {
+   "a": "Bidireccional.",
+   "b": "Inducido.",
+   "c": "Unidireccional.",
+   "d": "Laminar."
+  },
+  "correcta": "a",
+  "cita": "Incendios en edificios, ap. 3",
+  "explicacion": "Ambos flujos comparten la abertura.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F018",
+  "enunciado": "Las siglas ILV designan un incendio limitado por:",
+  "opciones": {
+   "a": "El viento exterior.",
+   "b": "La velocidad.",
+   "c": "La ventilación.",
+   "d": "El volumen."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 4",
+  "explicacion": "ILC es el limitado por combustible.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F019",
+  "enunciado": "Un incendio al aire libre está normalmente limitado por:",
+  "opciones": {
+   "a": "El humo.",
+   "b": "La presión.",
+   "c": "El combustible.",
+   "d": "La ventilación."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 4",
+  "explicacion": "Tiene todo el aire que necesita.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F020",
+  "enunciado": "Un mismo incendio interior:",
+  "opciones": {
+   "a": "Es siempre ILC.",
+   "b": "Puede pasar de ILC a ILV y al revés.",
+   "c": "Es siempre ILV.",
+   "d": "Nunca cambia de régimen."
+  },
+  "correcta": "b",
+  "cita": "Incendios en edificios, ap. 4",
+  "explicacion": "Depende del aire y del combustible en cada momento.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F021",
+  "enunciado": "El incendio con poco o ningún aire se denomina:",
+  "opciones": {
+   "a": "Hiperventilado.",
+   "b": "Ventilado.",
+   "c": "Infraventilado.",
+   "d": "Estequiométrico."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 5",
+  "explicacion": "Puede arder en brasa mucho tiempo.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F022",
+  "enunciado": "Una característica del incendio hiperventilado es que:",
+  "opciones": {
+   "a": "Se apaga solo.",
+   "b": "Está limitado por la ventilación.",
+   "c": "Es muy difícil de controlar y destruye todo.",
+   "d": "Arde siempre en brasa."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 5",
+  "explicacion": "Sigue siendo un ILC.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F023",
+  "enunciado": "El incendio que pasa por las cinco fases clásicas es el:",
+  "opciones": {
+   "a": "De brasa.",
+   "b": "Hiperventilado.",
+   "c": "Ventilado.",
+   "d": "Infraventilado."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 5",
+  "explicacion": "Dispone de aire suficiente.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F024",
+  "enunciado": "El orden de las fases del incendio ventilado es:",
+  "opciones": {
+   "a": "Ignición, crecimiento, flashover, desarrollo y decrecimiento.",
+   "b": "Crecimiento, ignición, desarrollo, flashover y decrecimiento.",
+   "c": "Ignición, flashover, crecimiento, desarrollo y decrecimiento.",
+   "d": "Ignición, crecimiento, desarrollo, flashover y decrecimiento."
+  },
+  "correcta": "a",
+  "cita": "Incendios en edificios, ap. 6",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F025",
+  "enunciado": "En la fase de crecimiento se forma:",
+  "opciones": {
+   "a": "El colchón de humo bajo el techo.",
+   "b": "La brasa residual.",
+   "c": "El vapor de extinción.",
+   "d": "La onda supersónica."
+  },
+  "correcta": "a",
+  "cita": "Incendios en edificios, ap. 6",
+  "explicacion": "Todavía está limitado por el combustible.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F026",
+  "enunciado": "La fase en la que arden todos los combustibles del recinto es la de:",
+  "opciones": {
+   "a": "Crecimiento.",
+   "b": "Incendio totalmente desarrollado.",
+   "c": "Decrecimiento.",
+   "d": "Ignición."
+  },
+  "correcta": "b",
+  "cita": "Incendios en edificios, ap. 6",
+  "explicacion": "Está limitada por la ventilación.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F027",
+  "enunciado": "En la fase de decrecimiento, el incendio está limitado por:",
+  "opciones": {
+   "a": "El plano neutro.",
+   "b": "La temperatura exterior.",
+   "c": "El combustible.",
+   "d": "La ventilación."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 6",
+  "explicacion": "Se está agotando lo que arde.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F028",
+  "enunciado": "La llama azul, más eficaz y caliente, es de tipo:",
+  "opciones": {
+   "a": "Difusión.",
+   "b": "Premezcla.",
+   "c": "Rollover.",
+   "d": "Brasa."
+  },
+  "correcta": "b",
+  "cita": "Incendios en edificios, ap. 6",
+  "explicacion": "Es la del soplete.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F029",
+  "enunciado": "La mayoría de los incendios arden con llama de:",
+  "opciones": {
+   "a": "Detonación.",
+   "b": "Plasma.",
+   "c": "Difusión.",
+   "d": "Premezcla."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 6",
+  "explicacion": "Amarilla o roja y con peor combustión.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F030",
+  "enunciado": "En la fase de ignición, el humo asciende en forma de:",
+  "opciones": {
+   "a": "Cilindro invertido.",
+   "b": "Anillo.",
+   "c": "Capa horizontal.",
+   "d": "Cono."
+  },
+  "correcta": "d",
+  "cita": "Incendios en edificios, ap. 6",
+  "explicacion": "Es el penacho.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F031",
+  "enunciado": "El rollover aparece cuando los gases alcanzan aproximadamente:",
+  "opciones": {
+   "a": "100 °C.",
+   "b": "250 °C.",
+   "c": "600 °C.",
+   "d": "1.500 °C."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 7",
+  "explicacion": "A esa temperatura se encienden solos.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F032",
+  "enunciado": "La radiación que desencadena el flashover es de:",
+  "opciones": {
+   "a": "2 kW/m².",
+   "b": "20 kW/m².",
+   "c": "170 kW/m².",
+   "d": "600 kW/m²."
+  },
+  "correcta": "b",
+  "cita": "Incendios en edificios, ap. 7",
+  "explicacion": "A la altura de los combustibles.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F033",
+  "enunciado": "Durante el flashover, la radiación puede llegar a:",
+  "opciones": {
+   "a": "20 kW/m².",
+   "b": "50 kW/m².",
+   "c": "170 kW/m².",
+   "d": "1.000 kW/m²."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 7",
+  "explicacion": "20 es la que lo inicia.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F034",
+  "enunciado": "La temperatura alcanzada en un flashover ronda:",
+  "opciones": {
+   "a": "300 °C.",
+   "b": "450 °C.",
+   "c": "600 °C.",
+   "d": "1.000 °C o más."
+  },
+  "correcta": "d",
+  "cita": "Incendios en edificios, ap. 7",
+  "explicacion": "600 °C es la del rollover.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F035",
+  "enunciado": "El flashover se define como:",
+  "opciones": {
+   "a": "La llama aislada en el humo.",
+   "b": "La combustión súbita generalizada.",
+   "c": "La extinción por falta de aire.",
+   "d": "El fuego latente en brasa."
+  },
+  "correcta": "b",
+  "cita": "Incendios en edificios, ap. 7",
+  "explicacion": "Es la transición al desarrollo total.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F036",
+  "enunciado": "Los fenómenos peligrosos de los incendios infraventilados se producen cuando:",
+  "opciones": {
+   "a": "Se agota el combustible.",
+   "b": "Baja el plano neutro.",
+   "c": "Entra aire de golpe.",
+   "d": "Se enfría el recinto."
+  },
+  "correcta": "c",
+  "cita": "Incendios en edificios, ap. 8",
+  "explicacion": "En un sitio cerrado y caliente.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F037",
+  "enunciado": "En un backdraft, la fuente de ignición es:",
+  "opciones": {
+   "a": "Un vehículo.",
+   "b": "El propio incendio.",
+   "c": "Un interruptor alejado.",
+   "d": "Una chispa exterior."
+  },
+  "correcta": "b",
+  "cita": "Incendios en edificios, ap. 8",
+  "explicacion": "En la explosión de humos es otra distinta.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F038",
+  "enunciado": "La llamarada de un backdraft se dirige hacia:",
+  "opciones": {
+   "a": "El suelo.",
+   "b": "El foco inicial.",
+   "c": "El techo.",
+   "d": "El hueco de entrada de aire."
+  },
+  "correcta": "d",
+  "cita": "Incendios en edificios, ap. 8",
+  "explicacion": "Va acompañada de sobrepresión.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F039",
+  "enunciado": "La explosión de humos puede ocurrir:",
+  "opciones": {
+   "a": "Solo en el foco.",
+   "b": "Lejos del recinto del incendio.",
+   "c": "Solo durante la ignición.",
+   "d": "Únicamente al aire libre."
+  },
+  "correcta": "b",
+  "cita": "Incendios en edificios, ap. 8",
+  "explicacion": "Basta que la mezcla encuentre otra fuente de ignición.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ },
+ {
+  "id": "EDIF1-F040",
+  "enunciado": "Al ventilar directamente un recinto infraventilado, el riesgo es:",
+  "opciones": {
+   "a": "Un descenso de la potencia.",
+   "b": "Un flashover inducido por ventilación.",
+   "c": "Una detonación supersónica.",
+   "d": "La formación de hielo."
+  },
+  "correcta": "b",
+  "cita": "Incendios en edificios, ap. 8",
+  "explicacion": "Llega al flashover más rápido.",
+  "temas": {
+   "cam-bombero": 17,
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": false
+ }
+]

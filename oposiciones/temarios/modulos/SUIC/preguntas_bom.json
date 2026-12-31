@@ -1,0 +1,682 @@
+[
+ {
+  "id": "SUIC-F001",
+  "enunciado": "Este procedimiento de activación se dirige a la actuación de:",
+  "opciones": {
+   "a": "CECOP.",
+   "b": "La dotación del VAT.",
+   "c": "El equipo de psicólogos.",
+   "d": "Las fuerzas de seguridad."
+  },
+  "correcta": "a",
+  "cita": "Tema 12, objeto",
+  "explicacion": "La actuación en el lugar tiene su propio procedimiento.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F002",
+  "enunciado": "Una persona amenaza con saltar desde un puente sobre una autovía. ¿Se aplica este procedimiento?",
+  "opciones": {
+   "a": "No, corresponde a tráfico.",
+   "b": "Sí, se aplica desde cualquier punto elevado.",
+   "c": "Solo si hay barandilla.",
+   "d": "No, solo se aplica en viviendas."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, alcance",
+  "explicacion": "Balcón, puente, torreta o cubierta entran por igual.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F003",
+  "enunciado": "Una ingesta de tóxicos en un domicilio con ánimo suicida:",
+  "opciones": {
+   "a": "Se tipifica como 2.ª alarma.",
+   "b": "Se tipifica como 1.ª alarma de este procedimiento.",
+   "c": "No se tipifica por este procedimiento.",
+   "d": "Se aplica solo si hay altura."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, alcance",
+  "explicacion": "El procedimiento es para la precipitación.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F004",
+  "enunciado": "¿Cuál de estos es un objetivo del procedimiento?",
+  "opciones": {
+   "a": "Establecer el atestado policial.",
+   "b": "Fijar el tratamiento psicológico.",
+   "c": "Regular la negociación con la víctima.",
+   "d": "Dar pautas al llamante para proteger la zona."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, objeto",
+  "explicacion": "Los otros dos: grados de alarma e interrogatorio.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F005",
+  "enunciado": "¿En qué documento se apoya el procedimiento, entre otros?",
+  "opciones": {
+   "a": "El Manual INFOMA.",
+   "b": "El procedimiento de tipificación de servicios.",
+   "c": "El convenio colectivo.",
+   "d": "El INUNCAM."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, referencias",
+  "explicacion": "También los procedimientos operativos de 1995 y el de actuación.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F006",
+  "enunciado": "Los procedimientos operativos del CBCM que cita como referencia son del año:",
+  "opciones": {
+   "a": "1985.",
+   "b": "1995.",
+   "c": "2005.",
+   "d": "2015."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, referencias",
+  "explicacion": "Es uno de sus tres documentos de apoyo.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F007",
+  "enunciado": "¿Cuántas fases tiene la actuación de CECOP en este procedimiento?",
+  "opciones": {
+   "a": "2.",
+   "b": "3.",
+   "c": "4.",
+   "d": "5."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, fases",
+  "explicacion": "Interrogatorio, instrucciones y activación.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F008",
+  "enunciado": "Que las fases sean concurrentes permite:",
+  "opciones": {
+   "a": "Prescindir del interrogatorio.",
+   "b": "Trabajar con un solo operador.",
+   "c": "Retrasar la activación hasta confirmar.",
+   "d": "Ganar información en paralelo y reducir el tiempo de respuesta."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, fases",
+  "explicacion": "Se activa mientras se sigue preguntando.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F009",
+  "enunciado": "El operador conoce el lugar y que hay una persona en el exterior de una barandilla. Debe:",
+  "opciones": {
+   "a": "Averiguar antes el motivo.",
+   "b": "Activar ya y seguir preguntando.",
+   "c": "Esperar a la policía.",
+   "d": "Pedir el nombre antes de activar."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, fases",
+  "explicacion": "Bastan el dónde y el qué.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F010",
+  "enunciado": "La división de la actuación en fases responde a:",
+  "opciones": {
+   "a": "Una exigencia de M-112.",
+   "b": "Un reparto entre turnos.",
+   "c": "Un orden obligatorio.",
+   "d": "Un fin explicativo."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, fases",
+  "explicacion": "En la práctica se solapan.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F011",
+  "enunciado": "¿Qué dato del interrogatorio separa la 1.ª de la 2.ª alarma?",
+  "opciones": {
+   "a": "El motivo.",
+   "b": "La movilidad de la víctima.",
+   "c": "La hora del aviso.",
+   "d": "La edad de la víctima."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, interrogatorio",
+  "explicacion": "Con varios puntos de salto a su alcance.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F012",
+  "enunciado": "Los cuatro bloques del interrogatorio son:",
+  "opciones": {
+   "a": "Aviso, activación, llegada y cierre.",
+   "b": "Persona, altura, suelo y tráfico.",
+   "c": "Víctimas, riesgos, incidente y entorno.",
+   "d": "Lugar, hora, motivo y testigos."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, interrogatorio",
+  "explicacion": "Los mismos del Procedimiento CERO.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F013",
+  "enunciado": "Los intentos previos de la víctima se preguntan dentro del bloque de:",
+  "opciones": {
+   "a": "Riesgos.",
+   "b": "Entorno.",
+   "c": "Incidente.",
+   "d": "Víctimas."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, interrogatorio",
+  "explicacion": "Con el motivo, los antecedentes y el consumo.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F014",
+  "enunciado": "El punto de salto y la altura se preguntan dentro del bloque de:",
+  "opciones": {
+   "a": "Riesgos.",
+   "b": "Víctimas.",
+   "c": "Incidente.",
+   "d": "Entorno."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, interrogatorio",
+  "explicacion": "Con la posible zona de caída.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F015",
+  "enunciado": "Un posible escape de gas se registra en el bloque de:",
+  "opciones": {
+   "a": "Incidente.",
+   "b": "Entorno.",
+   "c": "Riesgos.",
+   "d": "Víctimas."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, interrogatorio",
+  "explicacion": "Son los riesgos añadidos a la caída.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F016",
+  "enunciado": "La presencia de armas u objetos que la víctima pueda arrojar se incluye en:",
+  "opciones": {
+   "a": "Incidente.",
+   "b": "Riesgos.",
+   "c": "Entorno.",
+   "d": "Víctimas."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, interrogatorio",
+  "explicacion": "Afecta a la seguridad de los intervinientes.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F017",
+  "enunciado": "¿A quién más incluye el bloque «víctimas», además de a la persona que amenaza con saltar?",
+  "opciones": {
+   "a": "A los testigos.",
+   "b": "A los familiares que llaman.",
+   "c": "A las personas a las que podría caerles encima.",
+   "d": "A la dotación de bomberos."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, interrogatorio",
+  "explicacion": "Familiares y testigos van en el entorno.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F018",
+  "enunciado": "La presencia de familiares o amigos vinculados se pregunta en el bloque de:",
+  "opciones": {
+   "a": "Riesgos.",
+   "b": "Víctimas.",
+   "c": "Entorno.",
+   "d": "Incidente."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, interrogatorio",
+  "explicacion": "También interesa su situación.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F019",
+  "enunciado": "En una carretera, la localización exacta exige conocer:",
+  "opciones": {
+   "a": "La vía, el punto kilométrico y el sentido.",
+   "b": "El titular de la carretera.",
+   "c": "Solo el nombre de la vía.",
+   "d": "El límite de velocidad."
+  },
+  "correcta": "a",
+  "cita": "Tema 12, interrogatorio",
+  "explicacion": "El sentido evita rodeos.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F020",
+  "enunciado": "De la posición de la víctima interesa saber:",
+  "opciones": {
+   "a": "Su lugar de residencia.",
+   "b": "Solo si está de pie.",
+   "c": "La marca de su ropa.",
+   "d": "Qué partes del cuerpo están fuera de la barandilla y cómo se sujeta."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, interrogatorio",
+  "explicacion": "Sirve para estimar la inminencia del riesgo.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F021",
+  "enunciado": "En el bloque «incidente» se busca:",
+  "opciones": {
+   "a": "Saber quién avisó antes.",
+   "b": "Confirmar que es una tentativa por precipitación.",
+   "c": "Localizar las llaves.",
+   "d": "Conocer la profesión de la víctima."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, interrogatorio",
+  "explicacion": "Y si hay algún otro riesgo.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F022",
+  "enunciado": "Los 5 metros que debe guardar el llamante respecto de la víctima son una distancia:",
+  "opciones": {
+   "a": "Máxima.",
+   "b": "Media.",
+   "c": "Mínima.",
+   "d": "Orientativa, sin límite inferior."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, instrucciones",
+  "explicacion": "«Máximo 5 metros» es la trampa.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F023",
+  "enunciado": "¿Qué zona se pide despejar al llamante?",
+  "opciones": {
+   "a": "El aparcamiento más próximo.",
+   "b": "La de posible caída.",
+   "c": "La de acceso a la vivienda.",
+   "d": "El rellano de la escalera."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, instrucciones",
+  "explicacion": "Protege a terceros y deja sitio al colchón.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F024",
+  "enunciado": "Las llaves del punto de salto pueden conseguirse a través de:",
+  "opciones": {
+   "a": "El Ayuntamiento.",
+   "b": "El portero, los vecinos o los familiares.",
+   "c": "El juzgado de guardia.",
+   "d": "La empresa eléctrica."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, instrucciones",
+  "explicacion": "Se piden solo si hacen falta.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F025",
+  "enunciado": "Al llamante se le informa, para tranquilizarlo, de que:",
+  "opciones": {
+   "a": "La víctima no saltará.",
+   "b": "Puede marcharse.",
+   "c": "Los bomberos ya están en camino.",
+   "d": "La policía asumirá el caso."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, instrucciones",
+  "explicacion": "Es la primera de las indicaciones.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F026",
+  "enunciado": "El interlocutor válido que se busca en el lugar debe:",
+  "opciones": {
+   "a": "Esperar a la dotación.",
+   "b": "Sujetar a la víctima.",
+   "c": "Negociar con la víctima.",
+   "d": "Cortar la electricidad."
+  },
+  "correcta": "a",
+  "cita": "Tema 12, instrucciones",
+  "explicacion": "Recibe a los bomberos y les informa.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F027",
+  "enunciado": "¿Cuántos grados de alarma tiene este procedimiento?",
+  "opciones": {
+   "a": "1.",
+   "b": "2.",
+   "c": "3.",
+   "d": "4."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, grados",
+  "explicacion": "La columna de la 3.ª está vacía.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F028",
+  "enunciado": "El VAT aporta en estos servicios:",
+  "opciones": {
+   "a": "El puesto de mando.",
+   "b": "La autoescala.",
+   "c": "El colchón de salvamento.",
+   "d": "El equipo de psicólogos."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, recursos",
+  "explicacion": "Por eso se pide en configuración TS.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F029",
+  "enunciado": "En la 2.ª alarma, el cuadro añade:",
+  "opciones": {
+   "a": "GERA y PC.",
+   "b": "BNP y J1.",
+   "c": "AEA y J3.X.",
+   "d": "BRP, VAT y J2.1."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, grados",
+  "explicacion": "La AEA ya salió en la 1.ª.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F030",
+  "enunciado": "¿Cuántas autoescalas corresponden en total tras activarse la 2.ª alarma?",
+  "opciones": {
+   "a": "Ninguna.",
+   "b": "1.",
+   "c": "2.",
+   "d": "3."
+  },
+  "correcta": "b",
+  "cita": "Tema 12, grados",
+  "explicacion": "Solo figura en la 1.ª.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F031",
+  "enunciado": "En la 2.ª alarma, al Grupo Jefatura se le:",
+  "opciones": {
+   "a": "Comunica.",
+   "b": "Avisa y activa.",
+   "c": "Consulta antes de activar.",
+   "d": "Activa."
+  },
+  "correcta": "a",
+  "cita": "Tema 12, grados",
+  "explicacion": "El cuadro separa activar, avisar y comunicar.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F032",
+  "enunciado": "En la 1.ª alarma se avisa a:",
+  "opciones": {
+   "a": "J0.",
+   "b": "Solo a la Policía Local.",
+   "c": "J1 y Grupo Jefatura.",
+   "d": "J2, sanitarios y empresas."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, grados",
+  "explicacion": "Sanitarios: UVI y psicólogo.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F033",
+  "enunciado": "El Jefe Supervisor J3.4 corresponde a:",
+  "opciones": {
+   "a": "Parla.",
+   "b": "Coslada.",
+   "c": "Alcobendas.",
+   "d": "Las Rozas."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, J3.X",
+  "explicacion": "J3.1 Alcobendas, J3.2 Coslada y J3.3 Parla.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F034",
+  "enunciado": "Una tentativa de suicidio en Parla supone activar en 1.ª alarma a:",
+  "opciones": {
+   "a": "J3.2.",
+   "b": "J3.5.",
+   "c": "J3.1.",
+   "d": "J3.3."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, J3.X",
+  "explicacion": "J3.5 es Fuenlabrada, de forma provisional.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F035",
+  "enunciado": "En la ficha de tentativa de suicidio del PT.0137, donde este tema dice BRP, aparece:",
+  "opciones": {
+   "a": "G1.",
+   "b": "AEA.",
+   "c": "G2.",
+   "d": "XY.37."
+  },
+  "correcta": "a",
+  "cita": "Tema 12 y PT.0137",
+  "explicacion": "Y J2.X en lugar de J2.1.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F036",
+  "enunciado": "La circunstancia que hace muy grande la zona caliente es:",
+  "opciones": {
+   "a": "Que haya más de diez testigos.",
+   "b": "Que el edificio tenga garaje.",
+   "c": "Que la víctima se mueva y tenga varios puntos de salto.",
+   "d": "Que sea de noche."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, grados",
+  "explicacion": "Un solo colchón no cubre todos los puntos.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F037",
+  "enunciado": "La autoescala (AEA) lleva el código:",
+  "opciones": {
+   "a": "XX.37.",
+   "b": "XX.11.",
+   "c": "XX.30.",
+   "d": "XX.39."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, siglas",
+  "explicacion": "XX.37 es el VAT.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F038",
+  "enunciado": "Para una tentativa en una torreta eléctrica, además de los avisos ordinarios se contacta con:",
+  "opciones": {
+   "a": "La CHT.",
+   "b": "AENA.",
+   "c": "La empresa eléctrica.",
+   "d": "La ECAF."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, otros organismos",
+  "explicacion": "Es una empresa implicada por el riesgo.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F039",
+  "enunciado": "El psicólogo que acude al lugar pertenece a:",
+  "opciones": {
+   "a": "El CBCM.",
+   "b": "La Guardia Civil.",
+   "c": "Protección Civil.",
+   "d": "SUMMA."
+  },
+  "correcta": "d",
+  "cita": "Tema 12, otros organismos",
+  "explicacion": "Se pide a su central.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ },
+ {
+  "id": "SUIC-F040",
+  "enunciado": "¿Qué fuerzas de seguridad se avisan?",
+  "opciones": {
+   "a": "Siempre la Policía Nacional.",
+   "b": "Solo la Policía Local.",
+   "c": "Las competentes en el lugar.",
+   "d": "Siempre la Guardia Civil."
+  },
+  "correcta": "c",
+  "cita": "Tema 12, otros organismos",
+  "explicacion": "Guardia Civil, Policía Nacional o Policía Local.",
+  "temas": {
+   "cam-operador": 12
+  },
+  "probable": false
+ }
+]

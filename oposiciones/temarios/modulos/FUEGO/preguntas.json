@@ -1,0 +1,242 @@
+[
+ {
+  "id": "FUEGO-N001",
+  "oficial": false,
+  "enunciado": "La temperatura mínima a la cual se produce la ignición por calentamiento, sin llama abierta exterior, es la de:",
+  "opciones": {
+   "a": "Inflamación momentánea.",
+   "b": "Ignición sostenida.",
+   "c": "Autoignición.",
+   "d": "Mezcla estequiométrica."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 16, ap. 1.4.1.2",
+  "explicacion": "Sin ayuda de una llama externa.",
+  "temas": {
+   "cam-bombero": 16,
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "FUEGO-N002",
+  "oficial": false,
+  "enunciado": "Un fuego de magnesio finamente dividido es de clase:",
+  "opciones": {
+   "a": "A.",
+   "b": "D.",
+   "c": "C.",
+   "d": "F."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 16, ap. 1.3",
+  "explicacion": "D son los metales.",
+  "temas": {
+   "cam-bombero": 16,
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "FUEGO-N003",
+  "oficial": false,
+  "enunciado": "En una combustión en forma de brasa:",
+  "opciones": {
+   "a": "La reacción es homogénea.",
+   "b": "Hay reacción en cadena propia de la llama.",
+   "c": "Arden también algunos líquidos.",
+   "d": "La reacción es heterogénea."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 16, ap. 1.6.2",
+  "explicacion": "Combustible sólido y comburente gaseoso.",
+  "temas": {
+   "cam-bombero": 16,
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "FUEGO-N004",
+  "oficial": false,
+  "enunciado": "Al aumentar la temperatura de un gas combustible, su rango de inflamabilidad:",
+  "opciones": {
+   "a": "Se amplía por ambos límites.",
+   "b": "Solo sube su límite superior de inflamabilidad.",
+   "c": "Se reduce por ambos límites.",
+   "d": "No cambia, porque depende solo del oxígeno."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 16, ap. 1.4.1.3.1",
+  "explicacion": "Afecta al límite superior y al inferior.",
+  "temas": {
+   "cam-bombero": 16,
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "FUEGO-N005",
+  "oficial": false,
+  "enunciado": "¿Cuál es, con mucho, el principal componente del humo?",
+  "opciones": {
+   "a": "El monóxido de carbono.",
+   "b": "Las partículas de hollín.",
+   "c": "El vapor de agua.",
+   "d": "El aire."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 16, ap. 1.7",
+  "explicacion": "Lo arrastra al ascender.",
+  "temas": {
+   "cam-bombero": 16,
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "FUEGO-N006",
+  "oficial": false,
+  "enunciado": "Los polvos químicos secos o BC actúan fundamentalmente por:",
+  "opciones": {
+   "a": "Enfriamiento del combustible.",
+   "b": "Inhibición.",
+   "c": "Eliminación del combustible.",
+   "d": "Dilución del combustible."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 16, ap. 3.1.1",
+  "explicacion": "El enfriamiento y la sofocación son complementarios.",
+  "temas": {
+   "cam-bombero": 16,
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 25
+  },
+  "probable": true
+ },
+ {
+  "id": "FUEGO-N007",
+  "oficial": false,
+  "enunciado": "Según la tabla orientativa de agentes extintores del temario, el agente excelente para fuegos de clase B es:",
+  "opciones": {
+   "a": "El polvo BC.",
+   "b": "El polvo ABC.",
+   "c": "La espuma física.",
+   "d": "El dióxido de carbono."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 16, ap. 3.4, figura 9",
+  "explicacion": "El ABC y la espuma figuran como adecuados.",
+  "temas": {
+   "cam-bombero": 16,
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 25
+  },
+  "probable": true
+ },
+ {
+  "id": "FUEGO-N008",
+  "oficial": false,
+  "enunciado": "La cantidad de calor necesaria para vaporizar un gramo de agua a 100 °C es de:",
+  "opciones": {
+   "a": "1 caloría.",
+   "b": "100 calorías.",
+   "c": "540 calorías.",
+   "d": "1.700 calorías."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 16, ap. 3.2.1",
+  "explicacion": "Es el calor latente. 1.700 son las veces que aumenta su volumen.",
+  "temas": {
+   "cam-bombero": 16,
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "FUEGO-N009",
+  "oficial": false,
+  "enunciado": "La densidad relativa del dióxido de carbono respecto al aire es de:",
+  "opciones": {
+   "a": "0,50.",
+   "b": "0,97.",
+   "c": "1,00.",
+   "d": "1,53."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial 2026, tema 16, ap. 3.3.1",
+  "explicacion": "0,97 es la del nitrógeno.",
+  "temas": {
+   "cam-bombero": 16,
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 25
+  },
+  "probable": true
+ },
+ {
+  "id": "FUEGO-N010",
+  "oficial": false,
+  "enunciado": "El agente que, por sí solo, se usa más para inertizar recipientes que para extinguir es:",
+  "opciones": {
+   "a": "El argón.",
+   "b": "El nitrógeno.",
+   "c": "El halón 1301.",
+   "d": "El dióxido de carbono."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial 2026, tema 16, ap. 3.3.2",
+  "explicacion": "También impulsa otros agentes.",
+  "temas": {
+   "cam-bombero": 16,
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 25
+  },
+  "probable": true
+ },
+ {
+  "id": "FUEGO-N011",
+  "oficial": false,
+  "enunciado": "Una explosión cuya onda de presión avanza a velocidad subsónica se denomina:",
+  "opciones": {
+   "a": "Deflagración.",
+   "b": "Detonación.",
+   "c": "Onda de choque.",
+   "d": "Oxidación lenta."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial 2026, tema 16, ap. 1.1",
+  "explicacion": "La detonación es supersónica.",
+  "temas": {
+   "cam-bombero": 16,
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "FUEGO-N012",
+  "oficial": false,
+  "enunciado": "Extinguir un fuego tapando con una manta el recipiente que arde es un caso de:",
+  "opciones": {
+   "a": "Inhibición.",
+   "b": "Enfriamiento.",
+   "c": "Sofocación.",
+   "d": "Dilución del combustible."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial 2026, tema 16, ap. 2.3",
+  "explicacion": "Se impide el acceso del comburente.",
+  "temas": {
+   "cam-bombero": 16,
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 25
+  },
+  "probable": true
+ }
+]

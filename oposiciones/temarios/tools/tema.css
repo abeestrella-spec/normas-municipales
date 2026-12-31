@@ -8,3 +8,4 @@ blockquote{border-left:3pt solid #c47f00;background:#fff6e5;margin:4mm 0;padding
 .sec{break-before:page}.qs{font-size:11pt}.qs>li{margin-bottom:3mm;break-inside:avoid}.qs ol{margin:1mm 0}.src{color:#666;font-size:9.5pt}
 .art{font-size:10.5pt;margin-bottom:2mm}.art p{margin:.6mm 0}.art .at{font-weight:bold;margin-top:3mm}.small{font-size:10pt;color:#444}
 .cards{font-size:10.5pt}.cards td{width:50%}.mm{margin:.5mm 0}.mm.l1{font-size:15pt;font-weight:bold;color:#2b5d8a;margin-top:4mm}.mm.l2{font-weight:bold;margin-left:2mm;margin-top:2mm}.mm.l3{margin-left:5mm;font-style:italic}.mm.leaf{font-size:10.5pt}
+p:has(+svg){break-after:avoid}

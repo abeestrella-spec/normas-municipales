@@ -1,0 +1,1514 @@
+{
+ "modulos": {
+  "ABEJ": {
+   "nombre": "Intervenciones con abejas",
+   "proyecto": 2
+  },
+  "ACUA": {
+   "nombre": "Activación en entorno acuático",
+   "proyecto": 2
+  },
+  "AEREO": {
+   "nombre": "Medios aéreos en incendios forestales",
+   "proyecto": 2
+  },
+  "ARBOL": {
+   "nombre": "Apeos de arbolado",
+   "proyecto": 2
+  },
+  "ASAVI": {
+   "nombre": "Plan del avispón asiático en Asturias",
+   "proyecto": 2
+  },
+  "ASBOM": {
+   "nombre": "Ley 9/2001, Bomberos del Principado de Asturias",
+   "proyecto": 2
+  },
+  "ASCEN": {
+   "nombre": "Ascensores y aperturas forzosas",
+   "proyecto": 2
+  },
+  "ASEMP": {
+   "nombre": "Ley de Empleo Público, jornada y permisos en Asturias",
+   "proyecto": 2
+  },
+  "ASEST": {
+   "nombre": "Estatuto de Autonomía del Principado de Asturias",
+   "proyecto": 2
+  },
+  "ASGEO": {
+   "nombre": "Geografía, carreteras y parques de bomberos de Asturias",
+   "proyecto": 2
+  },
+  "ASGUIA": {
+   "nombre": "Asturias: requisitos, pruebas físicas y baremo",
+   "proyecto": 2
+  },
+  "ASIGU": {
+   "nombre": "Ley de igualdad del Principado de Asturias",
+   "proyecto": 2
+  },
+  "ASNAT": {
+   "nombre": "Espacios naturales protegidos de Asturias",
+   "proyecto": 2
+  },
+  "ASPLAN": {
+   "nombre": "PLATERPA y planes especiales de Asturias",
+   "proyecto": 2
+  },
+  "ASRSP": {
+   "nombre": "Reglamento de los Servicios de Prevención",
+   "proyecto": 2
+  },
+  "ASSEP": {
+   "nombre": "Servicio de Emergencias del Principado de Asturias (SEPA)",
+   "proyecto": 2
+  },
+  "AUTOL": {
+   "nombre": "Conductas autolíticas",
+   "proyecto": 2
+  },
+  "AUTON": {
+   "nombre": "Estado de las Autonomías",
+   "proyecto": 2
+  },
+  "AUTOP": {
+   "nombre": "Norma Básica de Autoprotección",
+   "proyecto": 2
+  },
+  "CAL": {
+   "nombre": "Calidad, procesos y dirección por objetivos",
+   "proyecto": 1
+  },
+  "CALOR": {
+   "nombre": "Calor, temperatura y clases de fuego",
+   "proyecto": 2
+  },
+  "CBCM": {
+   "nombre": "Organización del Cuerpo de Bomberos de la Comunidad de Madrid",
+   "proyecto": 2
+  },
+  "CE": {
+   "nombre": "Constitución Española y poderes del Estado",
+   "proyecto": 1
+  },
+  "CECOP": {
+   "nombre": "Organización del CECOP",
+   "proyecto": 2
+  },
+  "CERO": {
+   "nombre": "Procedimiento CERO de activación",
+   "proyecto": 2
+  },
+  "COMB": {
+   "nombre": "Comunicaciones en el servicio de bomberos",
+   "proyecto": 2
+  },
+  "COMEM": {
+   "nombre": "Comunicaciones en emergencias (PT.0151)",
+   "proyecto": 2
+  },
+  "COND": {
+   "nombre": "Conducción segura en emergencias",
+   "proyecto": 2
+  },
+  "CONFI": {
+   "nombre": "Espacios confinados y rescate vertical",
+   "proyecto": 2
+  },
+  "CONS1": {
+   "nombre": "Construcción I: edificación",
+   "proyecto": 2
+  },
+  "CONS2": {
+   "nombre": "Construcción II: apeos y entibaciones",
+   "proyecto": 2
+  },
+  "CTESI": {
+   "nombre": "Código Técnico: seguridad en caso de incendio",
+   "proyecto": 2
+  },
+  "DL106": {
+   "nombre": "Decreto Legislativo 1/2006, servicios de bomberos de Madrid",
+   "proyecto": 2
+  },
+  "EACYL": {
+   "nombre": "Estatuto de Autonomía e instituciones de CyL",
+   "proyecto": 1
+  },
+  "EDIF1": {
+   "nombre": "Incendios en la edificación I",
+   "proyecto": 2
+  },
+  "EDIF2": {
+   "nombre": "Incendios en la edificación II",
+   "proyecto": 2
+  },
+  "ELEC": {
+   "nombre": "Riesgo eléctrico",
+   "proyecto": 2
+  },
+  "EPIB": {
+   "nombre": "Equipos de protección para bomberos",
+   "proyecto": 2
+  },
+  "ESPUM": {
+   "nombre": "Espumas y otros agentes",
+   "proyecto": 2
+  },
+  "EXPLO": {
+   "nombre": "Explosiones",
+   "proyecto": 2
+  },
+  "FPMAD": {
+   "nombre": "Función pública: TREBEP y Ley 1/1986 de la Comunidad de Madrid",
+   "proyecto": 2
+  },
+  "FUEGO": {
+   "nombre": "Naturaleza del fuego y agentes extintores",
+   "proyecto": 2
+  },
+  "GAS": {
+   "nombre": "Suministros de gas",
+   "proyecto": 2
+  },
+  "GASCO": {
+   "nombre": "Gas manufacturado, GNL y acetileno",
+   "proyecto": 2
+  },
+  "GINFO": {
+   "nombre": "Gestión de la guardia INFOMA",
+   "proyecto": 2
+  },
+  "GPSB": {
+   "nombre": "GPS y comunicaciones",
+   "proyecto": 2
+  },
+  "HIDRA": {
+   "nombre": "Hidráulica, instalaciones y espumas",
+   "proyecto": 2
+  },
+  "IGMAD": {
+   "nombre": "Igualdad, violencia de género y LGTBI (Comunidad de Madrid)",
+   "proyecto": 2
+  },
+  "IGUAL": {
+   "nombre": "Igualdad, no discriminación y violencia de género",
+   "proyecto": 1
+  },
+  "INDUS": {
+   "nombre": "Incendios industriales",
+   "proyecto": 2
+  },
+  "INFOR": {
+   "nombre": "Fundamentos de informática",
+   "proyecto": 2
+  },
+  "LOCAL": {
+   "nombre": "Régimen local",
+   "proyecto": 1
+  },
+  "LOPD": {
+   "nombre": "Protección de datos",
+   "proyecto": 1
+  },
+  "LPAC": {
+   "nombre": "Procedimiento administrativo común: interesados, actos, plazos, fases, recursos",
+   "proyecto": 1
+  },
+  "MECA": {
+   "nombre": "Mecánica básica",
+   "proyecto": 2
+  },
+  "MMPPB": {
+   "nombre": "Mercancías peligrosas: actuación y explosiones",
+   "proyecto": 2
+  },
+  "MOTIV": {
+   "nombre": "Dirección por objetivos y motivación",
+   "proyecto": 2
+  },
+  "NORMB": {
+   "nombre": "Norma Básica de Protección Civil",
+   "proyecto": 2
+  },
+  "PATOL": {
+   "nombre": "Daños en edificios y apeos",
+   "proyecto": 2
+  },
+  "PATRI": {
+   "nombre": "Ciudades Patrimonio y cascos históricos",
+   "proyecto": 2
+  },
+  "PCCYL": {
+   "nombre": "Protección Ciudadana de CyL, PLANCAL, INUNcyl y MPcyl",
+   "proyecto": 2
+  },
+  "PLATER": {
+   "nombre": "PLATERCAM",
+   "proyecto": 2
+  },
+  "PRL": {
+   "nombre": "Prevención de riesgos laborales",
+   "proyecto": 1
+  },
+  "PRLB": {
+   "nombre": "Prevención de riesgos y EPI en bomberos",
+   "proyecto": 2
+  },
+  "PSICO": {
+   "nombre": "Psicología para intervinientes",
+   "proyecto": 2
+  },
+  "PSICOT": {
+   "nombre": "Psicotécnicos, personalidad y entrevista",
+   "proyecto": 2
+  },
+  "RACU": {
+   "nombre": "Rescate en medio acuático",
+   "proyecto": 2
+  },
+  "RAT1": {
+   "nombre": "Rescate en accidentes de tráfico I",
+   "proyecto": 2
+  },
+  "RAT2": {
+   "nombre": "Rescate en accidentes de tráfico II",
+   "proyecto": 2
+  },
+  "RBQ1": {
+   "nombre": "Sustancias peligrosas I",
+   "proyecto": 2
+  },
+  "RBQ2": {
+   "nombre": "Sustancias peligrosas II",
+   "proyecto": 2
+  },
+  "RIPCI": {
+   "nombre": "Instalaciones de protección contra incendios",
+   "proyecto": 2
+  },
+  "RSCIEI": {
+   "nombre": "Seguridad contra incendios en establecimientos industriales",
+   "proyecto": 2
+  },
+  "SALA": {
+   "nombre": "Funcionamiento de la sala",
+   "proyecto": 2
+  },
+  "SNPC": {
+   "nombre": "Sistema Nacional de Protección Civil (Ley 17/2015)",
+   "proyecto": 2
+  },
+  "SOCOR": {
+   "nombre": "Calor, shock y asfixias",
+   "proyecto": 2
+  },
+  "SS": {
+   "nombre": "Seguridad Social",
+   "proyecto": 1
+  },
+  "SUA": {
+   "nombre": "Código Técnico: caídas e iluminación",
+   "proyecto": 2
+  },
+  "SUIC": {
+   "nombre": "Activación en tentativa de suicidio",
+   "proyecto": 2
+  },
+  "SVB1": {
+   "nombre": "Soporte vital básico I: anatomía y fisiología",
+   "proyecto": 2
+  },
+  "SVB2": {
+   "nombre": "Soporte vital básico II: actuación",
+   "proyecto": 2
+  },
+  "TASA": {
+   "nombre": "Ordenanza fiscal nº 12 de Salamanca",
+   "proyecto": 2
+  },
+  "TERMAD": {
+   "nombre": "Territorio e infraestructuras de la Comunidad de Madrid",
+   "proyecto": 2
+  },
+  "TERSAL": {
+   "nombre": "Territorio y entorno urbano de Salamanca",
+   "proyecto": 2
+  },
+  "TIPIF": {
+   "nombre": "Tipificación de servicios",
+   "proyecto": 2
+  },
+  "TRAUM": {
+   "nombre": "Heridas, quemaduras y traumatismos",
+   "proyecto": 2
+  },
+  "TREBEP": {
+   "nombre": "Empleo público: TREBEP, Función Pública CyL, incompatibilidades",
+   "proyecto": 1
+  },
+  "TUNEL": {
+   "nombre": "Incendios en túneles",
+   "proyecto": 2
+  },
+  "URBAN": {
+   "nombre": "Incendios urbanos e investigación",
+   "proyecto": 2
+  },
+  "VARIAS": {
+   "nombre": "Emergencias varias",
+   "proyecto": 2
+  },
+  "VEG1": {
+   "nombre": "Incendios de vegetación I",
+   "proyecto": 2
+  },
+  "VEG2": {
+   "nombre": "Incendios de vegetación II",
+   "proyecto": 2
+  },
+  "VEGA": {
+   "nombre": "Activación en incendios de vegetación",
+   "proyecto": 2
+  },
+  "VEHIC": {
+   "nombre": "Vehículos, equipos y materiales",
+   "proyecto": 2
+  },
+  "VERT": {
+   "nombre": "Trabajos verticales",
+   "proyecto": 2
+  },
+  "VOCAB": {
+   "nombre": "Vocabulario UNE-EN ISO 13943",
+   "proyecto": 2
+  }
+ },
+ "convocatorias": {
+  "cam-operador": [
+   {
+    "tema": 1,
+    "epigrafe": "La Función Pública: a) Texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre: Título II: Artículos 8 al 12; Título III: Capítulo I, Capítulo II, Capítulo III, artículos 47, 47bis, 48, 49 y 50 del Capítulo V, Capítulo VI; Título IV: Artículos 55, 56 y 59 al 68; Título VI: Artículos 85 al 92; Título VII. b) Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid: Título IV: Capítulos I, II, VI, VII, X y XI.",
+    "modulos": [
+     "FPMAD"
+    ]
+   },
+   {
+    "tema": 2,
+    "epigrafe": "El principio de igualdad entre mujeres y hombres. La tutela contra la discriminación. El marco normativo de la igualdad de género, la protección integral contra la violencia de género y no discriminación de las personas LGTBI. Especial referencia a la Comunidad de Madrid.",
+    "modulos": [
+     "IGMAD"
+    ]
+   },
+   {
+    "tema": 3,
+    "epigrafe": "La Ley de Prevención de Riesgos Laborales, y Equipos de Protección Individual: enfoque desde la perspectiva del Cuerpo de Bomberos: a) Ley de Prevención de Riesgos Laborales. Exposición de Motivos. Capítulo I: Objeto, ámbito de aplicación y definiciones. Capítulo II: Política en materia preventiva. Capítulo III: Derechos y Obligaciones. Capítulo IV: Los Servicios de Prevención. Capítulo V: Participación de los Trabajadores. Capítulo VI: Obligaciones de los fabricantes, importadores y suministradores. Capítulo VII: Responsabilidades y Sanciones. b) Equipos de Protección. Conceptos básicos. Agentes que intervienen en la certificación de un EPI. Marco normativo. Clasificación. Ciclo de vida.",
+    "modulos": [
+     "PRLB"
+    ]
+   },
+   {
+    "tema": 4,
+    "epigrafe": "Decreto Legislativo 1/2006, de 28 de septiembre, por el que se aprueba el texto refundido de la Ley por la que se regulan los Servicios de Prevención, Extinción de Incendios y Salvamentos de la Comunidad de Madrid.",
+    "modulos": [
+     "DL106"
+    ]
+   },
+   {
+    "tema": 5,
+    "epigrafe": "Ley 17/2015, de 9 de julio, del Sistema Nacional de Protección Civil. Título I: Disposiciones Generales. Título II: Actuaciones del Sistema Nacional de Protección Civil (Capítulo III, Capítulo IV, y artículo 20 del Capítulo V). Título III: Los Recursos Humanos del Sistema Nacional de Protección Civil. Título IV: Competencias de los órganos de la Administración General del Estado (Artículos 37 y 38). Título V: Cooperación y coordinación. Título VI: Régimen sancionador (Artículos 43-46). Disposiciones adicionales primera y primera bis.",
+    "modulos": [
+     "SNPC"
+    ]
+   },
+   {
+    "tema": 6,
+    "epigrafe": "Territorio y red de infraestructuras de la Comunidad de Madrid. Medio físico. Medio natural. Municipios y demografía. Red de Carreteras. Red de Cercanías, Metro y Metro Ligero.",
+    "modulos": [
+     "TERMAD"
+    ]
+   },
+   {
+    "tema": 7,
+    "epigrafe": "Organización del Cuerpo de Bomberos de la Comunidad de Madrid. Los Servicios de Bomberos. Organización operativa: parques y recursos. Organización funcional: áreas técnicas.",
+    "modulos": [
+     "CBCM"
+    ]
+   },
+   {
+    "tema": 8,
+    "epigrafe": "Documento organización CECOP v0.0.",
+    "modulos": [
+     "CECOP"
+    ]
+   },
+   {
+    "tema": 9,
+    "epigrafe": "Anexo I, funcionamiento de la sala v3.0.",
+    "modulos": [
+     "SALA"
+    ]
+   },
+   {
+    "tema": 10,
+    "epigrafe": "IT.0141 Tipificación de los servicios en el Cuerpo de Bomberos de la Comunidad de Madrid.",
+    "modulos": [
+     "TIPIF"
+    ]
+   },
+   {
+    "tema": 11,
+    "epigrafe": "PT.0137 Procedimiento CERO activación.",
+    "modulos": [
+     "CERO"
+    ]
+   },
+   {
+    "tema": 12,
+    "epigrafe": "Procedimiento de activación en tentativa de suicidio.",
+    "modulos": [
+     "SUIC"
+    ]
+   },
+   {
+    "tema": 13,
+    "epigrafe": "Procedimiento de activación en entorno acuático.",
+    "modulos": [
+     "ACUA"
+    ]
+   },
+   {
+    "tema": 14,
+    "epigrafe": "PT.0117 Procedimiento de activación en incendios forestales.",
+    "modulos": [
+     "VEGA"
+    ]
+   },
+   {
+    "tema": 15,
+    "epigrafe": "Procedimiento Gestión de la Guardia INFOMA.",
+    "modulos": [
+     "GINFO"
+    ]
+   },
+   {
+    "tema": 16,
+    "epigrafe": "PT.0151 Comunicaciones en emergencias.",
+    "modulos": [
+     "COMEM"
+    ]
+   },
+   {
+    "tema": 17,
+    "epigrafe": "Comunicaciones en el Servicio de Bomberos. Conceptos básicos de telecomunicaciones: ondas y espectro electromagnético. Sistemas de radio. Modo repetidor y modo directo en las comunicaciones de radio. Sistemas de telefonía. Radios utilizadas en el Cuerpo de Bomberos: móviles, portátiles y accesorios. Conceptos básicos de comunicaciones y procedimientos radiotelefónicos en el Cuerpo de Bomberos de la Comunidad de Madrid.",
+    "modulos": [
+     "COMB"
+    ]
+   },
+   {
+    "tema": 18,
+    "epigrafe": "Fundamentos de la informática. Introducción a la informática y los ordenadores. Componentes del hardware. Software. Sistemas operativos. Sistemas de almacenamiento de datos. Redes informáticas. Internet. Correo electrónico. Seguridad informática. Aplicaciones de ofimática. Solución de problemas. El futuro de la informática.",
+    "modulos": [
+     "INFOR"
+    ]
+   },
+   {
+    "tema": 19,
+    "epigrafe": "Soporte Vital Básico (I): anatomía y fisiología del cuerpo humano. Nociones de Anatomía. Nociones de fisiología.",
+    "modulos": [
+     "SVB1"
+    ]
+   },
+   {
+    "tema": 20,
+    "epigrafe": "Soporte Vital Básico (II): conceptos para la actuación como primeros intervinientes. Introducción. Instrumentalización. Soporte Vital Básico pediátrico. Obstrucción de la vía aérea. Posición Lateral de Seguridad.",
+    "modulos": [
+     "SVB2"
+    ]
+   }
+  ],
+  "cam-bombero": [
+   {
+    "tema": 0,
+    "epigrafe": "No figura en el programa. Orden 877/2026, base octava, primer ejercicio: cuestionario psicotécnico de razonamiento abstracto y concreto, razonamiento espacial y medición de la atención.",
+    "modulos": [
+     "PSICOT"
+    ],
+    "titulo": "Psicotécnicos"
+   },
+   {
+    "tema": 1,
+    "epigrafe": "La Función Pública. a. Texto Refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre: Título 11: Artículos 8 al 12; Título II: Capítulo 1, Capítulo II, Capítulo III, artículos 47, 47bis, 48, 49 y 50 del Capítulo V, Capítulo VI; Título IV: Artículos 55, 56 y 59 al 68; Título VI: Artículos 85 al 92; Título VII; b. Ley 1/1986, de 10 de abril, de la Función Pública de la Comunidad de Madrid: Título IV: Capítulos I, II, VI, VII, X y XI.",
+    "modulos": [
+     "FPMAD"
+    ]
+   },
+   {
+    "tema": 2,
+    "epigrafe": "El principio de igualdad entre mujeres y hombres. La tutela contra la discriminación. El marco normativo de la igualdad de género, la protección integral contra la violencia de género y no discriminación de las personas LGTBI. Especial referencia a la Comunidad de Madrid.",
+    "modulos": [
+     "IGMAD"
+    ]
+   },
+   {
+    "tema": 3,
+    "epigrafe": "La Ley de Prevención de Riesgos Laborales y Equipos de Protección Individual: enfoque desde la perspectiva del Cuerpo de Bomberos. a. LPRL Exposición de Motivos. Capítulo I: Objeto, ámbito de aplicación y definiciones. Capítulo II: Política en materia preventiva. Capítulo III: Derechos y Obligaciones. Capítulo IV: Los Servicios de Prevención. Capítulo V: Participación de los Trabajadores. Capítulo VI: Obligaciones de los fabricantes, importadores y suministradores. Capítulo VII: Responsabilidades y Sanciones. b. Equipos de Protección. Conceptos básicos. Agentes que intervienen en la certificación de un EPI. Marco normativo. Clasificación. Ciclo de vida.",
+    "modulos": [
+     "PRLB"
+    ]
+   },
+   {
+    "tema": 4,
+    "epigrafe": "Decreto Legislativo 1/2006, de 28 de septiembre, por el que se aprueba el Texto Refundido de la Ley por la que se regulan los Servicios de Prevención, Extinción de Incendios y Salvamentos de la Comunidad de Madrid.",
+    "modulos": [
+     "DL106"
+    ]
+   },
+   {
+    "tema": 5,
+    "epigrafe": "Ley 17/2015, de 9 de julio, del Sistema Nacional de Protección Civil. Título I: Disposiciones Generales. Título II: Actuaciones del Sistema Nacional de Protección Civil (Capítulo III, Capítulo IV, y artículo 20 del Capítulo V). Título III: Los Recursos Humanos del Sistema Nacional de Protección Civil. Título IV: Competencias de los órganos de la Administración General del Estado (Artículos 37 y 38). Título V: Cooperación y coordinación. Título VI: Régimen sancionador (Artículos 43-46). Disposiciones adicionales primera y primera bis.",
+    "modulos": [
+     "SNPC"
+    ]
+   },
+   {
+    "tema": 6,
+    "epigrafe": "Acuerdo de 30 de abril de 2019, del Consejo de Gobierno, por el que se aprueba el Plan Territorial de Protección Civil de la Comunidad de Madrid. 1. Objeto y alcance (apartados 1.1, 1.2 y 1.4). 4. Estructura, organización y funciones. 5. Operatividad del plan [apartados 5.1 (5.1.2), 5.3, 5.4, 5.5].",
+    "modulos": [
+     "PLATER"
+    ]
+   },
+   {
+    "tema": 7,
+    "epigrafe": "Código Técnico de la Edificación. Documento Básico (SI) “Seguridad en caso de incendio”. Introducción (Objeto, Ámbito de aplicación y Criterios generales de aplicación); Sección Sl 5, Intervención de los Bomberos. Anejo SI-A Terminología. Documento de Apoyo al Documento Básico DADB-SI/4 Salida de edificio y espacio exterior seguro.",
+    "modulos": [
+     "CTESI"
+    ]
+   },
+   {
+    "tema": 8,
+    "epigrafe": "Territorio y red de infraestructuras de la Comunidad de Madrid. Medio físico. Medio natural. Municipios y demografía. Red de Carreteras. Red de Cercanías, Metro y Metro Ligero.",
+    "modulos": [
+     "TERMAD"
+    ]
+   },
+   {
+    "tema": 9,
+    "epigrafe": "Organización del Cuerpo de Bomberos de la Comunidad de Madrid. Los Servicios de Prevención, Extinción de Incendios y Salvamentos. El Servicio de Prevención y Extinción de Incendios y Salvamentos de la Comunidad de Madrid. Organización operativa: parques y recursos. Organización funcional: áreas técnicas.",
+    "modulos": [
+     "CBCM"
+    ]
+   },
+   {
+    "tema": 10,
+    "epigrafe": "Mecánica Básica. Introducción. Estructura de construcción. El motor. Sistema de alimentación. Sistema de escape. Sistema de lubricación y refrigeración. Sistemas eléctricos del automóvil. Sistema de transmisión. Ruedas y neumáticos. Sistema de dirección y suspensión. Sistema de frenado.",
+    "modulos": [
+     "MECA"
+    ]
+   },
+   {
+    "tema": 11,
+    "epigrafe": "Comunicaciones en el Servicio de Prevención, Extinción de Incendios y Salvamentos. Introducción. Conceptos básicos de telecomunicaciones: ondas y espectro electromagnético. Sistemas de radio. Modo repetidor y modo directo en las comunicaciones de radio. Sistemas de telefonía. Radios utilizadas en el CBCM: móviles, portátiles y accesorios. Conceptos básicos de comunicaciones y procedimientos radiotelefónicos en el CBCM.",
+    "modulos": [
+     "COMB"
+    ]
+   },
+   {
+    "tema": 12,
+    "epigrafe": "Soporte Vital Básico I: anatomía y fisiología del cuerpo humano. Introducción. Nociones de Anatomía: generalidades. Nociones de fisiología: generalidades.",
+    "modulos": [
+     "SVB1"
+    ]
+   },
+   {
+    "tema": 13,
+    "epigrafe": "Soporte Vital Básico II: conceptos para la actuación en primera intervención. Introducción. Instrumentalizar el SVB. Soporte Vital Básico pediátrico. Obstrucción de la vía aérea. Posición Lateral de Seguridad (PLS).",
+    "modulos": [
+     "SVB2"
+    ]
+   },
+   {
+    "tema": 14,
+    "epigrafe": "Psicología para intervinientes. Apoyo psicológico a víctimas. Preparación y apoyo psicológico a intervinientes. Gestión individual del riesgo.",
+    "modulos": [
+     "PSICO"
+    ]
+   },
+   {
+    "tema": 15,
+    "epigrafe": "Hidráulica, equipos e instalaciones asociadas. Introducción. Características físicas del agua. Movimiento de fluidos en conducciones forzadas. Bomba hidráulica. Curva característica de la instalación. Punto de funcionamiento. Evaluación de las necesidades de presión. Ecuación de línea. Bombeo en serie. Lanza de extinción. Espumas.",
+    "modulos": [
+     "HIDRA"
+    ]
+   },
+   {
+    "tema": 16,
+    "epigrafe": "Naturaleza del fuego, métodos de extinción y agentes extintores.",
+    "modulos": [
+     "FUEGO"
+    ]
+   },
+   {
+    "tema": 17,
+    "epigrafe": "Incendios en la edificación I. Conceptos. Introducción. Fuegos confinados. Incendios hiperventilados (sobrealimentados). Incendios ventilados. Incendios z infraventilados.",
+    "modulos": [
+     "EDIF1"
+    ]
+   },
+   {
+    "tema": 18,
+    "epigrafe": "Incendios en la edificación II. Introducción. Historia, base científica y estudios. Caudal táctico (CT). Técnicas de actuación en incendios confinados. Tendidos en incendios confinados. Manejabilidad del tramo de ataque. Supervivencia de víctimas en incendios. EPI y riesgos derivados del trabajo en incendios confinados.",
+    "modulos": [
+     "EDIF2"
+    ]
+   },
+   {
+    "tema": 19,
+    "epigrafe": "Incendios de Vegetación I: conceptos básicos. Introducción. La evolución de los incendios. Causas de los incendios. Conceptos generales sobre el fuego forestal. Selvicultura preventiva e infraestructuras de defensa frente a incendios forestales.",
+    "modulos": [
+     "VEG1"
+    ]
+   },
+   {
+    "tema": 20,
+    "epigrafe": "Incendios de Vegetación II: herramientas y seguridad. Introducción. Herramientas manuales. Seguridad en los Incendios Forestales.",
+    "modulos": [
+     "VEG2"
+    ]
+   },
+   {
+    "tema": 21,
+    "epigrafe": "Intervención con sustancias peligrosas RBQ I: conceptos básicos. Introducción. Estados de la Materia. Leyes de los gases ideales. Presión vapor. Densidad y densidad relativa. Viscosidad. Inflamabilidad. Solubilidad. Factor pH. Corrosividad. Toxicidad. Conceptos básicos de Riesgo biológico. Radiactividad y radiaciones ionizantes.",
+    "modulos": [
+     "RBQ1"
+    ]
+   },
+   {
+    "tema": 22,
+    "epigrafe": "Intervención con sustancias peligrosas RBQ II: identificación de sustancias. Introducción. Clasificación ADR. Identificación. Documentación.",
+    "modulos": [
+     "RBQ2"
+    ]
+   },
+   {
+    "tema": 23,
+    "epigrafe": "Construcción I: Edificación. Introducción. Acciones en la edificación. Materiales en la edificación. Principales elementos de la edificación.",
+    "modulos": [
+     "CONS1"
+    ]
+   },
+   {
+    "tema": 24,
+    "epigrafe": "Construcción II: apeos y entibaciones. Introducción. Apeo y apuntalamiento de construcciones. Entibaciones. Herramientas.",
+    "modulos": [
+     "CONS2"
+    ]
+   },
+   {
+    "tema": 25,
+    "epigrafe": "Rescate en accidentes de tráfico I: Herramientas y maniobras generales.",
+    "modulos": [
+     "RAT1"
+    ]
+   },
+   {
+    "tema": 26,
+    "epigrafe": "Rescate en accidentes de tráfico II: vehículos con nuevos propulsores. Introducción. Vehículos eléctricos. Vehículos de gas.",
+    "modulos": [
+     "RAT2"
+    ]
+   },
+   {
+    "tema": 27,
+    "epigrafe": "Trabajos verticales. Introducción. Física aplicada a los trabajos verticales. Materiales y herramientas en los trabajos verticales. Acceso y posicionamiento mediante cuerdas. Descenso asistido.",
+    "modulos": [
+     "VERT"
+    ]
+   },
+   {
+    "tema": 28,
+    "epigrafe": "Riesgo eléctrico. Nociones básicas de electricidad. Introducción. Circuito eléctrico. Tipos de corriente continua y alterna. Red eléctrica nacional. Distribución en baja tensión. Componentes de la derivación doméstica. Alumbrado público y señalización viaria.",
+    "modulos": [
+     "ELEC"
+    ]
+   },
+   {
+    "tema": 29,
+    "epigrafe": "Suministros de gas. Introducción. Tipos de gases. Características físicoquímicas y comportamiento. Instalaciones de distribución y suministro.",
+    "modulos": [
+     "GAS"
+    ]
+   },
+   {
+    "tema": 30,
+    "epigrafe": "Intervenciones con abejas. Introducción. Régimen jurídico de protección de las abejas. Conocimiento básico de la abeja y de la colmena. Ciclo reproductivo: la enjambrazón. Nociones básicas de comportamiento y manejo. Equipos de protección. Herramientas y material específico.",
+    "modulos": [
+     "ABEJ"
+    ]
+   },
+   {
+    "tema": 31,
+    "epigrafe": "Ascensores, escaleras y rampas mecánicas. Aperturas forzosas.",
+    "modulos": [
+     "ASCEN"
+    ]
+   },
+   {
+    "tema": 32,
+    "epigrafe": "Apeos de arbolado: motosierras. Introducción. Principales elementos de la motosierra. Cadena de corte. EPI para trabajo con motosierra.",
+    "modulos": [
+     "ARBOL"
+    ]
+   },
+   {
+    "tema": 33,
+    "epigrafe": "Actuación en conductas autolíticas. Introducción. Intervención por intento de suicidio. Relación con los servicios psicosociales.",
+    "modulos": [
+     "AUTOL"
+    ]
+   },
+   {
+    "tema": 34,
+    "epigrafe": "Rescate en medio acuático. Introducción. Hidrología. Embarcaciones a motor. Principios generales. Comunicación.",
+    "modulos": [
+     "RACU"
+    ]
+   },
+   {
+    "tema": 35,
+    "epigrafe": "Conducción segura en emergencias. Introducción. Normativa. Conducción segura. Intersecciones. Velocidad. Conducción en condiciones meteorológicas adversas. Prevención de accidentes. Acciones clave en emergencias.",
+    "modulos": [
+     "COND"
+    ]
+   }
+  ],
+  "ayto-salamanca-bombero": [
+   {
+    "tema": 0,
+    "epigrafe": "No figura en el programa. Bases de 2024, base 6.5, prueba de aptitud psíquica: cuestionarios, test o inventarios y entrevista semiestructurada basados en el perfil profesional del puesto.",
+    "modulos": [
+     "PSICOT"
+    ],
+    "titulo": "Psicotécnicos, personalidad y entrevista"
+   },
+   {
+    "tema": 1,
+    "epigrafe": "La Constitución Española de 1.978: Antecedentes, estructura y contenido. Derechos y deberes fundamentales de los españoles. La organización territorial del Estado: el Estado de las Autonomías: su significado. El Estatuto de Autonomía de Castilla y León.",
+    "modulos": [
+     "CE",
+     "AUTON",
+     "EACYL"
+    ],
+    "titulo": "Constitución y Estatuto de Autonomía"
+   },
+   {
+    "tema": 2,
+    "epigrafe": "La Administración Local. Concepto. Entidades que comprende. Principios constitucionales del Régimen Local Español. Órganos de gobierno municipales. El Alcalde: elección y competencias. El Ayuntamiento Pleno: atribuciones. La Comisión de Gobierno: Composición y competencias. Otros órganos.",
+    "modulos": [
+     "LOCAL"
+    ],
+    "titulo": "La Administración local"
+   },
+   {
+    "tema": 3,
+    "epigrafe": "El acto administrativo: concepto, elementos y clases. Términos y plazos. Requisitos. Eficacia. Nulidad y anulabilidad.",
+    "modulos": [
+     "LPAC"
+    ],
+    "titulo": "El acto administrativo"
+   },
+   {
+    "tema": 4,
+    "epigrafe": "Fases del procedimiento administrativo común: iniciación, ordenación, instrucción, finalización y ejecución.",
+    "modulos": [
+     "LPAC"
+    ],
+    "titulo": "El procedimiento administrativo"
+   },
+   {
+    "tema": 5,
+    "epigrafe": "El personal al servicio de la administración local. El ingreso en la función pública. La carrera administrativa y la provisión y remoción de puestos de trabajo. Adquisición y pérdida de la condición de funcionario. Las situaciones administrativas.",
+    "modulos": [
+     "TREBEP",
+     "LOCAL"
+    ],
+    "titulo": "El personal de la Administración local"
+   },
+   {
+    "tema": 6,
+    "epigrafe": "Derechos y deberes de los funcionarios locales. Régimen disciplinario. Sistema retributivo. Incompatibilidades. La seguridad social de los funcionarios de la administración local.",
+    "modulos": [
+     "TREBEP",
+     "SS"
+    ],
+    "titulo": "Derechos, deberes y Seguridad Social de los funcionarios"
+   },
+   {
+    "tema": 7,
+    "epigrafe": "Ordenanza Fiscal nº12, reguladora de la Tasa por la prestación del Servicio de Extinción de Incendios del Ayto. de Salamanca.",
+    "modulos": [
+     "TASA"
+    ],
+    "titulo": "Tasa del servicio de incendios"
+   },
+   {
+    "tema": 8,
+    "epigrafe": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales y su incidencia en los Servicios de Emergencias.",
+    "modulos": [
+     "LOPD"
+    ],
+    "titulo": "Protección de datos"
+   },
+   {
+    "tema": 9,
+    "epigrafe": "Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales.",
+    "modulos": [
+     "PRL"
+    ],
+    "titulo": "Prevención de riesgos laborales"
+   },
+   {
+    "tema": 10,
+    "epigrafe": "Ley 17/2015, de 9 de Julio, del Sistema Nacional de Protección Civil. Real Decreto 524/2023, de 20 de junio, por el que se aprueba la Norma Básica de Protección Civil.",
+    "modulos": [
+     "SNPC",
+     "NORMB"
+    ],
+    "titulo": "Sistema Nacional y Norma Básica de Protección Civil"
+   },
+   {
+    "tema": 11,
+    "epigrafe": "Real Decreto 393/2007, de 23 de marzo, por el que se aprueba la Norma Básica de Autoprotección de los centros, establecimientos y dependencias dedicados a actividades que puedan dar origen a situaciones de emergencia, y revisiones.",
+    "modulos": [
+     "AUTOP"
+    ],
+    "titulo": "Autoprotección"
+   },
+   {
+    "tema": 12,
+    "epigrafe": "Ley 4/2007, de 28 de marzo, de Protección Ciudadana de Castilla y León.",
+    "modulos": [
+     "PCCYL"
+    ],
+    "titulo": "Ley de Protección Ciudadana de Castilla y León"
+   },
+   {
+    "tema": 13,
+    "epigrafe": "Plan Territorial de Protección Civil de Castilla y León: PLANCAL. Planes de Protección Civil ante riesgos específicos: INUNcyl y MPcyl.",
+    "modulos": [
+     "PCCYL"
+    ],
+    "titulo": "PLANCAL, INUNcyl y MPcyl"
+   },
+   {
+    "tema": 14,
+    "epigrafe": "Real Decreto 314/2006, de 17 de marzo, Código Técnico de la Edificación. «Documento (SI) de Seguridad en caso de Incendio». Anejo SI A «Terminología». «Documento (SUA) de Seguridad de Utilización y Accesibilidad» Sección SUA 1, Seguridad frente al riesgo de caídas y Sección SUA 4, Seguridad frente al riesgo causado por iluminación inadecuada.",
+    "modulos": [
+     "CTESI",
+     "SUA"
+    ],
+    "titulo": "Código Técnico: incendios, caídas e iluminación"
+   },
+   {
+    "tema": 15,
+    "epigrafe": "Real Decreto 513/2017, de 22 de mayo, Reglamento de instalaciones de protección contra incendios. sistemas de abastecimiento de agua contra incendios, hidrantes, bocas de incendios, columnas secas, extintores, instalaciones de detección de incendios, sistemas de alarma de incendio, sistemas de extinción automática de incendios, ascensores de emergencia, luces de emergencia y señalización.",
+    "modulos": [
+     "RIPCI"
+    ],
+    "titulo": "Instalaciones de protección contra incendios"
+   },
+   {
+    "tema": 16,
+    "epigrafe": "Real Decreto 2267/2004, de 3 de diciembre, Reglamento de Seguridad contra Incendios en los Establecimientos Industriales. Objeto y ámbito de aplicación. Condiciones y requisitos que deben satisfacer los establecimientos industriales en relación con su seguridad contra incendios.",
+    "modulos": [
+     "RSCIEI"
+    ],
+    "titulo": "Incendios en establecimientos industriales: reglamento"
+   },
+   {
+    "tema": 17,
+    "epigrafe": "Vocabulario contra incendios según UNE-EN ISO 13943.",
+    "modulos": [
+     "VOCAB"
+    ],
+    "titulo": "Vocabulario contra incendios"
+   },
+   {
+    "tema": 18,
+    "epigrafe": "El calor y la temperatura. La propagación del calor, formas. Los efectos del calor en sólidos, líquidos y gases. Conceptos generales. Características.",
+    "modulos": [
+     "CALOR"
+    ],
+    "titulo": "Calor y temperatura"
+   },
+   {
+    "tema": 19,
+    "epigrafe": "Teoría del fuego. Condiciones para que se produzca y se propague un fuego. Productos de la combustión. Condiciones de extinción. Clasificación de los fuegos según su naturaleza, la del combustible, velocidad de propagación, dimensiones, forma y lugar de desarrollo.",
+    "modulos": [
+     "FUEGO",
+     "CALOR"
+    ],
+    "titulo": "Teoría del fuego"
+   },
+   {
+    "tema": 20,
+    "epigrafe": "Hidráulica para bomberos. Concepto de fluido, densidad, caudal, presión estática y presión dinámica. Hidrostática. Hidrodinámica. Ecuación de continuidad. Ecuación de Bernoulli. Ecuación de descarga. Instalaciones hidráulicas de extinción con agua. Principios de funcionamiento de la lanza. Pérdidas de carga. Características de las bombas centrífugas. Curva característica de una bomba. Punto de funcionamiento de una instalación. Acoplamiento de bombas. Instalaciones y sus características. El agua. Características térmicas del agua. Procedimientos de actuación con agua.",
+    "modulos": [
+     "HIDRA"
+    ],
+    "titulo": "Hidráulica"
+   },
+   {
+    "tema": 21,
+    "epigrafe": "Instalaciones de espuma. Instalaciones de extinción con espuma. Clases de espumógenos. Espumógeno, espumante y espuma. Proporcionadores o dosificadores de espuma. Características técnicas de los proporcionadores. Las lanzas de espuma. Instalaciones básicas de espumas. Cálculo de presiones. Cálculo del consumo de espumógeno. Tasas y tiempo de aplicación de espumas. Otros agentes extintores y su empleo.",
+    "modulos": [
+     "ESPUM"
+    ],
+    "titulo": "Espumas y otros agentes extintores"
+   },
+   {
+    "tema": 22,
+    "epigrafe": "Equipos, vehículos y materiales. Clases y características de los vehículos de los servicios de bomberos, partes, mantenimiento, revisiones y averías. Materiales de extinción y achique, escaleras manuales, cámaras térmicas, detectores de gases.",
+    "modulos": [
+     "VEHIC"
+    ],
+    "titulo": "Equipos, vehículos y materiales"
+   },
+   {
+    "tema": 23,
+    "epigrafe": "Equipos de Protección Individual para bomberos: Objetivos. La seguridad y los bomberos. Los equipos de protección individual (EPI). La protección de la cabeza. La protección del cuerpo. La protección de manos y pies. Clasificación de los equipos de protección personal para bomberos.",
+    "modulos": [
+     "EPIB",
+     "PRLB"
+    ],
+    "titulo": "Equipos de protección individual"
+   },
+   {
+    "tema": 24,
+    "epigrafe": "Desencarcelación. Equipos de intervención. Equipos de protección personal. Herramientas de separación, elevación, estabilización y corte. Estructuras y componentes de los vehículos. Estructuras de soporte. Energía cinética en la colisión de vehículos. Elementos complementarios. Dispositivos especiales, pretensores y airbags. Técnicas de desencarcelación. Vehículos especiales, eléctricos, de hidrógeno, híbridos y otros.",
+    "modulos": [
+     "RAT1",
+     "RAT2"
+    ],
+    "titulo": "Desencarcelación"
+   },
+   {
+    "tema": 25,
+    "epigrafe": "Trabajos de rescate en altura y en espacios confinados. Materiales: Cuerdas, cintas, placas de reparto, arneses, descensores, bloqueadores, anticaídas, anclajes, disipadores o absorbedores de energía, poleas, trípodes, tornos, camillas y triángulos de evacuación. Técnicas: Anclajes, nudos básicos (ocho, ocho doble seno, nueve, as de guía, gaza simple, ballestrinque), nudos de unión (ocho, pescador doble, nudo de cinta). Desviadores y poleas. Conceptos físicos de las poleas: Polea fija, polea móvil. Líneas de vida. El factor de caída.",
+    "modulos": [
+     "CONFI",
+     "VERT"
+    ],
+    "titulo": "Rescate en altura y espacios confinados"
+   },
+   {
+    "tema": 26,
+    "epigrafe": "Intervenciones de rescate en el medio acuático. Elementos de riesgos en ríos, tipología y curso de los ríos. Material, EPI y embarcaciones para intervenciones en el medio acuático. Técnicas de rescate acuático y de cruce de ríos. Técnicas de control de aguas.",
+    "modulos": [
+     "RACU"
+    ],
+    "titulo": "Rescate acuático"
+   },
+   {
+    "tema": 27,
+    "epigrafe": "Incendios en entornos urbanos. Factores. Incidentes. Objetivos, técnicas y procedimientos de intervención. Incendios en vivienda, edificios de gran altura, aparcamientos subterráneos. Precauciones y medidas a adoptar como criterios generales en la extinción y ventilación de incendios. Conceptos básicos de investigación de incendios.",
+    "modulos": [
+     "URBAN",
+     "EDIF1",
+     "EDIF2"
+    ],
+    "titulo": "Incendios urbanos"
+   },
+   {
+    "tema": 28,
+    "epigrafe": "Incendios industriales. Características y tipología de incendios industriales. Riesgos en los diferentes sectores de la madera, papel, fibras y productos textiles, industria química, líquidos inflamables, plásticos y gomas, metal, congelados y similares, alimentación y otros. Estrategia, táctica y operativa en la extinción de incendios industriales.",
+    "modulos": [
+     "INDUS"
+    ],
+    "titulo": "Incendios industriales"
+   },
+   {
+    "tema": 29,
+    "epigrafe": "Intervención en incendios de vegetación. Comportamiento del incendio forestal. Seguridad y prevención de riesgos en incendios forestales. Autoprotección. Extinción, operaciones, métodos y formas de realizar el combate de incendios forestales. Vehículos autobomba y tendidos de mangueras. Herramientas manuales habituales en incendios forestales. Trabajos a realizar con esas herramientas.",
+    "modulos": [
+     "VEG1",
+     "VEG2"
+    ],
+    "titulo": "Incendios de vegetación"
+   },
+   {
+    "tema": 30,
+    "epigrafe": "Mercancías peligrosas. Conceptos básicos. Su transporte y distribución. Reglamentos y normativas sobre el transporte de mercancías peligrosas. Características de peligrosidad. Clasificación, identificación y señalización. Código de identificación de riesgos. Etiquetas de peligro. Normas de actuación y medidas a adoptar en caso de siniestro. Explosiones físicas, bleve y boil-over.",
+    "modulos": [
+     "MMPPB",
+     "RBQ1",
+     "RBQ2"
+    ],
+    "titulo": "Mercancías peligrosas"
+   },
+   {
+    "tema": 31,
+    "epigrafe": "Control de emergencias varias. Equipos, herramientas y procedimientos de actuación en: Servicios generales de un edificio, achiques de agua, cortes de suministros urbanos de agua potable, depuración/aguas residuales, de corriente eléctrica, de gas o de telefonía, liberación de personas atrapadas en maquinarias, ascensores o escaleras mecánicas, apertura de puertas e intervenciones con animales (abejas, avispas, perros, gatos, reptiles, aves, etc.).",
+    "modulos": [
+     "VARIAS",
+     "ELEC",
+     "GAS",
+     "ASCEN",
+     "ABEJ"
+    ],
+    "titulo": "Emergencias varias"
+   },
+   {
+    "tema": 32,
+    "epigrafe": "Comunicaciones. Fundamentos de las comunicaciones. Tipos de redes y equipos de comunicación. Modalidades de comunicación. Recomendaciones y normas para el uso de las transmisiones. Características de las comunicaciones en actuaciones de bomberos. Localización y mediciones mediante el empleo del GPS.",
+    "modulos": [
+     "GPSB",
+     "COMB"
+    ],
+    "titulo": "Comunicaciones y GPS"
+   },
+   {
+    "tema": 33,
+    "epigrafe": "Socorrismo: Definición. Normas generales de actuación ante un accidente. Anatomía y fisiología humana: Sistemas respiratorios, cardiocirculatorio y locomotor. Reanimación cardio pulmonar. Heridas y hemorragias: Clasificación y comportamiento. Quemaduras: Clasificación, manejo y complicaciones. Fracturas y luxaciones: Clasificación, manejo. Especial mención a: Traumatismo craneal, traumatismo de columna, politraumatizado. Definición, manejo y complicaciones.",
+    "modulos": [
+     "TRAUM",
+     "SVB1",
+     "SVB2"
+    ],
+    "titulo": "Socorrismo"
+   },
+   {
+    "tema": 34,
+    "epigrafe": "Conocimientos básicos sobre edificios y construcciones. Lesiones de los edificios. Tipos de esfuerzos, materiales y tipos de construcción, propiedades de los materiales de construcción, elementos estructurales, de compartimentación y de comunicación vertical. Conceptos generales sobre la patología de la edificación. Acción del fuego sobre las estructuras y actuaciones preventivas. Apeos, apuntalamientos y entibaciones. Elementos, condiciones constructivas, precauciones y normas generales para disponer un apeo de urgencia.",
+    "modulos": [
+     "PATOL",
+     "CONS1",
+     "CONS2"
+    ],
+    "titulo": "Edificios, daños y apeos"
+   },
+   {
+    "tema": 35,
+    "epigrafe": "Las ciudades Patrimonio de la Humanidad de España. Los cascos históricos como patrimonio a proteger. Riesgos y medidas de autoprotección en los cascos históricos. Intervenciones en emergencias en Patrimonio Históricos. Museos, Pinacotecas, Archivos y Bibliotecas.",
+    "modulos": [
+     "PATRI"
+    ],
+    "titulo": "Ciudades Patrimonio y cascos históricos"
+   },
+   {
+    "tema": 36,
+    "epigrafe": "Nociones básicas de calidad: modelos. Procesos y gestión por procesos: Definición, clasificación, mapa de procesos y fichas de descripción de procesos. Modelo ISO 9001:2015 para la gestión de los procesos.",
+    "modulos": [
+     "CAL"
+    ],
+    "titulo": "Calidad y procesos"
+   },
+   {
+    "tema": 37,
+    "epigrafe": "La dirección por objetivos. Características, conceptos y proceso. La evaluación del desempeño y del rendimiento: Concepto, diferencias, objetivos y criterios de evaluación.",
+    "modulos": [
+     "MOTIV",
+     "CAL"
+    ],
+    "titulo": "Dirección por objetivos y evaluación"
+   },
+   {
+    "tema": 38,
+    "epigrafe": "La motivación como satisfacción de necesidades: Teorías y técnicas de motivación. Herramientas de motivación. La comunicación: Componentes, tipos de comunicación en la organización, obstáculos y técnicas para vencerlos.",
+    "modulos": [
+     "MOTIV"
+    ],
+    "titulo": "Motivación y comunicación"
+   },
+   {
+    "tema": 39,
+    "epigrafe": "Igualdad de Género: conceptos generales. III Plan de Igualdad de Oportunidades entre Mujeres y Hombres de la ciudad de Salamanca.",
+    "modulos": [
+     "IGUAL"
+    ],
+    "titulo": "Igualdad de género"
+   },
+   {
+    "tema": 40,
+    "epigrafe": "Violencia de Género: marco conceptual. Prevención. Normativa. Recursos asistenciales.",
+    "modulos": [
+     "IGUAL"
+    ],
+    "titulo": "Violencia de género"
+   },
+   {
+    "tema": 101,
+    "epigrafe": "El municipio de Salamanca: Principales características geográficas y económicas.",
+    "modulos": [
+     "TERSAL"
+    ],
+    "titulo": "El municipio de Salamanca"
+   },
+   {
+    "tema": 102,
+    "epigrafe": "Localización y características de las zonas industriales del municipio de Salamanca en relación con las actuaciones del Servicio de Prevención y Extinción de Incendios.",
+    "modulos": [
+     "TERSAL"
+    ],
+    "titulo": "Zonas industriales"
+   },
+   {
+    "tema": 103,
+    "epigrafe": "Principales infraestructuras culturales del municipio de Salamanca, uso, localización y acceso.",
+    "modulos": [
+     "TERSAL"
+    ],
+    "titulo": "Infraestructuras culturales"
+   },
+   {
+    "tema": 104,
+    "epigrafe": "Viario público del término municipal, los barrios y edificios más relevantes. Sentido de circulación para vehículos de motor de las vías públicas del término municipal en relación con las actuaciones del Servicio de Prevención y Extinción de Incendios.",
+    "modulos": [
+     "TERSAL"
+    ],
+    "titulo": "Calles, barrios y edificios"
+   },
+   {
+    "tema": 105,
+    "epigrafe": "Vías y accesos a la ciudad de salamanca en relación con los municipios del alfoz. Para la elaboración del cuestionario de la prueba del conocimiento del territorio y entorno urbano se tomará como principal referencia para su elaboración los contenidos recogidos en los mapas de la base de datos de Catastro y de OpenStreetMaps.",
+    "modulos": [
+     "TERSAL"
+    ],
+    "titulo": "Vías y accesos"
+   }
+  ],
+  "asturias-bombero": [
+   {
+    "tema": 0,
+    "epigrafe": "No figura en el programa. Sale de las bases: Resolución de 4 de diciembre de 2026 (BOPA de 11 de diciembre), 159 plazas.",
+    "modulos": [
+     "ASGUIA"
+    ],
+    "titulo": "Requisitos, pruebas físicas y baremo"
+   },
+   {
+    "tema": 1,
+    "epigrafe": "La Constitución española de 1978: Título Preliminar; De los derechos y deberes fundamentales (Título I); De la organización territorial del Estado (Título VIII).",
+    "modulos": [
+     "CE"
+    ],
+    "titulo": "Constitución: principios, derechos y territorio"
+   },
+   {
+    "tema": 2,
+    "epigrafe": "El Estatuto de Autonomía del Principado de Asturias: Título Preliminar; De los órganos institucionales y auxiliares del Principado de Asturias (Título II y Título II bis).",
+    "modulos": [
+     "ASEST"
+    ],
+    "titulo": "Estatuto de Autonomía"
+   },
+   {
+    "tema": 3,
+    "epigrafe": "La Ley del Principado de Asturias 2/2023, de 15 de marzo, de Empleo Público: Clases de empleados públicos (Título II); Derechos y deberes (Título VIII); Regulación en materia de jornada, horario, vacaciones, permisos y régimen de ausencias en la Administración del Principado de Asturias: Jornada: Acuerdo de Consejo de Gobierno de 24 de mayo de 2019 (BOPA de 27/05/2019); Horario, vacaciones, permisos y régimen de ausencias: Acuerdo de Consejo de Gobierno de 30 de abril de 2013 (BOPA de 03/05/2013), modificado por sendos Acuerdos de 27 de enero de 2016 (BOPA de 29/01/2016).",
+    "modulos": [
+     "ASEMP"
+    ],
+    "titulo": "Empleo público, jornada y permisos"
+   },
+   {
+    "tema": 4,
+    "epigrafe": "Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales. Principios de protección de datos; Derechos de las personas.",
+    "modulos": [
+     "LOPD"
+    ],
+    "titulo": "Protección de datos"
+   },
+   {
+    "tema": 5,
+    "epigrafe": "La Ley del Principado de Asturias 2/2011, de 11 de marzo, para la igualdad de mujeres y hombres y la erradicación de la violencia de género.",
+    "modulos": [
+     "ASIGU"
+    ],
+    "titulo": "Igualdad y violencia de género"
+   },
+   {
+    "tema": 6,
+    "epigrafe": "Ley 9/2001, de 15 de octubre, de creación de la Entidad Pública Bomberos del Principado de Asturias.",
+    "modulos": [
+     "ASBOM"
+    ],
+    "titulo": "Ley 9/2001: Bomberos del Principado"
+   },
+   {
+    "tema": 7,
+    "epigrafe": "Ley 1/2013, de 24 de mayo, de medidas de reestructuración del sector público autonómico. Creación del Servicio de Emergencias del Principado de Asturias: Disposiciones generales, organización, régimen jurídico, disposición adicional primera y segunda.",
+    "modulos": [
+     "ASSEP"
+    ],
+    "titulo": "Ley 1/2013: creación del SEPA"
+   },
+   {
+    "tema": 8,
+    "epigrafe": "Decreto 55/2016, de 5 de octubre, por el que se regula la estructura y funcionamiento del Servicio de Emergencias del Principado de Asturias.",
+    "modulos": [
+     "ASSEP"
+    ],
+    "titulo": "Decreto 55/2016: cómo funciona el SEPA"
+   },
+   {
+    "tema": 9,
+    "epigrafe": "La ley 17/2015 de 9 de julio del Sistema Nacional de Protección Civil. Idea General.",
+    "modulos": [
+     "SNPC"
+    ],
+    "titulo": "Sistema Nacional de Protección Civil"
+   },
+   {
+    "tema": 10,
+    "epigrafe": "Plan Territorial de Protección Civil para el Principado de Asturias (PLATERPA). Planes especiales: INFOPA, PLAMERPA, PLANIMPA, PLACAMPA, PLAQUIMPA y Plan de Protección Civil ante el riesgo de nevadas en el Principado de Asturias.",
+    "modulos": [
+     "ASPLAN"
+    ],
+    "titulo": "PLATERPA y planes especiales"
+   },
+   {
+    "tema": 11,
+    "epigrafe": "Real Decreto 513/2017, de 22 de mayo, por el que se aprueba el Reglamento de instalaciones de protección contra incendios.",
+    "modulos": [
+     "RIPCI"
+    ],
+    "titulo": "Instalaciones de protección contra incendios"
+   },
+   {
+    "tema": 12,
+    "epigrafe": "Ley 31/1995, de 8 de noviembre, de prevención de riesgos laborales. Real Decreto 39/1997, de 17 de enero, por el que se aprueba el Reglamento de los Servicios de Prevención.",
+    "modulos": [
+     "PRL",
+     "ASRSP"
+    ],
+    "titulo": "Prevención de riesgos laborales"
+   },
+   {
+    "tema": 13,
+    "epigrafe": "Red regional de espacios naturales protegidos del Principado de Asturias: Los Parques, las Reservas Naturales Integrales, las Reservas Naturales Parciales, los Monumentos Naturales y los Paisajes Protegidos (Decreto 38/1994, de 19 de mayo, por el que se aprueba el Plan de Ordenación de los recursos naturales del Principado de Asturias). Masas forestales prioritarias en el Principado de Asturias.",
+    "modulos": [
+     "ASNAT"
+    ],
+    "titulo": "Espacios naturales protegidos"
+   },
+   {
+    "tema": 14,
+    "epigrafe": "Geografía asturiana: relieve. Macizos, cordilleras, picos. La población y su distribución. Los concejos y pueblos. Red de carreteras del Principado de Asturias: nacionales, regionales, comarcales, locales y de primer orden. Ubicación geográfica de los Parques de Bomberos de la Entidad Pública Bomberos del Principado de Asturias.",
+    "modulos": [
+     "ASGEO"
+    ],
+    "titulo": "Geografía, carreteras y parques de bomberos"
+   },
+   {
+    "tema": 15,
+    "epigrafe": "Teoría del fuego. Conceptos básicos del fuego: Análisis de los elementos de un incendio. Tipos de fuego. Transmisión del calor. Productos de la combustión. Comportamiento de la materia según su estado físico. Pirolisis. Inflamabilidad de los gases de incendios. Fuentes de ignición. Procesos de combustión: formación de los gases del incendio. Tipos de llama. Tipo de gases del incendio, concentraciones máximas admisibles.",
+    "modulos": [
+     "FUEGO",
+     "CALOR"
+    ],
+    "titulo": "Teoría del fuego"
+   },
+   {
+    "tema": 16,
+    "epigrafe": "Fuegos de túneles: Movimiento natural del aire en los túneles, instalaciones de un túnel, sistemas de ventilación forzada en los túneles, efectos de la ventilación forzada en el comportamiento del humo. Sistemas de evacuación de los túneles. Planificación y medidas de prevención en túneles. Problemática, principios de intervención y procedimientos de actuación. Equipos de protección respiratoria para intervención en túneles.",
+    "modulos": [
+     "TUNEL"
+    ],
+    "titulo": "Fuegos en túneles"
+   },
+   {
+    "tema": 17,
+    "epigrafe": "Control y extinción de incendios estructurales: fases de desarrollo de un incendio estructural; incendios limitados por el combustible o por la ventilación; fenómenos violentos en un incendio estructura; elementos que influyen en el desarrollo de un incendio estructural; Generalidades de extinción con agua en los incendios estructurales; extinción de un incendio estructural; métodos de extinción en los incendios estructurales. Medidas de seguridad en las intervenciones por incendios estructurales.",
+    "modulos": [
+     "URBAN",
+     "EDIF1",
+     "EDIF2"
+    ],
+    "titulo": "Incendios estructurales"
+   },
+   {
+    "tema": 18,
+    "epigrafe": "Control y extinción de incendios industriales: características de los incendios industriales; tipos de construcción en los almacenes industriales; intervención en incendios industriales; el agua como agente extintor; Técnicas de extinción con agua; La espuma como agente extintor; Técnicas de extinción con espuma; Tendidos industriales; la ventilación; técnicas de ventilación. Medidas de seguridad en las intervenciones por incendios industriales.",
+    "modulos": [
+     "INDUS",
+     "ESPUM"
+    ],
+    "titulo": "Incendios industriales"
+   },
+   {
+    "tema": 19,
+    "epigrafe": "Control y extinción de incendios forestales I: Concepto de incendio forestal, Incendios de interfaz urbano-forestal e interfaz rural-forestal; Clasificación de los incendios forestales; Partes, morfología y formas de propagación; Transmisión del calor en los incendios forestales. Tipos de incendios forestales según patrón básico de propagación: topográficos, dominados por el viento, convectivos; Factores que determinan el comportamiento del fuego actual y previsto. Interpretación de las columnas del incendio forestal.",
+    "modulos": [
+     "VEG1"
+    ],
+    "titulo": "Incendios forestales I"
+   },
+   {
+    "tema": 20,
+    "epigrafe": "Control y extinción de incendios forestales II: Métodos de intervención en incendios forestales: ataque directo, ataque indirecto, contrafuego, otros medios y técnicas de extinción. Intervención con medios aéreos en incendios forestales: clasificación y características; técnicas de trabajo con medios aéreos. Medidas de seguridad en las intervenciones por incendios forestales.",
+    "modulos": [
+     "VEG2",
+     "AEREO"
+    ],
+    "titulo": "Incendios forestales II"
+   },
+   {
+    "tema": 21,
+    "epigrafe": "Control de himenópteros. Tipos. Intervención en enjambres; intervenciones en el medio natural; intervenciones en edificios. Resolución de 4 de agosto de 2020, de la Consejería de Medio Rural y Cohesión Territorial, por la que se aprueba al Plan de Actuación para la detección y control del avispón asiático en el Principado de Asturias.",
+    "modulos": [
+     "ABEJ",
+     "ASAVI"
+    ],
+    "titulo": "Abejas, avispas y avispón asiático"
+   },
+   {
+    "tema": 22,
+    "epigrafe": "Excarcelación: componentes, funcionamiento y mantenimiento básico, equipos de intervención, estructuras y componentes de los vehículos, sistemas de seguridad (airbag). Intervención en vehículos de última generación y distintas fuentes de energía para su propulsión. Técnicas de excarcelación.",
+    "modulos": [
+     "RAT1",
+     "RAT2"
+    ],
+    "titulo": "Excarcelación"
+   },
+   {
+    "tema": 23,
+    "epigrafe": "Hidráulica. Concepto de presión. Presión hidrostática. Presión atmosférica. Hidrodinámica. Caudal, unidades. Efecto venturi. Pérdidas de carga. Golpe de ariete.",
+    "modulos": [
+     "HIDRA"
+    ],
+    "titulo": "Hidráulica"
+   },
+   {
+    "tema": 24,
+    "epigrafe": "Distintas clases de bombas. Aspiración e impulsión. La bomba centrífuga: características y elementos principales. El proceso de aspiración. Cavitación. Bombas de alta presión",
+    "modulos": [
+     "HIDRA"
+    ],
+    "titulo": "Bombas"
+   },
+   {
+    "tema": 25,
+    "epigrafe": "Agentes extintores: Tipos de extinción. Aguas, Espumas, Polvos químicos, Geles, Anhídrido carbónico, Inertes: Usos. Características extintoras y aplicaciones. Tipo de extintores: portátiles y móviles.",
+    "modulos": [
+     "FUEGO",
+     "HIDRA",
+     "ESPUM"
+    ],
+    "titulo": "Agentes extintores"
+   },
+   {
+    "tema": 26,
+    "epigrafe": "Hidrantes. Bocas de incendio equipadas. Columna seca. Mangueras. Sistemas de unión entre mangueras. Bifurcaciones. Reducciones.",
+    "modulos": [
+     "RIPCI",
+     "VEHIC",
+     "EDIF2"
+    ],
+    "titulo": "Hidrantes, BIE y mangueras"
+   },
+   {
+    "tema": 27,
+    "epigrafe": "Corrientes eléctricas. Intensidad de corriente. Resistencia. Energía y potencia de la corriente eléctrica. Descripción de la red eléctrica: centros de transformación, caja general de protección, línea repartidora y cuadro de distribución de la vivienda. Acción general de la corriente sobre el cuerpo humano. Sistemas de protección contra accidentes eléctricos. Puesta a tierra.",
+    "modulos": [
+     "ELEC"
+    ],
+    "titulo": "Electricidad"
+   },
+   {
+    "tema": 28,
+    "epigrafe": "Servicios generales de la población. Red de agua. Red de gas. Instalación eléctrica. Alcantarillado.",
+    "modulos": [
+     "VARIAS",
+     "GAS",
+     "ELEC",
+     "CONS1"
+    ],
+    "titulo": "Agua, gas, luz y alcantarillado"
+   },
+   {
+    "tema": 29,
+    "epigrafe": "Explosiones por deflagración: esencia de las explosiones, tipos de explosiones según su origen, características y estado de la sustancia involucrada, explosiones físicas, reacciones químicas que dan lugar a explosiones, deflagraciones de gases y vapores, deflagraciones de polvos en suspensión, deflagraciones de líquidos nebulizados, deflagraciones de mezclas híbridas de polvo y gas, deflagraciones en fases condensadas, detonaciones, técnicas de prevención y neutralización de explosiones.",
+    "modulos": [
+     "EXPLO"
+    ],
+    "titulo": "Explosiones"
+   },
+   {
+    "tema": 30,
+    "epigrafe": "Características específicas de los gases combustibles: concepto, propiedades, límites de inflamabilidad, deflagración, bleve. Origen, manipulación y transporte de los gases combustibles: gases manufacturados, aires carburados, gas natural. Almacenamiento, transporte y uso del gas natural. Gases licuados del petróleo: obtención y propiedades, almacenamiento, transporte y distribución. Acetileno.",
+    "modulos": [
+     "GAS",
+     "GASCO"
+    ],
+    "titulo": "Gases combustibles"
+   },
+   {
+    "tema": 31,
+    "epigrafe": "Equipos básicos de intervención. Componentes, funcionamiento y mantenimiento básico de: equipos de protección respiratoria, cojines neumáticos, equipos de ventilación, equipos de demolición, equipos para actuación en accidentes de mercancías peligrosas, equipos de detección, equipos especiales de visión.",
+    "modulos": [
+     "EPIB",
+     "VEHIC"
+    ],
+    "titulo": "Equipos básicos de intervención"
+   },
+   {
+    "tema": 32,
+    "epigrafe": "Sustancias peligrosas. Acuerdo europeo sobre el transporte internacional de mercancías peligrosas por carretera (ADR-2011): definiciones, clases de mercancías peligrosas, marcadas y etiquetadas de bultos, etiquetadas mediante placas-etiquetas y paneles naranja de los contenedores, cisternas y vehículos; números de peligro; documentos que deben llevarse a bordo del vehículo. Seguridad personal en las intervenciones. Factores de influencia. Técnicas de intervención y procedimientos.",
+    "modulos": [
+     "MMPPB",
+     "RBQ1",
+     "RBQ2"
+    ],
+    "titulo": "Sustancias peligrosas"
+   },
+   {
+    "tema": 33,
+    "epigrafe": "Estructura de un edificio: concepto y elementos que la componen. Cargas naturales, sobrecargas de uso y cargas accidentales. Los diferentes estados de tensión: compresión, tracción, flexión, corte y torsión. Materiales empleados en la construcción. Características que definen el comportamiento ante el fuego de los elementos constructivos y materiales. Apeos: definición, objeto, condiciones, clases, recomendaciones específicas, acuerdos y apoyos. Apeos con madera, con acero, con macizo y mixtos. Grietas. Real Decreto 314/2006 de 17 de marzo: Articulo 11: exigencias básicas de seguridad en caso de incendio.",
+    "modulos": [
+     "CONS1",
+     "CONS2",
+     "PATOL",
+     "CTESI"
+    ],
+    "titulo": "Construcción y apeos"
+   },
+   {
+    "tema": 34,
+    "epigrafe": "Primeros auxilios: introducción al socorrismo. Principios generales, Valoración de lesionado. Lesiones por exposición al calor: síncope, calambres, agotamiento, insolación, golpe de calor. Quemaduras: valoración y tratamientos. Hemorragias: externas o internas, control y diagnóstico. Traumatismos músculo-esqueléticos, craneoencefálicos y de columna, en tórax y abdomen. El estado de shok: tipos, signos y síntomas; manejo general. Asfixias: Por obstrucción de la vía aérea, por sumersión en agua, por inhalación de humos o gases, Reanimación cardiopulmonar. Reanimación cardiopulmonar en lactantes y niños.",
+    "modulos": [
+     "SVB2",
+     "TRAUM",
+     "SOCOR"
+    ],
+    "titulo": "Primeros auxilios"
+   },
+   {
+    "tema": 35,
+    "epigrafe": "Operaciones de rescate en entornos urbanos e industriales: técnicas de ascenso y descenso de heridos mediante cuerdas. Acceso al herido mediante cuerdas. Polipastos. Contrapesos. SAS. Principales materiales empleados en rescate urbano e industrial.",
+    "modulos": [
+     "VERT",
+     "CONFI"
+    ],
+    "titulo": "Rescate urbano e industrial"
+   },
+   {
+    "tema": 36,
+    "epigrafe": "Motores diesel y gasolina: componentes, funcionamiento, distribución, engrase, refrigeración y alimentación. Electricidad del automóvil: instalación eléctrica y equipamiento eléctrico.",
+    "modulos": [
+     "MECA"
+    ],
+    "titulo": "Motores y electricidad del automóvil"
+   },
+   {
+    "tema": 37,
+    "epigrafe": "Cadena cinemática: embrague, caja de cambio, transmisiones, puentes diferenciales, caja transfer, y tomas de fuerza (tracción 4x4). Dirección, suspensión, frenos, bastidor, ruedas y neumáticos. Conducción de seguridad.",
+    "modulos": [
+     "MECA",
+     "COND"
+    ],
+    "titulo": "Transmisión, frenos y conducción"
+   }
+  ]
+ }
+}

@@ -1,0 +1,242 @@
+[
+ {
+  "id": "EDIF1-001",
+  "pregunta": "Motor del incendio",
+  "respuesta": "Los combustibles que aportan la mayor parte de la energía.",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.1",
+  "seccion": "1. Palabras básicas",
+  "nivel": "basico"
+ },
+ {
+  "id": "EDIF1-002",
+  "pregunta": "Potencia de incendio: ¿en qué unidad se mide?",
+  "respuesta": "En MW, que equivalen a MJ/s.",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.5",
+  "seccion": "1. Palabras básicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-003",
+  "pregunta": "Carga de fuego: ¿qué es y en qué se mide?",
+  "respuesta": "La energía total que podría liberarse. En MJ.",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.6",
+  "seccion": "1. Palabras básicas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EDIF1-004",
+  "pregunta": "Poder calorífico medio de los materiales naturales y sintéticos",
+  "respuesta": "Naturales, 17 MJ/kg. Sintéticos, 30 MJ/kg.",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.6.1",
+  "seccion": "1. Palabras básicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-005",
+  "pregunta": "¿Qué determina el caudal necesario?",
+  "respuesta": "La potencia del incendio.",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.5",
+  "seccion": "1. Palabras básicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-006",
+  "pregunta": "Plano neutro",
+  "respuesta": "La línea que separa el humo caliente del aire frío.",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.3",
+  "seccion": "2. Plano neutro",
+  "nivel": "basico"
+ },
+ {
+  "id": "EDIF1-007",
+  "pregunta": "¿Hay presión positiva o negativa en el colchón de humo?",
+  "respuesta": "Positiva: el humo tiende a salir.",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.2",
+  "seccion": "2. Plano neutro",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-008",
+  "pregunta": "Patrón unidireccional: ¿cuántos huecos hacen falta?",
+  "respuesta": "Dos como mínimo.",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.4.1",
+  "seccion": "3. Cómo circulan los gases",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-009",
+  "pregunta": "Patrón bidireccional",
+  "respuesta": "El aire entra y el humo sale por el mismo hueco.",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.4.2",
+  "seccion": "3. Cómo circulan los gases",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-010",
+  "pregunta": "Ruta fría",
+  "respuesta": "Del hueco por donde entra el aire hasta el fuego.",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.4.1",
+  "seccion": "3. Cómo circulan los gases",
+  "nivel": "basico"
+ },
+ {
+  "id": "EDIF1-011",
+  "pregunta": "Ruta caliente",
+  "respuesta": "Del fuego hasta la salida de los gases. No permite sobrevivir en incendios avanzados.",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.4.1",
+  "seccion": "3. Cómo circulan los gases",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EDIF1-012",
+  "pregunta": "ILC",
+  "respuesta": "Incendio limitado por el combustible.",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.5.1",
+  "seccion": "4. ¿Qué limita el fuego?",
+  "nivel": "basico"
+ },
+ {
+  "id": "EDIF1-013",
+  "pregunta": "ILV",
+  "respuesta": "Incendio limitado por la ventilación.",
+  "cita": "Temario oficial 2026, tema 17, ap. 1.5.2",
+  "seccion": "4. ¿Qué limita el fuego?",
+  "nivel": "basico"
+ },
+ {
+  "id": "EDIF1-014",
+  "pregunta": "Un incendio hiperventilado, ¿es ILC o ILV?",
+  "respuesta": "ILC: le sobra aire.",
+  "cita": "Temario oficial 2026, tema 17, ap. 3",
+  "seccion": "5. Tres categorías según el aire",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EDIF1-015",
+  "pregunta": "Un incendio infraventilado, ¿es ILC o ILV?",
+  "respuesta": "ILV la mayor parte del tiempo.",
+  "cita": "Temario oficial 2026, tema 17, ap. 5",
+  "seccion": "5. Tres categorías según el aire",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-016",
+  "pregunta": "Las cinco fases del incendio ventilado",
+  "respuesta": "Ignición, crecimiento, flashover, totalmente desarrollado y decrecimiento.",
+  "cita": "Temario oficial 2026, tema 17, ap. 4",
+  "seccion": "6. Las cinco fases del incendio ventilado",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EDIF1-017",
+  "pregunta": "¿En qué fase es ILV un incendio ventilado?",
+  "respuesta": "Cuando está totalmente desarrollado.",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.4",
+  "seccion": "6. Las cinco fases del incendio ventilado",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EDIF1-018",
+  "pregunta": "¿Y en el decrecimiento?",
+  "respuesta": "Vuelve a ser ILC.",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.5",
+  "seccion": "6. Las cinco fases del incendio ventilado",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-019",
+  "pregunta": "¿Qué llama predomina en los incendios?",
+  "respuesta": "La de difusión, amarilla o roja.",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.1",
+  "seccion": "6. Las cinco fases del incendio ventilado",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-020",
+  "pregunta": "Color de la llama de premezcla",
+  "respuesta": "Azul.",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.1",
+  "seccion": "6. Las cinco fases del incendio ventilado",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-021",
+  "pregunta": "¿Por qué un foco en un rincón calienta más el humo?",
+  "respuesta": "Porque entra menos aire en el penacho.",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.2",
+  "seccion": "6. Las cinco fases del incendio ventilado",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-022",
+  "pregunta": "Rollover",
+  "respuesta": "Llamas que flotan en la capa de humo.",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.2",
+  "seccion": "7. Rollover y flashover",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-023",
+  "pregunta": "¿A qué temperatura aparecen llamas en el colchón de humo?",
+  "respuesta": "En torno a los 600 °C.",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.2",
+  "seccion": "7. Rollover y flashover",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EDIF1-024",
+  "pregunta": "Radiación necesaria para el flashover",
+  "respuesta": "Unos 20 kW/m² a la altura de los combustibles.",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.3",
+  "seccion": "7. Rollover y flashover",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EDIF1-025",
+  "pregunta": "Radiación que puede emitir un flashover",
+  "respuesta": "Hasta 170 kW/m².",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.3",
+  "seccion": "7. Rollover y flashover",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EDIF1-026",
+  "pregunta": "Temperatura en el flashover",
+  "respuesta": "En torno a 1.000 °C o más.",
+  "cita": "Temario oficial 2026, tema 17, ap. 4.3",
+  "seccion": "7. Rollover y flashover",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-027",
+  "pregunta": "Flashover inducido por ventilación",
+  "respuesta": "Se ventila directamente el recinto y llega antes al flashover.",
+  "cita": "Temario oficial 2026, tema 17, ap. 5.1",
+  "seccion": "8. Incendios con poco aire: tres peligros",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-028",
+  "pregunta": "Backdraft",
+  "respuesta": "El aire llega a distancia, se mezcla con los gases y todo se inflama de golpe.",
+  "cita": "Temario oficial 2026, tema 17, ap. 5.2",
+  "seccion": "8. Incendios con poco aire: tres peligros",
+  "nivel": "clave"
+ },
+ {
+  "id": "EDIF1-029",
+  "pregunta": "En un backdraft, ¿hacia dónde sale la llamarada?",
+  "respuesta": "Hacia el hueco por donde entró el aire.",
+  "cita": "Temario oficial 2026, tema 17, ap. 5.2",
+  "seccion": "8. Incendios con poco aire: tres peligros",
+  "nivel": "trampa"
+ },
+ {
+  "id": "EDIF1-030",
+  "pregunta": "Diferencia entre backdraft y explosión de humos",
+  "respuesta": "En la explosión de humos la fuente de ignición es distinta del incendio.",
+  "cita": "Temario oficial 2026, tema 17, ap. 5.3",
+  "seccion": "8. Incendios con poco aire: tres peligros",
+  "nivel": "trampa"
+ }
+]

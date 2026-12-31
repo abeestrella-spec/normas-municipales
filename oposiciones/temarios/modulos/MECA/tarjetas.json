@@ -1,0 +1,242 @@
+[
+ {
+  "id": "MECA-001",
+  "pregunta": "Carrocería autoportante",
+  "respuesta": "Bastidor y carrocería forman un solo conjunto. Propia de los turismos.",
+  "cita": "Temario oficial 2026, tema 10, ap. 2.1",
+  "seccion": "1. La estructura",
+  "nivel": "basico"
+ },
+ {
+  "id": "MECA-002",
+  "pregunta": "En un choque fuerte, ¿qué hacen largueros y travesaños?",
+  "respuesta": "Se deforman de forma predeterminada, sin invadir el habitáculo.",
+  "cita": "Temario oficial 2026, tema 10, ap. 2.2",
+  "seccion": "1. La estructura",
+  "nivel": "trampa"
+ },
+ {
+  "id": "MECA-003",
+  "pregunta": "¿Qué pieza cierra el bloque por arriba?",
+  "respuesta": "La culata.",
+  "cita": "Temario oficial 2026, tema 10, ap. 3.1.1",
+  "seccion": "2. El motor: piezas fijas",
+  "nivel": "basico"
+ },
+ {
+  "id": "MECA-004",
+  "pregunta": "¿Dónde está el aceite del motor?",
+  "respuesta": "En el cárter.",
+  "cita": "Temario oficial 2026, tema 10, ap. 3.1.1",
+  "seccion": "2. El motor: piezas fijas",
+  "nivel": "basico"
+ },
+ {
+  "id": "MECA-005",
+  "pregunta": "¿Cómo se enciende un motor diésel?",
+  "respuesta": "Por compresión, sin chispa.",
+  "cita": "Temario oficial 2026, tema 10, ap. 3",
+  "seccion": "2. El motor: piezas fijas",
+  "nivel": "clave"
+ },
+ {
+  "id": "MECA-006",
+  "pregunta": "Las tres partes de la biela",
+  "respuesta": "Pie, cuerpo y cabeza.",
+  "cita": "Temario oficial 2026, tema 10, ap. 3.1.2",
+  "seccion": "3. El motor: piezas móviles",
+  "nivel": "trampa"
+ },
+ {
+  "id": "MECA-007",
+  "pregunta": "¿A qué se une el pie de la biela?",
+  "respuesta": "Al pistón, con el bulón.",
+  "cita": "Temario oficial 2026, tema 10, ap. 3.1.2",
+  "seccion": "3. El motor: piezas móviles",
+  "nivel": "trampa"
+ },
+ {
+  "id": "MECA-008",
+  "pregunta": "¿A qué se une la cabeza de la biela?",
+  "respuesta": "Al cigüeñal.",
+  "cita": "Temario oficial 2026, tema 10, ap. 3.1.2",
+  "seccion": "3. El motor: piezas móviles",
+  "nivel": "trampa"
+ },
+ {
+  "id": "MECA-009",
+  "pregunta": "Síntoma de segmentos gastados",
+  "respuesta": "Menos potencia y más consumo de aceite.",
+  "cita": "Temario oficial 2026, tema 10, ap. 3.1.2",
+  "seccion": "3. El motor: piezas móviles",
+  "nivel": "clave"
+ },
+ {
+  "id": "MECA-010",
+  "pregunta": "¿Qué abre las válvulas? ¿Y qué las cierra?",
+  "respuesta": "Las abre el árbol de levas. Las cierra un muelle.",
+  "cita": "Temario oficial 2026, tema 10, ap. 3.1.2",
+  "seccion": "3. El motor: piezas móviles",
+  "nivel": "clave"
+ },
+ {
+  "id": "MECA-011",
+  "pregunta": "Inyección directa: ¿dónde entra el carburante?",
+  "respuesta": "En la cámara de compresión.",
+  "cita": "Temario oficial 2026, tema 10, ap. 4.1.1",
+  "seccion": "5. Alimentación y escape",
+  "nivel": "trampa"
+ },
+ {
+  "id": "MECA-012",
+  "pregunta": "Inyección indirecta: ¿dónde entra el carburante?",
+  "respuesta": "En una cámara secundaria.",
+  "cita": "Temario oficial 2026, tema 10, ap. 4.1.2",
+  "seccion": "5. Alimentación y escape",
+  "nivel": "clave"
+ },
+ {
+  "id": "MECA-013",
+  "pregunta": "¿Qué regula el acelerador en un diésel?",
+  "respuesta": "La cantidad de carburante.",
+  "cita": "Temario oficial 2026, tema 10, ap. 4",
+  "seccion": "5. Alimentación y escape",
+  "nivel": "clave"
+ },
+ {
+  "id": "MECA-014",
+  "pregunta": "¿Qué porcentaje de energía elimina la refrigeración?",
+  "respuesta": "Aproximadamente el 25 %.",
+  "cita": "Temario oficial 2026, tema 10, ap. 6.2",
+  "seccion": "6. Lubricación y refrigeración",
+  "nivel": "trampa"
+ },
+ {
+  "id": "MECA-015",
+  "pregunta": "Presión del aceite",
+  "respuesta": "Entre 2.000 y 8.000 hPa, aproximadamente.",
+  "cita": "Temario oficial 2026, tema 10, ap. 6.1",
+  "seccion": "6. Lubricación y refrigeración",
+  "nivel": "clave"
+ },
+ {
+  "id": "MECA-016",
+  "pregunta": "¿Qué polo se desconecta antes de trabajar?",
+  "respuesta": "El negativo.",
+  "cita": "Temario oficial 2026, tema 10, ap. 7",
+  "seccion": "7. Electricidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "MECA-017",
+  "pregunta": "¿Cuántos voltios da un vaso de batería?",
+  "respuesta": "Dos. Seis vasos en serie dan 12 V.",
+  "cita": "Temario oficial 2026, tema 10, ap. 7.1",
+  "seccion": "7. Electricidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "MECA-018",
+  "pregunta": "¿Cómo se obtienen 24 V en un camión?",
+  "respuesta": "Con dos baterías de 12 V en serie.",
+  "cita": "Temario oficial 2026, tema 10, ap. 7",
+  "seccion": "7. Electricidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "MECA-019",
+  "pregunta": "Dos baterías en paralelo: ¿qué se suma?",
+  "respuesta": "La capacidad. El voltaje no cambia.",
+  "cita": "Temario oficial 2026, tema 10, ap. 7.1",
+  "seccion": "7. Electricidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "MECA-020",
+  "pregunta": "¿Qué indica 420 A en una batería?",
+  "respuesta": "La corriente de descarga en frío.",
+  "cita": "Temario oficial 2026, tema 10, ap. 7.1",
+  "seccion": "7. Electricidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "MECA-021",
+  "pregunta": "Función del alternador",
+  "respuesta": "Transformar movimiento en electricidad.",
+  "cita": "Temario oficial 2026, tema 10, ap. 7.2",
+  "seccion": "7. Electricidad",
+  "nivel": "basico"
+ },
+ {
+  "id": "MECA-022",
+  "pregunta": "Tiempo máximo seguido del motor de arranque",
+  "respuesta": "20 segundos.",
+  "cita": "Temario oficial 2026, tema 10, ap. 7.3",
+  "seccion": "7. Electricidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "MECA-023",
+  "pregunta": "Función del diferencial",
+  "respuesta": "Permitir que las ruedas motrices giren a distinta velocidad en curva.",
+  "cita": "Temario oficial 2026, tema 10, ap. 8.4",
+  "seccion": "8. Transmisión",
+  "nivel": "clave"
+ },
+ {
+  "id": "MECA-024",
+  "pregunta": "Si las vueltas bajan a la mitad, ¿el par?",
+  "respuesta": "Se duplica.",
+  "cita": "Temario oficial 2026, tema 10, ap. 8",
+  "seccion": "8. Transmisión",
+  "nivel": "trampa"
+ },
+ {
+  "id": "MECA-025",
+  "pregunta": "En 295/80 R 22.5, ¿qué es el 80?",
+  "respuesta": "La altura del flanco: el 80 % de la anchura.",
+  "cita": "Temario oficial 2026, tema 10, ap. 9.2",
+  "seccion": "9. Leer un neumático",
+  "nivel": "trampa"
+ },
+ {
+  "id": "MECA-026",
+  "pregunta": "¿Qué significa 3522 en un neumático?",
+  "respuesta": "Fabricado en la semana 35 de 2022.",
+  "cita": "Temario oficial 2026, tema 10, ap. 9.2",
+  "seccion": "9. Leer un neumático",
+  "nivel": "clave"
+ },
+ {
+  "id": "MECA-027",
+  "pregunta": "Índice 152/146: ¿a qué corresponde cada número?",
+  "respuesta": "152, montaje sencillo. 146, gemelo.",
+  "cita": "Temario oficial 2026, tema 10, ap. 9.2",
+  "seccion": "9. Leer un neumático",
+  "nivel": "trampa"
+ },
+ {
+  "id": "MECA-028",
+  "pregunta": "¿Qué parte del freno de disco no gira?",
+  "respuesta": "La pastilla.",
+  "cita": "Temario oficial 2026, tema 10, ap. 11.1",
+  "seccion": "11. Frenos",
+  "nivel": "basico"
+ },
+ {
+  "id": "MECA-029",
+  "pregunta": "Diferencia entre ABS y ASR",
+  "respuesta": "ABS: evita bloquear al frenar. ASR: evita patinar al acelerar.",
+  "cita": "Temario oficial 2026, tema 10, ap. 11.3",
+  "seccion": "11. Frenos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "MECA-030",
+  "pregunta": "¿Qué hace el EBV?",
+  "respuesta": "Reparte la frenada entre el eje delantero y el trasero.",
+  "cita": "Temario oficial 2026, tema 10, ap. 11.4",
+  "seccion": "11. Frenos",
+  "nivel": "clave"
+ }
+]

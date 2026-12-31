@@ -1,0 +1,91 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Llegamos a un accidente",
+   "temas": {
+    "cam-bombero": [
+     25
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Acabamos de llegar a un accidente en carretera. ¿Dónde pones el camión?"
+    },
+    {
+     "p": "B",
+     "t": "A diez o quince metros, inclinado treinta grados."
+    },
+    {
+     "p": "A",
+     "t": "¿Y las ruedas?"
+    },
+    {
+     "p": "B",
+     "t": "Hacia fuera. Si nos golpean, el camión no va hacia los compañeros."
+    },
+    {
+     "p": "A",
+     "t": "Entre el tráfico y nosotros dejamos el área de seguridad."
+    },
+    {
+     "p": "B",
+     "t": "Veinte metros como mínimo, y vacía."
+    },
+    {
+     "p": "A",
+     "t": "Hay un coche volcado de lado. ¿Entras?"
+    },
+    {
+     "p": "B",
+     "t": "No, primero lo estabilizo. De lado es la posición más inestable."
+    },
+    {
+     "p": "A",
+     "t": "Ahora, los cristales."
+    },
+    {
+     "p": "B",
+     "t": "Guantes, gafas y mascarilla FFP3. Y antes de usar la hidráulica."
+    },
+    {
+     "p": "A",
+     "t": "La víctima está estable. ¿Qué plan?"
+    },
+    {
+     "p": "B",
+     "t": "El óptimo, veinte minutos. Si empeora, el rápido, diez. Y si se nos va, el inmediato, tres."
+    },
+    {
+     "p": "A",
+     "t": "No tiene heridas, pero la puerta no abre."
+    },
+    {
+     "p": "B",
+     "t": "Atrapamiento mecánico."
+    },
+    {
+     "p": "A",
+     "t": "Coges la herramienta. ¿Qué presión lleva?"
+    },
+    {
+     "p": "B",
+     "t": "Setecientos bares de ida y veinticinco de vuelta."
+    },
+    {
+     "p": "A",
+     "t": "¿Cortas el parabrisas con el separador?"
+    },
+    {
+     "p": "B",
+     "t": "No, con la sierra. Esa me la aprendí porque cayó."
+    }
+   ]
+  }
+ ]
+}

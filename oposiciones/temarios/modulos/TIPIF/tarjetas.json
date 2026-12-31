@@ -1,0 +1,202 @@
+[
+ {
+  "id": "TIPIF-001",
+  "pregunta": "¿En qué dos momentos es más importante tipificar bien?",
+  "respuesta": "Al recibir la solicitud, para asignar recursos, y al cerrar, porque es la tipificación definitiva.",
+  "cita": "Tema 10, IT.0141, resumen",
+  "seccion": "1. Para qué sirve tipificar",
+  "nivel": "basico"
+ },
+ {
+  "id": "TIPIF-002",
+  "pregunta": "¿De quién es propia la tarea de tipificación?",
+  "respuesta": "De los Operadores de CECOP.",
+  "cita": "Tema 10, IT.0141, ap. 5",
+  "seccion": "2. Quién tipifica y cuándo",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-003",
+  "pregunta": "¿Quién cierra el servicio?",
+  "respuesta": "J2, que mantiene o modifica la tipificación según el PPS.",
+  "cita": "Tema 10, IT.0141, ap. 5",
+  "seccion": "2. Quién tipifica y cuándo",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-004",
+  "pregunta": "¿A qué debe corresponder la tipología definitiva?",
+  "respuesta": "A la intervención realizada, no a la solicitada.",
+  "cita": "Tema 10, IT.0141, ap. 5",
+  "seccion": "2. Quién tipifica y cuándo",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TIPIF-005",
+  "pregunta": "Los recursos pasan a C5 antes de llegar. ¿Qué tipología queda?",
+  "respuesta": "La inicial, salvo información que apunte a otra.",
+  "cita": "Tema 10, IT.0141, ap. 5",
+  "seccion": "2. Quién tipifica y cuándo",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-006",
+  "pregunta": "¿Se puede cerrar con una tipología \"General\"?",
+  "respuesta": "No. SITREM no lo permite.",
+  "cita": "Tema 10, IT.0141, ap. 5",
+  "seccion": "2. Quién tipifica y cuándo",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TIPIF-007",
+  "pregunta": "¿Cuáles son los 7 grupos?",
+  "respuesta": "Incendio, Salvamento, Asistencia técnica, Otros, Prevención-Divulgación, Maniobra y CECOP.",
+  "cita": "Tema 10, IT.0141, ap. 5",
+  "seccion": "3. Los siete grupos y sus ramas",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-008",
+  "pregunta": "¿Cuántos niveles de detalle hay?",
+  "respuesta": "Cuatro.",
+  "cita": "Tema 10, IT.0141, ap. 5",
+  "seccion": "3. Los siete grupos y sus ramas",
+  "nivel": "basico"
+ },
+ {
+  "id": "TIPIF-009",
+  "pregunta": "¿Qué es un servicio CECOP?",
+  "respuesta": "El atendido y resuelto por el personal de CECOP sin asignar recursos.",
+  "cita": "Tema 10, IT.0141, ap. 4",
+  "seccion": "3. Los siete grupos y sus ramas",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-010",
+  "pregunta": "Orden de prioridad si no está claro el grupo",
+  "respuesta": "Salvamento, Incendio, Asistencia Técnica, Otros.",
+  "cita": "Tema 10, IT.0141, ap. 5.1",
+  "seccion": "4. El árbol de decisión",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-011",
+  "pregunta": "Incendio en vivienda con rescate de dos personas",
+  "respuesta": "Incendio / Interior / Vivienda / Interior.",
+  "cita": "Tema 10, IT.0141, anexo 3, caso 11",
+  "seccion": "4. El árbol de decisión",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TIPIF-012",
+  "pregunta": "Intervención múltiple con recursos del mismo tipo",
+  "respuesta": "Se tipifica por la de mayor gravedad: personas, semovientes y bienes.",
+  "cita": "Tema 10, IT.0141, ap. 5.1",
+  "seccion": "4. El árbol de decisión",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-013",
+  "pregunta": "Intervención múltiple con recursos de distinto tipo",
+  "respuesta": "Por la tipología con mayor número de recursos en C3.",
+  "cita": "Tema 10, IT.0141, ap. 5.1",
+  "seccion": "4. El árbol de decisión",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-014",
+  "pregunta": "Incendio de vegetación que afecta a superficie forestal",
+  "respuesta": "Siempre Vegetación / Forestal.",
+  "cita": "Tema 10, IT.0141, ap. 5.1",
+  "seccion": "5. Reglas especiales",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-015",
+  "pregunta": "Rescate de un animal en medio acuático",
+  "respuesta": "Salvamento / Rescate / En medio acuático, no Animales.",
+  "cita": "Tema 10, IT.0141, ap. 5.1",
+  "seccion": "5. Reglas especiales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TIPIF-016",
+  "pregunta": "Autolisis en domicilio por ingesta de tóxicos",
+  "respuesta": "Asistencia Técnica / Entrada en domicilio, u Otros / Colaboración con otros organismos.",
+  "cita": "Tema 10, IT.0141, ap. 5.1",
+  "seccion": "5. Reglas especiales",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TIPIF-017",
+  "pregunta": "Búsqueda en montaña: cifras",
+  "respuesta": "Más de 2.000 m de cualquier casco urbano y más de 1.000 m de altitud.",
+  "cita": "Tema 10, IT.0141, ap. 4",
+  "seccion": "6. Definiciones con cifras o con trampa",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-018",
+  "pregunta": "Vehículo ligero",
+  "respuesta": "Mercancías hasta 3.500 kg de MMA; personas, hasta 8 plazas además del conductor.",
+  "cita": "Tema 10, IT.0141, ap. 4",
+  "seccion": "6. Definiciones con cifras o con trampa",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-019",
+  "pregunta": "¿Qué uso tiene un centro sanitario ambulatorio?",
+  "respuesta": "Uso público administrativo.",
+  "cita": "Tema 10, IT.0141, ap. 4",
+  "seccion": "6. Definiciones con cifras o con trampa",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TIPIF-020",
+  "pregunta": "¿Qué uso tiene una residencia geriátrica?",
+  "respuesta": "Uso público hospitalario.",
+  "cita": "Tema 10, IT.0141, ap. 4",
+  "seccion": "6. Definiciones con cifras o con trampa",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TIPIF-021",
+  "pregunta": "Incendio en un trastero",
+  "respuesta": "Bajo rasante: Garaje-Aparcamiento-Trastero (BR)-Sótano. Sobre rasante: Vivienda / Interior.",
+  "cita": "Tema 10, IT.0141, anexo 3, casos 20 y 21",
+  "seccion": "6. Definiciones con cifras o con trampa",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-022",
+  "pregunta": "Comida al fuego",
+  "respuesta": "Incendio / Interior / Revisión-Conato.",
+  "cita": "Tema 10, IT.0141, anexo 3, caso 13",
+  "seccion": "7. Casos del Anexo 3 que conviene saberse",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-023",
+  "pregunta": "Bebé encerrado en un coche con las llaves dentro",
+  "respuesta": "Salvamento / Rescate / OTROS.",
+  "cita": "Tema 10, IT.0141, anexo 3, caso 25",
+  "seccion": "7. Casos del Anexo 3 que conviene saberse",
+  "nivel": "clave"
+ },
+ {
+  "id": "TIPIF-024",
+  "pregunta": "Llaves dentro y sartén al fuego",
+  "respuesta": "Asistencia Técnica / Entrada en domicilio.",
+  "cita": "Tema 10, IT.0141, anexo 3, caso 46",
+  "seccion": "7. Casos del Anexo 3 que conviene saberse",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TIPIF-025",
+  "pregunta": "Quema de gas de GLP: ¿CECOP o falsa alarma?",
+  "respuesta": "CECOP si consta y no se activan recursos. Falsa alarma si un recurso lo verifica en el lugar.",
+  "cita": "Tema 10, IT.0141, anexo 3, casos 61 y 67",
+  "seccion": "7. Casos del Anexo 3 que conviene saberse",
+  "nivel": "trampa"
+ }
+]

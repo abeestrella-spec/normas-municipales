@@ -1,0 +1,869 @@
+[
+ {
+  "id": "INFOR-F001",
+  "enunciado": "¿Qué componente se considera «el cerebro» del ordenador?",
+  "opciones": {
+   "a": "La CPU.",
+   "b": "La GPU.",
+   "c": "La placa base.",
+   "d": "La RAM."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, hardware",
+  "explicacion": "Ejecuta las instrucciones.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F002",
+  "enunciado": "La memoria cuyo contenido se pierde al apagar el equipo es:",
+  "opciones": {
+   "a": "La RAM.",
+   "b": "El DVD.",
+   "c": "El HDD.",
+   "d": "El SSD."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, hardware",
+  "explicacion": "Es memoria volátil.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F003",
+  "enunciado": "El ENIAC es, según el temario, el primer:",
+  "opciones": {
+   "a": "Ordenador personal.",
+   "b": "Lenguaje de programación.",
+   "c": "Sistema operativo.",
+   "d": "Ordenador electrónico programable."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, historia",
+  "explicacion": "De la década de 1940.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F004",
+  "enunciado": "La memoria propia de la GPU se llama:",
+  "opciones": {
+   "a": "SRAM.",
+   "b": "VRAM.",
+   "c": "DRAM.",
+   "d": "BIOS."
+  },
+  "correcta": "b",
+  "cita": "Tema 18, hardware",
+  "explicacion": "SRAM y DRAM son tipos de RAM.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F005",
+  "enunciado": "¿Qué tipo de RAM necesita refresco periódico?",
+  "opciones": {
+   "a": "SRAM.",
+   "b": "Flash.",
+   "c": "DRAM.",
+   "d": "Caché."
+  },
+  "correcta": "c",
+  "cita": "Tema 18, hardware",
+  "explicacion": "Es la más común.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F006",
+  "enunciado": "La memoria caché se construye habitualmente con:",
+  "opciones": {
+   "a": "Memoria óptica.",
+   "b": "SRAM.",
+   "c": "Cinta magnética.",
+   "d": "DRAM."
+  },
+  "correcta": "b",
+  "cita": "Tema 18, hardware",
+  "explicacion": "Es más rápida y cara.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F007",
+  "enunciado": "La comunicación entre CPU, memoria, buses y periféricos la gestiona:",
+  "opciones": {
+   "a": "La VRAM.",
+   "b": "El monitor.",
+   "c": "El disco duro.",
+   "d": "El chipset."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, hardware",
+  "explicacion": "Está en la placa base.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F008",
+  "enunciado": "Las memorias muy pequeñas y rápidas situadas dentro de la CPU son:",
+  "opciones": {
+   "a": "Los clústeres.",
+   "b": "Los buses.",
+   "c": "Los slots.",
+   "d": "Los registros."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, hardware",
+  "explicacion": "Con la unidad de control y la aritmético lógica forman la CPU.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F009",
+  "enunciado": "Las cuatro fases del ciclo de trabajo del ordenador son:",
+  "opciones": {
+   "a": "Lectura, copia, envío y borrado.",
+   "b": "Análisis, diseño, pruebas y despliegue.",
+   "c": "Encendido, carga, uso y apagado.",
+   "d": "Entrada, procesamiento, almacenamiento y salida."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, hardware",
+  "explicacion": "La última opción mezcla el ciclo del software.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F010",
+  "enunciado": "La parte lógica del ordenador, formada por programas y datos, es:",
+  "opciones": {
+   "a": "El chipset.",
+   "b": "El software.",
+   "c": "El hardware.",
+   "d": "El firmware de red."
+  },
+  "correcta": "b",
+  "cita": "Tema 18, conceptos",
+  "explicacion": "En 2018 se preguntó como «componente lógico».",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F011",
+  "enunciado": "Un controlador de dispositivo es software:",
+  "opciones": {
+   "a": "De aplicación.",
+   "b": "De sistema.",
+   "c": "De ofimática.",
+   "d": "Malicioso."
+  },
+  "correcta": "b",
+  "cita": "Tema 18, software",
+  "explicacion": "Como el sistema operativo.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F012",
+  "enunciado": "La primera fase del ciclo de desarrollo del software es:",
+  "opciones": {
+   "a": "El despliegue.",
+   "b": "La implementación.",
+   "c": "El diseño.",
+   "d": "El análisis de requisitos."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, software",
+  "explicacion": "Le siguen diseño, implementación, pruebas, despliegue y mantenimiento.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F013",
+  "enunciado": "¿Qué fase va justo después de las pruebas?",
+  "opciones": {
+   "a": "El mantenimiento.",
+   "b": "La implementación.",
+   "c": "El despliegue.",
+   "d": "El diseño."
+  },
+  "correcta": "c",
+  "cita": "Tema 18, software",
+  "explicacion": "El mantenimiento cierra el ciclo.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F014",
+  "enunciado": "Ubuntu está basado en el núcleo:",
+  "opciones": {
+   "a": "Linux.",
+   "b": "Windows NT.",
+   "c": "macOS.",
+   "d": "Android."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, sistemas operativos",
+  "explicacion": "Es una distribución de Linux.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F015",
+  "enunciado": "Las siglas FOSS se refieren al software:",
+  "opciones": {
+   "a": "Preinstalado de fábrica.",
+   "b": "De seguridad en red.",
+   "c": "Libre y de código abierto.",
+   "d": "De pago por uso."
+  },
+  "correcta": "c",
+  "cita": "Tema 18, software",
+  "explicacion": "Se puede usar, estudiar, modificar y distribuir.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F016",
+  "enunciado": "¿Cuál de estos es un sistema operativo para móviles?",
+  "opciones": {
+   "a": "PostgreSQL.",
+   "b": "Android.",
+   "c": "Ubuntu Server.",
+   "d": "Thunderbird."
+  },
+  "correcta": "b",
+  "cita": "Tema 18, sistemas operativos",
+  "explicacion": "Junto con iOS y iPadOS.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F017",
+  "enunciado": "El almacenamiento que no tiene partes móviles es:",
+  "opciones": {
+   "a": "El disco óptico en su lector.",
+   "b": "El HDD.",
+   "c": "La cinta magnética.",
+   "d": "El SSD."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, almacenamiento",
+  "explicacion": "Usa memoria flash y resiste mejor los golpes.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F018",
+  "enunciado": "Según el temario, el almacenamiento en la nube es de nivel:",
+  "opciones": {
+   "a": "Terciario.",
+   "b": "Secundario.",
+   "c": "Primario.",
+   "d": "Temporal."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, almacenamiento",
+  "explicacion": "Con las cintas magnéticas.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F019",
+  "enunciado": "El almacenamiento primario está formado por:",
+  "opciones": {
+   "a": "El CD y el DVD.",
+   "b": "La RAM y la caché.",
+   "c": "El HDD y el SSD.",
+   "d": "Las cintas y la nube."
+  },
+  "correcta": "b",
+  "cita": "Tema 18, almacenamiento",
+  "explicacion": "Rápido y temporal.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F020",
+  "enunciado": "La unidad SSD M.2 se conecta:",
+  "opciones": {
+   "a": "Al monitor.",
+   "b": "A través del router.",
+   "c": "Directamente a la placa base.",
+   "d": "Por un cable óptico."
+  },
+  "correcta": "c",
+  "cita": "Tema 18, almacenamiento",
+  "explicacion": "Es almacenamiento secundario.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F021",
+  "enunciado": "CD, DVD y Blu-ray utilizan para leer los datos:",
+  "opciones": {
+   "a": "Un láser.",
+   "b": "Ondas de radio.",
+   "c": "Un cabezal magnético.",
+   "d": "Memoria flash."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, almacenamiento",
+  "explicacion": "Son soportes ópticos.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F022",
+  "enunciado": "Una red que abarca una ciudad es una:",
+  "opciones": {
+   "a": "LAN.",
+   "b": "MAN.",
+   "c": "VPN.",
+   "d": "WAN."
+  },
+  "correcta": "b",
+  "cita": "Tema 18, redes",
+  "explicacion": "Metropolitana.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F023",
+  "enunciado": "La topología en la que todos los equipos se conectan a un nodo central es:",
+  "opciones": {
+   "a": "Estrella.",
+   "b": "Anillo.",
+   "c": "Malla.",
+   "d": "Bus."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, redes",
+  "explicacion": "En malla se conectan todos con todos.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F024",
+  "enunciado": "El dispositivo que conecta redes diferentes y dirige el tráfico es:",
+  "opciones": {
+   "a": "El router.",
+   "b": "El switch.",
+   "c": "La tarjeta gráfica.",
+   "d": "El hub USB."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, redes",
+  "explicacion": "El switch trabaja dentro de una misma red local.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F025",
+  "enunciado": "El servicio que traduce nombres de dominio en direcciones IP es:",
+  "opciones": {
+   "a": "FTP.",
+   "b": "HTTP.",
+   "c": "SMTP.",
+   "d": "DNS."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, redes",
+  "explicacion": "Sin él habría que escribir la IP.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F026",
+  "enunciado": "¿Qué añade HTTPS respecto de HTTP?",
+  "opciones": {
+   "a": "Correo integrado.",
+   "b": "Cifrado SSL/TLS.",
+   "c": "Compresión de imágenes.",
+   "d": "Más velocidad."
+  },
+  "correcta": "b",
+  "cita": "Tema 18, redes",
+  "explicacion": "La S es de seguridad.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F027",
+  "enunciado": "Una red privada que abre parte de sus contenidos a proveedores y clientes es una:",
+  "opciones": {
+   "a": "MAN.",
+   "b": "Intranet.",
+   "c": "Extranet.",
+   "d": "Internet."
+  },
+  "correcta": "c",
+  "cita": "Tema 18, redes",
+  "explicacion": "La intranet es solo interna.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F028",
+  "enunciado": "El protocolo para subir y descargar archivos es:",
+  "opciones": {
+   "a": "FTP.",
+   "b": "TTHP.",
+   "c": "DNS.",
+   "d": "IMAP."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, redes",
+  "explicacion": "TTHP no existe: son siglas desordenadas.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F029",
+  "enunciado": "La World Wide Web la desarrolló en 1989:",
+  "opciones": {
+   "a": "Bill Gates.",
+   "b": "Linus Torvalds.",
+   "c": "Ray Tomlinson.",
+   "d": "Tim Berners-Lee."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, Internet",
+  "explicacion": "Tomlinson creó el primer correo en red.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F030",
+  "enunciado": "ARPANET nació en el año:",
+  "opciones": {
+   "a": "1969.",
+   "b": "1971.",
+   "c": "1983.",
+   "d": "1989."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, Internet",
+  "explicacion": "Del Departamento de Defensa de Estados Unidos.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F031",
+  "enunciado": "El organismo que gestiona dominios y direcciones IP desde 1998 es:",
+  "opciones": {
+   "a": "ICANN.",
+   "b": "ISP.",
+   "c": "W3C.",
+   "d": "ARPA."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, Internet",
+  "explicacion": "Los ISP son los proveedores de acceso.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F032",
+  "enunciado": "Las redes de alta capacidad que unen entre sí a los proveedores de Internet se llaman:",
+  "opciones": {
+   "a": "Gateways.",
+   "b": "Backbones.",
+   "c": "Firewalls.",
+   "d": "Switches."
+  },
+  "correcta": "b",
+  "cita": "Tema 18, Internet",
+  "explicacion": "Son la columna vertebral de la red.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F033",
+  "enunciado": "El protocolo que gestiona el correo en el servidor y sincroniza varios dispositivos es:",
+  "opciones": {
+   "a": "SMTP.",
+   "b": "POP3.",
+   "c": "FTP.",
+   "d": "IMAP."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, correo",
+  "explicacion": "POP3 lo descarga y suele borrarlo del servidor.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F034",
+  "enunciado": "El protocolo que descarga el correo al dispositivo es:",
+  "opciones": {
+   "a": "SMTP.",
+   "b": "DNS.",
+   "c": "POP3.",
+   "d": "HTTP."
+  },
+  "correcta": "c",
+  "cita": "Tema 18, correo",
+  "explicacion": "SMTP lo envía.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F035",
+  "enunciado": "Un mensaje que suplanta a un banco para obtener contraseñas es un caso de:",
+  "opciones": {
+   "a": "Ransomware.",
+   "b": "Gusano.",
+   "c": "Phishing.",
+   "d": "Spam sin más."
+  },
+  "correcta": "c",
+  "cita": "Tema 18, correo",
+  "explicacion": "Es ingeniería social.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F036",
+  "enunciado": "¿Qué amenaza cifra los archivos y pide un rescate?",
+  "opciones": {
+   "a": "Troyano.",
+   "b": "Gusano.",
+   "c": "DoS.",
+   "d": "Ransomware."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, seguridad",
+  "explicacion": "El rescate es el rasgo que lo identifica.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F037",
+  "enunciado": "El programa dañino que se disfraza de programa legítimo es:",
+  "opciones": {
+   "a": "El DDoS.",
+   "b": "El gusano.",
+   "c": "El ransomware.",
+   "d": "El troyano."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, seguridad",
+  "explicacion": "Puede abrir una puerta trasera.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F038",
+  "enunciado": "En la tríada CIA, la letra A corresponde a:",
+  "opciones": {
+   "a": "Disponibilidad.",
+   "b": "Autorización.",
+   "c": "Autenticación.",
+   "d": "Auditoría."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, seguridad",
+  "explicacion": "En inglés, availability.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F039",
+  "enunciado": "Un ataque DDoS se diferencia de un DoS en que:",
+  "opciones": {
+   "a": "Solo afecta al correo.",
+   "b": "Procede de múltiples sistemas.",
+   "c": "Cifra los archivos.",
+   "d": "Roba contraseñas."
+  },
+  "correcta": "b",
+  "cita": "Tema 18, seguridad",
+  "explicacion": "Los dos saturan el servicio.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F040",
+  "enunciado": "El sistema que detecta intrusiones en la red, sin función de prevenirlas, es:",
+  "opciones": {
+   "a": "ISP.",
+   "b": "IPS.",
+   "c": "VPN.",
+   "d": "IDS."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, seguridad",
+  "explicacion": "El IPS las previene.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F041",
+  "enunciado": "El programa de hoja de cálculo de LibreOffice es:",
+  "opciones": {
+   "a": "Calc.",
+   "b": "Sheets.",
+   "c": "Writer.",
+   "d": "Impress."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, ofimática",
+  "explicacion": "Sheets es el de Google.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F042",
+  "enunciado": "El equivalente de PowerPoint en LibreOffice es:",
+  "opciones": {
+   "a": "Slides.",
+   "b": "Calc.",
+   "c": "Impress.",
+   "d": "Writer."
+  },
+  "correcta": "c",
+  "cita": "Tema 18, ofimática",
+  "explicacion": "Slides es el de Google.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F043",
+  "enunciado": "El lenguaje de consulta de las bases de datos relacionales es:",
+  "opciones": {
+   "a": "FTP.",
+   "b": "BIOS.",
+   "c": "HTML.",
+   "d": "SQL."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, bases de datos",
+  "explicacion": "Lo usan MySQL y PostgreSQL.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F044",
+  "enunciado": "La copia de seguridad que guarda solo lo que ha cambiado es:",
+  "opciones": {
+   "a": "Completa.",
+   "b": "Incremental.",
+   "c": "Óptica.",
+   "d": "Primaria."
+  },
+  "correcta": "b",
+  "cita": "Tema 18, mantenimiento",
+  "explicacion": "La completa guarda todos los datos importantes.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F045",
+  "enunciado": "La limpieza con aire comprimido es mantenimiento:",
+  "opciones": {
+   "a": "Preventivo.",
+   "b": "Correctivo.",
+   "c": "Remoto.",
+   "d": "Evolutivo."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, mantenimiento",
+  "explicacion": "Se hace antes del fallo.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F046",
+  "enunciado": "La desfragmentación tiene sentido en:",
+  "opciones": {
+   "a": "Los discos SSD.",
+   "b": "Los discos HDD.",
+   "c": "La memoria RAM.",
+   "d": "Las cintas."
+  },
+  "correcta": "b",
+  "cita": "Tema 18, mantenimiento",
+  "explicacion": "En un SSD no hace falta.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F047",
+  "enunciado": "El último paso del método de resolución de averías es:",
+  "opciones": {
+   "a": "Identificar el problema.",
+   "b": "Formular hipótesis.",
+   "c": "Reinstalar el sistema.",
+   "d": "Documentar."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, mantenimiento",
+  "explicacion": "Tras aplicar la solución.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F048",
+  "enunciado": "El servicio en la nube que ofrece una plataforma para desarrollar es:",
+  "opciones": {
+   "a": "IaaS.",
+   "b": "SaaS.",
+   "c": "PaaS.",
+   "d": "VPN."
+  },
+  "correcta": "c",
+  "cita": "Tema 18, tendencias",
+  "explicacion": "IaaS da infraestructura y SaaS, la aplicación hecha.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F049",
+  "enunciado": "La unidad de información de la computación cuántica es:",
+  "opciones": {
+   "a": "El hercio.",
+   "b": "El byte.",
+   "c": "El píxel.",
+   "d": "El qubit."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, tendencias",
+  "explicacion": "Puede representar varios estados a la vez.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F050",
+  "enunciado": "Un ataque sofisticado y prolongado contra una organización concreta se denomina:",
+  "opciones": {
+   "a": "FOSS.",
+   "b": "IoT.",
+   "c": "DNS.",
+   "d": "APT."
+  },
+  "correcta": "d",
+  "cita": "Tema 18, tendencias",
+  "explicacion": "Amenaza persistente avanzada.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ },
+ {
+  "id": "INFOR-F051",
+  "enunciado": "Los objetos conectados a Internet con sensores y actuadores son el ámbito de:",
+  "opciones": {
+   "a": "IoT.",
+   "b": "ICANN.",
+   "c": "SaaS.",
+   "d": "SQL."
+  },
+  "correcta": "a",
+  "cita": "Tema 18, tendencias",
+  "explicacion": "Internet de las cosas.",
+  "temas": {
+   "cam-operador": 18
+  },
+  "probable": false
+ }
+]

@@ -1,0 +1,1134 @@
+[
+ {
+  "id": "MECA-F001",
+  "enunciado": "La carrocería que reúne bastidor y carrocería en una sola pieza se llama:",
+  "opciones": {
+   "a": "Independiente.",
+   "b": "Articulada.",
+   "c": "Autoportante.",
+   "d": "De largueros."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), estructura",
+  "explicacion": "Es la habitual de los turismos.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F002",
+  "enunciado": "El bastidor de un camión está formado por:",
+  "opciones": {
+   "a": "Cuatro largueros sin travesaños.",
+   "b": "Dos largueros y varios travesaños.",
+   "c": "Una sola pieza autoportante.",
+   "d": "Dos travesaños y un larguero."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), estructura",
+  "explicacion": "La carrocería puede ir separada.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F003",
+  "enunciado": "En un choque fuerte, los largueros y travesaños están diseñados para:",
+  "opciones": {
+   "a": "Separarse del motor.",
+   "b": "Romperse por el habitáculo.",
+   "c": "Deformarse de forma predeterminada.",
+   "d": "No deformarse nunca."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), seguridad pasiva",
+  "explicacion": "Así no invaden la célula de supervivencia.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F004",
+  "enunciado": "La pieza que cierra por arriba el bloque motor es:",
+  "opciones": {
+   "a": "La bancada.",
+   "b": "El cárter.",
+   "c": "El cigüeñal.",
+   "d": "La culata."
+  },
+  "correcta": "d",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "El cárter está abajo.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F005",
+  "enunciado": "La pieza del motor que contiene los cilindros es:",
+  "opciones": {
+   "a": "La culata.",
+   "b": "El bloque.",
+   "c": "La tapa de balancines.",
+   "d": "El cárter."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "La culata lo cierra por arriba.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F006",
+  "enunciado": "Si falla la junta de culata, puede ocurrir que:",
+  "opciones": {
+   "a": "Se bloqueen las ruedas.",
+   "b": "Patine el embrague.",
+   "c": "El refrigerante pase al aceite.",
+   "d": "Se descargue la batería."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "Es la pieza que sella bloque y culata.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F007",
+  "enunciado": "El tapón de llenado del aceite se encuentra en:",
+  "opciones": {
+   "a": "El filtro.",
+   "b": "El cárter.",
+   "c": "El radiador.",
+   "d": "La tapa de balancines."
+  },
+  "correcta": "d",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "En la parte superior del motor.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F008",
+  "enunciado": "En el motor diésel, la mezcla se enciende por:",
+  "opciones": {
+   "a": "Una chispa.",
+   "b": "Una bujía de encendido.",
+   "c": "Compresión.",
+   "d": "Contacto con el escape."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "La chispa es propia de la gasolina.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F009",
+  "enunciado": "En el motor de gasolina, la combustión se inicia mediante:",
+  "opciones": {
+   "a": "El calor del escape.",
+   "b": "Una chispa.",
+   "c": "La presión del aceite.",
+   "d": "La compresión del aire."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "El diésel se enciende por compresión.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F010",
+  "enunciado": "¿Cuál de estas es una pieza fija del motor?",
+  "opciones": {
+   "a": "La biela.",
+   "b": "El cárter.",
+   "c": "El pistón.",
+   "d": "El cigüeñal."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "Las otras tres se mueven.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F011",
+  "enunciado": "La función de la junta de culata es:",
+  "opciones": {
+   "a": "Abrir las válvulas.",
+   "b": "Sellar la unión entre bloque y culata.",
+   "c": "Filtrar el aceite.",
+   "d": "Transmitir el giro."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "Separa además los conductos de aceite y refrigerante.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F012",
+  "enunciado": "La pieza que transmite el movimiento del pistón al cigüeñal es:",
+  "opciones": {
+   "a": "La biela.",
+   "b": "El bulón.",
+   "c": "El volante de inercia.",
+   "d": "La leva."
+  },
+  "correcta": "a",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "El cigüeñal lo convierte en giro.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F013",
+  "enunciado": "La parte de la biela que se une al cigüeñal es:",
+  "opciones": {
+   "a": "El cuerpo.",
+   "b": "El pie.",
+   "c": "La cabeza.",
+   "d": "El segmento."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "El pie se une al pistón.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F014",
+  "enunciado": "Las tres partes de una biela son:",
+  "opciones": {
+   "a": "Pie, cuerpo y cabeza.",
+   "b": "Cuerpo, codo y muñequilla.",
+   "c": "Pie, falda y cabeza.",
+   "d": "Cabeza, tronco y falda."
+  },
+  "correcta": "a",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F015",
+  "enunciado": "Las piezas que evitan la fuga de gases entre pistón y cilindro son:",
+  "opciones": {
+   "a": "Las levas.",
+   "b": "Los segmentos.",
+   "c": "Los palieres.",
+   "d": "Los balancines."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "Si se gastan, sube el consumo de aceite.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F016",
+  "enunciado": "El árbol de levas se encarga de:",
+  "opciones": {
+   "a": "Bombear el refrigerante.",
+   "b": "Abrir las válvulas.",
+   "c": "Cargar la batería.",
+   "d": "Girar las ruedas."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "Las cierra un muelle.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F017",
+  "enunciado": "¿Qué elemento cierra las válvulas del motor?",
+  "opciones": {
+   "a": "El pistón.",
+   "b": "El árbol de levas.",
+   "c": "Un muelle.",
+   "d": "La presión del aceite."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "La leva solo las abre.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F018",
+  "enunciado": "El volante de inercia se monta en:",
+  "opciones": {
+   "a": "Un extremo del cigüeñal.",
+   "b": "La culata.",
+   "c": "El árbol de levas.",
+   "d": "El diferencial."
+  },
+  "correcta": "a",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "Sobre él actúa el embrague.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F019",
+  "enunciado": "El número mínimo de válvulas por cilindro es de:",
+  "opciones": {
+   "a": "1.",
+   "b": "2.",
+   "c": "4.",
+   "d": "6."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "Una de admisión y otra de escape.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F020",
+  "enunciado": "La pérdida de potencia con aumento del consumo de aceite indica desgaste de:",
+  "opciones": {
+   "a": "El alternador.",
+   "b": "El termostato.",
+   "c": "Los segmentos.",
+   "d": "Los amortiguadores."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "Dejan pasar gases y aceite.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F021",
+  "enunciado": "El movimiento del pistón es:",
+  "opciones": {
+   "a": "De giro y parada.",
+   "b": "Alternativo, de subida y bajada.",
+   "c": "Circular continuo.",
+   "d": "Helicoidal."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), motor",
+  "explicacion": "El de giro es el del cigüeñal.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F022",
+  "enunciado": "Una pila de hidrógeno emite por el escape:",
+  "opciones": {
+   "a": "Óxidos de nitrógeno.",
+   "b": "Hollín.",
+   "c": "Dióxido de carbono.",
+   "d": "Agua."
+  },
+  "correcta": "d",
+  "cita": "Manual de mecánica (DGT), propulsión",
+  "explicacion": "Es un tipo de vehículo eléctrico.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F023",
+  "enunciado": "Que un motor eléctrico sea reversible significa que puede:",
+  "opciones": {
+   "a": "Generar electricidad al frenar.",
+   "b": "Repararse sin piezas nuevas.",
+   "c": "Girar solo en un sentido.",
+   "d": "Funcionar con gasóleo."
+  },
+  "correcta": "a",
+  "cita": "Manual de mecánica (DGT), propulsión",
+  "explicacion": "Es la frenada regenerativa.",
+  "temas": {
+   "cam-bombero": 10
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F024",
+  "enunciado": "En la inyección directa, el carburante entra en:",
+  "opciones": {
+   "a": "El filtro de aire.",
+   "b": "El colector de escape.",
+   "c": "La cámara de compresión.",
+   "d": "Una cámara secundaria."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), alimentación",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F025",
+  "enunciado": "La mayoría de los camiones usan inyección:",
+  "opciones": {
+   "a": "Indirecta.",
+   "b": "Directa.",
+   "c": "Por carburador.",
+   "d": "Por gravedad."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), alimentación",
+  "explicacion": "La indirecta usa una cámara secundaria.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F026",
+  "enunciado": "En un motor diésel, el acelerador regula:",
+  "opciones": {
+   "a": "La cantidad de carburante.",
+   "b": "La chispa.",
+   "c": "La cantidad de aire.",
+   "d": "La presión del aceite."
+  },
+  "correcta": "a",
+  "cita": "Manual de mecánica (DGT), alimentación",
+  "explicacion": "Aire y gasóleo entran por separado.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F027",
+  "enunciado": "La válvula EGR sirve para:",
+  "opciones": {
+   "a": "Aumentar la carga de la batería.",
+   "b": "Regular la suspensión.",
+   "c": "Refrigerar la culata.",
+   "d": "Reducir los gases contaminantes."
+  },
+  "correcta": "d",
+  "cita": "Manual de mecánica (DGT), escape",
+  "explicacion": "Junto al catalizador.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F028",
+  "enunciado": "¿Cuál de estos elementos forma parte del sistema de escape?",
+  "opciones": {
+   "a": "El inyector.",
+   "b": "El termostato.",
+   "c": "El silencioso.",
+   "d": "El cárter."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), escape",
+  "explicacion": "Colector, tubo y silenciosos.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F029",
+  "enunciado": "En el motor diésel, el aire y el gasóleo entran en el cilindro:",
+  "opciones": {
+   "a": "Ya mezclados.",
+   "b": "Por separado.",
+   "c": "Por el escape.",
+   "d": "En forma sólida."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), alimentación",
+  "explicacion": "Se mezclan dentro.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F030",
+  "enunciado": "El elemento del escape que trata los gases tóxicos es:",
+  "opciones": {
+   "a": "El colector.",
+   "b": "El catalizador.",
+   "c": "El manguito.",
+   "d": "El alternador."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), escape",
+  "explicacion": "La EGR también contribuye a reducirlos.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F031",
+  "enunciado": "¿Cuál de estas NO es una función del aceite del motor?",
+  "opciones": {
+   "a": "Sellar.",
+   "b": "Limpiar.",
+   "c": "Aumentar el rozamiento.",
+   "d": "Enfriar."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), lubricación",
+  "explicacion": "Lo reduce.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F032",
+  "enunciado": "El recorrido del aceite empieza en:",
+  "opciones": {
+   "a": "El cárter.",
+   "b": "La culata.",
+   "c": "El radiador.",
+   "d": "El filtro."
+  },
+  "correcta": "a",
+  "cita": "Manual de mecánica (DGT), lubricación",
+  "explicacion": "Sigue por la bomba, la válvula limitadora y el filtro.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F033",
+  "enunciado": "La refrigeración elimina de la energía del carburante aproximadamente el:",
+  "opciones": {
+   "a": "5 %.",
+   "b": "25 %.",
+   "c": "50 %.",
+   "d": "75 %."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), refrigeración",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F034",
+  "enunciado": "La pieza que regula el paso del refrigerante según la temperatura es:",
+  "opciones": {
+   "a": "El manguito.",
+   "b": "El alternador.",
+   "c": "El relé.",
+   "d": "El termostato."
+  },
+  "correcta": "d",
+  "cita": "Manual de mecánica (DGT), refrigeración",
+  "explicacion": "Mantiene el motor a su temperatura de trabajo.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F035",
+  "enunciado": "La zona del motor que soporta más calor es:",
+  "opciones": {
+   "a": "La culata, junto a la válvula de escape.",
+   "b": "El volante de inercia.",
+   "c": "El cigüeñal.",
+   "d": "El cárter."
+  },
+  "correcta": "a",
+  "cita": "Manual de mecánica (DGT), refrigeración",
+  "explicacion": "Por ahí salen los gases quemados.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F036",
+  "enunciado": "La presión del aceite en el circuito está aproximadamente entre:",
+  "opciones": {
+   "a": "2.000 y 8.000 hPa.",
+   "b": "20 y 80 hPa.",
+   "c": "200 y 800 hPa.",
+   "d": "20.000 y 80.000 hPa."
+  },
+  "correcta": "a",
+  "cita": "Manual de mecánica (DGT), lubricación",
+  "explicacion": "Equivale a unos 2 a 8 bar.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F037",
+  "enunciado": "El elemento que limita la presión máxima del aceite es:",
+  "opciones": {
+   "a": "El cárter.",
+   "b": "La válvula limitadora.",
+   "c": "El catalizador.",
+   "d": "El termostato."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), lubricación",
+  "explicacion": "Está a continuación de la bomba.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F038",
+  "enunciado": "Antes de trabajar en el sistema eléctrico se desconecta primero el borne:",
+  "opciones": {
+   "a": "Positivo.",
+   "b": "Cualquiera de los dos.",
+   "c": "Negativo.",
+   "d": "El más grueso."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), electricidad",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F039",
+  "enunciado": "La tensión habitual del sistema eléctrico de un camión es de:",
+  "opciones": {
+   "a": "6 V.",
+   "b": "12 V.",
+   "c": "24 V.",
+   "d": "48 V."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), electricidad",
+  "explicacion": "Dos baterías de 12 voltios en serie.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F040",
+  "enunciado": "Cada vaso de una batería de plomo proporciona:",
+  "opciones": {
+   "a": "1 V.",
+   "b": "2 V.",
+   "c": "6 V.",
+   "d": "12 V."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), electricidad",
+  "explicacion": "Seis vasos dan 12 voltios.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F041",
+  "enunciado": "Al conectar dos baterías iguales en paralelo:",
+  "opciones": {
+   "a": "Se anulan entre sí.",
+   "b": "Se suman los voltios.",
+   "c": "Se reduce la capacidad a la mitad.",
+   "d": "Se suma la capacidad."
+  },
+  "correcta": "d",
+  "cita": "Manual de mecánica (DGT), electricidad",
+  "explicacion": "En serie se suman los voltios.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F042",
+  "enunciado": "En una batería «12V 150Ah 420A», el dato 150Ah indica:",
+  "opciones": {
+   "a": "La corriente en frío.",
+   "b": "La tensión.",
+   "c": "La capacidad.",
+   "d": "El peso."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), electricidad",
+  "explicacion": "420A es la corriente de descarga en frío.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F043",
+  "enunciado": "El borne positivo de la batería se distingue porque es:",
+  "opciones": {
+   "a": "Más corto.",
+   "b": "Hueco.",
+   "c": "Más delgado.",
+   "d": "Más grueso."
+  },
+  "correcta": "d",
+  "cita": "Manual de mecánica (DGT), electricidad",
+  "explicacion": "Evita conectarlo al revés.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F044",
+  "enunciado": "El elemento que transforma el movimiento del motor en electricidad es:",
+  "opciones": {
+   "a": "El alternador.",
+   "b": "El motor de arranque.",
+   "c": "El relé.",
+   "d": "La batería."
+  },
+  "correcta": "a",
+  "cita": "Manual de mecánica (DGT), electricidad",
+  "explicacion": "El puente rectificador da corriente continua.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F045",
+  "enunciado": "El motor de arranque no debe accionarse de forma seguida más de:",
+  "opciones": {
+   "a": "2 minutos.",
+   "b": "5 segundos.",
+   "c": "20 segundos.",
+   "d": "60 segundos."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), electricidad",
+  "explicacion": "Evita el sobrecalentamiento y la descarga.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F046",
+  "enunciado": "El componente que se funde para proteger el circuito de un exceso de corriente es:",
+  "opciones": {
+   "a": "El regulador.",
+   "b": "El relé.",
+   "c": "El rectificador.",
+   "d": "El fusible."
+  },
+  "correcta": "d",
+  "cita": "Manual de mecánica (DGT), electricidad",
+  "explicacion": "El relé conecta a distancia.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F047",
+  "enunciado": "El elemento que estabiliza la tensión que entrega el alternador es:",
+  "opciones": {
+   "a": "El fusible.",
+   "b": "El regulador.",
+   "c": "El vaso.",
+   "d": "El relé."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), electricidad",
+  "explicacion": "Evita picos que dañen la batería.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F048",
+  "enunciado": "Para accionar a distancia un circuito de mucha corriente se usa:",
+  "opciones": {
+   "a": "Un termostato.",
+   "b": "Un diferencial.",
+   "c": "Un relé.",
+   "d": "Un fusible."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), electricidad",
+  "explicacion": "Lo gobierna una corriente pequeña.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F049",
+  "enunciado": "El elemento que une o separa el motor y la transmisión es:",
+  "opciones": {
+   "a": "El palier.",
+   "b": "El embrague.",
+   "c": "El diferencial.",
+   "d": "El grupo cónico."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), transmisión",
+  "explicacion": "Actúa sobre el volante de inercia.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F050",
+  "enunciado": "El orden correcto de la transmisión es:",
+  "opciones": {
+   "a": "Embrague, caja, árbol, grupo cónico-diferencial y palieres.",
+   "b": "Caja, embrague, palieres, árbol y diferencial.",
+   "c": "Palieres, diferencial, caja, árbol y embrague.",
+   "d": "Embrague, árbol, caja, palieres y diferencial."
+  },
+  "correcta": "a",
+  "cita": "Manual de mecánica (DGT), transmisión",
+  "explicacion": "Del motor a las ruedas.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F051",
+  "enunciado": "Los elementos que llevan el giro del diferencial a las ruedas son:",
+  "opciones": {
+   "a": "Los largueros.",
+   "b": "Las ballestas.",
+   "c": "Las bielas.",
+   "d": "Los palieres."
+  },
+  "correcta": "d",
+  "cita": "Manual de mecánica (DGT), transmisión",
+  "explicacion": "Son el último eslabón.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F052",
+  "enunciado": "Si las vueltas se reducen a la mitad en la transmisión, el par:",
+  "opciones": {
+   "a": "No cambia.",
+   "b": "Se reduce a la mitad.",
+   "c": "Se anula.",
+   "d": "Se duplica."
+  },
+  "correcta": "d",
+  "cita": "Manual de mecánica (DGT), transmisión",
+  "explicacion": "Se sacrifica velocidad para ganar fuerza.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F053",
+  "enunciado": "En el neumático 295/80 R 22.5, el número 80 indica:",
+  "opciones": {
+   "a": "La altura en milímetros.",
+   "b": "La altura del flanco en porcentaje de la anchura.",
+   "c": "El índice de carga.",
+   "d": "La velocidad máxima."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), neumáticos",
+  "explicacion": "Es el 80 % de 295 milímetros.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F054",
+  "enunciado": "Un neumático marcado con el código 3522 se fabricó en:",
+  "opciones": {
+   "a": "El mes 3 de 2022.",
+   "b": "El 3 de mayo de 2022.",
+   "c": "La semana 22 de 2035.",
+   "d": "La semana 35 de 2022."
+  },
+  "correcta": "d",
+  "cita": "Manual de mecánica (DGT), neumáticos",
+  "explicacion": "Dos cifras de semana y dos de año.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F055",
+  "enunciado": "En un índice de carga 152/146, la cifra 146 se refiere al montaje:",
+  "opciones": {
+   "a": "En gemelo.",
+   "b": "En remolque.",
+   "c": "Sencillo.",
+   "d": "En invierno."
+  },
+  "correcta": "a",
+  "cita": "Manual de mecánica (DGT), neumáticos",
+  "explicacion": "La primera cifra es para rueda sencilla.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F056",
+  "enunciado": "La letra R en la denominación de un neumático significa:",
+  "opciones": {
+   "a": "Radial.",
+   "b": "Recauchutado.",
+   "c": "Rápido.",
+   "d": "Reforzado."
+  },
+  "correcta": "a",
+  "cita": "Manual de mecánica (DGT), neumáticos",
+  "explicacion": "Es el tipo de estructura.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F057",
+  "enunciado": "Las ballestas forman parte de:",
+  "opciones": {
+   "a": "La dirección.",
+   "b": "La transmisión.",
+   "c": "El frenado.",
+   "d": "La suspensión."
+  },
+  "correcta": "d",
+  "cita": "Manual de mecánica (DGT), suspensión",
+  "explicacion": "La neumática las sustituye por cojines de aire.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F058",
+  "enunciado": "El sistema que evita que las ruedas se bloqueen al frenar es el:",
+  "opciones": {
+   "a": "EBV.",
+   "b": "ESP.",
+   "c": "ASR.",
+   "d": "ABS."
+  },
+  "correcta": "d",
+  "cita": "Manual de mecánica (DGT), frenos",
+  "explicacion": "El ASR evita que patinen al acelerar.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F059",
+  "enunciado": "El sistema que ayuda a mantener la trayectoria del vehículo es el:",
+  "opciones": {
+   "a": "ABS.",
+   "b": "ESP.",
+   "c": "BAS.",
+   "d": "EBV."
+  },
+  "correcta": "b",
+  "cita": "Manual de mecánica (DGT), frenos",
+  "explicacion": "BAS añade presión en la frenada de urgencia.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F060",
+  "enunciado": "En un freno de disco, el elemento que roza sin girar es:",
+  "opciones": {
+   "a": "El palier.",
+   "b": "El tambor.",
+   "c": "La pastilla.",
+   "d": "La zapata."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), frenos",
+  "explicacion": "La zapata es del freno de tambor.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F061",
+  "enunciado": "Los frenos de los camiones funcionan habitualmente con:",
+  "opciones": {
+   "a": "Cables de acero.",
+   "b": "Líquido hidráulico exclusivamente.",
+   "c": "Aire comprimido.",
+   "d": "Vacío del motor."
+  },
+  "correcta": "c",
+  "cita": "Manual de mecánica (DGT), frenos",
+  "explicacion": "Con circuitos de servicio, estacionamiento y emergencia.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 37
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F062",
+  "enunciado": "El motor de un vehículo diésel enciende el combustible por:",
+  "opciones": {
+   "a": "Contacto con el agua.",
+   "b": "Chispa de bujía.",
+   "c": "Compresión.",
+   "d": "Una llama piloto."
+  },
+  "correcta": "c",
+  "cita": "Mecánica, ap. 2",
+  "explicacion": "No lleva bujías de encendido.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ },
+ {
+  "id": "MECA-F063",
+  "enunciado": "En un motor de cuatro tiempos, el orden es admisión, compresión, explosión y:",
+  "opciones": {
+   "a": "Barrido.",
+   "b": "Admisión.",
+   "c": "Escape.",
+   "d": "Refrigeración."
+  },
+  "correcta": "c",
+  "cita": "Mecánica, ap. 3",
+  "explicacion": "Salen los gases quemados.",
+  "temas": {
+   "cam-bombero": 10,
+   "asturias-bombero": 36
+  },
+  "probable": false
+ }
+]

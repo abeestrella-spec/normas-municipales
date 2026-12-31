@@ -1,0 +1,952 @@
+[
+ {
+  "id": "COMB-F001",
+  "enunciado": "Que el sistema de comunicaciones sea robusto y funcione en condiciones extremas se llama:",
+  "opciones": {
+   "a": "Latencia.",
+   "b": "Resiliencia.",
+   "c": "Atenuación.",
+   "d": "Redundancia."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 1",
+  "explicacion": "Redundancia es disponer de varios sistemas.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F002",
+  "enunciado": "¿Qué ventaja aportó el paso de lo analógico a lo digital?",
+  "opciones": {
+   "a": "Alcance ilimitado.",
+   "b": "Encriptación y envío de datos.",
+   "c": "Menor necesidad de antenas.",
+   "d": "Independencia de la batería."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 1",
+  "explicacion": "También mejor audio y alcance.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F003",
+  "enunciado": "El sistema de radio digital que usa el CBCM es:",
+  "opciones": {
+   "a": "AM.",
+   "b": "PMR.",
+   "c": "GSM.",
+   "d": "TETRA."
+  },
+  "correcta": "d",
+  "cita": "Comunicaciones, ap. 1",
+  "explicacion": "PMR es analógico.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F004",
+  "enunciado": "La unidad de medida de la frecuencia es:",
+  "opciones": {
+   "a": "El vatio.",
+   "b": "El hertzio.",
+   "c": "El metro.",
+   "d": "El decibelio."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 2",
+  "explicacion": "El metro mide la longitud de onda.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F005",
+  "enunciado": "Si aumenta la longitud de onda, la frecuencia:",
+  "opciones": {
+   "a": "No varía.",
+   "b": "Disminuye.",
+   "c": "Se duplica.",
+   "d": "Aumenta."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 2",
+  "explicacion": "Son magnitudes inversas.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F006",
+  "enunciado": "La altura máxima que alcanza una onda es su:",
+  "opciones": {
+   "a": "Frecuencia.",
+   "b": "Fase.",
+   "c": "Amplitud.",
+   "d": "Longitud."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 2",
+  "explicacion": "Cayó en 2018.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F007",
+  "enunciado": "Las ondas electromagnéticas se propagan en el vacío a:",
+  "opciones": {
+   "a": "340 m/s.",
+   "b": "3.000 km/h.",
+   "c": "30.000 km/s.",
+   "d": "300.000 km/s."
+  },
+  "correcta": "d",
+  "cita": "Comunicaciones, ap. 2",
+  "explicacion": "340 m/s es la velocidad del sonido en el aire.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F008",
+  "enunciado": "¿Cuál de estas radiaciones tiene mayor frecuencia?",
+  "opciones": {
+   "a": "La luz visible.",
+   "b": "Los rayos gamma.",
+   "c": "Las microondas.",
+   "d": "El infrarrojo."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 2",
+  "explicacion": "Están en el extremo del espectro.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F009",
+  "enunciado": "En el espectro electromagnético, justo por encima de las ondas de radio en frecuencia están:",
+  "opciones": {
+   "a": "El ultravioleta.",
+   "b": "Las microondas.",
+   "c": "La luz visible.",
+   "d": "Los rayos X."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 2",
+  "explicacion": "Radio, microondas, infrarrojo, visible, ultravioleta, X y gamma.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F010",
+  "enunciado": "La banda de VHF comprende las frecuencias:",
+  "opciones": {
+   "a": "De 3 a 30 MHz.",
+   "b": "De 300 MHz a 3 GHz.",
+   "c": "De 30 a 300 MHz.",
+   "d": "De 300 kHz a 3 MHz."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 3",
+  "explicacion": "Cada banda multiplica por diez la anterior.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F011",
+  "enunciado": "La banda de UHF comprende las frecuencias:",
+  "opciones": {
+   "a": "De 3 a 30 GHz.",
+   "b": "De 30 a 300 MHz.",
+   "c": "De 300 MHz a 3 GHz.",
+   "d": "De 30 a 300 GHz."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 3",
+  "explicacion": "Su longitud de onda va de 1 a 0,1 metros.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F012",
+  "enunciado": "La radiodifusión en AM se realiza típicamente en la banda:",
+  "opciones": {
+   "a": "VHF.",
+   "b": "EHF.",
+   "c": "MF.",
+   "d": "SHF."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 3",
+  "explicacion": "La FM va en VHF.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F013",
+  "enunciado": "¿Qué bandas se usan para las comunicaciones móviles?",
+  "opciones": {
+   "a": "VLF y LF.",
+   "b": "VHF y UHF.",
+   "c": "MF y HF.",
+   "d": "LF y MF."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 3",
+  "explicacion": "MF y HF dependen de la actividad solar.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F014",
+  "enunciado": "Las comunicaciones con submarinos emplean la banda:",
+  "opciones": {
+   "a": "SHF.",
+   "b": "VLF.",
+   "c": "UHF.",
+   "d": "HF."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 3",
+  "explicacion": "De 3 a 30 kHz.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F015",
+  "enunciado": "Variar una propiedad de la onda portadora para transportar información es:",
+  "opciones": {
+   "a": "Atenuar.",
+   "b": "Encriptar.",
+   "c": "Modular.",
+   "d": "Repetir."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 4",
+  "explicacion": "AM varía la amplitud y FM, la frecuencia.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F016",
+  "enunciado": "La pérdida de intensidad de la señal por la distancia o los obstáculos es:",
+  "opciones": {
+   "a": "La latencia.",
+   "b": "La atenuación.",
+   "c": "La modulación.",
+   "d": "La interferencia."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 4",
+  "explicacion": "Se compensa con amplificadores y repetidores.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F017",
+  "enunciado": "En la modulación AM, la propiedad de la portadora que varía es:",
+  "opciones": {
+   "a": "La velocidad.",
+   "b": "La amplitud.",
+   "c": "La longitud de la antena.",
+   "d": "La frecuencia."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 4",
+  "explicacion": "Es más simple, pero sufre más interferencias.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F018",
+  "enunciado": "Una tormenta solar que altera las comunicaciones es un ejemplo de:",
+  "opciones": {
+   "a": "Atenuación.",
+   "b": "Modulación.",
+   "c": "Interferencia.",
+   "d": "Redundancia."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 4",
+  "explicacion": "También lo son los equipos eléctricos cercanos.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F019",
+  "enunciado": "TETRA está diseñado sobre todo para:",
+  "opciones": {
+   "a": "Radiodifusión comercial.",
+   "b": "Seguridad pública y emergencias.",
+   "c": "Navegación aérea civil.",
+   "d": "Telefonía doméstica."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 5",
+  "explicacion": "Permite llamadas de grupo y de emergencia prioritarias.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F020",
+  "enunciado": "Las siglas DMR corresponden a un sistema:",
+  "opciones": {
+   "a": "Óptico.",
+   "b": "Por satélite.",
+   "c": "Digital.",
+   "d": "Analógico."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 5",
+  "explicacion": "Digital Mobile Radio.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F021",
+  "enunciado": "¿Qué sistema se caracteriza por la encriptación de extremo a extremo y muchos usuarios simultáneos?",
+  "opciones": {
+   "a": "Banda Aérea.",
+   "b": "AM.",
+   "c": "TETRA.",
+   "d": "PMR."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 5",
+  "explicacion": "PMR es analógico y sin esa protección.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F022",
+  "enunciado": "En TETRA, el modo directo se identifica con las siglas:",
+  "opciones": {
+   "a": "AVL.",
+   "b": "TMO.",
+   "c": "DMO.",
+   "d": "SDS."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 6",
+  "explicacion": "TMO es el modo red.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F023",
+  "enunciado": "El alcance máximo sin obstáculos del modo directo, según el temario, es de:",
+  "opciones": {
+   "a": "1 km.",
+   "b": "5 km.",
+   "c": "10 km.",
+   "d": "50 km."
+  },
+  "correcta": "a",
+  "cita": "Comunicaciones, ap. 6",
+  "explicacion": "Por eso se usa dentro del propio equipo.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F024",
+  "enunciado": "En el modo repetidor, los equipos:",
+  "opciones": {
+   "a": "Funcionan sin infraestructura.",
+   "b": "Solo alcanzan 1 km.",
+   "c": "Usan la misma frecuencia para todo.",
+   "d": "Transmiten en una frecuencia y reciben en otra."
+  },
+  "correcta": "d",
+  "cita": "Comunicaciones, ap. 6",
+  "explicacion": "Entre medias hay un repetidor.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F025",
+  "enunciado": "Un inconveniente del modo repetidor es que:",
+  "opciones": {
+   "a": "Solo admite dos usuarios.",
+   "b": "No permite hablar entre parques.",
+   "c": "Depende de la infraestructura.",
+   "d": "Tiene menos alcance que el directo."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 6",
+  "explicacion": "Falla, por ejemplo, en túneles.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F026",
+  "enunciado": "La generación de telefonía asociada a LTE es:",
+  "opciones": {
+   "a": "GPRS.",
+   "b": "4G.",
+   "c": "UMTS.",
+   "d": "GSM."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 7",
+  "explicacion": "UMTS es 3G.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F027",
+  "enunciado": "La primera tecnología que ofreció Internet móvil por conmutación de paquetes fue:",
+  "opciones": {
+   "a": "LTE.",
+   "b": "GPRS.",
+   "c": "GSM.",
+   "d": "5G."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 7",
+  "explicacion": "GSM aportó los SMS.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F028",
+  "enunciado": "Los satélites de menor latencia son los de órbita:",
+  "opciones": {
+   "a": "GEO.",
+   "b": "Polar geoestacionaria.",
+   "c": "LEO.",
+   "d": "MEO."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 7",
+  "explicacion": "Órbita baja.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F029",
+  "enunciado": "La gran ventaja de las comunicaciones por satélite en una catástrofe es que:",
+  "opciones": {
+   "a": "Son las más baratas.",
+   "b": "No tienen latencia.",
+   "c": "No dependen de la infraestructura terrestre.",
+   "d": "No les afecta el tiempo atmosférico."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 7",
+  "explicacion": "Sus pegas son coste, latencia y meteorología.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F030",
+  "enunciado": "La función TETRA que envía la posición GPS a la central es:",
+  "opciones": {
+   "a": "AVL.",
+   "b": "SDS.",
+   "c": "PTT.",
+   "d": "DMO."
+  },
+  "correcta": "a",
+  "cita": "Comunicaciones, ap. 8",
+  "explicacion": "SDS envía mensajes de estado.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F031",
+  "enunciado": "Las claves de estado se envían en TETRA mediante:",
+  "opciones": {
+   "a": "GPRS.",
+   "b": "AVL.",
+   "c": "SDS.",
+   "d": "TMO."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 8",
+  "explicacion": "Son mensajes cortos de estado.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F032",
+  "enunciado": "De los terminales TETRA, el de menor alcance es:",
+  "opciones": {
+   "a": "El portátil.",
+   "b": "El repetidor.",
+   "c": "El móvil.",
+   "d": "El base."
+  },
+  "correcta": "a",
+  "cita": "Comunicaciones, ap. 8",
+  "explicacion": "Funciona con batería de litio.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F033",
+  "enunciado": "El PTT de cable rizado se usa en:",
+  "opciones": {
+   "a": "Incendios estructurales.",
+   "b": "Rescates subacuáticos.",
+   "c": "Incendios forestales y asistencias técnicas.",
+   "d": "La sala de CECOP."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 8",
+  "explicacion": "El de pecho es para incendios estructurales.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F034",
+  "enunciado": "El micrófono craneal:",
+  "opciones": {
+   "a": "Sustituye a la emisora.",
+   "b": "Se lleva en la muñeca.",
+   "c": "Va en el casco y cancela el ruido.",
+   "d": "Solo funciona en modo red."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 8",
+  "explicacion": "Es un accesorio del portátil.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F035",
+  "enunciado": "En una llamada por radio se nombra primero a:",
+  "opciones": {
+   "a": "CECOP, siempre.",
+   "b": "El Jefe de intervención.",
+   "c": "El emisor.",
+   "d": "El receptor."
+  },
+  "correcta": "d",
+  "cita": "Comunicaciones, ap. 9",
+  "explicacion": "«CECOP de 21.30».",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F036",
+  "enunciado": "En la emisora, la cifra cero se dice:",
+  "opciones": {
+   "a": "«Negativo».",
+   "b": "«Nulo».",
+   "c": "«Cero».",
+   "d": "«Décimo»."
+  },
+  "correcta": "a",
+  "cita": "Comunicaciones, ap. 9",
+  "explicacion": "El resto se dice en ordinal.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F037",
+  "enunciado": "El número 1304 se transmite por radio como:",
+  "opciones": {
+   "a": "«Mil trescientos cuatro».",
+   "b": "«Primero, tercero, negativo, cuarto».",
+   "c": "«Trece cero cuatro».",
+   "d": "«Uno, tres, cero, cuatro»."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 9",
+  "explicacion": "Ordinales y «negativo» para el cero.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F038",
+  "enunciado": "La comunicación por radio finaliza con:",
+  "opciones": {
+   "a": "«Afirmativo sierra».",
+   "b": "«Gracias».",
+   "c": "«Adiós».",
+   "d": "«Recibido»."
+  },
+  "correcta": "d",
+  "cita": "Comunicaciones, ap. 9",
+  "explicacion": "«Afirmativo sierra» equivale a sí.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F039",
+  "enunciado": "«Negativo november» significa:",
+  "opciones": {
+   "a": "Cero.",
+   "b": "No.",
+   "c": "Repita.",
+   "d": "Espere."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 9",
+  "explicacion": "Sí es «afirmativo sierra».",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F040",
+  "enunciado": "Para comprobar el funcionamiento del equipo se pide:",
+  "opciones": {
+   "a": "«Adelante».",
+   "b": "«Urgente».",
+   "c": "«Silencio en la red».",
+   "d": "«Control de escucha»."
+  },
+  "correcta": "d",
+  "cita": "Comunicaciones, ap. 9",
+  "explicacion": "Se responde «alto y claro» o «entrecortado».",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F041",
+  "enunciado": "El «silencio en la red» pueden pedirlo:",
+  "opciones": {
+   "a": "CECOP o el Jefe de Intervención.",
+   "b": "Cualquier bombero.",
+   "c": "El conductor.",
+   "d": "Solo M-112."
+  },
+  "correcta": "a",
+  "cita": "Comunicaciones, ap. 9",
+  "explicacion": "Nadie habla hasta que den paso, salvo algo muy urgente.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F042",
+  "enunciado": "En el alfabeto OACI, la letra J es:",
+  "opciones": {
+   "a": "John.",
+   "b": "Juliet.",
+   "c": "Japan.",
+   "d": "Jota."
+  },
+  "correcta": "b",
+  "cita": "Comunicaciones, ap. 9",
+  "explicacion": "India, Juliet, Kilo.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F043",
+  "enunciado": "En el alfabeto OACI, la palabra que corresponde a la S es:",
+  "opciones": {
+   "a": "Sierra.",
+   "b": "Sugar.",
+   "c": "Santiago.",
+   "d": "Sigma."
+  },
+  "correcta": "a",
+  "cita": "Comunicaciones, ap. 9",
+  "explicacion": "Romeo, Sierra, Tango.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F044",
+  "enunciado": "El trato por la emisora debe ser:",
+  "opciones": {
+   "a": "De tú.",
+   "b": "Indiferente.",
+   "c": "De usted.",
+   "d": "Por el nombre de pila."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 9",
+  "explicacion": "Sin saludos ni agradecimientos.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F045",
+  "enunciado": "La clave 3 significa:",
+  "opciones": {
+   "a": "Siniestro controlado.",
+   "b": "Llegada al parque.",
+   "c": "Llegada a la intervención.",
+   "d": "Salida a la intervención."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 10",
+  "explicacion": "La salida es la 2 y la llegada al parque, la 6.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F046",
+  "enunciado": "La clave 0 indica que el recurso está:",
+  "opciones": {
+   "a": "En camino.",
+   "b": "En el parque.",
+   "c": "Operativo.",
+   "d": "Inoperativo."
+  },
+  "correcta": "d",
+  "cita": "Comunicaciones, ap. 10",
+  "explicacion": "Para volver a estar operativo se da la clave 1.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F047",
+  "enunciado": "La clave 1 se comunica:",
+  "opciones": {
+   "a": "Al volver al parque.",
+   "b": "Al empezar cada guardia.",
+   "c": "Solo después de una clave 0.",
+   "d": "Al llegar al siniestro."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 10",
+  "explicacion": "Indica que vuelve a estar operativo.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F048",
+  "enunciado": "¿Qué claves no se dicen de voz, sino con el botón del vehículo?",
+  "opciones": {
+   "a": "La 2 y la 6.",
+   "b": "La 3 y la 4.",
+   "c": "La 4 y la 5.",
+   "d": "La 0 y la 1."
+  },
+  "correcta": "a",
+  "cita": "Comunicaciones, ap. 10",
+  "explicacion": "Salida a la intervención y llegada al parque.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F049",
+  "enunciado": "Las claves de estado se comunican siempre a:",
+  "opciones": {
+   "a": "El jefe de sector.",
+   "b": "El parque base.",
+   "c": "CECOP.",
+   "d": "M-112."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 10",
+  "explicacion": "Las da cada recurso.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "COMB-F050",
+  "enunciado": "Un vehículo abandona el siniestro de vuelta al parque. Comunica la clave:",
+  "opciones": {
+   "a": "2.",
+   "b": "4.",
+   "c": "5.",
+   "d": "6."
+  },
+  "correcta": "c",
+  "cita": "Comunicaciones, ap. 10",
+  "explicacion": "La 6 la dará al llegar.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": false
+ }
+]

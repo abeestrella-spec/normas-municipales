@@ -1,0 +1,326 @@
+[
+ {
+  "id": "CERO-N001",
+  "oficial": false,
+  "enunciado": "Según el PT.0137, en un incendio en vivienda, ¿qué circunstancia corresponde a una 3ª alarma?",
+  "opciones": {
+   "a": "Que afecte a dos viviendas.",
+   "b": "Que afecte a tres o más viviendas.",
+   "c": "Que haya viento intenso en horario diurno.",
+   "d": "Que la vivienda esté en un bloque de 5 alturas, en horario diurno."
+  },
+  "correcta": "b",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Incendio en vivienda",
+  "explicacion": "Las otras tres son circunstancias de 2ª alarma. Solo pasarían a 3ª en horario nocturno.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N002",
+  "oficial": false,
+  "enunciado": "Se declara un incendio en una habitación de un hospital de 150 camas a las 11:00. Según el PT.0137 corresponde:",
+  "opciones": {
+   "a": "1ª alarma.",
+   "b": "2ª alarma.",
+   "c": "2ª alarma, y 3ª solo si hay atrapados.",
+   "d": "3ª alarma."
+  },
+  "correcta": "d",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Uso público hospitalario",
+  "explicacion": "Más de 100 camas es 3ª en cualquier horario.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N003",
+  "oficial": false,
+  "enunciado": "Según el PT.0137, un incendio en garaje con el foco en R-2 corresponde a:",
+  "opciones": {
+   "a": "2ª alarma.",
+   "b": "1ª alarma.",
+   "c": "3ª alarma.",
+   "d": "Revisión-Conato."
+  },
+  "correcta": "a",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Garaje",
+  "explicacion": "R-1 es 1ª y R-3 o inferior, 3ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N004",
+  "oficial": false,
+  "enunciado": "El tiempo de respuesta del primer parque que determina la activación directa de la 2ª alarma en un incendio estructural con potencial afectación a personas es:",
+  "opciones": {
+   "a": "Superior a 10 minutos.",
+   "b": "Superior a 15 minutos.",
+   "c": "Superior a 20 minutos.",
+   "d": "Superior a 30 minutos."
+  },
+  "correcta": "c",
+  "cita": "Tema 11, PT.0137, ap. 5.4.4",
+  "explicacion": "Es la única cifra de tiempo de respuesta del apartado.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N005",
+  "oficial": false,
+  "enunciado": "El Jefe de intervención solicita más medios, pero no puede especificar número ni tipo. Desde CECOP:",
+  "opciones": {
+   "a": "Se consulta a J1 antes de activar.",
+   "b": "Se activa automáticamente el grado de alarma siguiente.",
+   "c": "Se envía un G1 adicional.",
+   "d": "Se activa la 3ª alarma en todo caso."
+  },
+  "correcta": "b",
+  "cita": "Tema 11, PT.0137, ap. 5.4.3.4",
+  "explicacion": "Después se le informa de los recursos activados.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N006",
+  "oficial": false,
+  "enunciado": "Un accidente de carretera deja personas atrapadas en un autocar. Según el PT.0137 corresponde:",
+  "opciones": {
+   "a": "1ª alarma.",
+   "b": "2ª alarma.",
+   "c": "2ª alarma ampliada.",
+   "d": "3ª alarma."
+  },
+  "correcta": "d",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Accidente de tráfico en carretera",
+  "explicacion": "Autocar con pasajeros atrapados, o más de 2 turismos con atrapados.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N007",
+  "oficial": false,
+  "enunciado": "Según el PT.0137, un incendio de un vehículo híbrido corresponde a:",
+  "opciones": {
+   "a": "2ª alarma.",
+   "b": "1ª alarma.",
+   "c": "3ª alarma.",
+   "d": "1ª alarma, con aviso a J1."
+  },
+  "correcta": "a",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Incendio de vehículo",
+  "explicacion": "Los de propulsión eléctrica, GLP, hidrógeno e híbridos van a 2ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N008",
+  "oficial": false,
+  "enunciado": "Fuga de gas natural en el interior de un edificio. Según el PT.0137 corresponde:",
+  "opciones": {
+   "a": "1ª alarma.",
+   "b": "2ª alarma.",
+   "c": "3ª alarma.",
+   "d": "Aviso a la compañía, sin activar recursos."
+  },
+  "correcta": "c",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Fuga de gas",
+  "explicacion": "Olor en una vivienda es 1ª, fuga en exterior es 2ª y fuga en interior, 3ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N009",
+  "oficial": false,
+  "enunciado": "En la búsqueda de una persona perdida en montaña, ¿cuál de los siguientes NO es un factor de riesgo de la ficha del PT.0137?",
+  "opciones": {
+   "a": "Nocturnidad.",
+   "b": "Superar los 2.000 metros de altitud.",
+   "c": "Vulnerabilidad.",
+   "d": "Que el alertante no sea la persona perdida."
+  },
+  "correcta": "b",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Búsqueda en montaña",
+  "explicacion": "El cuarto factor son las condiciones invernales.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N010",
+  "oficial": false,
+  "enunciado": "Un incendio en nave industrial adosada con superficie útil superior a 300 m² corresponde a:",
+  "opciones": {
+   "a": "1ª alarma.",
+   "b": "2ª alarma.",
+   "c": "2ª alarma, y 3ª si afecta a la cubierta.",
+   "d": "3ª alarma."
+  },
+  "correcta": "d",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Nave industrial",
+  "explicacion": "Exenta de más de 300 m² o adosada de menos de 300 m² sería 2ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N011",
+  "oficial": false,
+  "enunciado": "Según el PT.0137, ¿quién realiza la activación de la 1ª alarma?",
+  "opciones": {
+   "a": "El operador correspondiente, a la mayor brevedad.",
+   "b": "J2, en todo caso.",
+   "c": "La Jefatura de Sala.",
+   "d": "El jefe del parque más cercano."
+  },
+  "correcta": "a",
+  "cita": "Tema 11, PT.0137, ap. 5.4.2.1",
+  "explicacion": "J2 decide sobre la 2ª y la 3ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N012",
+  "oficial": false,
+  "enunciado": "Una persona llama a la puerta de un parque para pedir un servicio NO urgente. El parque debe:",
+  "opciones": {
+   "a": "Activar la 1ª alarma e informar a CECOP.",
+   "b": "Tomar nota y atenderlo al terminar la guardia.",
+   "c": "Indicarle que lo comunique a M-112.",
+   "d": "Trasladarlo a J2."
+  },
+  "correcta": "c",
+  "cita": "Tema 11, PT.0137, ap. 6.0.0.4",
+  "explicacion": "La 1ª alarma desde el parque es para las solicitudes urgentes.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N013",
+  "oficial": false,
+  "enunciado": "Se recibe aviso de un incendio en zona de dudosa competencia territorial y no hay convenio aplicable. Como norma general:",
+  "opciones": {
+   "a": "Se espera a que el otro organismo confirme su competencia.",
+   "b": "Se actúa como si el CBCM fuera competente y se avisa a la vez al organismo potencialmente competente.",
+   "c": "Se traslada el aviso y no se activan recursos.",
+   "d": "Se consulta a J0."
+  },
+  "correcta": "b",
+  "cita": "Tema 11, PT.0137, ap. 5.7.0.1",
+  "explicacion": "La urgencia manda sobre la duda de competencia.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N014",
+  "oficial": false,
+  "enunciado": "Personas atrapadas entre el camarín y el hueco de un ascensor. Según el PT.0137, a los recursos de 1ª alarma se añade:",
+  "opciones": {
+   "a": "AEA y J2.X.",
+   "b": "GERA.",
+   "c": "VAT y J3.X.",
+   "d": "FSV y J3.X."
+  },
+  "correcta": "d",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Rescate en ascensor",
+  "explicacion": "La 1ª alarma, con personas encerradas pero no atrapadas, es solo un G1.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N015",
+  "oficial": false,
+  "enunciado": "¿En cuál de estos incendios se avisa a J1 ya en la 1ª alarma, según las fichas del PT.0137?",
+  "opciones": {
+   "a": "En edificio de uso público hospitalario.",
+   "b": "En vivienda.",
+   "c": "En edificio de uso público administrativo.",
+   "d": "En nave industrial."
+  },
+  "correcta": "a",
+  "cita": "Tema 11, PT.0137, anexo 2",
+  "explicacion": "En los otros tres, J1 se avisa en 2ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N016",
+  "oficial": false,
+  "enunciado": "En un colegio, en horario lectivo y con un edificio de 3 plantas (R+2), se declara un incendio sin atrapados. Corresponde:",
+  "opciones": {
+   "a": "1ª alarma.",
+   "b": "3ª alarma.",
+   "c": "2ª alarma.",
+   "d": "Revisión-Conato."
+  },
+  "correcta": "c",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Cultural-docente",
+  "explicacion": "En horario lectivo, hasta R+3 es 2ª. Por encima, 3ª.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N017",
+  "oficial": false,
+  "enunciado": "Según el PT.0137, un derrame de 1.500 litros de una mercancía peligrosa corresponde a:",
+  "opciones": {
+   "a": "1ª alarma.",
+   "b": "3ª alarma.",
+   "c": "2ª alarma.",
+   "d": "2ª alarma ampliada."
+  },
+  "correcta": "b",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Fuga/Derrame de MMPP",
+  "explicacion": "Más de 1.000 litros, o necesidad de avisar a la población.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ },
+ {
+  "id": "CERO-N018",
+  "oficial": false,
+  "enunciado": "La movilización de recursos a Barajas en situación de Alarma General (1ª alarma):",
+  "opciones": {
+   "a": "Es automática hacia el punto de reunión.",
+   "b": "La decide J0.",
+   "c": "Exige la autorización de la Policía Nacional.",
+   "d": "Solo se realiza si AENA requiere al CBCM."
+  },
+  "correcta": "d",
+  "cita": "Tema 11, PT.0137, anexo 2, ficha Aeropuerto Adolfo Suárez Madrid-Barajas",
+  "explicacion": "En Emergencia (2ª alarma) sí se moviliza hacia el punto de reunión establecido.",
+  "temas": {
+   "cam-operador": 11
+  },
+  "probable": true
+ }
+]

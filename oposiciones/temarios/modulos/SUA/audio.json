@@ -1,0 +1,75 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Se va la luz",
+   "temas": {
+    "ayto-salamanca-bombero": [
+     14
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, se va la luz en un teatro. ¿Qué pasa?"
+    },
+    {
+     "p": "B",
+     "t": "Se enciende la de emergencia, ella sola."
+    },
+    {
+     "p": "A",
+     "t": "¿A los cinco segundos?"
+    },
+    {
+     "p": "B",
+     "t": "La mitad de la luz. A los sesenta, toda."
+    },
+    {
+     "p": "A",
+     "t": "¿Cuánto dura?"
+    },
+    {
+     "p": "B",
+     "t": "Una hora, como mínimo."
+    },
+    {
+     "p": "A",
+     "t": "¿Cuánta luz hay junto al extintor?"
+    },
+    {
+     "p": "B",
+     "t": "Cinco lux. En el camino de salida, uno."
+    },
+    {
+     "p": "A",
+     "t": "Bajas por la escalera, que está seca."
+    },
+    {
+     "p": "B",
+     "t": "El suelo debe ser clase dos. Cayó en 2025."
+    },
+    {
+     "p": "A",
+     "t": "¿Y en la ducha?"
+    },
+    {
+     "p": "B",
+     "t": "Clase tres, la que menos resbala."
+    },
+    {
+     "p": "A",
+     "t": "Un balcón a ocho metros. ¿Barandilla?"
+    },
+    {
+     "p": "B",
+     "t": "De uno con diez."
+    }
+   ]
+  }
+ ]
+}

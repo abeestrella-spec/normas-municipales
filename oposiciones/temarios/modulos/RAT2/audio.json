@@ -1,0 +1,95 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Coches eléctricos y de gas",
+   "temas": {
+    "cam-bombero": [
+     26
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Llegas a un choque y el coche no hace ruido. ¿Está apagado?"
+    },
+    {
+     "p": "B",
+     "t": "No lo sé. Si es eléctrico, puede estar en marcha."
+    },
+    {
+     "p": "A",
+     "t": "Bien. ¿Cómo lo reconoces?"
+    },
+    {
+     "p": "B",
+     "t": "La etiqueta, los cables naranjas y que no tiene tubo de escape."
+    },
+    {
+     "p": "A",
+     "t": "Primero, inmovilizar. ¿Y la llave?"
+    },
+    {
+     "p": "B",
+     "t": "La alejo diez metros."
+    },
+    {
+     "p": "A",
+     "t": "¿Qué desconectas?"
+    },
+    {
+     "p": "B",
+     "t": "La batería de doce voltios, por el negativo. El plug service no, que es para el taller."
+    },
+    {
+     "p": "A",
+     "t": "Espera diez minutos por los condensadores. Ahora, un coche de gas. Huele cerca de una alcantarilla."
+    },
+    {
+     "p": "B",
+     "t": "Será GLP. Pesa más que el aire y se va al suelo."
+    },
+    {
+     "p": "A",
+     "t": "Eso cayó. ¿Y el gas natural?"
+    },
+    {
+     "p": "B",
+     "t": "Sube. El comprimido va a doscientos bares."
+    },
+    {
+     "p": "A",
+     "t": "¿Y el licuado?"
+    },
+    {
+     "p": "B",
+     "t": "Muy frío. Quema la piel y no huele."
+    },
+    {
+     "p": "A",
+     "t": "¿A cuánto abre su válvula?"
+    },
+    {
+     "p": "B",
+     "t": "Entre catorce y dieciséis bares. La del GLP, a veintisiete."
+    },
+    {
+     "p": "A",
+     "t": "Última. El medidor marca una concentración crítica. ¿Desconectas la batería?"
+    },
+    {
+     "p": "B",
+     "t": "No. Una chispa bastaría."
+    },
+    {
+     "p": "A",
+     "t": "Esa es la excepción que hay que recordar."
+    }
+   ]
+  }
+ ]
+}

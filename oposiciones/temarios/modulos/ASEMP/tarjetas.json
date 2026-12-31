@@ -1,0 +1,154 @@
+[
+ {
+  "id": "ASEMP-001",
+  "pregunta": "¿Qué cuatro clases de empleados públicos hay?",
+  "respuesta": "Funcionario de carrera, interino, laboral y eventual",
+  "cita": "Ley 2/2023, art. 4",
+  "seccion": "2. Clases de empleados públicos (título II)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASEMP-002",
+  "pregunta": "¿Quién puede ejercer potestades públicas?",
+  "respuesta": "Solo los funcionarios",
+  "cita": "Ley 2/2023, art. 8",
+  "seccion": "2. Clases de empleados públicos (título II)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASEMP-003",
+  "pregunta": "¿Cuánto dura como máximo un interino por programa?",
+  "respuesta": "3 años, ampliables 12 meses",
+  "cita": "Ley 2/2023, art. 6",
+  "seccion": "2. Clases de empleados públicos (título II)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASEMP-004",
+  "pregunta": "¿Ser eventual es mérito para la función pública?",
+  "respuesta": "No",
+  "cita": "Ley 2/2023, art. 9",
+  "seccion": "2. Clases de empleados públicos (título II)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ASEMP-005",
+  "pregunta": "¿Cuándo cesa el personal eventual?",
+  "respuesta": "A la vez que la autoridad a la que sirve, o antes si se le cesa",
+  "cita": "Ley 2/2023, art. 9",
+  "seccion": "2. Clases de empleados públicos (título II)",
+  "nivel": "basico"
+ },
+ {
+  "id": "ASEMP-006",
+  "pregunta": "¿De qué subgrupo es el personal directivo?",
+  "respuesta": "A1",
+  "cita": "Ley 2/2023, art. 10",
+  "seccion": "2. Clases de empleados públicos (título II)",
+  "nivel": "basico"
+ },
+ {
+  "id": "ASEMP-007",
+  "pregunta": "¿Qué pasa con la segunda evaluación negativa seguida?",
+  "respuesta": "Ese tiempo no se valora",
+  "cita": "Ley 2/2023, art. 100",
+  "seccion": "3. Derechos (título VIII)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ASEMP-008",
+  "pregunta": "¿Qué es la carrera horizontal?",
+  "respuesta": "Progresar sin cambiar de puesto",
+  "cita": "Ley 2/2023, art. 101",
+  "seccion": "3. Derechos (título VIII)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASEMP-009",
+  "pregunta": "¿Cuáles son las retribuciones básicas?",
+  "respuesta": "Sueldo y trienios",
+  "cita": "Ley 2/2023, art. 113",
+  "seccion": "3. Derechos (título VIII)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASEMP-010",
+  "pregunta": "¿El descuento por horas no trabajadas es una sanción?",
+  "respuesta": "No",
+  "cita": "Ley 2/2023, art. 120",
+  "seccion": "3. Derechos (título VIII)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ASEMP-011",
+  "pregunta": "¿Cómo es el teletrabajo?",
+  "respuesta": "Voluntario, reversible y autorizado",
+  "cita": "Ley 2/2023, art. 132",
+  "seccion": "3. Derechos (título VIII)",
+  "nivel": "basico"
+ },
+ {
+  "id": "ASEMP-012",
+  "pregunta": "¿Hay que vivir en el concejo donde se trabaja?",
+  "respuesta": "No",
+  "cita": "Ley 2/2023, art. 137",
+  "seccion": "4. Deberes",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ASEMP-013",
+  "pregunta": "¿Cuántas horas al año son la jornada ordinaria?",
+  "respuesta": "1.519",
+  "cita": "BOPA 27-5-2019",
+  "seccion": "5. La jornada (acuerdo de 2019)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASEMP-014",
+  "pregunta": "¿Y con dedicación especial?",
+  "respuesta": "1.627,5",
+  "cita": "BOPA 27-5-2019",
+  "seccion": "5. La jornada (acuerdo de 2019)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASEMP-015",
+  "pregunta": "¿Cuál es la parte fija del horario?",
+  "respuesta": "De 9:00 a 14:00",
+  "cita": "BOPA 27-5-2019",
+  "seccion": "5. La jornada (acuerdo de 2019)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASEMP-016",
+  "pregunta": "¿Cuántos días de vacaciones hay con 20 años?",
+  "respuesta": "24 hábiles",
+  "cita": "BOPA 29-1-2016",
+  "seccion": "6. Vacaciones y asuntos particulares",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASEMP-017",
+  "pregunta": "¿Cuándo llegan los 2 días extra de asuntos particulares?",
+  "respuesta": "Con el sexto trienio",
+  "cita": "BOPA 29-1-2016",
+  "seccion": "6. Vacaciones y asuntos particulares",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ASEMP-018",
+  "pregunta": "¿Cuánto puede durar el permiso sin sueldo?",
+  "respuesta": "De 10 días a 10 meses",
+  "cita": "BOPA 3-5-2013",
+  "seccion": "7. Permisos y reducciones",
+  "nivel": "clave"
+ },
+ {
+  "id": "ASEMP-019",
+  "pregunta": "Con guarda legal y media jornada, ¿cuánto se cobra?",
+  "respuesta": "El 60 %",
+  "cita": "BOPA 3-5-2013",
+  "seccion": "7. Permisos y reducciones",
+  "nivel": "trampa"
+ }
+]

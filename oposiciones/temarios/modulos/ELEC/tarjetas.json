@@ -1,0 +1,242 @@
+[
+ {
+  "id": "ELEC-001",
+  "pregunta": "¿Cómo se llama la cantidad de cargas que pasan en un tiempo?",
+  "respuesta": "Intensidad",
+  "cita": "Temario oficial 2026, tema 28, ap. 2.2",
+  "seccion": "1. Magnitudes básicas",
+  "nivel": "basico"
+ },
+ {
+  "id": "ELEC-002",
+  "pregunta": "¿Qué aparato se conecta en serie?",
+  "respuesta": "El amperímetro",
+  "cita": "Temario oficial 2026, tema 28, ap. 2.2",
+  "seccion": "1. Magnitudes básicas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ELEC-003",
+  "pregunta": "¿Qué dice la ley de Ohm?",
+  "respuesta": "I = V / R",
+  "cita": "Temario oficial 2026, tema 28, ap. 2.4",
+  "seccion": "1. Magnitudes básicas",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-004",
+  "pregunta": "¿Qué ley explica que un cable se caliente?",
+  "respuesta": "La ley de Joule",
+  "cita": "Temario oficial 2026, tema 28, ap. 2.6",
+  "seccion": "1. Magnitudes básicas",
+  "nivel": "basico"
+ },
+ {
+  "id": "ELEC-005",
+  "pregunta": "¿Qué es igual en todos los elementos de un circuito en serie?",
+  "respuesta": "La intensidad",
+  "cita": "Temario oficial 2026, tema 28, ap. 3.1",
+  "seccion": "2. Serie y paralelo",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-006",
+  "pregunta": "¿Qué es igual en todos los elementos de un circuito en paralelo?",
+  "respuesta": "La tensión",
+  "cita": "Temario oficial 2026, tema 28, ap. 3.2",
+  "seccion": "2. Serie y paralelo",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-007",
+  "pregunta": "¿Qué corriente usan el metro y el AVE?",
+  "respuesta": "Continua",
+  "cita": "Temario oficial 2026, tema 28, ap. 4.1",
+  "seccion": "3. Corriente continua y alterna",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ELEC-008",
+  "pregunta": "¿Qué frecuencia tiene la corriente en España?",
+  "respuesta": "50 Hz",
+  "cita": "Temario oficial 2026, tema 28, ap. 4.2",
+  "seccion": "3. Corriente continua y alterna",
+  "nivel": "basico"
+ },
+ {
+  "id": "ELEC-009",
+  "pregunta": "¿Desde cuándo hablamos de alta tensión al intervenir?",
+  "respuesta": "Por encima de 1.000 V en alterna",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.2",
+  "seccion": "4. Del generador a tu casa",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-010",
+  "pregunta": "¿A qué tensión produce una central?",
+  "respuesta": "Entre 10 y 20 kV",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.3",
+  "seccion": "4. Del generador a tu casa",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-011",
+  "pregunta": "¿Qué tensión llevan las líneas de primera categoría?",
+  "respuesta": "Entre 132 y 400 kV",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.4",
+  "seccion": "4. Del generador a tu casa",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-012",
+  "pregunta": "¿Llevan aislamiento los cables de alta tensión?",
+  "respuesta": "No, van desnudos",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.4",
+  "seccion": "4. Del generador a tu casa",
+  "nivel": "basico"
+ },
+ {
+  "id": "ELEC-013",
+  "pregunta": "¿Sirve contar aisladores para saber la tensión?",
+  "respuesta": "Ya no: los sintéticos no siguen la regla",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.4",
+  "seccion": "4. Del generador a tu casa",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ELEC-014",
+  "pregunta": "¿Dónde nace el neutro?",
+  "respuesta": "En el centro de transformación",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.5",
+  "seccion": "5. Centro de transformación (CT)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-015",
+  "pregunta": "¿Qué alimentación garantiza el corte con una sola línea?",
+  "respuesta": "La radial o antena",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.5",
+  "seccion": "5. Centro de transformación (CT)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-016",
+  "pregunta": "¿Qué celda no se maniobra nunca?",
+  "respuesta": "La de línea",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.5.1",
+  "seccion": "5. Centro de transformación (CT)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-017",
+  "pregunta": "¿Qué gas aísla las celdas modernas?",
+  "respuesta": "El SF₆",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.5.1",
+  "seccion": "5. Centro de transformación (CT)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-018",
+  "pregunta": "¿Cuándo se inflama el aceite mineral?",
+  "respuesta": "Desde 140 °C",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.6",
+  "seccion": "5. Centro de transformación (CT)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-019",
+  "pregunta": "¿Cuándo se inflama el aceite de silicona?",
+  "respuesta": "Por encima de 300 °C",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.6",
+  "seccion": "5. Centro de transformación (CT)",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-020",
+  "pregunta": "¿Qué se abre antes, el interruptor o el seccionador?",
+  "respuesta": "El interruptor",
+  "cita": "Temario oficial 2026, tema 28, ap. 5.6",
+  "seccion": "5. Centro de transformación (CT)",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ELEC-021",
+  "pregunta": "En una línea aérea desnuda, ¿qué cable es el neutro?",
+  "respuesta": "El de más abajo",
+  "cita": "Temario oficial 2026, tema 28, ap. 6.1",
+  "seccion": "6. Baja tensión: hasta el edificio",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-022",
+  "pregunta": "En el haz trenzado, ¿qué cable sostiene el peso?",
+  "respuesta": "El neutro, que es más grueso",
+  "cita": "Temario oficial 2026, tema 28, ap. 6.1",
+  "seccion": "6. Baja tensión: hasta el edificio",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-023",
+  "pregunta": "¿Dónde empieza la propiedad del cliente?",
+  "respuesta": "En la CGP",
+  "cita": "Temario oficial 2026, tema 28, ap. 7",
+  "seccion": "6. Baja tensión: hasta el edificio",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-024",
+  "pregunta": "¿Cuántos fusibles tiene la CGP?",
+  "respuesta": "Tres: uno por fase y ninguno en el neutro",
+  "cita": "Temario oficial 2026, tema 28, ap. 6.3",
+  "seccion": "6. Baja tensión: hasta el edificio",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ELEC-025",
+  "pregunta": "¿A qué altura van los contadores?",
+  "respuesta": "Entre 0,50 y 1,80 metros",
+  "cita": "Temario oficial 2026, tema 28, ap. 7.3",
+  "seccion": "7. Contadores",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-026",
+  "pregunta": "¿Qué elemento protege a las personas?",
+  "respuesta": "El interruptor diferencial",
+  "cita": "Temario oficial 2026, tema 28, ap. 7.5",
+  "seccion": "8. Cuadro de la vivienda",
+  "nivel": "basico"
+ },
+ {
+  "id": "ELEC-027",
+  "pregunta": "¿Con qué sensibilidad salta el diferencial de una casa?",
+  "respuesta": "30 mA",
+  "cita": "Temario oficial 2026, tema 28, ap. 7.5",
+  "seccion": "8. Cuadro de la vivienda",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-028",
+  "pregunta": "¿Qué PIA llevan los enchufes?",
+  "respuesta": "De 16 A",
+  "cita": "Temario oficial 2026, tema 28, ap. 7.5",
+  "seccion": "8. Cuadro de la vivienda",
+  "nivel": "clave"
+ },
+ {
+  "id": "ELEC-029",
+  "pregunta": "¿Qué instalación lleva SAI, farolas o semáforos?",
+  "respuesta": "Los semáforos",
+  "cita": "Temario oficial 2026, tema 28, ap. 8.2",
+  "seccion": "9. Farolas y semáforos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "ELEC-030",
+  "pregunta": "¿Por qué no se apagan todas las farolas a la vez?",
+  "respuesta": "Porque alternan las fases",
+  "cita": "Temario oficial 2026, tema 28, ap. 8.1",
+  "seccion": "9. Farolas y semáforos",
+  "nivel": "clave"
+ }
+]

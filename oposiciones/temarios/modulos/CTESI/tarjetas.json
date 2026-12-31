@@ -1,0 +1,242 @@
+[
+ {
+  "id": "CTESI-001",
+  "pregunta": "¿Qué exigencia trata de la intervención de los bomberos?",
+  "respuesta": "La SI 5",
+  "cita": "CTE, art. 11.5",
+  "seccion": "1. Qué es el DB-SI y qué te preguntan",
+  "nivel": "basico"
+ },
+ {
+  "id": "CTESI-002",
+  "pregunta": "¿Qué exigencia es la propagación exterior?",
+  "respuesta": "La SI 2",
+  "cita": "CTE, art. 11.2",
+  "seccion": "1. Qué es el DB-SI y qué te preguntan",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-003",
+  "pregunta": "¿A qué edificios no se aplica el DB-SI?",
+  "respuesta": "A los industriales con su propio reglamento",
+  "cita": "CTE DB-SI, Introducción II",
+  "seccion": "1. Qué es el DB-SI y qué te preguntan",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-004",
+  "pregunta": "¿Qué uso se aplica a un geriátrico?",
+  "respuesta": "Hospitalario",
+  "cita": "CTE DB-SI, Introducción III.3",
+  "seccion": "2. Criterios de aplicación",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-005",
+  "pregunta": "¿Qué uso se aplica a un centro de salud ambulatorio?",
+  "respuesta": "Administrativo",
+  "cita": "CTE DB-SI, Introducción III.4",
+  "seccion": "2. Criterios de aplicación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CTESI-006",
+  "pregunta": "¿Qué anchura mínima tiene el vial de aproximación?",
+  "respuesta": "3,5 m",
+  "cita": "CTE DB-SI, SI 5, ap. 1.1",
+  "seccion": "3. SI 5: cómo llega el camión",
+  "nivel": "basico"
+ },
+ {
+  "id": "CTESI-007",
+  "pregunta": "¿Qué gálibo necesita el vial?",
+  "respuesta": "4,5 m",
+  "cita": "CTE DB-SI, SI 5, ap. 1.1",
+  "seccion": "3. SI 5: cómo llega el camión",
+  "nivel": "basico"
+ },
+ {
+  "id": "CTESI-008",
+  "pregunta": "¿Desde qué altura de evacuación hace falta espacio de maniobra?",
+  "respuesta": "Más de 9 m",
+  "cita": "CTE DB-SI, SI 5, ap. 1.2",
+  "seccion": "4. SI 5: espacio de maniobra",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-009",
+  "pregunta": "¿Qué anchura tiene el espacio de maniobra?",
+  "respuesta": "5 m",
+  "cita": "CTE DB-SI, SI 5, ap. 1.2",
+  "seccion": "4. SI 5: espacio de maniobra",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CTESI-010",
+  "pregunta": "¿A cuánto de la fachada puede estar el camión en un edificio de más de 20 m?",
+  "respuesta": "A 10 m como máximo",
+  "cita": "CTE DB-SI, SI 5, ap. 1.2",
+  "seccion": "4. SI 5: espacio de maniobra",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-011",
+  "pregunta": "¿Y en un edificio de hasta 15 m?",
+  "respuesta": "A 23 m como máximo",
+  "cita": "CTE DB-SI, SI 5, ap. 1.2",
+  "seccion": "4. SI 5: espacio de maniobra",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-012",
+  "pregunta": "¿A cuánto de la columna seca llega el equipo de bombeo?",
+  "respuesta": "A menos de 18 m",
+  "cita": "CTE DB-SI, SI 5, ap. 1.2.4",
+  "seccion": "4. SI 5: espacio de maniobra",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-013",
+  "pregunta": "¿Qué pendiente máxima admite el espacio de maniobra?",
+  "respuesta": "El 10 %",
+  "cita": "CTE DB-SI, SI 5, ap. 1.2",
+  "seccion": "4. SI 5: espacio de maniobra",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-014",
+  "pregunta": "¿Qué franja separa casas y bosque?",
+  "respuesta": "25 m",
+  "cita": "CTE DB-SI, SI 5, ap. 1.2.6",
+  "seccion": "5. SI 5: zonas junto al bosque",
+  "nivel": "basico"
+ },
+ {
+  "id": "CTESI-015",
+  "pregunta": "¿Qué altura máxima tiene el alféizar de acceso?",
+  "respuesta": "1,20 m",
+  "cita": "CTE DB-SI, SI 5, ap. 2.1",
+  "seccion": "6. SI 5: huecos en la fachada",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-016",
+  "pregunta": "¿Cuánto mide como mínimo el hueco de fachada?",
+  "respuesta": "0,80 de ancho por 1,20 de alto",
+  "cita": "CTE DB-SI, SI 5, ap. 2.1",
+  "seccion": "6. SI 5: huecos en la fachada",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-017",
+  "pregunta": "¿Qué resistencia tienen las paredes de una escalera protegida?",
+  "respuesta": "EI 120",
+  "cita": "CTE DB-SI, Anejo A, Escalera protegida",
+  "seccion": "7. Escaleras y pasillos",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-018",
+  "pregunta": "¿Cuántos accesos por planta tiene como máximo una escalera protegida?",
+  "respuesta": "Dos",
+  "cita": "CTE DB-SI, Anejo A, Escalera protegida",
+  "seccion": "7. Escaleras y pasillos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CTESI-019",
+  "pregunta": "¿Qué añade la escalera especialmente protegida?",
+  "respuesta": "Un vestíbulo de independencia en cada acceso",
+  "cita": "CTE DB-SI, Anejo A, Escalera especialmente protegida",
+  "seccion": "7. Escaleras y pasillos",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-020",
+  "pregunta": "¿Cuánta ventana hace falta por planta en una escalera protegida?",
+  "respuesta": "1 m²",
+  "cita": "CTE DB-SI, Anejo A, Escalera protegida",
+  "seccion": "7. Escaleras y pasillos",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-021",
+  "pregunta": "¿Cuánto carga un ascensor de emergencia?",
+  "respuesta": "630 kg",
+  "cita": "CTE DB-SI, Anejo A, Ascensor de emergencia",
+  "seccion": "8. Vestíbulo y ascensor de emergencia",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-022",
+  "pregunta": "¿Cuánta autonomía eléctrica tiene?",
+  "respuesta": "Una hora",
+  "cita": "CTE DB-SI, Anejo A, Ascensor de emergencia",
+  "seccion": "8. Vestíbulo y ascensor de emergencia",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-023",
+  "pregunta": "¿Con qué ángulo son alternativos dos recorridos?",
+  "respuesta": "Más de 45°",
+  "cita": "CTE DB-SI, Anejo A, Recorridos de evacuación alternativos",
+  "seccion": "9. Evacuación: las definiciones que caen",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-024",
+  "pregunta": "¿Vale una escalera mecánica como evacuación?",
+  "respuesta": "No",
+  "cita": "CTE DB-SI, Anejo A, Recorrido de evacuación",
+  "seccion": "9. Evacuación: las definiciones que caen",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CTESI-025",
+  "pregunta": "¿Cuándo se usa una salida de emergencia?",
+  "respuesta": "Solo en caso de emergencia",
+  "cita": "CTE DB-SI, Anejo A, Salida de emergencia",
+  "seccion": "9. Evacuación: las definiciones que caen",
+  "nivel": "basico"
+ },
+ {
+  "id": "CTESI-026",
+  "pregunta": "¿Cuánta superficie por persona pide el espacio exterior seguro?",
+  "respuesta": "0,5 m²",
+  "cita": "CTE DB-SI, Anejo A, Espacio exterior seguro",
+  "seccion": "10. Espacio exterior seguro",
+  "nivel": "clave"
+ },
+ {
+  "id": "CTESI-027",
+  "pregunta": "¿Tienen que llegar los camiones al espacio exterior seguro?",
+  "respuesta": "No necesariamente. Sí los bomberos",
+  "cita": "DA DB-SI / 4, ap. 5",
+  "seccion": "10. Espacio exterior seguro",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CTESI-028",
+  "pregunta": "¿Un local de riesgo especial es un sector de incendio?",
+  "respuesta": "No",
+  "cita": "CTE DB-SI, Anejo A, Sector de incendio",
+  "seccion": "11. Sectores y fuego",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CTESI-029",
+  "pregunta": "¿Qué diferencia hay entre reacción y resistencia al fuego?",
+  "respuesta": "Reacción: cuánto contribuye. Resistencia: cuánto aguanta",
+  "cita": "CTE DB-SI, Anejo A, Reacción y Resistencia al fuego",
+  "seccion": "11. Sectores y fuego",
+  "nivel": "trampa"
+ },
+ {
+  "id": "CTESI-030",
+  "pregunta": "¿Desde qué superficie hay uso Aparcamiento?",
+  "respuesta": "Más de 100 m²",
+  "cita": "CTE DB-SI, Anejo A, Uso Aparcamiento",
+  "seccion": "12. Usos",
+  "nivel": "clave"
+ }
+]

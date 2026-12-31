@@ -1,0 +1,230 @@
+[
+ {
+  "id": "CTESI-N001",
+  "oficial": false,
+  "enunciado": "Los viales de aproximación de los vehículos de bomberos tendrán una altura mínima libre o gálibo de:",
+  "opciones": {
+   "a": "3,5 m.",
+   "b": "4 m.",
+   "c": "4,5 m.",
+   "d": "5 m."
+  },
+  "correcta": "c",
+  "cita": "CTE DB-SI, SI 5, ap. 1.1",
+  "explicacion": "3,5 m es la anchura mínima libre.",
+  "temas": {
+   "cam-bombero": 7,
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "CTESI-N002",
+  "oficial": false,
+  "enunciado": "En un edificio con altura de evacuación de 24 m, la separación máxima del vehículo de bomberos a la fachada será de:",
+  "opciones": {
+   "a": "10 m.",
+   "b": "15 m.",
+   "c": "18 m.",
+   "d": "23 m."
+  },
+  "correcta": "a",
+  "cita": "CTE DB-SI, SI 5, ap. 1.2",
+  "explicacion": "Más de 20 m de altura: 10 m.",
+  "temas": {
+   "cam-bombero": 7,
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "CTESI-N003",
+  "oficial": false,
+  "enunciado": "La distancia máxima hasta los accesos al edificio necesarios para llegar a todas sus zonas es de:",
+  "opciones": {
+   "a": "18 m.",
+   "b": "20 m.",
+   "c": "25 m.",
+   "d": "30 m."
+  },
+  "correcta": "d",
+  "cita": "CTE DB-SI, SI 5, ap. 1.2.1",
+  "explicacion": "18 m es la distancia a la columna seca.",
+  "temas": {
+   "cam-bombero": 7,
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "CTESI-N004",
+  "oficial": false,
+  "enunciado": "En los tramos curvos, la anchura libre para circulación del vial será de:",
+  "opciones": {
+   "a": "5,30 m.",
+   "b": "7,20 m.",
+   "c": "12,50 m.",
+   "d": "3,50 m."
+  },
+  "correcta": "b",
+  "cita": "CTE DB-SI, SI 5, ap. 1.1",
+  "explicacion": "5,30 y 12,50 son los radios mínimos.",
+  "temas": {
+   "cam-bombero": 7,
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "CTESI-N005",
+  "oficial": false,
+  "enunciado": "La distancia máxima entre los ejes verticales de dos huecos consecutivos de fachada será de:",
+  "opciones": {
+   "a": "9 m.",
+   "b": "15 m.",
+   "c": "25 m.",
+   "d": "30 m."
+  },
+  "correcta": "c",
+  "cita": "CTE DB-SI, SI 5, ap. 2.1",
+  "explicacion": "Medida sobre la fachada.",
+  "temas": {
+   "cam-bombero": 7,
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "CTESI-N006",
+  "oficial": false,
+  "enunciado": "Un vestíbulo de independencia tendrá paredes:",
+  "opciones": {
+   "a": "EI 120.",
+   "b": "EI 30.",
+   "c": "EI 60.",
+   "d": "EI 90."
+  },
+  "correcta": "a",
+  "cita": "CTE DB-SI, Anejo A, Vestíbulo de independencia",
+  "explicacion": "Las puertas, al menos EI₂ 30-C5.",
+  "temas": {
+   "cam-bombero": 7,
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "CTESI-N007",
+  "oficial": false,
+  "enunciado": "Según el Anejo SI A, el ascensor de emergencia realizará todo su recorrido en menos de:",
+  "opciones": {
+   "a": "30 segundos.",
+   "b": "45 segundos.",
+   "c": "90 segundos.",
+   "d": "60 segundos."
+  },
+  "correcta": "d",
+  "cita": "CTE DB-SI, Anejo A, Ascensor de emergencia",
+  "explicacion": "30 segundos es el cierre del telón de la caja escénica.",
+  "temas": {
+   "cam-bombero": 7,
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "CTESI-N008",
+  "oficial": false,
+  "enunciado": "Un pasillo protegido de 15 m de longitud con ventilación por ventanas necesita una superficie mínima de:",
+  "opciones": {
+   "a": "1 m².",
+   "b": "3 m².",
+   "c": "5 m².",
+   "d": "7,5 m²."
+  },
+  "correcta": "b",
+  "cita": "CTE DB-SI, Anejo A, Pasillo protegido",
+  "explicacion": "0,2 por 15.",
+  "temas": {
+   "cam-bombero": 7,
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "CTESI-N009",
+  "oficial": false,
+  "enunciado": "No es necesario comprobar la superficie del espacio exterior seguro cuando el número de ocupantes no exceda de:",
+  "opciones": {
+   "a": "25.",
+   "b": "100.",
+   "c": "50.",
+   "d": "500."
+  },
+  "correcta": "c",
+  "cita": "CTE DB-SI, Anejo A, Espacio exterior seguro",
+  "explicacion": "500 es el límite para la salida con dos recorridos.",
+  "temas": {
+   "cam-bombero": 7,
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "CTESI-N010",
+  "oficial": false,
+  "enunciado": "La densidad de carga de fuego de un sector de riesgo mínimo, en su conjunto, no excederá de:",
+  "opciones": {
+   "a": "40 MJ/m².",
+   "b": "50 MJ/m².",
+   "c": "100 MJ/m².",
+   "d": "200 MJ/m²."
+  },
+  "correcta": "a",
+  "cita": "CTE DB-SI, Anejo A, Sector de riesgo mínimo",
+  "explicacion": "50 es el límite de cada recinto.",
+  "temas": {
+   "cam-bombero": 7,
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "CTESI-N011",
+  "oficial": false,
+  "enunciado": "A los establecimientos cuyos ocupantes precisen, en su mayoría, ayuda para evacuar se les aplicará el uso:",
+  "opciones": {
+   "a": "Residencial Público.",
+   "b": "Administrativo.",
+   "c": "Docente.",
+   "d": "Hospitalario."
+  },
+  "correcta": "d",
+  "cita": "CTE DB-SI, Introducción III.3",
+  "explicacion": "Por ejemplo, las residencias geriátricas.",
+  "temas": {
+   "cam-bombero": 7,
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ },
+ {
+  "id": "CTESI-N012",
+  "oficial": false,
+  "enunciado": "La exigencia básica SI 6 del DB-SI se denomina:",
+  "opciones": {
+   "a": "Evacuación de ocupantes.",
+   "b": "Resistencia al fuego de la estructura.",
+   "c": "Intervención de bomberos.",
+   "d": "Instalaciones de protección contra incendios."
+  },
+  "correcta": "b",
+  "cita": "CTE, art. 11.6",
+  "explicacion": "Son la SI 3, la SI 5 y la SI 4.",
+  "temas": {
+   "cam-bombero": 7,
+   "ayto-salamanca-bombero": 14
+  },
+  "probable": true
+ }
+]

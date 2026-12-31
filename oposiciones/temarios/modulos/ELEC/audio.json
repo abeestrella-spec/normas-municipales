@@ -1,0 +1,123 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "De la central a tu enchufe",
+   "temas": {
+    "cam-bombero": [
+     28
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, hoy vamos a viajar por un cable. Salimos de una central."
+    },
+    {
+     "p": "B",
+     "t": "¿Con cuánta tensión?"
+    },
+    {
+     "p": "A",
+     "t": "De diez a veinte kilovoltios. Pero enseguida sube, hasta cuatrocientos."
+    },
+    {
+     "p": "B",
+     "t": "¿Para qué subirla?"
+    },
+    {
+     "p": "A",
+     "t": "Para llevarla lejos. Son las líneas de primera categoría. Luego va bajando por escalones."
+    },
+    {
+     "p": "B",
+     "t": "Segunda, sesenta y seis o cuarenta y cinco. Tercera, de diez a treinta."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Y llegamos a la caseta del barrio, el centro de transformación. Entran tres cables. ¿Cuántos salen?"
+    },
+    {
+     "p": "B",
+     "t": "Tres fases y el neutro. Cuatro."
+    },
+    {
+     "p": "A",
+     "t": "El neutro nace ahí. Y ahí tenemos aceite, que puede arder."
+    },
+    {
+     "p": "B",
+     "t": "Mineral, ciento cuarenta grados. Silicona, trescientos."
+    },
+    {
+     "p": "A",
+     "t": "Las dos cifras cayeron el mismo año. Ahora, ¿tocarías la celda de línea?"
+    },
+    {
+     "p": "B",
+     "t": "No. Esa es de la compañía."
+    },
+    {
+     "p": "A",
+     "t": "Bien. ¿Y si hay interruptor y seccionador?"
+    },
+    {
+     "p": "B",
+     "t": "Primero el interruptor. Si no, salta un arco."
+    },
+    {
+     "p": "A",
+     "t": "Seguimos hasta el portal. ¿Qué caja encontramos?"
+    },
+    {
+     "p": "B",
+     "t": "La C G P. Tres fusibles. El neutro no lleva."
+    },
+    {
+     "p": "A",
+     "t": "Y ahí empieza la propiedad del cliente. Ha caído dos veces."
+    },
+    {
+     "p": "B",
+     "t": "Luego contadores, y a casa."
+    },
+    {
+     "p": "A",
+     "t": "En casa hay dos que se confunden. Uno te salva a ti. Otro salva el cable."
+    },
+    {
+     "p": "B",
+     "t": "Diferencial, a mí. El automático, al cable."
+    },
+    {
+     "p": "A",
+     "t": "El diferencial salta con treinta miliamperios."
+    },
+    {
+     "p": "B",
+     "t": "Una más: ¿el metro va en alterna?"
+    },
+    {
+     "p": "A",
+     "t": "En continua. La catenaria es el positivo."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las farolas llevan S A I?"
+    },
+    {
+     "p": "A",
+     "t": "No. Los semáforos. Por eso pueden tener corriente aunque cortes."
+    },
+    {
+     "p": "B",
+     "t": "Eso es bueno saberlo antes de tocar uno."
+    }
+   ]
+  }
+ ]
+}

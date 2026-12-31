@@ -1,0 +1,852 @@
+[
+ {
+  "id": "PLATER-F001",
+  "enunciado": "El PLATERCAM fue aprobado por:",
+  "opciones": {
+   "a": "El Consejo de Gobierno de la Comunidad de Madrid.",
+   "b": "El Ministerio del Interior.",
+   "c": "El Consejero competente.",
+   "d": "La Asamblea de Madrid."
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, introducción",
+  "explicacion": "El 30 de abril de 2019.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F002",
+  "enunciado": "¿Cuál es uno de los seis pilares del PLATERCAM?",
+  "opciones": {
+   "a": "Sanción.",
+   "b": "Fiscalización.",
+   "c": "Rehabilitación.",
+   "d": "Indemnización."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, introducción",
+  "explicacion": "Previsión, prevención, planificación, intervención, información y rehabilitación.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F003",
+  "enunciado": "El ámbito territorial del PLATERCAM es:",
+  "opciones": {
+   "a": "Las zonas con riesgo declarado.",
+   "b": "Solo los municipios de menos de 20.000 habitantes.",
+   "c": "Todo el territorio de la Comunidad.",
+   "d": "Todos los municipios menos Madrid."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, introducción",
+  "explicacion": "Incluye Madrid ciudad, con reglas propias de dirección.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F004",
+  "enunciado": "¿En qué año se aprobó el PLATERCAM vigente?",
+  "opciones": {
+   "a": "2006.",
+   "b": "2015.",
+   "c": "2019.",
+   "d": "2023."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, introducción",
+  "explicacion": "El 30 de abril.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F005",
+  "enunciado": "Según el PLATERCAM, la probabilidad de que se produzcan daños en una zona es:",
+  "opciones": {
+   "a": "El riesgo.",
+   "b": "La vulnerabilidad.",
+   "c": "El peligro.",
+   "d": "La amenaza."
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, definiciones",
+  "explicacion": "El peligro es el potencial de causar daño.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F006",
+  "enunciado": "La característica que hace a un colectivo susceptible de ser afectado se llama:",
+  "opciones": {
+   "a": "Riesgo.",
+   "b": "Vulnerabilidad.",
+   "c": "Exposición.",
+   "d": "Amenaza."
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, definiciones",
+  "explicacion": "Cayó la distinción entre estos conceptos.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F007",
+  "enunciado": "La situación que interrumpe la vida de una comunidad y supera sus medios es:",
+  "opciones": {
+   "a": "Una amenaza.",
+   "b": "Una emergencia ordinaria.",
+   "c": "Una catástrofe.",
+   "d": "Un peligro."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, definiciones",
+  "explicacion": "La clave es que supera los medios.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F008",
+  "enunciado": "La Comisión de Protección Civil de la Comunidad de Madrid es un órgano:",
+  "opciones": {
+   "a": "Judicial.",
+   "b": "Ejecutivo.",
+   "c": "Consultivo.",
+   "d": "De intervención."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, definiciones",
+  "explicacion": "Informa los planes especiales.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F009",
+  "enunciado": "El Consejo Nacional de Protección Civil lo preside:",
+  "opciones": {
+   "a": "El Ministro de Defensa.",
+   "b": "El Delegado del Gobierno.",
+   "c": "El Ministro del Interior.",
+   "d": "El Presidente del Gobierno."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, definiciones",
+  "explicacion": "No confundir con la comisión autonómica.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F010",
+  "enunciado": "De dentro afuera, las zonas del PLATERCAM se ordenan:",
+  "opciones": {
+   "a": "Intervención, base y socorro.",
+   "b": "Socorro, intervención y base.",
+   "c": "Intervención, socorro y base.",
+   "d": "Base, socorro e intervención."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, zonificación",
+  "explicacion": "Regla I-S-B.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F011",
+  "enunciado": "La primera recepción de evacuados se realiza en la zona:",
+  "opciones": {
+   "a": "De socorro.",
+   "b": "De alerta.",
+   "c": "De intervención.",
+   "d": "Base."
+  },
+  "correcta": "d",
+  "cita": "PLATERCAM, zonificación",
+  "explicacion": "Allí están también los medios de reserva.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F012",
+  "enunciado": "La zona de máximo peligro según el PLATERCAM es la de:",
+  "opciones": {
+   "a": "Albergue.",
+   "b": "Base.",
+   "c": "Intervención.",
+   "d": "Socorro."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, zonificación",
+  "explicacion": "Trabaja en ella el Grupo de Intervención.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F013",
+  "enunciado": "La clasificación de heridos se realiza en la zona:",
+  "opciones": {
+   "a": "De socorro.",
+   "b": "Base.",
+   "c": "De confinamiento.",
+   "d": "De intervención."
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, zonificación",
+  "explicacion": "El triaje inicial en zona no segura es de Intervención.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F014",
+  "enunciado": "El Director del PLATERCAM es:",
+  "opciones": {
+   "a": "El Consejero competente en protección civil.",
+   "b": "El Delegado del Gobierno.",
+   "c": "El Presidente de la Asamblea.",
+   "d": "El Jefe del Cuerpo de Bomberos."
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, dirección",
+  "explicacion": "En situaciones 0, 1 y 2 está delegado en la Agencia.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F015",
+  "enunciado": "El principal auxiliar del Director del Plan es:",
+  "opciones": {
+   "a": "El Director de Operaciones.",
+   "b": "El Gabinete de Información.",
+   "c": "El Comité Asesor.",
+   "d": "El Jefe del PMA."
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, dirección",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F016",
+  "enunciado": "El único órgano que informa a la población y a los medios es:",
+  "opciones": {
+   "a": "El Comité Asesor.",
+   "b": "El Grupo de Seguridad.",
+   "c": "El Gabinete de Información.",
+   "d": "El PMA."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, dirección",
+  "explicacion": "Evita mensajes contradictorios.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F017",
+  "enunciado": "La activación del PLATERCAM en situaciones 0, 1 y 2 está delegada en el titular de:",
+  "opciones": {
+   "a": "La Agencia de Seguridad y Emergencias Madrid 112.",
+   "b": "El Cuerpo de Bomberos.",
+   "c": "La Delegación del Gobierno.",
+   "d": "El SUMMA 112."
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, dirección",
+  "explicacion": "La titularidad sigue siendo del Consejero.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F018",
+  "enunciado": "El órgano formado por representantes y expertos que aconseja al Director es:",
+  "opciones": {
+   "a": "El Gabinete de Información.",
+   "b": "El Grupo de Apoyo Logístico.",
+   "c": "El Comité Asesor.",
+   "d": "El CECOPI."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, dirección",
+  "explicacion": "Aconseja, no decide.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F019",
+  "enunciado": "¿Quién autoriza u ordena el uso de drones en una emergencia del PLATERCAM?",
+  "opciones": {
+   "a": "El Grupo de Seguridad.",
+   "b": "El Director de Operaciones.",
+   "c": "El Director del Plan.",
+   "d": "El Jefe del PMA."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, funciones",
+  "explicacion": "El Jefe del PMA los coordina en el lugar.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F020",
+  "enunciado": "Proponer al Director la situación de emergencia corresponde al:",
+  "opciones": {
+   "a": "Director de Operaciones.",
+   "b": "Comité de Dirección.",
+   "c": "Gabinete de Información.",
+   "d": "Grupo Sanitario."
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, funciones",
+  "explicacion": "Quien declara es el Director del Plan.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F021",
+  "enunciado": "¿Quién determina los canales Tetra que se usan en el lugar?",
+  "opciones": {
+   "a": "El Comité Asesor.",
+   "b": "El Jefe de Sala.",
+   "c": "El Director del Plan.",
+   "d": "El Jefe del PMA."
+  },
+  "correcta": "d",
+  "cita": "PLATERCAM, funciones",
+  "explicacion": "El sistema de telecomunicaciones lo propone el Director de Operaciones.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F022",
+  "enunciado": "La constitución y la ubicación del PMA las decide:",
+  "opciones": {
+   "a": "El alcalde.",
+   "b": "El Director del Plan.",
+   "c": "El Grupo de Seguridad.",
+   "d": "El Jefe del PMA."
+  },
+  "correcta": "d",
+  "cita": "PLATERCAM, funciones",
+  "explicacion": "A él lo designa el Director del Plan.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F023",
+  "enunciado": "Declarar las situaciones de emergencia corresponde al:",
+  "opciones": {
+   "a": "Comité Asesor.",
+   "b": "Director de Operaciones.",
+   "c": "Director del Plan.",
+   "d": "Jefe del PMA."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, funciones",
+  "explicacion": "También la activación y el final.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F024",
+  "enunciado": "El CECOP del PLATERCAM se ubica, como norma general, en:",
+  "opciones": {
+   "a": "El 112.",
+   "b": "El lugar de la emergencia.",
+   "c": "La Delegación del Gobierno.",
+   "d": "El parque de Las Rozas."
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, órganos",
+  "explicacion": "En el lugar está el PMA.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F025",
+  "enunciado": "El CECOP pasa a ser CECOPI cuando:",
+  "opciones": {
+   "a": "Interviene más de un grupo de acción.",
+   "b": "La emergencia dura más de un día.",
+   "c": "Hay víctimas mortales.",
+   "d": "Se integran mandos de varias Administraciones."
+  },
+  "correcta": "d",
+  "cita": "PLATERCAM, órganos",
+  "explicacion": "También con interés nacional o medios ajenos al Plan.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F026",
+  "enunciado": "¿Cuál de los siguientes NO integra el CECOP?",
+  "opciones": {
+   "a": "El Jefe del PMA.",
+   "b": "El Gabinete de Información.",
+   "c": "El Comité Asesor.",
+   "d": "El Director de Operaciones."
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, órganos",
+  "explicacion": "Está en el lugar de la emergencia.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F027",
+  "enunciado": "El PMA se sitúa:",
+  "opciones": {
+   "a": "En la sede del 112.",
+   "b": "En el Ayuntamiento afectado.",
+   "c": "En el lugar, fuera de los efectos de la emergencia.",
+   "d": "En la zona de máximo peligro."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, órganos",
+  "explicacion": "Es el órgano de trabajo del Director en el terreno.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F028",
+  "enunciado": "En la situación 0 del PLATERCAM, quien responde es:",
+  "opciones": {
+   "a": "La UME.",
+   "b": "El Ministerio del Interior.",
+   "c": "El plan municipal.",
+   "d": "El PLATERCAM con todos sus medios."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, situaciones",
+  "explicacion": "El PLATERCAM sigue, evalúa y garantiza apoyos.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F029",
+  "enunciado": "Daños moderados atendidos con los medios propios del PLATERCAM corresponden a la situación:",
+  "opciones": {
+   "a": "0.",
+   "b": "1.",
+   "c": "2.",
+   "d": "3."
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, situaciones",
+  "explicacion": "En la 2 los daños son extensos.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F030",
+  "enunciado": "La situación 3 la declara:",
+  "opciones": {
+   "a": "El Consejero competente.",
+   "b": "El Ministro del Interior.",
+   "c": "El Presidente de la Comunidad.",
+   "d": "El Delegado del Gobierno."
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, situaciones",
+  "explicacion": "Es la de interés nacional.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F031",
+  "enunciado": "El Ayuntamiento de Madrid puede asumir la dirección de la emergencia:",
+  "opciones": {
+   "a": "Nunca.",
+   "b": "En cualquier situación, sin autorización.",
+   "c": "En situaciones 0, 1 y 2, con consentimiento previo del Consejero.",
+   "d": "Solo en situación 3."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, situaciones",
+  "explicacion": "Y solo si afecta únicamente a su término.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F032",
+  "enunciado": "En la situación 0, la función del PLATERCAM es de:",
+  "opciones": {
+   "a": "Seguimiento, evaluación y garantía de apoyos.",
+   "b": "Intervención con medios extraordinarios.",
+   "c": "Rehabilitación de servicios.",
+   "d": "Dirección de las operaciones."
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, situaciones",
+  "explicacion": "Dirige el plan municipal.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F033",
+  "enunciado": "El mando del Grupo Sanitario lo ejerce:",
+  "opciones": {
+   "a": "El Jefe del Cuerpo de Bomberos.",
+   "b": "El Jefe de Guardia del SUMMA 112.",
+   "c": "El gerente del hospital más cercano.",
+   "d": "El médico más antiguo presente."
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, Grupos de Acción",
+  "explicacion": "También cubre el apoyo psicológico.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F034",
+  "enunciado": "El mando del Grupo de Intervención lo ejerce:",
+  "opciones": {
+   "a": "El alcalde del municipio.",
+   "b": "El Jefe de Guardia del SUMMA 112.",
+   "c": "El de mayor graduación del Cuerpo de Bomberos de la Comunidad.",
+   "d": "El oficial de la Guardia Civil."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, Grupos de Acción",
+  "explicacion": "Su misión es eliminar, reducir o controlar los efectos.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F035",
+  "enunciado": "En la situación 2, el mando del Grupo de Apoyo Logístico corresponde a:",
+  "opciones": {
+   "a": "La Delegación del Gobierno.",
+   "b": "El organismo de coordinación operativa de la Comunidad.",
+   "c": "La UME.",
+   "d": "Protección Civil del Ayuntamiento."
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, Grupos de Acción",
+  "explicacion": "En 0 y 1, el Ayuntamiento; en 3, la Delegación del Gobierno.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F036",
+  "enunciado": "En las situaciones 0 y 1, el Apoyo Logístico depende del responsable de Protección Civil de:",
+  "opciones": {
+   "a": "La Diputación.",
+   "b": "El Estado.",
+   "c": "La Comunidad.",
+   "d": "El Ayuntamiento."
+  },
+  "correcta": "d",
+  "cita": "PLATERCAM, Grupos de Acción",
+  "explicacion": "El mando varía con la situación.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F037",
+  "enunciado": "El triaje inicial en zona no segura corresponde al Grupo:",
+  "opciones": {
+   "a": "Sanitario.",
+   "b": "De Intervención.",
+   "c": "De Apoyo Logístico.",
+   "d": "De Seguridad."
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, Grupos de Acción",
+  "explicacion": "Los sanitarios trabajan en zona segura.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F038",
+  "enunciado": "Comunicar y aplicar el confinamiento corresponde al Grupo:",
+  "opciones": {
+   "a": "De Intervención.",
+   "b": "Sanitario.",
+   "c": "De Apoyo Logístico.",
+   "d": "De Seguridad."
+  },
+  "correcta": "d",
+  "cita": "PLATERCAM, Grupos de Acción",
+  "explicacion": "Junto al control de accesos y el orden.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F039",
+  "enunciado": "Coordinar el destino de las víctimas mortales es función del Grupo:",
+  "opciones": {
+   "a": "De Apoyo Logístico.",
+   "b": "Sanitario.",
+   "c": "De Seguridad.",
+   "d": "De Intervención."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, Grupos de Acción",
+  "explicacion": "Es una función que engaña: no es sanitaria.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F040",
+  "enunciado": "Garantizar las comunicaciones entre los grupos corresponde al Grupo:",
+  "opciones": {
+   "a": "De Seguridad.",
+   "b": "De Apoyo Logístico.",
+   "c": "Sanitario.",
+   "d": "De Intervención."
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, Grupos de Acción",
+  "explicacion": "Igual que la maquinaria para rehabilitar servicios.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F041",
+  "enunciado": "La reparación de urgencia de las vías corresponde al Grupo:",
+  "opciones": {
+   "a": "De Apoyo Logístico.",
+   "b": "De Intervención.",
+   "c": "Sanitario.",
+   "d": "De Seguridad."
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, Grupos de Acción",
+  "explicacion": "La maquinaria para rehabilitar servicios es de Apoyo Logístico.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F042",
+  "enunciado": "¿De qué grupo NO forman parte los Agentes Forestales?",
+  "opciones": {
+   "a": "Del de Intervención.",
+   "b": "Del Sanitario.",
+   "c": "Del de Apoyo Logístico.",
+   "d": "Del de Seguridad."
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, Grupos de Acción",
+  "explicacion": "Están en los otros tres.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F043",
+  "enunciado": "Las Fuerzas Armadas, respecto del PLATERCAM:",
+  "opciones": {
+   "a": "Son medios propios en situación 1.",
+   "b": "Son su Grupo de Intervención.",
+   "c": "No están asignadas al Plan.",
+   "d": "Dirigen el PMA."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, Fuerzas Armadas",
+  "explicacion": "Se integran sobre todo en Intervención con sus mandos naturales.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F044",
+  "enunciado": "La medida de protección que consiste en quedarse en casa o en un edificio próximo es:",
+  "opciones": {
+   "a": "El albergue.",
+   "b": "La evacuación.",
+   "c": "El alejamiento.",
+   "d": "El confinamiento."
+  },
+  "correcta": "d",
+  "cita": "PLATERCAM, medidas de protección",
+  "explicacion": "Al edificio próximo se va a pie.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F045",
+  "enunciado": "La diferencia entre evacuación y alejamiento es que la evacuación es:",
+  "opciones": {
+   "a": "De menos de una hora.",
+   "b": "Siempre a pie.",
+   "c": "Un traslado planificado.",
+   "d": "Voluntaria y con medios propios."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, medidas de protección",
+  "explicacion": "El alejamiento se hace con medios propios.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F046",
+  "enunciado": "Ante un escape de sustancia inflamable, el alejamiento debe evitar:",
+  "opciones": {
+   "a": "Los vehículos de motor.",
+   "b": "Las vías anchas.",
+   "c": "Los desplazamientos a pie.",
+   "d": "Los grupos de personas."
+  },
+  "correcta": "a",
+  "cita": "PLATERCAM, medidas de protección",
+  "explicacion": "Son una fuente de ignición.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F047",
+  "enunciado": "¿Cuál de estas NO es una característica exigida a los avisos a la población?",
+  "opciones": {
+   "a": "Claros.",
+   "b": "Concisos.",
+   "c": "Exhaustivos y técnicos.",
+   "d": "Veraces."
+  },
+  "correcta": "c",
+  "cita": "PLATERCAM, avisos",
+  "explicacion": "Claros, concisos, exactos, suficientes y veraces.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F048",
+  "enunciado": "El final de la emergencia lo declara:",
+  "opciones": {
+   "a": "El alcalde.",
+   "b": "El Director del Plan.",
+   "c": "El Jefe del PMA.",
+   "d": "El Director de Operaciones."
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, fin de la emergencia",
+  "explicacion": "Tras el informe del Jefe del PMA.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F049",
+  "enunciado": "Los planes especiales de la Comunidad de Madrid los aprueba:",
+  "opciones": {
+   "a": "La Asamblea.",
+   "b": "El Consejo de Gobierno.",
+   "c": "El Ministro del Interior.",
+   "d": "La Comisión de Protección Civil."
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, exámenes anteriores",
+  "explicacion": "Con informe previo de la Comisión. Cayó en 2019.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ },
+ {
+  "id": "PLATER-F050",
+  "enunciado": "Según el examen de 2019, el plan territorial municipal deben elaborarlo:",
+  "opciones": {
+   "a": "Los de más de 20.000 habitantes.",
+   "b": "Todos los municipios.",
+   "c": "Los de más de 5.000 habitantes.",
+   "d": "Solo los de riesgo alto."
+  },
+  "correcta": "b",
+  "cita": "PLATERCAM, exámenes anteriores",
+  "explicacion": "No aparece en el tema oficial de 2026.",
+  "temas": {
+   "cam-bombero": 6
+  },
+  "probable": false
+ }
+]

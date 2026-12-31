@@ -1,0 +1,95 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Química para no asustarse",
+   "temas": {
+    "cam-bombero": [
+     21
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy hay química, pero de la útil."
+    },
+    {
+     "p": "B",
+     "t": "Menos mal. Ponme un caso."
+    },
+    {
+     "p": "A",
+     "t": "Hay una nube de amoniaco. ¿Le echas agua?"
+    },
+    {
+     "p": "B",
+     "t": "Es muy soluble. Sí, la abato con agua."
+    },
+    {
+     "p": "A",
+     "t": "¿Y si es un gas que no se disuelve?"
+    },
+    {
+     "p": "B",
+     "t": "La disperso."
+    },
+    {
+     "p": "A",
+     "t": "Ahora, un bidón. El papel marca pH uno."
+    },
+    {
+     "p": "B",
+     "t": "Un ácido, y corrosivo. Todo lo que está en dos o por debajo."
+    },
+    {
+     "p": "A",
+     "t": "¿Qué hace un ácido con su protón?"
+    },
+    {
+     "p": "B",
+     "t": "Lo cede. La base lo toma."
+    },
+    {
+     "p": "A",
+     "t": "Esa cayó. Aprieto un globo sin calentarlo. ¿Qué ley es?"
+    },
+    {
+     "p": "B",
+     "t": "Boyle. Sube la presión y baja el volumen."
+    },
+    {
+     "p": "A",
+     "t": "Huele a ácido fórmico."
+    },
+    {
+     "p": "B",
+     "t": "Mal asunto. Cuando lo hueles, ya es peligroso."
+    },
+    {
+     "p": "A",
+     "t": "Atiendes a alguien con hepatitis B. ¿Qué grupo?"
+    },
+    {
+     "p": "B",
+     "t": "El tres. La A es del dos."
+    },
+    {
+     "p": "A",
+     "t": "Y una fuente radiactiva alfa, ¿qué la para?"
+    },
+    {
+     "p": "B",
+     "t": "Una hoja de papel. Pero no la puedo respirar ni tragar."
+    },
+    {
+     "p": "A",
+     "t": "Muy bien. Ya no asusta tanto."
+    }
+   ]
+  }
+ ]
+}

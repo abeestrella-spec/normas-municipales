@@ -1,0 +1,230 @@
+[
+ {
+  "id": "ESPUM-N001",
+  "oficial": false,
+  "enunciado": "Mezclas agua con el concentrado, pero sin aire. ¿Qué tienes?",
+  "opciones": {
+   "a": "Espuma.",
+   "b": "Espumógeno.",
+   "c": "Espumante.",
+   "d": "Película acuosa."
+  },
+  "correcta": "c",
+  "cita": "Técnica de espumas",
+  "explicacion": "Falta el aire para que sea espuma.",
+  "temas": {
+   "ayto-salamanca-bombero": 21,
+   "asturias-bombero": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "ESPUM-N002",
+  "oficial": false,
+  "enunciado": "Arde un depósito de alcohol. ¿Qué espumógeno eliges?",
+  "opciones": {
+   "a": "Uno AR.",
+   "b": "Uno P.",
+   "c": "Uno FP.",
+   "d": "Uno de clase A."
+  },
+  "correcta": "a",
+  "cita": "Técnica de espumas",
+  "explicacion": "El alcohol es polar y destruye las otras espumas.",
+  "temas": {
+   "ayto-salamanca-bombero": 21,
+   "asturias-bombero": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "ESPUM-N003",
+  "oficial": false,
+  "enunciado": "¿Cuánto espumógeno hay en 500 litros de mezcla al 6 %?",
+  "opciones": {
+   "a": "3 litros.",
+   "b": "60 litros.",
+   "c": "470 litros.",
+   "d": "30 litros."
+  },
+  "correcta": "d",
+  "cita": "Cálculo de espumas",
+  "explicacion": "500 × 0,06 = 30. Los otros 470 son agua.",
+  "temas": {
+   "ayto-salamanca-bombero": 21,
+   "asturias-bombero": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "ESPUM-N004",
+  "oficial": false,
+  "enunciado": "Fuego de 20 m², tasa de 6,5 l/m² y minuto, 15 minutos. ¿Cuánta mezcla hace falta?",
+  "opciones": {
+   "a": "975 litros.",
+   "b": "1.950 litros.",
+   "c": "1.300 litros.",
+   "d": "2.600 litros."
+  },
+  "correcta": "b",
+  "cita": "Cálculo de espumas",
+  "explicacion": "20 × 6,5 × 15 = 1.950.",
+  "temas": {
+   "ayto-salamanca-bombero": 21,
+   "asturias-bombero": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "ESPUM-N005",
+  "oficial": false,
+  "enunciado": "Con 1.950 litros de mezcla al 3 %, ¿cuánto espumógeno necesitas?",
+  "opciones": {
+   "a": "19,5 litros.",
+   "b": "58,5 litros.",
+   "c": "97,5 litros.",
+   "d": "117 litros."
+  },
+  "correcta": "b",
+  "cita": "Cálculo de espumas",
+  "explicacion": "1.950 × 0,03 = 58,5.",
+  "temas": {
+   "ayto-salamanca-bombero": 21,
+   "asturias-bombero": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "ESPUM-N006",
+  "oficial": false,
+  "enunciado": "200 litros de espumante con expansión 8 producen:",
+  "opciones": {
+   "a": "208 litros de espuma.",
+   "b": "800 litros de espuma.",
+   "c": "25 litros de espuma.",
+   "d": "1.600 litros de espuma."
+  },
+  "correcta": "d",
+  "cita": "Cálculo de espumas",
+  "explicacion": "La expansión multiplica: 200 × 8.",
+  "temas": {
+   "ayto-salamanca-bombero": 21,
+   "asturias-bombero": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "ESPUM-N007",
+  "oficial": false,
+  "enunciado": "Una espuma con expansión 500 es de:",
+  "opciones": {
+   "a": "Alta expansión.",
+   "b": "Baja expansión.",
+   "c": "Media expansión.",
+   "d": "Expansión nula."
+  },
+  "correcta": "a",
+  "cita": "Técnica de espumas",
+  "explicacion": "Más de 200 es alta.",
+  "temas": {
+   "ayto-salamanca-bombero": 21,
+   "asturias-bombero": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "ESPUM-N008",
+  "oficial": false,
+  "enunciado": "Un proporcionador de 400 l/min trabaja con una lanza de 200 l/min. ¿Qué pasa?",
+  "opciones": {
+   "a": "La espuma llega más lejos.",
+   "b": "La espuma sale con más aire.",
+   "c": "La mezcla no se hace bien.",
+   "d": "El caudal se dobla en la lanza."
+  },
+  "correcta": "c",
+  "cita": "Técnica de espumas",
+  "explicacion": "Los dos caudales deben ser iguales para que el Venturi aspire.",
+  "temas": {
+   "ayto-salamanca-bombero": 21,
+   "asturias-bombero": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "ESPUM-N009",
+  "oficial": false,
+  "enunciado": "¿Qué método de aplicación es correcto?",
+  "opciones": {
+   "a": "Rebotar la espuma en una pared.",
+   "b": "Clavar el chorro en el centro del líquido.",
+   "c": "Aplicar primero agua a chorro y luego espuma.",
+   "d": "Remover la capa de espuma cada minuto."
+  },
+  "correcta": "a",
+  "cita": "Técnica de espumas",
+  "explicacion": "Así cae suave y no salpica el combustible.",
+  "temas": {
+   "ayto-salamanca-bombero": 21,
+   "asturias-bombero": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "ESPUM-N010",
+  "oficial": false,
+  "enunciado": "Tienes espumógeno para 5 minutos y necesitas 15. Lo mejor es:",
+  "opciones": {
+   "a": "Empezar y parar a los 5 minutos.",
+   "b": "Bajar el porcentaje a la mitad.",
+   "c": "Mezclarlo con otro tipo distinto.",
+   "d": "Esperar a tener bastante y enfriar alrededor."
+  },
+  "correcta": "d",
+  "cita": "Técnica de espumas",
+  "explicacion": "Si se corta antes de tiempo, el fuego vuelve.",
+  "temas": {
+   "ayto-salamanca-bombero": 21,
+   "asturias-bombero": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "ESPUM-N011",
+  "oficial": false,
+  "enunciado": "¿Qué agente es adecuado para un fuego de magnesio?",
+  "opciones": {
+   "a": "Agua pulverizada.",
+   "b": "Espuma de baja expansión.",
+   "c": "Polvo especial de clase D.",
+   "d": "Dióxido de carbono."
+  },
+  "correcta": "c",
+  "cita": "Agentes extintores",
+  "explicacion": "Con metales, el agua puede causar una reacción violenta.",
+  "temas": {
+   "ayto-salamanca-bombero": 21,
+   "asturias-bombero": 25
+  },
+  "probable": true
+ },
+ {
+  "id": "ESPUM-N012",
+  "oficial": false,
+  "enunciado": "En una sala pequeña y cerrada se dispara el CO₂. El mayor peligro es:",
+  "opciones": {
+   "a": "La corrosión.",
+   "b": "La asfixia.",
+   "c": "La radiación.",
+   "d": "La electrocución."
+  },
+  "correcta": "b",
+  "cita": "Agentes extintores",
+  "explicacion": "Desplaza el oxígeno. Se entra con equipo autónomo.",
+  "temas": {
+   "ayto-salamanca-bombero": 21,
+   "asturias-bombero": 25
+  },
+  "probable": true
+ }
+]

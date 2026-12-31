@@ -1,0 +1,282 @@
+[
+ {
+  "id": "COMB-N001",
+  "oficial": false,
+  "enunciado": "La existencia de varios sistemas de comunicación independientes, de forma que si uno falla otro ocupe su lugar, se denomina:",
+  "opciones": {
+   "a": "Redundancia.",
+   "b": "Resiliencia.",
+   "c": "Interoperabilidad.",
+   "d": "Atenuación."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 1.2",
+  "explicacion": "La resiliencia es que el sistema sea robusto y aguante condiciones extremas.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "COMB-N002",
+  "oficial": false,
+  "enunciado": "La banda de frecuencias comprendida entre 3 y 30 MHz es la:",
+  "opciones": {
+   "a": "VHF.",
+   "b": "MF.",
+   "c": "UHF.",
+   "d": "HF."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 2.2.1",
+  "explicacion": "HF, 3 a 30 MHz. La siguiente, VHF, va de 30 a 300 MHz.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "COMB-N003",
+  "oficial": false,
+  "enunciado": "En la modulación en frecuencia (FM), respecto de la modulación en amplitud (AM):",
+  "opciones": {
+   "a": "Varía la amplitud de la onda portadora.",
+   "b": "Es más sencilla y barata.",
+   "c": "Es menos susceptible a interferencias y ruido.",
+   "d": "Tiene peor calidad de sonido."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 2.2.2",
+  "explicacion": "La FM varía la frecuencia y ofrece mejor sonido con menos ruido.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "COMB-N004",
+  "oficial": false,
+  "enunciado": "En modo directo, dos equipos portátiles:",
+  "opciones": {
+   "a": "Transmiten en una frecuencia y reciben en otra distinta, a través de un repetidor.",
+   "b": "Transmiten y reciben en la misma frecuencia, sin elementos intermedios.",
+   "c": "Necesitan una estación base cercana.",
+   "d": "Tienen un alcance superior al modo repetidor."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 4.2",
+  "explicacion": "Las dos frecuencias y el repetidor son propios del modo repetidor.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "COMB-N005",
+  "oficial": false,
+  "enunciado": "Durante una intervención en un túnel, el modo de comunicación que puede utilizarse con un equipo cercano es:",
+  "opciones": {
+   "a": "El modo repetidor.",
+   "b": "El modo red (TMO).",
+   "c": "El GPRS.",
+   "d": "El modo directo."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 4.1",
+  "explicacion": "En espacios confinados falla la cobertura del modo repetidor.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "COMB-N006",
+  "oficial": false,
+  "enunciado": "¿Qué sistema de los siguientes utiliza tecnología analógica?",
+  "opciones": {
+   "a": "DMR.",
+   "b": "TETRA.",
+   "c": "PMR.",
+   "d": "LTE."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 3.1",
+  "explicacion": "El temario define PMR como radio móvil privada de tecnología analógica.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "COMB-N007",
+  "oficial": false,
+  "enunciado": "Para decir el número 2057 por la emisora, lo correcto es:",
+  "opciones": {
+   "a": "Segundo, negativo, quinto, séptimo.",
+   "b": "Dos, cero, cinco, siete.",
+   "c": "Segundo, cero, quinto, séptimo.",
+   "d": "Veinte, cincuenta y siete."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 7.2",
+  "explicacion": "Se usan ordinales y \"negativo\" para el cero.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "COMB-N008",
+  "oficial": false,
+  "enunciado": "¿Quién puede comunicar la clave 4?",
+  "opciones": {
+   "a": "Cualquier recurso que esté en el siniestro.",
+   "b": "Solo el jefe de intervención.",
+   "c": "El operador de CECOP.",
+   "d": "El conductor del primer vehículo."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 7.2",
+  "explicacion": "Clave 4 es siniestro controlado y solo la da el jefe de intervención.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "COMB-N009",
+  "oficial": false,
+  "enunciado": "El recurso 26.11 quiere hablar con CECOP. Lo correcto es decir:",
+  "opciones": {
+   "a": "\"26.11 de CECOP\".",
+   "b": "\"Adelante CECOP\".",
+   "c": "\"Buenos días, CECOP, aquí 26.11\".",
+   "d": "\"CECOP de 26.11\"."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 7.2",
+  "explicacion": "Primero el receptor y después el emisor. Los saludos no son necesarios.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "COMB-N010",
+  "oficial": false,
+  "enunciado": "En la red TETRA del CBCM, el terminal móvil:",
+  "opciones": {
+   "a": "Se alimenta de la batería del vehículo.",
+   "b": "Se alimenta de la red eléctrica.",
+   "c": "Es el que menor alcance tiene.",
+   "d": "Es el que lleva cada bombero en la mano."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 6.3",
+  "explicacion": "La base va a la red eléctrica y el portátil lleva batería de litio.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "COMB-N011",
+  "oficial": false,
+  "enunciado": "Un vehículo sale del siniestro y es enviado directamente a otra intervención. ¿Qué claves corresponden?",
+  "opciones": {
+   "a": "Clave 6 y clave 2.",
+   "b": "Clave 4 y clave 3.",
+   "c": "Clave 5 y clave 2.",
+   "d": "Clave 0 y clave 1."
+  },
+  "correcta": "c",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 7.2",
+  "explicacion": "La 5 es la salida desde el siniestro. Si va a otro, se pone en clave 2.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "COMB-N012",
+  "oficial": false,
+  "enunciado": "Respecto de los satélites geoestacionarios (GEO), señale la respuesta correcta:",
+  "opciones": {
+   "a": "Orbitan a menor altitud que los LEO y su latencia es menor.",
+   "b": "Permanecen fijos sobre un punto de la Tierra y su latencia es mayor.",
+   "c": "Son los de menor latencia.",
+   "d": "No permiten la transmisión de voz."
+  },
+  "correcta": "b",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 5.2",
+  "explicacion": "Su distancia introduce más retraso que la de los satélites LEO.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "COMB-N013",
+  "oficial": false,
+  "enunciado": "El PTT de pecho se utiliza en:",
+  "opciones": {
+   "a": "Incendios estructurales, con el uniforme de intervención.",
+   "b": "Incendios forestales.",
+   "c": "Asistencias técnicas.",
+   "d": "La sala de CECOP."
+  },
+  "correcta": "a",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 6.5.1",
+  "explicacion": "El de cable rizado es para forestales y asistencias técnicas.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "COMB-N014",
+  "oficial": false,
+  "enunciado": "Tras pulsar el PTT y antes de empezar a hablar, hay que:",
+  "opciones": {
+   "a": "Decir \"recibido\".",
+   "b": "Pedir silencio en la red.",
+   "c": "Esperar diez segundos.",
+   "d": "Esperar dos segundos."
+  },
+  "correcta": "d",
+  "cita": "Temario oficial CBCM, Comunicaciones, ap. 7.2",
+  "explicacion": "Es el paso cuarto del procedimiento.",
+  "temas": {
+   "cam-operador": 17,
+   "cam-bombero": 11,
+   "ayto-salamanca-bombero": 32
+  },
+  "probable": true
+ }
+]

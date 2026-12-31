@@ -1,0 +1,230 @@
+[
+ {
+  "id": "URBAN-N001",
+  "oficial": false,
+  "enunciado": "Vas a entrar en un piso con humo muy caliente en el techo. Antes de llegar al fuego:",
+  "opciones": {
+   "a": "Avanzas sin abrir la lanza hasta ver las llamas.",
+   "b": "Rompes todas las ventanas desde dentro.",
+   "c": "Enfrías los gases con pulsaciones de agua.",
+   "d": "Tiras chorro sólido al suelo sin parar."
+  },
+  "correcta": "c",
+  "cita": "Técnica de intervención",
+  "explicacion": "El humo es combustible y puede inflamarse sobre tu cabeza.",
+  "temas": {
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "URBAN-N002",
+  "oficial": false,
+  "enunciado": "En el ataque desde la calle, hay que evitar:",
+  "opciones": {
+   "a": "Tapar la salida de gases con el chorro.",
+   "b": "Dirigir el agua al techo.",
+   "c": "Usar chorro sólido.",
+   "d": "Parar a los 30 segundos."
+  },
+  "correcta": "a",
+  "cita": "Examen de 2023",
+  "explicacion": "Si se tapa la salida, los gases vuelven hacia dentro.",
+  "temas": {
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "URBAN-N003",
+  "oficial": false,
+  "enunciado": "Hay fuego en el piso 2. En el 5, una familia tiene humo en la escalera. ¿Qué les dices?",
+  "opciones": {
+   "a": "Que bajen corriendo por la escalera.",
+   "b": "Que bajen en el ascensor.",
+   "c": "Que abran la puerta para ventilar.",
+   "d": "Que se queden en casa y tapen las rendijas."
+  },
+  "correcta": "d",
+  "cita": "Técnica de intervención",
+  "explicacion": "Su puerta cerrada los protege más que la escalera con humo.",
+  "temas": {
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "URBAN-N004",
+  "oficial": false,
+  "enunciado": "En un incendio en la planta 15, el material se reúne normalmente en la planta:",
+  "opciones": {
+   "a": "16.",
+   "b": "13.",
+   "c": "15.",
+   "d": "1."
+  },
+  "correcta": "b",
+  "cita": "Técnica de intervención",
+  "explicacion": "Dos por debajo: hay menos humo y está cerca.",
+  "temas": {
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "URBAN-N005",
+  "oficial": false,
+  "enunciado": "¿Cuál de estas alturas de evacuación obliga a tener columna seca, según el Código Técnico, en viviendas?",
+  "opciones": {
+   "a": "12 metros.",
+   "b": "30 metros.",
+   "c": "18 metros.",
+   "d": "20 metros."
+  },
+  "correcta": "b",
+  "cita": "CTE, DB SI 4",
+  "explicacion": "El límite es pasar de 24 metros.",
+  "temas": {
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "URBAN-N006",
+  "oficial": false,
+  "enunciado": "En un garaje lleno de humo, la mejor ayuda para no perderse es:",
+  "opciones": {
+   "a": "La luz del móvil.",
+   "b": "Seguir a los coches.",
+   "c": "Contar los pasos en voz alta.",
+   "d": "La cuerda guía."
+  },
+  "correcta": "d",
+  "cita": "Técnica de intervención",
+  "explicacion": "Se combina con la cámara térmica.",
+  "temas": {
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "URBAN-N007",
+  "oficial": false,
+  "enunciado": "¿Por qué el humo es peor en un garaje subterráneo?",
+  "opciones": {
+   "a": "Porque el techo es bajo y hay pocas salidas.",
+   "b": "Porque los coches no arden nunca.",
+   "c": "Porque hay demasiada luz natural.",
+   "d": "Porque el suelo absorbe el calor."
+  },
+  "correcta": "a",
+  "cita": "Técnica de intervención",
+  "explicacion": "La capa de humo baja pronto hasta el suelo.",
+  "temas": {
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "URBAN-N008",
+  "oficial": false,
+  "enunciado": "Abres una ventana sin tener agua preparada. ¿Qué puede pasar?",
+  "opciones": {
+   "a": "Que el fuego se apague solo.",
+   "b": "Que baje la temperatura del techo.",
+   "c": "Que el fuego crezca de golpe.",
+   "d": "Que el humo se vuelva agua."
+  },
+  "correcta": "c",
+  "cita": "Técnica de intervención",
+  "explicacion": "Le estás dando aire a un fuego que lo necesitaba.",
+  "temas": {
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "URBAN-N009",
+  "oficial": false,
+  "enunciado": "El punto en el que empezó el incendio se llama:",
+  "opciones": {
+   "a": "Foco.",
+   "b": "Causa.",
+   "c": "Indicio.",
+   "d": "Carga de fuego."
+  },
+  "correcta": "a",
+  "cita": "Investigación de incendios",
+  "explicacion": "La causa explica por qué empezó.",
+  "temas": {
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "URBAN-N010",
+  "oficial": false,
+  "enunciado": "Un rayo prende un tejado. La causa del incendio es:",
+  "opciones": {
+   "a": "Accidental.",
+   "b": "Intencionada.",
+   "c": "Desconocida.",
+   "d": "Natural."
+  },
+  "correcta": "d",
+  "cita": "Investigación de incendios",
+  "explicacion": "No interviene ninguna persona.",
+  "temas": {
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "URBAN-N011",
+  "oficial": false,
+  "enunciado": "Encuentras tres focos separados en una casa. Eso es:",
+  "opciones": {
+   "a": "La prueba de que fue el dueño.",
+   "b": "Algo sin ninguna importancia.",
+   "c": "Un indicio que debes comunicar.",
+   "d": "Una señal de causa natural segura."
+  },
+  "correcta": "c",
+  "cita": "Investigación de incendios",
+  "explicacion": "Puede ser intencionado, pero lo decide la investigación.",
+  "temas": {
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "URBAN-N012",
+  "oficial": false,
+  "enunciado": "Una vecina te pregunta quién provocó el fuego. Lo correcto es:",
+  "opciones": {
+   "a": "Decirle lo que sospechas.",
+   "b": "No opinar y remitirla a la policía.",
+   "c": "Enseñarle las pruebas.",
+   "d": "Darle el nombre del dueño."
+  },
+  "correcta": "b",
+  "cita": "Deontología del servicio",
+  "explicacion": "La causa la fija la investigación oficial.",
+  "temas": {
+   "ayto-salamanca-bombero": 27,
+   "asturias-bombero": 17
+  },
+  "probable": true
+ }
+]

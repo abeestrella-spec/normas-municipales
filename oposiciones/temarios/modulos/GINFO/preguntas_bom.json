@@ -1,0 +1,835 @@
+[
+ {
+  "id": "GINFO-F001",
+  "enunciado": "El Procedimiento de gestión de la guardia INFOMA se aplica en las épocas de peligro:",
+  "opciones": {
+   "a": "Alto y medio.",
+   "b": "Solo alto.",
+   "c": "Alto, medio y bajo.",
+   "d": "Medio y bajo."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, objeto",
+  "explicacion": "En peligro bajo no hay guardia INFOMA conformada.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F002",
+  "enunciado": "¿Cuál de estos queda fuera del alcance del procedimiento de gestión de la guardia INFOMA?",
+  "opciones": {
+   "a": "La red de vigilancia.",
+   "b": "Las PIF.",
+   "c": "Los TEII.",
+   "d": "La maquinaria pesada."
+  },
+  "correcta": "c",
+  "cita": "Gestión de la guardia INFOMA, alcance",
+  "explicacion": "También CECOP, los operadores y el ITF.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F003",
+  "enunciado": "Los cuadrantes horarios de la campaña se recogen en:",
+  "opciones": {
+   "a": "El Manual INFOMA.",
+   "b": "El Documento de organización del CECOP.",
+   "c": "El PT.0117.",
+   "d": "El procedimiento de gestión de la guardia."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, alcance",
+  "explicacion": "No están en este procedimiento.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F004",
+  "enunciado": "El código de un vehículo PIF es:",
+  "opciones": {
+   "a": "XY.35.",
+   "b": "XY.21.",
+   "c": "XY.25.",
+   "d": "XY.15."
+  },
+  "correcta": "c",
+  "cita": "Gestión de la guardia INFOMA, PIF y PIR",
+  "explicacion": "El .15 es el del PIR.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F005",
+  "enunciado": "Las siglas PIR corresponden a:",
+  "opciones": {
+   "a": "Patrulla de Intervención Rápida.",
+   "b": "Punto de Incendio Rural.",
+   "c": "Punto de Información y Reconocimiento.",
+   "d": "Parque de Incendios Regional."
+  },
+  "correcta": "b",
+  "cita": "Gestión de la guardia INFOMA, PIF y PIR",
+  "explicacion": "Lo forma personal funcionario con una BRP.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F006",
+  "enunciado": "El vehículo con el que trabaja el PIR es una:",
+  "opciones": {
+   "a": "BNP.",
+   "b": "BFP.",
+   "c": "BRP.",
+   "d": "BFL."
+  },
+  "correcta": "c",
+  "cita": "Gestión de la guardia INFOMA, PIF y PIR",
+  "explicacion": "El PIF usa BFP.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F007",
+  "enunciado": "En la campaña de 2025, ¿cuántos PIR hay?",
+  "opciones": {
+   "a": "2.",
+   "b": "4.",
+   "c": "17.",
+   "d": "19."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, PIF y PIR",
+  "explicacion": "17 son PIF y 19 es el total.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F008",
+  "enunciado": "Los dos PIR de la campaña de 2025 son:",
+  "opciones": {
+   "a": "11.15 y 22.15.",
+   "b": "30.15 y 36.15.",
+   "c": "12.25 y 23.25.",
+   "d": "12.15 y 23.15."
+  },
+  "correcta": "d",
+  "cita": "Gestión de la guardia INFOMA, PIF y PIR",
+  "explicacion": "Pertenecen a los parques P12 y P23.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F009",
+  "enunciado": "El personal del PIF es:",
+  "opciones": {
+   "a": "Solo funcionario.",
+   "b": "De empresa contratada.",
+   "c": "Laboral y funcionario.",
+   "d": "Solo laboral."
+  },
+  "correcta": "c",
+  "cita": "Gestión de la guardia INFOMA, PIF y PIR",
+  "explicacion": "El PIR, solo funcionario.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F010",
+  "enunciado": "Los códigos HBOMB y HBRIF en la guardia INFOMA corresponden, respectivamente, a:",
+  "opciones": {
+   "a": "LD.XY y MD.XY.",
+   "b": "MD.XY y LD.XY.",
+   "c": "XY.25 y XY.15.",
+   "d": "HD.0 y HD.2."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, medios aéreos",
+  "explicacion": "HD.0/1 es el HCO y HD.2, el CMA.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F011",
+  "enunciado": "El Parte Resumen de Medios Forestales (PRMF) lo recibe J2 de:",
+  "opciones": {
+   "a": "El ITF de Sala.",
+   "b": "El Servicio Operativo.",
+   "c": "La red de vigilancia.",
+   "d": "F2."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, J2",
+  "explicacion": "Junto con la previsión meteorológica.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F012",
+  "enunciado": "¿Desde qué hora deben estar cubiertas las dotaciones mínimas?",
+  "opciones": {
+   "a": "8:00.",
+   "b": "9:00.",
+   "c": "12:00.",
+   "d": "10:15."
+  },
+  "correcta": "b",
+  "cita": "Gestión de la guardia INFOMA, J2",
+  "explicacion": "10:15 es el límite para avisar al alerta.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F013",
+  "enunciado": "El resultado del llamamiento para completar los PIF se comunica antes de las:",
+  "opciones": {
+   "a": "11:00.",
+   "b": "14:00.",
+   "c": "10:15.",
+   "d": "12:00."
+  },
+  "correcta": "d",
+  "cita": "Gestión de la guardia INFOMA, J2",
+  "explicacion": "Tres horas clave: 10:15, 12:00 y 14:00.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F014",
+  "enunciado": "El personal llamado para completar un PIF debe poder estar en el parque antes de las:",
+  "opciones": {
+   "a": "12:00.",
+   "b": "10:15.",
+   "c": "17:00.",
+   "d": "14:00."
+  },
+  "correcta": "d",
+  "cita": "Gestión de la guardia INFOMA, J2",
+  "explicacion": "Es la última de las tres horas.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F015",
+  "enunciado": "Las medidas provisionales que toma J2 sobre incidencias en los emplazamientos las confirma o cambia:",
+  "opciones": {
+   "a": "El Servicio Operativo, antes de las 12:00.",
+   "b": "J0, en 24 horas.",
+   "c": "F1, al terminar el día.",
+   "d": "J1, en el siguiente relevo."
+  },
+  "correcta": "d",
+  "cita": "Gestión de la guardia INFOMA, J2",
+  "explicacion": "Por eso son provisionales.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F016",
+  "enunciado": "Tras conformarse los PIF, las isócronas urbanas vigentes son:",
+  "opciones": {
+   "a": "Con PIR.",
+   "b": "PIF Sur.",
+   "c": "MMTT ordinaria.",
+   "d": "Sin PIR."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, isócronas",
+  "explicacion": "Antes se usa la opción sin PIR (invierno).",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F017",
+  "enunciado": "Antes de conformarse los PIF, las isócronas forestales son:",
+  "opciones": {
+   "a": "Sin PIR.",
+   "b": "Con PIR.",
+   "c": "MMTT, ordinaria o Sur.",
+   "d": "PIF, ordinaria o Sur."
+  },
+  "correcta": "c",
+  "cita": "Gestión de la guardia INFOMA, isócronas",
+  "explicacion": "Al conformarse pasan a PIF.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F018",
+  "enunciado": "Para completar un PIF al que le falta gente cuando entran los laborales, lo primero es:",
+  "opciones": {
+   "a": "Salir con 4 componentes.",
+   "b": "Mover a alguien de otro parque.",
+   "c": "No conformarlo.",
+   "d": "Completarlo con personal del parque base."
+  },
+  "correcta": "d",
+  "cita": "Gestión de la guardia INFOMA, J2",
+  "explicacion": "Es el primer paso de los cuatro.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F019",
+  "enunciado": "Si finalmente no se conforma un PIF, el personal laboral:",
+  "opciones": {
+   "a": "Se queda en el parque.",
+   "b": "Se marcha a casa.",
+   "c": "Sale con una patrulla.",
+   "d": "Se incorpora a un retén."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, J2",
+  "explicacion": "Es el último paso del orden previsto.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F020",
+  "enunciado": "Según la tabla de dotaciones INFOMA 2025, el parque con más funcionarios es:",
+  "opciones": {
+   "a": "P11.",
+   "b": "P31.",
+   "c": "P23.",
+   "d": "P22."
+  },
+  "correcta": "c",
+  "cita": "Dotaciones INFOMA 2025",
+  "explicacion": "18: 13 del parque y 5 del PIR.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F021",
+  "enunciado": "¿Cuál es el total de funcionarios del parque P22 en la tabla INFOMA 2025?",
+  "opciones": {
+   "a": "13.",
+   "b": "16.",
+   "c": "17.",
+   "d": "18."
+  },
+  "correcta": "c",
+  "cita": "Dotaciones INFOMA 2025",
+  "explicacion": "P23 tiene 18 y P11 y P31, 16.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F022",
+  "enunciado": "¿Cuál de estos parques NO tiene PIF ni PIR en 2025?",
+  "opciones": {
+   "a": "P36.",
+   "b": "P12.",
+   "c": "P42.",
+   "d": "P22."
+  },
+  "correcta": "a",
+  "cita": "Dotaciones INFOMA 2025",
+  "explicacion": "Tampoco P30 ni P39.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F023",
+  "enunciado": "El mínimo de funcionarios de un parque de tipo B es:",
+  "opciones": {
+   "a": "8.",
+   "b": "10.",
+   "c": "11.",
+   "d": "13."
+  },
+  "correcta": "a",
+  "cita": "Dotaciones INFOMA 2025",
+  "explicacion": "13 en los de zona, 11 en principales y 10 en tipo A.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F024",
+  "enunciado": "El mínimo de funcionarios de los parques de zona es:",
+  "opciones": {
+   "a": "8.",
+   "b": "10.",
+   "c": "11.",
+   "d": "13."
+  },
+  "correcta": "d",
+  "cita": "Dotaciones INFOMA 2025",
+  "explicacion": "Son P11, P22, P23, P30 y P31.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F025",
+  "enunciado": "El total de laborales de la tabla INFOMA 2025 es:",
+  "opciones": {
+   "a": "33.",
+   "b": "62.",
+   "c": "221.",
+   "d": "283."
+  },
+  "correcta": "a",
+  "cita": "Dotaciones INFOMA 2025",
+  "explicacion": "62 son los funcionarios en PIF y PIR.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F026",
+  "enunciado": "El técnico forestal F1 pasa de guardia a alerta a las:",
+  "opciones": {
+   "a": "14:00.",
+   "b": "21:40.",
+   "c": "17:40.",
+   "d": "20:00."
+  },
+  "correcta": "d",
+  "cita": "Gestión de la guardia INFOMA, F1",
+  "explicacion": "Empieza a las 8:00 en CECOP.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F027",
+  "enunciado": "La configuración ordinaria o Sur de la guardia la propone:",
+  "opciones": {
+   "a": "El capataz a CECOP.",
+   "b": "J2 a F1.",
+   "c": "F1 a la Jefatura de guardia.",
+   "d": "F2 a la DGE."
+  },
+  "correcta": "c",
+  "cita": "Gestión de la guardia INFOMA, F1",
+  "explicacion": "También propone suspender trabajos o cambiar horarios.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F028",
+  "enunciado": "F1 considera que un uso del fuego autorizado no debe realizarse. Lo comunica a:",
+  "opciones": {
+   "a": "J2.",
+   "b": "El Ayuntamiento.",
+   "c": "J0.",
+   "d": "F2."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, F1",
+  "explicacion": "F1 revisa los usos autorizados cada día.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F029",
+  "enunciado": "Si no está F1, sus tareas de información, propuesta y traslado las hace:",
+  "opciones": {
+   "a": "J2.",
+   "b": "F2.",
+   "c": "La Jefatura de Sala.",
+   "d": "ITF Sala."
+  },
+  "correcta": "d",
+  "cita": "Gestión de la guardia INFOMA, F1",
+  "explicacion": "F2 auxilia, pero no es el sustituto.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F030",
+  "enunciado": "El técnico forestal F2 trabaja desde:",
+  "opciones": {
+   "a": "La DGE.",
+   "b": "El parque P42.",
+   "c": "CECOP.",
+   "d": "La base aérea."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, F2",
+  "explicacion": "Supervisa puestos de vigilancia y PIF.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F031",
+  "enunciado": "No puede ser responsable del PIF un bombero con menos de:",
+  "opciones": {
+   "a": "12 meses desde su toma de posesión.",
+   "b": "24 meses desde las calificaciones definitivas de su curso selectivo.",
+   "c": "6 meses en el parque base.",
+   "d": "36 meses de servicio activo."
+  },
+  "correcta": "b",
+  "cita": "Gestión de la guardia INFOMA, PIF",
+  "explicacion": "Tampoco quien sea «sólo conductor».",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F032",
+  "enunciado": "Hasta el 30 de junio, las rutas de reconocimiento del PIF son libres en:",
+  "opciones": {
+   "a": "Toda la Comunidad.",
+   "b": "Su zona operativa completa.",
+   "c": "Un radio de 60 kilómetros.",
+   "d": "Su municipio y los limítrofes."
+  },
+  "correcta": "d",
+  "cita": "Gestión de la guardia INFOMA, PIF",
+  "explicacion": "Después necesitan autorización de J2.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F033",
+  "enunciado": "La velocidad máxima del PIF en pistas forestales, salvo intervención, es de:",
+  "opciones": {
+   "a": "20 km/h.",
+   "b": "30 km/h.",
+   "c": "40 km/h.",
+   "d": "50 km/h."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, PIF",
+  "explicacion": "El límite no rige en una intervención.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F034",
+  "enunciado": "Las prácticas en parado del PIF deben durar menos de:",
+  "opciones": {
+   "a": "15 minutos.",
+   "b": "30 minutos.",
+   "c": "45 minutos.",
+   "d": "60 minutos."
+  },
+  "correcta": "c",
+  "cita": "Gestión de la guardia INFOMA, PIF",
+  "explicacion": "Con autorización del responsable.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F035",
+  "enunciado": "El PIF sale hacia su punto, como regla, no más tarde de:",
+  "opciones": {
+   "a": "15 minutos desde el relevo.",
+   "b": "60 minutos desde la entrada de los laborales.",
+   "c": "Las 10:00 en todo caso.",
+   "d": "30 minutos desde la entrada del personal laboral."
+  },
+  "correcta": "d",
+  "cita": "Gestión de la guardia INFOMA, PIF",
+  "explicacion": "Las 10:00 son el límite del PIR.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F036",
+  "enunciado": "El regreso del PIF al parque base:",
+  "opciones": {
+   "a": "Se hace a hora fija.",
+   "b": "Se solicita siempre a CECOP.",
+   "c": "Lo autoriza F1.",
+   "d": "Lo decide el responsable sin más trámite."
+  },
+  "correcta": "b",
+  "cita": "Gestión de la guardia INFOMA, PIF",
+  "explicacion": "CECOP debe conocer la cobertura en todo momento.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F037",
+  "enunciado": "Se activan dos BFP con 9 personas en total. Actúan como:",
+  "opciones": {
+   "a": "Unidad indisoluble.",
+   "b": "Recursos independientes.",
+   "c": "Retén.",
+   "d": "Un solo G1."
+  },
+  "correcta": "b",
+  "cita": "Gestión de la guardia INFOMA, PIF no conformado",
+  "explicacion": "Con 8 o más son independientes.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F038",
+  "enunciado": "Si no se conforma el PIF y se activa una BFP, se dota hasta 5 personas en este orden:",
+  "opciones": {
+   "a": "El que decida CECOP cada vez.",
+   "b": "Laborales, mando intermedio y funcionarios.",
+   "c": "Funcionarios, laborales y mando intermedio.",
+   "d": "Mando intermedio, funcionarios y laborales."
+  },
+  "correcta": "b",
+  "cita": "Gestión de la guardia INFOMA, PIF no conformado",
+  "explicacion": "Los laborales van primero.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F039",
+  "enunciado": "El PIR puede salir de forma excepcional con menos de 5 componentes, pero nunca con menos de:",
+  "opciones": {
+   "a": "2.",
+   "b": "3.",
+   "c": "4.",
+   "d": "5."
+  },
+  "correcta": "c",
+  "cita": "Gestión de la guardia INFOMA, PIR",
+  "explicacion": "Cinco es la dotación ordinaria.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F040",
+  "enunciado": "En el PIR, al menos uno de los componentes debe:",
+  "opciones": {
+   "a": "Tener destino fijo en el parque base.",
+   "b": "Ser técnico forestal.",
+   "c": "Llevar más de diez años de servicio.",
+   "d": "Ser personal laboral."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, PIR",
+  "explicacion": "Se cuenta también al mando.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F041",
+  "enunciado": "El PIR regresa a su parque base:",
+  "opciones": {
+   "a": "Al ocaso.",
+   "b": "A las 20:00.",
+   "c": "Al día siguiente, para el relevo.",
+   "d": "A las 21:40."
+  },
+  "correcta": "c",
+  "cita": "Gestión de la guardia INFOMA, PIR",
+  "explicacion": "Está presente en el relevo del parque base.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F042",
+  "enunciado": "Los retenes se incorporan a las:",
+  "opciones": {
+   "a": "7:00.",
+   "b": "11:00.",
+   "c": "9:00.",
+   "d": "14:00."
+  },
+  "correcta": "b",
+  "cita": "Gestión de la guardia INFOMA, retenes",
+  "explicacion": "Las 7:00 son la hora de la UFM.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F043",
+  "enunciado": "La jornada del retén finaliza a las:",
+  "opciones": {
+   "a": "20:00.",
+   "b": "22:00.",
+   "c": "17:40.",
+   "d": "21:40."
+  },
+  "correcta": "d",
+  "cita": "Gestión de la guardia INFOMA, retenes",
+  "explicacion": "17:40 es el fin de la UFM.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F044",
+  "enunciado": "El convoy de maquinaria pesada lo forman:",
+  "opciones": {
+   "a": "Buldócer, camión-góndola y capataz con BFL.",
+   "b": "Buldócer, BNP y F2.",
+   "c": "Retroexcavadora, grúa y agente forestal.",
+   "d": "Buldócer, BRP y jefe de dotación."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, maquinaria",
+  "explicacion": "Con maquinista y conductor.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F045",
+  "enunciado": "Las rutas de reconocimiento de la maquinaria exigen un índice de dificultad de extinción de:",
+  "opciones": {
+   "a": "3 o inferior.",
+   "b": "3 o superior.",
+   "c": "4 o inferior.",
+   "d": "5 o inferior."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, maquinaria",
+  "explicacion": "El 4 fue la trampa de 2025.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F046",
+  "enunciado": "Las rutas de reconocimiento de la maquinaria pesada se realizan:",
+  "opciones": {
+   "a": "Solo en fin de semana.",
+   "b": "En la última hora de la jornada.",
+   "c": "Durante los trabajos preventivos.",
+   "d": "En la primera hora de la jornada."
+  },
+  "correcta": "d",
+  "cita": "Gestión de la guardia INFOMA, maquinaria",
+  "explicacion": "Y a no más de 60 minutos de la base.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F047",
+  "enunciado": "Para pernoctar, la tripulación de los medios aéreos necesita autorización expresa de:",
+  "opciones": {
+   "a": "F1.",
+   "b": "J2.",
+   "c": "CECOP.",
+   "d": "J1."
+  },
+  "correcta": "d",
+  "cita": "Gestión de la guardia INFOMA, medios aéreos",
+  "explicacion": "J1 es la Jefatura de guardia.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F048",
+  "enunciado": "Los medios aéreos sin base propia confirman su C1 a CECOP y después:",
+  "opciones": {
+   "a": "Llaman al parque base que alberga la aeronave.",
+   "b": "Avisan a la ECAF.",
+   "c": "Informan a AENA.",
+   "d": "Esperan la orden de despegue."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, medios aéreos",
+  "explicacion": "Indican también si cambian el teléfono o el ISSI.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ },
+ {
+  "id": "GINFO-F049",
+  "enunciado": "Cada brigada helitransportada cuenta en tierra con:",
+  "opciones": {
+   "a": "Una BFL y un BUS.",
+   "b": "Una BNP y una BFL.",
+   "c": "Un PCL y un BUS.",
+   "d": "Dos BRP."
+  },
+  "correcta": "a",
+  "cita": "Gestión de la guardia INFOMA, brigadas",
+  "explicacion": "Dos vehículos terrestres.",
+  "temas": {
+   "cam-operador": 15
+  },
+  "probable": false
+ }
+]

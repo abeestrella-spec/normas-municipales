@@ -1,0 +1,75 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "La cisterna de propano",
+   "temas": {
+    "ayto-salamanca-bombero": [
+     30
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, una cisterna ha volcado. ¿Por dónde vas?"
+    },
+    {
+     "p": "B",
+     "t": "Con el viento a la espalda y desde lo alto."
+    },
+    {
+     "p": "A",
+     "t": "¿Te acercas a leer el panel?"
+    },
+    {
+     "p": "B",
+     "t": "Con prismáticos, desde lejos."
+    },
+    {
+     "p": "A",
+     "t": "Es propano y hay fuego debajo."
+    },
+    {
+     "p": "B",
+     "t": "Hay riesgo de BLEVE. Mucha agua en la parte de arriba."
+    },
+    {
+     "p": "A",
+     "t": "Casi no tienes agua."
+    },
+    {
+     "p": "B",
+     "t": "Entonces evacúo. Los trozos pueden llegar a mil metros."
+    },
+    {
+     "p": "A",
+     "t": "La válvula suena cada vez más."
+    },
+    {
+     "p": "B",
+     "t": "Mala señal. Sube la presión."
+    },
+    {
+     "p": "A",
+     "t": "Otro caso. Un tanque de crudo lleva horas ardiendo."
+    },
+    {
+     "p": "B",
+     "t": "Cuidado con el boil-over, por el agua del fondo."
+    },
+    {
+     "p": "A",
+     "t": "Terminas y te descontaminas. ¿Qué te quitas al final?"
+    },
+    {
+     "p": "B",
+     "t": "La máscara."
+    }
+   ]
+  }
+ ]
+}

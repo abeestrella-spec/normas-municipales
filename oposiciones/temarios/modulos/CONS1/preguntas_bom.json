@@ -1,0 +1,888 @@
+[
+ {
+  "id": "CONS1-F001",
+  "enunciado": "El peso propio de un edificio es una acción:",
+  "opciones": {
+   "a": "Dinámica.",
+   "b": "Variable.",
+   "c": "Permanente.",
+   "d": "Accidental."
+  },
+  "correcta": "c",
+  "cita": "Construcción, ap. 1",
+  "explicacion": "La nieve es variable y el terremoto, accidental.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F002",
+  "enunciado": "El incendio se considera, a efectos estructurales, una acción:",
+  "opciones": {
+   "a": "Accidental.",
+   "b": "Permanente.",
+   "c": "Variable.",
+   "d": "De uso."
+  },
+  "correcta": "a",
+  "cita": "Construcción, ap. 1",
+  "explicacion": "Igual que el terremoto.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F003",
+  "enunciado": "El esfuerzo que tiende a estirar una pieza es la:",
+  "opciones": {
+   "a": "Torsión.",
+   "b": "Tracción.",
+   "c": "Compresión.",
+   "d": "Flexión."
+  },
+  "correcta": "b",
+  "cita": "Construcción, ap. 1",
+  "explicacion": "La compresión la aplasta.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F004",
+  "enunciado": "La curvatura de una pieza larga y delgada al comprimirla se llama:",
+  "opciones": {
+   "a": "Pandeo.",
+   "b": "Cortante.",
+   "c": "Torsión.",
+   "d": "Fluencia."
+  },
+  "correcta": "a",
+  "cita": "Construcción, ap. 1",
+  "explicacion": "Es un esfuerzo compuesto.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F005",
+  "enunciado": "Un forjado trabaja principalmente a:",
+  "opciones": {
+   "a": "Flexión.",
+   "b": "Torsión.",
+   "c": "Pandeo.",
+   "d": "Tracción pura."
+  },
+  "correcta": "a",
+  "cita": "Construcción, ap. 1",
+  "explicacion": "Combina compresión y tracción.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F006",
+  "enunciado": "Un material que se rompe de un golpe sin deformarse es:",
+  "opciones": {
+   "a": "Maleable.",
+   "b": "Dúctil.",
+   "c": "Frágil.",
+   "d": "Tenaz."
+  },
+  "correcta": "c",
+  "cita": "Construcción, ap. 1",
+  "explicacion": "Como el vidrio.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F007",
+  "enunciado": "La propiedad de un material que permite estirarlo en hilos es la:",
+  "opciones": {
+   "a": "Ductilidad.",
+   "b": "Tenacidad.",
+   "c": "Elasticidad.",
+   "d": "Fragilidad."
+  },
+  "correcta": "a",
+  "cita": "Construcción, ap. 1",
+  "explicacion": "La maleabilidad permite laminarlo.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F008",
+  "enunciado": "Un material de clase A1 de reacción al fuego es:",
+  "opciones": {
+   "a": "Muy combustible.",
+   "b": "Combustible, con contribución limitada.",
+   "c": "Sin clasificar.",
+   "d": "No combustible, en grado máximo."
+  },
+  "correcta": "d",
+  "cita": "RD 842/2013",
+  "explicacion": "Hormigón, vidrio, acero o piedra.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F009",
+  "enunciado": "En la clasificación de reacción al fuego, s3 indica:",
+  "opciones": {
+   "a": "Gotas inflamadas.",
+   "b": "Ninguna gota.",
+   "c": "Poca producción de humo.",
+   "d": "Mucha producción de humo."
+  },
+  "correcta": "d",
+  "cita": "RD 842/2013",
+  "explicacion": "s1 es poca.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F010",
+  "enunciado": "La clasificación d2 de un material significa que:",
+  "opciones": {
+   "a": "No es combustible.",
+   "b": "Produce gotas inflamadas.",
+   "c": "Produce poco humo.",
+   "d": "No produce gotas."
+  },
+  "correcta": "b",
+  "cita": "RD 842/2013",
+  "explicacion": "d0 es sin gotas.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F011",
+  "enunciado": "La clase F de reacción al fuego corresponde a materiales:",
+  "opciones": {
+   "a": "No combustibles.",
+   "b": "De contribución muy limitada.",
+   "c": "De contribución media.",
+   "d": "Sin clasificar."
+  },
+  "correcta": "d",
+  "cita": "RD 842/2013",
+  "explicacion": "La media es la D.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F012",
+  "enunciado": "En la clasificación REI, la letra E significa:",
+  "opciones": {
+   "a": "Elasticidad.",
+   "b": "Aislamiento.",
+   "c": "Capacidad portante.",
+   "d": "Integridad."
+  },
+  "correcta": "d",
+  "cita": "Construcción, resistencia al fuego",
+  "explicacion": "Impide el paso de llamas y gases.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F013",
+  "enunciado": "En la clasificación REI, la letra R significa:",
+  "opciones": {
+   "a": "Radiación.",
+   "b": "Capacidad portante.",
+   "c": "Integridad.",
+   "d": "Reacción."
+  },
+  "correcta": "b",
+  "cita": "Construcción, resistencia al fuego",
+  "explicacion": "El elemento sigue sujetando.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F014",
+  "enunciado": "Un elemento EI 60 garantiza durante 60 minutos:",
+  "opciones": {
+   "a": "Capacidad portante y aislamiento.",
+   "b": "Integridad y aislamiento.",
+   "c": "Capacidad portante e integridad.",
+   "d": "Solo aislamiento."
+  },
+  "correcta": "b",
+  "cita": "Construcción, resistencia al fuego",
+  "explicacion": "Le falta la R.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F015",
+  "enunciado": "La piedra trabaja bien a:",
+  "opciones": {
+   "a": "Compresión.",
+   "b": "Torsión.",
+   "c": "Tracción.",
+   "d": "Flexión."
+  },
+  "correcta": "a",
+  "cita": "Construcción, materiales",
+  "explicacion": "En un incendio puede desplomarse hacia el lado frío.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F016",
+  "enunciado": "En el hormigón armado, la tracción la resiste:",
+  "opciones": {
+   "a": "El acero.",
+   "b": "El cemento.",
+   "c": "La grava.",
+   "d": "El agua."
+  },
+  "correcta": "a",
+  "cita": "Construcción, materiales",
+  "explicacion": "El hormigón resiste la compresión.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F017",
+  "enunciado": "El acero estructural pierde la mitad de su resistencia hacia los:",
+  "opciones": {
+   "a": "120 °C.",
+   "b": "300 °C.",
+   "c": "500 °C.",
+   "d": "1.000 °C."
+  },
+  "correcta": "c",
+  "cita": "Construcción, materiales",
+  "explicacion": "Es incombustible, pero conduce mucho el calor.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F018",
+  "enunciado": "En una pieza de madera gruesa, la capa carbonizada:",
+  "opciones": {
+   "a": "Aumenta la tracción.",
+   "b": "Protege el interior.",
+   "c": "Acelera el colapso.",
+   "d": "Conduce el calor."
+  },
+  "correcta": "b",
+  "cita": "Construcción, materiales",
+  "explicacion": "Actúa como aislante.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F019",
+  "enunciado": "La madera empieza a deteriorarse por el calor a partir de:",
+  "opciones": {
+   "a": "50 °C.",
+   "b": "120 °C.",
+   "c": "300 °C.",
+   "d": "500 °C."
+  },
+  "correcta": "b",
+  "cita": "Construcción, materiales",
+  "explicacion": "Después arde con formación de carbón.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F020",
+  "enunciado": "La diferencia entre mortero y hormigón es que el hormigón lleva además:",
+  "opciones": {
+   "a": "Agua.",
+   "b": "Arena.",
+   "c": "Grava.",
+   "d": "Conglomerante."
+  },
+  "correcta": "c",
+  "cita": "Construcción, materiales",
+  "explicacion": "Y aditivos.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F021",
+  "enunciado": "¿Cuál de estas es una cimentación directa?",
+  "opciones": {
+   "a": "La pantalla.",
+   "b": "La zapata.",
+   "c": "El micropilote.",
+   "d": "El pilote."
+  },
+  "correcta": "b",
+  "cita": "Construcción, cimentación",
+  "explicacion": "También losas, pozos y emparrillados.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F022",
+  "enunciado": "Una cimentación es profunda si su profundidad supera, respecto a su diámetro o ancho:",
+  "opciones": {
+   "a": "2 veces.",
+   "b": "4 veces.",
+   "c": "8 veces.",
+   "d": "15 veces."
+  },
+  "correcta": "c",
+  "cita": "Construcción, cimentación",
+  "explicacion": "Es el caso de los pilotes.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F023",
+  "enunciado": "Los muros y pantallas son cimentaciones de:",
+  "opciones": {
+   "a": "Profundidad.",
+   "b": "Reparto directo.",
+   "c": "Contención.",
+   "d": "Compensación."
+  },
+  "correcta": "c",
+  "cita": "Construcción, cimentación",
+  "explicacion": "Sujetan tierras.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F024",
+  "enunciado": "En una estructura entramada, el elemento de primer orden es:",
+  "opciones": {
+   "a": "El pilar.",
+   "b": "El forjado.",
+   "c": "La correa.",
+   "d": "La viga."
+  },
+  "correcta": "a",
+  "cita": "Construcción, estructura",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F025",
+  "enunciado": "Los edificios antiguos suelen tener una estructura:",
+  "opciones": {
+   "a": "Tensada.",
+   "b": "Entramada.",
+   "c": "Muraria.",
+   "d": "Suspendida."
+  },
+  "correcta": "c",
+  "cita": "Construcción, estructura",
+  "explicacion": "De muros de carga y forjados.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F026",
+  "enunciado": "El elemento vertical de una estructura de madera se llama:",
+  "opciones": {
+   "a": "Pie derecho.",
+   "b": "Zuncho.",
+   "c": "Soporte.",
+   "d": "Pilar."
+  },
+  "correcta": "a",
+  "cita": "Construcción, estructura",
+  "explicacion": "Pilar es de hormigón y soporte, de acero.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F027",
+  "enunciado": "Los arcos y bóvedas trabajan principalmente a:",
+  "opciones": {
+   "a": "Tracción.",
+   "b": "Torsión.",
+   "c": "Compresión.",
+   "d": "Cortante."
+  },
+  "correcta": "c",
+  "cita": "Construcción, estructura",
+  "explicacion": "Los contrafuertes absorben el empuje.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F028",
+  "enunciado": "La arista de una cubierta que recoge las aguas es la:",
+  "opciones": {
+   "a": "Limatesa.",
+   "b": "Cumbrera.",
+   "c": "Alero.",
+   "d": "Limahoya."
+  },
+  "correcta": "d",
+  "cita": "Construcción, cubiertas",
+  "explicacion": "La limatesa las separa.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F029",
+  "enunciado": "La arista horizontal más alta de una cubierta inclinada es:",
+  "opciones": {
+   "a": "La limahoya.",
+   "b": "El alero.",
+   "c": "El faldón.",
+   "d": "La cumbrera."
+  },
+  "correcta": "d",
+  "cita": "Construcción, cubiertas",
+  "explicacion": "El faldón es cada plano.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F030",
+  "enunciado": "En una cubierta invertida, el aislante se coloca:",
+  "opciones": {
+   "a": "Encima de la impermeabilización.",
+   "b": "Debajo de la impermeabilización.",
+   "c": "No lleva aislante.",
+   "d": "Bajo el forjado."
+  },
+  "correcta": "a",
+  "cita": "Construcción, cubiertas",
+  "explicacion": "En la tradicional va debajo.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F031",
+  "enunciado": "Una cubierta se considera inclinada con una pendiente superior al:",
+  "opciones": {
+   "a": "1 %.",
+   "b": "5 %.",
+   "c": "15 %.",
+   "d": "32 %."
+  },
+  "correcta": "b",
+  "cita": "Construcción, cubiertas",
+  "explicacion": "32 % es la de teja.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F032",
+  "enunciado": "Al caminar sobre una cubierta de fibrocemento, el riesgo principal es:",
+  "opciones": {
+   "a": "Que conduzca la electricidad.",
+   "b": "Que se deforme sin romperse.",
+   "c": "Que se rompa bajo el peso.",
+   "d": "Que arda."
+  },
+  "correcta": "c",
+  "cita": "Construcción, cubiertas",
+  "explicacion": "Es un material frágil.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F033",
+  "enunciado": "Un cerramiento se considera pesado a partir de:",
+  "opciones": {
+   "a": "10 kg/m².",
+   "b": "50 kg/m².",
+   "c": "100 kg/m².",
+   "d": "500 kg/m²."
+  },
+  "correcta": "c",
+  "cita": "Construcción, cerramientos",
+  "explicacion": "Se comporta mejor ante el fuego.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F034",
+  "enunciado": "El muro cortina es un cerramiento:",
+  "opciones": {
+   "a": "De hormigón armado.",
+   "b": "Pesado, de fábrica.",
+   "c": "Ligero, montado en seco.",
+   "d": "Portante."
+  },
+  "correcta": "c",
+  "cita": "Construcción, cerramientos",
+  "explicacion": "De vidrio y aluminio.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F035",
+  "enunciado": "El riesgo de los paneles prefabricados de hormigón de una nave en un incendio es:",
+  "opciones": {
+   "a": "Que caiga el panel entero al fallar los anclajes.",
+   "b": "Que emitan gases tóxicos.",
+   "c": "Que ardan con llama.",
+   "d": "Que se fundan."
+  },
+  "correcta": "a",
+  "cita": "Construcción, cerramientos",
+  "explicacion": "Los anclajes son metálicos.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 33
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F036",
+  "enunciado": "La red de agua en forma de espina de pez se llama:",
+  "opciones": {
+   "a": "Ramificada.",
+   "b": "Mixta en anillo.",
+   "c": "Separativa.",
+   "d": "Mallada."
+  },
+  "correcta": "a",
+  "cita": "Construcción, agua",
+  "explicacion": "La mallada forma anillos.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F037",
+  "enunciado": "La profundidad habitual de una tubería de agua potable es de:",
+  "opciones": {
+   "a": "1,5 a 2 m.",
+   "b": "2 a 3 m.",
+   "c": "0,8 a 1 m.",
+   "d": "0,2 a 0,3 m."
+  },
+  "correcta": "c",
+  "cita": "Construcción, agua",
+  "explicacion": "La electricidad va por encima y el alcantarillado, por debajo.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F038",
+  "enunciado": "Las tuberías verticales que evacúan las aguas de un edificio son:",
+  "opciones": {
+   "a": "Los montantes.",
+   "b": "Los canalones.",
+   "c": "Los colectores.",
+   "d": "Las bajantes."
+  },
+  "correcta": "d",
+  "cita": "Construcción, saneamiento",
+  "explicacion": "Los montantes suben el agua potable.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F039",
+  "enunciado": "El conducto que lleva las aguas desde el alcantarillado hasta la depuradora es:",
+  "opciones": {
+   "a": "El sifón.",
+   "b": "La acometida.",
+   "c": "El emisario.",
+   "d": "El distribuidor."
+  },
+  "correcta": "c",
+  "cita": "Construcción, saneamiento",
+  "explicacion": "EDAR es la depuradora.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F040",
+  "enunciado": "El orden de las conducciones enterradas, de arriba abajo, es:",
+  "opciones": {
+   "a": "Alcantarillado, agua y electricidad.",
+   "b": "Electricidad, agua y alcantarillado.",
+   "c": "Electricidad, alcantarillado y agua.",
+   "d": "Agua, electricidad y alcantarillado."
+  },
+  "correcta": "b",
+  "cita": "Construcción, agua",
+  "explicacion": "Separadas de 50 a 60 centímetros.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34,
+   "asturias-bombero": 28
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F041",
+  "enunciado": "El caudal mínimo por boca de un hidrante es de:",
+  "opciones": {
+   "a": "100 l/min.",
+   "b": "500 l/min.",
+   "c": "1.000 l/min.",
+   "d": "2.000 l/min."
+  },
+  "correcta": "b",
+  "cita": "RD 513/2017",
+  "explicacion": "Con al menos una salida de 100 mm.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F042",
+  "enunciado": "En zona urbana, la distancia a un hidrante debe ser inferior a:",
+  "opciones": {
+   "a": "40 m.",
+   "b": "100 m.",
+   "c": "200 m.",
+   "d": "500 m."
+  },
+  "correcta": "b",
+  "cita": "RD 513/2017",
+  "explicacion": "40 metros en el resto.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F043",
+  "enunciado": "Un extintor es portátil si su masa no supera los:",
+  "opciones": {
+   "a": "9 kg.",
+   "b": "12 kg.",
+   "c": "20 kg.",
+   "d": "50 kg."
+  },
+  "correcta": "c",
+  "cita": "RD 513/2017",
+  "explicacion": "Por encima es móvil, con ruedas.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F044",
+  "enunciado": "La toma de fachada de la columna seca tiene racores de:",
+  "opciones": {
+   "a": "25 mm.",
+   "b": "45 mm.",
+   "c": "70 mm.",
+   "d": "100 mm."
+  },
+  "correcta": "c",
+  "cita": "RD 513/2017",
+  "explicacion": "Las salidas en planta son de 45.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F045",
+  "enunciado": "La válvula de seccionamiento de una columna seca ascendente se coloca cada:",
+  "opciones": {
+   "a": "2 plantas.",
+   "b": "4 plantas.",
+   "c": "6 plantas.",
+   "d": "8 plantas."
+  },
+  "correcta": "b",
+  "cita": "RD 513/2017",
+  "explicacion": "Por encima de la salida.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F046",
+  "enunciado": "La columna seca ascendente tiene salidas en:",
+  "opciones": {
+   "a": "Solo la última planta.",
+   "b": "Todas las plantas.",
+   "c": "Plantas pares hasta la 8.ª y todas a partir de ella.",
+   "d": "Plantas impares."
+  },
+  "correcta": "c",
+  "cita": "RD 513/2017",
+  "explicacion": "En la descendente, en todas.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": false
+ },
+ {
+  "id": "CONS1-F047",
+  "enunciado": "La distancia máxima entre dos BIE es de:",
+  "opciones": {
+   "a": "5 m.",
+   "b": "25 m.",
+   "c": "50 m.",
+   "d": "100 m."
+  },
+  "correcta": "c",
+  "cita": "RD 513/2017",
+  "explicacion": "5 metros es a la salida del sector.",
+  "temas": {
+   "cam-bombero": 23,
+   "ayto-salamanca-bombero": 34
+  },
+  "probable": false
+ }
+]

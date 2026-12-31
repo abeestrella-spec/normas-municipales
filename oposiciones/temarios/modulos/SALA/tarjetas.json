@@ -1,0 +1,202 @@
+[
+ {
+  "id": "SALA-001",
+  "pregunta": "¿Qué tres principios rigen la sala?",
+  "respuesta": "Flexibilidad, complementariedad y asistencia activas.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 1",
+  "seccion": "1. Principios generales",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-002",
+  "pregunta": "¿Son exclusivas las tareas de cada puesto?",
+  "respuesta": "En general no. Se apoyan y complementan desde otros puestos.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 1",
+  "seccion": "1. Principios generales",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALA-003",
+  "pregunta": "¿Qué puesto atiende la radio de la zona 3?",
+  "respuesta": "R3, por el canal Operativo 3 o el que se establezca.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.4",
+  "seccion": "4. Radio, despacho y coordinación",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALA-004",
+  "pregunta": "¿Cuántas posiciones de J2 puede haber?",
+  "respuesta": "Una. Es única, aunque en casos excepcionales tenga apoyo.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.1",
+  "seccion": "3. J2, Jefatura de Sala y apoyo",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALA-005",
+  "pregunta": "¿La presencia de J1 en sala descarga a J2?",
+  "respuesta": "No, salvo relevo o cumplimiento de órdenes expresas.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.1",
+  "seccion": "3. J2, Jefatura de Sala y apoyo",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALA-006",
+  "pregunta": "Si falta la Jefatura de Sala, ¿cómo se reparten sus tareas?",
+  "respuesta": "AP: administrativas y dirección del relevo. J2: coordinación de la sala.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.2",
+  "seccion": "3. J2, Jefatura de Sala y apoyo",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-007",
+  "pregunta": "¿Quién elabora el borrador de Parte Resumen de Medios?",
+  "respuesta": "El puesto de apoyo, AP.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.3",
+  "seccion": "3. J2, Jefatura de Sala y apoyo",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-008",
+  "pregunta": "¿Quién archiva el correo y los faxes?",
+  "respuesta": "El puesto de apoyo, AP.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.3",
+  "seccion": "3. J2, Jefatura de Sala y apoyo",
+  "nivel": "basico"
+ },
+ {
+  "id": "SALA-009",
+  "pregunta": "¿Quién emite los comunicados de difusión a todos los parques?",
+  "respuesta": "R4.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.4",
+  "seccion": "4. Radio, despacho y coordinación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-010",
+  "pregunta": "¿Qué hace un puesto C antes y después de abrir su canal?",
+  "respuesta": "Antes, tareas de despacho. Después, de radio.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.6",
+  "seccion": "4. Radio, despacho y coordinación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-011",
+  "pregunta": "¿Cuándo se activa de ordinario el canal de coordinación?",
+  "respuesta": "Cuando se ha activado un J.X a la intervención.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.6",
+  "seccion": "4. Radio, despacho y coordinación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-012",
+  "pregunta": "¿Despacha llamadas un TEII en el puesto PF?",
+  "respuesta": "No.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.5 y 2.7, notas",
+  "seccion": "5. Vigilancia, prevención forestal y atención a parques",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALA-013",
+  "pregunta": "¿En qué horario atiende la vigilancia el TEII que ocupa PF?",
+  "respuesta": "De 21:00 a 9:00, con V1 y V2 activos.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.7, nota 2",
+  "seccion": "5. Vigilancia, prevención forestal y atención a parques",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-014",
+  "pregunta": "¿Quién avisa a la ECAF de los incendios de vegetación detectados por la red en zona forestal?",
+  "respuesta": "Los puestos de vigilancia, por teléfono.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.8",
+  "seccion": "5. Vigilancia, prevención forestal y atención a parques",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-015",
+  "pregunta": "¿Atienden los ATP llamadas del 112?",
+  "respuesta": "En ningún caso. Solo las de los parques.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.9",
+  "seccion": "5. Vigilancia, prevención forestal y atención a parques",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALA-016",
+  "pregunta": "¿Cuándo se cubren los ATP?",
+  "respuesta": "Con más de tres TEII, o con operadores con limitación de funciones.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.9 y 3",
+  "seccion": "5. Vigilancia, prevención forestal y atención a parques",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-017",
+  "pregunta": "Orden de cobertura de puestos",
+  "respuesta": "R2-R3-R4-C2-C3-C4-PF-V1-AP-D2-V2-D3-D4-D5-D6.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 3",
+  "seccion": "6. Orden de cobertura y orden de movilización",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-018",
+  "pregunta": "¿En qué orden cubren puestos los TEII?",
+  "respuesta": "V2, V1 y PF.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 3",
+  "seccion": "6. Orden de cobertura y orden de movilización",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SALA-019",
+  "pregunta": "Orden de movilización fuera de la sala",
+  "respuesta": "Segundo Jefe de Sala; si no hay, D5, D6, D2, D3, D4, PF, C2, C3, C4.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 2.10",
+  "seccion": "6. Orden de cobertura y orden de movilización",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-020",
+  "pregunta": "Situación de calma",
+  "respuesta": "Menos de 10 recursos O menos de 3 servicios. Presencia mínima: 3.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 4",
+  "seccion": "7. Presencia mínima en sala",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-021",
+  "pregunta": "Situación moderada",
+  "respuesta": "10 o más recursos Y 3 o más servicios. Presencia mínima: 6.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 4",
+  "seccion": "7. Presencia mínima en sala",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-022",
+  "pregunta": "Situación intensa",
+  "respuesta": "Más de 20 recursos Y más de 10 servicios. Todo el personal de guardia.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 4",
+  "seccion": "7. Presencia mínima en sala",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-023",
+  "pregunta": "¿Qué pasa con PF en situación intensa?",
+  "respuesta": "Se suspenden sus funciones y pasa a despacho.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 4",
+  "seccion": "7. Presencia mínima en sala",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-024",
+  "pregunta": "¿Quién puede cambiar la ubicación de los puestos?",
+  "respuesta": "El Jefe de Sala. Los que no son D ni ATP, por motivos justificados.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 5",
+  "seccion": "8. Ubicación, convivencia y buenas prácticas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SALA-025",
+  "pregunta": "¿A quién se comunica un posible conflicto laboral?",
+  "respuesta": "A los superiores (Jefes de Sala o Jefe CECOP) y a los Delegados de Prevención.",
+  "cita": "Tema 9, Anexo 1 Funcionamiento de la Sala CECOP V3.0, ap. 7.4",
+  "seccion": "8. Ubicación, convivencia y buenas prácticas",
+  "nivel": "clave"
+ }
+]

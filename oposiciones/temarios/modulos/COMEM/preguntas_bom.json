@@ -1,0 +1,767 @@
+[
+ {
+  "id": "COMEM-F001",
+  "enunciado": "El PT.0151, Comunicaciones en emergencias, se aplica:",
+  "opciones": {
+   "a": "Solo cuando hay varios sectores.",
+   "b": "Solo en incendios forestales.",
+   "c": "En las intervenciones de 2.ª alarma o superior.",
+   "d": "En todas las intervenciones del CBCM."
+  },
+  "correcta": "d",
+  "cita": "PT.0151, alcance",
+  "explicacion": "Obliga también a medios aéreos, retenes y maquinaria.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F002",
+  "enunciado": "Además de la jefatura del CBCM, ¿quién puede decidir de forma justificada que se usen otros canales?",
+  "opciones": {
+   "a": "La Jefatura de Sala de CECOP.",
+   "b": "Cualquier jefe de dotación.",
+   "c": "El JOA.",
+   "d": "El operador de radio."
+  },
+  "correcta": "a",
+  "cita": "PT.0151, objeto",
+  "explicacion": "Ha de estar justificado.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F003",
+  "enunciado": "¿Qué persigue el PT.0151 con la limpieza, el orden y el control de las comunicaciones?",
+  "opciones": {
+   "a": "Facilitar la grabación de las llamadas.",
+   "b": "Reducir el número de emisoras.",
+   "c": "Menor gasto en equipos.",
+   "d": "Más seguridad en la intervención."
+  },
+  "correcta": "d",
+  "cita": "PT.0151, objeto",
+  "explicacion": "La seguridad es el fin último de la norma.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F004",
+  "enunciado": "Las comunicaciones ordinarias durante una intervención se hacen por:",
+  "opciones": {
+   "a": "Radio.",
+   "b": "Mensajería instantánea.",
+   "c": "Teléfono fijo del parque.",
+   "d": "Teléfono móvil."
+  },
+  "correcta": "a",
+  "cita": "PT.0151, medios",
+  "explicacion": "El teléfono es la excepción.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F005",
+  "enunciado": "¿En qué caso puede usarse el teléfono con CECOP?",
+  "opciones": {
+   "a": "Para comunicar las claves de estado.",
+   "b": "Para dar instrucciones a los Alfa.",
+   "c": "Para comunicaciones «sensibles».",
+   "d": "Cuando resulte más cómodo."
+  },
+  "correcta": "c",
+  "cita": "PT.0151, medios",
+  "explicacion": "También si la radio es imposible o el mensaje no es de interés general y es largo.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F006",
+  "enunciado": "Una información larga que no interesa al resto de recursos:",
+  "opciones": {
+   "a": "Debe repetirse por todos los canales.",
+   "b": "No debe transmitirse.",
+   "c": "Debe darse por el canal operativo.",
+   "d": "Puede darse por teléfono."
+  },
+  "correcta": "d",
+  "cita": "PT.0151, medios",
+  "explicacion": "Así no se ocupa la red.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F007",
+  "enunciado": "La activación de los recursos se hace por el canal:",
+  "opciones": {
+   "a": "Directo.",
+   "b": "Sector X.1.",
+   "c": "Coordinación de la zona.",
+   "d": "Operativo de la zona."
+  },
+  "correcta": "d",
+  "cita": "PT.0151, canales",
+  "explicacion": "Aunque luego la gestión pase a Coordinación.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F008",
+  "enunciado": "El canal DIRECTO se usa para la comunicación:",
+  "opciones": {
+   "a": "Del Alfa con su dotación.",
+   "b": "Del Jefe de intervención con CECOP.",
+   "c": "Del JOA con el CMA.",
+   "d": "Entre jefes de sector."
+  },
+  "correcta": "a",
+  "cita": "PT.0151, canales",
+  "explicacion": "JOA y CMA hablan por AÉREO 1.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F009",
+  "enunciado": "¿Cuántos canales de sector tiene cada zona?",
+  "opciones": {
+   "a": "1.",
+   "b": "2.",
+   "c": "3.",
+   "d": "4."
+  },
+  "correcta": "c",
+  "cita": "PT.0151, canales",
+  "explicacion": "X.1, X.2 y X.3.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F010",
+  "enunciado": "Si faltan canales de sector en la zona, se usan:",
+  "opciones": {
+   "a": "Los de la zona 1 (Sector 1.X).",
+   "b": "Los de Banda Aérea.",
+   "c": "Los de Coordinación.",
+   "d": "Los de la zona contigua."
+  },
+  "correcta": "a",
+  "cita": "PT.0151, canales",
+  "explicacion": "La zona 1 actúa como reserva, igual que Coordinación 1.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F011",
+  "enunciado": "Desde la clave 2, la emisora del vehículo se deja en:",
+  "opciones": {
+   "a": "El canal directo.",
+   "b": "El canal de gestión.",
+   "c": "El canal de sector.",
+   "d": "La Banda Aérea."
+  },
+  "correcta": "b",
+  "cita": "PT.0151, canales",
+  "explicacion": "Por defecto es el Operativo de la zona.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F012",
+  "enunciado": "En una intervención con 5 recursos activados en la zona 3, la gestión se hace por:",
+  "opciones": {
+   "a": "Operativo 3.",
+   "b": "Coordinación 1.",
+   "c": "Coordinación 3.",
+   "d": "Sector 3.1."
+  },
+  "correcta": "a",
+  "cita": "PT.0151, canales",
+  "explicacion": "Para pasar a Coordinación hacen falta más de 6.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F013",
+  "enunciado": "¿Qué recursos se cuentan para pasar al canal de Coordinación?",
+  "opciones": {
+   "a": "G1, G2, G3 y UMJ.",
+   "b": "Solo los G1.",
+   "c": "Todos, incluidos los de otras administraciones.",
+   "d": "Solo los que están en C3."
+  },
+  "correcta": "a",
+  "cita": "PT.0151, canales",
+  "explicacion": "El umbral es más de 6 recursos activados.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F014",
+  "enunciado": "El único interlocutor con CECOP en una intervención es:",
+  "opciones": {
+   "a": "El Jefe de intervención o la persona en quien delegue.",
+   "b": "El conductor de cada vehículo.",
+   "c": "Cada jefe de sector.",
+   "d": "El primer Alfa que llega, durante todo el servicio."
+  },
+  "correcta": "a",
+  "cita": "PT.0151, interlocución",
+  "explicacion": "En ambas direcciones.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F015",
+  "enunciado": "Si está presente el PC/PCL, la interlocución con CECOP:",
+  "opciones": {
+   "a": "Se reparte entre los sectores.",
+   "b": "Pasa por él.",
+   "c": "La asume el JOA.",
+   "d": "Sigue siendo del primer Alfa."
+  },
+  "correcta": "b",
+  "cita": "PT.0151, interlocución",
+  "explicacion": "Es propio de la intervención avanzada.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F016",
+  "enunciado": "¿Cuántas emisoras portátiles lleva cada Alfa?",
+  "opciones": {
+   "a": "1.",
+   "b": "2.",
+   "c": "3.",
+   "d": "4."
+  },
+  "correcta": "b",
+  "cita": "PT.0151, interlocución",
+  "explicacion": "Un canal hacia arriba y otro hacia abajo.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F017",
+  "enunciado": "Además de dos portátiles, el JX lleva:",
+  "opciones": {
+   "a": "Un teléfono satélite.",
+   "b": "Una tercera emisora TETRA.",
+   "c": "Un equipo de Banda Aérea.",
+   "d": "Una estación base móvil."
+  },
+  "correcta": "c",
+  "cita": "PT.0151, interlocución",
+  "explicacion": "Le permite hablar con medios aéreos.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F018",
+  "enunciado": "El personal de un recurso puede llegar a manejar hasta:",
+  "opciones": {
+   "a": "2 canales.",
+   "b": "3 canales.",
+   "c": "4 canales.",
+   "d": "5 canales."
+  },
+  "correcta": "b",
+  "cita": "PT.0151, interlocución",
+  "explicacion": "Gestión, sector y directo.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F019",
+  "enunciado": "Cada eslabón intermedio de la cadena de mando usa:",
+  "opciones": {
+   "a": "El canal que le asigne CECOP cada vez.",
+   "b": "1 canal común a todos.",
+   "c": "3 canales, uno por sector.",
+   "d": "2 canales, uno hacia arriba y otro hacia abajo."
+  },
+  "correcta": "d",
+  "cita": "PT.0151, interlocución",
+  "explicacion": "Es el principio de la estructura jerárquica.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F020",
+  "enunciado": "En una intervención elemental, el Jefe de intervención es:",
+  "opciones": {
+   "a": "J2.",
+   "b": "El Alfa.",
+   "c": "El JX.",
+   "d": "El jefe de sector."
+  },
+  "correcta": "b",
+  "cita": "PT.0151, estructuras",
+  "explicacion": "Habla con CECOP por OPERATIVO-X.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F021",
+  "enunciado": "En una intervención básica, el Jefe de intervención habla con los Alfa por:",
+  "opciones": {
+   "a": "El mismo DIRECTO que usa el Alfa con su dotación.",
+   "b": "AÉREO 1.",
+   "c": "Un canal de sector.",
+   "d": "COORDINACIÓN-X siempre."
+  },
+  "correcta": "a",
+  "cita": "PT.0151, estructuras",
+  "explicacion": "Si hay mucho tráfico, por un canal de red.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F022",
+  "enunciado": "¿Qué estructura de intervención introduce los sectores?",
+  "opciones": {
+   "a": "La básica.",
+   "b": "La intermedia.",
+   "c": "La elemental.",
+   "d": "Solo la avanzada."
+  },
+  "correcta": "b",
+  "cita": "PT.0151, estructuras",
+  "explicacion": "La avanzada los mantiene y añade elementos de apoyo.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F023",
+  "enunciado": "En la intervención intermedia, el Jefe de intervención comunica con CECOP por:",
+  "opciones": {
+   "a": "DIRECTO.",
+   "b": "COORDINACIÓN-X.",
+   "c": "OPERATIVO-X.",
+   "d": "SECTOR X.1."
+  },
+  "correcta": "b",
+  "cita": "PT.0151, estructuras",
+  "explicacion": "Con PC/PCL, el enlace vuelve al Operativo.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F024",
+  "enunciado": "En la intervención avanzada, el enlace con CECOP se hace:",
+  "opciones": {
+   "a": "Por cada jefe de sector, en su canal.",
+   "b": "A través del PC/PCL, por el Operativo de zona.",
+   "c": "Por el Jefe de intervención, en Coordinación.",
+   "d": "Por teléfono, a través del JOA."
+  },
+  "correcta": "b",
+  "cita": "PT.0151, estructuras",
+  "explicacion": "Es la trampa clásica del tema.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F025",
+  "enunciado": "Cada sector usa un canal DIRECTO diferente para:",
+  "opciones": {
+   "a": "Que CECOP los oiga todos.",
+   "b": "Ahorrar batería.",
+   "c": "Evitar interferencias, por seguridad.",
+   "d": "Facilitar la grabación."
+  },
+  "correcta": "c",
+  "cita": "PT.0151, estructuras",
+  "explicacion": "El criterio propuesto es que coincidan los números.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F026",
+  "enunciado": "El punto de tránsito comunica por:",
+  "opciones": {
+   "a": "AÉREO 1.",
+   "b": "OPERATIVO X.",
+   "c": "DIRECTO 1.1.",
+   "d": "COORDINACIÓN X."
+  },
+  "correcta": "d",
+  "cita": "PT.0151, elementos de apoyo",
+  "explicacion": "Igual que el JOA hacia el Jefe de intervención.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F027",
+  "enunciado": "Un mando intermedio con dotación hace de jefe de sector. Con sus recursos y su dotación habla por:",
+  "opciones": {
+   "a": "DIRECTO.",
+   "b": "COORDINACIÓN X.",
+   "c": "OPERATIVO X.",
+   "d": "Banda Aérea."
+  },
+  "correcta": "a",
+  "cita": "PT.0151, estructuras",
+  "explicacion": "Hacia arriba usa COORDINACIÓN X.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F028",
+  "enunciado": "En la 1.ª alarma de un incendio forestal con dos helicópteros, desde tierra se habla con ellos por:",
+  "opciones": {
+   "a": "TETRA, OPERATIVO X.",
+   "b": "AÉREO 1.",
+   "c": "SECTOR X.1.",
+   "d": "Banda Aérea."
+  },
+  "correcta": "a",
+  "cita": "PT.0151, medios aéreos",
+  "explicacion": "La Banda Aérea es para más de dos.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F029",
+  "enunciado": "La frecuencia de RESERVA de Banda Aérea en la Comunidad de Madrid es:",
+  "opciones": {
+   "a": "122.475.",
+   "b": "123.450.",
+   "c": "129.825.",
+   "d": "130.500."
+  },
+  "correcta": "c",
+  "cita": "PT.0151, medios aéreos",
+  "explicacion": "122.475 es la de trabajo.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F030",
+  "enunciado": "Con un CMA embarcado, los medios aéreos forman:",
+  "opciones": {
+   "a": "Un sector funcional cuyo jefe es el CMA.",
+   "b": "Un grupo que depende de CECOP.",
+   "c": "Una dotación a las órdenes del JOA.",
+   "d": "Tantos sectores como aeronaves."
+  },
+  "correcta": "a",
+  "cita": "PT.0151, medios aéreos",
+  "explicacion": "El CMA es el único interlocutor con ellos.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F031",
+  "enunciado": "Sin JX embarcado, el Jefe de intervención habla con el CMA a través de:",
+  "opciones": {
+   "a": "El JOA, por AÉREO 1.",
+   "b": "CECOP, por teléfono.",
+   "c": "El técnico de brigada.",
+   "d": "El jefe del sector más próximo."
+  },
+  "correcta": "a",
+  "cita": "PT.0151, medios aéreos",
+  "explicacion": "Si hay JX en HD0/HD1, a través de él.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F032",
+  "enunciado": "Que un jefe de sector hable directamente con un medio aéreo dedicado a su sector lo autoriza:",
+  "opciones": {
+   "a": "El técnico de brigada.",
+   "b": "El piloto.",
+   "c": "El Jefe de intervención.",
+   "d": "CECOP."
+  },
+  "correcta": "c",
+  "cita": "PT.0151, medios aéreos",
+  "explicacion": "Con el visto bueno del CMA en su caso.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F033",
+  "enunciado": "¿Cuántos portátiles TETRA lleva el técnico de brigada?",
+  "opciones": {
+   "a": "Ninguno, solo Banda Aérea.",
+   "b": "2.",
+   "c": "3.",
+   "d": "1."
+  },
+  "correcta": "b",
+  "cita": "PT.0151, medios aéreos",
+  "explicacion": "Directo con su dotación y otro con su mando.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F034",
+  "enunciado": "Las claves C3 y C5 de un medio aéreo de otra administración las comunica:",
+  "opciones": {
+   "a": "El JOA o el CMA.",
+   "b": "El propio piloto a CECOP.",
+   "c": "El enlace de esa administración.",
+   "d": "M-112."
+  },
+  "correcta": "a",
+  "cita": "PT.0151, medios aéreos",
+  "explicacion": "Por el canal de gestión.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F035",
+  "enunciado": "¿Cómo se resuelve en el Puesto de Mando que no haya un sistema de radio común a todos los organismos?",
+  "opciones": {
+   "a": "Con un canal de Banda Aérea.",
+   "b": "Con llamadas a través de M-112.",
+   "c": "Con intérpretes de CECOP.",
+   "d": "Con un enlace de cada organismo."
+  },
+  "correcta": "d",
+  "cita": "PT.0151, otras administraciones",
+  "explicacion": "Identificado, presente y con capacidad de mando.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F036",
+  "enunciado": "En una provincia limítrofe, el mando del CBCM puede usar la emisora PMR que llevan:",
+  "opciones": {
+   "a": "Los VAT.",
+   "b": "Las BRP.",
+   "c": "Las AEA.",
+   "d": "Las UMJ."
+  },
+  "correcta": "d",
+  "cita": "PT.0151, otras administraciones",
+  "explicacion": "Sirve para hablar con los medios de la otra provincia.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F037",
+  "enunciado": "Existen canales específicos de comunicaciones en:",
+  "opciones": {
+   "a": "Los hospitales de más de 100 camas.",
+   "b": "Todos los embalses del Canal.",
+   "c": "Los parques de zona.",
+   "d": "Los túneles de Guadarrama (AP-6) y el aeropuerto de Barajas."
+  },
+  "correcta": "d",
+  "cita": "PT.0151, otras administraciones",
+  "explicacion": "Son los dos casos citados en el procedimiento.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F038",
+  "enunciado": "El mensaje de emergencia por un accidente de la propia dotación lo lanza:",
+  "opciones": {
+   "a": "Cualquier testigo por su canal directo.",
+   "b": "El Jefe de intervención.",
+   "c": "CECOP.",
+   "d": "El mando de la dotación afectada."
+  },
+  "correcta": "d",
+  "cita": "PT.0151, SOS",
+  "explicacion": "Empieza con la palabra EMERGENCIA tres veces.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F039",
+  "enunciado": "Tras oír un mensaje de EMERGENCIA, el resto de recursos:",
+  "opciones": {
+   "a": "Cambia al canal directo.",
+   "b": "Confirma uno a uno la recepción.",
+   "c": "Acude de inmediato al lugar.",
+   "d": "Guarda silencio en la red."
+  },
+  "correcta": "d",
+  "cita": "PT.0151, SOS",
+  "explicacion": "La red queda para la dotación afectada y su superior.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F040",
+  "enunciado": "Si en la emergencia de una dotación no responden ni su superior ni el Jefe de intervención, contesta:",
+  "opciones": {
+   "a": "El parque base.",
+   "b": "M-112.",
+   "c": "CECOP o PC-PCL.",
+   "d": "El SUMMA."
+  },
+  "correcta": "c",
+  "cita": "PT.0151, SOS",
+  "explicacion": "Es el último eslabón previsto.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F041",
+  "enunciado": "Con sectores abiertos, el Alfa comunica la emergencia de su dotación a:",
+  "opciones": {
+   "a": "El Alfa más próximo.",
+   "b": "CECOP.",
+   "c": "El jefe de sector.",
+   "d": "El JOA."
+  },
+  "correcta": "c",
+  "cita": "PT.0151, SOS",
+  "explicacion": "Y este al Jefe de intervención.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F042",
+  "enunciado": "En un garaje sin cobertura de radio, una solución prevista es:",
+  "opciones": {
+   "a": "Suspender la intervención.",
+   "b": "Enviar los mensajes por escrito.",
+   "c": "Usar solo señales acústicas.",
+   "d": "Designar a un miembro como puente de comunicaciones."
+  },
+  "correcta": "d",
+  "cita": "PT.0151, cobertura",
+  "explicacion": "Se coloca donde sí llega la señal.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F043",
+  "enunciado": "Si el problema de cobertura TETRA afecta a toda la zona, se valora enviar:",
+  "opciones": {
+   "a": "Un segundo PCL.",
+   "b": "La Estación Base Móvil TETRA.",
+   "c": "Un helicóptero HD.2.",
+   "d": "Una BNP."
+  },
+  "correcta": "b",
+  "cita": "PT.0151, cobertura",
+  "explicacion": "Es un vehículo específico.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F044",
+  "enunciado": "Antes de transmitir por radio, el PT.0151 pide:",
+  "opciones": {
+   "a": "Identificar a CECOP.",
+   "b": "Cambiar de canal.",
+   "c": "Escuchar siempre.",
+   "d": "Pedir permiso al Alfa."
+  },
+  "correcta": "c",
+  "cita": "PT.0151, disciplina de radio",
+  "explicacion": "Pensar, escuchar, pulsar, esperar dos segundos y hablar.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ },
+ {
+  "id": "COMEM-F045",
+  "enunciado": "Los mensajes de radio deben ser:",
+  "opciones": {
+   "a": "Completos, aunque sean largos.",
+   "b": "Repetidos tres veces.",
+   "c": "Siempre en clave.",
+   "d": "Claros, cortos y concisos."
+  },
+  "correcta": "d",
+  "cita": "PT.0151, disciplina de radio",
+  "explicacion": "Solo «EMERGENCIA» se repite tres veces.",
+  "temas": {
+   "cam-operador": 16
+  },
+  "probable": false
+ }
+]

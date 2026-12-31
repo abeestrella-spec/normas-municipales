@@ -1,0 +1,1989 @@
+[
+ {
+  "id": "HIDRA-F001",
+  "enunciado": "La densidad del agua es de:",
+  "opciones": {
+   "a": "10 kg/m³.",
+   "b": "100 kg/m³.",
+   "c": "1.000 kg/m³.",
+   "d": "10.000 kg/m³."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ap. 1",
+  "explicacion": "Equivale a 1 kg/l.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F002",
+  "enunciado": "A efectos prácticos, el agua se considera un fluido:",
+  "opciones": {
+   "a": "Incompresible.",
+   "b": "Sin viscosidad.",
+   "c": "Muy compresible.",
+   "d": "Sin peso."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 1",
+  "explicacion": "Su volumen apenas cambia con la presión.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F003",
+  "enunciado": "Al aumentar la temperatura, la viscosidad de un líquido:",
+  "opciones": {
+   "a": "Aumenta.",
+   "b": "No varía.",
+   "c": "Se hace infinita.",
+   "d": "Disminuye."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 1",
+  "explicacion": "Las capas deslizan con más facilidad.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F004",
+  "enunciado": "Además de calentarla, el agua puede evaporarse si:",
+  "opciones": {
+   "a": "Sube la presión.",
+   "b": "Aumenta el caudal.",
+   "c": "Se añade espumógeno.",
+   "d": "Baja la presión."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 1",
+  "explicacion": "Es el origen de la cavitación.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F005",
+  "enunciado": "La resistencia de unas capas de fluido a deslizar sobre otras se llama:",
+  "opciones": {
+   "a": "Viscosidad.",
+   "b": "Densidad.",
+   "c": "Peso específico.",
+   "d": "Tensión superficial."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 1",
+  "explicacion": "Influye en la pérdida de carga.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F006",
+  "enunciado": "El peso específico se obtiene multiplicando la densidad por:",
+  "opciones": {
+   "a": "La velocidad.",
+   "b": "El volumen.",
+   "c": "La presión.",
+   "d": "La gravedad."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 1",
+  "explicacion": "La gravedad es 9,8 m/s².",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F007",
+  "enunciado": "Un bar equivale aproximadamente a:",
+  "opciones": {
+   "a": "10 metros de columna de agua.",
+   "b": "1 metro de columna de agua.",
+   "c": "14,7 metros de columna de agua.",
+   "d": "100 metros de columna de agua."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 2",
+  "explicacion": "Y a 1 kg/cm².",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F008",
+  "enunciado": "La presión se define como:",
+  "opciones": {
+   "a": "Fuerza por unidad de volumen.",
+   "b": "Volumen por unidad de tiempo.",
+   "c": "Masa por unidad de tiempo.",
+   "d": "Fuerza por unidad de superficie."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 2",
+  "explicacion": "Volumen por tiempo es el caudal.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F009",
+  "enunciado": "El caudal se define como:",
+  "opciones": {
+   "a": "Espacio por unidad de tiempo.",
+   "b": "Peso por unidad de volumen.",
+   "c": "Fuerza por unidad de superficie.",
+   "d": "Volumen por unidad de tiempo."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 2",
+  "explicacion": "En bomberos se mide en litros por minuto.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F010",
+  "enunciado": "El manómetro de una bomba mide la presión:",
+  "opciones": {
+   "a": "Absoluta.",
+   "b": "De vapor.",
+   "c": "Relativa.",
+   "d": "Atmosférica."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ap. 2",
+  "explicacion": "Su cero es la presión atmosférica.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F011",
+  "enunciado": "La presión absoluta es igual a:",
+  "opciones": {
+   "a": "La relativa más la atmosférica.",
+   "b": "La manométrica por la altura.",
+   "c": "La relativa menos la atmosférica.",
+   "d": "La atmosférica menos la relativa."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 2",
+  "explicacion": "Su cero está en el vacío total.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F012",
+  "enunciado": "Una velocidad de 10 m/s equivale a:",
+  "opciones": {
+   "a": "3,6 km/h.",
+   "b": "10 km/h.",
+   "c": "36 km/h.",
+   "d": "100 km/h."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ap. 2",
+  "explicacion": "Se multiplica por 3,6.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F013",
+  "enunciado": "Una columna de agua de 35 metros ejerce una presión aproximada de:",
+  "opciones": {
+   "a": "0,35 bar.",
+   "b": "3,5 bar.",
+   "c": "7 bar.",
+   "d": "35 bar."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, ap. 2",
+  "explicacion": "Diez metros son un bar.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F014",
+  "enunciado": "El instrumento que mide la presión atmosférica es:",
+  "opciones": {
+   "a": "El barómetro.",
+   "b": "El manómetro.",
+   "c": "El caudalímetro.",
+   "d": "El higrómetro."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 2",
+  "explicacion": "Cayó en 2023.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F015",
+  "enunciado": "La ecuación de continuidad se expresa como:",
+  "opciones": {
+   "a": "Q = P × v.",
+   "b": "Q = S × v.",
+   "c": "Q = S / v.",
+   "d": "Q = P / S."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, ap. 3",
+  "explicacion": "Caudal igual a sección por velocidad.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F016",
+  "enunciado": "Si la sección de la manguera se reduce a la mitad con el mismo caudal, la velocidad:",
+  "opciones": {
+   "a": "Se cuadruplica.",
+   "b": "Se reduce a la mitad.",
+   "c": "Se duplica.",
+   "d": "No cambia."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ap. 3",
+  "explicacion": "Por la ecuación de continuidad.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F017",
+  "enunciado": "Si el diámetro se reduce a la mitad con igual caudal, la velocidad se multiplica por:",
+  "opciones": {
+   "a": "2.",
+   "b": "4.",
+   "c": "8.",
+   "d": "16."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, ap. 3",
+  "explicacion": "La sección depende del cuadrado del diámetro.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F018",
+  "enunciado": "A igual caudal, la velocidad en manguera de 45 mm respecto a la de 70 mm es:",
+  "opciones": {
+   "a": "7,8 veces mayor.",
+   "b": "2,4 veces menor.",
+   "c": "Igual.",
+   "d": "2,4 veces mayor."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 3",
+  "explicacion": "(70/45) al cuadrado.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F019",
+  "enunciado": "El teorema de Bernoulli relaciona las energías de:",
+  "opciones": {
+   "a": "Velocidad, viscosidad y calor.",
+   "b": "Presión, color y masa.",
+   "c": "Altura, presión y velocidad.",
+   "d": "Altura, temperatura y caudal."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ap. 3",
+  "explicacion": "Sin pérdidas, su suma es constante.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F020",
+  "enunciado": "La suma de la altura geométrica y la altura de presión se llama altura:",
+  "opciones": {
+   "a": "Manométrica total.",
+   "b": "Cinética.",
+   "c": "Piezométrica.",
+   "d": "De aspiración."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ap. 3",
+  "explicacion": "Falta la energía de velocidad.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F021",
+  "enunciado": "Según Bernoulli, en un tramo horizontal sin pérdidas, si aumenta la velocidad:",
+  "opciones": {
+   "a": "Disminuye la presión.",
+   "b": "Aumenta la altura.",
+   "c": "No cambia nada.",
+   "d": "Aumenta la presión."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 3",
+  "explicacion": "La suma de energías se mantiene.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F022",
+  "enunciado": "El número de Reynolds compara las fuerzas de inercia con las:",
+  "opciones": {
+   "a": "Viscosas.",
+   "b": "De gravedad.",
+   "c": "De presión.",
+   "d": "Magnéticas."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 4",
+  "explicacion": "No tiene unidades.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F023",
+  "enunciado": "Un número de Reynolds de 1.500 corresponde a un régimen:",
+  "opciones": {
+   "a": "Turbulento.",
+   "b": "Supersónico.",
+   "c": "De transición.",
+   "d": "Laminar."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 4",
+  "explicacion": "Por debajo de 2.300.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F024",
+  "enunciado": "El régimen del agua en las mangueras de bomberos es:",
+  "opciones": {
+   "a": "Laminar a baja presión.",
+   "b": "De transición.",
+   "c": "Siempre turbulento.",
+   "d": "Siempre laminar."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ap. 4",
+  "explicacion": "Reynolds de 40.000 a 600.000.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F025",
+  "enunciado": "El régimen se considera turbulento con un número de Reynolds superior a:",
+  "opciones": {
+   "a": "400.",
+   "b": "1.000.",
+   "c": "2.300.",
+   "d": "4.000."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 4",
+  "explicacion": "De 2.300 a 4.000 es de transición.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F026",
+  "enunciado": "Las pérdidas de carga, respecto a la longitud de la manguera, son:",
+  "opciones": {
+   "a": "Proporcionales al cuadrado.",
+   "b": "Independientes.",
+   "c": "Directamente proporcionales.",
+   "d": "Inversamente proporcionales."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ap. 5",
+  "explicacion": "A doble longitud, doble pérdida.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F027",
+  "enunciado": "Si la velocidad del agua se duplica, la pérdida de carga se multiplica por:",
+  "opciones": {
+   "a": "2.",
+   "b": "4.",
+   "c": "8.",
+   "d": "32."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, ap. 5",
+  "explicacion": "Depende del cuadrado de la velocidad.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F028",
+  "enunciado": "Las pérdidas de carga producidas en codos, válvulas y bifurcaciones se llaman:",
+  "opciones": {
+   "a": "Estáticas.",
+   "b": "Lineales.",
+   "c": "Geométricas.",
+   "d": "Singulares."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 5",
+  "explicacion": "Suelen despreciarse en el cálculo.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F029",
+  "enunciado": "Con el agua parada en una manguera, la pérdida de carga es:",
+  "opciones": {
+   "a": "Igual a la altura.",
+   "b": "De 1 bar por tramo.",
+   "c": "Nula.",
+   "d": "Máxima."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ap. 5",
+  "explicacion": "Solo existe si hay movimiento.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F030",
+  "enunciado": "Según la tabla oficial, un tramo de 20 m de 45 mm con 475 l/min pierde:",
+  "opciones": {
+   "a": "0,1 bar.",
+   "b": "0,3 bar.",
+   "c": "0,9 bar.",
+   "d": "2,3 bar."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, tabla de pérdidas",
+  "explicacion": "Con 230 l/min pierde 0,3.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F031",
+  "enunciado": "Según la tabla oficial, un tramo de 20 m de 70 mm con 950 l/min pierde:",
+  "opciones": {
+   "a": "0,1 bar.",
+   "b": "0,5 bar.",
+   "c": "1,5 bar.",
+   "d": "3,3 bar."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, tabla de pérdidas",
+  "explicacion": "En 45 mm serían 3,3.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F032",
+  "enunciado": "Según la tabla oficial, un tramo de 20 m de 25 mm con 230 l/min pierde:",
+  "opciones": {
+   "a": "0,7 bar.",
+   "b": "1,5 bar.",
+   "c": "3,8 bar.",
+   "d": "8,2 bar."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, tabla de pérdidas",
+  "explicacion": "En 45 mm, solo 0,3.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F033",
+  "enunciado": "A medida que el agua avanza por una manguera horizontal de diámetro constante:",
+  "opciones": {
+   "a": "Baja la presión y se mantiene la velocidad.",
+   "b": "Baja la velocidad y se mantiene la presión.",
+   "c": "Bajan ambas.",
+   "d": "Suben ambas."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 5",
+  "explicacion": "Creer que frena es la trampa.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F034",
+  "enunciado": "Para reducir la pérdida de carga con el mismo caudal, lo más eficaz es:",
+  "opciones": {
+   "a": "Aumentar el diámetro.",
+   "b": "Aumentar la velocidad.",
+   "c": "Alargar el tendido.",
+   "d": "Aumentar la rugosidad."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 5",
+  "explicacion": "El diámetro influye a la quinta potencia.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F035",
+  "enunciado": "En la ecuación PB = PL + AG + PC, las siglas AG significan:",
+  "opciones": {
+   "a": "Agua gastada.",
+   "b": "Aumento de gasto.",
+   "c": "Ángulo de giro.",
+   "d": "Altura geométrica."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ecuación de línea",
+  "explicacion": "Es positiva si la lanza está más alta.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F036",
+  "enunciado": "Lanza a 6 bar, a la misma altura que la bomba, con pérdidas de 2 bar. La presión en bomba será de:",
+  "opciones": {
+   "a": "4 bar.",
+   "b": "6 bar.",
+   "c": "8 bar.",
+   "d": "10 bar."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ecuación de línea",
+  "explicacion": "6 + 0 + 2.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F037",
+  "enunciado": "Lanza a 7 bar, 30 m por encima de la bomba, con pérdidas de 1 bar. La presión en bomba será de:",
+  "opciones": {
+   "a": "5 bar.",
+   "b": "8 bar.",
+   "c": "11 bar.",
+   "d": "38 bar."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ecuación de línea",
+  "explicacion": "7 + 3 + 1.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F038",
+  "enunciado": "Lanza a 6 bar, 20 m por debajo de la bomba, con pérdidas de 1 bar. La presión en bomba será de:",
+  "opciones": {
+   "a": "3 bar.",
+   "b": "5 bar.",
+   "c": "7 bar.",
+   "d": "9 bar."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, ecuación de línea",
+  "explicacion": "6 − 2 + 1.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F039",
+  "enunciado": "Cuatro tramos de 45 mm con 230 l/min, lanza a 6 bar y sin desnivel. La presión en bomba será de:",
+  "opciones": {
+   "a": "6,3 bar.",
+   "b": "6,9 bar.",
+   "c": "7,2 bar.",
+   "d": "9,6 bar."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ecuación de línea",
+  "explicacion": "6 + 4 × 0,3.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F040",
+  "enunciado": "Si la lanza está más baja que la bomba, la altura geométrica se toma con signo:",
+  "opciones": {
+   "a": "Negativo.",
+   "b": "Nulo.",
+   "c": "Positivo.",
+   "d": "Indiferente."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ecuación de línea",
+  "explicacion": "La gravedad ayuda.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F041",
+  "enunciado": "Con un tendido muy sinuoso y caudales altos se recomienda añadir:",
+  "opciones": {
+   "a": "5 bar.",
+   "b": "0,1 bar.",
+   "c": "1 o 2 bar.",
+   "d": "10 bar."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ecuación de línea",
+  "explicacion": "Compensa las pérdidas singulares.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F042",
+  "enunciado": "El elemento de la bomba centrífuga que da velocidad al agua es:",
+  "opciones": {
+   "a": "El cebador.",
+   "b": "La voluta.",
+   "c": "La válvula de pie.",
+   "d": "El rodete."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, bombas",
+  "explicacion": "La voluta la transforma en presión.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F043",
+  "enunciado": "La carcasa con forma de voluta sirve para:",
+  "opciones": {
+   "a": "Hacer el vacío.",
+   "b": "Filtrar el agua.",
+   "c": "Transformar presión en velocidad.",
+   "d": "Transformar velocidad en presión."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, bombas",
+  "explicacion": "Tras el impulso del rodete.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F044",
+  "enunciado": "En una bomba centrífuga, el agua sale respecto al eje de forma:",
+  "opciones": {
+   "a": "Perpendicular.",
+   "b": "Alternativa.",
+   "c": "Con un ángulo intermedio.",
+   "d": "Paralela."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, bombas",
+  "explicacion": "Paralela en la axial.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F045",
+  "enunciado": "Las bombas volumétricas se caracterizan por dar:",
+  "opciones": {
+   "a": "Solo vacío.",
+   "b": "Mucho caudal y poca presión.",
+   "c": "Poco caudal y mucha presión.",
+   "d": "Mucho caudal y mucha presión."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, bombas",
+  "explicacion": "Pistón, membrana y engranajes.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F046",
+  "enunciado": "¿Cuál de estas es una bomba volumétrica?",
+  "opciones": {
+   "a": "La centrífuga.",
+   "b": "La axial.",
+   "c": "La heliocentrífuga.",
+   "d": "La de pistón."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, bombas",
+  "explicacion": "Las otras son rotodinámicas.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F047",
+  "enunciado": "La norma sobre bombas centrífugas contra incendios es la:",
+  "opciones": {
+   "a": "UNE-EN 2.",
+   "b": "UNE-EN 1028.",
+   "c": "UNE-EN 15182.",
+   "d": "UNE 23603."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, bombas",
+  "explicacion": "La 15182 es de lanzas.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F048",
+  "enunciado": "La curva característica de una bomba relaciona:",
+  "opciones": {
+   "a": "Velocidad y diámetro.",
+   "b": "Presión y temperatura.",
+   "c": "Caudal y longitud.",
+   "d": "Presión y caudal."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, bombas",
+  "explicacion": "Hay una por cada régimen de giro.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F049",
+  "enunciado": "La alta presión en las bombas de bomberos trabaja en torno a:",
+  "opciones": {
+   "a": "7 bar.",
+   "b": "16 bar.",
+   "c": "40 bar.",
+   "d": "200 bar."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, bombas",
+  "explicacion": "Con caudal pequeño.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F050",
+  "enunciado": "En una bomba heliocentrífuga, el agua sale:",
+  "opciones": {
+   "a": "Por la aspiración.",
+   "b": "En un ángulo intermedio.",
+   "c": "Perpendicular al eje.",
+   "d": "Paralela al eje."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, bombas",
+  "explicacion": "Entre la centrífuga y la axial.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F051",
+  "enunciado": "Las bombas rotodinámicas funcionan mediante:",
+  "opciones": {
+   "a": "Un rodete que gira.",
+   "b": "Un pistón alternativo.",
+   "c": "Una membrana.",
+   "d": "Cámaras que empujan."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, bombas",
+  "explicacion": "Las volumétricas usan cámaras.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F052",
+  "enunciado": "La baja presión o presión normal de una bomba llega como máximo a:",
+  "opciones": {
+   "a": "40 a 50 bar.",
+   "b": "12 a 16 bar.",
+   "c": "25 a 30 bar.",
+   "d": "2 a 4 bar."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, bombas",
+  "explicacion": "Con caudal grande.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F053",
+  "enunciado": "La cavitación se produce cuando la presión absoluta cae por debajo de:",
+  "opciones": {
+   "a": "La presión en lanza.",
+   "b": "La presión atmosférica.",
+   "c": "La presión de referencia.",
+   "d": "La presión de vapor."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, cavitación",
+  "explicacion": "El agua se convierte en burbujas.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F054",
+  "enunciado": "Las burbujas de la cavitación se forman en:",
+  "opciones": {
+   "a": "El manómetro.",
+   "b": "La entrada del rodete.",
+   "c": "La válvula de pie.",
+   "d": "La salida de la lanza."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, cavitación",
+  "explicacion": "Colapsan sobre todo a la salida.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F055",
+  "enunciado": "Ante la cavitación de la bomba se debe:",
+  "opciones": {
+   "a": "Bajar revoluciones y reducir caudal.",
+   "b": "Cerrar la aspiración.",
+   "c": "Abrir más lanzas.",
+   "d": "Subir revoluciones."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, cavitación",
+  "explicacion": "Por ejemplo, cerrando lanzas.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F056",
+  "enunciado": "¿Qué situación favorece la cavitación?",
+  "opciones": {
+   "a": "El agua fría.",
+   "b": "Un hidrante con mucha presión.",
+   "c": "La válvula del tanque cerrada.",
+   "d": "La lanza cerrada."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, cavitación",
+  "explicacion": "Deja sin alimentación la entrada.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F057",
+  "enunciado": "Un síntoma de cavitación es:",
+  "opciones": {
+   "a": "Ruido y vibración.",
+   "b": "Aumento de la presión de entrada.",
+   "c": "Agua espumosa en la lanza.",
+   "d": "Descenso de revoluciones."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, cavitación",
+  "explicacion": "También daña el metal con «bocados».",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F058",
+  "enunciado": "El colapso de una burbuja de cavitación puede alcanzar en un punto unos:",
+  "opciones": {
+   "a": "10 bar.",
+   "b": "40 bar.",
+   "c": "100 bar.",
+   "d": "1.000 bar."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, cavitación",
+  "explicacion": "De ahí el daño en el rodete.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F059",
+  "enunciado": "En la aspiración, quien empuja el agua hacia la bomba es:",
+  "opciones": {
+   "a": "La presión atmosférica.",
+   "b": "El rodete.",
+   "c": "El manómetro.",
+   "d": "La válvula de pie."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, aspiración",
+  "explicacion": "La bomba solo crea la depresión.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F060",
+  "enunciado": "La altura máxima de aspiración en la práctica es de:",
+  "opciones": {
+   "a": "6 a 7 metros.",
+   "b": "15 metros.",
+   "c": "10 a 12 metros.",
+   "d": "2 a 3 metros."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, aspiración",
+  "explicacion": "Cayó en 2019.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F061",
+  "enunciado": "Llenar de agua la bomba vacía se denomina:",
+  "opciones": {
+   "a": "Cavitación.",
+   "b": "Purga.",
+   "c": "Venturi.",
+   "d": "Cebado."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, aspiración",
+  "explicacion": "Lo hace una bomba volumétrica, el cebador.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F062",
+  "enunciado": "La norma general para el manovacuómetro es no bajar de:",
+  "opciones": {
+   "a": "−0,8 bar.",
+   "b": "−1 bar.",
+   "c": "−0,5 bar.",
+   "d": "−0,7 bar."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, aspiración",
+  "explicacion": "−0,7 es la recomendación del CBCM.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F063",
+  "enunciado": "¿Qué factor perjudica la aspiración?",
+  "opciones": {
+   "a": "El agua caliente.",
+   "b": "Más presión atmosférica.",
+   "c": "Menos altura.",
+   "d": "Un mangote más ancho."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, aspiración",
+  "explicacion": "Se acerca a la presión de vapor.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F064",
+  "enunciado": "La válvula de pie lleva un sistema:",
+  "opciones": {
+   "a": "De alta presión.",
+   "b": "Selector de caudal.",
+   "c": "Antirretorno.",
+   "d": "Proporcionador."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, aspiración",
+  "explicacion": "Impide que se vacíe el mangote.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F065",
+  "enunciado": "Una bomba centrífuga vacía:",
+  "opciones": {
+   "a": "Aspira mejor que llena.",
+   "b": "No puede hacer el vacío por sí sola.",
+   "c": "Aspira hasta 10 metros.",
+   "d": "Se ceba sin ayuda."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, aspiración",
+  "explicacion": "Necesita cebador.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F066",
+  "enunciado": "A mayor altitud sobre el nivel del mar, la altura de aspiración posible:",
+  "opciones": {
+   "a": "Disminuye.",
+   "b": "Aumenta.",
+   "c": "No cambia.",
+   "d": "Se duplica."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, aspiración",
+  "explicacion": "Hay menos presión atmosférica.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F067",
+  "enunciado": "El cebador es una bomba de tipo:",
+  "opciones": {
+   "a": "Heliocentrífugo.",
+   "b": "Volumétrico.",
+   "c": "Centrífugo.",
+   "d": "Axial."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, aspiración",
+  "explicacion": "Sí puede hacer el vacío.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F068",
+  "enunciado": "Para una aspiración se necesitan, además de mangotes y válvula de pie:",
+  "opciones": {
+   "a": "Una bifurcación.",
+   "b": "Dos lanzas.",
+   "c": "Un proporcionador.",
+   "d": "Dos cuerdas."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, aspiración",
+  "explicacion": "Sujetan el conjunto y accionan la válvula.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F069",
+  "enunciado": "Dos bombas iguales conectadas en serie:",
+  "opciones": {
+   "a": "Suman ambos.",
+   "b": "Suman caudales con la misma presión.",
+   "c": "No cambian nada.",
+   "d": "Suman presiones con el mismo caudal."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, bombeo en serie",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F070",
+  "enunciado": "El punto de funcionamiento de una instalación es:",
+  "opciones": {
+   "a": "La presión máxima de la bomba.",
+   "b": "El cruce de la curva de la bomba y la de la instalación.",
+   "c": "La presión atmosférica.",
+   "d": "El caudal con la lanza cerrada."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, curvas",
+  "explicacion": "Fija el caudal y la presión reales.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F071",
+  "enunciado": "Si la lanza se sitúa más alta, la curva de la instalación:",
+  "opciones": {
+   "a": "Se desplaza hacia abajo.",
+   "b": "Se desplaza hacia arriba.",
+   "c": "No cambia.",
+   "d": "Se hace horizontal."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, curvas",
+  "explicacion": "Se añade altura geométrica.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F072",
+  "enunciado": "En el bombeo en serie, la salida de la primera bomba se conecta a:",
+  "opciones": {
+   "a": "La aspiración de la segunda.",
+   "b": "El tanque de la primera.",
+   "c": "La impulsión de la segunda.",
+   "d": "La lanza."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, bombeo en serie",
+  "explicacion": "El caudal es el mismo en las dos.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F073",
+  "enunciado": "Dos bombas en serie que dan 8 y 6 bar con 500 l/min entregan:",
+  "opciones": {
+   "a": "14 bar y 500 l/min.",
+   "b": "7 bar y 500 l/min.",
+   "c": "14 bar y 1.000 l/min.",
+   "d": "8 bar y 1.000 l/min."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, bombeo en serie",
+  "explicacion": "Solo se suman las presiones.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F074",
+  "enunciado": "Una curva de instalación que sube despacio indica:",
+  "opciones": {
+   "a": "Una instalación muy exigente.",
+   "b": "Una instalación poco exigente.",
+   "c": "Que hay cavitación.",
+   "d": "Una bomba averiada."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, curvas",
+  "explicacion": "Pide menos presión al aumentar el caudal.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F075",
+  "enunciado": "En la lanza, llevar el maneral hacia delante sirve para:",
+  "opciones": {
+   "a": "Abrir.",
+   "b": "Cerrar.",
+   "c": "Aumentar el caudal.",
+   "d": "Cambiar el efecto."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, lanza",
+  "explicacion": "Hacia atrás abre.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F076",
+  "enunciado": "La posición FLUSH del selector de la lanza sirve para:",
+  "opciones": {
+   "a": "Limpiar la lanza.",
+   "b": "Cerrar el paso.",
+   "c": "Reducir el caudal al mínimo.",
+   "d": "Hacer cortina."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, lanza",
+  "explicacion": "Está al final del recorrido a la izquierda.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F077",
+  "enunciado": "Según la UNE-EN 15182, el chorro pulverizado estrecho tiene un ángulo mínimo de:",
+  "opciones": {
+   "a": "10°.",
+   "b": "30°.",
+   "c": "45°.",
+   "d": "100°."
+  },
+  "correcta": "b",
+  "cita": "UNE-EN 15182",
+  "explicacion": "100° es el del ancho.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F078",
+  "enunciado": "La reacción en lanza se explica por:",
+  "opciones": {
+   "a": "La tercera ley de Newton.",
+   "b": "El principio de Pascal.",
+   "c": "La primera ley de Newton.",
+   "d": "El teorema de Bernoulli."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, lanza",
+  "explicacion": "Acción y reacción.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F079",
+  "enunciado": "Las lanzas mixtas de bomberos son de presión nominal:",
+  "opciones": {
+   "a": "PN40.",
+   "b": "PN16.",
+   "c": "PN6.",
+   "d": "PN25."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, lanza",
+  "explicacion": "PN40 es la de alta presión.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F080",
+  "enunciado": "Una lanza de tipo 4.1 trabaja a:",
+  "opciones": {
+   "a": "Presión constante.",
+   "b": "Alta expansión.",
+   "c": "Caudal constante.",
+   "d": "Caudal seleccionable."
+  },
+  "correcta": "a",
+  "cita": "UNE-EN 15182",
+  "explicacion": "La 4.2 es seleccionable a presión constante.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F081",
+  "enunciado": "La presión de referencia (PR) actual de las lanzas es de:",
+  "opciones": {
+   "a": "3 bar.",
+   "b": "6 bar.",
+   "c": "10 bar.",
+   "d": "16 bar."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, lanza",
+  "explicacion": "PN es la máxima de trabajo aceptable.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F082",
+  "enunciado": "Girar el manguito de efectos a la izquierda produce:",
+  "opciones": {
+   "a": "Cortina.",
+   "b": "Cierre.",
+   "c": "Chorro sólido.",
+   "d": "Limpieza."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, lanza",
+  "explicacion": "A la derecha, chorro sólido.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F083",
+  "enunciado": "La empuñadura de la lanza corresponde, en la división del CBCM, al bloque:",
+  "opciones": {
+   "a": "1.",
+   "b": "2.",
+   "c": "3.",
+   "d": "5."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, lanza",
+  "explicacion": "El 1 es el racor de giro libre y el filtro.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F084",
+  "enunciado": "El manguito de efectos y el bumper forman parte del bloque:",
+  "opciones": {
+   "a": "2.",
+   "b": "3.",
+   "c": "4.",
+   "d": "5."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, lanza",
+  "explicacion": "El 4 es la corona selectora de caudal.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 23
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F085",
+  "enunciado": "La mezcla de agua y espumógeno sin aire se llama:",
+  "opciones": {
+   "a": "Emulsión.",
+   "b": "Humectante.",
+   "c": "Espuma.",
+   "d": "Espumante."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, espumas",
+  "explicacion": "Con aire se convierte en espuma.",
+  "temas": {
+   "cam-bombero": 15,
+   "asturias-bombero": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F086",
+  "enunciado": "Los espumógenos indicados para líquidos polares son los de tipo:",
+  "opciones": {
+   "a": "Clase A.",
+   "b": "AFFF simple.",
+   "c": "Proteínico básico.",
+   "d": "AR."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, espumas",
+  "explicacion": "Resistentes al alcohol.",
+  "temas": {
+   "cam-bombero": 15,
+   "asturias-bombero": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F087",
+  "enunciado": "Una espuma con expansión de 100:1 es de:",
+  "opciones": {
+   "a": "Baja expansión.",
+   "b": "Expansión nula.",
+   "c": "Alta expansión.",
+   "d": "Media expansión."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, espumas",
+  "explicacion": "De 20:1 a 200:1.",
+  "temas": {
+   "cam-bombero": 15,
+   "asturias-bombero": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F088",
+  "enunciado": "Los proporcionadores portátiles aspiran el espumógeno por efecto:",
+  "opciones": {
+   "a": "Coriolis.",
+   "b": "Joule.",
+   "c": "Leidenfrost.",
+   "d": "Venturi."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, espumas",
+  "explicacion": "El estrechamiento crea depresión.",
+  "temas": {
+   "cam-bombero": 15,
+   "asturias-bombero": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F089",
+  "enunciado": "El espumógeno de clase A se describe como:",
+  "opciones": {
+   "a": "Oleofílico.",
+   "b": "Insoluble.",
+   "c": "Oleofóbico.",
+   "d": "Radiactivo."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, espumas",
+  "explicacion": "Penetra en el material sólido.",
+  "temas": {
+   "cam-bombero": 15,
+   "asturias-bombero": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F090",
+  "enunciado": "La lanza de baja expansión trabaja a una presión de:",
+  "opciones": {
+   "a": "6 a 7 bar.",
+   "b": "1 a 2 bar.",
+   "c": "15 a 20 bar.",
+   "d": "3 a 4 bar."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, espumas",
+  "explicacion": "3 a 4 es la de media.",
+  "temas": {
+   "cam-bombero": 15,
+   "asturias-bombero": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F091",
+  "enunciado": "El caudal de espumante aplicado por metro cuadrado se llama:",
+  "opciones": {
+   "a": "Tiempo de drenaje.",
+   "b": "Porcentaje de mezcla.",
+   "c": "Tasa de aplicación.",
+   "d": "Coeficiente de expansión."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, espumas",
+  "explicacion": "Permite calcular los medios necesarios.",
+  "temas": {
+   "cam-bombero": 15,
+   "asturias-bombero": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F092",
+  "enunciado": "Una ventaja de la espuma de baja expansión frente a la media es que:",
+  "opciones": {
+   "a": "La mueve más el viento.",
+   "b": "Usa menos agua.",
+   "c": "Ocupa más volumen.",
+   "d": "Llega más lejos."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, espumas",
+  "explicacion": "Es más compacta.",
+  "temas": {
+   "cam-bombero": 15,
+   "asturias-bombero": 25
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F093",
+  "enunciado": "En una bomba axial, el agua sale respecto al eje:",
+  "opciones": {
+   "a": "En perpendicular.",
+   "b": "En sentido contrario.",
+   "c": "En paralelo.",
+   "d": "En ángulo recto."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ap. 7",
+  "explicacion": "La centrífuga la expulsa perpendicular.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F094",
+  "enunciado": "La bomba habitual de los vehículos de bomberos es la:",
+  "opciones": {
+   "a": "De membrana.",
+   "b": "De pistón.",
+   "c": "Axial.",
+   "d": "Centrífuga."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 7",
+  "explicacion": "Es rotodinámica.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F095",
+  "enunciado": "La alta presión de una bomba, frente a la baja, da un caudal:",
+  "opciones": {
+   "a": "Más pequeño.",
+   "b": "Nulo.",
+   "c": "Igual.",
+   "d": "Mayor."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 7",
+  "explicacion": "Se gana presión y se pierde caudal.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F096",
+  "enunciado": "¿Cuál de estas es una bomba rotodinámica?",
+  "opciones": {
+   "a": "La de membrana.",
+   "b": "La de engranajes.",
+   "c": "La de pistón.",
+   "d": "La axial."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 7",
+  "explicacion": "Las otras son volumétricas.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F097",
+  "enunciado": "Las curvas de una bomba son varias porque hay una por cada:",
+  "opciones": {
+   "a": "Litro de agua.",
+   "b": "Tipo de lanza.",
+   "c": "Manguera.",
+   "d": "Régimen de giro."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 7",
+  "explicacion": "Cambian con las revoluciones.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F098",
+  "enunciado": "El daño típico de la cavitación en el metal son:",
+  "opciones": {
+   "a": "Las manchas de cal.",
+   "b": "Las soldaduras.",
+   "c": "Las quemaduras.",
+   "d": "Los bocados."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 8",
+  "explicacion": "Por el estallido de las burbujas.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F099",
+  "enunciado": "Una entrada de aspiración obstruida aumenta el riesgo de:",
+  "opciones": {
+   "a": "Cavitación.",
+   "b": "Congelación.",
+   "c": "Sobrepresión en la lanza.",
+   "d": "Golpe de ariete."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 8",
+  "explicacion": "Baja la presión en la entrada.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F100",
+  "enunciado": "El CBCM recomienda que el manovacuómetro no baje de:",
+  "opciones": {
+   "a": "−0,8 bar.",
+   "b": "−1 bar.",
+   "c": "−0,2 bar.",
+   "d": "−0,7 bar."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 9",
+  "explicacion": "−0,8 es la norma general.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F101",
+  "enunciado": "Para favorecer la aspiración, el mangote debe ser:",
+  "opciones": {
+   "a": "Más largo.",
+   "b": "Más ancho.",
+   "c": "Más estrecho.",
+   "d": "Más rugoso."
+  },
+  "correcta": "b",
+  "cita": "Hidráulica, ap. 9",
+  "explicacion": "La longitud y la rugosidad perjudican.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F102",
+  "enunciado": "El dispositivo que extrae el aire de la bomba centrífuga es el:",
+  "opciones": {
+   "a": "Rodete.",
+   "b": "Proporcionador.",
+   "c": "Eyector de humo.",
+   "d": "Cebador."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 9",
+  "explicacion": "Es una bomba volumétrica.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F103",
+  "enunciado": "Una instalación exigente tiene una curva que:",
+  "opciones": {
+   "a": "Es plana.",
+   "b": "Sube despacio.",
+   "c": "Baja.",
+   "d": "Sube rápido."
+  },
+  "correcta": "d",
+  "cita": "Hidráulica, ap. 10",
+  "explicacion": "Pide más presión para el mismo caudal.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F104",
+  "enunciado": "Tres bombas en serie de 5 bar cada una, con 400 l/min, entregan:",
+  "opciones": {
+   "a": "15 bar y 400 l/min.",
+   "b": "5 bar y 1.200 l/min.",
+   "c": "15 bar y 1.200 l/min.",
+   "d": "5 bar y 400 l/min."
+  },
+  "correcta": "a",
+  "cita": "Hidráulica, ap. 10",
+  "explicacion": "Se suman las presiones.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ },
+ {
+  "id": "HIDRA-F105",
+  "enunciado": "Al alargar la instalación, el punto de funcionamiento:",
+  "opciones": {
+   "a": "No varía.",
+   "b": "Desaparece.",
+   "c": "Cambia.",
+   "d": "Depende solo del motor."
+  },
+  "correcta": "c",
+  "cita": "Hidráulica, ap. 10",
+  "explicacion": "Cambia la curva de la instalación.",
+  "temas": {
+   "cam-bombero": 15,
+   "ayto-salamanca-bombero": 20,
+   "asturias-bombero": 24
+  },
+  "probable": false
+ }
+]

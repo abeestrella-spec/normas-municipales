@@ -1,0 +1,95 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Gas natural, propano y butano",
+   "temas": {
+    "cam-bombero": [
+     29
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy, gases. ¿Cuál sube y cuáles bajan?"
+    },
+    {
+     "p": "B",
+     "t": "El natural sube, porque pesa menos que el aire. Propano y butano bajan."
+    },
+    {
+     "p": "A",
+     "t": "¿Los números?"
+    },
+    {
+     "p": "B",
+     "t": "Cero sesenta y dos, el natural. Uno sesenta y dos, el propano. Dos con cero tres, el butano."
+    },
+    {
+     "p": "A",
+     "t": "Fíjate en que los dos primeros solo cambian en la primera cifra. El uno sesenta y dos ya cayó."
+    },
+    {
+     "p": "B",
+     "t": "¿Y las presiones en casa?"
+    },
+    {
+     "p": "A",
+     "t": "Dieciocho milibares el natural, veintiocho el butano y treinta y siete o cincuenta el propano."
+    },
+    {
+     "p": "B",
+     "t": "Si huele a gas, ¿va a explotar?"
+    },
+    {
+     "p": "A",
+     "t": "No lo sabemos solo por el olor. Hay que medir."
+    },
+    {
+     "p": "B",
+     "t": "Pregunta práctica: ¿puedo cerrar una válvula de la calle?"
+    },
+    {
+     "p": "A",
+     "t": "No, sin permiso de la compañía. Y tampoco entras solo en una estación de regulación."
+    },
+    {
+     "p": "B",
+     "t": "¿Dónde puedo cortar, entonces?"
+    },
+    {
+     "p": "A",
+     "t": "En la acometida, con la llave en T, si está en arqueta. O en el armario de regulación, con la de triángulo."
+    },
+    {
+     "p": "B",
+     "t": "Ese armario da muchos avisos, ¿verdad?"
+    },
+    {
+     "p": "A",
+     "t": "Sí, por pequeñas fugas en las juntas. También cayó."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el agua sobre un charco de propano líquido?"
+    },
+    {
+     "p": "A",
+     "t": "Mala idea. Lo calientas y se evapora más deprisa."
+    },
+    {
+     "p": "B",
+     "t": "Último dato: ¿cuánto se llena un depósito?"
+    },
+    {
+     "p": "A",
+     "t": "Al ochenta y cinco por ciento. El resto es para que el líquido se dilate."
+    }
+   ]
+  }
+ ]
+}

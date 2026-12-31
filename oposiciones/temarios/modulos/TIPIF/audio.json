@@ -1,0 +1,215 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Tipificar sin dudar: el árbol y las trampas",
+   "temas": {
+    "cam-operador": [
+     10
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema diez, tipificación. Es el tema más práctico de todos, porque en el examen te dan un caso y tienes que ponerle la etiqueta."
+    },
+    {
+     "p": "B",
+     "t": "Y hay sesenta y nueve ejemplos en el anexo. ¿Me los aprendo todos?"
+    },
+    {
+     "p": "A",
+     "t": "No. Aprende la lógica y luego repasas los raros. Empecemos. ¿Quién tipifica?"
+    },
+    {
+     "p": "B",
+     "t": "El operador."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. El ciento doce manda una tipificación por defecto y tú la detallas o la corriges. Al final, J dos cierra el servicio."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si lo que me avisaron no es lo que pasó?"
+    },
+    {
+     "p": "A",
+     "t": "Se cierra con lo que realmente se hizo. La tipología definitiva es la de la intervención realizada."
+    },
+    {
+     "p": "B",
+     "t": "Hay unas etiquetas que ponen \"General\"."
+    },
+    {
+     "p": "A",
+     "t": "Son un puente con el ciento doce. SITREM no te deja cerrar con ellas. No las confundas con \"Otros\", que sí vale cuando no hay una rama específica."
+    },
+    {
+     "p": "B",
+     "t": "Vamos a la lógica."
+    },
+    {
+     "p": "A",
+     "t": "Primera pregunta, siempre la misma. ¿Es una intervención única o hay varias cosas distintas?"
+    },
+    {
+     "p": "B",
+     "t": "Un incendio en un piso con dos personas rescatadas. Hay fuego y hay rescate. Varias."
+    },
+    {
+     "p": "A",
+     "t": "Ojo. Es única. El rescate es algo normal y previsible en un incendio de vivienda, así que la etiqueta es incendio."
+    },
+    {
+     "p": "B",
+     "t": "Entonces, ¿cuándo gana el salvamento?"
+    },
+    {
+     "p": "A",
+     "t": "Cuando no está claro el grupo. El orden de prioridad es salvamento, incendio, asistencia técnica y otros."
+    },
+    {
+     "p": "B",
+     "t": "Vale. ¿Y si de verdad son varias cosas?"
+    },
+    {
+     "p": "A",
+     "t": "Segunda pregunta. ¿Se resuelven con el mismo tipo de recursos? Si es que sí, manda la gravedad: personas, animales y bienes, por ese orden. Si es que no, manda la etiqueta que tuvo más recursos en C tres."
+    },
+    {
+     "p": "B",
+     "t": "Ponme el del contenedor, que me gusta."
+    },
+    {
+     "p": "A",
+     "t": "Arde un contenedor y pasa a un coche."
+    },
+    {
+     "p": "B",
+     "t": "Vehículo ligero."
+    },
+    {
+     "p": "A",
+     "t": "Del coche salta al toldo de una terraza."
+    },
+    {
+     "p": "B",
+     "t": "Uf. ¿Vivienda?"
+    },
+    {
+     "p": "A",
+     "t": "Solo se quemó el toldo. El coche vale más, así que sigue siendo vehículo ligero. Si hubiera afectado gravemente a la casa, entonces vivienda."
+    },
+    {
+     "p": "B",
+     "t": "Ahora el forestal con viviendas."
+    },
+    {
+     "p": "A",
+     "t": "Ahí los recursos son distintos. Si han trabajado más camiones forestales, forestal. Si han trabajado más bombas urbanas, vivienda. Cuentas recursos en C tres."
+    },
+    {
+     "p": "B",
+     "t": "Vamos con las trampas de examen."
+    },
+    {
+     "p": "A",
+     "t": "Te digo casos y tú contestas. Retirar un anillo del dedo de una persona."
+    },
+    {
+     "p": "B",
+     "t": "Asistencia técnica."
+    },
+    {
+     "p": "A",
+     "t": "Salvamento, rescate, otros. Cayó en dos mil veinticinco. Hay una persona a la que liberas de algo."
+    },
+    {
+     "p": "B",
+     "t": "Vaya. Otro."
+    },
+    {
+     "p": "A",
+     "t": "Un ciclista accidentado en una pista forestal de Batres, por debajo de mil metros."
+    },
+    {
+     "p": "B",
+     "t": "Rescate en montaña no, porque no llega a la altitud. ¿Otros?"
+    },
+    {
+     "p": "A",
+     "t": "Muy bien, salvamento, rescate, otros. También cayó. Y para la búsqueda en montaña se añade otra cifra: más de dos mil metros de distancia a cualquier casco urbano."
+    },
+    {
+     "p": "B",
+     "t": "Mil de altitud y dos mil al pueblo."
+    },
+    {
+     "p": "A",
+     "t": "Perfecto. Un centro de salud donde no se queda nadie ingresado, ¿qué uso tiene?"
+    },
+    {
+     "p": "B",
+     "t": "Hospitalario."
+    },
+    {
+     "p": "A",
+     "t": "Administrativo. El hospitalario exige hospitalización de veinticuatro horas. Y por eso una residencia de mayores sí es hospitalaria."
+    },
+    {
+     "p": "B",
+     "t": "Eso me lo apunto en grande."
+    },
+    {
+     "p": "A",
+     "t": "Ahora, el grupo CECOP. Es para lo que resuelves tú desde la sala, sin mandar a nadie."
+    },
+    {
+     "p": "B",
+     "t": "Por ejemplo, un humo que coincide con una quema autorizada."
+    },
+    {
+     "p": "A",
+     "t": "Justo. CECOP, incendio, quema vegetal controlada. Pero si sale un camión y lo comprueba allí, ¿qué pones?"
+    },
+    {
+     "p": "B",
+     "t": "¿Falsa alarma?"
+    },
+    {
+     "p": "A",
+     "t": "Eso es, otros, falsa alarma. El mismo hecho cambia de etiqueta según haya salido un recurso o no."
+    },
+    {
+     "p": "B",
+     "t": "Y si nadie vigila esa quema..."
+    },
+    {
+     "p": "A",
+     "t": "Entonces es un incendio de vegetación. Último: se me ha cerrado la puerta con las llaves dentro y la sartén al fuego."
+    },
+    {
+     "p": "B",
+     "t": "Comida al fuego, conato."
+    },
+    {
+     "p": "A",
+     "t": "No. Lo que manda es entrar en la casa. Asistencia técnica, entrada en domicilio. Comida al fuego, sin puerta cerrada, sí es revisión conato."
+    },
+    {
+     "p": "B",
+     "t": "Entonces mi método es: única o múltiple, mismo recurso o distinto, y bajar hasta el último nivel."
+    },
+    {
+     "p": "A",
+     "t": "Y al final te preguntas si salió un recurso. Con esas cuatro preguntas resuelves casi todos los casos."
+    }
+   ]
+  }
+ ]
+}

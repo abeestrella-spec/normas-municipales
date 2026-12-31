@@ -1,0 +1,199 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "La sala por dentro: puestos, órdenes y presencia mínima",
+   "temas": {
+    "cam-operador": [
+     9
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Tema nueve, el funcionamiento de la sala. Imagina que entras en tu primera guardia y ves una pantalla llena de siglas."
+    },
+    {
+     "p": "B",
+     "t": "R dos, C tres, D cinco, PF. Me perdería en un minuto."
+    },
+    {
+     "p": "A",
+     "t": "Vamos a ordenarlas. La R es de radio. La D, de despacho. La C, de coordinación. Y el número es la zona: dos, tres o cuatro."
+    },
+    {
+     "p": "B",
+     "t": "Entonces D cinco y D seis, ¿qué zona llevan?"
+    },
+    {
+     "p": "A",
+     "t": "Esos son despachos adicionales. Los de radio y coordinación sí van siempre del dos al cuatro."
+    },
+    {
+     "p": "B",
+     "t": "¿Y en qué se diferencia una C de una D?"
+    },
+    {
+     "p": "A",
+     "t": "La C es un puesto con dos vidas. Mientras no se abre el canal de coordinación, hace de despacho, coge el teléfono. Cuando se abre el canal, pasa a hacer de radio."
+    },
+    {
+     "p": "B",
+     "t": "¿Y cuándo se abre?"
+    },
+    {
+     "p": "A",
+     "t": "De manera ordinaria, cuando se activa un jefe a la intervención. Se avisa por el canal operativo de la zona y se dice a los recursos que pasen al de coordinación."
+    },
+    {
+     "p": "B",
+     "t": "Entendido. ¿Alguna radio tiene algo especial?"
+    },
+    {
+     "p": "A",
+     "t": "R cuatro. Emite los comunicados de difusión a todos los parques. Cayó en el examen de dos mil veinticinco, como pregunta de reserva."
+    },
+    {
+     "p": "B",
+     "t": "Apuntado. ¿Y los puestos forestales?"
+    },
+    {
+     "p": "A",
+     "t": "V uno y V dos atienden la red de vigilancia, siempre de día y solo cuando la red funciona. PF lleva la prevención forestal, y solo hay uno."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién los ocupa?"
+    },
+    {
+     "p": "A",
+     "t": "Preferentemente los TEII. Y aquí tienes otra pregunta que ya cayó: un TEII en prevención forestal, ¿despacha llamadas?"
+    },
+    {
+     "p": "B",
+     "t": "Supongo que si hay mucho trabajo, sí."
+    },
+    {
+     "p": "A",
+     "t": "No. En ningún caso según el anexo. Un operador en ese mismo puesto sí puede despachar."
+    },
+    {
+     "p": "B",
+     "t": "Vale, depende de quién lo ocupe. ¿Y los ATP?"
+    },
+    {
+     "p": "A",
+     "t": "Atienden a los parques. Un parque llama porque necesita el taller, o el almacén. Lo que nunca atienden es una emergencia del ciento doce. Y solo se cubren si hay más de tres TEII, o con operadores con limitación de funciones."
+    },
+    {
+     "p": "B",
+     "t": "Ahora la parte que me da miedo, la lista de cobertura."
+    },
+    {
+     "p": "A",
+     "t": "Va por bloques. Primero las tres radios. Luego las tres coordinaciones. Después PF, V uno y AP. Y al final los despachos, con V dos colado entre D dos y D tres."
+    },
+    {
+     "p": "B",
+     "t": "Radios, coordinaciones, PF, V uno, AP, D dos, V dos, D tres, cuatro, cinco y seis."
+    },
+    {
+     "p": "A",
+     "t": "Eso es. Ahora, no la confundas con la de movilización, que es quién sale de la sala para apoyar en el lugar."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién sale primero?"
+    },
+    {
+     "p": "A",
+     "t": "El segundo Jefe de Sala, si lo hay. Si no, D cinco, D seis, D dos, D tres, D cuatro. Después PF y las coordinaciones. Tiene sentido: sale antes quien menos falta hace en sala."
+    },
+    {
+     "p": "B",
+     "t": "Y las radios no salen."
+    },
+    {
+     "p": "A",
+     "t": "No aparecen en la lista. Vamos con la presencia mínima, que se pregunta con números."
+    },
+    {
+     "p": "B",
+     "t": "Tres, seis y todos."
+    },
+    {
+     "p": "A",
+     "t": "Calma, tres. Moderada, seis. Intensa, todo el personal de guardia. El truco está en una letra. En calma basta que haya menos de diez recursos o menos de tres servicios. En moderada tiene que haber diez o más recursos y tres o más servicios."
+    },
+    {
+     "p": "B",
+     "t": "A ver un caso."
+    },
+    {
+     "p": "A",
+     "t": "Quince recursos trabajando en dos servicios."
+    },
+    {
+     "p": "B",
+     "t": "Más de diez recursos, moderada."
+    },
+    {
+     "p": "A",
+     "t": "Mira los servicios. Son dos. Menos de tres. En calma basta una condición, así que es calma: tres personas."
+    },
+    {
+     "p": "B",
+     "t": "Vaya. Otro."
+    },
+    {
+     "p": "A",
+     "t": "Cinco recursos en C dos, cinco en C tres y cuatro servicios."
+    },
+    {
+     "p": "B",
+     "t": "Diez recursos y cuatro servicios. Se cumplen las dos. Moderada, seis."
+    },
+    {
+     "p": "A",
+     "t": "Esa fue la del examen. Y para la intensa, más de veinte y más de diez. Veinte justos no llegan."
+    },
+    {
+     "p": "B",
+     "t": "¿Y quién decide dónde se sienta cada uno?"
+    },
+    {
+     "p": "A",
+     "t": "El Jefe de Sala. Los despachos y los ATP los cambia con libertad. Los demás, con motivos justificados."
+    },
+    {
+     "p": "B",
+     "t": "¿Y si hay un conflicto con un compañero?"
+    },
+    {
+     "p": "A",
+     "t": "Se comunica antes de que empeore, a los superiores y también a los Delegados de Prevención. No te dejes a los delegados, que la pregunta iba por ahí."
+    },
+    {
+     "p": "B",
+     "t": "Última duda. ¿Se puede comer en la sala?"
+    },
+    {
+     "p": "A",
+     "t": "Como norma general, no. Para eso está la Sala de Operadores. Beber o tomar algo rápido, sí. Y comer en el puesto, solo de forma excepcional y con autorización del Jefe de Sala o de J dos."
+    },
+    {
+     "p": "B",
+     "t": "Me quedo con tres cosas: las dos listas, la o y la y, y que un TEII no despacha."
+    },
+    {
+     "p": "A",
+     "t": "Con eso llegas muy bien al examen."
+    }
+   ]
+  }
+ ]
+}

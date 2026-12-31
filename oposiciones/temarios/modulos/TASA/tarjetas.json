@@ -1,0 +1,242 @@
+[
+ {
+  "id": "TASA-001",
+  "pregunta": "¿Qué regula la Ordenanza Fiscal n.º 12?",
+  "respuesta": "La tasa por el servicio de extinción de incendios",
+  "cita": "Ordenanza Fiscal 12",
+  "seccion": "1. De qué trata",
+  "nivel": "basico"
+ },
+ {
+  "id": "TASA-002",
+  "pregunta": "¿Qué es una tasa?",
+  "respuesta": "Lo que se paga por un servicio público que te beneficia en concreto",
+  "cita": "Ordenanza Fiscal 12",
+  "seccion": "1. De qué trata",
+  "nivel": "basico"
+ },
+ {
+  "id": "TASA-003",
+  "pregunta": "¿Se cobra la limpieza de la calzada tras un accidente?",
+  "respuesta": "Sí (cayó en 2025)",
+  "cita": "Ordenanza Fiscal 12, art. 2",
+  "seccion": "2. Qué se cobra",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TASA-004",
+  "pregunta": "¿Se cobra la prevención general de incendios?",
+  "respuesta": "No",
+  "cita": "Ordenanza Fiscal 12, art. 2",
+  "seccion": "3. Qué no se cobra",
+  "nivel": "basico"
+ },
+ {
+  "id": "TASA-005",
+  "pregunta": "¿Se cobra un servicio en beneficio de la generalidad?",
+  "respuesta": "No",
+  "cita": "Ordenanza Fiscal 12, art. 2",
+  "seccion": "3. Qué no se cobra",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-006",
+  "pregunta": "¿Se cobra en una catástrofe oficialmente declarada?",
+  "respuesta": "No",
+  "cita": "Ordenanza Fiscal 12, art. 2",
+  "seccion": "3. Qué no se cobra",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-007",
+  "pregunta": "¿Se cobra el achique si se rompe una tubería municipal?",
+  "respuesta": "No (cayó en 2023)",
+  "cita": "Ordenanza Fiscal 12, art. 6",
+  "seccion": "3. Qué no se cobra",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TASA-008",
+  "pregunta": "¿Y si la tubería rota es de un vecino?",
+  "respuesta": "Sí, se cobra el achique",
+  "cita": "Ordenanza Fiscal 12, art. 6",
+  "seccion": "3. Qué no se cobra",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TASA-009",
+  "pregunta": "¿Quién es el contribuyente, como regla general?",
+  "respuesta": "El usuario de la finca siniestrada",
+  "cita": "Ordenanza Fiscal 12, art. 3",
+  "seccion": "4. Quién paga",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-010",
+  "pregunta": "¿Paga el inquilino?",
+  "respuesta": "Puede ser contribuyente, como usuario de la finca",
+  "cita": "Ordenanza Fiscal 12, art. 3",
+  "seccion": "4. Quién paga",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-011",
+  "pregunta": "¿Quién paga en un rescate?",
+  "respuesta": "La persona en cuyo interés se hizo",
+  "cita": "Ordenanza Fiscal 12, art. 3",
+  "seccion": "4. Quién paga",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-012",
+  "pregunta": "¿Quién es sustituto del contribuyente en un incendio?",
+  "respuesta": "La compañía aseguradora del riesgo",
+  "cita": "Ordenanza Fiscal 12, art. 3",
+  "seccion": "4. Quién paga",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TASA-013",
+  "pregunta": "¿Quién está exento?",
+  "respuesta": "Personas en precariedad económica o exclusión social",
+  "cita": "Ordenanza Fiscal 12, art. 5",
+  "seccion": "4. Quién paga",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-014",
+  "pregunta": "¿Qué documento prueba esa exención?",
+  "respuesta": "Un informe de Servicios Sociales",
+  "cita": "Ordenanza Fiscal 12, art. 5",
+  "seccion": "4. Quién paga",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-015",
+  "pregunta": "¿Cuándo se devenga la tasa?",
+  "respuesta": "Cuando la dotación sale del Parque (cayó en 2025)",
+  "cita": "Ordenanza Fiscal 12, art. 7",
+  "seccion": "5. Cuándo nace la obligación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TASA-016",
+  "pregunta": "¿Se debe la tasa desde que suena el aviso?",
+  "respuesta": "No, desde que sale la dotación",
+  "cita": "Ordenanza Fiscal 12, art. 7",
+  "seccion": "5. Cuándo nace la obligación",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TASA-017",
+  "pregunta": "Tarifa de apertura de puerta con riesgo",
+  "respuesta": "103,65 euros",
+  "cita": "Ordenanza Fiscal 12, art. 6",
+  "seccion": "6. Las tarifas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TASA-018",
+  "pregunta": "Tarifa de apertura de puerta sin riesgo",
+  "respuesta": "246,12 euros",
+  "cita": "Ordenanza Fiscal 12, art. 6",
+  "seccion": "6. Las tarifas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "TASA-019",
+  "pregunta": "Tarifa de achique de agua",
+  "respuesta": "369,20 euros por hora o fracción",
+  "cita": "Ordenanza Fiscal 12, art. 6",
+  "seccion": "6. Las tarifas",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-020",
+  "pregunta": "Tarifa de saneamiento de fachadas",
+  "respuesta": "369,20 euros por hora o fracción",
+  "cita": "Ordenanza Fiscal 12, art. 6",
+  "seccion": "6. Las tarifas",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-021",
+  "pregunta": "Tarifa por accidente de tráfico",
+  "respuesta": "369,20 euros por hora o fracción",
+  "cita": "Ordenanza Fiscal 12, art. 6",
+  "seccion": "6. Las tarifas",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-022",
+  "pregunta": "Tarifa por alarma descontrolada",
+  "respuesta": "246,12 euros por hora o fracción",
+  "cita": "Ordenanza Fiscal 12, art. 6",
+  "seccion": "6. Las tarifas",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-023",
+  "pregunta": "Tarifa por rescate en ascensor",
+  "respuesta": "246,12 euros",
+  "cita": "Ordenanza Fiscal 12, art. 6",
+  "seccion": "6. Las tarifas",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-024",
+  "pregunta": "Tarifa del agua a cisternas particulares",
+  "respuesta": "14,78 euros por metro cúbico",
+  "cita": "Ordenanza Fiscal 12, art. 6",
+  "seccion": "6. Las tarifas",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-025",
+  "pregunta": "¿Cuánto suma el segundo vehículo en otros servicios?",
+  "respuesta": "103,65 euros",
+  "cita": "Ordenanza Fiscal 12, art. 6",
+  "seccion": "6. Las tarifas",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-026",
+  "pregunta": "¿Cuánto cuesta implantar un plan de autoprotección, hasta 10 personas?",
+  "respuesta": "229,77 euros",
+  "cita": "Ordenanza Fiscal 12, art. 6",
+  "seccion": "7. Cursos en el Parque",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-027",
+  "pregunta": "¿Quién certifica los datos para liquidar?",
+  "respuesta": "El Parque de Bomberos",
+  "cita": "Ordenanza Fiscal 12, art. 8",
+  "seccion": "8. Cómo se cobra",
+  "nivel": "basico"
+ },
+ {
+  "id": "TASA-028",
+  "pregunta": "¿Quién practica la liquidación?",
+  "respuesta": "El Ayuntamiento",
+  "cita": "Ordenanza Fiscal 12, art. 8",
+  "seccion": "8. Cómo se cobra",
+  "nivel": "basico"
+ },
+ {
+  "id": "TASA-029",
+  "pregunta": "¿Qué ley se aplica a las sanciones?",
+  "respuesta": "La Ley General Tributaria",
+  "cita": "Ordenanza Fiscal 12, art. 9",
+  "seccion": "8. Cómo se cobra",
+  "nivel": "clave"
+ },
+ {
+  "id": "TASA-030",
+  "pregunta": "¿Dónde se comprueban los importes vigentes?",
+  "respuesta": "En la web de OAGER",
+  "cita": "OAGER",
+  "seccion": "1. De qué trata",
+  "nivel": "basico"
+ }
+]

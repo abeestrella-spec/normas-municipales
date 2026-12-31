@@ -1,0 +1,230 @@
+[
+ {
+  "id": "CALOR-N001",
+  "oficial": false,
+  "enunciado": "Un cazo con agua hierve a 100 °C. Se le sigue dando calor. La temperatura del agua:",
+  "opciones": {
+   "a": "Sube a 120 °C.",
+   "b": "Baja poco a poco.",
+   "c": "Se mantiene en 100 °C.",
+   "d": "Se dobla cada minuto."
+  },
+  "correcta": "c",
+  "cita": "Física básica",
+  "explicacion": "El calor latente se gasta en hacer vapor, no en subir grados.",
+  "temas": {
+   "ayto-salamanca-bombero": 18,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "CALOR-N002",
+  "oficial": false,
+  "enunciado": "¿Cuántos kelvin son 27 °C?",
+  "opciones": {
+   "a": "300.",
+   "b": "246.",
+   "c": "127.",
+   "d": "327."
+  },
+  "correcta": "a",
+  "cita": "Física básica",
+  "explicacion": "Se suma 273.",
+  "temas": {
+   "ayto-salamanca-bombero": 18,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "CALOR-N003",
+  "oficial": false,
+  "enunciado": "¿Qué absorbe más energía en un kilo de agua?",
+  "opciones": {
+   "a": "Calentarla de 20 a 100 °C.",
+   "b": "Fundirla desde hielo a 0 °C.",
+   "c": "Calentarla de 10 a 20 °C.",
+   "d": "Hacerla vapor a 100 °C."
+  },
+  "correcta": "d",
+  "cita": "Física básica",
+  "explicacion": "2.257 kJ frente a unos 334 kJ en los dos primeros casos.",
+  "temas": {
+   "ayto-salamanca-bombero": 18,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "CALOR-N004",
+  "oficial": false,
+  "enunciado": "El calor del sol llega a la Tierra por:",
+  "opciones": {
+   "a": "Convección.",
+   "b": "Radiación.",
+   "c": "Conducción.",
+   "d": "Proyección."
+  },
+  "correcta": "b",
+  "cita": "Física básica",
+  "explicacion": "Es la única forma que no necesita materia.",
+  "temas": {
+   "ayto-salamanca-bombero": 18,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "CALOR-N005",
+  "oficial": false,
+  "enunciado": "Una viga de acero caliente empuja la pared del edificio porque:",
+  "opciones": {
+   "a": "Se funde.",
+   "b": "Se dilata.",
+   "c": "Se sublima.",
+   "d": "Se condensa."
+  },
+  "correcta": "b",
+  "cita": "Física básica",
+  "explicacion": "Una de 10 metros puede crecer unos 6 cm con una subida de 500 °C.",
+  "temas": {
+   "ayto-salamanca-bombero": 18,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "CALOR-N006",
+  "oficial": false,
+  "enunciado": "Un fuego pasa de una sala a otra por una tubería metálica. Es un caso de:",
+  "opciones": {
+   "a": "Convección.",
+   "b": "Radiación.",
+   "c": "Sublimación.",
+   "d": "Conducción."
+  },
+  "correcta": "d",
+  "cita": "Física básica",
+  "explicacion": "El calor viaja por el metal, por contacto.",
+  "temas": {
+   "ayto-salamanca-bombero": 18,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "CALOR-N007",
+  "oficial": false,
+  "enunciado": "El paso directo de sólido a gas se llama:",
+  "opciones": {
+   "a": "Sublimación.",
+   "b": "Fusión.",
+   "c": "Condensación.",
+   "d": "Ebullición."
+  },
+  "correcta": "a",
+  "cita": "Física básica",
+  "explicacion": "Fusión es pasar de sólido a líquido.",
+  "temas": {
+   "ayto-salamanca-bombero": 18,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "CALOR-N008",
+  "oficial": false,
+  "enunciado": "Una explosión con un frente de llama más lento que el sonido es una:",
+  "opciones": {
+   "a": "Detonación.",
+   "b": "Sublimación.",
+   "c": "Deflagración.",
+   "d": "Oxidación lenta."
+  },
+  "correcta": "c",
+  "cita": "Teoría del fuego",
+  "explicacion": "La detonación supera la velocidad del sonido.",
+  "temas": {
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "CALOR-N009",
+  "oficial": false,
+  "enunciado": "Según la escala de los manuales, un fuego de 50 m² es:",
+  "opciones": {
+   "a": "Grande.",
+   "b": "Pequeño.",
+   "c": "Mediano.",
+   "d": "De envergadura."
+  },
+  "correcta": "a",
+  "cita": "Manuales de formación",
+  "explicacion": "Grande va de 10 a 100 metros cuadrados.",
+  "temas": {
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "CALOR-N010",
+  "oficial": false,
+  "enunciado": "Un escape de gasóleo sigue echando combustible al fuego. Según su forma, el fuego es:",
+  "opciones": {
+   "a": "Plano.",
+   "b": "Interno.",
+   "c": "Vertical.",
+   "d": "Alimentado."
+  },
+  "correcta": "d",
+  "cita": "Teoría del fuego",
+  "explicacion": "Primero hay que cortar la fuga.",
+  "temas": {
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "CALOR-N011",
+  "oficial": false,
+  "enunciado": "El óxido que sale en una reja de hierro es un ejemplo de:",
+  "opciones": {
+   "a": "Deflagración.",
+   "b": "Combustión con llama.",
+   "c": "Oxidación lenta.",
+   "d": "Fuego interno."
+  },
+  "correcta": "c",
+  "cita": "Teoría del fuego",
+  "explicacion": "Es una oxidación sin luz ni calor que se note.",
+  "temas": {
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ },
+ {
+  "id": "CALOR-N012",
+  "oficial": false,
+  "enunciado": "¿Qué fuego arde dentro de una bala de paja, sin verse fuera?",
+  "opciones": {
+   "a": "Plano.",
+   "b": "Interno.",
+   "c": "Vertical.",
+   "d": "Alimentado."
+  },
+  "correcta": "b",
+  "cita": "Teoría del fuego",
+  "explicacion": "Hay que abrir la bala para apagarlo.",
+  "temas": {
+   "ayto-salamanca-bombero": 19,
+   "asturias-bombero": 15
+  },
+  "probable": true
+ }
+]

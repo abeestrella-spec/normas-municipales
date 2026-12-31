@@ -1,0 +1,91 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "Mecánica de un camión, sin miedo",
+   "temas": {
+    "cam-bombero": [
+     10
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Hola, Marcos. Hoy abrimos el capó."
+    },
+    {
+     "p": "B",
+     "t": "Yo sé poco de mecánica. Ve despacio."
+    },
+    {
+     "p": "A",
+     "t": "Piensa en una bici. El pistón es tu rodilla, que sube y baja. La biela es la pierna. El cigüeñal son los pedales, que giran."
+    },
+    {
+     "p": "B",
+     "t": "¡Qué fácil! ¿Y las partes de la biela?"
+    },
+    {
+     "p": "A",
+     "t": "Pie, cuerpo y cabeza. El pie va con el pistón y la cabeza, con el cigüeñal. Cayó."
+    },
+    {
+     "p": "B",
+     "t": "¿Y la inyección directa?"
+    },
+    {
+     "p": "A",
+     "t": "El gasóleo entra directamente en la cámara de compresión."
+    },
+    {
+     "p": "B",
+     "t": "Voy a tocar los cables. ¿Qué desconecto?"
+    },
+    {
+     "p": "A",
+     "t": "El polo negativo, siempre primero."
+    },
+    {
+     "p": "B",
+     "t": "¿Por qué el camión lleva dos baterías?"
+    },
+    {
+     "p": "A",
+     "t": "Doce y doce, en serie, son veinticuatro voltios."
+    },
+    {
+     "p": "B",
+     "t": "¿Cuánta energía se va por la refrigeración?"
+    },
+    {
+     "p": "A",
+     "t": "Un veinticinco por ciento, más o menos."
+    },
+    {
+     "p": "B",
+     "t": "Vamos a los frenos. ABS y ASR me suenan igual."
+    },
+    {
+     "p": "A",
+     "t": "El ABS evita que la rueda se bloquee al frenar. El ASR evita que patine al acelerar."
+    },
+    {
+     "p": "B",
+     "t": "¿Y el número treinta y cinco veintidós del neumático?"
+    },
+    {
+     "p": "A",
+     "t": "La semana treinta y cinco del año dos mil veintidós."
+    },
+    {
+     "p": "B",
+     "t": "Pues ya no me da miedo el capó."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,914 @@
+[
+ {
+  "id": "RBQ2-F001",
+  "enunciado": "El ADR regula el transporte de mercancías peligrosas por:",
+  "opciones": {
+   "a": "Ferrocarril.",
+   "b": "Mar.",
+   "c": "Aire.",
+   "d": "Carretera."
+  },
+  "correcta": "d",
+  "cita": "ADR",
+  "explicacion": "Es un acuerdo europeo.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F002",
+  "enunciado": "La gasolina pertenece a la clase del ADR:",
+  "opciones": {
+   "a": "2.",
+   "b": "3.",
+   "c": "4.1.",
+   "d": "5.1."
+  },
+  "correcta": "b",
+  "cita": "ADR, clases",
+  "explicacion": "Líquidos inflamables.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F003",
+  "enunciado": "Las materias que en contacto con el agua desprenden gases inflamables son de clase:",
+  "opciones": {
+   "a": "4.1.",
+   "b": "4.2.",
+   "c": "4.3.",
+   "d": "5.2."
+  },
+  "correcta": "c",
+  "cita": "ADR, clases",
+  "explicacion": "Por ejemplo, el carburo cálcico.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F004",
+  "enunciado": "Las materias que pueden inflamarse espontáneamente son de clase:",
+  "opciones": {
+   "a": "4.1.",
+   "b": "4.2.",
+   "c": "4.3.",
+   "d": "5.1."
+  },
+  "correcta": "b",
+  "cita": "ADR, clases",
+  "explicacion": "Por ejemplo, el fósforo blanco.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F005",
+  "enunciado": "El ácido sulfúrico pertenece a la clase:",
+  "opciones": {
+   "a": "8.",
+   "b": "9.",
+   "c": "5.1.",
+   "d": "6.1."
+  },
+  "correcta": "a",
+  "cita": "ADR, clases",
+  "explicacion": "Materias corrosivas.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F006",
+  "enunciado": "Las materias infecciosas son de la clase:",
+  "opciones": {
+   "a": "7.",
+   "b": "9.",
+   "c": "6.1.",
+   "d": "6.2."
+  },
+  "correcta": "d",
+  "cita": "ADR, clases",
+  "explicacion": "La 6.1 es la de las tóxicas.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F007",
+  "enunciado": "Las pilas de litio se incluyen en la clase:",
+  "opciones": {
+   "a": "1.",
+   "b": "8.",
+   "c": "9.",
+   "d": "4.3."
+  },
+  "correcta": "c",
+  "cita": "ADR, clases",
+  "explicacion": "Con etiqueta 9A.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F008",
+  "enunciado": "El riesgo de proyección sin explosión en masa corresponde a la división:",
+  "opciones": {
+   "a": "1.1.",
+   "b": "1.2.",
+   "c": "1.3.",
+   "d": "1.4."
+  },
+  "correcta": "b",
+  "cita": "ADR, clase 1",
+  "explicacion": "Cayó en 2026.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F009",
+  "enunciado": "Los explosivos con riesgo de explosión en masa y muy poco sensibles son de la división:",
+  "opciones": {
+   "a": "1.1.",
+   "b": "1.4.",
+   "c": "1.5.",
+   "d": "1.6."
+  },
+  "correcta": "c",
+  "cita": "ADR, clase 1",
+  "explicacion": "La 1.6 no tiene explosión en masa.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F010",
+  "enunciado": "La división 1.4 se caracteriza por:",
+  "opciones": {
+   "a": "Riesgo de incendio con onda ligera.",
+   "b": "Explosión en masa.",
+   "c": "Un riesgo pequeño limitado al bulto.",
+   "d": "Proyección a distancia."
+  },
+  "correcta": "c",
+  "cita": "ADR, clase 1",
+  "explicacion": "La 1.3 es la de incendio.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F011",
+  "enunciado": "En el código de clasificación de un explosivo, la letra indica:",
+  "opciones": {
+   "a": "El peso.",
+   "b": "El país de origen.",
+   "c": "La división.",
+   "d": "El grupo de compatibilidad."
+  },
+  "correcta": "d",
+  "cita": "ADR, clase 1",
+  "explicacion": "La división es el número.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F012",
+  "enunciado": "Un gas es licuado a baja presión si su temperatura crítica es:",
+  "opciones": {
+   "a": "Superior a +65 °C.",
+   "b": "De −50 a +65 °C.",
+   "c": "Inferior a −50 °C.",
+   "d": "De 0 °C."
+  },
+  "correcta": "a",
+  "cita": "ADR, clase 2",
+  "explicacion": "De −50 a +65 es a alta presión.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F013",
+  "enunciado": "El gas que adormece el olfato, según el temario, es:",
+  "opciones": {
+   "a": "El amoniaco.",
+   "b": "El butano.",
+   "c": "El fosgeno.",
+   "d": "El cloro."
+  },
+  "correcta": "c",
+  "cita": "ADR, clase 2",
+  "explicacion": "Dejar de olerlo no indica que haya desaparecido.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F014",
+  "enunciado": "Un gas mantenido líquido por el frío se clasifica como:",
+  "opciones": {
+   "a": "Licuado a baja presión.",
+   "b": "Disuelto.",
+   "c": "Licuado refrigerado.",
+   "d": "Comprimido."
+  },
+  "correcta": "c",
+  "cita": "ADR, clase 2",
+  "explicacion": "Es el criogénico.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F015",
+  "enunciado": "Un gas se considera inflamable si arde en mezclas con aire de:",
+  "opciones": {
+   "a": "13 % o menos.",
+   "b": "20 % o más.",
+   "c": "30 % exactamente.",
+   "d": "50 % o menos."
+  },
+  "correcta": "a",
+  "cita": "ADR, clase 2",
+  "explicacion": "O si su rango es de al menos 12 puntos.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F016",
+  "enunciado": "El cloro, respecto al aire, es:",
+  "opciones": {
+   "a": "Igual de denso.",
+   "b": "Inodoro y más ligero.",
+   "c": "Más ligero.",
+   "d": "Más pesado."
+  },
+  "correcta": "d",
+  "cita": "ADR, clase 2",
+  "explicacion": "Se acumula en zonas bajas.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F017",
+  "enunciado": "Las materias de clase 3 tienen un punto de inflamación máximo de:",
+  "opciones": {
+   "a": "23 °C.",
+   "b": "35 °C.",
+   "c": "60 °C.",
+   "d": "100 °C."
+  },
+  "correcta": "c",
+  "cita": "ADR, clase 3",
+  "explicacion": "Líquidos inflamables.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F018",
+  "enunciado": "Una materia pirofórica se inflama en contacto con el aire en:",
+  "opciones": {
+   "a": "1 hora.",
+   "b": "5 minutos.",
+   "c": "24 horas.",
+   "d": "30 minutos."
+  },
+  "correcta": "b",
+  "cita": "ADR, clase 4.2",
+  "explicacion": "Aunque la cantidad sea pequeña.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F019",
+  "enunciado": "Una materia comburente se caracteriza por:",
+  "opciones": {
+   "a": "Reaccionar con el agua.",
+   "b": "Aportar oxígeno y avivar el fuego.",
+   "c": "Arder siempre por sí misma.",
+   "d": "Ser radiactiva."
+  },
+  "correcta": "b",
+  "cita": "ADR, clase 5.1",
+  "explicacion": "No tiene por qué arder.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F020",
+  "enunciado": "Los peróxidos orgánicos son peligrosos porque:",
+  "opciones": {
+   "a": "Se congelan fácilmente.",
+   "b": "Contienen oxidante y combustible a la vez.",
+   "c": "Solo arden con agua.",
+   "d": "Son inertes."
+  },
+  "correcta": "b",
+  "cita": "ADR, clase 5.2",
+  "explicacion": "Reaccionan consigo mismos.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F021",
+  "enunciado": "Una materia que destruye la piel en 3 minutos o menos es:",
+  "opciones": {
+   "a": "Menos corrosiva.",
+   "b": "Corrosiva.",
+   "c": "Irritante.",
+   "d": "Muy corrosiva."
+  },
+  "correcta": "d",
+  "cita": "ADR, clase 8",
+  "explicacion": "De 3 a 60 minutos, corrosiva.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F022",
+  "enunciado": "El código M4 de la clase 9 corresponde a:",
+  "opciones": {
+   "a": "Las dioxinas.",
+   "b": "Los aparatos de salvamento.",
+   "c": "Las pilas de litio.",
+   "d": "El amianto."
+  },
+  "correcta": "c",
+  "cita": "ADR, clase 9",
+  "explicacion": "M1 es el polvo fino, como el amianto.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F023",
+  "enunciado": "En la clase 6.2, los desechos clínicos llevan el código:",
+  "opciones": {
+   "a": "I3.",
+   "b": "I2.",
+   "c": "I1.",
+   "d": "I4."
+  },
+  "correcta": "a",
+  "cita": "ADR, clase 6.2",
+  "explicacion": "I1 es para personas e I2, solo animales.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F024",
+  "enunciado": "Según el temario, sobre la piel son más peligrosas:",
+  "opciones": {
+   "a": "Los ácidos.",
+   "b": "Las sales.",
+   "c": "Los neutros.",
+   "d": "Las bases."
+  },
+  "correcta": "d",
+  "cita": "ADR, clase 8",
+  "explicacion": "Disuelven las proteínas.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F025",
+  "enunciado": "Una cisterna con parasol transporta normalmente:",
+  "opciones": {
+   "a": "Un líquido corrosivo.",
+   "b": "Un gas criogénico.",
+   "c": "Un sólido.",
+   "d": "Un gas licuado."
+  },
+  "correcta": "d",
+  "cita": "Identificación de cisternas",
+  "explicacion": "El criogénico lleva armario trasero.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F026",
+  "enunciado": "Una cisterna con conos centrales y tolva de descarga transporta:",
+  "opciones": {
+   "a": "Un gas licuado.",
+   "b": "Un líquido inflamable.",
+   "c": "Un gas.",
+   "d": "Un sólido."
+  },
+  "correcta": "d",
+  "cita": "Identificación de cisternas",
+  "explicacion": "En forma pulverulenta o granulada.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F027",
+  "enunciado": "La presencia de cubetos y bocas de hombre indica que la cisterna lleva:",
+  "opciones": {
+   "a": "Un gas.",
+   "b": "Explosivos.",
+   "c": "Un sólido.",
+   "d": "Un líquido."
+  },
+  "correcta": "d",
+  "cita": "Identificación de cisternas",
+  "explicacion": "También el fondo plano.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F028",
+  "enunciado": "Los fondos semiesféricos y una superficie lisa son propios de las cisternas de:",
+  "opciones": {
+   "a": "Sólidos.",
+   "b": "Residuos clínicos.",
+   "c": "Gases.",
+   "d": "Líquidos."
+  },
+  "correcta": "c",
+  "cita": "Identificación de cisternas",
+  "explicacion": "Soportan presión.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F029",
+  "enunciado": "Las dimensiones normales del panel naranja son:",
+  "opciones": {
+   "a": "50 × 40 cm.",
+   "b": "25 × 25 cm.",
+   "c": "30 × 12 cm.",
+   "d": "40 × 30 cm."
+  },
+  "correcta": "d",
+  "cita": "ADR, panel naranja",
+  "explicacion": "30 × 12 si no cabe.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F030",
+  "enunciado": "En el panel naranja, el número de peligro se sitúa:",
+  "opciones": {
+   "a": "Abajo.",
+   "b": "En el reverso.",
+   "c": "A la izquierda.",
+   "d": "Arriba."
+  },
+  "correcta": "d",
+  "cita": "ADR, panel naranja",
+  "explicacion": "Abajo va el número ONU.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F031",
+  "enunciado": "El número ONU 1203 corresponde a:",
+  "opciones": {
+   "a": "El queroseno.",
+   "b": "La acetona.",
+   "c": "La gasolina.",
+   "d": "El gasoil."
+  },
+  "correcta": "c",
+  "cita": "ADR, números ONU",
+  "explicacion": "1202 gasoil y 1223 queroseno.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F032",
+  "enunciado": "El número ONU tiene:",
+  "opciones": {
+   "a": "2 cifras.",
+   "b": "3 cifras.",
+   "c": "4 cifras.",
+   "d": "6 cifras."
+  },
+  "correcta": "c",
+  "cita": "ADR, panel naranja",
+  "explicacion": "El NIP tiene 2 o 3.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F033",
+  "enunciado": "En el número de peligro, la cifra 5 indica:",
+  "opciones": {
+   "a": "Materia corrosiva.",
+   "b": "Materia comburente.",
+   "c": "Materia tóxica.",
+   "d": "Líquido inflamable."
+  },
+  "correcta": "b",
+  "cita": "ADR, número de peligro",
+  "explicacion": "6 tóxica y 8 corrosiva.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F034",
+  "enunciado": "Una X delante del número de peligro significa que la materia:",
+  "opciones": {
+   "a": "Reacciona violentamente con el agua.",
+   "b": "No necesita panel.",
+   "c": "Es radiactiva.",
+   "d": "Es explosiva."
+  },
+  "correcta": "a",
+  "cita": "ADR, número de peligro",
+  "explicacion": "No se debe aplicar agua.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F035",
+  "enunciado": "La repetición de una cifra en el número de peligro indica:",
+  "opciones": {
+   "a": "Transporte en frío.",
+   "b": "Ausencia de peligro secundario.",
+   "c": "Mayor intensidad del peligro.",
+   "d": "Dos productos distintos."
+  },
+  "correcta": "c",
+  "cita": "ADR, número de peligro",
+  "explicacion": "Por ejemplo, 33 es muy inflamable.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F036",
+  "enunciado": "El número de peligro 333 identifica:",
+  "opciones": {
+   "a": "Un gas refrigerado.",
+   "b": "Una materia infecciosa.",
+   "c": "Un líquido pirofórico.",
+   "d": "Un peróxido orgánico."
+  },
+  "correcta": "c",
+  "cita": "ADR, número de peligro",
+  "explicacion": "606 es la infecciosa.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F037",
+  "enunciado": "El número de peligro 22 corresponde a:",
+  "opciones": {
+   "a": "Gas tóxico.",
+   "b": "Gas licuado refrigerado, asfixiante.",
+   "c": "Líquido corrosivo.",
+   "d": "Gas inflamable."
+  },
+  "correcta": "b",
+  "cita": "ADR, número de peligro",
+  "explicacion": "La cifra 2 es emanación de gas.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F038",
+  "enunciado": "El número de peligro 539 identifica:",
+  "opciones": {
+   "a": "Un líquido tóxico.",
+   "b": "Un sólido fundido.",
+   "c": "Un gas comburente.",
+   "d": "Un peróxido orgánico inflamable."
+  },
+  "correcta": "d",
+  "cita": "ADR, número de peligro",
+  "explicacion": "Cayó en 2019 y en 2026.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F039",
+  "enunciado": "La etiqueta de fondo azul con una llama corresponde a la clase:",
+  "opciones": {
+   "a": "2.1.",
+   "b": "4.2.",
+   "c": "4.3.",
+   "d": "5.1."
+  },
+  "correcta": "c",
+  "cita": "ADR, etiquetas",
+  "explicacion": "Azul, por el agua.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F040",
+  "enunciado": "La etiqueta de un gas no inflamable y no tóxico tiene fondo:",
+  "opciones": {
+   "a": "Rojo.",
+   "b": "Amarillo.",
+   "c": "Verde.",
+   "d": "Blanco."
+  },
+  "correcta": "c",
+  "cita": "ADR, etiquetas",
+  "explicacion": "Con una botella.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F041",
+  "enunciado": "La etiqueta con la mitad superior blanca y la inferior roja es la de la clase:",
+  "opciones": {
+   "a": "8.",
+   "b": "4.1.",
+   "c": "4.2.",
+   "d": "5.2."
+  },
+  "correcta": "c",
+  "cita": "ADR, etiquetas",
+  "explicacion": "La 4.1 lleva rayas rojas.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F042",
+  "enunciado": "La etiqueta del SGA que figura en los envases tiene el borde de color:",
+  "opciones": {
+   "a": "Naranja.",
+   "b": "Rojo.",
+   "c": "Negro.",
+   "d": "Azul."
+  },
+  "correcta": "b",
+  "cita": "SGA",
+  "explicacion": "Tiene seis elementos.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F043",
+  "enunciado": "Un vehículo que transporta bultos lleva:",
+  "opciones": {
+   "a": "Etiquetas en los cuatro lados.",
+   "b": "Panel con números en los laterales.",
+   "c": "Panel neutro delante y detrás.",
+   "d": "Ninguna señal."
+  },
+  "correcta": "c",
+  "cita": "ADR, señalización",
+  "explicacion": "Y ninguna etiqueta en el vehículo.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F044",
+  "enunciado": "Una cisterna con gasoil y gasolina a la vez puede llevar en el panel el número ONU de:",
+  "opciones": {
+   "a": "Ninguno.",
+   "b": "La gasolina.",
+   "c": "Ambos, sumados.",
+   "d": "El gasoil."
+  },
+  "correcta": "b",
+  "cita": "ADR, señalización",
+  "explicacion": "El de menor punto de inflamación: 1203.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F045",
+  "enunciado": "Una cisterna con un solo producto lleva los números:",
+  "opciones": {
+   "a": "Delante y detrás.",
+   "b": "Solo en la cabina.",
+   "c": "Solo en los laterales.",
+   "d": "Solo detrás."
+  },
+  "correcta": "a",
+  "cita": "ADR, señalización",
+  "explicacion": "En los laterales, solo etiquetas.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F046",
+  "enunciado": "En el transporte por carretera, la carta de porte va en:",
+  "opciones": {
+   "a": "El remolque.",
+   "b": "La cisterna.",
+   "c": "La empresa.",
+   "d": "La cabina."
+  },
+  "correcta": "d",
+  "cita": "ADR, documentación",
+  "explicacion": "Es responsabilidad del conductor.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F047",
+  "enunciado": "Las instrucciones escritas debe facilitarlas:",
+  "opciones": {
+   "a": "El destinatario.",
+   "b": "La Guardia Civil.",
+   "c": "El fabricante.",
+   "d": "El transportista."
+  },
+  "correcta": "d",
+  "cita": "ADR, documentación",
+  "explicacion": "Son cuatro páginas.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ },
+ {
+  "id": "RBQ2-F048",
+  "enunciado": "En el transporte marítimo, el documento de mercancías peligrosas es:",
+  "opciones": {
+   "a": "El permiso de circulación.",
+   "b": "El manifiesto de cargas.",
+   "c": "La ficha de seguridad.",
+   "d": "La carta de porte."
+  },
+  "correcta": "b",
+  "cita": "ADR, documentación",
+  "explicacion": "Está en el puente, a cargo del capitán.",
+  "temas": {
+   "cam-bombero": 22,
+   "ayto-salamanca-bombero": 30,
+   "asturias-bombero": 32
+  },
+  "probable": false
+ }
+]

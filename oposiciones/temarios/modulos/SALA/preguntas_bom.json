@@ -1,0 +1,801 @@
+[
+ {
+  "id": "SALA-F001",
+  "enunciado": "Según el Anexo 1, Funcionamiento de la Sala CECOP, las funciones de un puesto:",
+  "opciones": {
+   "a": "Solo pueden desplazarse en situación intensa.",
+   "b": "Pueden desplazarse a cualquier puesto físico.",
+   "c": "Solo pueden desplazarse con orden escrita de J1.",
+   "d": "Van ligadas siempre a un puesto físico concreto."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, principios generales",
+  "explicacion": "Los puestos son flexibles: la función no depende de la mesa.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F002",
+  "enunciado": "Las tareas asignadas a cada puesto de la sala de CECOP son, en general:",
+  "opciones": {
+   "a": "Exclusivas, salvo las de vigilancia.",
+   "b": "No exclusivas: se apoyan desde otros puestos según el personal y el momento.",
+   "c": "Exclusivas del trabajador que ocupa el puesto.",
+   "d": "Fijadas al inicio del año para toda la campaña."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, principios generales",
+  "explicacion": "Es la consecuencia práctica de la flexibilidad y la complementariedad.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F003",
+  "enunciado": "La organización de la Sala de CECOP busca, ante todo:",
+  "opciones": {
+   "a": "El menor número posible de trabajadores en sala.",
+   "b": "La mayor eficacia en la gestión de las alarmas y los servicios.",
+   "c": "La separación entre emergencias forestales y urbanas.",
+   "d": "La especialización de cada operador en un solo puesto."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, principios generales",
+  "explicacion": "De esa finalidad salen los tres principios.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F004",
+  "enunciado": "En la sala de CECOP, las siglas ATP corresponden a:",
+  "opciones": {
+   "a": "Atención a turnos y permisos.",
+   "b": "Atención telefónica a parques.",
+   "c": "Apoyo técnico provincial.",
+   "d": "Asistencia al traslado de pacientes."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, puestos",
+  "explicacion": "ATP1 y ATP2 atienden a los parques, nunca al 112.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F005",
+  "enunciado": "¿Qué indica el número en los puestos R, C y D 2, 3 y 4?",
+  "opciones": {
+   "a": "La categoría del trabajador.",
+   "b": "La zona.",
+   "c": "El turno de guardia.",
+   "d": "El orden de llegada a la sala."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, puestos",
+  "explicacion": "R2, C2 y D2 corresponden a la zona 2.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F006",
+  "enunciado": "¿Cuál de los siguientes puestos NO existe en la sala de CECOP?",
+  "opciones": {
+   "a": "V2.",
+   "b": "C4.",
+   "c": "R1.",
+   "d": "D6."
+  },
+  "correcta": "c",
+  "cita": "Tema 9, Anexo 1, puestos",
+  "explicacion": "Las radios son R2, R3 y R4.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F007",
+  "enunciado": "El puesto ITFSala tiene como cometido principal:",
+  "opciones": {
+   "a": "Dirigir el turno de operadores.",
+   "b": "Atender las llamadas de los parques.",
+   "c": "Asesorar en incendios forestales.",
+   "d": "Elaborar el Parte Resumen de Medios."
+  },
+  "correcta": "c",
+  "cita": "Tema 9, Anexo 1, puestos",
+  "explicacion": "Es el Técnico Forestal de Sala.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F008",
+  "enunciado": "La coordinación de guardia en la sala corresponde al puesto identificado como:",
+  "opciones": {
+   "a": "AP.",
+   "b": "J2.",
+   "c": "JSC.",
+   "d": "R2."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, puestos",
+  "explicacion": "JSC es la Jefatura de Sala; J2, la coordinación de guardia.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F009",
+  "enunciado": "La posición de J2 en la sala de CECOP es:",
+  "opciones": {
+   "a": "Única, aunque en casos excepcionales otra persona puede asumir parte de las tareas por delegación.",
+   "b": "Única, sin posibilidad de delegación.",
+   "c": "Rotatoria entre los operadores de radio.",
+   "d": "Doble: una para lo urbano y otra para lo forestal."
+  },
+  "correcta": "a",
+  "cita": "Tema 9, Anexo 1, J2",
+  "explicacion": "La delegación parcial solo cabe de forma excepcional.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F010",
+  "enunciado": "J1 se presenta en la sala durante una intervención. La responsabilidad de J2:",
+  "opciones": {
+   "a": "Se mantiene, salvo relevo u órdenes expresas.",
+   "b": "Cesa de forma automática.",
+   "c": "Pasa a la Jefatura de Sala.",
+   "d": "Queda en suspenso hasta que J1 se marche."
+  },
+  "correcta": "a",
+  "cita": "Tema 9, Anexo 1, J2",
+  "explicacion": "La presencia de J1 o J0 no descarga a J2 por sí sola.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F011",
+  "enunciado": "Si falta la Jefatura de Sala, sus funciones de coordinación de la sala las asume:",
+  "opciones": {
+   "a": "R4.",
+   "b": "El operador más antiguo.",
+   "c": "El puesto de apoyo.",
+   "d": "J2."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1, J2 y AP",
+  "explicacion": "A AP le toca lo administrativo y el relevo; a J2, la coordinación.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F012",
+  "enunciado": "Si falta la Jefatura de Sala, sus funciones administrativas las asume:",
+  "opciones": {
+   "a": "El puesto PF.",
+   "b": "El puesto D2.",
+   "c": "El puesto de apoyo (AP).",
+   "d": "J2."
+  },
+  "correcta": "c",
+  "cita": "Tema 9, Anexo 1, AP",
+  "explicacion": "AP asume lo administrativo y la dirección del relevo.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F013",
+  "enunciado": "¿Qué puesto anota en la agenda de SITREM los retenes y las actividades informativas?",
+  "opciones": {
+   "a": "ATP1.",
+   "b": "AP.",
+   "c": "R4.",
+   "d": "V1."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, AP",
+  "explicacion": "AP revisa la agenda diaria.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F014",
+  "enunciado": "La recepción, el registro y el archivo de correos electrónicos y faxes corresponden al puesto:",
+  "opciones": {
+   "a": "C2.",
+   "b": "PF.",
+   "c": "D2.",
+   "d": "AP."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1, AP",
+  "explicacion": "Es una de las tareas administrativas del puesto de apoyo.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F015",
+  "enunciado": "Cuando hay más de un Jefe de Sala en la guardia:",
+  "opciones": {
+   "a": "Uno de ellos cubre R2.",
+   "b": "El segundo cubre siempre la vigilancia forestal.",
+   "c": "Los dos ejercen a la vez la Jefatura de Sala.",
+   "d": "Uno de ellos cubre el puesto de apoyo."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1, AP",
+  "explicacion": "El segundo Jefe de Sala es, además, el primero en movilizarse fuera.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F016",
+  "enunciado": "¿Qué despacho se asigna en primer lugar al puesto de apoyo?",
+  "opciones": {
+   "a": "D3.",
+   "b": "D5.",
+   "c": "D6.",
+   "d": "D2."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1, AP",
+  "explicacion": "El orden de preferencia es D2, D3, D4, D5, D6, D7.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F017",
+  "enunciado": "La información sobre meteorología, carreteras y embalses la recopila:",
+  "opciones": {
+   "a": "El puesto V1.",
+   "b": "El puesto de apoyo.",
+   "c": "El puesto de prevención forestal.",
+   "d": "El Técnico Forestal de Sala."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, AP",
+  "explicacion": "Figura entre las tareas de AP, aunque suene a lo forestal.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F018",
+  "enunciado": "Los comunicados de difusión a todos los parques que determine J2 los emite:",
+  "opciones": {
+   "a": "R3.",
+   "b": "C2.",
+   "c": "R4.",
+   "d": "R2."
+  },
+  "correcta": "c",
+  "cita": "Tema 9, Anexo 1, puestos de radio",
+  "explicacion": "Es la función propia de R4 frente a las otras radios.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F019",
+  "enunciado": "El canal ordinario del puesto R3 es:",
+  "opciones": {
+   "a": "Operativo 4.",
+   "b": "Operativo 2.",
+   "c": "Operativo 3.",
+   "d": "Coordinación 3."
+  },
+  "correcta": "c",
+  "cita": "Tema 9, Anexo 1, puestos de radio",
+  "explicacion": "Cada radio usa el canal operativo de su zona.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F020",
+  "enunciado": "Los puestos de radio, cuando no hay servicios que atender:",
+  "opciones": {
+   "a": "Pueden dejarse sin cubrir.",
+   "b": "Pasan a vigilancia forestal.",
+   "c": "También atienden teléfono.",
+   "d": "Quedan a la escucha sin otra tarea."
+  },
+  "correcta": "c",
+  "cita": "Tema 9, Anexo 1, puestos de radio",
+  "explicacion": "Aun así, siempre hay un operador en cada radio.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F021",
+  "enunciado": "De forma ordinaria, el canal de coordinación se activa cuando:",
+  "opciones": {
+   "a": "Hay más de tres recursos en el lugar.",
+   "b": "La intervención dura más de una hora.",
+   "c": "Lo pide el solicitante.",
+   "d": "Se ha activado un J.X a la intervención."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1, puestos de coordinación",
+  "explicacion": "La entrada de un J.X marca el desdoblamiento del canal.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F022",
+  "enunciado": "El aviso a los recursos para que pasen al canal de coordinación se da por:",
+  "opciones": {
+   "a": "Teléfono móvil.",
+   "b": "Mensajería de SITREM.",
+   "c": "El propio canal de coordinación.",
+   "d": "El canal operativo de la zona."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1, puestos de coordinación",
+  "explicacion": "Todavía están escuchando el operativo de zona.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F023",
+  "enunciado": "Mientras el canal de coordinación no está activado, el puesto C3 hace tareas de:",
+  "opciones": {
+   "a": "Vigilancia.",
+   "b": "Despacho.",
+   "c": "Radio.",
+   "d": "Apoyo administrativo."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, puestos de coordinación",
+  "explicacion": "C es despacho hasta que se abre su canal.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F024",
+  "enunciado": "Llamar al solicitante para ampliar datos o darle indicaciones es tarea propia de:",
+  "opciones": {
+   "a": "Los puestos de vigilancia.",
+   "b": "El Técnico Forestal de Sala.",
+   "c": "Los puestos ATP.",
+   "d": "Los puestos de despacho."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1, puestos de despacho",
+  "explicacion": "Los D gestionan las alarmas y completan la información.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F025",
+  "enunciado": "Los puestos de radio activan los recursos según:",
+  "opciones": {
+   "a": "Los procedimientos, las isócronas y las órdenes recibidas.",
+   "b": "El orden de antigüedad de los parques.",
+   "c": "El criterio del puesto de despacho.",
+   "d": "La petición del parque más próximo."
+  },
+  "correcta": "a",
+  "cita": "Tema 9, Anexo 1, puestos de radio",
+  "explicacion": "Las tres referencias figuran juntas en el Anexo.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F026",
+  "enunciado": "El puesto PF, cuando está solo a la escucha y lo ocupa un operador, realiza tareas de:",
+  "opciones": {
+   "a": "Radio.",
+   "b": "Despacho.",
+   "c": "Jefatura de Sala.",
+   "d": "Atención a parques exclusivamente."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, PF",
+  "explicacion": "Si lo ocupa un TEII, en cambio, no despacha.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F027",
+  "enunciado": "¿Entre qué horas asume PF la vigilancia nocturna con V1 y V2 activos?",
+  "opciones": {
+   "a": "Entre las 00:00 y las 9:00.",
+   "b": "Entre las 21:00 y las 9:00.",
+   "c": "Entre las 20:00 y las 8:00.",
+   "d": "Entre las 22:00 y las 7:00."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, PF",
+  "explicacion": "En ese horario asume también las funciones de ATP.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F028",
+  "enunciado": "Las alarmas que recibe la red de vigilancia las crean en SITREM:",
+  "opciones": {
+   "a": "ATP1 y ATP2.",
+   "b": "D2 y D3.",
+   "c": "V1 y V2.",
+   "d": "R2 y R4."
+  },
+  "correcta": "c",
+  "cita": "Tema 9, Anexo 1, V1 y V2",
+  "explicacion": "Los puestos V crean la alarma, no solo la comunican.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F029",
+  "enunciado": "El aviso telefónico a la ECAF por un incendio de vegetación detectado en zona forestal por un puesto de vigilancia lo hacen:",
+  "opciones": {
+   "a": "R4.",
+   "b": "J2.",
+   "c": "AP.",
+   "d": "V1 y V2."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1, V1 y V2",
+  "explicacion": "Es una de las tareas de los puestos de vigilancia.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F030",
+  "enunciado": "Los puestos V1 y V2 se cubren:",
+  "opciones": {
+   "a": "Las 24 horas durante todo el año.",
+   "b": "Siempre que haya más de tres TEII.",
+   "c": "Solo de noche en época de peligro alto.",
+   "d": "Solo de día y cuando funciona la red de vigilancia."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1, V1 y V2",
+  "explicacion": "La condición de los más de tres TEII es la de ATP.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F031",
+  "enunciado": "Los puestos ATP1 y ATP2 se cubren solo si hay:",
+  "opciones": {
+   "a": "Más de tres TEII, u operadores con limitación de funciones.",
+   "b": "Dos puestos de vigilancia sin cubrir.",
+   "c": "Más de diez servicios activos.",
+   "d": "Al menos dos Jefes de Sala."
+  },
+  "correcta": "a",
+  "cita": "Tema 9, Anexo 1, ATP",
+  "explicacion": "Es la condición para dedicar gente solo a los parques.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F032",
+  "enunciado": "En el orden de cobertura de puestos, inmediatamente después de C4 se cubre:",
+  "opciones": {
+   "a": "V2.",
+   "b": "PF.",
+   "c": "D2.",
+   "d": "AP."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, cobertura",
+  "explicacion": "R2-R3-R4-C2-C3-C4-PF-V1-AP-D2-V2-D3-D4-D5-D6.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F033",
+  "enunciado": "En el orden de cobertura, V2 se sitúa entre:",
+  "opciones": {
+   "a": "C4 y PF.",
+   "b": "D2 y D3.",
+   "c": "V1 y AP.",
+   "d": "D5 y D6."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, cobertura",
+  "explicacion": "V1 y V2 no van seguidos en la lista.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F034",
+  "enunciado": "No hay segundo Jefe de Sala y D5 ya se ha movilizado. ¿Qué puesto sale a continuación?",
+  "opciones": {
+   "a": "D6.",
+   "b": "PF.",
+   "c": "D2.",
+   "d": "C2."
+  },
+  "correcta": "a",
+  "cita": "Tema 9, Anexo 1, movilización",
+  "explicacion": "D5, D6, D2, D3, D4, PF, C2, C3, C4.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F035",
+  "enunciado": "¿Cuál de estos puestos NO figura en el orden de movilización fuera de la sala?",
+  "opciones": {
+   "a": "PF.",
+   "b": "D4.",
+   "c": "R3.",
+   "d": "C4."
+  },
+  "correcta": "c",
+  "cita": "Tema 9, Anexo 1, movilización",
+  "explicacion": "Radio, V, AP y ATP no se movilizan.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F036",
+  "enunciado": "Los grupos de trabajo que forma cada radio con sus apoyos son de:",
+  "opciones": {
+   "a": "2 personas.",
+   "b": "3 personas.",
+   "c": "4 personas.",
+   "d": "5 personas."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, cobertura",
+  "explicacion": "Radio, quien abre coordinación y quien da apoyo telefónico; son flexibles.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F037",
+  "enunciado": "Si hay que abandonar la sala, se aplica:",
+  "opciones": {
+   "a": "El orden de movilización ordinario.",
+   "b": "El plan de contingencia.",
+   "c": "El plan de autoprotección del parque más próximo.",
+   "d": "El orden de cobertura a la inversa."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, movilización",
+  "explicacion": "El orden de movilización es para salidas concretas, no para evacuar.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F038",
+  "enunciado": "Hay 9 recursos en C2/C3 y 5 servicios activos. ¿Qué situación corresponde y cuál es la presencia mínima?",
+  "opciones": {
+   "a": "Calma, 3 personas.",
+   "b": "Calma, 6 personas.",
+   "c": "Intensa, todo el personal.",
+   "d": "Moderada, 6 personas."
+  },
+  "correcta": "a",
+  "cita": "Tema 9, Anexo 1, ap. 4",
+  "explicacion": "Con menos de 10 recursos basta para calma: la condición es «o».",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F039",
+  "enunciado": "Hay 25 recursos en C2/C3 y 8 servicios activos. ¿Cuál es la presencia mínima?",
+  "opciones": {
+   "a": "Todo el personal de guardia.",
+   "b": "3 personas.",
+   "c": "9 personas.",
+   "d": "6 personas."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1, ap. 4",
+  "explicacion": "Para intensa hacen falta más de 20 recursos y además más de 10 servicios.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F040",
+  "enunciado": "En situación intensa, además de permanecer todo el personal de guardia:",
+  "opciones": {
+   "a": "Se suspenden las funciones de R4.",
+   "b": "Se suspenden las funciones de PF.",
+   "c": "Se dejan de cubrir los puestos C.",
+   "d": "Pasa la dirección a la ECAF."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, ap. 4",
+  "explicacion": "PF pasa a despacho.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F041",
+  "enunciado": "¿Quién puede modificar de forma puntual la presencia mínima en sala?",
+  "opciones": {
+   "a": "Cualquier operador de radio.",
+   "b": "Solo J0.",
+   "c": "J2 o la Jefatura de Sala.",
+   "d": "Los Delegados de Prevención."
+  },
+  "correcta": "c",
+  "cita": "Tema 9, Anexo 1, ap. 4",
+  "explicacion": "Para descansos o cargas excepcionales.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F042",
+  "enunciado": "Con la red de vigilancia activa y la sala en calma, V1 y V2 los atiende como mínimo:",
+  "opciones": {
+   "a": "1 persona.",
+   "b": "2 personas.",
+   "c": "3 personas.",
+   "d": "4 personas."
+  },
+  "correcta": "a",
+  "cita": "Tema 9, Anexo 1, ap. 4",
+  "explicacion": "En moderada o intensa son dos.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F043",
+  "enunciado": "Cuando hay dos Jefes de Sala de guardia:",
+  "opciones": {
+   "a": "Uno queda localizable fuera del centro.",
+   "b": "Los dos deben estar siempre en la sala.",
+   "c": "Pueden ausentarse los dos si hay calma.",
+   "d": "Al menos uno está siempre en la sala."
+  },
+  "correcta": "d",
+  "cita": "Tema 9, Anexo 1, ap. 4",
+  "explicacion": "La sala no se queda sin Jefe habiendo dos.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F044",
+  "enunciado": "¿Quién puede cambiar la ubicación de los puestos D y ATP en el croquis de la sala?",
+  "opciones": {
+   "a": "Cada operador al empezar el turno.",
+   "b": "El Jefe de Sala.",
+   "c": "El Jefe de CECOP, con informe previo.",
+   "d": "Los Delegados de Prevención."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, croquis",
+  "explicacion": "Para D y ATP la ubicación es orientativa; para el resto pide motivos justificados.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F045",
+  "enunciado": "Como norma general, el personal de la Sala de CECOP come en:",
+  "opciones": {
+   "a": "La Sala de Operadores.",
+   "b": "Su puesto de trabajo.",
+   "c": "El parque más próximo.",
+   "d": "El despacho de J2."
+  },
+  "correcta": "a",
+  "cita": "Tema 9, Anexo 1, convivencia",
+  "explicacion": "En el puesto solo de forma excepcional y con autorización.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F046",
+  "enunciado": "Un posible conflicto laboral en la sala debe comunicarse antes de que empeore:",
+  "opciones": {
+   "a": "Solo a los compañeros del turno.",
+   "b": "A los superiores y a los Delegados de Prevención.",
+   "c": "Al servicio 112.",
+   "d": "Solo al Comité de Empresa."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, buenas prácticas",
+  "explicacion": "Superiores son los Jefes de Sala o el Jefe de CECOP.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ },
+ {
+  "id": "SALA-F047",
+  "enunciado": "Para asegurar que un mensaje se ha entendido, las buenas prácticas recomiendan:",
+  "opciones": {
+   "a": "Enviarlo también por escrito.",
+   "b": "Confirmar la comprensión con preguntas de verificación.",
+   "c": "Pedir que lo confirme la Jefatura de Sala.",
+   "d": "Repetirlo siempre tres veces."
+  },
+  "correcta": "b",
+  "cita": "Tema 9, Anexo 1, buenas prácticas",
+  "explicacion": "La comunicación ha de ser clara, concisa y confirmada.",
+  "temas": {
+   "cam-operador": 9
+  },
+  "probable": false
+ }
+]

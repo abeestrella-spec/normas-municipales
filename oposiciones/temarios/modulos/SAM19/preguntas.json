@@ -1,0 +1,172 @@
+[
+ {
+  "id": "SAM19-N001",
+  "oficial": false,
+  "enunciado": "Usted llega en la primera unidad básica a un derrumbe con unos 20 heridos. Lo primero es:",
+  "opciones": {
+   "a": "Empezar a tratar al herido más próximo",
+   "b": "Valorar la escena e informar a la Central",
+   "c": "Montar el puesto sanitario avanzado"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "La información y la organización van antes que la asistencia.",
+  "temas": {
+   "samur-tats": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM19-N002",
+  "oficial": false,
+  "enunciado": "En un IMV, el responsable de evacuación lleva peto:",
+  "opciones": {
+   "a": "Azul",
+   "b": "Morado",
+   "c": "Verde"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "El verde lo comparten el jefe de PSA, filiación y evacuación.",
+  "temas": {
+   "samur-tats": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM19-N003",
+  "oficial": false,
+  "enunciado": "El punto de espera de recursos se sitúa en la zona:",
+  "opciones": {
+   "a": "Fría",
+   "b": "Templada",
+   "c": "Caliente"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "Las unidades esperan fuera de la zona de trabajo.",
+  "temas": {
+   "samur-tats": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM19-N004",
+  "oficial": false,
+  "enunciado": "El responsable del punto de espera de recursos es:",
+  "opciones": {
+   "a": "Un médico del SUMMA 112",
+   "b": "El oficial de Policía Municipal",
+   "c": "Un TATS nombrado por el Jefe del Dispositivo Sanitario"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "Colabora con Policía Municipal, pero la función es del técnico.",
+  "temas": {
+   "samur-tats": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM19-N005",
+  "oficial": false,
+  "enunciado": "La Oficina de Coordinación y Reclutamiento se sitúa en:",
+  "opciones": {
+   "a": "La Base Central de SAMUR",
+   "b": "El foco del incidente",
+   "c": "El Ayuntamiento"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "Desde allí se reclutan personas y se reparte el material.",
+  "temas": {
+   "samur-tats": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM19-N006",
+  "oficial": false,
+  "enunciado": "Durante un IMV, las claves VÍCTOR y las claves 14:",
+  "opciones": {
+   "a": "Se duplican",
+   "b": "Se anulan",
+   "c": "Se mantienen igual"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "Se suprimen descansos y relevos para tener más unidades.",
+  "temas": {
+   "samur-tats": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM19-N007",
+  "oficial": false,
+  "enunciado": "El puesto sanitario avanzado de graves se instala en la zona:",
+  "opciones": {
+   "a": "Caliente, junto al foco",
+   "b": "Templada, cerca de la fría",
+   "c": "Fría, junto a la prensa"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "En la zona caliente no se instala ninguna estructura sanitaria.",
+  "temas": {
+   "samur-tats": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM19-N008",
+  "oficial": false,
+  "enunciado": "El Plan Rojo es:",
+  "opciones": {
+   "a": "El procedimiento de comunicaciones de la Central en un IMV",
+   "b": "El plan de evacuación de los hospitales",
+   "c": "El plan de extinción de Bomberos"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "Lo aplica la Central por indicación del Directivo de Guardia.",
+  "temas": {
+   "samur-tats": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM19-N009",
+  "oficial": false,
+  "enunciado": "La fase inicial de la Oficina de Coordinación busca:",
+  "opciones": {
+   "a": "Rotar al personal",
+   "b": "Recoger el material",
+   "c": "Saturar el foco de recursos"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "La rotación es de la fase de mantenimiento.",
+  "temas": {
+   "samur-tats": 19
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM19-N010",
+  "oficial": false,
+  "enunciado": "El segundo triaje lo hace preferentemente:",
+  "opciones": {
+   "a": "Un médico o enfermero",
+   "b": "El conductor de la primera ambulancia",
+   "c": "Un bombero"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, IMV y triaje STARS",
+  "explicacion": "Lo nombra el Jefe del Dispositivo Sanitario.",
+  "temas": {
+   "samur-tats": 19
+  },
+  "probable": true
+ }
+]

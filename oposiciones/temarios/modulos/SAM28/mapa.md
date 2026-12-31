@@ -1,0 +1,21 @@
+# Emergencias respiratorias
+- Gravedad
+  - Palabras sueltas
+  - Tiraje
+  - Somnolencia
+- Unidad básica
+  - Reposo y semisentado
+  - 94 a 96 %
+  - EPOC: 88 a 92 %
+- Asma
+  - Pitos
+  - Silencio: peligro
+- EPOC
+  - Oxígeno mínimo eficaz
+- Edema de pulmón
+  - Sentado, piernas colgando
+- Tromboembolismo
+  - Disnea brusca
+  - Wells 3 o más
+  - Código 19: Jiménez Díaz
+  - 19.1 con ecografía

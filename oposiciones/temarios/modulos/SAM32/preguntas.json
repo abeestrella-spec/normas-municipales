@@ -1,0 +1,172 @@
+[
+ {
+  "id": "SAM32-N001",
+  "oficial": false,
+  "enunciado": "En la valoración primaria del politraumatizado, la tensión arterial se toma en:",
+  "opciones": {
+   "a": "El primer grupo de actuaciones",
+   "b": "El segundo grupo de actuaciones",
+   "c": "La valoración secundaria"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR 2016, Valoración inicial del politraumatizado",
+  "explicacion": "El primero es vía aérea, collarín y hemorragias. El tercero, neurológico.",
+  "temas": {
+   "samur-tats": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM32-N002",
+  "oficial": false,
+  "enunciado": "Hombre inconsciente tras una caída, con sangre en la boca. Aspirarla corresponde a:",
+  "opciones": {
+   "a": "El tercer grupo de actuaciones",
+   "b": "La valoración secundaria",
+   "c": "El primer grupo de actuaciones"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR 2016, Valoración inicial del politraumatizado",
+  "explicacion": "Sin vía aérea limpia no sirve nada de lo demás.",
+  "temas": {
+   "samur-tats": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM32-N003",
+  "oficial": false,
+  "enunciado": "En un atropello, la deformidad del capó hace sospechar lesión de:",
+  "opciones": {
+   "a": "Cabeza, tórax y abdomen",
+   "b": "Solo tobillos y pies",
+   "c": "Solo muñecas"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Valoración de la escena",
+  "explicacion": "Es la segunda fase. En la primera, el parachoques golpea las piernas.",
+  "temas": {
+   "samur-tats": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM32-N004",
+  "oficial": false,
+  "enunciado": "Motorista con sistólica de 85 y pulso de 128. Corresponde:",
+  "opciones": {
+   "a": "Código 15.1",
+   "b": "Código 33",
+   "c": "Código 15"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Código 15",
+  "explicacion": "Cumple los dos criterios de inestabilidad. Eso excluye el 15.1.",
+  "temas": {
+   "samur-tats": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM32-N005",
+  "oficial": false,
+  "enunciado": "Conductor que chocó a 80 km/h, con 13 de Glasgow, 118 de sistólica y pulso de 92. Corresponde:",
+  "opciones": {
+   "a": "Código 15.1",
+   "b": "Código 15",
+   "c": "Ningún código"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Código 15.1",
+  "explicacion": "Tiene un criterio de mecanismo y otro fisiológico, y ninguno del 15.",
+  "temas": {
+   "samur-tats": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM32-N006",
+  "oficial": false,
+  "enunciado": "NO es hospital de referencia del código 15 para adultos:",
+  "opciones": {
+   "a": "La Paz",
+   "b": "La Princesa",
+   "c": "Clínico San Carlos"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Código 15",
+  "explicacion": "Los otros dos lo son, junto al 12 de Octubre y el Gregorio Marañón.",
+  "temas": {
+   "samur-tats": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM32-N007",
+  "oficial": false,
+  "enunciado": "Anciana de 82 años con quemaduras de segundo grado en el 12 % del cuerpo. Se activa:",
+  "opciones": {
+   "a": "Código 15.1",
+   "b": "Código 15",
+   "c": "Ningún preaviso"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Código 15",
+  "explicacion": "En ancianos y niños el límite de segundo grado es el 10 %.",
+  "temas": {
+   "samur-tats": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM32-N008",
+  "oficial": false,
+  "enunciado": "En un coche hay un fallecido. El copiloto está de pie y dice no tener nada. Se le considera:",
+  "opciones": {
+   "a": "Potencialmente grave",
+   "b": "Ileso, sin necesidad de valoración",
+   "c": "Leve, solo con alta en el lugar"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Valoración de la escena",
+  "explicacion": "La energía que mató al otro ocupante también le llegó a él.",
+  "temas": {
+   "samur-tats": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM32-N009",
+  "oficial": false,
+  "enunciado": "En un traumatizado inconsciente, la vía aérea se abre:",
+  "opciones": {
+   "a": "Con la maniobra de frente y mentón",
+   "b": "Girando la cabeza a un lado",
+   "c": "Elevando la mandíbula sin extender el cuello"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR 2016, Valoración inicial del politraumatizado",
+  "explicacion": "Extender o girar el cuello puede dañar la médula.",
+  "temas": {
+   "samur-tats": 32
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM32-N010",
+  "oficial": false,
+  "enunciado": "Durante la valoración secundaria el paciente deja de responder. Debe:",
+  "opciones": {
+   "a": "Interrumpirla y volver a la valoración primaria",
+   "b": "Terminarla antes de actuar",
+   "c": "Rellenar el informe"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR 2016, Valoración inicial del politraumatizado",
+  "explicacion": "Las funciones vitales van siempre por delante.",
+  "temas": {
+   "samur-tats": 32
+  },
+  "probable": true
+ }
+]

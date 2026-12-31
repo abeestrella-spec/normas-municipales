@@ -1,0 +1,24 @@
+# Catástrofes y triaje
+- Catástrofe
+  - Medios insuficientes
+  - Natural, tecnológica, social
+- Fases
+  - Preimpacto
+  - Impacto
+  - Socorro
+  - Rehabilitación
+  - Reconstrucción
+- START
+  - Camina: verde
+  - Más de 30: rojo
+  - No obedece: rojo
+- STARS
+  - 1. Rescate: morado, caliente
+  - 2. Asistencia: morado, templada
+  - 3. Evacuación: verde
+  - Rojo: FR mayor de 40 o menor de 10
+  - Rojo: FC mayor de 120 o menor de 40
+- Recursos
+  - Camión de catástrofes
+  - Farmacia móvil
+  - Columnas

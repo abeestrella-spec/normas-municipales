@@ -1,0 +1,23 @@
+# Reglamento Orgánico (I)
+- Norma
+  - 31 de mayo de 2004
+  - Lo aprueba el Pleno
+- Órganos superiores
+  - Alcalde
+  - Junta de Gobierno
+  - Concejales con gobierno
+  - Concejal presidente
+- Órganos directivos
+  - Coordinador general
+  - Secretaría General Técnica
+  - Director general
+  - Coordinador de Distrito
+  - Los nombra la Junta de Gobierno
+- Áreas (7)
+  - Vicealcaldía, Portavoz, Seguridad y Emergencias
+  - Urbanismo, Medio Ambiente y Movilidad
+  - Cultura, Turismo y Deporte
+  - Economía, Innovación y Hacienda
+  - Obras y Equipamientos
+  - Políticas Sociales, Familia e Igualdad
+  - Políticas de Vivienda

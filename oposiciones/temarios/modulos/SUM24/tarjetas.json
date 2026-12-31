@@ -1,0 +1,154 @@
+[
+ {
+  "id": "SUM24-001",
+  "pregunta": "¿Qué es el Código 0?",
+  "respuesta": "El programa de donación en asistolia no controlada",
+  "cita": "SUMMA 112, Código 0",
+  "seccion": "1. Qué es el Código 0",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM24-002",
+  "pregunta": "Edad para el Código 0",
+  "respuesta": "De 16 a 60 años",
+  "cita": "SUMMA 112, Código 0",
+  "seccion": "2. Criterios de inclusión",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM24-003",
+  "pregunta": "Tiempo máximo para llegar al hospital",
+  "respuesta": "120 minutos",
+  "cita": "SUMMA 112, Código 0",
+  "seccion": "2. Criterios de inclusión",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM24-004",
+  "pregunta": "Tiempo máximo para empezar el soporte avanzado",
+  "respuesta": "15 minutos",
+  "cita": "SUMMA 112, Código 0",
+  "seccion": "2. Criterios de inclusión",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM24-005",
+  "pregunta": "Duración mínima de la reanimación antes de activarlo",
+  "respuesta": "20 minutos",
+  "cita": "SUMMA 112, Código 0",
+  "seccion": "2. Criterios de inclusión",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM24-006",
+  "pregunta": "¿A quién llama la unidad para activarlo?",
+  "respuesta": "A la Mesa de Enfermería del Centro Coordinador",
+  "cita": "SUMMA 112, Código 0",
+  "seccion": "3. Activación y traslado",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM24-007",
+  "pregunta": "¿Cómo se conduce con un donante?",
+  "respuesta": "A velocidad constante, sin acelerar ni frenar de golpe",
+  "cita": "SUMMA 112, Código 0",
+  "seccion": "3. Activación y traslado",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM24-008",
+  "pregunta": "¿Puede hacer falta apoyo policial?",
+  "respuesta": "Sí",
+  "cita": "SUMMA 112, Código 0",
+  "seccion": "3. Activación y traslado",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM24-009",
+  "pregunta": "¿Se siguen dando fármacos en ruta?",
+  "respuesta": "No. Se suspenden fármacos y volumen",
+  "cita": "SUMMA 112, Código 0",
+  "seccion": "3. Activación y traslado",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM24-010",
+  "pregunta": "¿Para qué sirven las pinzas de Magill?",
+  "respuesta": "Para guiar el tubo o sacar objetos de la faringe",
+  "cita": "Material de intubación",
+  "seccion": "4. Apoyo a la intubación: el material",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM24-011",
+  "pregunta": "¿Qué da forma al tubo endotraqueal?",
+  "respuesta": "El fiador",
+  "cita": "Material de intubación",
+  "seccion": "4. Apoyo a la intubación: el material",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM24-012",
+  "pregunta": "¿Es la bomba de perfusión material de intubación?",
+  "respuesta": "No",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "4. Apoyo a la intubación: el material",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM24-013",
+  "pregunta": "¿Hay fijadores de Thomas pediátricos?",
+  "respuesta": "Sí",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "4. Apoyo a la intubación: el material",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM24-014",
+  "pregunta": "Mejor comprobación de que el tubo está en la tráquea",
+  "respuesta": "La onda de capnografía",
+  "cita": "Material de intubación",
+  "seccion": "5. Lo que hace el técnico durante la intubación",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM24-015",
+  "pregunta": "Color del catéter del 20",
+  "respuesta": "Rosa",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "6. Apoyo a la canalización de vías",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM24-016",
+  "pregunta": "Color del catéter del 18",
+  "respuesta": "Verde",
+  "cita": "Catéteres venosos",
+  "seccion": "6. Apoyo a la canalización de vías",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM24-017",
+  "pregunta": "¿Qué catéter es más grueso, el 14 o el 22?",
+  "respuesta": "El 14. A mayor número, más fino",
+  "cita": "Catéteres venosos",
+  "seccion": "6. Apoyo a la canalización de vías",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM24-018",
+  "pregunta": "Vía principal para fármacos y fluidos en emergencias",
+  "respuesta": "La venosa periférica",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "6. Apoyo a la canalización de vías",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM24-019",
+  "pregunta": "¿Dónde no se pone una vía intraósea?",
+  "respuesta": "En un hueso fracturado",
+  "cita": "Acceso intraóseo",
+  "seccion": "6. Apoyo a la canalización de vías",
+  "nivel": "clave"
+ }
+]

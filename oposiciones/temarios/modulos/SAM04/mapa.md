@@ -1,0 +1,21 @@
+# Los distritos
+- Qué son
+  - Divisiones territoriales
+  - Gestión desconcentrada
+  - Son 21
+- Órganos
+  - Junta municipal
+  - Concejal presidente
+  - Coordinador
+  - Consejo de proximidad
+- Concejal presidente
+  - Lo nombra el Alcalde
+  - Preside la Junta
+  - Evalúa al coordinador
+- Coordinador
+  - Lo nombra la Junta de Gobierno
+  - Rango: director general
+  - Dicta resoluciones
+  - Antes: gerente
+- Secretaría
+  - Rango: subdirección general

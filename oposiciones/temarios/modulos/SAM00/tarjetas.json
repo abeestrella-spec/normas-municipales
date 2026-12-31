@@ -1,0 +1,90 @@
+[
+ {
+  "id": "SAM00-001",
+  "pregunta": "¿Cuántas plazas tiene la convocatoria de SAMUR de 2026?",
+  "respuesta": "233 en turno libre",
+  "cita": "BOAM 10.093, 25-3-2026",
+  "seccion": "1. La plaza",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM00-002",
+  "pregunta": "¿De qué grupo es la plaza?",
+  "respuesta": "C1",
+  "cita": "BOAM 10.093, base segunda",
+  "seccion": "1. La plaza",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM00-003",
+  "pregunta": "¿Qué permiso se exige?",
+  "respuesta": "El C, no limitado a cambio automático",
+  "cita": "BOAM 10.093, base tercera",
+  "seccion": "2. Qué se pide",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM00-004",
+  "pregunta": "¿Cuántas opciones tiene cada pregunta del test?",
+  "respuesta": "Tres",
+  "cita": "BOAM 10.093, base 4.1.1",
+  "seccion": "4. El test",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM00-005",
+  "pregunta": "¿Cuánto resta un error?",
+  "respuesta": "Un tercio de un acierto",
+  "cita": "BOAM 10.093, base 5.2.1",
+  "seccion": "4. El test",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM00-006",
+  "pregunta": "¿De dónde salen las diez primeras preguntas?",
+  "respuesta": "Del grupo I, temas 1 a 8",
+  "cita": "BOAM 10.093, base 4.1.1",
+  "seccion": "4. El test",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM00-007",
+  "pregunta": "¿Cuánto dura el supuesto práctico?",
+  "respuesta": "Quince minutos como máximo",
+  "cita": "BOAM 10.093, base 4.1.2.1",
+  "seccion": "3. El proceso, paso a paso",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM00-008",
+  "pregunta": "¿Hay concurso de méritos?",
+  "respuesta": "No",
+  "cita": "BOAM 10.093, base cuarta",
+  "seccion": "3. El proceso, paso a paso",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM00-009",
+  "pregunta": "¿Qué decide un empate?",
+  "respuesta": "La nota del supuesto práctico",
+  "cita": "BOAM 10.093, base 5.3",
+  "seccion": "3. El proceso, paso a paso",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM00-010",
+  "pregunta": "¿Cuánto pesa la mochila de la prueba física?",
+  "respuesta": "Unos 12 kilos",
+  "cita": "BOAM 10.093, base 4.1.2.2",
+  "seccion": "6. La prueba física",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM00-011",
+  "pregunta": "¿Qué porcentaje de compresiones debe ser eficaz?",
+  "respuesta": "El 75 %",
+  "cita": "BOAM 10.093, base 5.2.2.2",
+  "seccion": "6. La prueba física",
+  "nivel": "clave"
+ }
+]

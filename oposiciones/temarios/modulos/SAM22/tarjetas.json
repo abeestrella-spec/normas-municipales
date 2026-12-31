@@ -1,0 +1,82 @@
+[
+ {
+  "id": "SAM22-001",
+  "pregunta": "¿Quién se encarga del rescate en Madrid?",
+  "respuesta": "Bomberos, con el apoyo sanitario de SAMUR",
+  "cita": "Manual SAMUR V2.0, Actuación con Bomberos",
+  "seccion": "2. Rescate sanitario",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM22-002",
+  "pregunta": "¿Qué es el atrapamiento físico II?",
+  "respuesta": "El de quien está aprisionado por una estructura",
+  "cita": "Manual SAMUR V2.0, Valoración de la escena",
+  "seccion": "2. Rescate sanitario",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM22-003",
+  "pregunta": "¿Cuál es el momento peligroso en el aplastamiento?",
+  "respuesta": "La liberación del miembro",
+  "cita": "Síndrome de aplastamiento",
+  "seccion": "2. Rescate sanitario",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM22-004",
+  "pregunta": "¿Qué es el DEPA?",
+  "respuesta": "El equipo de SAMUR para disturbios urbanos",
+  "cita": "Manual SAMUR V2.0, Disturbios urbanos",
+  "seccion": "3. Disturbios urbanos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM22-005",
+  "pregunta": "¿Entran ambulancias en la zona roja de un disturbio?",
+  "respuesta": "No, los heridos salen sin vehículo",
+  "cita": "Manual SAMUR V2.0, Disturbios urbanos",
+  "seccion": "3. Disturbios urbanos",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM22-006",
+  "pregunta": "¿Dónde pueden usarse vehículos para evacuar en un disturbio?",
+  "respuesta": "Desde la zona naranja",
+  "cita": "Manual SAMUR V2.0, Disturbios urbanos",
+  "seccion": "3. Disturbios urbanos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM22-007",
+  "pregunta": "¿Quién autoriza la activación sobrevenida en disturbios?",
+  "respuesta": "El Directivo de Guardia",
+  "cita": "Manual SAMUR V2.0, Disturbios urbanos",
+  "seccion": "3. Disturbios urbanos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM22-008",
+  "pregunta": "¿Qué se hace con un arma en la escena?",
+  "respuesta": "No tocarla y avisar a la policía",
+  "cita": "Seguridad en la escena",
+  "seccion": "4. Violencia y armas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM22-009",
+  "pregunta": "¿Por qué no se corta la ropa por el orificio de una herida?",
+  "respuesta": "Porque es una prueba",
+  "cita": "Conservación de indicios",
+  "seccion": "4. Violencia y armas",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM22-010",
+  "pregunta": "¿Quién manda con mercancías peligrosas?",
+  "respuesta": "Bomberos",
+  "cita": "Manual SAMUR V2.0, Actuación con Bomberos",
+  "seccion": "5. Mercancías peligrosas en un accidente",
+  "nivel": "clave"
+ }
+]

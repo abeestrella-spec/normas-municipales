@@ -1,0 +1,22 @@
+# Shock y hemorragias
+- Clases
+  - I hasta 15 %
+  - II hasta 30 %
+  - III baja la tensión
+  - IV más del 40 %
+- Cortar
+  - Presión
+  - Compresivo
+  - Torniquete a 5 a 8 centímetros
+  - Hemostático en la ingle
+- Fracturas
+  - Pulso antes y después
+  - Abierta: cubrir húmedo
+- Amputación
+  - Doble bolsa
+  - Nunca hielo directo
+- Aplastamiento
+  - Líquidos antes de liberar
+- Vendajes
+  - De lejos a cerca
+  - Articulación: en ocho

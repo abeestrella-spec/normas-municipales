@@ -1,0 +1,146 @@
+[
+ {
+  "id": "SUM22-001",
+  "pregunta": "Primer paso con un desfibrilador semiautomático",
+  "respuesta": "Encenderlo",
+  "cita": "ERC 2021, soporte vital básico",
+  "seccion": "2. La secuencia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM22-002",
+  "pregunta": "¿Qué se hace justo después de la descarga?",
+  "respuesta": "Seguir con la reanimación durante 2 minutos",
+  "cita": "ERC 2021, soporte vital básico",
+  "seccion": "2. La secuencia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM22-003",
+  "pregunta": "¿Qué dos ritmos se desfibrilan?",
+  "respuesta": "Fibrilación ventricular y taquicardia ventricular sin pulso",
+  "cita": "ERC 2021, soporte vital avanzado",
+  "seccion": "1. Qué hace un desfibrilador",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM22-004",
+  "pregunta": "¿Se da una descarga en asistolia?",
+  "respuesta": "No",
+  "cita": "ERC 2021, soporte vital avanzado",
+  "seccion": "1. Qué hace un desfibrilador",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM22-005",
+  "pregunta": "¿Dónde van los parches en posición anterolateral?",
+  "respuesta": "Bajo la clavícula derecha y bajo la axila izquierda",
+  "cita": "ERC 2021, soporte vital básico",
+  "seccion": "2. La secuencia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM22-006",
+  "pregunta": "Niño de 5 años y no hay atenuador pediátrico",
+  "respuesta": "Se usa el desfibrilador estándar",
+  "cita": "ERC 2021, soporte vital pediátrico",
+  "seccion": "2. La secuencia",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM22-007",
+  "pregunta": "¿A qué distancia de un marcapasos se pone el parche?",
+  "respuesta": "A unos 8 centímetros",
+  "cita": "ERC 2021, soporte vital avanzado",
+  "seccion": "2. La secuencia",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM22-008",
+  "pregunta": "Clases de hemorragia según la localización",
+  "respuesta": "Interna, externa y exteriorizada",
+  "cita": "Hemorragias",
+  "seccion": "3. Tipos de hemorragia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM22-009",
+  "pregunta": "¿Cómo es la hemorragia arterial?",
+  "respuesta": "Roja viva, a chorro y a golpes con el pulso",
+  "cita": "Hemorragias",
+  "seccion": "3. Tipos de hemorragia",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM22-010",
+  "pregunta": "Diferencia entre hemoptisis y hematemesis",
+  "respuesta": "La hemoptisis sale al toser, del pulmón; la hematemesis, al vomitar",
+  "cita": "Hemorragias",
+  "seccion": "3. Tipos de hemorragia",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM22-011",
+  "pregunta": "¿Qué es la melena?",
+  "respuesta": "Heces negras por sangre digerida",
+  "cita": "Hemorragias",
+  "seccion": "3. Tipos de hemorragia",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM22-012",
+  "pregunta": "Medida más inmediata ante una hemorragia externa grave",
+  "respuesta": "Presión manual directa",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "4. Controlar una hemorragia externa",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM22-013",
+  "pregunta": "¿Dónde no se pone nunca un torniquete?",
+  "respuesta": "Sobre una articulación",
+  "cita": "Hemorragias",
+  "seccion": "4. Controlar una hemorragia externa",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM22-014",
+  "pregunta": "¿Se afloja el torniquete cada cierto tiempo?",
+  "respuesta": "No. Se deja hasta el hospital",
+  "cita": "Hemorragias",
+  "seccion": "4. Controlar una hemorragia externa",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM22-015",
+  "pregunta": "¿Cuándo está indicada la gasa Celox?",
+  "respuesta": "Cuando no se puede poner un torniquete, como en la ingle o la axila",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "5. Material hemostático",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM22-016",
+  "pregunta": "¿De qué está hecha la gasa Celox?",
+  "respuesta": "De quitosano",
+  "cita": "Material hemostático",
+  "seccion": "5. Material hemostático",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM22-017",
+  "pregunta": "¿Se usa la gasa hemostática en el abdomen?",
+  "respuesta": "No, tampoco en el tórax",
+  "cita": "Material hemostático",
+  "seccion": "5. Material hemostático",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM22-018",
+  "pregunta": "¿Qué signo cambia antes en un shock hemorrágico?",
+  "respuesta": "La frecuencia cardiaca. La tensión baja tarde",
+  "cita": "Shock hemorrágico",
+  "seccion": "6. Hemorragia interna y shock",
+  "nivel": "clave"
+ }
+]

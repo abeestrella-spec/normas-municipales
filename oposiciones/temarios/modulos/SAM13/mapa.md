@@ -1,0 +1,23 @@
+# Sistema Integral de Emergencias
+- Concepto
+  - Coordinado
+  - De la prevención a la rehabilitación
+- Decálogo
+  - Alerta y alarma
+  - Aproximación y control
+  - Triaje
+  - Soporte básico y avanzado
+  - Estabilización
+  - Transporte
+  - Transferencia y reactivación
+- Componentes
+  - Primer interviniente
+  - 112 y centro coordinador
+  - Unidades
+  - Hospital útil
+- Modelos
+  - Francoalemán
+  - Angloamericano
+- SAMUR
+  - Municipal
+  - Vía y locales públicos

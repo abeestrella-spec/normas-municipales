@@ -1,0 +1,20 @@
+# Traumatismo craneal
+- Lesión secundaria
+  - Falta de oxígeno
+  - Tensión baja
+- Grados
+  - Leve: 14 a 15
+  - Moderado: 9 a 13
+  - Grave: 3 a 8
+- Alarma
+  - Tensión alta y pulso lento
+  - Pupila grande
+  - Mapache y Battle
+- Tensión baja
+  - Buscar otra hemorragia
+- Posición
+  - Cabeza a 30 grados
+  - Shock: neutra
+- Leve
+  - Anticoagulado: avanzada
+  - Vigilar 24 a 48 horas

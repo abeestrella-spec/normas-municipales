@@ -1,0 +1,50 @@
+[
+ {
+  "id": "SAMSUP-001",
+  "pregunta": "¿Qué se dice antes de tocar al maniquí?",
+  "respuesta": "Que la escena es segura y llevo protección",
+  "cita": "Método propio",
+  "seccion": "1. Cómo se resuelve un supuesto",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAMSUP-002",
+  "pregunta": "¿Con qué estructura se hace la transferencia?",
+  "respuesta": "ISOBAR",
+  "cita": "Manual SAMUR V2.0, Transferencia",
+  "seccion": "1. Cómo se resuelve un supuesto",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAMSUP-003",
+  "pregunta": "¿Qué clave pide apoyo de otra unidad?",
+  "respuesta": "La clave 16",
+  "cita": "Manual SAMUR V2.0, Claves",
+  "seccion": "1. Cómo se resuelve un supuesto",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAMSUP-004",
+  "pregunta": "¿Qué dato es clave en un ictus?",
+  "respuesta": "La última hora en que estaba bien",
+  "cita": "Manual SAMUR V2.0, Código Ictus",
+  "seccion": "4. Supuesto 3: no le sale la palabra",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAMSUP-005",
+  "pregunta": "¿Qué se hace primero al llegar a un incidente con muchas víctimas?",
+  "respuesta": "Informar y organizar",
+  "cita": "Manual SAMUR V2.0, IMV",
+  "seccion": "6. Supuesto 5: quince heridos en un autobús",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAMSUP-006",
+  "pregunta": "¿Qué maniobra lleva un lactante atragantado grave?",
+  "respuesta": "Cinco golpes en la espalda y cinco compresiones en el tórax",
+  "cita": "Manual SAMUR V2.0, Obstrucción de la vía aérea",
+  "seccion": "5. Supuesto 4: el niño que se atraganta",
+  "nivel": "trampa"
+ }
+]

@@ -1,0 +1,19 @@
+# Anatomía y fisiología
+- Situarse
+  - Proximal y distal
+  - Supino, prono, lateral
+  - Trendelenburg: cabeza baja
+- Funciones vitales
+  - Respiración 16 a 24
+  - Pulso 60 a 80
+  - Relleno 2 segundos
+  - Radial 80, femoral 70, carotídeo 60
+- Sistema nervioso
+  - Tronco: mesencéfalo, protuberancia, bulbo
+  - VII facial, X vago
+- Corazón
+  - Sístole: aórtica y pulmonar
+  - Vena cava: aurícula derecha
+- Abdomen
+  - Sólidos sangran
+  - Huecos vierten

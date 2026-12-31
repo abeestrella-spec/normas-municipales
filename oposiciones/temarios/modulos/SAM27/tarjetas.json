@@ -1,0 +1,114 @@
+[
+ {
+  "id": "SAM27-001",
+  "pregunta": "¿De qué color es el cable del brazo derecho?",
+  "respuesta": "Rojo",
+  "cita": "Manual SAMUR V2.0, ECG de 12 derivaciones",
+  "seccion": "2. Monitorizar: los cables",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM27-002",
+  "pregunta": "¿De qué color es el cable de la pierna izquierda?",
+  "respuesta": "Verde",
+  "cita": "Manual SAMUR V2.0, ECG de 12 derivaciones",
+  "seccion": "2. Monitorizar: los cables",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM27-003",
+  "pregunta": "¿Dónde va V4?",
+  "respuesta": "Quinto espacio izquierdo, línea clavicular media",
+  "cita": "Manual SAMUR V2.0, ECG de 12 derivaciones",
+  "seccion": "2. Monitorizar: los cables",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM27-004",
+  "pregunta": "¿Dónde va V5?",
+  "respuesta": "Quinto espacio izquierdo, línea axilar anterior",
+  "cita": "Manual SAMUR V2.0, ECG de 12 derivaciones",
+  "seccion": "2. Monitorizar: los cables",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM27-005",
+  "pregunta": "¿Qué efecto tiene el monóxido en la pulsioximetría?",
+  "respuesta": "Da un valor falsamente alto",
+  "cita": "Manual SAMUR V2.0, Intoxicación por humo",
+  "seccion": "3. Oxígeno y dióxido de carbono",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM27-006",
+  "pregunta": "¿Qué indica una ETCO2 menor de 10 durante la RCP?",
+  "respuesta": "Que hay que mejorar la técnica",
+  "cita": "Manual SAMUR V2.0, Parada cardiorrespiratoria",
+  "seccion": "3. Oxígeno y dióxido de carbono",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM27-007",
+  "pregunta": "¿Tiempo máximo de cada intento de intubación?",
+  "respuesta": "30 segundos",
+  "cita": "Manual SAMUR V2.0, Vía aérea difícil",
+  "seccion": "4. Vía aérea avanzada",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM27-008",
+  "pregunta": "¿Cuánto dura cada aspiración por el tubo?",
+  "respuesta": "De 5 a 10 segundos",
+  "cita": "Manual SAMUR V2.0, Aspiración de secreciones",
+  "seccion": "4. Vía aérea avanzada",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM27-009",
+  "pregunta": "¿Qué pinza extrae un cuerpo extraño de la laringe?",
+  "respuesta": "La de Magill",
+  "cita": "Manual SAMUR V2.0, Manejo avanzado de vía aérea",
+  "seccion": "4. Vía aérea avanzada",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM27-010",
+  "pregunta": "¿Qué catéter es más grueso, el 14 o el 20?",
+  "respuesta": "El 14",
+  "cita": "Calibres de catéter",
+  "seccion": "5. Vías y sueros",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM27-011",
+  "pregunta": "¿Dosis de adrenalina en la parada?",
+  "respuesta": "1 mg cada 3 a 5 minutos",
+  "cita": "Manual SAMUR V2.0, Parada cardiorrespiratoria",
+  "seccion": "6. Apoyo en la parada",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM27-012",
+  "pregunta": "¿Cuánto se separan las descargas en la doble desfibrilación?",
+  "respuesta": "Menos de un segundo",
+  "cita": "Manual SAMUR V2.0, Desfibrilación de doble secuencia",
+  "seccion": "6. Apoyo en la parada",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM27-013",
+  "pregunta": "¿Saturación objetivo tras recuperar el pulso?",
+  "respuesta": "Del 94 al 98 %",
+  "cita": "Manual SAMUR V2.0, Cuidados postparada",
+  "seccion": "6. Apoyo en la parada",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM27-014",
+  "pregunta": "¿Temperatura objetivo tras la parada?",
+  "respuesta": "De 32 a 36 grados",
+  "cita": "Manual SAMUR V2.0, Cuidados postparada",
+  "seccion": "6. Apoyo en la parada",
+  "nivel": "clave"
+ }
+]

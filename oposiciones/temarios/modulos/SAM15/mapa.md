@@ -1,0 +1,23 @@
+# Central y radio de SAMUR
+- Central
+  - En el CISEM
+  - Recepción, regulación, despacho, seguimiento
+  - P1 y P2: emergencia
+  - Situación 3: 2 USVA de día, 1 de noche
+- Llamada
+  - Dónde y qué
+  - Seis técnicas asertivas
+- Radio
+  - TETRA
+  - Normal, preferente, urgente, general
+- Claves
+  - 0 operativo, 2 salida, 3 lugar
+  - 4 y 5 hospital
+  - 10 peligro, 16 apoyo, 100 policía
+- Códigos
+  - 1 tráfico
+  - 2 accidente
+  - 3 enfermedad
+  - 5 psiquiátrico y social
+- Indicativos
+  - ALFA, SAMUR, PAPA, ROMEO, CHARLY

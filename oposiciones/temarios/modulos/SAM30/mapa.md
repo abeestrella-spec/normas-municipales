@@ -1,0 +1,23 @@
+# Emergencias neurológicas
+- Consciencia
+  - Glasgow: 4, 5 y 6
+  - Mínimo 3
+  - Miosis: opiáceos
+- Coma
+  - Vía aérea
+  - Glucemia siempre
+- Glucemia
+  - Menos de 70: 15 gramos
+  - Menos de 40: avanzada
+- Convulsión
+  - No sujetar
+  - Nada en la boca
+  - Más de 5 minutos: estatus
+- Ictus
+  - Hora de inicio
+  - Cabeza a 45 grados
+  - Oxígeno del 92 al 96 %
+  - Madrid-Direct 2 o más: intervencionismo
+- Códigos
+  - 13: NIHSS menor de 10
+  - 13.1: 10 o más

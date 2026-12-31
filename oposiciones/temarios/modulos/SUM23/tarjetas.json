@@ -1,0 +1,154 @@
+[
+ {
+  "id": "SUM23-001",
+  "pregunta": "¿Qué color lleva quien camina?",
+  "respuesta": "Verde",
+  "cita": "Triaje",
+  "seccion": "1. Qué es el triaje",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM23-002",
+  "pregunta": "¿Qué gestos se hacen en el primer triaje?",
+  "respuesta": "Abrir la vía aérea, poner cánula, parar hemorragias y posición lateral",
+  "cita": "Triaje",
+  "seccion": "1. Qué es el triaje",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM23-003",
+  "pregunta": "¿Qué método usa el SUMMA 112 en el nido?",
+  "respuesta": "START en adultos y JumpSTART en niños",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "2. START y JumpSTART",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM23-004",
+  "pregunta": "Regla para recordar el START",
+  "respuesta": "30-2-puede",
+  "cita": "START",
+  "seccion": "2. START y JumpSTART",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM23-005",
+  "pregunta": "Herido que respira solo tras abrirle la vía aérea",
+  "respuesta": "Rojo",
+  "cita": "START",
+  "seccion": "2. START y JumpSTART",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM23-006",
+  "pregunta": "Herido que no camina, respira a 20, relleno normal y obedece",
+  "respuesta": "Amarillo",
+  "cita": "START",
+  "seccion": "2. START y JumpSTART",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM23-007",
+  "pregunta": "Niño que no respira pero tiene pulso, en JumpSTART",
+  "respuesta": "5 ventilaciones",
+  "cita": "JumpSTART",
+  "seccion": "2. START y JumpSTART",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM23-008",
+  "pregunta": "¿Dónde se coloca la tarjeta de triaje?",
+  "respuesta": "En la muñeca o el tobillo, no en la ropa",
+  "cita": "Triaje",
+  "seccion": "3. La tarjeta de triaje",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM23-009",
+  "pregunta": "¿Cómo se mide la cánula de Guedel?",
+  "respuesta": "De los incisivos al ángulo de la mandíbula",
+  "cita": "Vía aérea básica",
+  "seccion": "4. Vía aérea básica: las cánulas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM23-010",
+  "pregunta": "¿Cómo se introduce en un adulto?",
+  "respuesta": "Con la concavidad hacia arriba y giro de 180 grados",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "4. Vía aérea básica: las cánulas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM23-011",
+  "pregunta": "Contraindicación de la cánula nasofaríngea",
+  "respuesta": "Sospecha de fractura de la base del cráneo",
+  "cita": "Vía aérea básica",
+  "seccion": "4. Vía aérea básica: las cánulas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM23-012",
+  "pregunta": "¿Se comprueba la respiración tras poner la cánula?",
+  "respuesta": "Siempre: ver, oír y sentir",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "4. Vía aérea básica: las cánulas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM23-013",
+  "pregunta": "¿Qué dispositivo es de alto flujo?",
+  "respuesta": "La mascarilla Venturi",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "5. Dispositivos de oxígeno",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM23-014",
+  "pregunta": "Flujo para nebulizar",
+  "respuesta": "De 6 a 8 litros por minuto",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "5. Dispositivos de oxígeno",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM23-015",
+  "pregunta": "Flujo de la mascarilla con reservorio",
+  "respuesta": "De 10 a 15 litros por minuto",
+  "cita": "Oxigenoterapia",
+  "seccion": "5. Dispositivos de oxígeno",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM23-016",
+  "pregunta": "Saturación objetivo en la EPOC",
+  "respuesta": "88-92 %",
+  "cita": "Oxigenoterapia",
+  "seccion": "6. Cuándo dar oxígeno",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM23-017",
+  "pregunta": "¿Por qué engaña el pulsioxímetro con monóxido de carbono?",
+  "respuesta": "Confunde la sangre con monóxido con sangre oxigenada",
+  "cita": "Oxigenoterapia",
+  "seccion": "6. Cuándo dar oxígeno",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM23-018",
+  "pregunta": "Fórmula de duración de una botella",
+  "respuesta": "(Bares − 10) × litros ÷ flujo",
+  "cita": "Oxigenoterapia",
+  "seccion": "7. Cuánto dura una botella",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM23-019",
+  "pregunta": "Botella de 5 litros a 110 bares y 10 litros por minuto",
+  "respuesta": "50 minutos",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "7. Cuánto dura una botella",
+  "nivel": "clave"
+ }
+]

@@ -1,0 +1,23 @@
+# TREBEP
+- Clases (art. 8)
+  - Carrera
+  - Interinos
+  - Laboral
+  - Eventual
+- Condición de funcionario
+  - Superar, nombrar, acatar, tomar posesión
+  - Se pierde: renuncia, nacionalidad, jubilación, sanción, inhabilitación
+- Derechos
+  - Carrera y promoción
+  - Evaluación del desempeño
+  - Retribuciones
+  - Vacaciones: 22 días hábiles
+- Situaciones
+  - Servicio activo
+  - Servicios especiales
+  - Otras Administraciones
+  - Excedencia
+  - Suspensión
+- Disciplina
+  - Faltas: 3 años, 2 años, 6 meses
+  - Sanciones: 3, 2 y 1 año

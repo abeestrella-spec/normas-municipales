@@ -1,0 +1,23 @@
+# Soporte vital del adulto
+- Reconocer
+  - No responde
+  - No respira bien
+  - Pulso 10 segundos
+  - Duda: RCP
+- RCP
+  - 100 a 120, 5 a 6 cm
+  - 30:2
+  - Relevo cada 2 minutos
+  - No hiperventilar
+- Desfibrilador
+  - Clavícula derecha y costado izquierdo
+  - Marcapasos a 8 cm
+  - Descarga y 2 minutos
+- Atragantamiento
+  - Leve: toser
+  - Grave: Heimlich
+  - Inconsciente: RCP
+- Código 9
+  - 16 a 60 años
+  - 90 minutos hasta el hospital
+  - Clínico San Carlos

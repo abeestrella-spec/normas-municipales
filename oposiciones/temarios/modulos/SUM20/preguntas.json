@@ -1,0 +1,218 @@
+[
+ {
+  "id": "SUM20-N001",
+  "oficial": false,
+  "enunciado": "Un incendio en un edificio deja una estimación de 70 afectados. El nivel del procedimiento de múltiples víctimas del SUMMA 112 es:",
+  "opciones": {
+   "a": "0.",
+   "b": "1.",
+   "c": "2.",
+   "d": "3."
+  },
+  "correcta": "c",
+  "cita": "Procedimiento IMV, SUMMA 112",
+  "explicacion": "El nivel 2 comprende de 51 a 150 víctimas.",
+  "temas": {
+   "summa-tes": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM20-N002",
+  "oficial": false,
+  "enunciado": "Una fuga química en una nave tiene, de momento, 6 afectados. La respuesta inicial es de nivel:",
+  "opciones": {
+   "a": "2, por ser un incidente NRBQ.",
+   "b": "0, por haber menos de 10 víctimas.",
+   "c": "1, por si aumentan los afectados.",
+   "d": "3, porque interviene Bomberos."
+  },
+  "correcta": "a",
+  "cita": "Procedimiento IMV, SUMMA 112",
+  "explicacion": "Los incidentes NRBQ activan el nivel 2 de entrada, aunque haya pocas víctimas.",
+  "temas": {
+   "summa-tes": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM20-N003",
+  "oficial": false,
+  "enunciado": "NO forma parte del Equipo Gestor del Incidente:",
+  "opciones": {
+   "a": "El médico.",
+   "b": "El operador.",
+   "c": "La enfermera.",
+   "d": "El supervisor de guardia."
+  },
+  "correcta": "d",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "explicacion": "El cuarto integrante es el técnico en emergencias, locutor.",
+  "temas": {
+   "summa-tes": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM20-N004",
+  "oficial": false,
+  "enunciado": "En un incidente múltiple ves acercarse a una persona con chaleco rojo. Es:",
+  "opciones": {
+   "a": "El Mando de Triaje.",
+   "b": "El Jefe del Dispositivo Sanitario.",
+   "c": "El responsable de espera de recursos.",
+   "d": "El equipo Alfa Lima."
+  },
+  "correcta": "b",
+  "cita": "Procedimiento IMV, SUMMA 112",
+  "explicacion": "Triaje es morado, recursos es naranja y Alfa Lima, negro.",
+  "temas": {
+   "summa-tes": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM20-N005",
+  "oficial": false,
+  "enunciado": "En un siniestro vial en una carretera con velocidad máxima de 100 km/h, la señalización se coloca como mínimo a:",
+  "opciones": {
+   "a": "50 metros.",
+   "b": "150 metros.",
+   "c": "100 metros.",
+   "d": "200 metros."
+  },
+  "correcta": "b",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "explicacion": "Son 200 metros para 120 km/h y 100 metros para 80 km/h o menos.",
+  "temas": {
+   "summa-tes": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM20-N006",
+  "oficial": false,
+  "enunciado": "La grúa que acude a retirar un vehículo accidentado debe situarse:",
+  "opciones": {
+   "a": "A 10 metros antes del vehículo accidentado.",
+   "b": "A 5 metros, junto a la ambulancia.",
+   "c": "En paralelo al vehículo, en el carril contiguo.",
+   "d": "Al menos a 20 metros, una vez rebasado el vehículo."
+  },
+  "correcta": "d",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "explicacion": "Los vehículos de emergencia se colocan desde los 10-15 metros.",
+  "temas": {
+   "summa-tes": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM20-N007",
+  "oficial": false,
+  "enunciado": "Una persona consciente no puede salir del coche porque la puerta está deformada, aunque nada la aprisiona. El atrapamiento es:",
+  "opciones": {
+   "a": "Mecánico.",
+   "b": "Físico 2.",
+   "c": "Médico.",
+   "d": "Psicológico."
+  },
+  "correcta": "a",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "explicacion": "En el físico 2, la propia estructura aprisiona a la víctima.",
+  "temas": {
+   "summa-tes": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM20-N008",
+  "oficial": false,
+  "enunciado": "¿Cuál de estos siniestros es, según el procedimiento conjunto, un incidente con múltiples víctimas?",
+  "opciones": {
+   "a": "Un turismo con 4 ocupantes que choca con un árbol.",
+   "b": "Dos turismos con un atrapado cada uno.",
+   "c": "Un microbús con 14 pasajeros que vuelca.",
+   "d": "Una moto y un turismo con dos heridos."
+  },
+  "correcta": "c",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "explicacion": "Un vehículo único con más de 9 pasajeros, o tres vehículos o más con atrapados.",
+  "temas": {
+   "summa-tes": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM20-N009",
+  "oficial": false,
+  "enunciado": "El segundo triaje, de evacuación, sirve para decidir:",
+  "opciones": {
+   "a": "A quién se traslada antes.",
+   "b": "A quién se rescata antes.",
+   "c": "Quién ha fallecido.",
+   "d": "Qué hospital tiene más camas."
+  },
+  "correcta": "a",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "explicacion": "Lo hace personal sanitario, junto con maniobras de estabilización.",
+  "temas": {
+   "summa-tes": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM20-N010",
+  "oficial": false,
+  "enunciado": "En la extracción de una víctima, las órdenes las da:",
+  "opciones": {
+   "a": "El interviniente de mayor edad.",
+   "b": "El que sujeta los pies.",
+   "c": "El mando de la Guardia Civil.",
+   "d": "El interviniente que controla la cabeza."
+  },
+  "correcta": "d",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "explicacion": "Desde la cabeza se vigila la alineación del eje y se coordina el movimiento.",
+  "temas": {
+   "summa-tes": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM20-N011",
+  "oficial": false,
+  "enunciado": "La primera dotación que llega a un incidente múltiple debe, ante todo:",
+  "opciones": {
+   "a": "Atender a fondo al primer herido grave que vea.",
+   "b": "Trasladar cuanto antes a los heridos leves.",
+   "c": "Informar al Centro Coordinador y empezar el triaje.",
+   "d": "Montar el puesto sanitario y esperar instrucciones."
+  },
+  "correcta": "c",
+  "cita": "Asistencia a múltiples víctimas",
+  "explicacion": "Si se quedan con un solo herido, el resto queda sin clasificar y sin ayuda en camino.",
+  "temas": {
+   "summa-tes": 20
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM20-N012",
+  "oficial": false,
+  "enunciado": "Antes de llegar Bomberos, el personal del SUMMA 112 puede extraer a una víctima no atrapada:",
+  "opciones": {
+   "a": "Siempre que lo pida un familiar de la víctima.",
+   "b": "Si hay una amenaza grave inminente y no pone en riesgo al equipo.",
+   "c": "Siempre, porque la rapidez es lo primero.",
+   "d": "Nunca, en ninguna circunstancia."
+  },
+  "correcta": "b",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "explicacion": "El ejemplo del procedimiento es un conato de incendio.",
+  "temas": {
+   "summa-tes": 20
+  },
+  "probable": true
+ }
+]

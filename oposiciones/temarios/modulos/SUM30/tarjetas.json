@@ -1,0 +1,146 @@
+[
+ {
+  "id": "SUM30-001",
+  "pregunta": "¿Qué es la telemedicina?",
+  "respuesta": "La asistencia sanitaria a distancia con tecnologías de la información",
+  "cita": "Telemedicina",
+  "seccion": "1. Telemedicina: qué es",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM30-002",
+  "pregunta": "¿Qué es el Teleictus?",
+  "respuesta": "La valoración del ictus por un neurólogo a distancia",
+  "cita": "Plan de Atención al Ictus, 2021",
+  "seccion": "1. Telemedicina: qué es",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM30-003",
+  "pregunta": "Diferencia entre 112 y 061",
+  "respuesta": "El 112 atiende todas las emergencias; el 061, solo las sanitarias",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "2. El Servicio Coordinador de Urgencias",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM30-004",
+  "pregunta": "¿Quién propone la prioridad inicial de la llamada?",
+  "respuesta": "El operador, con un sistema de preguntas cerradas",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "seccion": "2. El Servicio Coordinador de Urgencias",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM30-005",
+  "pregunta": "¿Quién asigna la unidad más próxima?",
+  "respuesta": "El técnico-locutor",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "seccion": "2. El Servicio Coordinador de Urgencias",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM30-006",
+  "pregunta": "¿Quién gestiona las alertas hospitalarias?",
+  "respuesta": "La Mesa de Enfermería",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "seccion": "2. El Servicio Coordinador de Urgencias",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM30-007",
+  "pregunta": "¿En cuántos sectores trabajan los locutores?",
+  "respuesta": "En tres",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "seccion": "2. El Servicio Coordinador de Urgencias",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM30-008",
+  "pregunta": "¿Qué es PAL 24?",
+  "respuesta": "La atención telefónica 24 horas a pacientes paliativos",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "seccion": "2. El Servicio Coordinador de Urgencias",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM30-009",
+  "pregunta": "¿Para qué sirve SITREM?",
+  "respuesta": "Para la gestión integral del Centro Coordinador",
+  "cita": "SUMMA 112, Sistemas de Información",
+  "seccion": "3. Las aplicaciones informáticas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM30-010",
+  "pregunta": "¿Para qué sirve GEMMA-GIS?",
+  "respuesta": "Para situar los recursos en el mapa y ayudar a decidir",
+  "cita": "SUMMA 112, Sistemas de Información",
+  "seccion": "3. Las aplicaciones informáticas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM30-011",
+  "pregunta": "¿Para qué sirve GEMMA-IA?",
+  "respuesta": "Para recibir el aviso y hacer el informe en la tableta",
+  "cita": "SUMMA 112, Sistemas de Información",
+  "seccion": "3. Las aplicaciones informáticas",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM30-012",
+  "pregunta": "¿Existe GEMMA-PRO?",
+  "respuesta": "No. Sí existe ARCA-PRO",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "3. Las aplicaciones informáticas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM30-013",
+  "pregunta": "¿Atiende a la prensa el servicio de Sistemas?",
+  "respuesta": "No, lo hace Comunicación",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "3. Las aplicaciones informáticas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM30-014",
+  "pregunta": "¿Qué temperatura del vehículo se ve a distancia?",
+  "respuesta": "La de la nevera de medicación y la del habitáculo",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "seccion": "4. La información entre el centro y la unidad",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM30-015",
+  "pregunta": "¿Se dice el nombre del paciente por radio?",
+  "respuesta": "No",
+  "cita": "Protección de datos",
+  "seccion": "4. La información entre el centro y la unidad",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM30-016",
+  "pregunta": "¿Cómo se pide el transporte urgente?",
+  "respuesta": "Por teléfono, el médico al Servicio de Coordinación",
+  "cita": "SUMMA 112, Transporte sanitario",
+  "seccion": "6. El transporte sanitario urgente en ambulancias B y A1",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM30-017",
+  "pregunta": "¿Cuántos técnicos lleva una ambulancia B del SUMMA 112?",
+  "respuesta": "Dos",
+  "cita": "SUMMA 112, Transporte sanitario urgente",
+  "seccion": "6. El transporte sanitario urgente en ambulancias B y A1",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM30-018",
+  "pregunta": "¿Es asistencial la ambulancia A1?",
+  "respuesta": "No",
+  "cita": "Real Decreto 836/2012",
+  "seccion": "6. El transporte sanitario urgente en ambulancias B y A1",
+  "nivel": "clave"
+ }
+]

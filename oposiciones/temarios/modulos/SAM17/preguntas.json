@@ -1,0 +1,172 @@
+[
+ {
+  "id": "SAM17-N001",
+  "oficial": false,
+  "enunciado": "Llega a un sótano con un inconsciente y olor a gas. Lo primero es:",
+  "opciones": {
+   "a": "Entrar rápido con mascarilla FFP3",
+   "b": "No entrar y pedir bomberos",
+   "c": "Entrar uno solo mientras el otro espera"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Valoración de la escena",
+  "explicacion": "Sin escena segura no se interviene, y el FFP3 no protege de gases.",
+  "temas": {
+   "samur-tats": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM17-N002",
+  "oficial": false,
+  "enunciado": "Es un elemento de seguridad activa:",
+  "opciones": {
+   "a": "El casco",
+   "b": "El chaleco de alta visibilidad",
+   "c": "Tener conciencia del peligro"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Valoración de la escena",
+  "explicacion": "La activa es conducta. El equipo es seguridad pasiva.",
+  "temas": {
+   "samur-tats": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM17-N003",
+  "oficial": false,
+  "enunciado": "En la solución ISOBAR, las alergias del paciente se comunican en la letra:",
+  "opciones": {
+   "a": "B",
+   "b": "S",
+   "c": "A"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Transferencia de pacientes",
+  "explicacion": "La B es background, los antecedentes.",
+  "temas": {
+   "samur-tats": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM17-N004",
+  "oficial": false,
+  "enunciado": "Se prepara un fármaco equivocado y se descubre antes de ponerlo. Es:",
+  "opciones": {
+   "a": "Un evento adverso",
+   "b": "Un evento centinela",
+   "c": "Un casi error"
+  },
+  "correcta": "c",
+  "cita": "Seguridad del paciente",
+  "explicacion": "No llegó al paciente, pero se notifica para aprender.",
+  "temas": {
+   "samur-tats": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM17-N005",
+  "oficial": false,
+  "enunciado": "La notificación de incidentes de seguridad debe ser:",
+  "opciones": {
+   "a": "Confidencial y no punitiva",
+   "b": "Pública y con sanción",
+   "c": "Obligatoria solo si hay muerte"
+  },
+  "correcta": "a",
+  "cita": "Seguridad del paciente",
+  "explicacion": "Su objetivo es que el fallo no se repita.",
+  "temas": {
+   "samur-tats": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM17-N006",
+  "oficial": false,
+  "enunciado": "Después de usar una aguja se debe:",
+  "opciones": {
+   "a": "Reencapsularla con las dos manos",
+   "b": "Tirarla al contenedor rígido sin reencapsular",
+   "c": "Dejarla en la camilla hasta el hospital"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Higiene",
+  "explicacion": "Reencapsular es la causa clásica de pinchazos accidentales.",
+  "temas": {
+   "samur-tats": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM17-N007",
+  "oficial": false,
+  "enunciado": "El análisis de causa raíz se hace:",
+  "opciones": {
+   "a": "Antes de que ocurra",
+   "b": "Después de un incidente",
+   "c": "Solo en las simulaciones"
+  },
+  "correcta": "b",
+  "cita": "Seguridad del paciente",
+  "explicacion": "El que se adelanta al fallo es el AMFE.",
+  "temas": {
+   "samur-tats": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM17-N008",
+  "oficial": false,
+  "enunciado": "En una caída de moto en la calzada, la prenda imprescindible para bajar es la de:",
+  "opciones": {
+   "a": "Alta visibilidad",
+   "b": "Protección NBQ nivel II",
+   "c": "Protección antifragmentos"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Conducción de vehículos",
+  "explicacion": "El riesgo principal en la calzada es que un vehículo no vea al equipo.",
+  "temas": {
+   "samur-tats": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM17-N009",
+  "oficial": false,
+  "enunciado": "La transferencia del paciente en el hospital debe ser:",
+  "opciones": {
+   "a": "Solo por escrito",
+   "b": "Solo por radio",
+   "c": "Verbal junto al paciente y por escrito"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Transferencia de pacientes",
+  "explicacion": "Cara a cara, y con el informe de asistencia.",
+  "temas": {
+   "samur-tats": 17
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM17-N010",
+  "oficial": false,
+  "enunciado": "El uso de guantes:",
+  "opciones": {
+   "a": "No sustituye a la higiene de manos",
+   "b": "Hace innecesario el lavado",
+   "c": "Solo es preciso con sangre visible"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Higiene",
+  "explicacion": "Las manos se lavan antes y después, aunque haya habido guantes.",
+  "temas": {
+   "samur-tats": 17
+  },
+  "probable": true
+ }
+]

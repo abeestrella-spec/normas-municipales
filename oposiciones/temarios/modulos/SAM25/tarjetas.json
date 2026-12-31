@@ -1,0 +1,106 @@
+[
+ {
+  "id": "SAM25-001",
+  "pregunta": "¿Frecuencia y profundidad de las compresiones?",
+  "respuesta": "100 a 120 por minuto y 5 a 6 cm",
+  "cita": "Manual SAMUR V2.0, Parada cardiorrespiratoria",
+  "seccion": "2. RCP de calidad",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM25-002",
+  "pregunta": "¿Cuánto se busca el pulso carotídeo?",
+  "respuesta": "10 segundos como máximo",
+  "cita": "Manual SAMUR 2016, SVB instrumental en adultos",
+  "seccion": "1. Primero, ¿está en parada?",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM25-003",
+  "pregunta": "¿Qué se hace si se duda de que haya pulso?",
+  "respuesta": "Empezar la RCP",
+  "cita": "Manual SAMUR 2016, SVB instrumental en adultos",
+  "seccion": "1. Primero, ¿está en parada?",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM25-004",
+  "pregunta": "¿Cada cuánto se releva a quien comprime?",
+  "respuesta": "Cada 2 minutos como máximo",
+  "cita": "Manual SAMUR 2016, SVB instrumental en adultos",
+  "seccion": "2. RCP de calidad",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM25-005",
+  "pregunta": "¿Qué produce ventilar en exceso?",
+  "respuesta": "Menos retorno venoso y menos gasto cardiaco",
+  "cita": "Manual SAMUR 2016, SVB instrumental en adultos",
+  "seccion": "2. RCP de calidad",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM25-006",
+  "pregunta": "¿Ritmo de ventilación si hay pulso y no respira?",
+  "respuesta": "De 10 a 12 por minuto",
+  "cita": "Manual SAMUR 2016, SVB instrumental en adultos",
+  "seccion": "1. Primero, ¿está en parada?",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM25-007",
+  "pregunta": "¿Distancia del electrodo a un marcapasos?",
+  "respuesta": "8 cm o más",
+  "cita": "Manual SAMUR V2.0, DEA",
+  "seccion": "3. El desfibrilador en la unidad básica",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM25-008",
+  "pregunta": "¿Qué se hace tras una descarga del desfibrilador?",
+  "respuesta": "RCP durante 2 minutos",
+  "cita": "Manual SAMUR V2.0, DEA",
+  "seccion": "3. El desfibrilador en la unidad básica",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM25-009",
+  "pregunta": "¿Qué se hace si tose con fuerza al atragantarse?",
+  "respuesta": "Animar a toser",
+  "cita": "Manual SAMUR 2016, OVACE",
+  "seccion": "4. Atragantamiento en el adulto",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM25-010",
+  "pregunta": "¿Y si una embarazada se atraganta de forma grave?",
+  "respuesta": "Compresiones en el tórax",
+  "cita": "Manual SAMUR 2016, OVACE",
+  "seccion": "4. Atragantamiento en el adulto",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM25-011",
+  "pregunta": "¿Edad del posible donante en código 9?",
+  "respuesta": "De 16 a 60 años",
+  "cita": "Manual SAMUR V2.0, Código 9",
+  "seccion": "6. Código 9: donación en asistolia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM25-012",
+  "pregunta": "¿Isquemia caliente máxima en código 9?",
+  "respuesta": "90 minutos, desde la parada hasta el hospital",
+  "cita": "Manual SAMUR V2.0, Código 9",
+  "seccion": "6. Código 9: donación en asistolia",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM25-013",
+  "pregunta": "¿Hospital de referencia del código 9?",
+  "respuesta": "Clínico San Carlos",
+  "cita": "Manual SAMUR V2.0, Código 9",
+  "seccion": "6. Código 9: donación en asistolia",
+  "nivel": "clave"
+ }
+]

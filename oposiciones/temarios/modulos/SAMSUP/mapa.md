@@ -1,0 +1,17 @@
+# Supuestos prácticos
+- Guion
+  - Seguridad
+  - Impresión
+  - Clave 16
+  - Tres grupos
+  - Reevaluar
+- Casos
+  - Parada: manos
+  - Trauma: sangre
+  - Ictus: hora
+  - Niño: golpes y compresiones
+  - Quince heridos: informar
+  - Psiquiátrico: una voz
+- Ensayo
+  - Voz alta
+  - Grabarse

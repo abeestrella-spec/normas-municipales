@@ -1,0 +1,218 @@
+[
+ {
+  "id": "SUM16-N001",
+  "oficial": false,
+  "enunciado": "Cambiar los frenos según el plan de revisiones, antes de que fallen, es mantenimiento:",
+  "opciones": {
+   "a": "Correctivo.",
+   "b": "Reparador.",
+   "c": "Preventivo.",
+   "d": "Sustitutivo."
+  },
+  "correcta": "c",
+  "cita": "Mantenimiento",
+  "explicacion": "El correctivo actúa cuando el fallo ya se ha producido.",
+  "temas": {
+   "summa-tes": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM16-N002",
+  "oficial": false,
+  "enunciado": "Se enciende un testigo rojo de presión de aceite de camino a la base. Lo correcto es:",
+  "opciones": {
+   "a": "Parar en un lugar seguro y avisar.",
+   "b": "Seguir y anotarlo al final del turno.",
+   "c": "Acelerar para que suba la presión.",
+   "d": "Apagar las luces prioritarias."
+  },
+  "correcta": "a",
+  "cita": "Conducción",
+  "explicacion": "El rojo indica un fallo grave. El ámbar permite revisarlo pronto.",
+  "temas": {
+   "summa-tes": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM16-N003",
+  "oficial": false,
+  "enunciado": "Según el artículo 68 del Reglamento General de Circulación, un vehículo prioritario debe advertir su presencia mediante:",
+  "opciones": {
+   "a": "La señal acústica siempre y la luminosa de noche.",
+   "b": "La señal luminosa siempre y el claxon en cruces.",
+   "c": "Las luces de emergencia y la sirena alternadas.",
+   "d": "La señal luminosa y la acústica de forma simultánea."
+  },
+  "correcta": "d",
+  "cita": "Reglamento General de Circulación, art. 68.2",
+  "explicacion": "La luz sola se admite si omitir la sirena no entraña peligro.",
+  "temas": {
+   "summa-tes": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM16-N004",
+  "oficial": false,
+  "enunciado": "Las facultades de los vehículos prioritarios NO incluyen dejar de cumplir:",
+  "opciones": {
+   "a": "Los límites de velocidad.",
+   "b": "Las órdenes de los agentes.",
+   "c": "La luz roja de un semáforo.",
+   "d": "Las normas sobre adelantamiento."
+  },
+  "correcta": "b",
+  "cita": "Reglamento General de Circulación, art. 68.1",
+  "explicacion": "Las señales y órdenes de los agentes son siempre de obligado cumplimiento.",
+  "temas": {
+   "summa-tes": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM16-N005",
+  "oficial": false,
+  "enunciado": "Una ambulancia en servicio urgente circula por una autovía cortada. Puede hacerlo en sentido contrario:",
+  "opciones": {
+   "a": "Por el carril izquierdo, si lleva luces y sirena.",
+   "b": "Por el arcén, de forma excepcional y sin comprometer la seguridad.",
+   "c": "Por cualquier carril, si va a menos de 40 km/h.",
+   "d": "En ningún caso, aunque lo ordene un agente."
+  },
+  "correcta": "b",
+  "cita": "Reglamento General de Circulación, art. 68.1",
+  "explicacion": "La condición es que no se comprometa la seguridad de ningún usuario.",
+  "temas": {
+   "summa-tes": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM16-N006",
+  "oficial": false,
+  "enunciado": "Una ambulancia vuelve a la base sin aviso y el conductor activa la sirena para evitar un atasco. Esta conducta es:",
+  "opciones": {
+   "a": "Correcta, porque es un vehículo prioritario.",
+   "b": "Correcta, si solo usa la señal luminosa.",
+   "c": "Correcta, si no supera los límites de velocidad.",
+   "d": "Una infracción, porque no hay servicio urgente."
+  },
+  "correcta": "d",
+  "cita": "Reglamento General de Circulación, art. 67.2",
+  "explicacion": "El régimen especial se usa solo en prestación de un servicio urgente. La infracción es grave.",
+  "temas": {
+   "summa-tes": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM16-N007",
+  "oficial": false,
+  "enunciado": "La instalación de luces y señales acústicas especiales en un vehículo prioritario la autoriza:",
+  "opciones": {
+   "a": "La Jefatura Provincial de Tráfico.",
+   "b": "La Consejería de Sanidad.",
+   "c": "El fabricante del vehículo.",
+   "d": "La Policía Municipal."
+  },
+  "correcta": "a",
+  "cita": "Reglamento General de Circulación, art. 67.3",
+  "explicacion": "Se hace conforme a las normas reguladoras de los vehículos.",
+  "temas": {
+   "summa-tes": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM16-N008",
+  "oficial": false,
+  "enunciado": "En una autovía con dos carriles por sentido y tráfico detenido, el carril de emergencia se forma:",
+  "opciones": {
+   "a": "En el arcén derecho.",
+   "b": "Junto a la mediana.",
+   "c": "Entre los dos carriles.",
+   "d": "En el carril derecho."
+  },
+  "correcta": "c",
+  "cita": "Reglamento General de Circulación, art. 32.1",
+  "explicacion": "La regla rige desde el 1 de octubre de 2026. Con tres o más carriles se forma junto al de la izquierda.",
+  "temas": {
+   "summa-tes": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM16-N009",
+  "oficial": false,
+  "enunciado": "En una autopista de cuatro carriles por sentido, con retención, el carril de emergencia queda:",
+  "opciones": {
+   "a": "Entre el carril más a la izquierda y el contiguo.",
+   "b": "Entre los dos carriles centrales de la calzada.",
+   "c": "Entre el carril más a la derecha y el arcén.",
+   "d": "Entre la mediana y el carril de la izquierda."
+  },
+  "correcta": "a",
+  "cita": "Reglamento General de Circulación, art. 32.1",
+  "explicacion": "Los del carril izquierdo se pegan a la izquierda y el resto, a la derecha.",
+  "temas": {
+   "summa-tes": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM16-N010",
+  "oficial": false,
+  "enunciado": "Un particular lleva en su coche a su hijo con una hemorragia grave, sin otro medio posible. Según el artículo 70:",
+  "opciones": {
+   "a": "Puede superar los límites si agita un pañuelo por la ventanilla.",
+   "b": "Adquiere todos los derechos de un vehículo prioritario mientras dure el trayecto.",
+   "c": "Necesita permiso previo de la Jefatura Provincial de Tráfico.",
+   "d": "Debe respetar las normas y avisar con claxon intermitente y luz de emergencia."
+  },
+  "correcta": "d",
+  "cita": "Reglamento General de Circulación, art. 70",
+  "explicacion": "Los demás usuarios le facilitan el paso, pero él no queda exento de las normas.",
+  "temas": {
+   "summa-tes": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM16-N011",
+  "oficial": false,
+  "enunciado": "Al llegar con luces y sirena a un cruce con el semáforo en rojo, el conductor de la ambulancia debe:",
+  "opciones": {
+   "a": "Mantener la velocidad para no perder tiempo.",
+   "b": "Pasar sin mirar, porque tiene prioridad.",
+   "c": "Reducir, comprobar cada carril y pasar cuando le cedan el paso.",
+   "d": "Parar y esperar siempre a la luz verde."
+  },
+  "correcta": "c",
+  "cita": "Reglamento General de Circulación, art. 67.2",
+  "explicacion": "El reglamento exige cerciorarse de que no hay riesgo de atropello y de que los demás han parado.",
+  "temas": {
+   "summa-tes": 16
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM16-N012",
+  "oficial": false,
+  "enunciado": "En caso de aquaplaning, el conductor debe:",
+  "opciones": {
+   "a": "Frenar a fondo y girar el volante.",
+   "b": "Levantar el pie del acelerador y sujetar el volante.",
+   "c": "Acelerar para recuperar la adherencia.",
+   "d": "Poner el freno de mano poco a poco."
+  },
+  "correcta": "b",
+  "cita": "Conducción",
+  "explicacion": "Los movimientos bruscos provocan la pérdida de control al recuperar el agarre.",
+  "temas": {
+   "summa-tes": 16
+  },
+  "probable": true
+ }
+]

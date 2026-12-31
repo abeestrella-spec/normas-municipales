@@ -1,0 +1,19 @@
+# Protección civil
+- Ley 17/2015
+  - Interés nacional: Ministro del Interior
+  - Zona afectada: Consejo de Ministros
+  - Derogó la Ley 2/1985
+- Norma Básica
+  - RD 524/2023
+  - Antes: RD 407/1992
+- Planes
+  - Estatal general
+  - Territoriales
+  - Especiales
+  - Autoprotección
+- Grupo sanitario
+  - Triaje
+  - Asistencia y estabilización
+  - Evacuación
+  - Salud pública
+  - Apoyo psicológico

@@ -1,0 +1,20 @@
+# Movilizar e inmovilizar
+- Regla
+  - Fijar antes de mover
+  - Manda la cabeza
+- Cuello
+  - Collarín en neutro
+  - Barbilla y después frente
+- Kendrick
+  - Sentado y estable
+  - Arnés, centrales, inferiores, superiores
+- En bloque
+  - Puente holandés: 5
+  - Bandeja: un solo lado
+  - Cuchara hasta el hospital
+- Vacío
+  - Sacar aire
+  - Soporte rígido
+- Pelvis
+  - Trocánteres
+  - Tobillos hacia dentro

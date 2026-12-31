@@ -1,0 +1,16 @@
+# Igualdad
+- LO 3/2007
+  - Directa: trato peor
+  - Indirecta: norma neutra que perjudica
+  - Embarazo: directa
+  - Acoso sexual y por razón de sexo
+  - Composición equilibrada: 60-40
+- Ley 4/2023
+  - Personas trans y LGTBI
+  - Cambio registral: 16 años
+- III Plan de Igualdad de Madrid
+  - 2024 a 2027
+  - Todo el personal municipal
+  - Línea 1: institución
+  - Línea 2: comunicación
+  - Línea 3: personas

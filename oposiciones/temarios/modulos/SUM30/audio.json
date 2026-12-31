@@ -1,0 +1,87 @@
+{
+ "personajes": {
+  "A": "Lucía, preparadora",
+  "B": "Marcos, opositor"
+ },
+ "episodios": [
+  {
+   "id": "ep1",
+   "titulo": "De la llamada a la ambulancia",
+   "temas": {
+    "summa-tes": [
+     30
+    ]
+   },
+   "lineas": [
+    {
+     "p": "A",
+     "t": "Marcos, suena el teléfono. ¿Quién lo coge?"
+    },
+    {
+     "p": "B",
+     "t": "El médico."
+    },
+    {
+     "p": "A",
+     "t": "El operador. Pide lugar, teléfono y datos. Un sistema con preguntas cerradas propone la prioridad."
+    },
+    {
+     "p": "B",
+     "t": "Y entonces el médico."
+    },
+    {
+     "p": "A",
+     "t": "Habla con la persona y decide qué tipo de recurso va. ¿Y quién elige la ambulancia concreta?"
+    },
+    {
+     "p": "B",
+     "t": "El locutor."
+    },
+    {
+     "p": "A",
+     "t": "Que es un técnico, como tú. Mira el mapa, busca la más cercana y le pasa los datos."
+    },
+    {
+     "p": "B",
+     "t": "Los nombres de los programas me suenan a chino."
+    },
+    {
+     "p": "A",
+     "t": "Tres. SITREM, el centro entero. GEMMA-GIS, el mapa. GEMMA-IA, la tableta de la ambulancia."
+    },
+    {
+     "p": "B",
+     "t": "¿Y GEMMA-PRO?"
+    },
+    {
+     "p": "A",
+     "t": "No existe. Era la trampa de 2024. El que existe es ARCA-PRO."
+    },
+    {
+     "p": "B",
+     "t": "¿Quién avisa al hospital?"
+    },
+    {
+     "p": "A",
+     "t": "Enfermería. También cayó: no es función del locutor."
+    },
+    {
+     "p": "B",
+     "t": "Y de ambulancias, B y A1."
+    },
+    {
+     "p": "A",
+     "t": "La B es urgente, con dos técnicos, y asiste durante el viaje. La A1 lleva a un solo paciente estable, sin asistencia."
+    },
+    {
+     "p": "B",
+     "t": "¿Puedo decir el nombre por radio?"
+    },
+    {
+     "p": "A",
+     "t": "Nunca. Edad, sexo y qué le pasa. Nada que lo identifique."
+    }
+   ]
+  }
+ ]
+}

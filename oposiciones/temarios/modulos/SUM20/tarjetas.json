@@ -1,0 +1,162 @@
+[
+ {
+  "id": "SUM20-001",
+  "pregunta": "¿Cuándo hay un incidente de múltiples víctimas?",
+  "respuesta": "Cuando los heridos superan los medios disponibles",
+  "cita": "Asistencia a múltiples víctimas",
+  "seccion": "1. Qué es un incidente de múltiples víctimas",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM20-002",
+  "pregunta": "¿Es criterio de activación tener menos de diez afectados?",
+  "respuesta": "No",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "1. Qué es un incidente de múltiples víctimas",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM20-003",
+  "pregunta": "Víctimas del nivel 1",
+  "respuesta": "De 10 a 50",
+  "cita": "Procedimiento IMV, SUMMA 112",
+  "seccion": "2. Niveles y respuesta inicial",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-004",
+  "pregunta": "Víctimas del nivel 2",
+  "respuesta": "De 51 a 150",
+  "cita": "Procedimiento IMV, SUMMA 112",
+  "seccion": "2. Niveles y respuesta inicial",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-005",
+  "pregunta": "Nivel inicial de un incidente NRBQ",
+  "respuesta": "Nivel 2",
+  "cita": "Procedimiento IMV, SUMMA 112",
+  "seccion": "2. Niveles y respuesta inicial",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-006",
+  "pregunta": "Recursos iniciales del nivel 3",
+  "respuesta": "6 soportes avanzados, 12 básicos, Alfa Lima y Jefe de Guardia",
+  "cita": "Procedimiento IMV, SUMMA 112",
+  "seccion": "2. Niveles y respuesta inicial",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-007",
+  "pregunta": "¿Quién centraliza la información?",
+  "respuesta": "El Servicio Coordinador de Urgencias",
+  "cita": "Procedimiento IMV, SUMMA 112",
+  "seccion": "3. Quién coordina",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-008",
+  "pregunta": "¿Quién forma el Equipo Gestor del Incidente?",
+  "respuesta": "Médico, enfermera, técnico-locutor y operador",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "seccion": "3. Quién coordina",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-009",
+  "pregunta": "¿Está el supervisor de guardia en el Equipo Gestor?",
+  "respuesta": "No",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "3. Quién coordina",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM20-010",
+  "pregunta": "¿Quién finaliza el incidente?",
+  "respuesta": "El Jefe de Guardia JG1",
+  "cita": "Procedimiento IMV, SUMMA 112",
+  "seccion": "3. Quién coordina",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-011",
+  "pregunta": "Canal con el Centro Coordinador durante el incidente",
+  "respuesta": "SUMMACOOR 1",
+  "cita": "Procedimiento IMV, SUMMA 112",
+  "seccion": "3. Quién coordina",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-012",
+  "pregunta": "Chaleco del Jefe del Dispositivo Sanitario",
+  "respuesta": "Rojo",
+  "cita": "Procedimiento IMV, SUMMA 112",
+  "seccion": "4. Los chalecos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-013",
+  "pregunta": "Chaleco del responsable de espera de recursos",
+  "respuesta": "Naranja",
+  "cita": "Procedimiento IMV, SUMMA 112",
+  "seccion": "4. Los chalecos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-014",
+  "pregunta": "¿Cuándo un siniestro con un solo vehículo es incidente múltiple?",
+  "respuesta": "Si transportaba más de 9 pasajeros",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "seccion": "5. Siniestros viales: el procedimiento conjunto",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-015",
+  "pregunta": "Posición de seguridad de los vehículos de emergencia",
+  "respuesta": "Desde 10-15 metros, a 30 grados, a la derecha y con el menor espacio",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "seccion": "6. Distancias que se preguntan",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-016",
+  "pregunta": "Distancia para las grúas",
+  "respuesta": "Al menos 20 metros una vez rebasado el accidente",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "seccion": "6. Distancias que se preguntan",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM20-017",
+  "pregunta": "Señalización en una vía de 120 km/h",
+  "respuesta": "A 200 metros",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "seccion": "6. Distancias que se preguntan",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-018",
+  "pregunta": "¿Qué es el atrapamiento mecánico?",
+  "respuesta": "La carrocería deformada encierra a la víctima sin aprisionarla",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "seccion": "7. Atrapamiento y rescate",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-019",
+  "pregunta": "¿Quién manda en la extracción?",
+  "respuesta": "Quien controla la cabeza",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "seccion": "7. Atrapamiento y rescate",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM20-020",
+  "pregunta": "¿Qué decide el segundo triaje?",
+  "respuesta": "La prioridad de evacuación",
+  "cita": "Procedimiento conjunto de siniestros viales",
+  "seccion": "7. Atrapamiento y rescate",
+  "nivel": "clave"
+ }
+]

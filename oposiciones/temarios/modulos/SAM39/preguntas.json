@@ -1,0 +1,172 @@
+[
+ {
+  "id": "SAM39-N001",
+  "oficial": false,
+  "enunciado": "Paciente que acepta ir al hospital, pero a la orden médica le falta el número de colegiado. Lo correcto es:",
+  "opciones": {
+   "a": "Esperar a que corrijan la orden",
+   "b": "Trasladarlo y anotarlo en el informe",
+   "c": "Retirarse del lugar"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Atención al paciente psiquiátrico",
+  "explicacion": "Al colaborar, el traslado se hace en todos los casos.",
+  "temas": {
+   "samur-tats": 39
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM39-N002",
+  "oficial": false,
+  "enunciado": "Una orden médica de traslado firmada hace 30 horas:",
+  "opciones": {
+   "a": "Vale una semana",
+   "b": "Vale hasta que se cumpla",
+   "c": "Ha perdido su vigencia"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Atención al paciente psiquiátrico",
+  "explicacion": "Su vigencia es de 24 horas.",
+  "temas": {
+   "samur-tats": 39
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM39-N003",
+  "oficial": false,
+  "enunciado": "Hombre tranquilo que no quiere ir, sin documentos y sin riesgo. La unidad básica:",
+  "opciones": {
+   "a": "Se retira y lo explica a la familia",
+   "b": "Lo sujeta y lo traslada",
+   "c": "Pide a la policía que lo detenga"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Atención al paciente psiquiátrico",
+  "explicacion": "Sin riesgo ni orden no hay base para un traslado forzoso.",
+  "temas": {
+   "samur-tats": 39
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM39-N004",
+  "oficial": false,
+  "enunciado": "Al llegar, el paciente empuña un cuchillo. La dotación:",
+  "opciones": {
+   "a": "Se acerca despacio para quitárselo",
+   "b": "Entra con el chaleco reflectante",
+   "c": "Espera a la policía en lugar seguro"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Atención al paciente psiquiátrico",
+  "explicacion": "Con armas, el manejo corresponde a la policía.",
+  "temas": {
+   "samur-tats": 39
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM39-N005",
+  "oficial": false,
+  "enunciado": "La sujeción parcial inmoviliza:",
+  "opciones": {
+   "a": "Tronco y dos extremidades",
+   "b": "Solo las cuatro extremidades",
+   "c": "Tronco y cabeza"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Atención al paciente psiquiátrico",
+  "explicacion": "La completa fija el tronco y las cuatro.",
+  "temas": {
+   "samur-tats": 39
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM39-N006",
+  "oficial": false,
+  "enunciado": "Durante la contención, quien habla con el paciente es:",
+  "opciones": {
+   "a": "Todo el equipo a la vez",
+   "b": "Una sola persona",
+   "c": "El familiar más cercano"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Atención al paciente psiquiátrico",
+  "explicacion": "Un único interlocutor evita mensajes contradictorios.",
+  "temas": {
+   "samur-tats": 39
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM39-N007",
+  "oficial": false,
+  "enunciado": "Mujer de 74 años, sin antecedentes, que desde ayer ve insectos y a ratos está dormida. Se la traslada a:",
+  "opciones": {
+   "a": "Un hospital psiquiátrico",
+   "b": "Un hospital general",
+   "c": "Su centro de salud"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Urgencias psiquiátricas",
+  "explicacion": "El inicio brusco y la consciencia que fluctúa orientan a una causa del cuerpo.",
+  "temas": {
+   "samur-tats": 39
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM39-N008",
+  "oficial": false,
+  "enunciado": "Una joven dice que quiere morirse. Lo adecuado es:",
+  "opciones": {
+   "a": "Preguntarle si ha pensado cómo hacerlo",
+   "b": "Cambiar de tema para no darle ideas",
+   "c": "Decirle que su problema no es grave"
+  },
+  "correcta": "a",
+  "cita": "Atención a la conducta suicida",
+  "explicacion": "Preguntar permite conocer el riesgo y le muestra que se la escucha.",
+  "temas": {
+   "samur-tats": 39
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM39-N009",
+  "oficial": false,
+  "enunciado": "Un paciente contenido boca arriba tiene la mano fría y pálida. Hay que:",
+  "opciones": {
+   "a": "Taparle la mano",
+   "b": "Apretar para que no se suelte",
+   "c": "Aflojar la sujeción y revisar el riego"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Atención al paciente psiquiátrico",
+  "explicacion": "La correa está cortando la circulación.",
+  "temas": {
+   "samur-tats": 39
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM39-N010",
+  "oficial": false,
+  "enunciado": "Un hombre dice que lo vigilan desde la televisión. Usted responde:",
+  "opciones": {
+   "a": "«Entiendo que eso le asusta. Estoy aquí para ayudarle»",
+   "b": "«Eso es imposible, no diga tonterías»",
+   "c": "«Sí, yo también los veo»"
+  },
+  "correcta": "a",
+  "cita": "Comunicación en la psicosis",
+  "explicacion": "Se atiende la emoción sin discutir la idea ni confirmarla.",
+  "temas": {
+   "samur-tats": 39
+  },
+  "probable": true
+ }
+]

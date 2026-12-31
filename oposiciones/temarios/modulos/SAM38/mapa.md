@@ -1,0 +1,19 @@
+# Embarazo y parto
+- Postura
+  - Lado izquierdo
+  - Cuña a la derecha
+- Tensión alta
+  - Grave: más de 160/110
+  - Convulsión: eclampsia
+- Sangrado
+  - Previa: roja sin dolor
+  - Desprendimiento: duro y dolor
+  - Sin tacto vaginal
+- Parto
+  - Frenar la cabeza
+  - Cordón: segundo minuto
+  - Piel con piel
+  - No tirar del cordón
+- Complicaciones
+  - Prolapso: separar la cabeza
+  - Útero flojo: masaje

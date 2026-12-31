@@ -1,0 +1,172 @@
+[
+ {
+  "id": "SAM18-N001",
+  "oficial": false,
+  "enunciado": "Antes de abrir huecos en un coche con un atrapado hay que:",
+  "opciones": {
+   "a": "Sacar al herido",
+   "b": "Estabilizar el vehículo",
+   "c": "Cortar el techo"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Actuación con Bomberos",
+  "explicacion": "La consolidación es el primer paso de la liberación.",
+  "temas": {
+   "samur-tats": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM18-N002",
+  "oficial": false,
+  "enunciado": "El primer cordón de seguridad en un incendio lo define:",
+  "opciones": {
+   "a": "Policía Municipal y lo custodia SAMUR",
+   "b": "SAMUR y lo custodia Bomberos",
+   "c": "Bomberos y lo custodia Policía Municipal"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Actuación con Bomberos",
+  "explicacion": "Bomberos delimita la zona y la policía la vigila.",
+  "temas": {
+   "samur-tats": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM18-N003",
+  "oficial": false,
+  "enunciado": "Un hombre de 72 años, español, no recuerda dónde vive y no tiene urgencia médica. Es perfil:",
+  "opciones": {
+   "a": "B",
+   "b": "A",
+   "c": "C"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Actuación con SAMUR Social",
+  "explicacion": "Más de 65 años y sin poder comunicar su domicilio.",
+  "temas": {
+   "samur-tats": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM18-N004",
+  "oficial": false,
+  "enunciado": "En un PIC, el jefe de operaciones NO puede ser de:",
+  "opciones": {
+   "a": "Bomberos",
+   "b": "Policía Municipal",
+   "c": "SAMUR Social"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Código PIC",
+  "explicacion": "Sale de Bomberos, Policía Municipal o SAMUR-Protección Civil.",
+  "temas": {
+   "samur-tats": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM18-N005",
+  "oficial": false,
+  "enunciado": "En el metro, el personal de la estación se localiza por:",
+  "opciones": {
+   "a": "Los interfonos amarillos",
+   "b": "Los teléfonos rojos del túnel",
+   "c": "El canal de Bomberos"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Actuación con Metro",
+  "explicacion": "Están en vestíbulos y andenes.",
+  "temas": {
+   "samur-tats": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM18-N006",
+  "oficial": false,
+  "enunciado": "Una persona herida en un túnel de RENFE, lejos del andén. El equipo:",
+  "opciones": {
+   "a": "Baja andando por la vía cortada",
+   "b": "Va en un tren que facilita RENFE",
+   "c": "Espera a que la traigan"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Actuación con RENFE",
+  "explicacion": "El personal sanitario nunca avanza por la vía para buscar al herido.",
+  "temas": {
+   "samur-tats": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM18-N007",
+  "oficial": false,
+  "enunciado": "El corte de circulación en RENFE debe ratificarlo:",
+  "opciones": {
+   "a": "El vigilante de seguridad",
+   "b": "El jefe de estación o su delegado",
+   "c": "El primer policía que llegue"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Actuación con RENFE",
+  "explicacion": "Además lo comunica la central de circulación a la Central de SAMUR.",
+  "temas": {
+   "samur-tats": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM18-N008",
+  "oficial": false,
+  "enunciado": "En un PIC, el puesto de atención a los medios de comunicación se sitúa:",
+  "opciones": {
+   "a": "Fuera de la zona templada",
+   "b": "Junto al puesto sanitario avanzado",
+   "c": "En la zona caliente"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Código PIC",
+  "explicacion": "También lejos del puesto de atención social.",
+  "temas": {
+   "samur-tats": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM18-N009",
+  "oficial": false,
+  "enunciado": "Un menor de 15 años sin urgencia médica está solo en la calle. Queda a cargo de:",
+  "opciones": {
+   "a": "Un vecino que pase por allí",
+   "b": "Nadie, se le da el alta",
+   "c": "La policía"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Actuación con Policía Municipal",
+  "explicacion": "Con un adulto responsable, este se identifica y firma.",
+  "temas": {
+   "samur-tats": 18
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM18-N010",
+  "oficial": false,
+  "enunciado": "Una mujer dependiente se queda sola porque ingresan a su marido, que la cuidaba. El código es:",
+  "opciones": {
+   "a": "5.10",
+   "b": "5.4",
+   "c": "3.2"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Actuación con SAMUR Social",
+  "explicacion": "Es el desamparo sobrevenido de una persona dependiente.",
+  "temas": {
+   "samur-tats": 18
+  },
+  "probable": true
+ }
+]

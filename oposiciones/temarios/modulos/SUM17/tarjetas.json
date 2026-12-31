@@ -1,0 +1,138 @@
+[
+ {
+  "id": "SUM17-001",
+  "pregunta": "¿Qué dotación tiene el Alfa Lima?",
+  "respuesta": "Dos técnicos en emergencias sanitarias con formación especializada",
+  "cita": "SUMMA 112, Dispositivo de Apoyo Logístico",
+  "seccion": "1. El dispositivo de Apoyo Logístico, \"Alfa Lima\"",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM17-002",
+  "pregunta": "Horario del Apoyo Logístico",
+  "respuesta": "24 horas, los 365 días",
+  "cita": "SUMMA 112, Dispositivo de Apoyo Logístico",
+  "seccion": "1. El dispositivo de Apoyo Logístico, \"Alfa Lima\"",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM17-003",
+  "pregunta": "¿Qué es la \"Castañera\"?",
+  "respuesta": "Una tienda de montaje rápido que protege la intimidad y del clima",
+  "cita": "SUMMA 112, Dispositivo de Apoyo Logístico",
+  "seccion": "2. Qué lleva el Alfa Lima",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM17-004",
+  "pregunta": "¿Cuántos puestos caben en el puesto sanitario del Alfa Lima?",
+  "respuesta": "Hasta seis",
+  "cita": "SUMMA 112, Dispositivo de Apoyo Logístico",
+  "seccion": "2. Qué lleva el Alfa Lima",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM17-005",
+  "pregunta": "¿Cuántos puntos de oxígeno da su línea de distribución?",
+  "respuesta": "Hasta siete con una sola botella portátil",
+  "cita": "SUMMA 112, Dispositivo de Apoyo Logístico",
+  "seccion": "2. Qué lleva el Alfa Lima",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM17-006",
+  "pregunta": "¿Qué antídoto lleva para el humo de incendio?",
+  "respuesta": "Cyanokit, hidroxicobalamina, contra el cianuro",
+  "cita": "SUMMA 112, Dispositivo de Apoyo Logístico",
+  "seccion": "2. Qué lleva el Alfa Lima",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM17-007",
+  "pregunta": "¿Lleva concentrado de hematíes?",
+  "respuesta": "No",
+  "cita": "Examen SUMMA 112, 2024",
+  "seccion": "2. Qué lleva el Alfa Lima",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM17-008",
+  "pregunta": "¿Para qué caso está indicado el cardiocompresor?",
+  "respuesta": "Para el Código 0, donante en asistolia",
+  "cita": "SUMMA 112, Dispositivo de Apoyo Logístico",
+  "seccion": "2. Qué lleva el Alfa Lima",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM17-009",
+  "pregunta": "¿Traslada al recién nacido el vehículo neonatal?",
+  "respuesta": "No. Lleva la incubadora y el material a la UVI móvil",
+  "cita": "SUMMA 112, Unidad de Transporte Neonatal",
+  "seccion": "3. Otros recursos de apoyo",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM17-010",
+  "pregunta": "¿Qué lleva la unidad de Trasplantes?",
+  "respuesta": "Equipos quirúrgicos, órganos, tejidos y maquinaria",
+  "cita": "SUMMA 112, Trasplantes",
+  "seccion": "3. Otros recursos de apoyo",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM17-011",
+  "pregunta": "¿Cuánto tiempo perdía una unidad al llevar su vehículo a la base?",
+  "respuesta": "Entre una y cuatro horas",
+  "cita": "Memoria SUMMA 112, 2024",
+  "seccion": "4. Parque Móvil y Logística Asistencial",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM17-012",
+  "pregunta": "¿Cada cuánto se revisa la electromedicina?",
+  "respuesta": "Cada año",
+  "cita": "Memoria SUMMA 112, 2024",
+  "seccion": "4. Parque Móvil y Logística Asistencial",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM17-013",
+  "pregunta": "¿Quién revisa y repone el material sanitario en Logística Asistencial?",
+  "respuesta": "Los técnicos en cuidados auxiliares de enfermería",
+  "cita": "SUMMA 112, Logística Asistencial",
+  "seccion": "4. Parque Móvil y Logística Asistencial",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM17-014",
+  "pregunta": "Diferencia entre fungible y no fungible",
+  "respuesta": "El fungible se gasta y se repone; el no fungible se revisa y se limpia",
+  "cita": "Dotación sanitaria",
+  "seccion": "5. Clasificación de la dotación de un vehículo",
+  "nivel": "basico"
+ },
+ {
+  "id": "SUM17-015",
+  "pregunta": "¿Cuántos técnicos lleva un VIR?",
+  "respuesta": "Uno, con médico y enfermera",
+  "cita": "SUMMA 112, VIR",
+  "seccion": "5. Clasificación de la dotación de un vehículo",
+  "nivel": "clave"
+ },
+ {
+  "id": "SUM17-016",
+  "pregunta": "¿Qué le falta al VIR frente a una UVI móvil?",
+  "respuesta": "La camilla. No puede trasladar",
+  "cita": "SUMMA 112, VIR",
+  "seccion": "5. Clasificación de la dotación de un vehículo",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SUM17-017",
+  "pregunta": "¿Qué se coloca delante en el almacén?",
+  "respuesta": "Lo que caduca antes",
+  "cita": "Logística sanitaria",
+  "seccion": "6. Reglas de almacén",
+  "nivel": "basico"
+ }
+]

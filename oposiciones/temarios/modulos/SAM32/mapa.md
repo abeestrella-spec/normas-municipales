@@ -1,0 +1,21 @@
+# Paciente traumatizado
+- Mecanismo
+  - Alcance: cuello
+  - Moto: fémur
+  - Un fallecido: todos graves
+- Secuencia
+  - Estimación en 30 segundos
+  - Primaria
+  - Ambulancia
+  - Secundaria
+- Primaria
+  - Primero: aire, collarín, sangre
+  - Segundo: respirar, relleno, tensión
+  - Tercero: pupilas y Glasgow
+- Código 15
+  - 90 de sistólica, 120 de pulso
+  - Glasgow menor de 12
+  - Cuatro hospitales y Niño Jesús
+- Código 15.1
+  - Mecanismo más signo
+  - 65 km/h, 2 metros, 20 minutos

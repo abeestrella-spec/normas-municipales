@@ -1,0 +1,106 @@
+[
+ {
+  "id": "SAM40-001",
+  "pregunta": "¿Qué código es la violencia de género?",
+  "respuesta": "El 5.7",
+  "cita": "Manual SAMUR V2.0, Violencia de género",
+  "seccion": "1. Los códigos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM40-002",
+  "pregunta": "¿Qué código es el del menor en riesgo?",
+  "respuesta": "El 5.8",
+  "cita": "Manual SAMUR V2.0, Atención sociosanitaria a menores",
+  "seccion": "1. Los códigos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM40-003",
+  "pregunta": "¿Qué código es el del mayor en riesgo?",
+  "respuesta": "El 5.9",
+  "cita": "Manual SAMUR V2.0, Atención sociosanitaria a mayores",
+  "seccion": "1. Los códigos",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM40-004",
+  "pregunta": "¿A quién se aplica VISEM?",
+  "respuesta": "A mujeres desde los 16 años",
+  "cita": "Manual SAMUR V2.0, Código VISEM",
+  "seccion": "2. Agresión sexual: VISEM y VISNNA",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM40-005",
+  "pregunta": "¿Qué código corresponde a un varón de 17 años?",
+  "respuesta": "VISNNA",
+  "cita": "Manual SAMUR V2.0, Código VISNNA",
+  "seccion": "2. Agresión sexual: VISEM y VISNNA",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM40-006",
+  "pregunta": "¿Hasta cuándo se toman muestras tras agresión vaginal?",
+  "respuesta": "10 días",
+  "cita": "Manual SAMUR V2.0, Código VISEM",
+  "seccion": "2. Agresión sexual: VISEM y VISNNA",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM40-007",
+  "pregunta": "¿Y tras agresión solo bucal?",
+  "respuesta": "2 días",
+  "cita": "Manual SAMUR V2.0, Código VISEM",
+  "seccion": "2. Agresión sexual: VISEM y VISNNA",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM40-008",
+  "pregunta": "¿En qué bolsa se guarda la ropa?",
+  "respuesta": "En una de papel, una por prenda",
+  "cita": "Manual SAMUR V2.0, Código VISEM",
+  "seccion": "2. Agresión sexual: VISEM y VISNNA",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM40-009",
+  "pregunta": "¿Qué unidad va a una violencia de género con lesiones leves?",
+  "respuesta": "Romeo",
+  "cita": "Manual SAMUR V2.0, Violencia de género",
+  "seccion": "3. Violencia de género",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM40-010",
+  "pregunta": "¿De cuándo es un hematoma rojo púrpura?",
+  "respuesta": "De 5 a 7 días",
+  "cita": "Manual SAMUR 2016, Indicadores de maltrato infantil",
+  "seccion": "4. Menores",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM40-011",
+  "pregunta": "¿Cómo se pregunta a un menor?",
+  "respuesta": "Con preguntas abiertas",
+  "cita": "Manual SAMUR V2.0, Atención sociosanitaria a menores",
+  "seccion": "4. Menores",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM40-012",
+  "pregunta": "¿Qué mide el EASI?",
+  "respuesta": "La sospecha de maltrato en el mayor",
+  "cita": "Manual SAMUR V2.0, Atención sociosanitaria a mayores",
+  "seccion": "5. Mayores",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM40-013",
+  "pregunta": "¿Cuántas respuestas afirmativas del EASI son indicio?",
+  "respuesta": "Dos",
+  "cita": "Manual SAMUR V2.0, Atención sociosanitaria a mayores",
+  "seccion": "5. Mayores",
+  "nivel": "clave"
+ }
+]

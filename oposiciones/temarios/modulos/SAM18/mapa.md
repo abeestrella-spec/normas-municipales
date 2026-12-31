@@ -1,0 +1,26 @@
+# Coordinación con otros servicios
+- Bomberos
+  - Mandan con atrapados y químicos
+  - Cinco pasos de liberación
+- Policía Municipal
+  - Prioridades 0 a 4
+  - Menores: adulto que firma o policía
+- Policía Nacional
+  - Punto seguro
+  - Perímetro con autorización
+- SAMUR Social
+  - A: 18-65 UE
+  - B: mayor de 65 UE
+  - C: adulto no UE
+  - D: menor
+- Metro
+  - Central confirma
+  - Jefe de intervención de Metro
+  - Entre raíles
+- RENFE
+  - Corte en dos sentidos
+  - Túnel: en tren
+- PIC
+  - Tres servicios
+  - PMA y PSA templada
+  - PAS fría

@@ -1,0 +1,17 @@
+# Fisiopatología del transporte
+- Aceleraciones
+  - Acelerar: sangre a los pies
+  - Frenar: sangre a la cabeza
+- Vibraciones
+  - Hiperventilación
+  - Taquicardia
+  - Colchón de vacío
+- Pacientes
+  - Cardiaco: sin esfuerzo, semisentado
+  - Traumatizado: inmovilizar y abrigar
+  - Embarazada: lateral izquierdo
+  - Niño: calor y sujeción
+- Conducción
+  - Constante
+  - Frenada avisada
+  - Sirena solo si hace falta

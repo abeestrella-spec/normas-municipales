@@ -1,0 +1,218 @@
+[
+ {
+  "id": "SUM30-N001",
+  "oficial": false,
+  "enunciado": "Un vecino llama porque hay fuego en un piso. El número que coordina bomberos, policía y sanitarios es:",
+  "opciones": {
+   "a": "El 061.",
+   "b": "El 012.",
+   "c": "El 112.",
+   "d": "El 016."
+  },
+  "correcta": "c",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "explicacion": "El 061 atendía solo emergencias sanitarias, el 012 informa y el 016 es de violencia de género.",
+  "temas": {
+   "summa-tes": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM30-N002",
+  "oficial": false,
+  "enunciado": "La aplicación que muestra en un mapa la posición de los recursos y ayuda a elegir cuál enviar es:",
+  "opciones": {
+   "a": "GEMMA-GIS.",
+   "b": "GEMMA-IA.",
+   "c": "ARCA-PRO.",
+   "d": "SITREM."
+  },
+  "correcta": "a",
+  "cita": "SUMMA 112, Sistemas de Información",
+  "explicacion": "GIS son las siglas inglesas de sistema de información geográfica.",
+  "temas": {
+   "summa-tes": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM30-N003",
+  "oficial": false,
+  "enunciado": "La aplicación de las tabletas con la que las unidades reciben el aviso y hacen el informe clínico es:",
+  "opciones": {
+   "a": "GEMMA-GIS.",
+   "b": "SITREM.",
+   "c": "ARCA-PRO.",
+   "d": "GEMMA-IA."
+  },
+  "correcta": "d",
+  "cita": "SUMMA 112, Sistemas de Información",
+  "explicacion": "ARCA-PRO es la historia clínica de los centros fijos de urgencias.",
+  "temas": {
+   "summa-tes": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM30-N004",
+  "oficial": false,
+  "enunciado": "Tras decidir el médico que hace falta una ambulancia, quien asigna la unidad concreta y le pasa los datos es:",
+  "opciones": {
+   "a": "El operador.",
+   "b": "El técnico-locutor.",
+   "c": "El supervisor de enfermería.",
+   "d": "El Jefe de Guardia."
+  },
+  "correcta": "b",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "explicacion": "El operador recoge los datos y el médico decide el tipo de recurso.",
+  "temas": {
+   "summa-tes": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM30-N005",
+  "oficial": false,
+  "enunciado": "La gestión de las alertas a los hospitales sobre pacientes críticos corresponde a:",
+  "opciones": {
+   "a": "La Mesa de Transporte Sanitario.",
+   "b": "La Mesa de Enfermería.",
+   "c": "Los operadores.",
+   "d": "El Servicio de Sistemas de la Información."
+  },
+  "correcta": "b",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "explicacion": "La Mesa de Transporte se ocupa del transporte no urgente.",
+  "temas": {
+   "summa-tes": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM30-N006",
+  "oficial": false,
+  "enunciado": "Si la llamada se clasifica como prioridad 0, el sistema propone a la vez:",
+  "opciones": {
+   "a": "Una ambulancia A2.",
+   "b": "Una unidad domiciliaria de enfermería.",
+   "c": "Un consejo sanitario.",
+   "d": "Una UVI móvil."
+  },
+  "correcta": "d",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "explicacion": "La prioridad 0 corresponde a las emergencias.",
+  "temas": {
+   "summa-tes": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM30-N007",
+  "oficial": false,
+  "enunciado": "Una testigo llama por una parada cardiaca y el médico coordinador le explica cómo comprimir el pecho. Es un ejemplo de:",
+  "opciones": {
+   "a": "Reanimación telefónica.",
+   "b": "Teleictus.",
+   "c": "Transporte secundario.",
+   "d": "Alerta hospitalaria."
+  },
+  "correcta": "a",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "explicacion": "La guía continúa hasta que llega el recurso.",
+  "temas": {
+   "summa-tes": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM30-N008",
+  "oficial": false,
+  "enunciado": "El Teleictus se utiliza cuando:",
+  "opciones": {
+   "a": "El paciente vive fuera de la Comunidad.",
+   "b": "La ambulancia no lleva médico.",
+   "c": "El hospital no tiene unidad de ictus.",
+   "d": "El ictus ocurrió hace varios meses."
+  },
+  "correcta": "c",
+  "cita": "Plan de Atención al Ictus, 2021",
+  "explicacion": "El neurólogo del hospital de referencia valora al paciente y las imágenes a distancia.",
+  "temas": {
+   "summa-tes": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM30-N009",
+  "oficial": false,
+  "enunciado": "Por la radio, el técnico puede decir:",
+  "opciones": {
+   "a": "Varón de 60 años con dolor en el pecho.",
+   "b": "Se llama Juan Pérez y vive en el tercero.",
+   "c": "El paciente tiene el DNI acabado en 34.",
+   "d": "Es el padre del concejal del pueblo."
+  },
+  "correcta": "a",
+  "cita": "Protección de datos",
+  "explicacion": "Se transmiten datos clínicos, no los que identifican a la persona.",
+  "temas": {
+   "summa-tes": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM30-N010",
+  "oficial": false,
+  "enunciado": "Al terminar una transferencia en el hospital y limpiar la ambulancia, la dotación debe:",
+  "opciones": {
+   "a": "Esperar a que el centro pregunte.",
+   "b": "Volver a la base sin avisar.",
+   "c": "Apagar la radio hasta el siguiente turno.",
+   "d": "Comunicar que está disponible."
+  },
+  "correcta": "d",
+  "cita": "SUMMA 112, Centro Coordinador",
+  "explicacion": "Sin ese estado, el Centro Coordinador no sabe que puede asignarle otro aviso.",
+  "temas": {
+   "summa-tes": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM30-N011",
+  "oficial": false,
+  "enunciado": "Una ambulancia de clase A1 se destina a:",
+  "opciones": {
+   "a": "El traslado de varios pacientes sentados.",
+   "b": "El soporte vital avanzado.",
+   "c": "El traslado individual de un paciente estable.",
+   "d": "El soporte vital básico con asistencia en ruta."
+  },
+  "correcta": "c",
+  "cita": "Real Decreto 836/2012",
+  "explicacion": "La colectiva es la A2, la B hace soporte básico y la C, avanzado.",
+  "temas": {
+   "summa-tes": 30
+  },
+  "probable": true
+ },
+ {
+  "id": "SUM30-N012",
+  "oficial": false,
+  "enunciado": "Respecto a las ambulancias urgentes que aporta una empresa contratada, la coordinación corresponde:",
+  "opciones": {
+   "a": "A la propia empresa.",
+   "b": "Al Centro Coordinador del SUMMA 112.",
+   "c": "Al hospital de destino.",
+   "d": "Al ayuntamiento de cada municipio."
+  },
+  "correcta": "b",
+  "cita": "SUMMA 112, Transporte sanitario urgente",
+  "explicacion": "La empresa pone vehículos y personal. El SUMMA 112 conserva la gestión.",
+  "temas": {
+   "summa-tes": 30
+  },
+  "probable": true
+ }
+]

@@ -1,0 +1,172 @@
+[
+ {
+  "id": "SAM37-N001",
+  "oficial": false,
+  "enunciado": "Adulto con quemaduras de segundo grado en toda la espalda y todo el brazo derecho. La extensión es:",
+  "opciones": {
+   "a": "18 %",
+   "b": "27 %",
+   "c": "36 %"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Paciente quemado",
+  "explicacion": "Espalda, 18, más brazo completo, 9.",
+  "temas": {
+   "samur-tats": 37
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM37-N002",
+  "oficial": false,
+  "enunciado": "Mujer de 40 años con enrojecimiento en ambas piernas y ampollas en una zona como cinco palmas. La extensión es:",
+  "opciones": {
+   "a": "41 %",
+   "b": "36 %",
+   "c": "5 %"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Paciente quemado",
+  "explicacion": "El enrojecimiento es de primer grado y no se suma.",
+  "temas": {
+   "samur-tats": 37
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM37-N003",
+  "oficial": false,
+  "enunciado": "Una quemadura seca, de aspecto nacarado y que no duele es de:",
+  "opciones": {
+   "a": "Tercer grado",
+   "b": "Primer grado",
+   "c": "Segundo grado superficial"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR 2016, Tratamiento inicial de las quemaduras",
+  "explicacion": "Las otras dos duelen porque las terminaciones nerviosas siguen vivas.",
+  "temas": {
+   "samur-tats": 37
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM37-N004",
+  "oficial": false,
+  "enunciado": "Corredor con 41 grados y confusión. Al enfriarlo es INCORRECTO:",
+  "opciones": {
+   "a": "Rociarlo con agua y abanicarlo",
+   "b": "Poner frío en axilas e ingles",
+   "c": "Darle un antitérmico"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR 2016, Urgencias por calor",
+  "explicacion": "El centro que regula la temperatura está alterado y el fármaco no actúa.",
+  "temas": {
+   "samur-tats": 37
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM37-N005",
+  "oficial": false,
+  "enunciado": "Las medidas de enfriamiento se suspenden con una temperatura rectal menor de:",
+  "opciones": {
+   "a": "38,5 grados",
+   "b": "37 grados",
+   "c": "40 grados"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR 2016, Urgencias por calor",
+  "explicacion": "Seguir por debajo puede llevar a la hipotermia.",
+  "temas": {
+   "samur-tats": 37
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM37-N006",
+  "oficial": false,
+  "enunciado": "Persona sin hogar con 30 grados de temperatura. Su hipotermia es:",
+  "opciones": {
+   "a": "Leve",
+   "b": "Moderada",
+   "c": "Grave"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR 2016, Hipotermia",
+  "explicacion": "La moderada va de 28 a 32 grados.",
+  "temas": {
+   "samur-tats": 37
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM37-N007",
+  "oficial": false,
+  "enunciado": "Al movilizar a un paciente con hipotermia grave hay que:",
+  "opciones": {
+   "a": "Hacerle caminar para que entre en calor",
+   "b": "Evitar movimientos bruscos",
+   "c": "Frotarle brazos y piernas con fuerza"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR 2016, Hipotermia",
+  "explicacion": "El corazón frío entra en fibrilación con facilidad.",
+  "temas": {
+   "samur-tats": 37
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM37-N008",
+  "oficial": false,
+  "enunciado": "Hombre tendido junto a un cable de alta tensión caído. Lo primero es:",
+  "opciones": {
+   "a": "No acercarse y pedir el corte de la corriente",
+   "b": "Separarlo con el palo de una escoba",
+   "c": "Tirar de su ropa con guantes de exploración"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Electrocución",
+  "explicacion": "Con alto voltaje puede saltar un arco. La madera solo vale en baja tensión.",
+  "temas": {
+   "samur-tats": 37
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM37-N009",
+  "oficial": false,
+  "enunciado": "Niño rescatado de una piscina, en parada. La reanimación empieza por:",
+  "opciones": {
+   "a": "Colgarlo para que eche el agua",
+   "b": "Un calentamiento rápido",
+   "c": "Las ventilaciones"
+  },
+  "correcta": "c",
+  "cita": "Manual SAMUR V2.0, Ahogamiento",
+  "explicacion": "La causa es la falta de oxígeno.",
+  "temas": {
+   "samur-tats": 37
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM37-N010",
+  "oficial": false,
+  "enunciado": "Chica que tragó agua hace una hora y se encuentra bien. Hay que:",
+  "opciones": {
+   "a": "Trasladarla para observación",
+   "b": "Darle el alta en el lugar",
+   "c": "Citarla en su centro de salud"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Ahogamiento",
+  "explicacion": "El fallo del pulmón puede aparecer hasta 72 horas después.",
+  "temas": {
+   "samur-tats": 37
+  },
+  "probable": true
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "SAM28-001",
+  "pregunta": "¿Saturación objetivo general en la urgencia respiratoria?",
+  "respuesta": "Del 94 al 96 %",
+  "cita": "Manual SAMUR V2.0, Patología de origen respiratorio",
+  "seccion": "2. Actuación de la unidad básica",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM28-002",
+  "pregunta": "¿Saturación objetivo en la EPOC?",
+  "respuesta": "Del 88 al 92 %",
+  "cita": "Manual SAMUR V2.0, Patología de origen respiratorio",
+  "seccion": "2. Actuación de la unidad básica",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM28-003",
+  "pregunta": "¿Se da oxígeno a un EPOC con saturación del 74 %?",
+  "respuesta": "Sí, hasta alcanzar el 88 a 92 %",
+  "cita": "Manual SAMUR V2.0, Patología de origen respiratorio",
+  "seccion": "2. Actuación de la unidad básica",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM28-004",
+  "pregunta": "¿En qué posición se traslada?",
+  "respuesta": "Semisentado",
+  "cita": "Manual SAMUR V2.0, Patología de origen respiratorio",
+  "seccion": "2. Actuación de la unidad básica",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM28-005",
+  "pregunta": "¿Qué significa que desaparezcan los pitos en un asma grave?",
+  "respuesta": "Riesgo de parada inminente",
+  "cita": "Manual SAMUR V2.0, Crisis asmática",
+  "seccion": "3. Asma",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM28-006",
+  "pregunta": "¿Cómo habla el asmático grave?",
+  "respuesta": "Con palabras sueltas",
+  "cita": "Manual SAMUR V2.0, Crisis asmática",
+  "seccion": "3. Asma",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM28-007",
+  "pregunta": "¿Con qué concentración de oxígeno se empieza en la EPOC?",
+  "respuesta": "Del 24 al 28 %",
+  "cita": "Manual SAMUR V2.0, EPOC",
+  "seccion": "4. EPOC",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM28-008",
+  "pregunta": "¿Cómo se coloca el edema agudo de pulmón?",
+  "respuesta": "Sentado con las piernas colgando",
+  "cita": "Manual SAMUR V2.0, Edema agudo de pulmón",
+  "seccion": "5. Edema agudo de pulmón",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM28-009",
+  "pregunta": "¿Cuántos puntos de Wells indican alta probabilidad?",
+  "respuesta": "3 o más",
+  "cita": "Manual SAMUR V2.0, Tromboembolismo pulmonar",
+  "seccion": "6. Tromboembolismo pulmonar",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM28-010",
+  "pregunta": "¿Hospital del código 19?",
+  "respuesta": "Fundación Jiménez Díaz",
+  "cita": "Manual SAMUR V2.0, Código 19",
+  "seccion": "7. Código 19: código TEP",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM28-011",
+  "pregunta": "¿Qué diferencia el 19.1 del 19.2?",
+  "respuesta": "El 19.1 tiene ecografía compatible",
+  "cita": "Manual SAMUR V2.0, Código 19",
+  "seccion": "7. Código 19: código TEP",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM28-012",
+  "pregunta": "¿Se anticoagula en el 19.2?",
+  "respuesta": "No",
+  "cita": "Manual SAMUR V2.0, Código 19",
+  "seccion": "7. Código 19: código TEP",
+  "nivel": "clave"
+ }
+]

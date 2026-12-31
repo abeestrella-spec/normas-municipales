@@ -1,0 +1,172 @@
+[
+ {
+  "id": "SAM13-N001",
+  "oficial": false,
+  "enunciado": "El hospital útil para un paciente es:",
+  "opciones": {
+   "a": "El más próximo al lugar del suceso",
+   "b": "El que dispone de los medios para resolver su problema",
+   "c": "El que tenga menos espera en urgencias"
+  },
+  "correcta": "b",
+  "cita": "Sistemas integrales de emergencias",
+  "explicacion": "Un ictus, por ejemplo, necesita un hospital con unidad de ictus.",
+  "temas": {
+   "samur-tats": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM13-N002",
+  "oficial": false,
+  "enunciado": "En el decálogo prehospitalario, el triaje va:",
+  "opciones": {
+   "a": "Antes de la alarma",
+   "b": "Después del transporte",
+   "c": "Después de controlar la zona"
+  },
+  "correcta": "c",
+  "cita": "Decálogo prehospitalario",
+  "explicacion": "Primero se asegura el lugar y luego se clasifica.",
+  "temas": {
+   "samur-tats": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM13-N003",
+  "oficial": false,
+  "enunciado": "El modelo que busca llevar pronto al paciente al hospital es el:",
+  "opciones": {
+   "a": "Angloamericano",
+   "b": "Francoalemán",
+   "c": "Medicalizado"
+  },
+  "correcta": "a",
+  "cita": "Modelos asistenciales",
+  "explicacion": "Trabaja con paramédicos. El francoalemán lleva médico y enfermero al lugar.",
+  "temas": {
+   "samur-tats": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM13-N004",
+  "oficial": false,
+  "enunciado": "El primer eslabón de la cadena de supervivencia es:",
+  "opciones": {
+   "a": "Desfibrilar",
+   "b": "Los cuidados tras la parada",
+   "c": "Reconocer la emergencia y pedir ayuda"
+  },
+  "correcta": "c",
+  "cita": "Cadena de supervivencia",
+  "explicacion": "Sin reconocimiento ni aviso no se activa el resto.",
+  "temas": {
+   "samur-tats": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM13-N005",
+  "oficial": false,
+  "enunciado": "SAMUR-Protección Civil es un servicio:",
+  "opciones": {
+   "a": "Municipal",
+   "b": "Autonómico",
+   "c": "Estatal"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0",
+  "explicacion": "El autonómico es el SUMMA 112.",
+  "temas": {
+   "samur-tats": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM13-N006",
+  "oficial": false,
+  "enunciado": "Tras dejar al paciente en el hospital, la unidad debe:",
+  "opciones": {
+   "a": "Pasar a clave 6 hasta el relevo",
+   "b": "Limpiar, reponer y volver a quedar operativa",
+   "c": "Esperar el diagnóstico definitivo"
+  },
+  "correcta": "b",
+  "cita": "Decálogo prehospitalario",
+  "explicacion": "Es la reactivación, última parte del decálogo.",
+  "temas": {
+   "samur-tats": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM13-N007",
+  "oficial": false,
+  "enunciado": "En una unidad de soporte vital básico, el alta en el lugar de un paciente enfermo:",
+  "opciones": {
+   "a": "La firma el técnico de más antigüedad",
+   "b": "Requiere la decisión de un facultativo",
+   "c": "La decide el familiar"
+  },
+  "correcta": "b",
+  "cita": "Manual SAMUR V2.0, Actuación general",
+  "explicacion": "Solo un facultativo puede dar el alta en el lugar.",
+  "temas": {
+   "samur-tats": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM13-N008",
+  "oficial": false,
+  "enunciado": "El centro coordinador de emergencias se encarga de:",
+  "opciones": {
+   "a": "Recibir la demanda, clasificarla, enviar el recurso y seguirlo",
+   "b": "Solo recibir las llamadas",
+   "c": "Solo hablar con los hospitales"
+  },
+  "correcta": "a",
+  "cita": "Sistemas integrales de emergencias",
+  "explicacion": "Acompaña todo el proceso, hasta que la unidad vuelve a estar libre.",
+  "temas": {
+   "samur-tats": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM13-N009",
+  "oficial": false,
+  "enunciado": "¿Cuál de estos NO es un componente asistencial de un sistema integral de emergencias?",
+  "opciones": {
+   "a": "El hospital útil",
+   "b": "Los primeros intervinientes",
+   "c": "La compañía aseguradora"
+  },
+  "correcta": "c",
+  "cita": "Sistemas integrales de emergencias",
+  "explicacion": "El sistema une a testigos, centro coordinador, unidades, hospital y rehabilitación.",
+  "temas": {
+   "samur-tats": 13
+  },
+  "probable": true
+ },
+ {
+  "id": "SAM13-N010",
+  "oficial": false,
+  "enunciado": "La unidad de SAMUR destinada al apoyo psicológico responde al indicativo:",
+  "opciones": {
+   "a": "ROMEO",
+   "b": "PAPA",
+   "c": "DELTA"
+  },
+  "correcta": "a",
+  "cita": "Manual SAMUR V2.0, Procedimiento radiotelefónico",
+  "explicacion": "PAPA es la unidad psiquiátrica y DELTA, el mando de enfermería.",
+  "temas": {
+   "samur-tats": 13
+  },
+  "probable": true
+ }
+]

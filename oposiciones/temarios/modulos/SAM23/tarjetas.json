@@ -1,0 +1,82 @@
+[
+ {
+  "id": "SAM23-001",
+  "pregunta": "¿Qué indicativo tiene el psicólogo de guardia?",
+  "respuesta": "ROMEO",
+  "cita": "Manual SAMUR V2.0, Psicólogo de guardia",
+  "seccion": "1. El apoyo psicológico en SAMUR",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM23-002",
+  "pregunta": "¿Cuándo llega ROMEO al lugar?",
+  "respuesta": "Después de al menos un recurso sanitario",
+  "cita": "Manual SAMUR V2.0, Psicólogo de guardia",
+  "seccion": "1. El apoyo psicológico en SAMUR",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM23-003",
+  "pregunta": "¿En qué plazo llama ROMEO a los intervinientes afectados?",
+  "respuesta": "En 7 días como máximo",
+  "cita": "Manual SAMUR V2.0, Apoyo a intervinientes",
+  "seccion": "1. El apoyo psicológico en SAMUR",
+  "nivel": "basico"
+ },
+ {
+  "id": "SAM23-004",
+  "pregunta": "¿Qué error del emisor cayó en 2024?",
+  "respuesta": "No pedir retroalimentación",
+  "cita": "Comunicación",
+  "seccion": "2. Comunicación: lo que cayó en 2024",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM23-005",
+  "pregunta": "¿Quién comunica un fallecimiento?",
+  "respuesta": "El médico, el Jefe de Guardia o el Supervisor, que pueden delegar en el psicólogo",
+  "cita": "Manual SAMUR V2.0, Malas noticias",
+  "seccion": "3. Malas noticias",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM23-006",
+  "pregunta": "¿Quién debe dar la mala noticia a un menor?",
+  "respuesta": "Un familiar, a ser posible",
+  "cita": "Manual SAMUR V2.0, Malas noticias",
+  "seccion": "3. Malas noticias",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM23-007",
+  "pregunta": "¿Cuándo la comunica ROMEO al menor?",
+  "respuesta": "Cuando lo piden expresamente padres, tutores o autoridad",
+  "cita": "Manual SAMUR V2.0, Malas noticias",
+  "seccion": "3. Malas noticias",
+  "nivel": "trampa"
+ },
+ {
+  "id": "SAM23-008",
+  "pregunta": "¿Qué hay que descartar primero en un paciente agitado?",
+  "respuesta": "Una causa física, como falta de azúcar o de oxígeno",
+  "cita": "Atención al paciente agitado",
+  "seccion": "4. Situaciones especiales",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM23-009",
+  "pregunta": "¿Qué es el estupor psicógeno?",
+  "respuesta": "Quietud y mutismo tras un impacto emocional, con la persona consciente",
+  "cita": "Comunicación en crisis",
+  "seccion": "4. Situaciones especiales",
+  "nivel": "clave"
+ },
+ {
+  "id": "SAM23-010",
+  "pregunta": "¿Se habla a una persona en estupor aunque no responda?",
+  "respuesta": "Sí, porque oye",
+  "cita": "Comunicación en crisis",
+  "seccion": "4. Situaciones especiales",
+  "nivel": "trampa"
+ }
+]

@@ -1,0 +1,20 @@
+# PEMAM y PLATERCAM
+- PEMAM: dirección
+  - Alcalde: Dirección del Plan
+  - Dirección de Operaciones
+  - CECOPAL en el CISEM
+  - PMA en el lugar
+- Fases
+  - A. Alerta: SOP 0
+  - B. Emergencia: SOP 1, 2 y 3
+  - C. Recuperación
+- Grupos (6)
+  - Intervención: Bomberos
+  - Sanitario: SAMUR
+  - Seguridad: Policía Municipal
+  - Logístico
+  - Apoyo Técnico
+  - Tecnológico y de Ciberseguridad
+- PLATERCAM
+  - Plan de la Comunidad
+  - Sanitario: SUMMA 112

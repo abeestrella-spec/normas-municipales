@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Centro de oposiciones</title>
-<meta name="claude:search" content="Aplicación de estudio para oposiciones de Auxiliar y Administrativo en Castilla y León, y de Bombero y Operador de sala en Salamanca y la Comunidad de Madrid. Se eligen convocatoria y modo, y se practican preguntas tipo test de exámenes oficiales con su corrección, penalización y explicación. Muestra el peso de cada tema y el acierto propio. Parecida a un simulador de exámenes o a una academia online.">
+<meta name="claude:search" content="Aplicación de estudio para oposiciones de Auxiliar y Administrativo en Castilla y León, de Bombero y Operador de sala en Salamanca y la Comunidad de Madrid, de Técnico en Emergencias Sanitarias del SUMMA 112 y de SAMUR-Protección Civil, y de Enfermería de Sacyl. Se eligen convocatoria y modo, y se practican preguntas tipo test de exámenes oficiales con su corrección, penalización y explicación. Muestra el peso de cada tema y el acierto propio. Parecida a un simulador de exámenes o a una academia online.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Libre+Franklin:wght@700;800&display=swap" rel="stylesheet">
 <style>
@@ -113,6 +113,9 @@ footer{color:var(--mute);font-size:14px}
 .blk{border:1px solid var(--line);border-radius:14px;margin:12px 0;background:var(--card)}
 .blk>summary{padding:16px 18px;font:800 20px 'Libre Franklin',sans-serif;cursor:pointer}
 .blk .in{padding:0 18px 18px}
+select{border:1px solid var(--line);border-radius:10px;background:var(--bg);min-height:44px;padding:8px 10px;max-width:100%}.sgt{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0 18px}.sgt td,.sgt th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;font-variant-numeric:tabular-nums}.sgw{overflow-x:auto}
+.ses{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:15px;margin:0 0 14px;padding:10px 14px;border-radius:10px;background:#00000033}.ses b{overflow-wrap:anywhere}.ses button{min-height:44px;padding:6px 14px;background:transparent;border-color:#ffffff77;color:#fff}.ses button:focus-visible{outline-color:#fff}
+dialog.ent{border:0;border-radius:16px;padding:clamp(20px,4vw,32px);width:min(480px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;background:var(--bg);color:var(--ink)}dialog.ent::backdrop{background:light-dark(#8c1d40,#2a0c16)}dialog.ent h2{font-size:26px;margin-bottom:8px}dialog.ent label{display:block;font-weight:700;margin-top:14px}dialog.ent input{display:block;width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--mute);border-radius:10px;min-height:46px;padding:10px 12px;margin-top:4px}dialog.ent input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}dialog.ent .err{color:var(--ko);font-weight:700;margin:12px 0 0}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 .psfig{margin:10px 0;overflow-x:auto}.psfig svg{max-width:100%;height:auto;color:var(--ink)}.psfig.sm svg{max-height:120px;width:auto}.psgrid{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}.psn{min-height:34px;min-width:38px;padding:4px 6px;font-size:14px}.psn.done{background:var(--okbg)}.psn.cur{box-shadow:0 0 0 2px var(--acc) inset}.pstab{border-collapse:collapse;width:100%;margin:12px 0}.pstab td,.pstab th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}.pslist li{margin:0 0 14px}.psscale{display:flex;flex-wrap:wrap;gap:6px}.psscale button{min-height:38px;padding:6px 12px}.psscale button.sel{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc) inset}.psstar{display:grid;gap:4px;margin-top:8px}button.pri{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
 </style>
@@ -123,26 +126,38 @@ footer{color:var(--mute);font-size:14px}
   <div class="who" id="who" role="group" aria-label="Oposición"></div>
   <h1>Centro de oposiciones</h1>
   <p id="lead">El temario completo de cada convocatoria para leer, escuchar y repasar con tarjetas, y los exámenes oficiales corregidos con su plantilla y su penalización.</p>
+  <div class="ses hide" id="ses"><span id="sesW"></span><span id="sesE" role="status"></span><button id="sesS" class="hide">Ver y enviar mi resumen</button><button id="sesC">Corregir mis datos</button></div>
   <nav class="tabs" id="tabs" role="tablist" aria-label="Convocatoria"></nav>
  </div>
 </header>
 
+<dialog class="ent" id="ent" aria-labelledby="entT"><form id="entF" novalidate>
+ <h2 id="entT">Entrar en el Centro</h2>
+ <p style="margin:0">Escribe tu nombre y tu correo para llevar la cuenta de tu trabajo.</p>
+ <label for="entN">Nombre</label><input id="entN" autocomplete="name" maxlength="60">
+ <label for="entM">Correo</label><input id="entM" type="email" autocomplete="email" inputmode="email" maxlength="120">
+ <p class="err hide" id="entE" role="alert"></p>
+ <p class="note">Se anotan tus entradas, los temas que abres, el tiempo de estudio y los resultados de los tests. Lo ven tú y quienes administran el Centro. No hay contraseña: no la escribas aquí.</p>
+ <button class="pri" style="width:100%" type="submit">Entrar</button>
+</form></dialog>
 <main class="band" style="padding-bottom:0"><div class="wrap"><div class="views" id="views">
- <button aria-pressed="true" data-v="study">Estudiar el temario</button><button aria-pressed="false" data-v="test">Hacer tests</button><button aria-pressed="false" data-v="blocks">Resúmenes por bloques</button><button aria-pressed="false" data-v="psico" class="hide">Psicotécnico y entrevista</button></div></div></main>
+ <button aria-pressed="true" data-v="study">Estudiar el temario</button><button aria-pressed="false" data-v="test">Hacer tests</button><button aria-pressed="false" data-v="blocks">Resúmenes por bloques</button><button aria-pressed="false" data-v="psico" class="hide">Psicotécnico y entrevista</button><button aria-pressed="false" data-v="seg">Seguimiento</button></div></div></main>
 <section class="band" id="vStudy" style="padding-top:0"><div class="wrap sgrid">
  <nav class="tlist" id="tList" aria-label="Temas"></nav>
  <div class="panel" id="tView"><p class="note">Elige un tema.</p></div>
 </div></section>
 <section class="band hide" id="vPsico" style="padding-top:0"><div class="wrap" id="pView"><p class="note">Cargando…</p></div></section>
+<section class="band hide" id="vSeg" style="padding-top:0"><div class="wrap" id="gView"></div></section>
 <section class="band hide" id="vBlocks" style="padding-top:0"><div class="wrap"><h2 style="font-size:26px">Resúmenes globales por bloques</h2><p class="note">Lo esencial de cada parte del temario, para repasar de un vistazo o escucharlo.</p><div id="bList"></div></div></section>
 <main class="band hide" id="vTest" style="padding-top:0"><div class="wrap grid">
  <section class="panel" id="stage" aria-live="polite">
   <div id="home">
    <h2 id="hTitle">Sacyl · Auxiliar Administrativo</h2>
    <div class="fmt" id="hFmt"></div>
+   <div class="row" id="hSel" style="margin:0 0 14px"><label>Preguntas <select id="hSrc"><option value="todas">oficiales y nuevas</option><option value="oficiales">solo oficiales</option><option value="nuevas">solo nuevas</option></select></label><label>Por test <select id="hNum"><option>20</option><option>50</option><option>100</option></select></label></div>
    <div class="modes">
     <button class="pri" id="mSim"><strong>Simulacro completo</strong><small id="mSimS">Como el día del examen</small></button>
-    <button id="mQuick"><strong>20 preguntas rápidas</strong><small>Mezcla según el peso de cada tema</small></button>
+    <button id="mQuick"><strong id="mQuickT">20 preguntas rápidas</strong><small>Mezcla según el peso de cada tema</small></button>
     <button id="mFail"><strong>Repasar mis fallos</strong><small id="mFailS">Las que fallaste o dejaste en blanco</small></button>
     <button id="mTop"><strong>Lo que más sale</strong><small>Solo los temas que más pesan</small></button>
    </div>
@@ -190,7 +205,7 @@ footer{color:var(--mute);font-size:14px}
 
 <script>
 {
-const GRUPOS=[{g:'aux',name:'Auxiliar y Administrativo'},{g:'pol',name:'Policía Local'},{g:'sec',name:'Secundaria Bellas Artes'},{g:'bom',name:'Bombero y Operador de sala'}];
+const GRUPOS=[{g:'aux',name:'Auxiliar y Administrativo'},{g:'pol',name:'Policía Local'},{g:'sec',name:'Secundaria Bellas Artes'},{g:'bom',name:'Bombero y Operador de sala'},{g:'eme',name:'Emergencias Sanitarias'},{g:'enf',name:'Enfermería'}];
 const CONV=[
  {id:'sacyl-aux',g:'aux',name:'Sacyl · Auxiliar',title:'Sacyl · Auxiliar Administrativo',n:80,parts:[[60,null],[20,[21,29]]],pen:1/4,fmtNote:'Orden SAN/1378/2026: 60 preguntas de todo el programa y 20 de supuestos prácticos de los temas 21 a 29 (informática). Inscripción hasta el 14 de enero de 2027.'},
  {id:'jcyl-aux',g:'aux',name:'Junta · Auxiliar',title:'Junta de Castilla y León · Cuerpo Auxiliar',n:90,parts:[[60,[1,24]],[30,[25,28]]],pen:1/4,fmtNote:'Último examen (2026): 60 preguntas de teoría y 30 de ofimática sobre anexos Word y Excel, 110 minutos.'},
@@ -203,7 +218,10 @@ const CONV=[
  {id:'cam-bombero',g:'bom',name:'Comunidad de Madrid · Bombero',title:'Comunidad de Madrid · Bombero',n:140,parts:[[140,null]],pen:1/3,prof:'Bombero de la Comunidad de Madrid',src:'Texto preparado con el temario oficial de la Comunidad de Madrid. Si algo no cuadra, vale el documento oficial.',fmtNote:'Orden 877/2026: 140 preguntas del programa en 146 minutos, y antes 40 psicotécnicas, que se preparan en el tema 0. Hay que llegar al equivalente a 70 correctas, descontados los errores.'},
  {id:'cam-operador',g:'bom',name:'Comunidad de Madrid · Operador',title:'Comunidad de Madrid · Operador de sala',n:100,parts:[[100,null]],pen:1/3,prof:'Operador de sala de bomberos de la Comunidad de Madrid',src:'Texto preparado con el temario oficial de la Comunidad de Madrid. Si algo no cuadra, vale el documento oficial.',fmtNote:'Orden 1083/2025: 100 preguntas en 105 minutos. En 2025 cayeron cinco de cada tema.'},
  {id:'ayto-salamanca-bombero',g:'bom',name:'Ayto. Salamanca · Bombero',title:'Ayuntamiento de Salamanca · Bombero',n:50,parts:[[50,[1,40]]],pen:1/3,prof:'Bombero del Ayuntamiento de Salamanca',src:'Las bases solo dan epígrafes, sin temario oficial. Las leyes salen de su texto; parte de los datos técnicos, de guías y manuales.',fmtNote:'Bases de 2024: al menos 50 preguntas de los temas 1 a 40. El territorio (T1 a T5) tiene su propio ejercicio: practícalo tocando cada tema. La prueba psíquica se prepara en el tema 0.'},
- {id:'asturias-bombero',g:'bom',nuevas:true,name:'Principado de Asturias · Bombero',title:'Principado de Asturias · Bombero',n:80,parts:[[80,[1,37]]],pen:1/3,prof:'Bombero del Principado de Asturias',src:'Las bases dan el programa, sin temario oficial. Las leyes y los planes de Asturias salen de su texto en el BOPA o el BOE; parte de los datos técnicos, de guías y manuales. Donde un texto común dice que algo cayó en examen, se refiere a Salamanca o a la Comunidad de Madrid.',fmtNote:'Bases de 2026: 80 preguntas en 90 minutos, repartidas por igual entre los temas. No hemos encontrado exámenes anteriores, así que todas estas preguntas son nuevas. Requisitos, pruebas físicas y baremo están en el tema 0.',foot:'Fuente: bases publicadas en el BOPA el 11 de diciembre de 2026 y normas de su programa. Las preguntas son de práctica: ninguna procede de un examen oficial de Asturias.'}
+ {id:'asturias-bombero',g:'bom',nuevas:true,name:'Principado de Asturias · Bombero',title:'Principado de Asturias · Bombero',n:80,parts:[[80,[1,37]]],pen:1/3,prof:'Bombero del Principado de Asturias',src:'Las bases dan el programa, sin temario oficial. Las leyes y los planes de Asturias salen de su texto en el BOPA o el BOE; parte de los datos técnicos, de guías y manuales. Donde un texto común dice que algo cayó en examen, se refiere a Salamanca o a la Comunidad de Madrid.',fmtNote:'Bases de 2026: 80 preguntas en 90 minutos, repartidas por igual entre los temas. No hemos encontrado exámenes anteriores, así que todas estas preguntas son nuevas. Requisitos, pruebas físicas y baremo están en el tema 0.',foot:'Fuente: bases publicadas en el BOPA el 11 de diciembre de 2026 y normas de su programa. Las preguntas son de práctica: ninguna procede de un examen oficial de Asturias.'},
+ {id:'summa-tes',g:'eme',name:'SUMMA 112 · Técnico en Emergencias',title:'Comunidad de Madrid · SUMMA 112 · Técnico en Emergencias Sanitarias',n:90,parts:[[90,[1,30]]],pen:1/4,prof:'Técnico en Emergencias Sanitarias del SUMMA 112 de la Comunidad de Madrid',src:'La convocatoria da el programa, sin temario oficial. Las leyes salen de su texto y los procedimientos, de los documentos públicos del SUMMA 112; parte de los datos técnicos, de guías clínicas.',fmtNote:'Convocatoria de 2025 (139 plazas): 90 preguntas y 10 de reserva en 110 minutos; cada error resta un cuarto. El banco tiene los dos exámenes de 2024, turno libre y promoción interna, sin las 7 preguntas anuladas. La convocatoria, el baremo y el plan de estudio están en el tema 0.',foot:'Fuente: cuestionarios y plantillas del Servicio Madrileño de Salud (exámenes del 22 de marzo de 2024). Algunas preguntas antiguas pueden no estar al día: ante la duda, comprueba la norma o el procedimiento vigente.'},
+ {id:'samur-tats',g:'eme',name:'SAMUR · Técnico',title:'Ayuntamiento de Madrid · SAMUR-Protección Civil · Técnico/a Auxiliar de Transporte Sanitario',n:90,opts:'3',parts:[[10,[1,8]],[80,[9,40]]],pen:1/3,prof:'Técnico/a Auxiliar de Transporte Sanitario de SAMUR-Protección Civil del Ayuntamiento de Madrid',src:'Las bases dan el programa, sin temario oficial. Las leyes salen de su texto y los procedimientos, del manual de SAMUR-Protección Civil (versión 2.0, junio de 2026); la inmovilización y otras técnicas que esa versión no trae, del manual de 2016. Parte de los datos técnicos sale de guías clínicas.',fmtNote:'Convocatoria de 2026 (233 plazas): 90 preguntas y 5 de reserva, con tres respuestas, en 90 minutos más 5 por las de reserva; cada error resta un tercio. Las 10 primeras son de los temas 1 a 8. El banco tiene tres exámenes: el de 124 plazas (cuadernillo de 2016, con clave oficial), el de marzo de 2024 y el de promoción interna de 2024. De los dos de 2024 no se ha localizado la plantilla, así que sus respuestas son una propuesta razonada. La convocatoria, el supuesto práctico y las pruebas físicas están en el tema 0.',foot:'Fuente: tres cuestionarios del Ayuntamiento de Madrid (124 plazas, 6 de marzo de 2024 y promoción interna de 2024). Solo el primero trae la clave oficial; las otras respuestas se han razonado con la ley o el manual. Las dudosas y las que han quedado antiguas llevan aviso al corregir. Contrasta siempre con las bases y el manual vigente.'},
+ {id:'sacyl-enf',g:'enf',name:'Sacyl · Enfermero/a',title:'Servicio de Salud de Castilla y León · Enfermero/a',n:90,parts:[[15,[1,9]],[75,[101,145]]],pen:1/4,prof:'Enfermero/a del Servicio de Salud de Castilla y León',src:'La convocatoria da el programa, sin temario oficial. Las leyes salen de su texto y los cuidados, de los procesos y guías de Sacyl, del Ministerio de Sanidad y de guías clínicas. En las lecciones de leyes comunes, lo que se dice que cayó en exámenes de Auxiliar o Administrativo se refiere a esas oposiciones.',fmtNote:'Convocatoria de diciembre de 2026 (200 plazas de turno libre): 90 preguntas en 130 minutos, 15 como máximo de la parte general; cada error resta un cuarto. El banco reúne ocho exámenes de 2019 a 2026, sin las preguntas anuladas ni las repetidas. Las respuestas de los dos de 2026 son de plantillas provisionales.',foot:'Fuente: cuestionarios y plantillas de la Gerencia Regional de Salud de Castilla y León (2019 a 2026). Algunas preguntas antiguas pueden no estar al día: ante la duda, comprueba la guía o la norma vigente. No sustituye al criterio clínico.'}
 ];
 const $=id=>document.getElementById(id);
 const cut=(s,n)=>{s=String(s).replace(/^[\s–-]+/,'');return s.length<=n?s:s.slice(0,s.lastIndexOf(' ',n))+'…'};
@@ -216,9 +234,29 @@ function saveHist(i){
  try{localStorage.setItem(LS,JSON.stringify(hist))}catch(e){}
  if(db&&uid){db.doc('data/users/'+uid+'/r/'+i).set(hist[i]).catch(()=>{})}
 }
-const tn=t=>+t>100?'T'+(t-100):t;
+const tn=t=>conv&&conv.g==='enf'&&+t?(+t>100?'E'+(t-100):'G'+t):+t>100?'T'+(t-100):t;
 const figure=q=>q.f!=null?!!q.f:/figura|anexo|tabla \d|imagen|supuesto/i.test(q.q);
+const norm=t=>String(t).toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');
+const hash=t=>{let h=5381;for(let i=0;i<t.length;i++)h=(h*33^t.charCodeAt(i))>>>0;return h.toString(36)};
+let fuente='todas',nTest=20;try{fuente=localStorage.getItem('opo-fuente')||'todas';nTest=+localStorage.getItem('opo-ntest')||20}catch(e){}
+if(!['todas','oficiales','nuevas'].includes(fuente))fuente='todas';if(![20,50,100].includes(nTest))nTest=20;
+const BANK={},TP={};
+const getTem=id=>TP[id]=TP[id]||fetch('data/temario/'+id+'.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>TEM[id]=d).catch(e=>{delete TP[id];throw e});
+async function loadBank(c){
+ if(BANK[c.id])return;
+ let T;try{T=await getTem(c.id)}catch(e){return}
+ if(BANK[c.id])return;
+ const ya=new Set(Q.filter(q=>q.t[c.id]!=null).map(q=>norm(q.q+q.o.join(''))));
+ const L=BANK[c.id]=[];
+ for(const t in T)for(const q of T[t].pre||[]){const k=norm(q.q+q.o.join(''));if(ya.has(k))continue;ya.add(k);L.push({i:'n-'+c.id+'-'+t+'-'+hash(k),e:'nueva',n:0,p:c.id,q:q.q,o:q.o,c:q.c,t:{[c.id]:+t},k:{},f:0,ex:q.ex,cita:q.cita})}
+ if(c===conv){renderHome();renderTemas()}
+}
 function pool(c){
+ const of=poolOf(c),nu=(BANK[c.id]||[]).filter(q=>q.t[c.id]>0);
+ if(c.nuevas)return of.concat(nu);
+ return fuente==='oficiales'?of:fuente==='nuevas'?nu:of.concat(nu);
+}
+function poolOf(c){
  return Q.filter(q=>q.t[c.id]>0&&!figure(q)&&(q.p===c.id||q.k[c.id]>=0.3));
 }
 function temaOf(q,c){return q.t[c.id]}
@@ -257,6 +295,7 @@ function renderQ(){
  run.checked=false;run.sel=null;
  $('qSrc').textContent=q.e==='nueva'?'Pregunta nueva, de práctica: no procede de un examen.':(conv.g==='bom'?'Ya cayó en examen: ':'Examen oficial: ')+M.examenes[q.e]+', pregunta '+q.n+'.';
 }
+const SRC0=q=>q.nt?' Aviso: '+q.nt:'';
 $('qOpts').addEventListener('click',e=>{
  const b=e.target.closest('button[data-k]');if(!b||run.checked)return;
  run.sel=+b.dataset.k;for(const x of $('qOpts').children)x.classList.toggle('sel',x===b);
@@ -270,6 +309,9 @@ function check(blank){
  const h=hist[q.i]||{v:0,a:0};h.v++;if(a===q.c)h.a++;h.u=a===q.c?1:0;h.d=Date.now();hist[q.i]=h;saveHist(q.i);
  $('bNext').textContent=run.i+1<run.qs.length?'Siguiente':'Ver resultado';$('bBlank').classList.add('hide');
  if(sample)$('bWhy').classList.remove('hide');
+ $('qSrc').textContent+=SRC0(q);
+ if(q.ex){$('qExpl').textContent=(q.cita?q.cita+'. ':'')+q.ex;$('qExpl').classList.remove('hide')}
+ segAdd(conv.id,temaOf(q,conv),{p:1,k:a===q.c?1:0});
  renderTemas();
 }
 function next(){if(run.i+1<run.qs.length){run.i++;renderQ()}else finish()}
@@ -282,6 +324,7 @@ function finish(){
  let ok=0,ko=0,bl=0;const per={};
  qs.forEach((q,i)=>{const a=run.ans[i];const t=temaOf(q,conv);per[t]=per[t]||{ok:0,n:0};per[t].n++;if(a==null)bl++;else if(a===q.c){ok++;per[t].ok++}else ko++});
  const n=qs.length||1,net=ok-ko*conv.pen,score=Math.max(0,10*net/n);
+ if(qs.length)segAdd(conv.id,null,{},{l:run.label,n:qs.length,ok,ko,s:Math.round(score*100)/100});
  $('rScore').textContent=score.toFixed(2).replace('.',',')+' / 10';
  $('rFormula').textContent=`Aciertos ${ok} − errores ${ko} × ${conv.pen===1/3?'1/3':'1/4'} = ${net.toFixed(2).replace('.',',')} netas sobre ${qs.length}. En blanco no resta.`;
  const mins=Math.round((Date.now()-run.t0)/60000);
@@ -290,7 +333,10 @@ function finish(){
  $('rTemas').innerHTML=rows.map(([t,v])=>`<div class="tema"><span class="n">${esc(tn(t))}</span><span class="t">${esc(cut(M.programas[conv.id][t]||'',80))}</span><span class="w">${v.ok}/${v.n}</span><span class="bar"><i class="me" style="width:${100*v.ok/v.n}%"></i></span></div>`).join('');
  show('res');
 }
-$('bAgain').onclick=()=>start(pickWeighted(conv,run.qs.length),run.label);
+$('bAgain').onclick=()=>run.label==='Simulacro'?$('mSim').onclick():start(pickWeighted(conv,run.qs.length),run.label);
+$('hSrc').value=fuente;$('hNum').value=String(nTest);
+$('hSrc').onchange=e=>{fuente=e.target.value;try{localStorage.setItem('opo-fuente',fuente)}catch(x){}renderHome();renderTemas()};
+$('hNum').onchange=e=>{nTest=+e.target.value;try{localStorage.setItem('opo-ntest',nTest)}catch(x){}renderHome()};
 $('bHome').onclick=()=>{show('home');renderHome()};
 function renderTabs(){
  $('who').innerHTML=GRUPOS.map(x=>x.g?`<button data-g="${x.g}" aria-pressed="${x.g===conv.g}">${esc(x.name)}</button>`:`<span>${esc(x.name)} · en preparación</span>`).join('');
@@ -300,15 +346,16 @@ function renderTabs(){
 const FOOT=$('foot').textContent,FOOT_BOM='Fuente: cuestionarios y plantillas de la Comunidad de Madrid (2018-2026) y del Ayuntamiento de Salamanca (2023 y 2025). La plantilla de Operador 2018 es la provisional. Algunas preguntas antiguas pueden no estar al día: ante la duda, comprueba la norma. Documentos operativos del Cuerpo de Bomberos de la Comunidad de Madrid con licencia CC BY-NC-SA 4.0.';
 $('who').addEventListener('click',e=>{const b=e.target.closest('button[data-g]');if(b&&b.dataset.g!==conv.g)setConv(CONV.find(c=>c.g===b.dataset.g))});
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)setConv(CONV.find(c=>c.id===b.dataset.id))});
-function setConv(c){conv=c;{const tb=document.querySelector('#views button[data-v="test"]');if(tb)tb.classList.toggle('hide',!!c.noTest);if(c.noTest&&view==='test')view='study';}try{localStorage.setItem('opo-conv',conv.id)}catch(e){}renderTabs();clearInterval(timerId);show('home');renderHome();renderTemas();cur=null;stopAudio();if(view==='study')loadTem();if(view==='blocks')loadBlocks();psToggleBtn();if(view==='psico')psHome()}
+function setConv(c){conv=c;{const tb=document.querySelector('#views button[data-v="test"]');if(tb)tb.classList.toggle('hide',!!c.noTest);if(c.noTest&&view==='test')view='study';}try{localStorage.setItem('opo-conv',conv.id)}catch(e){}renderTabs();clearInterval(timerId);show('home');renderHome();renderTemas();cur=null;stopAudio();if(view==='study')loadTem();if(view==='blocks')loadBlocks();psToggleBtn();if(view==='psico')psHome();loadBank(c)}
 function renderHome(){
  const P=pool(conv);
  $('hTitle').textContent=conv.title;
- $('hFmt').innerHTML=[[conv.n,'preguntas'],['4','respuestas'],[conv.pen===1/3?'−1/3':'−1/4','por error'],[P.length,conv.nuevas?'preguntas nuevas para practicar':'preguntas oficiales para practicar']].map(([b,s])=>`<div><b>${esc(b)}</b><small>${esc(s)}</small></div>`).join('');
+ $('hFmt').innerHTML=[[conv.n,'preguntas'],[conv.opts||'4','respuestas'],[conv.pen===1/3?'−1/3':'−1/4','por error'],...(conv.nuevas?[]:[[poolOf(conv).length,'preguntas oficiales']]),[(conv.nuevas?P.length:(BANK[conv.id]||[]).filter(q=>q.t[conv.id]>0).length)||(BANK[conv.id]?0:'…'),'preguntas nuevas']].map(([b,s])=>`<div><b>${esc(b)}</b><small>${esc(s)}</small></div>`).join('');
+ $('mQuickT').textContent=nTest+' preguntas'+(nTest===20?' rápidas':'');$('hSrc').parentNode.classList.toggle('hide',!!conv.nuevas);
  $('mSimS').textContent=`${conv.n} preguntas con la estructura de la convocatoria`;
  const fails=P.filter(q=>hist[q.i]&&hist[q.i].u===0);
  $('mFailS').textContent=fails.length?`${fails.length} pendientes`:'Aún no tienes fallos guardados';
- $('hNote').textContent=conv.fmtNote+(conv.g==='bom'?'':' Las preguntas que dependen de una figura o anexo no se incluyen aquí todavía.');
+ $('hNote').textContent=conv.fmtNote+(conv.g==='bom'||conv.g==='eme'||conv.g==='enf'?'':' Las preguntas que dependen de una figura o anexo no se incluyen aquí todavía.');
 }
 function renderTemas(){
  const W=M.pesos[conv.id],prog=M.programas[conv.id],P=pool(conv);
@@ -319,11 +366,11 @@ function renderTemas(){
   const me=v?Math.round(100*a/v):null;
   return `<button class="tema" data-t="${esc(k)}" ${qs.length?'':'disabled'}><span class="n">${esc(tn(k))}</span><span class="t">${esc(cut(prog[k],90))}</span><span class="w">${W[k]!=null?String(W[k]).replace('.',',')+'%':'—'}</span><span class="bar"><i style="width:${100*(W[k]||0)/max}%"></i></span>${me!=null?`<span class="bar"><i class="me" style="width:${me}%"></i></span>`:''}</button>`}).join('');
 }
-$('temas').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(!b)return;const t=+b.dataset.t;start(shuffle(pool(conv).filter(q=>temaOf(q,conv)===t)).slice(0,20),'Tema '+tn(t))});
-$('mSim').onclick=()=>{const qs=[];for(const [n,r] of conv.parts)qs.push(...pickWeighted(conv,n,r).filter(q=>!qs.includes(q)));start(qs,'Simulacro')};
-$('mQuick').onclick=()=>start(pickWeighted(conv,20),'Rápido');
-$('mTop').onclick=()=>start(pickWeighted(conv,20,null,true),'Lo que más sale');
-$('mFail').onclick=()=>start(shuffle(pool(conv).filter(q=>hist[q.i]&&hist[q.i].u===0)).slice(0,30),'Fallos');
+$('temas').addEventListener('click',e=>{const b=e.target.closest('button[data-t]');if(!b)return;const t=+b.dataset.t;start(shuffle(pool(conv).filter(q=>temaOf(q,conv)===t)).slice(0,nTest),'Tema '+tn(t))});
+$('mSim').onclick=()=>{const qs=[];for(const [n,r] of conv.parts)qs.push(...pickWeighted(conv,n,r).filter(q=>!qs.includes(q)));if(qs.length<conv.n)qs.push(...pickWeighted(conv,2*conv.n).filter(q=>!qs.includes(q)).slice(0,conv.n-qs.length));start(qs,'Simulacro')};
+$('mQuick').onclick=()=>start(pickWeighted(conv,nTest),'Rápido');
+$('mTop').onclick=()=>start(pickWeighted(conv,nTest,null,true),'Lo que más sale');
+$('mFail').onclick=()=>start(shuffle(pool(conv).filter(q=>hist[q.i]&&hist[q.i].u===0)).slice(0,Math.max(30,nTest)),'Fallos');
 
 $('bListen').onclick=async()=>{
  const q=run&&run.qs[run.i];if(!q)return;
@@ -334,7 +381,7 @@ $('bListen').onclick=async()=>{
 $('bWhy').onclick=async()=>{
  const q=run.qs[run.i];if(!sample)return;
  const box=$('qExpl');box.classList.remove('hide');box.textContent='Pensando…';$('bWhy').disabled=true;
- const prompt=`Eres profesor de oposiciones de ${conv.prof||'Auxiliar Administrativo en Castilla y León'}. Explica a una persona que oposita y no tiene formación jurídica, en español claro y en menos de 160 palabras, por qué la respuesta correcta es la ${'abcd'[q.c]}. Cita la norma y el artículo exactos. Si crees que la norma ha cambiado desde el examen y la respuesta podría no estar vigente, dilo en una frase al final. Termina con un truco para recordarlo.\n\nPregunta (${M.examenes[q.e]}): ${q.q}\n`+q.o.map((o,k)=>`${'abcd'[k]}) ${o}`).join('\n')+`\nRespuesta oficial: ${'abcd'[q.c]}`;
+ const prompt=`Eres profesor de oposiciones de ${conv.prof||'Auxiliar Administrativo en Castilla y León'}. Explica a una persona que oposita y no tiene formación jurídica, en español claro y en menos de 160 palabras, por qué la respuesta correcta es la ${'abcd'[q.c]}. Cita la norma y el artículo exactos. Si crees que la norma ha cambiado desde el examen y la respuesta podría no estar vigente, dilo en una frase al final. Termina con un truco para recordarlo.\n\nPregunta (${q.e==='nueva'?'de práctica, no oficial':M.examenes[q.e]}): ${q.q}\n`+q.o.map((o,k)=>`${'abcd'[k]}) ${o}`).join('\n')+`\nRespuesta ${q.e==='nueva'?'correcta':'oficial o propuesta'}: ${'abcd'[q.c]}${q.nt?'\nAviso: '+q.nt:''}`;
  try{const r=await sample(prompt,{modelTier:'default',onText:({text})=>{box.textContent=text}});box.textContent=r.text+'\n\n(Explicación generada por Claude: compruébala con la ley vigente.)'}
  catch(e){box.textContent=e&&e.code==='not_granted'?'Las explicaciones no están activadas en este dispositivo.':'No se ha podido generar la explicación ahora. Inténtalo en un momento.'}
  finally{$('bWhy').disabled=false}
@@ -345,11 +392,11 @@ $('bWhy').onclick=async()=>{
 let TEM={},view='study',cur=null,sub='leer';const BLS={};
 const VOICE={A:'rounded',B:'airy'};
 const LSF='opo-flash-v1';let FL={};try{FL=JSON.parse(localStorage.getItem(LSF)||'{}')}catch(e){}
-function setView(v){view=v;for(const b of $('views').children)b.setAttribute('aria-pressed',b.dataset.v===v);$('vStudy').classList.toggle('hide',v!=='study');$('vTest').classList.toggle('hide',v!=='test');$('vBlocks').classList.toggle('hide',v!=='blocks');$('vPsico').classList.toggle('hide',v!=='psico');if(v!=='psico')psStop();if(v==='psico')psHome();if(v==='study')loadTem();if(v==='blocks')loadBlocks();try{localStorage.setItem('opo-view',v)}catch(e){}}
+function setView(v){view=v;for(const b of $('views').children)b.setAttribute('aria-pressed',b.dataset.v===v);$('vStudy').classList.toggle('hide',v!=='study');$('vTest').classList.toggle('hide',v!=='test');$('vBlocks').classList.toggle('hide',v!=='blocks');$('vPsico').classList.toggle('hide',v!=='psico');$('vSeg').classList.toggle('hide',v!=='seg');if(v==='seg')renderSeg();if(v!=='psico')psStop();if(v==='psico')psHome();if(v==='study')loadTem();if(v==='blocks')loadBlocks();try{localStorage.setItem('opo-view',v)}catch(e){}}
 $('views').onclick=e=>{const b=e.target.closest('button[data-v]');if(b)setView(b.dataset.v)};
 async function loadTem(){
  const own=conv;
- if(!TEM[conv.id]){$('tView').innerHTML='<p class="note">Cargando el temario…</p>';try{TEM[own.id]=await fetch('data/temario/'+own.id+'.json').then(r=>r.json())}catch(e){$('tView').innerHTML='<p class="note">No se ha podido cargar el temario. Recarga la página.</p>';return}}
+ if(!TEM[conv.id]){$('tView').innerHTML='<p class="note">Cargando el temario…</p>';try{await getTem(own.id)}catch(e){$('tView').innerHTML='<p class="note">No se ha podido cargar el temario. Recarga la página.</p>';return}}
  if(own!==conv)return;
  const T=TEM[conv.id];
  $('tList').innerHTML=Object.keys(T).map(k=>`<button data-t="${k}" aria-current="${cur==k}"><span class="n">${tn(k)}</span><span>${esc(T[k].tit||cut(T[k].epi,95))}</span></button>`).join('');
@@ -357,9 +404,14 @@ async function loadTem(){
  renderTema();
 }
 $('tList').onclick=e=>{const b=e.target.closest('button[data-t]');if(!b)return;cur=b.dataset.t;sub='leer';try{localStorage.setItem('opo-tema-'+conv.id,cur)}catch(e){}stopAudio();for(const x of $('tList').children)x.setAttribute('aria-current',x===b);renderTema();$('tView').scrollIntoView({block:'start'})};
+function pracOf(x){
+ const of=poolOf(conv).filter(q=>temaOf(q,conv)==+cur&&q.e!=='nueva'),ya=new Set(of.map(q=>norm(q.q+q.o.join(''))));
+ return of.map(q=>({q:q.q,o:q.o,c:q.c,of:'de examen oficial · '+(M.examenes[q.e]||q.e)+(q.n?', pregunta '+q.n:''),ex:q.nt?'Aviso: '+q.nt:'Pregunta que ya ha salido en examen.'})).concat(x.pre.filter(q=>!ya.has(norm(q.q+q.o.join('')))));
+}
 function renderTema(){
  const x=TEM[conv.id][cur];if(!x)return;
- const tabs=[['leer','Leer'],['oir','Escuchar ('+(x.audio.length+(x.nlm?1:0))+')'],['tarj','Tarjetas ('+x.cards.length+')'],['mapa','Mapa mental'],['prac','Practicar ('+x.pre.length+')']];
+ segOpen();
+ const tabs=[['leer','Leer'],['oir','Escuchar ('+(x.audio.length+(x.nlm?1:0))+')'],['tarj','Tarjetas ('+x.cards.length+')'],['mapa','Mapa mental'],['prac','Practicar ('+pracOf(x).length+')'],...(x.cortas&&x.cortas.length?[['cort','Preguntas cortas ('+x.cortas.length+')']]:[])];
  $('tView').innerHTML=`<div class="meta"><span>${esc(conv.title)}</span></div><h2 style="font-size:clamp(24px,3vw,32px);margin-top:6px">Tema ${esc(tn(cur))}${x.tit?'. '+esc(x.tit):''}</h2><p class="note" style="margin-top:8px">${esc(x.epi)}</p><div class="subt" id="subt">${tabs.map(([k,l])=>`<button data-s="${k}" aria-pressed="${sub===k}">${l}</button>`).join('')}</div><div id="sBody"></div>`;
  $('subt').onclick=e=>{const b=e.target.closest('button[data-s]');if(!b)return;sub=b.dataset.s;stopAudio();for(const y of $('subt').children)y.setAttribute('aria-pressed',y===b);renderSub()};
  renderSub();
@@ -373,7 +425,7 @@ function renderSub(){
   B.innerHTML=NLM+(tts?'':'<p class="note">El audio no está disponible en este dispositivo; puedes leer el guion.</p>')+x.audio.map((e,i)=>`<div class="ep"><div class="row" style="margin-top:0"><strong class="grow">${esc(e.titulo)}</strong>${tts?`<button class="pri" data-play="${i}">▶ Escuchar</button><button class="ghost" data-stop>■ Parar</button>`:''}</div><p class="note">${esc(Object.values(e.pers||{}).join(' y '))} · unos ${Math.round(e.l.reduce((s,l)=>s+l[1].split(' ').length,0)/150)} minutos</p><div class="lines" id="ln${i}">${e.l.map((l,j)=>`<p id="ln${i}_${j}"><b>${esc((e.pers&&e.pers[l[0]]||l[0]).split(',')[0])}:</b> ${esc(l[1])}</p>`).join('')}</div></div>`).join('');
   B.onclick=async ev=>{const p=ev.target.closest('[data-play]'),st=ev.target.closest('[data-stop]');if(st){stopAudio();return}if(!p||!tts)return;const i=+p.dataset.play,e=x.audio[i];stopAudio();
    const lines=e.l.map((l,j)=>({text:l[1].slice(0,2000),voice:VOICE[l[0]]||'rounded',language:'es',id:i+'_'+j}));
-   p.textContent='Sonando…';
+   segAdd(conv.id,cur,{e:1});p.textContent='Sonando…';
    try{await tts.speak(lines)}catch(err){}finally{p.textContent='▶ Escuchar';document.querySelectorAll('.lines p.now').forEach(n=>n.classList.remove('now'))}}
  }
  else if(sub==='tarj'){
@@ -386,17 +438,24 @@ function renderSub(){
    $('fc').onclick=$('fc').onkeydown=ev=>{if(ev.type==='keydown'&&ev.key!=='Enter'&&ev.key!==' ')return;flip=!flip;draw()};
    if($('fFlip'))$('fFlip').onclick=()=>{flip=true;draw()};
    $('fPrev').onclick=()=>go(-1);
-   const mark=v=>{FL[key(c)]=v?Math.min(3,box+1):0;try{localStorage.setItem(LSF,JSON.stringify(FL))}catch(e){};go(1)};
+   const mark=v=>{segAdd(conv.id,cur,{c:1});FL[key(c)]=v?Math.min(3,box+1):0;try{localStorage.setItem(LSF,JSON.stringify(FL))}catch(e){};go(1)};
    if($('fYes'))$('fYes').onclick=()=>mark(1);if($('fNo'))$('fNo').onclick=()=>mark(0)};
   draw();
  }
  else if(sub==='mapa'){B.innerHTML='<div class="tree">'+x.mapa.map(mapTree).join('')+'</div><p class="note">Toca cada rama para plegarla o desplegarla.</p>'}
+ else if(sub==='cort'){
+  const LSC='opo-cortas-v1';let CR={};try{CR=JSON.parse(localStorage.getItem(LSC)||'{}')}catch(e){CR={}}
+  const kc=q=>conv.id+'|'+cur+'|'+q[0].slice(0,60);
+  B.innerHTML=`<p class="note">Escribe tu respuesta como en el examen (5 a 10 líneas) y compárala después con la respuesta modelo y las ideas clave que buscaría el tribunal. Tu respuesta se guarda en este dispositivo.</p>`+x.cortas.map((q,i)=>`<details class="blk"><summary>${i+1}. ${esc(q[0])}</summary><div class="in"><textarea data-ci="${i}" rows="6" style="width:100%;box-sizing:border-box;font:inherit;padding:10px" placeholder="Tu respuesta…">${esc(CR[kc(q)]||'')}</textarea><details style="margin-top:10px" data-cm="${i}"><summary><b>Ver respuesta modelo</b></summary><div class="doc"><p>${esc(q[1])}</p>${q[2]&&q[2].length?'<p><b>Ideas clave que debe contener:</b></p><ul>'+q[2].map(c=>`<li>${esc(c)}</li>`).join('')+'</ul>':''}</div></details></div></details>`).join('');
+  B.oninput=ev=>{const t=ev.target.closest('textarea[data-ci]');if(!t)return;CR[kc(x.cortas[+t.dataset.ci])]=t.value;try{localStorage.setItem(LSC,JSON.stringify(CR))}catch(e){}};
+  B.addEventListener('toggle',ev=>{const d=ev.target;if(d.matches&&d.matches('details[data-cm]')&&d.open)segAdd(conv.id,cur,{c:1})},true);
+ }
  else if(sub==='prac'){
-  if(!x.pre.length){B.innerHTML='<p class="note">Sin preguntas de práctica para este tema.</p>';return}
-  const qs=shuffle(x.pre.slice());let i=0,ok=0,done=0;
+  const PX=pracOf(x);if(!PX.length){B.innerHTML='<p class="note">Sin preguntas de práctica para este tema.</p>';return}
+  const qs=shuffle(PX);let i=0,ok=0,done=0;
   const draw=()=>{if(i>=qs.length){B.innerHTML=`<h3>Has hecho ${done} preguntas: ${ok} bien.</h3><div class="row"><button class="pri" id="pAg">Otra vez</button></div>`;$('pAg').onclick=renderSub;return}
-   const q=qs[i];B.innerHTML=`<p class="note">Pregunta ${i+1} de ${qs.length} · de práctica (no oficial)${q.p?' · probable en examen':''}</p><p class="q">${esc(q.q)}</p><div class="opts" id="pO">${q.o.map((o,k)=>`<button data-k="${k}"><b>${'abcd'[k]}</b><span>${esc(o)}</span></button>`).join('')}</div><div id="pE" class="expl hide"></div><div class="row"><span class="grow"></span><button class="pri hide" id="pN">Siguiente</button></div>`;
-   $('pO').onclick=ev=>{const b=ev.target.closest('button[data-k]');if(!b||$('pO').dataset.d)return;$('pO').dataset.d=1;const a=+b.dataset.k;done++;if(a===q.c)ok++;[...$('pO').children].forEach(y=>{const k=+y.dataset.k;if(k===q.c)y.classList.add('ok');else if(k===a)y.classList.add('ko')});$('pE').textContent=(q.cita?q.cita+'. ':'')+q.ex;$('pE').classList.remove('hide');$('pN').classList.remove('hide')};
+   const q=qs[i];B.innerHTML=`<p class="note">Pregunta ${i+1} de ${qs.length} · ${q.of?esc(q.of):'de práctica (no oficial)'}${q.p?' · probable en examen':''}</p><p class="q">${esc(q.q)}</p><div class="opts" id="pO">${q.o.map((o,k)=>`<button data-k="${k}"><b>${'abcd'[k]}</b><span>${esc(o)}</span></button>`).join('')}</div><div id="pE" class="expl hide"></div><div class="row"><span class="grow"></span><button class="pri hide" id="pN">Siguiente</button></div>`;
+   $('pO').onclick=ev=>{const b=ev.target.closest('button[data-k]');if(!b||$('pO').dataset.d)return;$('pO').dataset.d=1;const a=+b.dataset.k;done++;if(a===q.c)ok++;segAdd(conv.id,cur,{p:1,k:a===q.c?1:0});[...$('pO').children].forEach(y=>{const k=+y.dataset.k;if(k===q.c)y.classList.add('ok');else if(k===a)y.classList.add('ko')});$('pE').innerHTML=esc((q.cita?q.cita+'. ':'')+q.ex)+(q.url&&/^https:\/\//.test(q.url)?` <a href="${esc(q.url)}" target="_blank" rel="noopener">Ver el artículo en el BOE</a>`:'');$('pE').classList.remove('hide');$('pN').classList.remove('hide')};
    $('pN').onclick=()=>{i++;draw()}};
   draw();
  }
@@ -411,8 +470,8 @@ function mapTree(md){
 }
 function stopAudio(){try{tts&&tts.stop()}catch(e){}}
 async function loadBlocks(){
- const own=conv,bk=conv.g==='bom'?conv.id:'aux';
- if(!BLS[bk]){try{if(bk==='aux')BLS.aux=await fetch('data/bloques.json').then(r=>r.json());else Object.assign(BLS,await fetch('data/bloques-bom.json').then(r=>r.json()))}catch(e){$('bList').innerHTML='<p class="note">No se han podido cargar.</p>';return}}
+ const own=conv,bk=conv.g==='bom'||conv.g==='eme'||conv.g==='enf'?conv.id:'aux';
+ if(!BLS[bk]){try{if(bk==='aux')BLS.aux=await fetch('data/bloques.json').then(r=>r.json());else Object.assign(BLS,await fetch(conv.g==='enf'?'data/bloques-enf.json':conv.g==='eme'?'data/bloques-eme.json':'data/bloques-bom.json').then(r=>r.json()))}catch(e){$('bList').innerHTML='<p class="note">No se han podido cargar.</p>';return}}
  if(own!==conv)return;
  const BL=BLS[bk].filter(b=>bk!=='aux'||(conv.g==='sec'?b.nombre.startsWith('Dibujo'):!b.nombre.startsWith('Dibujo')&&(conv.g==='pol'||!b.nombre.startsWith('Policía Local'))));
  $('bList').innerHTML=BL.map((b,i)=>`<details class="blk"><summary>${esc(b.nombre)}</summary><div class="in">${tts?`<div class="row" style="margin-top:0"><button class="pri" data-bp="${i}">▶ Escuchar el bloque</button><button class="ghost" data-stop>■ Parar</button></div>`:''}${b.mods.map(m=>`<h3 style="margin-top:18px">${esc(m.nombre)}</h3><div class="doc">${m.html}</div>`).join('')}</div></details>`).join('');
@@ -456,7 +515,7 @@ function psResult(){const t=PR.t;let OK=0,N=0,rows='',rev='';const today=new Dat
  for(const p of PR.parts){if(!(p.items||[]).length)continue;const a=PR.ans[p.id]||{};let ok=0,ko=0;p.items.forEach((it,k)=>{if(a[k]==null)return;a[k]===it.c?ok++:ko++});const bl=p.items.length-ok-ko,net=ok-(t.resta||0)*ko;OK+=ok;N+=p.items.length;
   rows+=`<tr><td>${esc(p.nombre)}</td><td>${ok}</td><td>${ko}</td><td>${bl}</td><td>${t.resta?net.toFixed(2):ok} / ${p.items.length}</td><td>${mmss(PR.used[p.id]||0)} de ${p.min}:00</td></tr>`;
   rev+=`<details><summary>${esc(p.nombre)}: revisar preguntas</summary>${p.items.map((it,k)=>{const r=a[k],good=r===it.c;return `<div style="border-top:1px solid var(--line);padding:10px 0"><p style="white-space:pre-line"><b>${k+1}.</b> ${esc(it.e)}</p>${it.svg?'<div class="psfig sm">'+it.svg+'</div>':''}<p class="note">Tu respuesta: <b style="color:var(${r==null?'--mute':good?'--ok':'--ko'})">${r==null?'en blanco':'ABCDE'[r]}</b> · Correcta: <b>${'ABCDE'[it.c]}${typeof it.o[it.c]==='string'?' ('+esc(it.o[it.c])+')':''}</b></p>${it.ex?'<p class="note">'+esc(it.ex)+'</p>':''}</div>`}).join('')}</details>`}
- const pct=N?Math.round(100*OK/N):0;if(!PR.only){(PH[t.id]=PH[t.id]||[]).push({fecha:today,ok:OK,n:N,pct});try{localStorage.setItem(LSP,JSON.stringify(PH))}catch(e){}}
+ const pct=N?Math.round(100*OK/N):0;if(N)segAdd(conv.id,null,{},{l:'Psicotécnico',n:N,ok:OK,ko:0,s:Math.round(pct*10)/100});if(!PR.only){(PH[t.id]=PH[t.id]||[]).push({fecha:today,ok:OK,n:N,pct});try{localStorage.setItem(LSP,JSON.stringify(PH))}catch(e){}}
  const prev=(PH[t.id]||[]).slice(-6,-1);
  $('pView').innerHTML=`<div class="panel"><h2 style="margin-top:0">Resultado</h2><p class="big" style="font-size:40px;margin:0">${OK} / ${N} aciertos (${pct} %)</p><p class="note">No es un percentil: la nota oficial se calcula con un baremo que no se publica. Compárate contigo mismo: ${prev.length?'antes sacaste '+prev.map(x=>x.pct+' %').join(', ')+'.':'este es tu primer intento.'}</p><div style="overflow-x:auto"><table class="pstab"><tr><th>Parte</th><th>Bien</th><th>Mal</th><th>Blanco</th><th>Nota</th><th>Tiempo</th></tr>${rows}</table></div>${rev}<div style="display:flex;gap:8px;margin-top:14px"><button class="pri" onclick="psHome()">Volver</button></div></div>`}
 // Personalidad
@@ -481,27 +540,161 @@ function psEntOne(i,ks,j){psStop();const E=psFor().e[i],q=E.preguntas[ks[j]];con
 function psAns(k,v,el){if(!PR)return;PR.ans[k]=v;el.parentNode.querySelectorAll('button').forEach(b=>b.classList.remove('sel'));el.classList.add('sel')}
 function psSay(el){if(tts)tts.speak(el.dataset.t,{language:'es'})}
 window.psHome=psHome;window.loadPsico=loadPsico;
+
+// ===== Seguimiento: accesos a cada tema y entrenamiento de cada participante =====
+// Se guarda solo el identificador del participante; el nombre y el correo se piden a la plataforma al mostrarlos.
+const SEGMS=window.__segms||15000,LSG='opo-seg-v1';let SB=null,sid=null,sesOk=null,SP={},SU=null,segT=null,segBusy=false,segLast='',segRows=null,segErr='';
+try{SP=JSON.parse(localStorage.getItem(LSG)||'{}')}catch(e){SP={}}
+const hoy=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+function segSum(A,B){ // suma dos registros {m:{conv:{tema:{a,s,p,k,c,e,u}}},d:{dia:{a,s,p,k}},t:[tests],u}
+ const R={m:JSON.parse(JSON.stringify(A&&A.m||{})),d:JSON.parse(JSON.stringify(A&&A.d||{})),t:(A&&A.t||[]).concat(B&&B.t||[]).slice(-200),g:(A&&A.g||[]).concat(B&&B.g||[]).slice(-200),u:Math.max(A&&A.u||0,B&&B.u||0)};
+ const add=(x,y)=>{for(const f in y)x[f]=f==='u'?Math.max(x.u||0,y.u):(x[f]||0)+y[f];return x};
+ for(const c in B&&B.m||{})for(const t in B.m[c]){R.m[c]=R.m[c]||{};R.m[c][t]=add(R.m[c][t]||{},B.m[c][t])}
+ for(const d in B&&B.d||{})R.d[d]=add(R.d[d]||{},B.d[d]);
+ const i=B&&B.i||A&&A.i;if(i)R.i={n:String(i.n||''),m:String(i.m||'')};
+ return R;
+}
+function segAdd(c,t,v,test){
+ const now=Date.now(),x={m:{},d:{[hoy()]:{...v}},t:[],u:now};
+ if(t!=null)x.m[c]={[t]:{...v,u:now}};
+ if(test)x.t=[{...test,c,f:now}];
+ SP=segSum(SP,x);try{localStorage.setItem(LSG,JSON.stringify(SP))}catch(e){}
+ clearTimeout(segT);segT=setTimeout(segFlush,SEGMS);
+}
+function segOpen(){const k=conv.id+'|'+cur;if(k===segLast||view!=='study')return;segLast=k;segAdd(conv.id,cur,{a:1})}
+let actT=Date.now();for(const e of ['pointerdown','keydown','scroll','touchmove'])addEventListener(e,()=>{actT=Date.now()},{passive:true,capture:true});
+setInterval(()=>{if(document.hidden||Date.now()-actT>180000)return;if(view==='study'&&cur&&TEM[conv.id])segAdd(conv.id,cur,{s:30});else if(view==='test'&&run&&!$('quiz').classList.contains('hide'))segAdd(conv.id,temaOf(run.qs[run.i],conv),{s:30})},30000);
+async function segFlush(){
+ if(!db||!sid||segBusy||!SP.u)return;segBusy=true;
+ const env=SP;
+ try{
+  const ref=db.doc('seguimiento/'+sid),s=await ref.get();
+  if(!s.exists&&s.metadata&&s.metadata.fromCache)throw Error('sin conexión');
+  const neu=segSum(s.exists?s.data():{},env);
+  if(ID)neu.i={n:ID.n,m:ID.m};await ref.set(neu);SB=neu;segErr='';sesOk=true;
+  // lo anotado mientras se guardaba queda pendiente
+  if(SP===env)SP={};else SP=segRest(SP,env);
+  try{localStorage.setItem(LSG,JSON.stringify(SP))}catch(e){}
+ }catch(e){segErr=String(e&&(e.code||e.message)||'error');sesOk=false}
+ segBusy=false;sesPinta();if(SP.u&&!segErr){clearTimeout(segT);segT=setTimeout(segFlush,SEGMS)}
+ if(view==='seg')renderSeg();
+}
+function segRest(A,B){
+ const R={m:{},d:{},t:A.t.slice((B.t||[]).length),g:(A.g||[]).slice((B.g||[]).length),u:A.u},sub=(x,y)=>{const o={};for(const f in x)if(f==='u')o.u=x.u;else{const v=x[f]-((y&&y[f])||0);if(v)o[f]=v}return o};
+ for(const c in A.m)for(const t in A.m[c]){const o=sub(A.m[c][t],B.m[c]&&B.m[c][t]);if(Object.keys(o).some(f=>f!=='u'))(R.m[c]=R.m[c]||{})[t]=o}
+ for(const d in A.d){const o=sub(A.d[d],B.d[d]);if(Object.keys(o).length)R.d[d]=o}
+ return R;
+}
+addEventListener('visibilitychange',()=>{if(document.hidden)segFlush()});
+// ----- Entrada: cada persona escribe su nombre y su correo; la plataforma no da el correo de los invitados -----
+const LSI='opo-ident-v1';let ID=null,sesIn=false;
+try{const x=JSON.parse(localStorage.getItem(LSI)||'null');if(x&&x.n&&x.m)ID={n:String(x.n),m:String(x.m),k:x.k||x.m}}catch(e){}
+const h32=(t,h)=>{for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)}return (h>>>0).toString(36)};
+const sesSid=()=>ID?'c-'+h32(ID.k,2166136261)+h32(ID.k,40389):null; // k: el primer correo, para no partir la ficha si se corrige
+function sesPinta(){
+ $('ses').classList.toggle('hide',!ID);if(!ID)return;
+ $('sesW').innerHTML='Has entrado como <b>'+esc(ID.n)+'</b> · <b>'+esc(ID.m)+'</b>';
+ const lec=sesOk===false&&(!segErr||/permission|denied|forbidden|grant|rule|unauth/i.test(segErr));
+ $('sesE').textContent=sesOk===null?'Comprobando si se guarda tu actividad…':sesOk?'Tu actividad se está guardando.':lec?'Tu permiso es de lectura: tu actividad se anota solo en este dispositivo.':'Ahora no se ha podido guardar. Se volverá a intentar.';
+ $('sesS').classList.toggle('hide',!lec);
+}
+function sesEntrada(){ // una entrada por visita; recargar antes de 30 minutos no cuenta como otra
+ if(sesIn||!ID)return;sesIn=true;const now=Date.now();let u=0;try{u=+localStorage.getItem('opo-ses-u')||0;localStorage.setItem('opo-ses-u',now)}catch(e){}
+ if(now-u<1800000)return;
+ SP=segSum(SP,{g:[now],i:ID,u:now});try{localStorage.setItem(LSG,JSON.stringify(SP))}catch(e){}
+ clearTimeout(segT);segT=setTimeout(segFlush,500);
+}
+function sesPide(){$('entN').value=ID?ID.n:$('entN').value;$('entM').value=ID?ID.m:$('entM').value;$('entE').classList.add('hide');if(!$('ent').open)$('ent').showModal()}
+$('ent').addEventListener('cancel',e=>{if(!ID)e.preventDefault()});$('ent').addEventListener('close',()=>{if(!ID)$('ent').showModal()});
+$('entF').onsubmit=async e=>{e.preventDefault();const n=$('entN').value.trim(),m=$('entM').value.trim().toLowerCase();
+ const er=!n?'Escribe tu nombre.':!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m)?'Escribe un correo completo, como nombre@correo.es.':'';
+ if(er){$('entE').textContent=er;$('entE').classList.remove('hide');$(!n?'entN':'entM').focus();return}
+ ID={n,m,k:ID?ID.k:m};try{localStorage.setItem(LSI,JSON.stringify(ID))}catch(x){}
+ $('ent').close();SP=segSum(SP,{i:ID,u:Date.now()});try{localStorage.setItem(LSG,JSON.stringify(SP))}catch(x){}
+ sesPinta();sesEntrada();if(SU||db)await sesConecta();
+};
+$('sesC').onclick=sesPide;$('sesS').onclick=()=>{setView('seg');$('vSeg')&&$('vSeg').scrollIntoView()};
+async function sesConecta(){ // decide en qué ficha se guarda, o si no se puede
+ if(!ID)return;
+ if(!db||!SU){sesOk=false;sesPinta();return}
+ const ed=await SU.canEdit();
+ if(!sid)sid=uid||(ed?sesSid():null);
+ if(!sid){sesOk=false;sesPinta();return}
+ if(!SB){try{const g=await db.doc('seguimiento/'+sid).get();if(g.exists)SB=g.data()}catch(e){}}
+ if(!SP.u&&!(SB&&SB.i))SP=segSum(SP,{i:ID,u:Date.now()});
+ if(SP.u)await segFlush();else sesOk=ed||await SU.can('data.write')!==false;
+ sesPinta();if(view==='seg')renderSeg();
+}
+if(ID){sesPinta();sesEntrada()}else sesPide();
+const fmtS=s=>{s=Math.round((+s||0)/60);return s<60?s+' min':Math.floor(s/60)+' h '+String(s%60).padStart(2,'0')+' min'};
+const fmtD=u=>u?new Date(+u).toLocaleString('es-ES',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}):'nunca';
+const cName=c=>{const x=CONV.find(y=>y.id===c);return x?x.name:c};
+const nm=x=>+x||0;
+function segTot(S,c){const r={a:0,s:0,p:0,k:0,c:0,e:0,n:0,u:0};for(const k in S.m||{})if(!c||k===c)for(const t in S.m[k]){const v=S.m[k][t];for(const f of ['a','s','p','k','c','e'])r[f]+=nm(v[f]);r.n++;r.u=Math.max(r.u,nm(v.u))}return r}
+const pc=(k,p)=>p?Math.round(100*k/p)+' %':'—';
+function segDetail(S){
+ const cs=Object.keys(S.m||{}),G=S.g||[];if(!cs.length&&!(S.t||[]).length&&!G.length)return '<p class="note">Todavía no hay nada registrado.</p>';
+ const T=segTot(S);
+ let h=`<div class="kpis">${[[G.length,'entradas al Centro'],[Object.keys(S.d||{}).length,'días con actividad'],[fmtS(T.s),'de estudio'],[T.a,'accesos a temas'],[T.p,'preguntas hechas'],[pc(T.k,T.p),'de acierto'],[(S.t||[]).length,'tests terminados']].map(([b,s])=>`<div><b>${esc(b)}</b><small>${s}</small></div>`).join('')}</div>`;
+ for(const c of cs){const r=segTot(S,c),prog=M.programas[c]||{},tot=Object.keys(prog).length;
+  h+=`<details class="blk"${c===conv.id?' open':''}><summary>${esc(cName(c))}</summary><div class="in"><p class="note">${r.n}${tot?' de '+tot:''} temas abiertos o practicados · ${esc(fmtS(r.s))} · ${r.p} preguntas · ${pc(r.k,r.p)} de acierto · última vez: ${esc(fmtD(r.u))}</p><div class="sgw"><table class="sgt"><tr><th>Tema</th><th>Accesos</th><th>Tiempo</th><th>Preguntas</th><th>Acierto</th><th>Tarjetas</th><th>Última vez</th></tr>${Object.keys(S.m[c]).sort((a,b)=>a-b).map(t=>{const v=S.m[c][t];return `<tr><td>${esc(tn(t))}. ${esc(cut((TEM[c]&&TEM[c][t]&&TEM[c][t].tit)||prog[t]||'',60))}</td><td>${nm(v.a)}</td><td>${esc(fmtS(v.s))}</td><td>${nm(v.p)}</td><td>${pc(nm(v.k),nm(v.p))}</td><td>${nm(v.c)}</td><td>${esc(fmtD(v.u))}</td></tr>`}).join('')}</table></div></div></details>`}
+ if(G.length)h+=`<details class="blk"><summary>Últimas entradas</summary><div class="in"><ul>${G.slice(-20).reverse().map(f=>`<li>${esc(fmtD(f))}</li>`).join('')}</ul></div></details>`;
+ const L=(S.t||[]).slice(-20).reverse();
+ if(L.length)h+=`<h3 style="margin-top:20px">Últimos tests</h3><div class="sgw"><table class="sgt"><tr><th>Fecha</th><th>Oposición</th><th>Tipo</th><th>Aciertos</th><th>Nota</th></tr>${L.map(x=>`<tr><td>${esc(fmtD(x.f))}</td><td>${esc(cName(x.c))}</td><td>${esc(x.l)}</td><td>${nm(x.ok)} de ${nm(x.n)}</td><td>${nm(x.s).toFixed(2).replace('.',',')}</td></tr>`).join('')}</table></div>`;
+ return h;
+}
+let segPick=null;
+function segTxt(S){ // resumen en texto para enviarlo por correo o mensaje
+ const L=['Mi trabajo en el Centro de oposiciones, a '+new Date().toLocaleDateString('es-ES')];if(ID)L.push(ID.n+' · '+ID.m);if((S.g||[]).length)L.push('Entradas al Centro: '+S.g.length+'. Última: '+fmtD(S.g[S.g.length-1]));
+ for(const c of Object.keys(S.m||{})){const t=segTot(S,c);L.push('',cName(c)+': '+t.a+' accesos, '+fmtS(t.s)+', '+t.p+' preguntas'+(t.p?' ('+pc(t.k,t.p)+' de acierto)':''));
+  for(const k of Object.keys(S.m[c]).sort((a,b)=>a-b)){const v=S.m[c][k];L.push('- Tema '+k+': '+nm(v.a)+' accesos, '+fmtS(nm(v.s))+(nm(v.p)?', '+nm(v.p)+' preguntas, '+pc(nm(v.k),nm(v.p))+' de acierto':''))}}
+ if((S.t||[]).length)L.push('','Tests completos: '+S.t.length);
+ return L.join('\n');
+}
+async function renderSeg(){
+ const mio=segSum(SB||{},SP),ed=SU?await SU.canEdit():false;
+ if(ed&&segRows===null&&db){segRows=[];try{const s=await db.collection('seguimiento').get();segRows=s.docs.map(d=>({id:d.id,...d.data()}))}catch(e){segErr=String(e&&(e.code||e.message)||'error')}}
+ if(view!=='seg')return;
+ const me=SU?await SU.me():null;
+ let h='<h2 style="font-size:26px">Seguimiento</h2><p class="note">Aquí se anota, para cada persona, qué temas abre, cuánto tiempo estudia, cuántas preguntas hace y con qué acierto. Lo ven la propia persona y quienes administran el Centro. El nombre y el correo los escribe cada persona al entrar. No se guardan aquí las respuestas una a una.</p>';
+ if(ed&&segRows&&segRows.length){
+  const ps=await SU.profiles(segRows.map(r=>r.id));
+  if(view!=='seg')return;
+  const who=r=>{const p=ps[r.id]||{};return (r.i&&r.i.n||p.name||'Participante sin nombre visible')+(p.isMe?' (tú)':'')+(p.guest?' · persona invitada':'')};
+  h+=`<div class="row" style="margin-top:0"><h3 class="grow" style="font-size:20px">Participantes</h3><button id="sgR">Actualizar</button></div><div class="sgw"><table class="sgt"><tr><th>Participante</th><th>Correo</th><th>Oposiciones</th><th>Entradas</th><th>Accesos a temas</th><th>Tiempo</th><th>Preguntas</th><th>Acierto</th><th>Tests</th><th>Última vez</th><th></th></tr>${segRows.slice().sort((a,b)=>nm(b.u)-nm(a.u)).map(r=>{const t=segTot(r),p=ps[r.id]||{};return `<tr><td>${esc(who(r))}</td><td>${esc(r.i&&r.i.m||p.email||'no visible')}</td><td>${esc(Object.keys(r.m||{}).map(cName).join(', '))}</td><td>${(r.g||[]).length}</td><td>${t.a}</td><td>${esc(fmtS(t.s))}</td><td>${t.p}</td><td>${pc(t.k,t.p)}</td><td>${(r.t||[]).length}</td><td>${esc(fmtD(r.u))}</td><td><button data-u="${esc(r.id)}">Ver</button></td></tr>`}).join('')}</table></div>`;
+  const r=segPick&&segRows.find(x=>x.id===segPick);if(r)h+=`<div class="panel" style="margin-bottom:24px"><h3 style="font-size:20px">${esc(who(r))}</h3>${segDetail(r)}</div>`;
+ }
+ h+=`<h3 style="font-size:20px;margin-top:10px">Mi actividad${me&&(me.name||me.email)?': '+esc([me.name,me.email].filter(Boolean).join(' · ')):''}</h3>`;
+ h+=SP.u&&(!db||!sid||segErr)?'<p class="note">En este acceso no se puede guardar en el registro común. Lo tuyo queda anotado en este dispositivo. Para que lo vea quien coordina, copia el resumen de abajo y envíaselo.</p>':'';
+ const tx=!ed&&(SP.u||SB)?segTxt(mio):'';
+ $('gView').innerHTML=h+segDetail(mio)+(tx?`<div class="panel" style="margin-top:24px"><h3 style="font-size:20px">Enviar mi resumen</h3><textarea id="sgT" readonly rows="8" style="width:100%;font:inherit" aria-label="Resumen de mi trabajo">${esc(tx)}</textarea><div class="row"><button class="pri" id="sgC">Copiar resumen</button></div></div>`:'');
+ if($('sgC'))$('sgC').onclick=()=>{const T=$('sgT');T.focus();T.select();const ok=()=>{$('sgC').textContent='Copiado'};let d=false;try{d=document.execCommand('copy')}catch(e){}if(d)ok();else if(navigator.clipboard)navigator.clipboard.writeText(T.value).then(ok,()=>{$('sgC').textContent='Copia el texto seleccionado'})};
+ if($('sgR'))$('sgR').onclick=()=>{segRows=null;renderSeg()};
+ $('gView').onclick=e=>{const b=e.target.closest('button[data-u]');if(b){segPick=segPick===b.dataset.u?null:b.dataset.u;renderSeg()}};
+}
 async function boot(){
  try{
   const [a,b,x]=await Promise.all(['preguntas','meta','bomberos'].map(f=>fetch('data/'+f+'.json').then(r=>r.json())));
   Q=a.concat(x.preguntas);M=b;M.examenes=Object.assign({},b.examenes,x.examenes);Object.assign(M.programas,x.programas);Object.assign(M.pesos,x.pesos);
+  try{const y=await fetch('data/emergencias.json').then(r=>r.json());Q=Q.concat(y.preguntas);Object.assign(M.examenes,y.examenes);Object.assign(M.programas,y.programas);Object.assign(M.pesos,y.pesos)}catch(e){CONV.splice(0,CONV.length,...CONV.filter(c=>c.g!=='eme'));GRUPOS.splice(0,GRUPOS.length,...GRUPOS.filter(g=>g.g!=='eme'))}
+  try{const y=await fetch('data/enfermeria.json').then(r=>r.json());Q=Q.concat(y.preguntas);Object.assign(M.examenes,y.examenes);Object.assign(M.programas,y.programas);Object.assign(M.pesos,y.pesos)}catch(e){CONV.splice(0,CONV.length,...CONV.filter(c=>c.g!=='enf'));GRUPOS.splice(0,GRUPOS.length,...GRUPOS.filter(g=>g.g!=='enf'))}
  }catch(e){$('hNote').textContent='No se han podido cargar las preguntas. Recarga la página.';return}
  try{const s=localStorage.getItem('opo-conv');if(s)conv=CONV.find(c=>c.id===s)||conv}catch(e){}
- renderTabs();renderHome();renderTemas();
+ renderTabs();renderHome();renderTemas();loadBank(conv);
  await loadPsico();psToggleBtn();
  let v0='study';try{v0=localStorage.getItem('opo-view')||'study'}catch(e){}setView(v0);
- const cl=window.claude;if(!cl||!cl.use)return;
+ const cl=window.claude;if(!cl||!cl.use){sesOk=false;sesPinta();return}
  cl.use('tts').then(t=>{tts=t;if(!t){$('bListen').classList.add('hide');return}t.onLine(({id})=>{document.querySelectorAll('.lines p.now').forEach(n=>n.classList.remove('now'));if(id){const n=document.getElementById('ln'+id);if(n){n.classList.add('now');n.scrollIntoView({block:'nearest'})}}});if(view==='study'&&sub==='oir')renderSub();if(view==='blocks')loadBlocks()}).catch(()=>$('bListen').classList.add('hide'));
  cl.use('sample').then(s=>{sample=s}).catch(()=>{});
  try{
   const [d,u]=await Promise.all([cl.use('db'),cl.use('user')]);
-  if(d&&u){uid=await u.id();db=d;
+  SU=u;if(!d||!u){db=d||null;await sesConecta()}if(d&&u){uid=await u.id();db=d;const yo=await u.me();if(!ID&&!$('entN').value)$('entN').value=yo.name||'';if(!ID&&!$('entM').value)$('entM').value=yo.email||'';await sesConecta();if(!uid)return;
    const snap=await db.collection('data/users/'+uid+'/r').get();
    for(const doc of snap.docs){const v=doc.data(),k=doc.id;const loc=hist[k];if(!loc||(v.d||0)>(loc.d||0))hist[k]={...v}}
    try{localStorage.setItem(LS,JSON.stringify(hist))}catch(e){}
    renderHome();renderTemas();
   }
- }catch(e){}
+ }catch(e){if(sesOk===null){sesOk=false;segErr=segErr||'error';sesPinta()}}
 }
 renderTabs();boot();
 }
